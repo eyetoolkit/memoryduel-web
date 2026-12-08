@@ -1,11 +1,11 @@
 {
   "name": "Memory Duel 记忆对决",
   "short_name": "记忆对决",
-  "description": "测试并锻炼你的记忆力的益智游戏：翻牌配对与数字闪记。无登录、无广告、成绩只存本地。",
-  "lang": "zh-CN",
+  "description": "1v1 知识竞速对决：10 题 × 15 秒，抢答得分。可对战 AI、每日挑战或好友房间码，无需登录即可开玩。",
+  "lang": "en",
   "start_url": "/",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#F4F5F9",
   "theme_color": "#F4F5F9",
   "icons": [
