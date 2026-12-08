@@ -1192,7 +1192,9 @@
     "diff_hard": "Difficile",
     "diff_hint": "Une difficulté plus élevée ajoute des manches — et chaque manche devient plus longue.",
     "invite": "Inviter",
-    "streak_toast": "🔥 {n} d'affilée !"
+    "streak_toast": "🔥 {n} d'affilée !",
+    "timeout": "Temps écoulé",
+    "answer_was": "La bonne réponse était"
   },
   "colduel": {
     "title": "Duel des couleurs · MemoryDuel",

@@ -156,6 +156,22 @@ body.battle-v2 {
   opacity: 0.7;
 }
 
+/* 2026-12-08：揭晓时标出正确项 / 玩家错选项 */
+.bd-opt.is-correct {
+  opacity: 1;
+  border-color: var(--bd-good);
+  background: #E7F6F4;
+  color: var(--bd-good);
+  font-weight: 700;
+}
+
+.bd-opt.is-wrong {
+  opacity: 1;
+  border-color: var(--bd-bad);
+  background: #FDF0EF;
+  color: var(--bd-bad);
+}
+
 .bd-feedback {
   margin-top: 16px;
   min-height: 1.5em;
@@ -163,6 +179,80 @@ body.battle-v2 {
   color: var(--bd-good);
   text-align: center;
 }
+
+.bd-feedback.is-bad { color: var(--bd-bad); }
+
+.bd-fb-head { font-size: 1.05rem; }
+
+.bd-fb-answer {
+  margin-top: 6px;
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: var(--bd-ink);
+}
+
+.bd-fb-answer b { font-weight: 700; }
+
+.bd-fb-explain {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #F4F5F9;
+  font-weight: 400;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--bd-muted);
+  text-align: left;
+}
+
+/* === 逐题复盘（2026-12-08） === */
+.bd-review {
+  margin: 18px auto 0;
+  max-width: 620px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.bd-review[hidden] { display: none; }
+
+.bd-review summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--bd-ink);
+  padding: 6px 0;
+}
+
+.bd-rv-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  max-height: 300px;
+  overflow: auto;
+}
+
+.bd-rv-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--bd-line);
+}
+
+.bd-rv-q {
+  font-weight: 600;
+  color: var(--bd-ink);
+  line-height: 1.45;
+}
+
+.bd-rv-a,
+.bd-rv-right,
+.bd-rv-ex {
+  margin-top: 4px;
+  color: var(--bd-muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.bd-rv-a b { color: var(--bd-ink); }
+.bd-rv-right b { color: var(--bd-good); }
+.bd-rv-miss { font-style: italic; }
 
 /* === Result === */
 .bd-result-title {

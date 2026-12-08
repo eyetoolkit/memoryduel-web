@@ -77,7 +77,15 @@ interface Question {
   ans?: number;
   q?: string;
   options?: string[];
+  /** 解析：quiz-data 同时产出 ex（简）与 explain（详），取任一非空者 */
+  ex?: string;
+  explain?: string;
   _rawLang?: string;
+}
+
+/** 取解析：explain 优先，回退 ex；两者都空则返回空串（UI 不渲染解析块） */
+function qExplain(q: Question): string {
+  return String(q.explain || q.ex || '').trim();
 }
 
 /** 取题面：优先当前语言槽位，回退 raw 便捷字段 */
@@ -104,6 +112,27 @@ let solvedCount = 0;
 let answeredCount = 0;
 let timerHandle: number | null = null;
 let currentIdx = 0;
+/** 本题开始时刻：用于算单题耗时（复盘展示 + 与 AI 局口径一致） */
+let questionStartedAt = 0;
+
+/* 逐题复盘缓冲（2026-12-08）。
+   与 tierBuf 同纪律：局内只往数组里塞，finish() 一次性渲染。
+   recSeenIdx 防重入重复入账 —— onAnswer 有三条可能重入的路径
+   （倒计时到点 / 用户点击 / 题库残缺直接判错），与 tierSeenIdx 同一套去重。 */
+interface RoundRecord {
+  idx: number;
+  correct: boolean;
+  /** 玩家选的选项下标；-1 = 超时或题库残缺未作答 */
+  chosenIdx: number;
+  correctIdx: number;
+  question: string;
+  chosenText: string;
+  correctText: string;
+  explain: string;
+  ms: number;
+}
+const roundRecords: RoundRecord[] = [];
+const recSeenIdx = new Set<number>();
 
 /* P1-9 分品类段位缓冲：局内只往数组里塞，finish() 时一次性写 localStorage。
    tierSeenIdx 防同一题被记两次（onAnswer 可能因超时/点击并发重入）。
@@ -182,8 +211,9 @@ function renderQuestion(q: Question, idx: number) {
   const fbEl = $<HTMLDivElement>('bd-feedback');
   if (headEl) headEl.textContent = `Q ${idx + 1} / ${TOTAL}`;
   if (qEl) qEl.textContent = qText(q, curLang());
-  if (fbEl) fbEl.textContent = '';
+  if (fbEl) { fbEl.textContent = ''; fbEl.className = 'bd-feedback'; }
   if (optsEl) optsEl.innerHTML = '';
+  questionStartedAt = Date.now();
 
   // 倒计时
   let remaining = SECS_PER_Q;
@@ -216,16 +246,26 @@ function renderQuestion(q: Question, idx: number) {
     b.type = 'button';
     b.className = 'bd-opt';
     b.dataset.choice = opts[oi];
+    b.dataset.oi = String(oi);
     b.textContent = opts[oi];
-    b.addEventListener('click', () => onAnswer(oi === correctIdx));
+    b.addEventListener('click', () => onAnswer(oi === correctIdx, oi, correctIdx, opts));
     optsEl?.appendChild(b);
   });
 }
 
-function onAnswer(correct: boolean) {
+/**
+ * 作答结算。chosenIdx = -1 表示超时或题库残缺（未作答）。
+ * 2026-12-08：新增逐题揭晓 —— 正确答案 + 解析，并写入 roundRecords 供终局复盘。
+ * 复盘与解析此前只有 /train 主引擎有，本页（公开免费入口 + 课堂局）缺失，
+ * 玩家答错学不到东西。
+ */
+function onAnswer(correct: boolean, chosenIdx = -1, correctIdx = -1, opts: string[] = []) {
   clearTimer();
   answeredCount += 1;
   if (correct) solvedCount += 1;
+
+  const cq = questions[currentIdx];
+  const explain = cq ? qExplain(cq) : '';
 
   /* P1-9 分品类段位（localStorage，纯展示）。
      🔴 每轮只记一次：onAnswer 有两条可能重入的路径
@@ -234,10 +274,25 @@ function onAnswer(correct: boolean) {
      真正的落盘在 finish()，一局一次写。 */
   if (!tierSeenIdx.has(currentIdx)) {
     tierSeenIdx.add(currentIdx);
-    const cq = questions[currentIdx];
     tierBuf.push({
       cat: String((cq && (cq.cn || (cq as { cat?: string }).cat)) || 'general'),
       ok: correct === true,
+    });
+  }
+
+  /* 逐题复盘记录：与段位同一套去重纪律，避免重入写两条 */
+  if (!recSeenIdx.has(currentIdx)) {
+    recSeenIdx.add(currentIdx);
+    roundRecords.push({
+      idx: currentIdx,
+      correct,
+      chosenIdx,
+      correctIdx,
+      question: cq ? qText(cq, curLang()) : '',
+      chosenText: chosenIdx >= 0 ? String(opts[chosenIdx] ?? '') : '',
+      correctText: correctIdx >= 0 ? String(opts[correctIdx] ?? '') : '',
+      explain,
+      ms: questionStartedAt ? Date.now() - questionStartedAt : 0,
     });
   }
 
@@ -250,19 +305,44 @@ function onAnswer(correct: boolean) {
     });
   }
 
-  // 显示反馈
-  const fb = $<HTMLDivElement>('bd-feedback');
-  if (fb) fb.textContent = correct ? '✓ Correct' : '✗ Incorrect';
-
   // 高亮选项（禁用按钮）
-  document.querySelectorAll<HTMLButtonElement>('.bd-opt').forEach((b) => b.setAttribute('disabled', 'true'));
+  document.querySelectorAll<HTMLButtonElement>('.bd-opt').forEach((b) => {
+    b.setAttribute('disabled', 'true');
+    const oi = Number(b.dataset.oi);
+    if (correctIdx >= 0 && oi === correctIdx) b.classList.add('is-correct');
+    else if (chosenIdx >= 0 && oi === chosenIdx && !correct) b.classList.add('is-wrong');
+  });
 
-  // 1.4s 后进下一题
+  // 显示反馈：对错 + 正确答案（答错/超时时）+ 解析
+  const fb = $<HTMLDivElement>('bd-feedback');
+  if (fb) {
+    const head = correct
+      ? '✓ Correct'
+      : chosenIdx < 0
+        ? '⏱ Time up'
+        : '✗ Not quite';
+    const answer = !correct && correctIdx >= 0 && opts[correctIdx] !== undefined
+      ? `<div class="bd-fb-answer">The answer was <b>${escHtml(String(opts[correctIdx]))}</b></div>`
+      : '';
+    const ex = explain ? `<div class="bd-fb-explain">${escHtml(explain)}</div>` : '';
+    fb.className = 'bd-feedback ' + (correct ? 'is-ok' : 'is-bad');
+    fb.innerHTML = `<div class="bd-fb-head">${head}</div>${answer}${ex}`;
+  }
+
+  // 有解析时多留阅读时间；无解析保持原 1.4s 节奏
+  const dwell = explain ? 2600 : 1400;
   setTimeout(() => {
     currentIdx += 1;
     if (currentIdx >= TOTAL) finish();
     else renderQuestion(questions[currentIdx], currentIdx);
-  }, 1400);
+  }, dwell);
+}
+
+/** HTML 转义：解析与选项文本来自题库，进 innerHTML 必须转义 */
+function escHtml(s: string): string {
+  return s.replace(/[&<>"']/g, (c) => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] as string
+  ));
 }
 
 function finish() {
@@ -301,6 +381,31 @@ function finish() {
       detailEl.textContent = pass
         ? `${pct}% · Sharp. Try to beat it.`
         : `${pct}% · Play again and beat it.`;
+    }
+  }
+
+  // 逐题复盘（2026-12-08）：与 /train 主引擎的 res-review 对齐
+  const reviewEl = $<HTMLDetailsElement>('bd-review');
+  if (reviewEl) {
+    if (!roundRecords.length) {
+      reviewEl.hidden = true;
+    } else {
+      const items = roundRecords.map((r) => {
+        const mark = r.correct ? '✅' : (r.chosenIdx < 0 ? '⏱' : '❌');
+        const your = r.chosenIdx < 0
+          ? '<span class="bd-rv-miss">No answer</span>'
+          : `You: <b>${escHtml(r.chosenText)}</b>`;
+        const right = r.correct || !r.correctText
+          ? ''
+          : `<div class="bd-rv-right">Answer: <b>${escHtml(r.correctText)}</b></div>`;
+        const ex = r.explain ? `<div class="bd-rv-ex">${escHtml(r.explain)}</div>` : '';
+        const secs = r.ms > 0 ? ` · ${(r.ms / 1000).toFixed(1)}s` : '';
+        return `<li><div class="bd-rv-q">${mark} #${r.idx + 1}${secs} — ${escHtml(r.question)}</div>` +
+               `<div class="bd-rv-a">${your}</div>${right}${ex}</li>`;
+      }).join('');
+      const body = reviewEl.querySelector('.bd-rv-list');
+      if (body) body.innerHTML = items;
+      reviewEl.hidden = false;
     }
   }
 }

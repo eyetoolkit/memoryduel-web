@@ -1192,7 +1192,9 @@
     "diff_hard": "むずかしい",
     "diff_hint": "難易度が高いほどラウンド数が増え、各ラウンドの内容も長くなります。",
     "invite": "招待",
-    "streak_toast": "🔥 {n} 連続正解！"
+    "streak_toast": "🔥 {n} 連続正解！",
+    "timeout": "時間切れ",
+    "answer_was": "正解は"
   },
   "colduel": {
     "title": "色彩記憶対戦 · MemoryDuel",

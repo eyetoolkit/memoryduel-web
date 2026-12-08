@@ -3,7 +3,7 @@
 <head>
 <!-- md-theme:early -->
 <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
-<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:79,fallback:"en"};</script>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:80,fallback:"en"};</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
 <meta name="theme-color" content="#F4F5F9">
@@ -74,6 +74,10 @@
     <h1 class="bd-result-title">Battle complete</h1>
     <p class="bd-result-score" id="bd-result-score">—</p>
     <p class="bd-result-detail" id="bd-result-detail">—</p>
+    <details class="bd-review" id="bd-review" hidden>
+      <summary>Review all questions</summary>
+      <ul class="bd-rv-list"></ul>
+    </details>
     <div class="bd-result-acts">
       <button class="bd-btn-prim" id="bd-replay" type="button">Play again</button>
       <a class="bd-btn-ghost" href="/">Return home</a>

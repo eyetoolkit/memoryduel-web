@@ -1192,7 +1192,9 @@
     "diff_hard": "Difícil",
     "diff_hint": "Una mayor dificultad añade rondas — y cada ronda se vuelve más larga.",
     "invite": "Invitar",
-    "streak_toast": "🔥 ¡{n} seguidas!"
+    "streak_toast": "🔥 ¡{n} seguidas!",
+    "timeout": "Se acabó el tiempo",
+    "answer_was": "La respuesta correcta era"
   },
   "colduel": {
     "title": "Duelo de colores · MemoryDuel",

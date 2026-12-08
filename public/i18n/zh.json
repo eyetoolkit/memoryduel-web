@@ -1192,7 +1192,9 @@
     "diff_hard": "困难",
     "diff_hint": "难度越高轮次越多，且每轮的内容更长。",
     "invite": "邀请",
-    "streak_toast": "🔥 连对 {n} 题！"
+    "streak_toast": "🔥 连对 {n} 题！",
+    "timeout": "时间到",
+    "answer_was": "正确答案是"
   },
   "colduel": {
     "title": "颜色记忆对决 · MemoryDuel",
