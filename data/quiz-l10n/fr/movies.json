@@ -1,0 +1,301 @@
+{
+ "slug": "movies",
+ "title": "Quiz Cinéma — 20 questions sur les réalisateurs, les acteurs et les répliques",
+ "desc": "Quiz cinéma de 20 questions : qui l'a réalisé, qui y a joué, et de quel film vient la réplique. Réponses expliquées sur la page, sans inscription.",
+ "eyebrow": "quiz cinéma",
+ "crumb": "Cinéma",
+ "h1": "Quiz Cinéma",
+ "intro": [
+  "Le trivia cinéphile fait appel à trois types de mémoire, et ce quiz teste les trois. Il y a la question du réalisateur — qui était derrière la caméra. Il y a la question du casting — qui était devant. Et il y a la question de la réplique, où quatre mots suffisent à identifier un film entier.",
+  "Les questions évitent les dates de sortie et les recettes au box-office, car ce sont les faits qui périment et ceux à propos desquels on se dispute. Ce qui reste, c'est ce qu'on sait ou qu'on ne sait pas : le vaisseau de Han Solo, le premier long-métrage entièrement en animation par ordinateur, l'acteur qui a reçu un Oscar posthume pour un film Batman.",
+  "Le corrigé complet se trouve sous le quiz, suivi du terrain couvert par les vingt questions et de réponses courtes aux questions les plus recherchées sur ces films."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Faites le quiz cinéma",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Rien ici ne dépend d'un chiffre qui change. Pas de budgets, pas de records au box-office, pas de « film le plus rentable de tous les temps » — ces réponses changent tous les quelques années et donnent l'impression d'un quiz cassé.",
+  "Le parcours difficile mise sur le savoir-faire plutôt que sur la célébrité : qui a réellement réalisé un film que l'on attribue à quelqu'un d'autre, et en quelle année une réplique a été prononcée pour la première fois plutôt que quel film est le plus cité."
+ ],
+ "covers": [
+  "Réalisateurs et films signature : Tarantino, Spielberg, Cameron, Nolan, Jackson, Hitchcock et les Wachowski.",
+  "Casting : qui a joué Jack Dawson, Hermione Granger, le T-800, James Bond en 2006, et le Joker en 2008.",
+  "Répliques et origine — « La vie, c'est comme une boîte de chocolats » et « Embrasse-moi, mon minet ».",
+  "Jalons : le premier long-métrage entièrement en animation par ordinateur, et le film crédité d'avoir inventé le blockbuster d'été.",
+  "Univers des sagas : le vaisseau de Han Solo, le film Star Wars qui livre la fameuse révélation, et le studio derrière Toy Story."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Qui a réalisé Pulp Fiction ?",
+   "Quentin Tarantino, en 1994. C'était son deuxième long-métrage après Reservoir Dogs et il a remporté la Palme d'Or à Cannes."
+  ],
+  [
+   "Quel film a utilisé pour la première fois l'animation par ordinateur sur l'intégralité d'un long-métrage ?",
+   "Toy Story, sorti par Pixar en 1995. Tous les longs-métrages d'animation antérieurs étaient dessinés ou tournés image par image à la main."
+  ],
+  [
+   "Qui a joué le Joker dans The Dark Knight ?",
+   "Heath Ledger, qui a reçu un Oscar posthume pour le rôle. Il est décédé en janvier 2008, avant la sortie du film."
+  ],
+  [
+   "Qui a réalisé la trilogie du Seigneur des Anneaux ?",
+   "Peter Jackson, qui a tourné les trois films ensemble en Nouvelle-Zélande. La trilogie est sortie entre 2001 et 2003."
+  ],
+  [
+   "Comment s'appelle le vaisseau de Han Solo ?",
+   "Le Faucon Millenium, un cargo YT-1300 modifié. Il apparaît d'abord dans A New Hope et il est dit qu'il a parcouru la course de Kessel en moins de douze parsecs."
+  ]
+ ],
+ "related": [
+  [
+   "film",
+   "Cinéma",
+   ""
+  ],
+  [
+   "harry-potter",
+   "Harry Potter",
+   "22 questions"
+  ],
+  [
+   "tv-shows",
+   "Séries TV",
+   ""
+  ],
+  [
+   "marvel",
+   "Marvel",
+   "20 questions"
+  ]
+ ],
+ "qz_t": "Movie Quiz",
+ "items": [
+  {
+   "q": "Qui a réalisé le film Pulp Fiction en 1994 ?",
+   "o": [
+    "Martin Scorsese",
+    "David Fincher",
+    "Quentin Tarantino",
+    "les frères Coen"
+   ],
+   "c": 2,
+   "e": "Pulp Fiction était le deuxième long-métrage de Tarantino et a remporté la Palme d'Or à Cannes avant de devenir une référence culte."
+  },
+  {
+   "q": "Quel film de Steven Spielberg sorti en 1975 est crédité d'avoir inventé le blockbuster d'été ?",
+   "o": [
+    "Les Dents de la mer",
+    "Rencontres du troisième type",
+    "Les Aventuriers de l'arche perdue",
+    "E.T."
+   ],
+   "c": 0,
+   "e": "Les Dents de la mer est sorti en grande distribution à l'été 1975 et a prouvé qu'un film pouvait rapporter l'essentiel de ses recettes en quelques semaines plutôt qu'en plusieurs mois."
+  },
+  {
+   "q": "Qui a réalisé Avatar, sorti en 2009 ?",
+   "o": [
+    "James Cameron",
+    "Peter Jackson",
+    "Ridley Scott",
+    "Christopher Nolan"
+   ],
+   "c": 0,
+   "e": "James Cameron a écrit et réalisé Avatar, et est revenu pour les suites des décennies plus tard après avoir développé la technologie de capture sous-marine."
+  },
+  {
+   "q": "Qui a réalisé Inception, sorti en 2010 ?",
+   "o": [
+    "Christopher Nolan",
+    "Darren Aronofsky",
+    "Alfonso Cuarón",
+    "Denis Villeneuve"
+   ],
+   "c": 0,
+   "e": "Inception a été écrit et réalisé par Christopher Nolan, qui avait présenté l'idée une décennie avant de pouvoir la concrétiser."
+  },
+  {
+   "q": "Dans quel film trouve-t-on la réplique « La vie, c'est comme une boîte de chocolats » ?",
+   "o": [
+    "Rain Man",
+    "Forrest Gump",
+    "Les Évadés de Shawshank",
+    "Big"
+   ],
+   "c": 1,
+   "e": "Tom Hanks la prononce en Forrest, assis sur un banc de parc. La réplique est souvent citée à tort comme « La vie est une boîte de chocolats »."
+  },
+  {
+   "q": "Qui a joué Jack Dawson dans le film Titanic de 1997 ?",
+   "o": [
+    "Leonardo DiCaprio",
+    "Matt Damon",
+    "Johnny Depp",
+    "Brad Pitt"
+   ],
+   "c": 0,
+   "e": "Leonardo DiCaprio a joué Jack face à la Rose de Kate Winslet. Matthew McConaughey faisait partie des acteurs envisagés pour le rôle."
+  },
+  {
+   "q": "Qui a réalisé la trilogie du Seigneur des Anneaux ?",
+   "o": [
+    "Guillermo del Toro",
+    "Ridley Scott",
+    "George Lucas",
+    "Peter Jackson"
+   ],
+   "c": 3,
+   "e": "Peter Jackson a tourné les trois films dans une même production continue en Nouvelle-Zélande entre 1999 et 2000."
+  },
+  {
+   "q": "Quel film a remporté l'Oscar du meilleur film lors de la cérémonie de 1995, pour les films de 1994 ?",
+   "o": [
+    "Les Évadés de Shawshank",
+    "Pulp Fiction",
+    "Quiz Show",
+    "Forrest Gump"
+   ],
+   "c": 3,
+   "e": "Forrest Gump a remporté l'Oscar du meilleur film. Pulp Fiction a reçu celui du meilleur scénario original mais a perdu le grand prix."
+  },
+  {
+   "q": "Qui a joué le T-800 dans le film Terminator de 1984 ?",
+   "o": [
+    "Sylvester Stallone",
+    "Dolph Lundgren",
+    "Jean-Claude Van Damme",
+    "Arnold Schwarzenegger"
+   ],
+   "c": 3,
+   "e": "Arnold Schwarzenegger a joué le Terminator. Cameron avait envisagé O. J. Simpson pour le rôle puis abandonné l'idée, jugeant que le public l'aimait trop pour l'accepter en tueur sans pitié."
+  },
+  {
+   "q": "Qui a joué James Bond dans Casino Royale, sorti en 2006 ?",
+   "o": [
+    "Sean Connery",
+    "Timothy Dalton",
+    "Daniel Craig",
+    "Pierce Brosnan"
+   ],
+   "c": 2,
+   "e": "Le premier Bond de Daniel Craig était un redémarrage de la série, et il s'ouvrait sur la bagarre de salle de bains en noir et blanc qui a défini sa version du personnage."
+  },
+  {
+   "q": "Comment s'appelle le vaisseau de Han Solo dans Star Wars ?",
+   "o": [
+    "Faucon Millenium",
+    "Tantive IV",
+    "Naboo Royal",
+    "Esclave I"
+   ],
+   "c": 0,
+   "e": "Le Faucon Millenium est un cargo YT-1300 fortement modifié. La réplique des « douze parsecs » est une célèbre erreur d'unité — un parsec mesure une distance, pas un temps — que des histoires ultérieures ont expliquée par un trajet plus court plutôt qu'un vaisseau plus rapide."
+  },
+  {
+   "q": "Dans quel film Star Wars Dark Vador révèle-t-il qu'il est le père de Luke ?",
+   "o": [
+    "A New Hope",
+    "L'Empire contre-attaque",
+    "Le Retour du Jedi",
+    "La Revanche des Sith"
+   ],
+   "c": 1,
+   "e": "La révélation intervient à la fin de L'Empire contre-attaque, dans un film qui passe l'essentiel de sa durée à séparer les héros."
+  },
+  {
+   "q": "Qui a réalisé Matrix, sorti en 1999 ?",
+   "o": [
+    "Alex Proyas",
+    "Paul Verhoeven",
+    "Les Wachowski",
+    "Luc Besson"
+   ],
+   "c": 2,
+   "e": "Lana et Lilly Wachowski l'ont écrit et réalisé. Elles avaient présenté l'idée avec un storyboard de style bande dessinée avant que quiconque ne veuille le financer."
+  },
+  {
+   "q": "Quel studio a produit Toy Story, le premier long-métrage entièrement en animation par ordinateur ?",
+   "o": [
+    "DreamWorks",
+    "Pixar",
+    "Disney",
+    "Illumination"
+   ],
+   "c": 1,
+   "e": "Toy Story était le premier long-métrage de Pixar, sorti en 1995. Disney l'a distribué et a ensuite racheté entièrement le studio."
+  },
+  {
+   "q": "Qui a joué le Joker dans The Dark Knight, sorti en 2008 ?",
+   "o": [
+    "Heath Ledger",
+    "Jack Nicholson",
+    "Joaquin Phoenix",
+    "Jared Leto"
+   ],
+   "c": 0,
+   "e": "Heath Ledger a reçu un Oscar posthume pour le rôle. Il est décédé en janvier 2008, six mois avant la sortie du film."
+  },
+  {
+   "q": "Dans quel film trouve-t-on la réplique « Embrasse-moi, mon minet » ?",
+   "o": [
+    "Autant en emporte le vent",
+    "Casablanca",
+    "Le Faucon maltais",
+    "Les Enchaînés"
+   ],
+   "c": 1,
+   "e": "Humphrey Bogart la prononce à Ingrid Bergman dans Casablanca. Bogart affirmait que la réplique venait d'une phrase qu'il utilisait à la table de poker, mais elle figure dans le scénario de tournage crédité aux scénaristes."
+  },
+  {
+   "q": "Qui a réalisé le film Psychose en 1960 ?",
+   "o": [
+    "Alfred Hitchcock",
+    "Orson Welles",
+    "Fritz Lang",
+    "Billy Wilder"
+   ],
+   "c": 0,
+   "e": "Hitchcock a tourné Psychose avec un budget de télévision et a insisté pour que les cinémas n'admettent personne après le début du film, afin de protéger la scène de la douche."
+  },
+  {
+   "q": "Quelle actrice a joué Hermione Granger dans les films Harry Potter ?",
+   "o": [
+    "Emma Watson",
+    "Emma Stone",
+    "Keira Knightley",
+    "Carey Mulligan"
+   ],
+   "c": 0,
+   "e": "Emma Watson a joué Hermione dans les huit films, à partir de 2001, alors qu'elle avait onze ans."
+  },
+  {
+   "q": "Qui a joué Vito Corleone dans Le Parrain, sorti en 1972 ?",
+   "o": [
+    "Al Pacino",
+    "James Caan",
+    "Robert De Niro",
+    "Marlon Brando"
+   ],
+   "c": 3,
+   "e": "Marlon Brando a joué le Vito âgé ; Robert De Niro a interprété le même personnage jeune dans la 2e partie, et a également reçu un Oscar pour cela."
+  },
+  {
+   "q": "Qui a réalisé Citizen Kane, sorti en 1941 ?",
+   "o": [
+    "Orson Welles",
+    "John Ford",
+    "Frank Capra",
+    "Howard Hawks"
+   ],
+   "c": 0,
+   "e": "Citizen Kane était le premier long-métrage d'Orson Welles, réalisé à vingt-cinq ans après son arrivée de la radio et du théâtre."
+  }
+ ],
+ "about": "Movie trivia",
+ "lang": "fr"
+}

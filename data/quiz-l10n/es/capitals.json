@@ -1,0 +1,323 @@
+{
+ "slug": "capitals",
+ "title": "Quiz de Capitales del Mundo — 22 Preguntas sobre Capitales de Países (con Respuestas)",
+ "desc": "Quiz de capitales del mundo de 22 preguntas: las fáciles, las que se mudaron y las capitales que no son la ciudad más grande. Cada respuesta explicada en la página.",
+ "eyebrow": "quiz de geografía",
+ "crumb": "Capitales del mundo",
+ "h1": "Quiz de Capitales del Mundo",
+ "intro": [
+  "Las capitales son una categoría extraña de conocimiento: todo el mundo puede nombrar París y Tokio, y casi nadie puede nombrar Naipyidó o Ngerulmud sin ayuda. La brecha entre esos dos extremos es donde vive este quiz.",
+  "Consta de 22 preguntas, de fácil a difícil, e incluye deliberadamente las capitales que hacen tropezar a la gente: las construidas a propósito como Canberra y Brasilia, las que se mudaron como Astaná, y las donde la ciudad más grande no es la capital en absoluto.",
+  "Cada respuesta viene con su razonamiento adjunto, y la clave completa está debajo del quiz. Sin registro, sin temporizador, sin restricciones regionales: si estás leyendo esto en un país que el quiz cubre, la pregunta sobre su capital también cuenta."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "2 easy · 13 medium · 7 hard"
+ ],
+ "playHeading": "Haz el quiz de capitales del mundo",
+ "coversTitle": "Qué cubre este quiz",
+ "coversProse": [
+  "El quiz se basa en las dos cosas que hacen difíciles las capitales: los países que mudaron la suya, y los países cuya capital es una ciudad pequeña elegida por razones políticas en lugar de una grande que creció por sí sola.",
+  "Aproximadamente la mitad de las preguntas son de país a capital y la mitad de capital a país, porque son habilidades distintas: saber que Canberra es la capital de Australia no siempre sobrevive cuando te preguntan qué país tiene Canberra como capital."
+ ],
+ "covers": [
+  "Los clásicos: París, Tokio, Ottawa, Canberra, Brasilia: las que se supone que debes saber.",
+  "El extremo difícil: Naipyidó, Ulán Bator, Ngerulmud, Yuba y las capitales de Asia Central.",
+  "Capitales que se mudaron o fueron renombradas, incluido el traslado de Kazajistán desde Almatý y sus posteriores cambios de nombre.",
+  "Récords: la capital más alta, la más pequeña por superficie, la más septentrional y la construida sobre catorce islas.",
+  "Ciudades identificadas por su río en lugar de por su país: el Támesis, el Danubio, el Nilo."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Qué país tiene tres ciudades capitales?",
+   "Sudáfrica. Pretoria es la capital ejecutiva, Ciudad del Cabo es la capital legislativa y Bloemfontein es la capital judicial. Bolivia a menudo se describe de la misma manera, con Sucre como capital constitucional y La Paz como sede de gobierno."
+  ],
+  [
+   "¿Cuál es la capital más alta del mundo?",
+   "La Paz, Bolivia, a unos 3.600 metros. Es la capital administrativa más alta; la capital constitucional de Bolivia es Sucre, que se encuentra a una altitud mucho menor."
+  ],
+  [
+   "¿Qué capital se mudó más recientemente?",
+   "Kazajistán ha cambiado el nombre de su capital dos veces sin mudarla. Almatý fue reemplazada por Astaná en 1997, la ciudad fue renombrada Nur-Sultán en 2019 y el nombre volvió a Astaná en 2022."
+  ],
+  [
+   "¿Por qué tantas capitales no son la ciudad más grande de su país?",
+   "Porque las capitales se eligen por política, no por población. Canberra, Brasilia, Ottawa y Washington fueron todas construidas o designadas para mantener el gobierno alejado de un centro comercial establecido, o para resolver una rivalidad entre dos regiones."
+  ],
+  [
+   "¿Cuál es la capital más pequeña del mundo?",
+   "Por superficie, la Ciudad del Vaticano. Por población, Ngerulmud en Palaos tiene solo unos cientos de residentes, lo que la convierte en una de las capitales más pequeñas por población del mundo."
+  ]
+ ],
+ "related": [
+  [
+   "us-states",
+   "Estados de EE. UU.",
+   "24 preguntas"
+  ],
+  [
+   "rivers",
+   "Ríos",
+   ""
+  ],
+  [
+   "mountains",
+   "Montañas",
+   ""
+  ],
+  [
+   "africa",
+   "África",
+   ""
+  ]
+ ],
+ "qz_t": "World Capitals Quiz",
+ "items": [
+  {
+   "q": "¿Cuál es la capital de Francia?",
+   "o": [
+    "París",
+    "Londres",
+    "Berlín",
+    "Madrid"
+   ],
+   "c": 0,
+   "e": "París ha sido la capital de Francia desde el siglo X."
+  },
+  {
+   "q": "¿Cuál es la capital de Canadá?",
+   "o": [
+    "Vancouver",
+    "Ottawa",
+    "Toronto",
+    "Montreal"
+   ],
+   "c": 1,
+   "e": "Ottawa fue seleccionada como capital federal en 1857, equilibrando las poblaciones inglesa y francesa."
+  },
+  {
+   "q": "¿Cuál es la capital de Myanmar (antigua Birmania)?",
+   "o": [
+    "Mandalay",
+    "Naipyidó",
+    "Yangón (Rangún)",
+    "Bago"
+   ],
+   "c": 1,
+   "e": "En 2005 la capital se trasladó de Yangón a la ciudad recién construida de Naipyidó para centralizar mejor la gobernanza."
+  },
+  {
+   "q": "¿Cuál es la capital de Japón?",
+   "o": [
+    "Tokio",
+    "Kioto",
+    "Osaka",
+    "Hiroshima"
+   ],
+   "c": 0,
+   "e": "Tokio ha sido la capital de Japón desde 1868, cuando el Emperador trasladó la corte desde Kioto."
+  },
+  {
+   "q": "¿Cuál es la capital de Australia?",
+   "o": [
+    "Perth",
+    "Sídney",
+    "Canberra",
+    "Melbourne"
+   ],
+   "c": 2,
+   "e": "Canberra fue elegida como capital en 1908 como compromiso entre Sídney y Melbourne."
+  },
+  {
+   "q": "¿Cuál es la capital de Mongolia?",
+   "o": [
+    "Astaná",
+    "Ulán Bator",
+    "Taskent",
+    "Biskek"
+   ],
+   "c": 1,
+   "e": "Ulán Bator, anteriormente conocida como Ulan Bator, es la capital y la ciudad más grande de Mongolia."
+  },
+  {
+   "q": "¿Cuál es la capital de Brasil?",
+   "o": [
+    "São Paulo",
+    "Río de Janeiro",
+    "Salvador",
+    "Brasilia"
+   ],
+   "c": 3,
+   "e": "Brasilia se convirtió en la capital en 1960, reemplazando a Río de Janeiro para trasladar el centro político hacia el interior."
+  },
+  {
+   "q": "¿Qué capital europea está famosa­mente construida sobre 14 islas?",
+   "o": [
+    "Estocolmo",
+    "Ámsterdam",
+    "Venecia",
+    "Helsinki"
+   ],
+   "c": 0,
+   "e": "Estocolmo, la capital de Suecia, se extiende sobre 14 islas en el mar Báltico."
+  },
+  {
+   "q": "¿Cuál es la capital de Kazajistán?",
+   "o": [
+    "Almatý",
+    "Astaná",
+    "Karagandá",
+    "Shymkent"
+   ],
+   "c": 1,
+   "e": "Astaná (ahora Nur-Sultán) ha sido la capital de Kazajistán desde 1997."
+  },
+  {
+   "q": "¿Qué capital está situada a mayor altitud sobre el nivel del mar?",
+   "o": [
+    "Timbu (Bután)",
+    "Quito (Ecuador)",
+    "Adís Abeba (Etiopía)",
+    "La Paz (Bolivia)"
+   ],
+   "c": 3,
+   "e": "El centro administrativo de La Paz se encuentra a unos 3.650 m, lo que la convierte en la capital más alta del mundo."
+  },
+  {
+   "q": "¿Qué capital europea está construida sobre el río Támesis?",
+   "o": [
+    "Londres",
+    "Dublín",
+    "Mánchester",
+    "Edimburgo"
+   ],
+   "c": 0,
+   "e": "Londres, la capital del Reino Unido, está atravesada por el río Támesis."
+  },
+  {
+   "q": "¿Cuál es la capital de Palaos?",
+   "o": [
+    "Koror",
+    "Melekeok",
+    "Ngerulmud",
+    "Palaos"
+   ],
+   "c": 2,
+   "e": "Ngerulmud se convirtió en la capital en 2006, reemplazando a la ciudad más grande de Koror."
+  },
+  {
+   "q": "¿Cuál es la capital de Argentina?",
+   "o": [
+    "Montevideo",
+    "Buenos Aires",
+    "Santiago",
+    "Asunción"
+   ],
+   "c": 1,
+   "e": "Buenos Aires ha sido la capital de Argentina desde el siglo XIX y es una de las ciudades más grandes de América del Sur."
+  },
+  {
+   "q": "¿Cuál es la capital de Sudán del Sur?",
+   "o": [
+    "Malakal",
+    "Yuba",
+    "Wau",
+    "Yei"
+   ],
+   "c": 1,
+   "e": "Yuba ha sido la capital de Sudán del Sur desde su independencia en 2011."
+  },
+  {
+   "q": "¿Qué capital europea está ubicada sobre el río Danubio?",
+   "o": [
+    "Budapest",
+    "Berlín",
+    "Varsovia",
+    "Praga"
+   ],
+   "c": 0,
+   "e": "Budapest se encuentra a ambos lados del Danubio, con los distritos históricos de Buda y el moderno Pest separados por el río."
+  },
+  {
+   "q": "¿Cuál de las siguientes capitales está más al norte?",
+   "o": [
+    "Reikiavik",
+    "Oslo",
+    "Helsinki",
+    "Estocolmo"
+   ],
+   "c": 0,
+   "e": "Reikiavik está a unos 64° N, más al norte que las otras capitales de la lista."
+  },
+  {
+   "q": "¿Qué ciudad sirve como capital administrativa de Sudáfrica?",
+   "o": [
+    "Bloemfontein",
+    "Pretoria",
+    "Johannesburgo",
+    "Ciudad del Cabo"
+   ],
+   "c": 1,
+   "e": "Pretoria es la capital ejecutiva (administrativa), mientras que Ciudad del Cabo es la legislativa y Bloemfontein la judicial."
+  },
+  {
+   "q": "¿Cuál de las siguientes es la capital más pequeña por superficie?",
+   "o": [
+    "Ciudad de Luxemburgo",
+    "Mónaco",
+    "San Marino",
+    "Ciudad del Vaticano"
+   ],
+   "c": 3,
+   "e": "La Ciudad del Vaticano cubre solo unos 0,44 km², lo que la convierte en la capital nacional más pequeña."
+  },
+  {
+   "q": "¿Cuál es la capital de Corea del Sur?",
+   "o": [
+    "Busán",
+    "Daegu",
+    "Incheon",
+    "Seúl"
+   ],
+   "c": 3,
+   "e": "Seúl, oficialmente la Ciudad Especial de Seúl, ha sido la capital desde la dinastía Joseon."
+  },
+  {
+   "q": "¿Cuál es la capital de Uzbekistán?",
+   "o": [
+    "Samarcanda",
+    "Fergana",
+    "Bujará",
+    "Taskent"
+   ],
+   "c": 3,
+   "e": "Taskent es la ciudad más grande y la capital de Uzbekistán."
+  },
+  {
+   "q": "¿Cuál es la capital de Nueva Zelanda?",
+   "o": [
+    "Wellington",
+    "Christchurch",
+    "Hamilton",
+    "Auckland"
+   ],
+   "c": 0,
+   "e": "Wellington, ubicada en la Isla Norte, es la capital de Nueva Zelanda."
+  },
+  {
+   "q": "¿Qué capital está ubicada en la isla de Luzón?",
+   "o": [
+    "Manila",
+    "Bangkok",
+    "Hanói",
+    "Seúl"
+   ],
+   "c": 0,
+   "e": "Manila, la capital de Filipinas, se encuentra en la isla de Luzón."
+  }
+ ],
+ "about": "Capital cities",
+ "lang": "es"
+}

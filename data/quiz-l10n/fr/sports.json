@@ -1,0 +1,301 @@
+{
+ "slug": "sports",
+ "title": "Quiz Sport — 20 questions sur les règles, les records et les stades",
+ "desc": "Quiz de sport en 20 questions sur les règles que tout le monde retient à moitié : effectifs, scores, distances et les enceintes qui les accueillent. Chaque réponse expliquée.",
+ "eyebrow": "quiz de sport",
+ "crumb": "Sports",
+ "h1": "Quiz de sport",
+ "intro": [
+  "Les connaissances en sport sont étrangement inégales. Des gens qui regardent chaque week-end peuvent être certains qu'une équipe de cricket compte onze joueurs et totalement incapables de dire combien de points vaut un touchdown, parce qu'ils ne voient le nombre qu'après qu'il a été additionné.",
+  "Ce quiz cible exactement cette couche — les règles et les mesures qui se trouvent sous les jeux. Effectifs, valeurs de points, distances, et les enceintes où un sport donné est en quelque sorte défini. Vingt questions, chacune expliquée, pour qu'une mauvaise réponse vous dise pourquoi le nombre est celui-là.",
+  "Le corrigé complet se trouve sous le quiz, suivi de ce que couvrent les vingt questions et de réponses courtes aux questions de sport les plus recherchées."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Faites le quiz de sport",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Chaque réponse ici est une règle, pas un résultat, et c'est voulu : les questions de règles ne périment pas et ne se discutent pas. Pas de « qui a gagné l'année dernière », pas de record qu'une seule saison peut battre.",
+  "Quand deux sports partagent un nombre — football et cricket alignent tous deux onze joueurs — les questions sont écrites pour rendre la différence visible, car la raison pour laquelle une équipe de cricket a onze joueurs n'est pas la même que celle d'une équipe de football."
+ ],
+ "covers": [
+  "Les effectifs dans des sports qui ne s'accordent pas : onze au football et au cricket, cinq au basket, six sur un terrain de volley.",
+  "Les valeurs de points : six points pour un touchdown, trois prises pour un retrait, et la break maximum au snooker.",
+  "Distances et dimensions : une piscine olympique, un marathon, et un parcours de golf.",
+  "Enceintes et événements : Wimbledon, les premiers Jeux olympiques modernes en 1896, et la première Coupe du monde en 1930.",
+  "Le volet olympique — à quelle fréquence les Jeux ont lieu, et ce que représentent réellement les cinq anneaux."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Combien de joueurs d'une équipe de football se trouvent sur le terrain ?",
+   "Onze, gardien compris. Un match ne peut pas continuer si l'une des équipes passe sous les sept joueurs."
+  ],
+  [
+   "À quelle fréquence ont lieu les Jeux olympiques d'été ?",
+   "Tous les quatre ans. Cet intervalle s'appelle une olympiade, et les Jeux d'hiver ont été décalés sur le même cycle de quatre ans en 1994 pour que les deux ne tombent plus la même année."
+  ],
+  [
+   "Quelle est la longueur d'un marathon ?",
+   "42,195 kilomètres, soit 26 miles et 385 yards. Cette distance étrange a été fixée aux Jeux de Londres en 1908 puis standardisée."
+  ],
+  [
+   "Pourquoi le zéro s'appelle-t-il « love » au tennis ?",
+   "On explique généralement que cela vient du français « l'œuf », en référence à la forme du zéro, mais l'étymologie n'est pas certaine. L'autre histoire, selon laquelle cela viendrait de « jouer pour l'amour », n'a aucune preuve à l'appui."
+  ],
+  [
+   "Quel est le break maximum au snooker ?",
+   "147, obtenu en empochant les quinze rouges avec des noirs puis en terminant les couleurs. Une balle libre au début peut techniquement porter le maximum à 155."
+  ]
+ ],
+ "related": [
+  [
+   "football",
+   "Football",
+   ""
+  ],
+  [
+   "soccer",
+   "Football (soccer)",
+   ""
+  ],
+  [
+   "geography",
+   "Géographie",
+   ""
+  ],
+  [
+   "countries",
+   "Pays",
+   "20 questions"
+  ]
+ ],
+ "qz_t": "Sports Quiz",
+ "items": [
+  {
+   "q": "Combien de joueurs d'une équipe se trouvent sur le terrain lors d'un match de football ?",
+   "o": [
+    "Douze",
+    "Onze",
+    "Neuf",
+    "Dix"
+   ],
+   "c": 1,
+   "e": "Onze, gardien compris. Une équipe n'a pas le droit de continuer avec moins de sept joueurs sur le terrain."
+  },
+  {
+   "q": "À quelle fréquence ont lieu les Jeux olympiques d'été ?",
+   "o": [
+    "Tous les cinq ans",
+    "Tous les deux ans",
+    "Tous les trois ans",
+    "Tous les quatre ans"
+   ],
+   "c": 3,
+   "e": "Tous les quatre ans, une période appelée olympiade. Les Jeux d'hiver ont été décalés sur un cycle décalé en 1994 pour que les deux événements alternent."
+  },
+  {
+   "q": "Combien de joueurs d'une équipe se trouvent sur le parquet au basket-ball ?",
+   "o": [
+    "Cinq",
+    "Six",
+    "Sept",
+    "Quatre"
+   ],
+   "c": 0,
+   "e": "Cinq. Une équipe doit avoir cinq joueurs pour commencer un match, mais si des joueurs sortent pour fautes, elle peut terminer à moins de cinq plutôt que d'abandonner."
+  },
+  {
+   "q": "Au tennis, comment s'appelle un score de zéro ?",
+   "o": [
+    "Nil",
+    "Blank",
+    "Duck",
+    "Love"
+   ],
+   "c": 3,
+   "e": "Love, probablement du français « l'œuf ». Un jeu sans point est appelé « love-all » plutôt que zéro-zéro."
+  },
+  {
+   "q": "Combien de trous compte un parcours standard de golf ?",
+   "o": [
+    "Neuf",
+    "Vingt-quatre",
+    "Dix-huit",
+    "Douze"
+   ],
+   "c": 2,
+   "e": "Dix-huit. Un parcours de neuf trous équivaut à une demi-partie, d'où les appellations « aller » (front nine) et « retour » (back nine)."
+  },
+  {
+   "q": "Quel sport se joue avec un volant ?",
+   "o": [
+    "Padel",
+    "Tennis de table",
+    "Squash",
+    "Badminton"
+   ],
+   "c": 3,
+   "e": "Le badminton. Le volant est conçu pour décélérer rapidement, ce qui explique que le jeu récompense autant la finesse que la puissance."
+  },
+  {
+   "q": "Quelle est la longueur d'une piscine olympique ?",
+   "o": [
+    "50 mètres",
+    "100 mètres",
+    "25 mètres",
+    "40 mètres"
+   ],
+   "c": 0,
+   "e": "Cinquante mètres en grand bassin. Les bassins de petit format font 25 mètres, et les records du monde sont tenus séparément pour chacun."
+  },
+  {
+   "q": "Combien de joueurs compte une équipe de cricket sur le terrain ?",
+   "o": [
+    "Onze",
+    "Neuf",
+    "Douze",
+    "Dix"
+   ],
+   "c": 0,
+   "e": "Onze par équipe. Un douzième homme peut être sur le terrain en tant que remplaçant mais n'a pas le droit de battre ni de lancer dans la plupart des formats."
+  },
+  {
+   "q": "Quel pays a remporté la première Coupe du monde de la FIFA, disputée en 1930 ?",
+   "o": [
+    "Brésil",
+    "Uruguay",
+    "Italie",
+    "Argentine"
+   ],
+   "c": 1,
+   "e": "L'Uruguay, pays hôte, qui a battu l'Argentine en finale. Il a de nouveau gagné en 1950, également à domicile."
+  },
+  {
+   "q": "Quel est le break maximum dans une manche standard de snooker ?",
+   "o": [
+    "140",
+    "155",
+    "100",
+    "147"
+   ],
+   "c": 3,
+   "e": "147 — quinze rouges chacune suivie d'une noire, puis les six couleurs. Une balle libre accordée avant la première rouge peut techniquement porter le maximum à 155."
+  },
+  {
+   "q": "Combien de points vaut un touchdown au football américain ?",
+   "o": [
+    "Trois",
+    "Six",
+    "Sept",
+    "Cinq"
+   ],
+   "c": 1,
+   "e": "Six points, la tentative de transformation ensuite faisant généralement monter le total à sept. Un field goal vaut trois points."
+  },
+  {
+   "q": "Quel sport se pratique à Wimbledon ?",
+   "o": [
+    "Aviron",
+    "Croquet",
+    "Golf",
+    "Tennis"
+   ],
+   "c": 3,
+   "e": "Le tennis, sur gherbe — le seul tournoi du Grand Chelem encore disputé sur cette surface. Le tournoi existe depuis 1877."
+  },
+  {
+   "q": "Combien d'anneaux figurent sur le drapeau olympique ?",
+   "o": [
+    "Six",
+    "Sept",
+    "Cinq",
+    "Quatre"
+   ],
+   "c": 2,
+   "e": "Cinq, un pour chaque continent habité tel qu'on les comptait en 1913 : Afrique, Asie, Europe, Amériques et Océanie."
+  },
+  {
+   "q": "Combien de prises donnent un retrait au baseball ?",
+   "o": [
+    "Cinq",
+    "Quatre",
+    "Trois",
+    "Deux"
+   ],
+   "c": 2,
+   "e": "Trois prises. Une faute à deux prises ne compte pas comme troisième, sauf si elle est attrapée au vol."
+  },
+  {
+   "q": "Quelle est la distance officielle d'un marathon ?",
+   "o": [
+    "40 kilomètres",
+    "45 kilomètres",
+    "50 kilomètres",
+    "42,195 kilomètres"
+   ],
+   "c": 3,
+   "e": "42,195 kilomètres, soit 26 miles et 385 yards, fixés après les Jeux olympiques de Londres en 1908 et standardisés en 1921."
+  },
+  {
+   "q": "Quel agrès de gymnastique porte le nom d'un cheval ?",
+   "o": [
+    "Anneaux",
+    "Barres parallèles",
+    "Cheval d'arçon",
+    "Saut de cheval"
+   ],
+   "c": 2,
+   "e": "Le cheval d'arçon, nommé d'après les poignées qui évoquent une selle. Il n'est utilisé que par les hommes en compétition d'élite."
+  },
+  {
+   "q": "Dans quelle ville ont eu lieu les premiers Jeux olympiques modernes en 1896 ?",
+   "o": [
+    "Rome",
+    "Paris",
+    "Londres",
+    "Athènes"
+   ],
+   "c": 3,
+   "e": "Athènes. Paris a accueilli les deuxièmes Jeux en 1900, organisés en marge de l'Exposition universelle et étalés sur des mois."
+  },
+  {
+   "q": "Combien de joueurs d'une équipe se trouvent sur le terrain au volley-ball ?",
+   "o": [
+    "Cinq",
+    "Six",
+    "Neuf",
+    "Sept"
+   ],
+   "c": 1,
+   "e": "Six. Le beach-volley se joue à deux par équipe, ce qui explique que les deux versions semblent être des sports différents."
+  },
+  {
+   "q": "Quel sport est traditionnellement appelé « le sport des rois » ?",
+   "o": [
+    "Les courses hippiques",
+    "Le tir à l'arc",
+    "L'escrime",
+    "Le polo"
+   ],
+   "c": 0,
+   "e": "Les courses hippiques, en raison du coût de l'élevage et de l'entretien des pur-sang. Le polo revendique aussi l'expression, d'où la confusion."
+  },
+  {
+   "q": "Combien de reprises compte un match de boxe de championnat moderne ?",
+   "o": [
+    "Douze",
+    "Vingt",
+    "Quinze",
+    "Dix"
+   ],
+   "c": 0,
+   "e": "Douze pour les championnats masculins. Quinze était la norme jusqu'aux années 1980, lorsque les règles ont été modifiées après une série de décès sur le ring."
+  }
+ ],
+ "about": "Sports",
+ "lang": "fr"
+}

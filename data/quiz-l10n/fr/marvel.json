@@ -1,0 +1,301 @@
+{
+ "slug": "marvel",
+ "title": "Quiz Marvel — 20 Questions sur les Héros, les Métaux et les Pierres d'Infinité",
+ "desc": "Quiz Marvel de 20 questions couvrant les films et les comics qui les ont inspirés : Mjöllnir, vibranium, adamantium, Wakanda et les Pierres d'Infinité. Réponses expliquées.",
+ "eyebrow": "quiz de super-héros",
+ "crumb": "Marvel",
+ "h1": "Quiz Marvel",
+ "intro": [
+  "Le trivia Marvel a un piège qui attrape presque tout le monde : les métaux. Le vibranium compose le bouclier de Captain America, l'adamantium recouvre le squelette de Wolverine, et l'uru est le métal dont le marteau de Thor est forgé. Trois réponses différentes, et les gens donnent avec assurance la mauvaise.",
+  "Ce quiz couvre les deux niveaux — les films qui ont rendu les personnages célèbres et les comics qui les ont inventés. Vingt questions sur les héros, les artefacts, les mondes d'origine et la décision unique qui a lancé toute la saga en 2008.",
+  "Le corrigé complet se trouve sous le quiz, suivi de ce que couvrent les vingt questions et de réponses courtes aux questions Marvel les plus fréquentes."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Faites le quiz Marvel",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Tout ici peut être répondu en ayant vu les films, avec deux exceptions qui récompensent la lecture des comics : qui a créé Spider-Man, et ce que le titre de Doctor Strange signifie réellement.",
+  "Les distracteurs sont choisis pour être plausibles plutôt qu'aléatoires. Chaque mauvaise option d'une question sur les métaux est un vrai métal Marvel, donc deviner ne fonctionne pas — il faut savoir lequel appartient à qui."
+ ],
+ "covers": [
+  "Les métaux et à qui ils appartiennent : vibranium, adamantium, uru, et quel héros est associé à chacun.",
+  "Artefacts et lieux : Mjöllnir, les Pierres d'Infinité, Wakanda, Asgard et le Sanctum.",
+  "Casting à travers les films : Iron Man, Thor, Black Widow et les acteurs qui les ont définis.",
+  "Origines : le film de 2008 qui a lancé la série, et les deux hommes qui ont créé Spider-Man en 1962.",
+  "Des faits sur les personnages faciles à à moitié retenir — la relation de Loki avec Thor, l'alter ego de Hulk, et qui a claqué des doigts."
+ ],
+ "faqTitle": "Foire aux questions",
+ "faq": [
+  [
+   "De quel métal est fait le bouclier de Captain America ?",
+   "Du vibranium, dans les films. Dans les comics, le bouclier est un alliage vibranium-acier créé par accident, et cet accident explique qu'il n'ait jamais été reproduit."
+  ],
+  [
+   "Comment s'appelle le marteau de Thor ?",
+   "Mjöllnir, forgé en métal uru. Il est enchanté pour que seuls ceux jugés dignes puissent le soulever, ce qui est l'intrigue du premier film Thor."
+  ],
+  [
+   "Quel film a lancé l'univers cinématographique Marvel ?",
+   "Iron Man, sorti en 2008, réalisé par Jon Favreau et avec Robert Downey Jr. C'est dans la scène post-générique avec Nick Fury que l'univers partagé a été annoncé."
+  ],
+  [
+   "Qui a créé Spider-Man ?",
+   "Stan Lee et Steve Ditko, en 1962. Ditko a conçu le costume et les lance-toiles ; Lee a déclaré avoir voulu un héros qui soit un adolescent plutôt qu'un acolyte adulte."
+  ],
+  [
+   "Qui est Loki pour Thor ?",
+   "Son frère adoptif. Loki est un Géant des Glaces élevé à Asgard, ce qui est la révélation qui pilote le premier film Thor et tout ce que Loki fait ensuite."
+  ]
+ ],
+ "related": [
+  [
+   "movies",
+   "Films",
+   "20 questions"
+  ],
+  [
+   "disney",
+   "Disney",
+   "20 questions"
+  ],
+  [
+   "film",
+   "Cinéma",
+   ""
+  ],
+  [
+   "harry-potter",
+   "Harry Potter",
+   "22 questions"
+  ]
+ ],
+ "qz_t": "Marvel Quiz",
+ "items": [
+  {
+   "q": "Quel acteur a joué Tony Stark, aussi connu sous le nom d'Iron Man, dans les films Marvel ?",
+   "o": [
+    "Paul Rudd",
+    "Chris Evans",
+    "Mark Ruffalo",
+    "Robert Downey Jr."
+   ],
+   "c": 3,
+   "e": "Robert Downey Jr. a joué Tony Stark de 2008 à 2019. Le rôle a effectivement lancé le modèle de l'univers partagé."
+  },
+  {
+   "q": "Comment s'appelle la nation africaine dirigée par Black Panther ?",
+   "o": [
+    "Wakanda",
+    "Latveria",
+    "Zamunda",
+    "Genosha"
+   ],
+   "c": 0,
+   "e": "Wakanda est le pays fictif bâti sur un gisement de vibranium. Zamunda vient de Un Prince à New York ; Latveria appartient au Docteur Fatalis."
+  },
+  {
+   "q": "De quel métal est fait le bouclier de Captain America dans les films ?",
+   "o": [
+    "Adamantium",
+    "Titane",
+    "Uru",
+    "Vibranium"
+   ],
+   "c": 3,
+   "e": "Du vibranium, le même métal qui rend Wakanda riche. L'adamantium est celui de Wolverine, et l'uru est le marteau de Thor."
+  },
+  {
+   "q": "Comment s'appelle le marteau de Thor ?",
+   "o": [
+    "Hofund",
+    "Mjöllnir",
+    "Stormbreaker",
+    "Gungnir"
+   ],
+   "c": 1,
+   "e": "Mjöllnir est le marteau. Stormbreaker est la hache forgée plus tard, et Gungnir est la lance d'Odin."
+  },
+  {
+   "q": "Qui a créé Spider-Man ?",
+   "o": [
+    "Joe Simon et Jack Kirby",
+    "Stan Lee et Jack Kirby",
+    "Bob Kane et Bill Finger",
+    "Stan Lee et Steve Ditko"
+   ],
+   "c": 3,
+   "e": "Lee et Ditko l'ont créé en 1962 dans Amazing Fantasy 15. Kirby et Lee ont créé la plupart du reste du catalogue Marvel."
+  },
+  {
+   "q": "Quel film de 2008 a lancé l'univers cinématographique Marvel ?",
+   "o": [
+    "Captain America : First Avenger",
+    "Iron Man",
+    "Thor",
+    " Hulk"
+   ],
+   "c": 1,
+   "e": "Iron Man est venu le premier en 2008 et s'est terminé par la scène avec Nick Fury qui annonçait un univers partagé."
+  },
+  {
+   "q": "Dans les films, que cherche à collectionner Thanos ?",
+   "o": [
+    "Les Pierres d'Infinité",
+    "Les Gemmes d'Éternité",
+    "Les noyaux de vibranium",
+    "Les Cubes Cosmiques"
+   ],
+   "c": 0,
+   "e": "Six Pierres d'Infinité — espace, esprit, réalité, pouvoir, temps et âme. Les rassembler toutes lui permet d'anéantir la moitié de toute vie."
+  },
+  {
+   "q": "Quel acteur joue Thor dans les films Marvel ?",
+   "o": [
+    "Chris Hemsworth",
+    "Chris Evans",
+    "Tom Hiddleston",
+    "Chris Pratt"
+   ],
+   "c": 0,
+   "e": "Chris Hemsworth joue Thor. Chris Evans est Captain America, Chris Pratt est Star-Lord, et Tom Hiddleston est Loki."
+  },
+  {
+   "q": "Quelle est la relation entre Loki et Thor ?",
+   "o": [
+    "Demi-frère de sang",
+    "Cousin",
+    "Frère adoptif",
+    "Aucun lien"
+   ],
+   "c": 2,
+   "e": "Loki est un Géant des Glaces élevé aux côtés de Thor à Asgard, c'est donc un frère adoptif et non un parent de sang."
+  },
+  {
+   "q": "Quel est le vrai nom de Black Widow ?",
+   "o": [
+    "Natasha Romanoff",
+    "Yelena Belova",
+    "Wanda Maximoff",
+    "Maria Hill"
+   ],
+   "c": 0,
+   "e": "Natasha Romanoff. Yelena Belova est l'autre Black Widow, et Wanda Maximoff est la Sorcière Rouge."
+  },
+  {
+   "q": "Quel métal recouvre le squelette de Wolverine ?",
+   "o": [
+    "Prométhium",
+    "Uru",
+    "Adamantium",
+    "Vibranium"
+   ],
+   "c": 2,
+   "e": "L'adamantium, greffé à ses os dans le programme Arme X. C'est un métal différent de celui du bouclier de Captain America."
+  },
+  {
+   "q": "Quel est le vrai nom du Professeur X ?",
+   "o": [
+    "Erik Lehnsherr",
+    "Hank McCoy",
+    "Charles Xavier",
+    "Nathan Summers"
+   ],
+   "c": 2,
+   "e": "Charles Xavier. Erik Lehnsherr est Magnéto, Hank McCoy est le Fauve, et Nathan Summers est Cable."
+  },
+  {
+   "q": "Comment s'appelle l'alter ego de Hulk ?",
+   "o": [
+    "Reed Richards",
+    "Peter Parker",
+    "Bruce Banner",
+    "Stephen Strange"
+   ],
+   "c": 2,
+   "e": "Bruce Banner. Peter Parker est Spider-Man, Reed Richards dirige les Quatre Fantastiques, et Stephen Strange est Doctor Strange."
+  },
+  {
+   "q": "Quelle équipe Star-Lord dirige-t-il ?",
+   "o": [
+    "Les Gardiens de la Galaxie",
+    "Les Avengers",
+    "Les Inhumains",
+    "Les Défenseurs"
+   ],
+   "c": 0,
+   "e": "Peter Quill, alias Star-Lord, dirige les Gardiens de la Galaxie, une équipe qui débute comme un groupe de criminels dans le film de 2014."
+  },
+  {
+   "q": "Quel est le titre de Doctor Strange ?",
+   "o": [
+    "Sorcier Suprême",
+    "Grand Sorcier",
+    "Gardien du Sanctum",
+    "Maître des Arts Mystiques"
+   ],
+   "c": 0,
+   "e": "Sorcier Suprême est le titre du protecteur en chef de la dimension Terre. Les autres options sont des descriptions plutôt que le titre officiel."
+  },
+  {
+   "q": "Comment s'appelle la tante de Peter Parker, qui l'élève ?",
+   "o": [
+    "Gwen",
+    "May",
+    "Mae",
+    "Anna"
+   ],
+   "c": 1,
+   "e": "Tante May. Gwen Stacy est un personnage à part — la petite amie de Peter — et les deux sont souvent confondus dans les quiz."
+  },
+  {
+   "q": "Dans Avengers : Endgame, quel personnage effectue le claquement de doigts qui vainc Thanos ?",
+   "o": [
+    "Thor",
+    "Bruce Banner",
+    "Tony Stark",
+    "Steve Rogers"
+   ],
+   "c": 2,
+   "e": "Tony Stark prend les pierres et claque des doigts, ce qui le tue. Banner avait effectué un claquement antérieur pour restaurer les disparus."
+  },
+  {
+   "q": "Comment s'appelle le royaume d'origine de Thor ?",
+   "o": [
+    "Vanaheim",
+    "Asgard",
+    "Niflheim",
+    "Jotunheim"
+   ],
+   "c": 1,
+   "e": "Asgard, l'un des Neuf Royaumes. Jotunheim est le monde des Géants des Glaces et Vanaheim est un autre des neuf."
+  },
+  {
+   "q": "Quel personnage Marvel est connu comme « le Mercenaire bavard » ?",
+   "o": [
+    "Star-Lord",
+    "Hawkeye",
+    "Deadpool",
+    "Spider-Man"
+   ],
+   "c": 2,
+   "e": "Wade Wilson, alias Deadpool, a gagné ce surnom pour ses incessants bavardages. Le film de 2016 a délibérément misé sur ce trait."
+  },
+  {
+   "q": "Comment s'appelle l'IA qui contrôle la combinaison d'Iron Man ?",
+   "o": [
+    "J.A.R.V.I.S.",
+    "U.L.T.R.O.N.",
+    "E.D.I.T.H.",
+    "F.R.I.D.A.Y."
+   ],
+   "c": 0,
+   "e": "J.A.R.V.I.S. contrôlait les premières combinaisons avant de devenir Vision. F.R.I.D.A.Y. et E.D.I.T.H. sont arrivées plus tard dans la série."
+  }
+ ],
+ "about": "Marvel films and comics",
+ "lang": "fr"
+}

@@ -1,0 +1,301 @@
+{
+ "slug": "marvel",
+ "title": "Marvel-Quiz — 20 Fragen über Helden, Metalle und Infinity-Steine",
+ "desc": "20-Fragen-Marvel-Quiz über die Filme und die Comics dahinter: Mjölnir, Vibranium, Adamantium, Wakanda und die Infinity-Steine. Antworten mit Erklärung.",
+ "eyebrow": "Superhelden-Quiz",
+ "crumb": "Marvel",
+ "h1": "Marvel-Quiz",
+ "intro": [
+  "Marvel-Quizwissen hat eine Falle, die fast jeden erwischt: die Metalle. Vibranium bildet Captain Americas Schild, Adamantium umgibt Wolverines Skelett, und Uru ist das Metall, aus dem Thors Hammer geschmiedet ist. Drei verschiedene Antworten, und viele geben mit großer Sicherheit die falsche.",
+  "Dieses Quiz deckt beide Ebenen ab — die Filme, die die Figuren berühmt gemacht haben, und die Comics, die sie erfunden haben. Zwanzig Fragen über Helden, Artefakte, Heimatwelten und die eine Entscheidung, die 2008 alles ins Rollen brachte.",
+  "Der vollständige Antwortschlüssel befindet sich unter dem Quiz, gefolgt von einer Übersicht über die zwanzig Fragen und kurzen Antworten auf die am häufigsten gestellten Marvel-Fragen."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Mach das Marvel-Quiz",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Alles hier ist mit Filmwissen beantwortbar, mit zwei Ausnahmen, dieComic-Leser belohnen: wer Spider-Man erschuf und was Doctor Stranges Titel tatsächlich bedeutet.",
+  "Die falschen Antwortoptionen sind plausibel gewählt und nicht zufällig. Jede falsche Option bei den Metallfragen ist ein echtes Marvel-Metall — raten hilft also nichts, du musst wissen, welches Metall zu wem gehört."
+ ],
+ "covers": [
+  "Die Metalle und ihre Zuordnung: Vibranium, Adamantium, Uru und welcher Held zu welchem gehört.",
+  "Artefakte und Orte: Mjölnir, die Infinity-Steine, Wakanda, Asgard und das Sanctum.",
+  "Casting in den Filmen: Iron Man, Thor, Black Widow und die Schauspieler, die sie prägten.",
+  "Ursprünge: der Film von 2008, der die Reihe startete, und die zwei Männer, die 1962 Spider-Man erschufen.",
+  "Figurenwissen, das leicht halb im Gedächtnis hängt — Lokis Beziehung zu Thor, Hulks Alter Ego und wer schnippte."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Aus welchem Metall besteht Captain Americas Schild?",
+   "Vibranium, in den Filmen. In den Comics ist der Schild eine zufällig entstandene Vibranium-Stahl-Legierung, und genau dieser Zufall ist der Grund, warum sie nie wieder reproduziert werden konnte."
+  ],
+  [
+   "Wie heißt Thors Hammer?",
+   "Mjölnir, geschmiedet aus Uru-Metall. Er ist verzaubert, sodass nur jemand, der als würdig befunden wird, ihn heben kann — das ist die Handlung des ersten Thor-Films."
+  ],
+  [
+   "Welcher Film startete das Marvel Cinematic Universe?",
+   "Iron Man, erschienen 2008, unter der Regie von Jon Favreau mit Robert Downey Jr. in der Hauptrolle. Die Post-Credit-Szene mit Nick Fury kündigte das gemeinsame Universum an."
+  ],
+  [
+   "Wer erschuf Spider-Man?",
+   "Stan Lee und Steve Ditko, 1962. Ditko entwarf das Kostüm und die Netzschleudern; Lee sagte, er wollte einen Helden, der ein Teenager ist statt ein erwachsener Sidekick."
+  ],
+  [
+   "Wer ist Loki für Thor?",
+   "Sein Adoptivbruder. Loki ist ein Frostriese, der in Asgard aufwuchs — das ist die Enthüllung, die den ersten Thor-Film und alles, was Loki danach tut, vorantreibt."
+  ]
+ ],
+ "related": [
+  [
+   "movies",
+   "Filme",
+   "20 Fragen"
+  ],
+  [
+   "disney",
+   "Disney",
+   "20 Fragen"
+  ],
+  [
+   "film",
+   "Film",
+   ""
+  ],
+  [
+   "harry-potter",
+   "Harry Potter",
+   "22 Fragen"
+  ]
+ ],
+ "qz_t": "Marvel Quiz",
+ "items": [
+  {
+   "q": "Welcher Schauspieler spielte Tony Stark, auch bekannt als Iron Man, in den Marvel-Filmen?",
+   "o": [
+    "Paul Rudd",
+    "Chris Evans",
+    "Mark Ruffalo",
+    "Robert Downey Jr."
+   ],
+   "c": 3,
+   "e": "Robert Downey Jr. spielte Tony Stark von 2008 bis 2019. Die Rolle begründete faktisch das Modell des gemeinsamen Universums."
+  },
+  {
+   "q": "Wie heißt die afrikanische Nation, die von Black Panther regiert wird?",
+   "o": [
+    "Wakanda",
+    "Latveria",
+    "Zamunda",
+    "Genosha"
+   ],
+   "c": 0,
+   "e": "Wakanda ist das fiktive Land auf einer Vibranium-Lagerstätte. Zamunda stammt aus Der Prinz aus Zamunda; Latveria gehört Doctor Doom."
+  },
+  {
+   "q": "Aus welchem Metall besteht Captain Americas Schild in den Filmen?",
+   "o": [
+    "Adamantium",
+    "Titan",
+    "Uru",
+    "Vibranium"
+   ],
+   "c": 3,
+   "e": "Vibranium, dasselbe Metall, das Wakanda reich macht. Adamantium gehört Wolverine, und Uru ist Thors Hammer."
+  },
+  {
+   "q": "Wie heißt Thors Hammer?",
+   "o": [
+    "Hofund",
+    "Mjölnir",
+    "Stormbreaker",
+    "Gungnir"
+   ],
+   "c": 1,
+   "e": "Mjölnir ist der Hammer. Stormbreaker ist die Axt, die er später geschmiedet bekommt, und Gungnir ist Odins Speer."
+  },
+  {
+   "q": "Wer erschuf Spider-Man?",
+   "o": [
+    "Joe Simon und Jack Kirby",
+    "Stan Lee und Jack Kirby",
+    "Bob Kane und Bill Finger",
+    "Stan Lee und Steve Ditko"
+   ],
+   "c": 3,
+   "e": "Lee und Ditko erschufen ihn 1962 in Amazing Fantasy 15. Kirby und Lee schufen den Großteil des restlichen Marvel-Ensembles."
+  },
+  {
+   "q": "Welcher Film von 2008 startete das Marvel Cinematic Universe?",
+   "o": [
+    "Captain America: The First Avenger",
+    "Iron Man",
+    "Thor",
+    "The Incredible Hulk"
+   ],
+   "c": 1,
+   "e": "Iron Man kam 2008 zuerst und endete mit der Nick-Fury-Szene, die ein gemeinsames Universum ankündigte."
+  },
+  {
+   "q": "Was versucht Thanos in den Filmen zu sammeln?",
+   "o": [
+    "Die Infinity-Steine",
+    "Die Ewigkeits-Edelsteine",
+    "Die Vibranium-Kerne",
+    "Die kosmischen Würfel"
+   ],
+   "c": 0,
+   "e": "Sechs Infinity-Steine — Raum, Verstand, Realität, Macht, Zeit und Seele. Mit allen sechs kann er die Hälfte allen Lebens auslöschen."
+  },
+  {
+   "q": "Welcher Schauspieler spielt Thor in den Marvel-Filmen?",
+   "o": [
+    "Chris Hemsworth",
+    "Chris Evans",
+    "Tom Hiddleston",
+    "Chris Pratt"
+   ],
+   "c": 0,
+   "e": "Chris Hemsworth spielt Thor. Chris Evans ist Captain America, Chris Pratt ist Star-Lord und Tom Hiddleston ist Loki."
+  },
+  {
+   "q": "Welche Beziehung hat Loki zu Thor?",
+   "o": [
+    "Leiblicher Halbbruder",
+    "Cousin",
+    "Adoptivbruder",
+    "Keine Verwandtschaft"
+   ],
+   "c": 2,
+   "e": "Loki ist ein Frostriese, der neben Thor in Asgard aufwuchs, also ein Adoptivbruder und kein leiblicher Verwandter."
+  },
+  {
+   "q": "Wie heißt Black Widow mit bürgerlichem Namen?",
+   "o": [
+    "Natasha Romanoff",
+    "Yelena Belova",
+    "Wanda Maximoff",
+    "Maria Hill"
+   ],
+   "c": 0,
+   "e": "Natasha Romanoff. Yelena Belova ist die andere Black Widow, und Wanda Maximoff ist die Scarlet Witch."
+  },
+  {
+   "q": "Welches Metall umgibt Wolverines Skelett?",
+   "o": [
+    "Promethium",
+    "Uru",
+    "Adamantium",
+    "Vibranium"
+   ],
+   "c": 2,
+   "e": "Adamantium, im Weapon-X-Programm mit seinen Knochen verschmolzen. Es ist ein anderes Metall als das in Captain Americas Schild."
+  },
+  {
+   "q": "Wie heißt Professor X mit bürgerlichem Namen?",
+   "o": [
+    "Erik Lehnsherr",
+    "Hank McCoy",
+    "Charles Xavier",
+    "Nathan Summers"
+   ],
+   "c": 2,
+   "e": "Charles Xavier. Erik Lehnsherr ist Magneto, Hank McCoy ist Beast und Nathan Summers ist Cable."
+  },
+  {
+   "q": "Wie heißt das Alter Ego des Hulks?",
+   "o": [
+    "Reed Richards",
+    "Peter Parker",
+    "Bruce Banner",
+    "Stephen Strange"
+   ],
+   "c": 2,
+   "e": "Bruce Banner. Peter Parker ist Spider-Man, Reed Richards führt die Fantastischen Vier an, und Stephen Strange ist Doctor Strange."
+  },
+  {
+   "q": "Welches Team führt Star-Lord an?",
+   "o": [
+    "Guardians of the Galaxy",
+    "Die Avengers",
+    "Die Inhumans",
+    "The Defenders"
+   ],
+   "c": 0,
+   "e": "Peter Quill, alias Star-Lord, führt die Guardians of the Galaxy an, ein Team, das im Film von 2014 als Gruppe von Kriminellen beginnt."
+  },
+  {
+   "q": "Welchen Titel trägt Doctor Strange?",
+   "o": [
+    "Sorcerer Supreme",
+    "Hoher Magier",
+    "Wächter des Sanctum",
+    "Meister der mystischen Künste"
+   ],
+   "c": 0,
+   "e": "Sorcerer Supreme ist der Titel des obersten Beschützers der Erddimension. Die anderen Optionen sind Beschreibungen, nicht der formale Titel."
+  },
+  {
+   "q": "Wie heißt die Tante von Peter Parker, die ihn großzieht?",
+   "o": [
+    "Gwen",
+    "May",
+    "Mae",
+    "Anna"
+   ],
+   "c": 1,
+   "e": "Tante May. Gwen Stacy ist eine eigene Figur — Peters Freundin — und die beiden werden in Quizzen oft verwechselt."
+  },
+  {
+   "q": "Welche Figur vollführt in Avengers: Endgame den Fingerschnipser, der Thanos besiegt?",
+   "o": [
+    "Thor",
+    "Bruce Banner",
+    "Tony Stark",
+    "Steve Rogers"
+   ],
+   "c": 2,
+   "e": "Tony Stark nimmt die Steine und schnippt, woran er stirbt. Banner hatte zuvor geschnippt, um die Verschwundenen zurückzuholen."
+  },
+  {
+   "q": "Wie heißt Thors Heimatwelt?",
+   "o": [
+    "Vanaheim",
+    "Asgard",
+    "Niflheim",
+    "Jotunheim"
+   ],
+   "c": 1,
+   "e": "Asgard, eines der Neun Welten. Jotunheim ist die Welt der Frostriesen und Vanaheim eine der anderen neun."
+  },
+  {
+   "q": "Welche Marvel-Figur ist als „der beknackte Söldner“ bekannt?",
+   "o": [
+    "Star-Lord",
+    "Hawkeye",
+    "Deadpool",
+    "Spider-Man"
+   ],
+   "c": 2,
+   "e": "Wade Wilson, alias Deadpool, bekam den Spitznamen für sein ständiges Gerede. Der Film von 2016 spielte bewusst mit dieser Eigenschaft."
+  },
+  {
+   "q": "Wie heißt die KI, die Iron Mans Anzug steuert?",
+   "o": [
+    "J.A.R.V.I.S.",
+    "U.L.T.R.O.N.",
+    "E.D.I.T.H.",
+    "F.R.I.D.A.Y."
+   ],
+   "c": 0,
+   "e": "J.A.R.V.I.S. steuerte die frühen Anzüge, bevor er zu Vision wurde. F.R.I.D.A.Y. und E.D.I.T.H. kamen später in der Reihe."
+  }
+ ],
+ "about": "Marvel films and comics",
+ "lang": "de"
+}

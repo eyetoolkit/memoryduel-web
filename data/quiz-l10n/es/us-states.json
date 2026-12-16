@@ -1,0 +1,349 @@
+{
+ "slug": "us-states",
+ "title": "Quiz de los estados de EE. UU. — Capitales, abreviaturas y geografía (con respuestas)",
+ "desc": "Quiz de 24 preguntas sobre los estados de EE. UU.: capitales, abreviaturas, fronteras y récords estatales. Cada respuesta está explicada y la clave completa de respuestas está en la misma página.",
+ "eyebrow": "quiz de geografía",
+ "crumb": "Estados de EE. UU.",
+ "h1": "Quiz de los estados de EE. UU.",
+ "intro": [
+  "La mayoría de la gente puede recitar los cincuenta estados. Menos pueden colocar la capital correcta junto a cada uno, y casi nadie puede hacerlo bajo presión. Este quiz se centra en la parte del conocimiento de los estados que de verdad se queda grabada: capitales, abreviaturas, fronteras y el pequeño conjunto de datos estatales que aparecen en cada noche de trivia.",
+  "Consta de 24 preguntas en tres niveles de dificultad, sin registro y sin temporizador salvo que quieras uno. Toca una respuesta y la explicación aparece de inmediato, así un fallo se convierte en un dato que conservas en lugar de un número que olvidas.",
+  "Debajo del quiz está la clave completa de respuestas con el razonamiento de cada pregunta, una lista exacta de lo que cubre el quiz y las preguntas que la gente hace con más frecuencia sobre capitales y abreviaturas estatales."
+ ],
+ "stats": [
+  "24 questions",
+  "every answer explained",
+  "8 easy · 8 medium · 8 hard"
+ ],
+ "playHeading": "Haz el quiz de los estados de EE. UU.",
+ "coversTitle": "Qué cubre este quiz",
+ "coversProse": [
+  "Las preguntas se han elegido según los fallos que la gente comete de verdad. Cualquiera puede nombrar Texas; muchos menos pueden nombrar su capital sin dudar. Todo el mundo sabe que Alaska es grande; menos saben que tiene más costa que todos los demás estados juntos, o que es uno de los dos únicos estados fuera de los cuarenta y ocho contiguos.",
+  "La dificultad está mezclada a propósito. El nivel fácil mantiene el ritmo los primeros minutos, el nivel difícil es donde el quiz separa a la gente, y la clave de respuestas explica cada una —incluidas las que acertaste por eliminación—."
+ ],
+ "covers": [
+  "Capitales estatales — incluidas las que deliberadamente no son la ciudad más grande del estado: Sacramento, Albany, Tallahassee, Austin.",
+  "Abreviaturas postales, incluidos los cuatro estados con M que confunden: MI, MN, MO y MS.",
+  "La geografía que decide las fronteras: qué estado toca solo a otro, dónde están las Four Corners, qué estado es el más grande y cuál el más pequeño.",
+  "Récords y primeras veces: el primer estado en ratificar la Constitución, el último estado admitido, el estado con menor población.",
+  "Apodos estatales y los datos que hay detrás — Lone Star, Aloha, Granite, First State."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Cuál es la capital de Estados Unidos?",
+   "Washington, D.C. Es un distrito federal y no un estado, por eso no aparece en la lista de las cincuenta capitales estatales, y por eso no tiene abreviatura postal de dos letras tipo estado."
+  ],
+  [
+   "¿Qué capitales estatales son también la ciudad más grande de su estado?",
+   "Solo una minoría. Phoenix, Boston, Atlanta, Denver, Indianápolis, Columbus y Oklahoma City son a la vez capital y ciudad más grande. En la mayoría de los estados la capital es una ciudad más pequeña —Sacramento, Albany y Tallahassee son los ejemplos clásicos—."
+  ],
+  [
+   "¿Cuántos estados hay y cuáles fueron los dos últimos admitidos?",
+   "Cincuenta. Alaska fue admitido el 3 de enero de 1959 y Hawái el 21 de agosto de 1959, lo que hace de Hawái el estado más reciente. Antes de 1959 la cifra era de cuarenta y ocho desde 1912."
+  ],
+  [
+   "¿Cuál es el estado más pequeño de EE. UU. por superficie?",
+   "Rhode Island, con unos 4.000 kilómetros cuadrados. Delaware suele ser la respuesta que se baraja, pero es casi el doble de grande. Por población, el estado más pequeño es Wyoming."
+  ],
+  [
+   "¿Este quiz cubre las cincuenta capitales estatales?",
+   "No. Son 24 preguntas extraídas de un banco más amplio de datos sobre los estados, así que una pasada no tocará todos los estados. La clave de respuestas indica exactamente cuáles aparecieron, lo que facilita detectar las lagunas que conviene repasar."
+  ],
+  [
+   "¿Hay una versión imprimible?",
+   "No hay un PDF aparte. La clave de respuestas está en HTML plano, así que la función de imprimir de tu navegador da una versión limpia de dos páginas —primero el quiz, después la clave—. Usa la vista previa de impresión para comprobar los saltos de página antes de fotocopiarlo para una clase."
+  ]
+ ],
+ "related": [
+  [
+   "capitals",
+   "Capitales del mundo",
+   "22 preguntas"
+  ],
+  [
+   "us-presidents",
+   "Presidentes de EE. UU.",
+   "20 preguntas"
+  ],
+  [
+   "rivers",
+   "Ríos",
+   ""
+  ],
+  [
+   "mountains",
+   "Montañas",
+   ""
+  ]
+ ],
+ "qz_t": "US States Quiz",
+ "items": [
+  {
+   "q": "¿Cuántos estados hay en Estados Unidos?",
+   "o": [
+    "50",
+    "52",
+    "48",
+    "49"
+   ],
+   "c": 0,
+   "e": "Cincuenta estados, además del distrito federal de Columbia y varios territorios que no son estados."
+  },
+  {
+   "q": "¿Qué estado es el más grande por superficie?",
+   "o": [
+    "Texas",
+    "Alaska",
+    "California",
+    "Montana"
+   ],
+   "c": 1,
+   "e": "Alaska es más del doble del tamaño de Texas, que es el segundo estado más grande."
+  },
+  {
+   "q": "¿Qué estado es el más pequeño por superficie?",
+   "o": [
+    "Rhode Island",
+    "Delaware",
+    "Connecticut",
+    "Hawaii"
+   ],
+   "c": 0,
+   "e": "Rhode Island es el estado más pequeño por superficie terrestre. Delaware suele ser la respuesta habitual, pero es casi el doble de grande."
+  },
+  {
+   "q": "¿Cuál es la capital de California?",
+   "o": [
+    "San Diego",
+    "Sacramento",
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "c": 1,
+   "e": "Sacramento es la capital del estado desde 1854. Los Ángeles es más grande, pero el tamaño no es el criterio para elegir las capitales."
+  },
+  {
+   "q": "¿Cuál es la capital de Nueva York?",
+   "o": [
+    "Albany",
+    "New York City",
+    "Syracuse",
+    "Buffalo"
+   ],
+   "c": 0,
+   "e": "Albany es la capital desde 1797. La ciudad de Nueva York es la más grande del estado, pero nunca ha sido su capital."
+  },
+  {
+   "q": "¿Cuál es la capital de Texas?",
+   "o": [
+    "Dallas",
+    "Houston",
+    "San Antonio",
+    "Austin"
+   ],
+   "c": 3,
+   "e": "Austin se convirtió en la capital en 1839, cuando Texas seguía siendo una república independiente."
+  },
+  {
+   "q": "¿Cuál es la capital de Florida?",
+   "o": [
+    "Miami",
+    "Orlando",
+    "Tallahassee",
+    "Tampa"
+   ],
+   "c": 2,
+   "e": "Tallahassee se eligió en 1824 por estar aproximadamente a medio camino entre los dos centros de población del territorio, San Agustín y Pensacola."
+  },
+  {
+   "q": "El Gran Cañón está en qué estado?",
+   "o": [
+    "Utah",
+    "Nevada",
+    "New Mexico",
+    "Arizona"
+   ],
+   "c": 3,
+   "e": "El Gran Cañón está enteramente dentro de Arizona, excavado por el río Colorado."
+  },
+  {
+   "q": "¿Qué estado limita exactamente con un solo otro estado?",
+   "o": [
+    "Vermont",
+    "Florida",
+    "Maine",
+    "Alaska"
+   ],
+   "c": 2,
+   "e": "Maine solo toca a Nueva Hampshire. Todos los demás estados de los cuarenta y ocho contiguos comparten frontera con al menos dos."
+  },
+  {
+   "q": "¿Qué estado tiene la costa más larga?",
+   "o": [
+    "Florida",
+    "Alaska",
+    "California",
+    "Texas"
+   ],
+   "c": 1,
+   "e": "La costa de Alaska es más larga que la de todos los demás estados juntos, sobre todo por sus fiordos y miles de islas."
+  },
+  {
+   "q": "¿Qué estado se conoce como el Estado de la Estrella Solitaria (Lone Star)?",
+   "o": [
+    "Texas",
+    "Kansas",
+    "Nevada",
+    "Oklahoma"
+   ],
+   "c": 0,
+   "e": "La única estrella de la bandera de Texas hace referencia a Texas como república independiente antes de unirse a la Unión en 1845."
+  },
+  {
+   "q": "¿Qué estado se conoce como el Estado Aloha?",
+   "o": [
+    "Florida",
+    "Louisiana",
+    "Hawaii",
+    "California"
+   ],
+   "c": 2,
+   "e": "Hawái adoptó oficialmente el apodo en 1959, el año en que se convirtió en estado."
+  },
+  {
+   "q": "¿Qué estado fue admitido en la Unión más recientemente?",
+   "o": [
+    "Hawaii",
+    "Alaska",
+    "New Mexico",
+    "Arizona"
+   ],
+   "c": 0,
+   "e": "Hawái fue admitido el 21 de agosto de 1959, siete meses después de Alaska, lo que lo convierte en el estado número cincuenta y el más reciente."
+  },
+  {
+   "q": "¿Qué dos estados están fuera de los Estados Unidos contiguos?",
+   "o": [
+    "Alaska y Washington",
+    "Hawái y Florida",
+    "Alaska y Hawái",
+    "Maine y Alaska"
+   ],
+   "c": 2,
+   "e": "Alaska y Hawái son los dos únicos estados que no comparten frontera terrestre con el resto del país."
+  },
+  {
+   "q": "¿Qué cuatro estados se encuentran en las Four Corners?",
+   "o": [
+    "Arizona, Utah, Colorado y Nuevo México",
+    "Wyoming, Colorado, Utah e Idaho",
+    "Nevada, Utah, Arizona y California",
+    "Texas, Oklahoma, Kansas y Colorado"
+   ],
+   "c": 0,
+   "e": "Las Four Corners son el único punto de Estados Unidos donde se encuentran las fronteras de cuatro estados."
+  },
+  {
+   "q": "El monte Rushmore está en qué estado?",
+   "o": [
+    "Wyoming",
+    "North Dakota",
+    "South Dakota",
+    "Montana"
+   ],
+   "c": 2,
+   "e": "El monte Rushmore se encuentra en las Colinas Negras de Dakota del Sur y fue esculpido entre 1927 y 1941."
+  },
+  {
+   "q": "¿Qué estado tiene la población más pequeña?",
+   "o": [
+    "North Dakota",
+    "Vermont",
+    "Alaska",
+    "Wyoming"
+   ],
+   "c": 3,
+   "e": "Wyoming tiene la población más pequeña de todos los estados, con menos de 600.000 habitantes, mientras ocupa el décimo puesto en superficie."
+  },
+  {
+   "q": "¿Qué río forma la frontera sur de Texas?",
+   "o": [
+    "Río Colorado",
+    "Río Rojo",
+    "Río Grande",
+    "Río Pecos"
+   ],
+   "c": 2,
+   "e": "El Río Grande separa Texas de México a lo largo de todo el borde sur del estado."
+  },
+  {
+   "q": "Abraham Lincoln nació en qué estado?",
+   "o": [
+    "Illinois",
+    "Indiana",
+    "Ohio",
+    "Kentucky"
+   ],
+   "c": 3,
+   "e": "Lincoln nació en una cabaña de troncos en Kentucky en 1809, y más tarde vivió en Indiana e Illinois."
+  },
+  {
+   "q": "¿Qué estado produce más patatas en Estados Unidos?",
+   "o": [
+    "Washington",
+    "Idaho",
+    "Wisconsin",
+    "Maine"
+   ],
+   "c": 1,
+   "e": "Idaho cultiva aproximadamente un tercio de la cosecha estadounidense de patatas, muy por delante de cualquier otro estado."
+  },
+  {
+   "q": "¿Qué estado usa la abreviatura postal MS?",
+   "o": [
+    "Minnesota",
+    "Michigan",
+    "Mississippi",
+    "Missouri"
+   ],
+   "c": 2,
+   "e": "MS es Misisipi. Los estados con M son los que la gente confunde: MI es Míchigan, MN es Minnesota y MO es Misuri."
+  },
+  {
+   "q": "¿Qué estado tiene el apodo de Estado del Granito (Granite State)?",
+   "o": [
+    "Massachusetts",
+    "Maine",
+    "New Hampshire",
+    "Vermont"
+   ],
+   "c": 2,
+   "e": "Nuevo Hampshire es el Estado del Granito, nombrado así por sus canteras de granito y no por ningún rasgo político."
+  },
+  {
+   "q": "¿Qué estado fue el primero en ratificar la Constitución de EE. UU.?",
+   "o": [
+    "Massachusetts",
+    "Delaware",
+    "Pennsylvania",
+    "Virginia"
+   ],
+   "c": 1,
+   "e": "Delaware ratificó el 7 de diciembre de 1787 y por eso se conoce como el Primer Estado (First State)."
+  },
+  {
+   "q": "¿Qué estado tiene más parques nacionales?",
+   "o": [
+    "California",
+    "Colorado",
+    "Utah",
+    "Alaska"
+   ],
+   "c": 0,
+   "e": "California tiene nueve parques nacionales, uno más que Alaska, aunque los parques de Alaska cubren mucha más superficie."
+  }
+ ],
+ "about": "United States geography",
+ "lang": "es"
+}

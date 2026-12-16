@@ -1,0 +1,323 @@
+{
+ "slug": "harry-potter",
+ "title": "Harry Potter Quiz — 22 Fragen zu Hogwarts, Figuren & Zauberformeln",
+ "desc": "Harry-Potter-Quiz mit 22 Fragen zu den Hogwarts-Häusern, Figuren, Zaubersprüchen und dem Trimagischen Turnier. Antworten und Erklärungen auf der Seite, keine Anmeldung.",
+ "eyebrow": "Bücher- & Film-Quiz",
+ "crumb": "Harry Potter",
+ "h1": "Harry Potter Quiz",
+ "intro": [
+  "Es gibt zwei Arten von Harry-Potter-Wissen: die Handlung, die man in einer Minute zusammenfassen kann, und die Details, die nur eine zweite Lektüre überstehen — welches Haus der Sprechende Hut fast gewählt hätte, welche Gestalt Harrys Patronus annimmt und wie viele Seelenteile Voldemort tatsächlich abgespalten hat.",
+  "Dieses Quiz ist für die zweite Art gebaut. 22 Fragen über die sieben Bücher und acht Filme, keine Anmeldung, kein Timer, und nach jeder Antwort eine Erklärung, damit ein Fehler sagt, wo du nachschauen kannst, statt nur einen Punkt zu kosten.",
+  "Der Lösungsschlüssel befindet sich direkt unter dem Quiz. Enthält Spoiler für die gesamte Reihe, inklusive des Endes — wenn du gerade mitten im Lesen bist, komm später zurück."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "8 easy · 7 medium · 7 hard"
+ ],
+ "playHeading": "Mache das Harry-Potter-Quiz",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Jede Frage hier ist aus den Büchern oder den Filmen beantwortbar — das Quiz vermeidet bewusst Details, die nur in einer Version existieren, denn ein Quiz, das dich dafür bestraft, den Film gesehen statt das Buch gelesen zu haben, prüft das Falsche.",
+  "Der Schwierigkeitsgrad liegt im Erinnern, nicht in der Obskurität. Hier musst du keinen Zweitnamen einer Nebenfigur behalten; für einige Fragen musst du die Reihe jedoch beendet haben."
+ ],
+ "covers": [
+  "Hogwarts: die Häuser, der Schulleiter, der Bahnsteig und der Hund hinter der Tür im dritten Stock.",
+  "Figuren: Harrys Eule, Rons Ratte, Hermiones Katze und der Hauself, der immer wieder auftaucht.",
+  "Zauber und Magie: was Expelliarmus bewirkt, wie ein Patronus aussieht und wie viele Horcruxe absichtlich erschaffen wurden.",
+  "Das Turnier: wie viele Aufgaben es gibt und in welchem Jahr es stattfindet.",
+  "Buch-zu-Film-Details: der Schauspieler hinter Snape und welches Buch die Reihe abschließt."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Wie viele Bücher und Filme gibt es?",
+   "Sieben Bücher, veröffentlicht zwischen 1997 und 2007, und acht Filme, weil der letzte Band in zwei Teile aufgeteilt wurde, die 2010 und 2011 erschienen."
+  ],
+  [
+   "Muss ich die Bücher gelesen haben, um gut abzuschneiden?",
+   "Nein. Alle 22 Fragen sind allein aus den Filmen beantwortbar, und einige sind sogar leichter, wenn man nur die Filme gesehen hat. Das Quiz vermeidet absichtlich Buch-only-Wissen."
+  ],
+  [
+   "Enthält das Quiz Spoiler?",
+   "Ja. Mehrere Fragen beziehen sich auf Ereignisse aus den letzten beiden Büchern, einschließlich des Schicksals wichtiger Figuren. Wenn du mitten in der Reihe steckst, wird das Quiz sie verderben."
+  ],
+  [
+   "Ist das ein offizielles Harry-Potter-Quiz?",
+   "Nein. Es ist ein inoffizielles Fan-Quiz auf MemoryDuel und steht in keiner Verbindung zu J.K. Rowling, Warner Bros. oder anderen Rechteinhabern und wird von ihnen nicht unterstützt. Namen werden rein deskriptiv verwendet."
+  ],
+  [
+   "Kann ich es wiederholen?",
+   "Ja, so oft du willst, und ein Konto ist nicht nötig. Die Fragenreihenfolge ist festgelegt, daher ist ein zweiter Durchlauf eher ein Gedächtnistest als ein neuer Fragensatz — der Lösungsschlüssel ist nach dem ersten Spiel das bessere Lernwerkzeug."
+  ]
+ ],
+ "related": [
+  [
+   "movies",
+   "Filme",
+   ""
+  ],
+  [
+   "american-literature",
+   "Amerikanische Literatur",
+   ""
+  ],
+  [
+   "video-games",
+   "Videospiele",
+   ""
+  ],
+  [
+   "periodic-table",
+   "Periodensystem",
+   "22 Fragen"
+  ]
+ ],
+ "qz_t": "Harry Potter Quiz",
+ "items": [
+  {
+   "q": "In welches Hogwarts-Haus wird Harry Potter eingeteilt?",
+   "o": [
+    "Ravenclaw",
+    "Slytherin",
+    "Gryffindor",
+    "Hufflepuff"
+   ],
+   "c": 2,
+   "e": "Der Sprechende Hut zögert und erwägt Slytherin, aber Harry bittet, nicht dorthin zu kommen, und wird Gryffindor zugeordnet."
+  },
+  {
+   "q": "Wie heißt die Zaubererschule, die Harry besucht?",
+   "o": [
+    "Beauxbatons",
+    "Hogwarts",
+    "Durmstrang",
+    "Ilvermorny"
+   ],
+   "c": 1,
+   "e": "Die Hogwarts-Schule für Hexerei und Zauberei liegt in Schottland; die anderen drei Schulen erscheinen während des Trimagischen Turniers."
+  },
+  {
+   "q": "Wer ist über den Großteil der Reihe hinweg Schulleiter von Hogwarts?",
+   "o": [
+    "Severus Snape",
+    "Albus Dumbledore",
+    "Minerva McGonagall",
+    "Horace Slughorn"
+   ],
+   "c": 1,
+   "e": "Dumbledore leitet die Schule vom ersten Buch bis zu seinem Tod, danach übernimmt McGonagall."
+  },
+  {
+   "q": "Welche Position spielt Harry in seinem Quidditch-Team?",
+   "o": [
+    "Hüter",
+    "Sucher",
+    "Jäger",
+    "Treiber"
+   ],
+   "c": 1,
+   "e": "Harry ist Sucher, der Spieler, dessen Aufgabe es ist, den Goldenen Schnatz zu fangen und das Spiel zu beenden."
+  },
+  {
+   "q": "Wie viele Horcruxe hat Voldemort absichtlich erschaffen?",
+   "o": [
+    "Sieben",
+    "Fünf",
+    "Sechs",
+    "Drei"
+   ],
+   "c": 2,
+   "e": "Er beabsichtigte sechs Horcruxe, die zusammen mit dem in seinem eigenen Körper verbliebenen Stück seine Seele in sieben Teile geteilt hätten. Das Fragment, das in Harry eindrang, entstand versehentlich, als der Fluch zurückschlug — Voldemort wusste nie, dass es existierte."
+  },
+  {
+   "q": "Wie heißt Harrys Eule?",
+   "o": [
+    "Errol",
+    "Crookshanks",
+    "Pigwidgeon",
+    "Hedwig"
+   ],
+   "c": 3,
+   "e": "Hagrid schenkt Hedwig Harry zum elften Geburtstag; sie wird während der Flucht aus dem Ligusterweg getötet."
+  },
+  {
+   "q": "Welcher Zauber wird verwendet, um einen Gegner zu entwaffnen?",
+   "o": [
+    "Stupefy",
+    "Expelliarmus",
+    "Lumos",
+    "Petrificus Totalus"
+   ],
+   "c": 1,
+   "e": "Expelliarmus schleudert den Zauberstab aus der Hand des Gegners. Harry nutzt ihn so oft, dass er zu seinem Markenzeichen wird."
+  },
+  {
+   "q": "Wie heißt der dreiköpfige Hund, der die Falltür bewacht?",
+   "o": [
+    "Aragog",
+    "Fluffy",
+    "Fang",
+    "Norbert"
+   ],
+   "c": 1,
+   "e": "Fluffy gehört Hagrid und lässt sich mit Musik in Schlaf versetzen — so kommt das Trio an ihm vorbei."
+  },
+  {
+   "q": "Welcher Bahnsteig im Bahnhof King's Cross führt zum Hogwarts-Express?",
+   "o": [
+    "Bahnsteig 13",
+    "Bahnsteig 9",
+    "Bahnsteig 9¾",
+    "Bahnsteig 7"
+   ],
+   "c": 2,
+   "e": "Die Schüler laufen durch die Barriere zwischen den Bahnsteigen neun und zehn, um zum verborgenen Bahnsteig 9¾ zu gelangen."
+  },
+  {
+   "q": "Wer unterrichtet in Harrys erstem Jahr Zaubertränke?",
+   "o": [
+    "Gilderoy Lockhart",
+    "Remus Lupin",
+    "Severus Snape",
+    "Horace Slughorn"
+   ],
+   "c": 2,
+   "e": "Snape unterrichtet Zaubertränke vom ersten Buch an, bis Slughorn ihn ersetzt; danach erhält Snape endlich den Posten für Verteidigung gegen die dunklen Künste."
+  },
+  {
+   "q": "Wie heißt das Zauberergefängnis?",
+   "o": [
+    "Malfoy Manor",
+    "Nurmengard",
+    "Askaban",
+    "Gringotts"
+   ],
+   "c": 2,
+   "e": "Askaban wird von Dementoren bewacht, bis das Ministerium während des zweiten Krieges die Kontrolle über sie verliert."
+  },
+  {
+   "q": "Welches Geschäft in der Winkelgasse verkauft Zauberstäbe?",
+   "o": [
+    "Weasleys Wizard Wheezes",
+    "Ollivanders",
+    "Quality Quidditch Supplies",
+    "Flourish and Blotts"
+   ],
+   "c": 1,
+   "e": "Bei Ollivanders kauft Harry seinen Zauberstab, und dort werden auch die identischen Kerne seines und Voldemorts Stabes erstmals bemerkt."
+  },
+  {
+   "q": "Wie heißt die Ratte von Ron Weasley?",
+   "o": [
+    "Trevor",
+    "Krätze",
+    "Arnold",
+    "Pigwidgeon"
+   ],
+   "c": 1,
+   "e": "Krätze entpuppt sich später als Peter Pettigrew in seiner Animagusgestalt, einer Ratte."
+  },
+  {
+   "q": "Dobby ist welche Art magischer Kreatur?",
+   "o": [
+    "Hauself",
+    "Kreachers Cousin",
+    "Zentaur",
+    "Goblin"
+   ],
+   "c": 0,
+   "e": "Dobby ist ein Hauself, zuerst im Dienste der Familie Malfoy, später von Harry befreit und schließlich von Bellatrix getötet."
+  },
+  {
+   "q": "Wie heißt der Wettbewerb, der in Harrys viertem Jahr stattfindet?",
+   "o": [
+    "Der Quidditch-Weltcup",
+    "Der Duettierclub",
+    "Das Trimagische Turnier",
+    "Die ZAG-Prüfungen"
+   ],
+   "c": 2,
+   "e": "Beim Trimagischen Turnier tritt je ein Champion aus drei Schulen gegen drei Aufgaben an."
+  },
+  {
+   "q": "Wie viele Aufgaben gibt es beim Trimagischen Turnier?",
+   "o": [
+    "Zwei",
+    "Drei",
+    "Vier",
+    "Fünf"
+   ],
+   "c": 1,
+   "e": "Drei: Drachen, der See und das Labyrinth. Bei der letzten Aufgabe bringt der Portschlüssel Harry zum Friedhof."
+  },
+  {
+   "q": "Welche Gestalt nimmt Harrys Patronus an?",
+   "o": [
+    "Ein Wolf",
+    "Ein Phoenix",
+    "Ein Otter",
+    "Ein Hirsch"
+   ],
+   "c": 3,
+   "e": "Harrys Patronus ist ein Hirsch — wie sein Vater James, dessen Animagusgestalt ebenfalls ein Hirsch war."
+  },
+  {
+   "q": "Wie lautet Voldemorts Geburtsname?",
+   "o": [
+    "Marvolo Slytherin",
+    "Tom Malfoy",
+    "Tom Riddle",
+    "Tom Gaunt"
+   ],
+   "c": 2,
+   "e": "Tom Marvolo Riddle formte aus den Buchstaben seines Namens „I am Lord Voldemort“."
+  },
+  {
+   "q": "In welches Haus wird Draco Malfoy eingeteilt?",
+   "o": [
+    "Gryffindor",
+    "Hufflepuff",
+    "Ravenclaw",
+    "Slytherin"
+   ],
+   "c": 3,
+   "e": "Draco folgt seiner Familie nach Slytherin, dem Haus, aus dem die meisten frühen Anhänger Voldemorts stammten."
+  },
+  {
+   "q": "Welcher Lehrer entpuppt sich als Werwolf?",
+   "o": [
+    "Severus Snape",
+    "Gilderoy Lockhart",
+    "Remus Lupin",
+    "Alastor Moody"
+   ],
+   "c": 2,
+   "e": "Lupin ist ein Werwolf, weshalb er den Wolfsbanntrank nimmt und am Ende des dritten Buches zurücktritt."
+  },
+  {
+   "q": "Wie heißt der letzte Band der Reihe?",
+   "o": [
+    "Harry Potter und der Orden des Phönix",
+    "Harry Potter und die Heiligtümer des Todes",
+    "Harry Potter und der Feuerkelch",
+    "Harry Potter und der Halbblutprinz"
+   ],
+   "c": 1,
+   "e": "Die Heiligtümer des Todes erschienen 2007 und wurden in zwei Filme adaptiert, die 2010 und 2011 in die Kinos kamen."
+  },
+  {
+   "q": "Welcher Schauspieler spielte Severus Snape in den Filmen?",
+   "o": [
+    "Alan Rickman",
+    "Gary Oldman",
+    "Jason Isaacs",
+    "Ralph Fiennes"
+   ],
+   "c": 0,
+   "e": "Alan Rickman spielte Snape in allen acht Filmen, eine Rolle, die er vor Drehbeginn mit J.K. Rowling besprochen hatte."
+  }
+ ],
+ "about": "Harry Potter series",
+ "lang": "de"
+}

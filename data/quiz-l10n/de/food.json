@@ -1,0 +1,322 @@
+{
+ "slug": "food",
+ "title": "Food-Quiz — 22 Fragen zu Zutaten, Ursprüngen & Food-Fakten",
+ "desc": "Food-Quiz mit 22 Fragen zu Zutaten, Nationalgerichten und den Fakten dahinter: woraus Guacamole besteht, wo Pizza herkommt, welches Gewürz am teuersten ist.",
+ "eyebrow": "Essen & Kultur Quiz",
+ "crumb": "Essen",
+ "h1": "Food-Quiz",
+ "intro": [
+  "Essens-Trivia lässt sich sauber in zwei Teile gliedern: die Fragen dazu, woraus ein Gericht besteht — die kennt man entweder oder eben nicht — und die Fragen zur Herkunft, die meist überraschender sind, als man denkt.",
+  "Dieses Quiz enthält 22 Fragen zu beidem — Zutaten, Nationalgerichte, Feste rund ums Essen und ein paar Produktionsfakten, die öfter falsch als richtig zitiert werden.",
+  "Jede Antwort wird erklärt, der komplette Lösungsschlüssel liegt unter dem Quiz, und eine Anmeldung ist nicht nötig. Die Fragen drehen sich um Essen allgemein statt um eine einzige Küche — die Bandbreite springt also von Mexiko über Japan bis Äthiopien."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "11 easy · 10 medium · 1 hard"
+ ],
+ "playHeading": "Mach das Food-Quiz",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Die meisten Essens-Quiz driftet entweder in Richtung einer einzigen Küche oder einer Liste von Markennamen. Dieses bleibt bewusst bei Dingen, die stabil sind — die Zutaten eines Gerichts und das Land, mit dem es verbunden ist, ändern sich nicht, während schon die Frage, welche Kette die meisten Burger verkauft, das tun kann.",
+  "Wo eine Tatsache häufig falsch wiedergegeben wird, sagt es die Erklärung. Das meistproduzierte Getreide und das am meisten gegessene Grundnahrungsmittel sind beispielsweise zwei verschiedene Antworten, und das Quiz fragt nach der Unterscheidung, nicht nach der Schlagzeile."
+ ],
+ "covers": [
+  "Zutaten: woraus Guacamole, Hummus, Misosuppe und Pesto tatsächlich bestehen.",
+  "Ursprünge: woher Pizza, Tee, das Drachenbootfest und der Königskuchen kommen.",
+  "Festtagsessen: Mooncakes, Latkes, Pan de Muerto und die Münze, die in einem Christmas Pudding versteckt wird.",
+  "Produktion und Konsum: das meistproduzierte Getreide, der größte Kaffeehersteller, das Land mit dem höchsten Schokoladenkonsum pro Person.",
+  "Das teure Ende: das Gewürz, das pro Kilo mehr kostet als die meisten Metalle."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Was ist das am häufigsten konsumierte Lebensmittel der Welt?",
+   "Reis ist das am weitesten verbreitete Grundnahrungsmittel, gemessen an der Zahl der Menschen, die täglich davon abhängen. Mais ist das meistproduzierte Getreide nach Gewicht, aber ein großer Teil davon geht in Tierfutter und Treibstoff statt direkt auf den Teller."
+  ],
+  [
+   "Welches Gewürz ist das teuerste der Welt?",
+   "Safran, mit großem Abstand. Es wird von Hand aus Krokusblüten geerntet, und für ein einziges Kilogramm braucht es rund 150.000 Blüten."
+  ],
+  [
+   "Ist eine Tomate ein Obst oder ein Gemüse?",
+   "Botanisch gesehen Obst, da sie sich aus der Blüte entwickelt und Samen enthält. In der Küche und im US-Zollrecht wurde sie als Gemüse behandelt — daher stammt die Verwirrung."
+  ],
+  [
+   "Welches Land hat die Pizza erfunden?",
+   "Italien, genauer Neapel, wo die moderne Fladenbrot-Variante mit Tomate im 18. und 19. Jahrhundert an Arbeiter verkauft wurde. Die Margherita-Variante ist nach einer Königin Italiens benannt."
+  ],
+  [
+   "Warum mischt dieses Quiz verschiedene Küchen?",
+   "Weil die Fragen sich mit Essen als Thema befassen, nicht mit einer einzelnen Tradition. Ein Quiz, das nur nach italienischem Essen fragt, testet, ob du in Italien gegessen hast — nicht, ob du verstehst, wie Essen funktioniert."
+  ]
+ ],
+ "related": [
+  [
+   "human-body",
+   "Menschlicher Körper",
+   "22 Fragen"
+  ],
+  [
+   "biology",
+   "Biologie",
+   ""
+  ],
+  [
+   "plants",
+   "Pflanzen",
+   ""
+  ],
+  [
+   "capitals",
+   "Welthauptstädte",
+   ""
+  ]
+ ],
+ "qz_t": "Food Quiz",
+ "items": [
+  {
+   "q": "Welches Obst wird berühmt als der „König der Früchte“ bezeichnet?",
+   "o": [
+    "Mango",
+    "Durian",
+    "Banane",
+    "Apfel"
+   ],
+   "c": 1,
+   "e": "Durian ist weithin als „König der Früchte“ bekannt, wegen seiner großen Größe und seines starken Geruchs."
+  },
+  {
+   "q": "Welches Obst enthält den höchsten Vitamin-C-Gehalt pro 100 g?",
+   "o": [
+    "Apfel",
+    "Orange",
+    "Banane",
+    "Guave"
+   ],
+   "c": 3,
+   "e": "Die Guave liefert rund 228 mg Vitamin C pro 100 g — mehr als Orangen oder andere gängige Früchte."
+  },
+  {
+   "q": "Welcher Käse wird traditionell auf einer Pizza Margherita verwendet?",
+   "o": [
+    "Gorgonzola",
+    "Parmesan",
+    "Mozzarella",
+    "Pecorino"
+   ],
+   "c": 2,
+   "e": "Mozzarella, idealerweise die frische Büffelvariante, dazu Tomate und Basilikum — die drei Farben der italienischen Flagge."
+  },
+  {
+   "q": "Welches Getreide wird weltweit am meisten produziert?",
+   "o": [
+    "Gerste",
+    "Weizen",
+    "Mais",
+    "Reis"
+   ],
+   "c": 2,
+   "e": "Mais ist das weltweit am meisten produzierte Getreide; die Jahresproduktion übersteigt 1.000 Millionen Tonnen."
+  },
+  {
+   "q": "Welches Land konsumiert pro Kopf am meisten Schokolade?",
+   "o": [
+    "Deutschland",
+    "Japan",
+    "Vereinigte Staaten",
+    "Schweiz"
+   ],
+   "c": 3,
+   "e": "Die Schweiz hat den höchsten Schokoladenkonsum pro Kopf — durchschnittlich etwa 12 Kilogramm pro Person und Jahr."
+  },
+  {
+   "q": "Welchem Land wird die Erfindung der Pizza zugeschrieben?",
+   "o": [
+    "Griechenland",
+    "Vereinigte Staaten",
+    "Italien",
+    "Türkei"
+   ],
+   "c": 2,
+   "e": "Die moderne Pizza entstand im 18. Jahrhundert in Neapel, Italien."
+  },
+  {
+   "q": "Welches Land ist der größte Kaffeeproduzent der Welt?",
+   "o": [
+    "Äthiopien",
+    "Brasilien",
+    "Kolumbien",
+    "Vietnam"
+   ],
+   "c": 1,
+   "e": "Brasilien produziert rund ein Drittel des weltweiten Kaffees und ist damit Spitzenreiter."
+  },
+  {
+   "q": "Was ist die Hauptzutat von traditionellem Hummus?",
+   "o": [
+    "Schwarze Bohnen",
+    "Erdnüsse",
+    "Kichererbsen",
+    "Linsen"
+   ],
+   "c": 2,
+   "e": "Traditioneller Hummus besteht hauptsächlich aus pürierten Kichererbsen, vermischt mit Tahini, Zitronensaft und Knoblauch."
+  },
+  {
+   "q": "Welches Land hat den höchsten Kaffeekonsum pro Kopf der Welt?",
+   "o": [
+    "Vereinigte Staaten",
+    "Italien",
+    "Finnland",
+    "Brasilien"
+   ],
+   "c": 2,
+   "e": "Laut der International Coffee Organization liegt Finnland an der Spitze, mit etwa 12 kg pro Person und Jahr."
+  },
+  {
+   "q": "Was ist die Hauptzutat von Guacamole?",
+   "o": [
+    "Zwiebel",
+    "Avocado",
+    "Tomate",
+    "Paprika"
+   ],
+   "c": 1,
+   "e": "Guacamole besteht hauptsächlich aus zerdrückten Avocados, gewürzt mit Salz, Limettensaft und oft Zwiebel, Tomate und Koriander."
+  },
+  {
+   "q": "Was ist die Hauptzutat der traditionellen japanischen Misosuppe?",
+   "o": [
+    "Algen",
+    "Reisessig",
+    "Fermentierte Sojabohnenpaste",
+    "Ingwer"
+   ],
+   "c": 2,
+   "e": "Misosuppe besteht aus Dashi (Brühe) und Miso — einer fermentierten Paste aus Sojabohnen, Salz und Koji."
+  },
+  {
+   "q": "Welche der folgenden Speisen werden beim jüdischen Fest Chanukka traditionell in Öl frittiert, um an das Tempelwunder zu erinnern?",
+   "o": [
+    "Latkes",
+    "Sufganiyot",
+    "Matzen",
+    "Bagels"
+   ],
+   "c": 0,
+   "e": "Latkes (Kartoffelpuffer) sind ein traditionelles Gericht für Chanukka — in Öl frittiert, um das Wunder zu feiern, dass das Öl im wiedergeweihten Zweiten Tempel acht Nächte lang hielt."
+  },
+  {
+   "q": "Das Drachenbootfest (Duanwu-Fest), das mit Bootsrennen und dem Verzehr von Zongzi gefeiert wird, entstand in welchem Land?",
+   "o": [
+    "Südkorea",
+    "Japan",
+    "Vietnam",
+    "China"
+   ],
+   "c": 3,
+   "e": "Das Drachenbootfest entstand vor über 2.000 Jahren in China und erinnert an den Tod des Dichters Qu Yuan. Dazu gehören Drachenbootrennen und der Verzehr der klebrigen Reisklöße namens Zongzi."
+  },
+  {
+   "q": "In welchem Land entstand die Tradition des Teetrinkens vor Tausenden von Jahren?",
+   "o": [
+    "England",
+    "Indien",
+    "China",
+    "Japan"
+   ],
+   "c": 2,
+   "e": "Tee entstand im alten China, wo er zunächst als Heiltrank diente, bevor er zum täglichen Getränk und fester Bestandteil der chinesischen Kultur wurde."
+  },
+  {
+   "q": "Was ist die Hauptzutat der traditionellen japanischen Sushi?",
+   "o": [
+    "Tofu",
+    "Brot",
+    "Reis",
+    "Nudeln"
+   ],
+   "c": 2,
+   "e": "Sushi ist durch die Verwendung von Reis mit Essig definiert — der Hauptzutat, die oft mit Meeresfrüchten und Gemüse kombiniert wird."
+  },
+  {
+   "q": "Während welchen Festes isst man traditionell Mooncakes?",
+   "o": [
+    "Chinesisches Neujahrsfest",
+    "Mondfest",
+    "Qingming-Fest",
+    "Drachenbootfest"
+   ],
+   "c": 1,
+   "e": "Mooncakes sind ein traditionelles chinesisches Gebäck, das beim Mondfest gegessen wird und Familientreffen und Zusammengehörigkeit symbolisiert."
+  },
+  {
+   "q": "Was wird in vielen westlichen Ländern traditionell in einem Christmas Pudding versteckt, um Glück zu bringen?",
+   "o": [
+    "Eine Kirsche",
+    "Ein kleiner Silberanhänger",
+    "Eine Münze",
+    "Ein Stück Schokolade"
+   ],
+   "c": 2,
+   "e": "Es ist üblich, eine Münze im Pudding zu verstecken; wer sie findet, dem wird Glück prophezeit."
+  },
+  {
+   "q": "Welches traditionelle mexikanische Gericht ist mit dem Tag der Toten verbunden?",
+   "o": [
+    "Tamales",
+    "Pan de Muerto",
+    "Pozole",
+    "Churros"
+   ],
+   "c": 1,
+   "e": "Pan de Muerto ist ein süßes Brot, das traditionell während der Feierlichkeiten zum Tag der Toten gebacken und gegessen wird."
+  },
+  {
+   "q": "Welches Kraut ist die Hauptzutat des traditionellen italienischen Pesto?",
+   "o": [
+    "Rosmarin",
+    "Petersilie",
+    "Oregano",
+    "Basilikum"
+   ],
+   "c": 3,
+   "e": "Pesto alla genovese basiert auf Basilikum, Pinienkernen, Knoblauch, Parmesan und Olivenöl, die im Mörser gestossen statt gekocht werden."
+  },
+  {
+   "q": "Welches Gewürz ist das teuerste der Welt, gemessen am Gewicht?",
+   "o": [
+    "Zimt",
+    "Vanille",
+    "Safran",
+    "Kardamom"
+   ],
+   "c": 2,
+   "e": "Safran wird von Hand aus Krokusblüten geerntet, und für ein Kilogramm des getrockneten Gewürzes sind rund 150.000 Blüten nötig."
+  },
+  {
+   "q": "Aus welcher Zutat wird Tofu hergestellt?",
+   "o": [
+    "Reis",
+    "Kichererbsen",
+    "Weizen",
+    "Sojabohnen"
+   ],
+   "c": 3,
+   "e": "Tofu ist ausgedockte Sojamilch, die zu Blöcken gepresst wird. Der Prozess ähnelt der Käseherstellung — deshalb variiert die Textur je nach Pressgrad."
+  },
+  {
+   "q": "Woraus besteht Marzipan hauptsächlich?",
+   "o": [
+    "Walnüsse",
+    "Cashewkerne",
+    "Mandeln",
+    "Haselnüsse"
+   ],
+   "c": 2,
+   "e": "Marzipan besteht aus gemahlenen Mandeln und Zucker. Das Mischungsverhältnis entscheidet, ob es zum Formen oder zum Verzehr verwendet wird."
+  }
+ ],
+ "lang": "de"
+}

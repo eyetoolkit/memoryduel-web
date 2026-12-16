@@ -1,0 +1,323 @@
+{
+ "slug": "world-war",
+ "title": "Quiz sur la Seconde Guerre mondiale — 22 questions sur les batailles, les dates et les dirigeants (avec réponses)",
+ "desc": "Quiz de 22 questions sur la Seconde Guerre mondiale : les dates, les batailles charnières, les dirigeants et les noms de code. Chaque réponse est expliquée, corrigé complet sur la page.",
+ "eyebrow": "quiz d'histoire",
+ "crumb": "Seconde Guerre mondiale",
+ "h1": "Quiz sur la Seconde Guerre mondiale",
+ "intro": [
+  "La Seconde Guerre mondiale est l'événement le plus abondamment documenté de l'histoire moderne, ce qui la rend facile à reconnaître mais étonnamment difficile à dater avec précision. La plupart des gens connaissent 1945 et le Jour J ; bien moins nombreux sont ceux qui peuvent situer Midway, Stalingrad ou la conférence de Potsdam sur une chronologie sans réfléchir.",
+  "Ce quiz comprend 22 questions tirées des deux théâtres — européen et pacifique — avec un accent sur les moments qui ont changé le cours de la guerre plutôt que sur des effectifs dont personne ne se souvient.",
+  "Chaque réponse est accompagnée d'une explication d'une ligne avec l'année, si bien que le corrigé sert aussi de chronologie condensée. Il se trouve directement sous le quiz."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "8 easy · 7 medium · 7 hard"
+ ],
+ "playHeading": "Faites le quiz sur la Seconde Guerre mondiale",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Les questions se répartissent environ en deux tiers pour le théâtre européen et un tiers pour le Pacifique, ce qui correspond à la façon dont la guerre est enseignée dans la plupart des écoles anglophones — mais les questions sur le Pacifique ne sont pas une simple complaisance, car Midway et la campagne des îles déterminent plusieurs des questions les plus difficiles.",
+  "Rien ici ne dépend de la mémorisation de chiffres de pertes. Quand un nombre importe, c'est une date, et l'explication fournit le contexte qui fait retenir la date."
+ ],
+ "covers": [
+  "La chronologie : 1939 en Pologne, 1940 au-dessus de la Grande-Bretagne, 1941 à Pearl Harbor, 1944 en Normandie, 1945 à Potsdam.",
+  "Les tournants : Stalingrad sur le front de l'Est, Midway dans le Pacifique, et pourquoi les historiens retiennent ces deux batailles.",
+  "Les dirigeants : Hitler, Churchill, Roosevelt, Staline, et lequel d'entre eux a changé de camp pendant la guerre.",
+  "Les noms de code et organisations : l'opération Overlord, la Luftwaffe, la Gestapo, le projet Manhattan.",
+  "La fin de la guerre : les deux bombardements atomiques, la capitulation de l'Allemagne et du Japon, et l'occupation de l'Allemagne."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Quand la Seconde Guerre mondiale a-t-elle commencé et s'est-elle terminée ?",
+   "En Europe, elle a commencé le 1er septembre 1939 avec l'invasion de la Pologne par l'Allemagne et s'est terminée le 8 mai 1945 avec la capitulation de l'Allemagne. Dans le Pacifique, elle s'est terminée le 2 septembre 1945, après les bombardements atomiques d'Hiroshima et de Nagasaki et la capitulation du Japon."
+  ],
+  [
+   "Quand les États-Unis sont-ils entrés en guerre ?",
+   "Le 8 décembre 1941, le lendemain de l'attaque de Pearl Harbor par le Japon. Les États-Unis ont déclaré la guerre au Japon ce jour-là, et l'Allemagne a déclaré la guerre aux États-Unis quatre jours plus tard."
+  ],
+  [
+   "Quels pays constituaient les puissances de l'Axe ?",
+   "L'Allemagne, l'Italie et le Japon étaient les trois principales puissances de l'Axe. La Hongrie, la Roumanie, la Bulgarie et plusieurs autres ont rejoint l'Axe ou y ont été intégrées à différents moments."
+  ],
+  [
+   "Pourquoi Stalingrad fut-elle un tournant ?",
+   "L'encerclement et la capitulation de la 6e armée allemande au début de 1943 ont mis fin à toute chance réaliste pour l'Allemagne de vaincre l'Union soviétique, et dès lors le front de l'Est s'est déplacé vers l'ouest presque continûment."
+  ],
+  [
+   "En quoi ce quiz diffère-t-il d'un quiz sur la Première Guerre mondiale ?",
+   "Il couvre uniquement la période de 1939 à 1945. Les questions sur le traité de Versailles, les Puissances centrales ou l'attentat de 1914 à Sarajevo appartiennent à la Première Guerre mondiale et sont volontairement exclues ici."
+  ]
+ ],
+ "related": [
+  [
+   "us-presidents",
+   "Présidents américains",
+   "20 questions"
+  ],
+  [
+   "us-states",
+   "États américains",
+   "24 questions"
+  ],
+  [
+   "ancient-history",
+   "Histoire antique",
+   ""
+  ],
+  [
+   "periodic-table",
+   "Tableau périodique",
+   ""
+  ]
+ ],
+ "qz_t": "World War 2 Quiz",
+ "items": [
+  {
+   "q": "En quelle année la Seconde Guerre mondiale a-t-elle commencé en Europe ?",
+   "o": [
+    "1939",
+    "1941",
+    "1938",
+    "1937"
+   ],
+   "c": 0,
+   "e": "L'Allemagne a envahi la Pologne le 1er septembre 1939, et la Grande-Bretagne et la France ont déclaré la guerre deux jours plus tard."
+  },
+  {
+   "q": "L'invasion allemande de quel pays a déclenché la déclaration de guerre de la Grande-Bretagne ?",
+   "o": [
+    "Tchécoslovaquie",
+    "France",
+    "Belgique",
+    "Pologne"
+   ],
+   "c": 3,
+   "e": "La Grande-Bretagne et la France avaient garanti l'indépendance de la Pologne, si bien que l'invasion du 1er septembre 1939 les a forcées à agir."
+  },
+  {
+   "q": "En quelle année le Japon a-t-il attaqué Pearl Harbor ?",
+   "o": [
+    "1939",
+    "1942",
+    "1940",
+    "1941"
+   ],
+   "c": 3,
+   "e": "L'attaque a eu lieu le 7 décembre 1941 et a entraîné l'entrée des États-Unis dans la guerre le lendemain."
+  },
+  {
+   "q": "À quelle date ont eu lieu les débarquements du Jour J ?",
+   "o": [
+    "6 juin 1944",
+    "6 juin 1943",
+    "1er mai 1945",
+    "11 novembre 1944"
+   ],
+   "c": 0,
+   "e": "Le débarquement de Normandie du 6 juin 1944 fut la plus grande invasion maritime de l'histoire et ouvrit le front de l'Ouest."
+  },
+  {
+   "q": "Qui dirigeait l'Allemagne nazie pendant la guerre ?",
+   "o": [
+    "Heinrich Himmler",
+    "Hermann Göring",
+    "Adolf Hitler",
+    "Joseph Goebbels"
+   ],
+   "c": 2,
+   "e": "Hitler fut chancelier à partir de 1933 et prit le titre de Führer en 1934, cumulant les deux fonctions jusqu'à son suicide en 1945."
+  },
+  {
+   "q": "Qui fut Premier ministre britannique pendant la majeure partie de la guerre ?",
+   "o": [
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Winston Churchill",
+    "Anthony Eden"
+   ],
+   "c": 2,
+   "e": "Churchill devint Premier ministre en mai 1940 et dirigea le pays jusqu'en juillet 1945, lorsque Attlee le remplaça avant la fin de la guerre dans le Pacifique."
+  },
+  {
+   "q": "Quelle bataille est généralement considérée comme le tournant du front de l'Est ?",
+   "o": [
+    "Stalingrad",
+    "Koursk",
+    "Moscou",
+    "Berlin"
+   ],
+   "c": 0,
+   "e": "La 6e armée allemande s'est rendue à Stalingrad en février 1943, après avoir été encerclée tout au long de l'hiver."
+  },
+  {
+   "q": "Quelles deux villes japonaises ont été frappées par des bombes atomiques ?",
+   "o": [
+    "Kyoto et Nagasaki",
+    "Hiroshima et Nagasaki",
+    "Tokyo et Osaka",
+    "Hiroshima et Osaka"
+   ],
+   "c": 1,
+   "e": "Hiroshima a été bombardée le 6 août 1945 et Nagasaki le 9 août 1945, six jours avant que le Japon n'annonce sa capitulation."
+  },
+  {
+   "q": "En quelle année la Seconde Guerre mondiale s'est-elle terminée ?",
+   "o": [
+    "1943",
+    "1945",
+    "1946",
+    "1944"
+   ],
+   "c": 1,
+   "e": "L'Allemagne a capitulé en mai 1945 et le Japon en septembre 1945, mettant fin à la guerre sur les deux théâtres."
+  },
+  {
+   "q": "Quel était le nom de code de l'invasion alliée de la Normandie ?",
+   "o": [
+    "Opération Market Garden",
+    "Opération Overlord",
+    "Opération Barbarossa",
+    "Opération Torch"
+   ],
+   "c": 1,
+   "e": "Overlord était le plan d'invasion lui-même ; la phase d'assaut naval et aéroporté du 6 juin portait le nom de code Neptune."
+  },
+  {
+   "q": "Comment s'appelait l'armée de l'air allemande ?",
+   "o": [
+    "Kriegsmarine",
+    "Wehrmacht",
+    "Luftwaffe",
+    "Waffen-SS"
+   ],
+   "c": 2,
+   "e": "La Luftwaffe était la branche aérienne, tandis que la Wehrmacht désignait l'ensemble des forces armées et la Kriegsmarine la marine."
+  },
+  {
+   "q": "Qui était le président américain pendant la majeure partie de la Seconde Guerre mondiale ?",
+   "o": [
+    "Herbert Hoover",
+    "Harry Truman",
+    "Dwight Eisenhower",
+    "Franklin D. Roosevelt"
+   ],
+   "c": 3,
+   "e": "Roosevelt dirigea le pays de 1933 jusqu'à sa mort en avril 1945, moins de quatre semaines avant la capitulation de l'Allemagne. Truman lui succéda alors."
+  },
+  {
+   "q": "Quels trois pays formaient le noyau de l'alliance de l'Axe ?",
+   "o": [
+    "Allemagne, Italie, Japon",
+    "Allemagne, Japon, Espagne",
+    "Italie, Japon, Hongrie",
+    "Allemagne, Autriche, Italie"
+   ],
+   "c": 0,
+   "e": "Le pacte tripartite de septembre 1940 a formalisé l'alliance entre l'Allemagne, l'Italie et le Japon."
+  },
+  {
+   "q": "En quelle année s'est déroulée la bataille d'Angleterre ?",
+   "o": [
+    "1940",
+    "1939",
+    "1941",
+    "1942"
+   ],
+   "c": 0,
+   "e": "La campagne aérienne s'est déroulée de juillet à octobre 1940, et son échec a convaincu l'Allemagne d'abandonner ses projets d'invasion de la Grande-Bretagne."
+  },
+  {
+   "q": "Comment s'appelait la police secrète nazie ?",
+   "o": [
+    "Gestapo",
+    "KGB",
+    "Stasi",
+    "SS-Reichssicherheitshauptamt"
+   ],
+   "c": 0,
+   "e": "La Gestapo était la police secrète d'État, créée en 1933 et dirigée à partir de 1936 par Heinrich Himmler."
+  },
+  {
+   "q": "Quelle conférence de 1945 a eu lieu après la capitulation de l'Allemagne pour définir les conditions de son occupation ?",
+   "o": [
+    "Casablanca",
+    "Yalta",
+    "Potsdam",
+    "Téhéran"
+   ],
+   "c": 2,
+   "e": "Potsdam, tenue en juillet et août 1945, a arrêté les principes applicables à l'Allemagne occupée — dénazification, démilitarisation et décentralisation. Les quatre zones themselves avaient été définies plus tôt par la Commission consultative européenne et confirmées à Yalta."
+  },
+  {
+   "q": "Quelle bataille de 1942 est considérée comme le tournant dans le Pacifique ?",
+   "o": [
+    "Iwo Jima",
+    "Guadalcanal",
+    "Midway",
+    "Okinawa"
+   ],
+   "c": 2,
+   "e": "À Midway, en juin 1942, le Japon perdit quatre porte-avions de flotte, ce qui mit fin à sa capacité de prendre l'offensive dans le Pacifique."
+  },
+  {
+   "q": "Comment appelle-t-on l'assassinat systématique des Juifs d'Europe par l'Allemagne nazie ?",
+   "o": [
+    "La Shoah",
+    "La Terreur",
+    "La Solution finale de 1943",
+    "La Grande Purge"
+   ],
+   "c": 0,
+   "e": "La Shoah a tué environ six millions de Juifs, ainsi que des millions de Roms, de personnes handicapées et d'autres que le régime classait comme indésirables."
+  },
+  {
+   "q": "Quelle ville a été assiégée pendant près de 900 jours pendant la guerre ?",
+   "o": [
+    "Leningrad",
+    "Kiev",
+    "Sébastopol",
+    "Moscou"
+   ],
+   "c": 0,
+   "e": "Le siège de Leningrad a duré de septembre 1941 à janvier 1944, et le bilan civil s'est élevé à plusieurs centaines de milliers de morts."
+  },
+  {
+   "q": "En quelle année l'Italie a-t-elle capitulé face aux Alliés ?",
+   "o": [
+    "1942",
+    "1944",
+    "1941",
+    "1943"
+   ],
+   "c": 3,
+   "e": "L'Italie a annoncé un armistice en septembre 1943, après les débarquements alliés en Sicile. L'Allemagne a alors occupé le nord de l'Italie et continué le combat."
+  },
+  {
+   "q": "Quel pays l'Allemagne a-t-elle envahi en juin 1941, ouvrant le front de l'Est ?",
+   "o": [
+    "L'Union soviétique",
+    "La Yougoslavie",
+    "La France",
+    "La Grèce"
+   ],
+   "c": 0,
+   "e": "L'opération Barbarossa a commencé le 22 juin 1941 et a fini par mobiliser plus de troupes que tout autre théâtre de la guerre."
+  },
+  {
+   "q": "Comment s'appelait le programme allié de construction d'une bombe atomique ?",
+   "o": [
+    "Le Tube Alloys Group",
+    "Opération Alsos",
+    "Le projet Manhattan",
+    "Projet Trinity"
+   ],
+   "c": 2,
+   "e": "Le projet Manhattan a été mené à partir de 1942 et a produit les armes utilisées à Hiroshima et Nagasaki. Trinity était le nom du premier essai."
+  }
+ ],
+ "about": "World War II",
+ "lang": "fr"
+}

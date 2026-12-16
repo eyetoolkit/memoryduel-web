@@ -1,0 +1,301 @@
+{
+ "slug": "marvel",
+ "title": "Cuestionario de Marvel — 20 preguntas sobre héroes, metales y las Gemas del Infinito",
+ "desc": "Cuestionario de Marvel de 20 preguntas sobre las películas y los cómics que las inspiraron: Mjolnir, vibranium, adamantium, Wakanda y las Gemas del Infinito. Respuestas explicadas.",
+ "eyebrow": "cuestionario de superhéroes",
+ "crumb": "Marvel",
+ "h1": "Cuestionario de Marvel",
+ "intro": [
+  "La trivia de Marvel tiene una trampa que casi atrapa a todos: los metales. El vibranium compone el escudo del Capitán América, el adamantium recubre el esqueleto de Lobezno, y el uru es el metal del que está forjado el martillo de Thor. Tres respuestas distintas, y la gente da la equivocada con total seguridad.",
+  "Este cuestionario cubre ambas capas: las películas que hicieron famosos a los personajes y los cómics que los crearon. Veinte preguntas sobre héroes, artefactos, mundos natales y la decisión que inició toda la saga en 2008.",
+  "Las respuestas completas están debajo del cuestionario, seguidas de lo que cubren las veinte preguntas y respuestas breves a las preguntas sobre Marvel que la gente hace con más frecuencia."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Haz el cuestionario de Marvel",
+ "coversTitle": "Qué cubre este cuestionario",
+ "coversProse": [
+  "Todo aquí se puede responder habiendo visto las películas, con dos excepciones que premian leer los cómics: quién creó a Spider-Man y qué significa realmente el título de Doctor Strange.",
+  "Los distractores se eligieron por ser verosímiles y no aleatorios. Cada opción incorrecta en las preguntas sobre metales es un metal real de Marvel, así que adivinar no funciona: hay que saber a quién pertenece cada uno."
+ ],
+ "covers": [
+  "Los metales y a quién pertenecen: vibranium, adamantium, uru, y qué héroe está asociado a cada uno.",
+  "Artefactos y lugares: Mjolnir, las Gemas del Infinito, Wakanda, Asgard y el Sanctum.",
+  "Casting en las películas: Iron Man, Thor, Black Widow y los actores que los definieron.",
+  "Orígenes: la película de 2008 que lanzó la saga y los dos hombres que crearon a Spider-Man en 1962.",
+  "Datos de personajes fáciles de recordar a medias: la relación de Loki con Thor, el álter ego de Hulk y quién hizo el chasquido."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿De qué metal está hecho el escudo del Capitán América?",
+   "De vibranium, en las películas. En los cómics el escudo es una aleación de vibranium y acero creada por accidente, y ese accidente es la razón por la que nunca se ha podido reproducir."
+  ],
+  [
+   "¿Cómo se llama el martillo de Thor?",
+   "Mjolnir, forjado con metal uru. Está encantado de modo que solo alguien considerado digno puede levantarlo, lo cual es la trama de la primera película de Thor."
+  ],
+  [
+   "¿Qué película inició el Universo Cinematográfico de Marvel?",
+   "Iron Man, estrenada en 2008, dirigida por Jon Favreau y protagonizada por Robert Downey Jr. La escena poscréditos con Nick Fury es donde se anunció el universo compartido."
+  ],
+  [
+   "¿Quién creó a Spider-Man?",
+   "Stan Lee y Steve Ditko, en 1962. Ditko diseñó el traje y los lanzarredes; Lee ha dicho que quería un héroe que fuera un adolescente y no un compañero adulto."
+  ],
+  [
+   "¿Qué es Loki para Thor?",
+   "Su hermano adoptivo. Loki es un Gigante de Escarcha criado en Asgard, y esa es la revelación que impulsa la primera película de Thor y todo lo que Loki hace después."
+  ]
+ ],
+ "related": [
+  [
+   "movies",
+   "Películas",
+   "20 preguntas"
+  ],
+  [
+   "disney",
+   "Disney",
+   "20 preguntas"
+  ],
+  [
+   "film",
+   "Cine",
+   ""
+  ],
+  [
+   "harry-potter",
+   "Harry Potter",
+   "22 preguntas"
+  ]
+ ],
+ "qz_t": "Marvel Quiz",
+ "items": [
+  {
+   "q": "¿Qué actor interpretó a Tony Stark, también conocido como Iron Man, en las películas de Marvel?",
+   "o": [
+    "Paul Rudd",
+    "Chris Evans",
+    "Mark Ruffalo",
+    "Robert Downey Jr."
+   ],
+   "c": 3,
+   "e": "Robert Downey Jr. interpretó a Tony Stark de 2008 a 2019. El papel lanzó efectivamente el modelo de universo compartido."
+  },
+  {
+   "q": "¿Cómo se llama la nación africana gobernada por Black Panther?",
+   "o": [
+    "Wakanda",
+    "Latveria",
+    "Zamunda",
+    "Genosha"
+   ],
+   "c": 0,
+   "e": "Wakanda es el país ficticio construido sobre un depósito de vibranium. Zamunda es de Un príncipe en Nueva York; Latveria pertenece al Doctor Doom."
+  },
+  {
+   "q": "¿De qué metal está hecho el escudo del Capitán América en las películas?",
+   "o": [
+    "Adamantium",
+    "Titanio",
+    "Uru",
+    "Vibranium"
+   ],
+   "c": 3,
+   "e": "Vibranium, el mismo metal que hace rica a Wakanda. El adamantium es de Lobezno, y el uru es del martillo de Thor."
+  },
+  {
+   "q": "¿Cómo se llama el martillo de Thor?",
+   "o": [
+    "Hofund",
+    "Mjolnir",
+    "Stormbreaker",
+    "Gungnir"
+   ],
+   "c": 1,
+   "e": "Mjolnir es el martillo. Stormbreaker es el hacha que le forjan más tarde, y Gungnir es la lanza de Odín."
+  },
+  {
+   "q": "¿Quién creó a Spider-Man?",
+   "o": [
+    "Joe Simon y Jack Kirby",
+    "Stan Lee y Jack Kirby",
+    "Bob Kane y Bill Finger",
+    "Stan Lee y Steve Ditko"
+   ],
+   "c": 3,
+   "e": "Lee y Ditko lo crearon en 1962 en Amazing Fantasy 15. Kirby y Lee crearon la mayoría del resto del elenco de Marvel."
+  },
+  {
+   "q": "¿Qué película de 2008 lanzó el Universo Cinematográfico de Marvel?",
+   "o": [
+    "Capitán América: El primer vengador",
+    "Iron Man",
+    "Thor",
+    "The Incredible Hulk"
+   ],
+   "c": 1,
+   "e": "Iron Man llegó primero en 2008 y terminó con la escena de Nick Fury que anunciaba un universo compartido."
+  },
+  {
+   "q": "En las películas, ¿qué intenta recolectar Thanos?",
+   "o": [
+    "Las Gemas del Infinito",
+    "Las Gemas de la Eternidad",
+    "Los núcleos de vibranium",
+    "Los Cubos Cósmicos"
+   ],
+   "c": 0,
+   "e": "Seis Gemas del Infinito: espacio, mente, realidad, poder, tiempo y alma. Recolectarlas todas le permite exterminar a la mitad de toda la vida."
+  },
+  {
+   "q": "¿Qué actor interpreta a Thor en las películas de Marvel?",
+   "o": [
+    "Chris Hemsworth",
+    "Chris Evans",
+    "Tom Hiddleston",
+    "Chris Pratt"
+   ],
+   "c": 0,
+   "e": "Chris Hemsworth interpreta a Thor. Chris Evans es el Capitán América, Chris Pratt es Star-Lord y Tom Hiddleston es Loki."
+  },
+  {
+   "q": "¿Cuál es la relación de Loki con Thor?",
+   "o": [
+    "Hermanastro de sangre",
+    "Primo",
+    "Hermano adoptivo",
+    "Sin parentesco"
+   ],
+   "c": 2,
+   "e": "Loki es un Gigante de Escarcha criado junto a Thor en Asgard, así que es un hermano adoptivo y no un pariente de sangre."
+  },
+  {
+   "q": "¿Cuál es el verdadero nombre de Black Widow?",
+   "o": [
+    "Natasha Romanoff",
+    "Yelena Belova",
+    "Wanda Maximoff",
+    "Maria Hill"
+   ],
+   "c": 0,
+   "e": "Natasha Romanoff. Yelena Belova es la otra Black Widow, y Wanda Maximoff es la Bruja Escarlata."
+  },
+  {
+   "q": "¿Qué metal recubre el esqueleto de Lobezno?",
+   "o": [
+    "Promethium",
+    "Uru",
+    "Adamantium",
+    "Vibranium"
+   ],
+   "c": 2,
+   "e": "Adamantium, fusionado con sus huesos en el programa Arma X. Es un metal distinto al del escudo del Capitán América."
+  },
+  {
+   "q": "¿Cuál es el verdadero nombre del Profesor X?",
+   "o": [
+    "Erik Lehnsherr",
+    "Hank McCoy",
+    "Charles Xavier",
+    "Nathan Summers"
+   ],
+   "c": 2,
+   "e": "Charles Xavier. Erik Lehnsherr es Magneto, Hank McCoy es Bestia y Nathan Summers es Cable."
+  },
+  {
+   "q": "¿Cómo se llama el álter ego de Hulk?",
+   "o": [
+    "Reed Richards",
+    "Peter Parker",
+    "Bruce Banner",
+    "Stephen Strange"
+   ],
+   "c": 2,
+   "e": "Bruce Banner. Peter Parker es Spider-Man, Reed Richards lidera Los 4 Fantásticos y Stephen Strange es Doctor Strange."
+  },
+  {
+   "q": "¿Qué equipo lidera Star-Lord?",
+   "o": [
+    "Guardianes de la Galaxia",
+    "Los Vengadores",
+    "Los Inhumanos",
+    "Los Defensores"
+   ],
+   "c": 0,
+   "e": "Peter Quill, o Star-Lord, lidera a los Guardianes de la Galaxia, un equipo que empieza como un grupo de criminales en la película de 2014."
+  },
+  {
+   "q": "¿Con qué título se conoce a Doctor Strange?",
+   "o": [
+    "Hechicero Supremo",
+    "Gran Hechicero",
+    "Guardián del Sanctum",
+    "Maestro de las Artes Místicas"
+   ],
+   "c": 0,
+   "e": "Hechicero Supremo es el título del principal protector de la dimensión terrestre. Las otras opciones son descripciones y no el título formal."
+  },
+  {
+   "q": "¿Cómo se llama la tía de Peter Parker, quien lo cría?",
+   "o": [
+    "Gwen",
+    "May",
+    "Mae",
+    "Anna"
+   ],
+   "c": 1,
+   "e": "La tía May. Gwen Stacy es un personaje aparte, la novia de Peter, y los dos suelen confundirse en los cuestionarios."
+  },
+  {
+   "q": "En Avengers: Endgame, ¿qué personaje hace el chasquido que derrota a Thanos?",
+   "o": [
+    "Thor",
+    "Bruce Banner",
+    "Tony Stark",
+    "Steve Rogers"
+   ],
+   "c": 2,
+   "e": "Tony Stark toma las gemas y hace el chasquido, lo que lo mata. Banner había hecho un chasquido anterior para restaurar a los desaparecidos."
+  },
+  {
+   "q": "¿Cómo se llama el reino natal de Thor?",
+   "o": [
+    "Vanaheim",
+    "Asgard",
+    "Niflheim",
+    "Jotunheim"
+   ],
+   "c": 1,
+   "e": "Asgard, uno de los Nueve Reinos. Jotunheim es el mundo de los Gigantes de Escarcha y Vanaheim es otro de los nueve."
+  },
+  {
+   "q": "¿Qué personaje de Marvel es conocido como «el mercenario bocazas»?",
+   "o": [
+    "Star-Lord",
+    "Hawkeye",
+    "Deadpool",
+    "Spider-Man"
+   ],
+   "c": 2,
+   "e": "Wade Wilson, o Deadpool, ganó el apodo por hablar sin parar. La película de 2016 apostó deliberadamente por ese rasgo."
+  },
+  {
+   "q": "¿Cómo se llama la IA que controla el traje de Iron Man?",
+   "o": [
+    "J.A.R.V.I.S.",
+    "U.L.T.R.O.N.",
+    "E.D.I.T.H.",
+    "F.R.I.D.A.Y."
+   ],
+   "c": 0,
+   "e": "J.A.R.V.I.S. controlaba los primeros trajes antes de convertirse en Visión. F.R.I.D.A.Y. y E.D.I.T.H. llegaron más tarde en la saga."
+  }
+ ],
+ "about": "Marvel films and comics",
+ "lang": "es"
+}

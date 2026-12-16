@@ -1,0 +1,300 @@
+{
+ "slug": "disney",
+ "title": "Disney-Quiz — 20 Fragen zu Filmen, Figuren und dem Studio",
+ "desc": "Disney-Quiz mit 20 Fragen: der erste abendfüllende Zeichentrickfilm, der erste Micky-Maus-Cartoon und welcher Film dem Studio den ersten Animations-Oscar einbrachte. Jede Antwort wird erklärt.",
+ "eyebrow": "Animations-Quiz",
+ "crumb": "Disney",
+ "h1": "Disney-Quiz",
+ "intro": [
+  "Disney-Quizfragen haben eine Eigenschaft, die den meisten Quizfragen fehlt: Die Antworten sind überprüfbar, denn das Studio führt sein eigenes Archiv und die Erscheinungstermine sind auf den Tag genau dokumentiert. Dieses Quiz bleibt deshalb bei der Meinungsfreiheit außen vor und hält sich an das, was tatsächlich geschah.",
+  "Zwanzig Fragen über die abendfüllenden Animationsfilme, die Figuren und die geschäftlichen Entscheidungen, die beide prägten — den Cartoon von 1928, der Micky einführte, den Film von 1937, von dem alle sagten, er würde das Studio in den Ruin treiben, und die Übernahme von 2006, die Pixar ins Haus holte.",
+  "Der vollständige Antwortenschlüssel befindet sich unter dem Quiz, gefolgt von einer Übersicht, was die zwanzig Fragen abdecken, sowie kurze Antworten auf die am häufigsten gesuchten Disney-Fragen."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Disney-Quiz spielen",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Die Fragen setzen voraus, dass Sie die Filme gesehen und nicht nur darüber gelesen haben — deshalb gibt es keine Einspielergebnisse. Wo eine Angabe ein Datum betrifft, ist es ein Datum, das wirklich Teil der Geschichte ist — 1928, 1937, 1955, 2006.",
+  "Einige Fragen sind bewusst schwerer, als es ein Familienquiz üblicherweise wäre. Besonders die Fragen zu den Figuren nutzen die fast gleich klingenden Paare — Pluto und Goofy, Minnie und Daisy —, denn dort versteckt sich eine selbstbewusst falsche Antwort."
+ ],
+ "covers": [
+  "Erste Male: der erste Micky-Maus-Cartoon, der erste abendfüllende Animationsfilm und der erste Disney-Themenpark.",
+  "Figuren und wo sie hingehören: Simba, Arielle, Olaf, Remy, Buzz Lightyear, Pluto und die drei Enten-Neffen.",
+  "Lieder, die zu bestimmten Filmen gehören — „Let It Go“ und „A Whole New World“ — und wer sie singt.",
+  "Studiogeschichte: die Übernahme von Pixar 2006 und der erste Pixar-Film, der den Animations-Oscar gewann.",
+  "Die Menschen hinter dem Namen: Walt Disney, sein Bruder Roy und wer von beiden was eigentlich geleitet hat."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Was war der erste Disney-Zeichentrickfilm in Spielfilmlänge?",
+   "Schneewittchen und die sieben Zwerge, erschienen im Dezember 1937. Während der Produktion wurde er spöttisch „Disneys Dummheit“ genannt, weil die Branche erwartet hatte, dass ein abendfüllender Zeichentrickfilm scheitern würde."
+  ],
+  [
+   "Wann tauchte Micky Maus zum ersten Mal auf?",
+   "In Steamboat Willie, erschienen im November 1928. Es war der erste weit verbreitete Cartoon mit synchronisiertem Ton und machte sowohl die Figur als auch das Studio groß."
+  ],
+  [
+   "Wann kaufte Disney Pixar?",
+   "2006, in einem reinen Aktiendeal, der Steve Jobs zum größten Einzelaktionär von Disney machte. Pixar wurde seit Toy Story 1995 über Disney vertrieben."
+  ],
+  [
+   "Wo befand sich der erste Disney-Themenpark?",
+   "In Anaheim, Kalifornien, eröffnet im Juli 1955. Walt Disney World in Florida folgte 1971, nach Walts Tod, und wurde von seinem Bruder Roy geführt."
+  ],
+  [
+   "Wie viele Zwerge gibt es in Schneewittchen?",
+   "Sieben. Die Namen wurden erst nach einer langen Liste verworfener Kandidaten festgelegt, und die Anzahl wurde so gewählt, dass die Zeichner jeden einzelnen klar unterscheiden konnten."
+  ]
+ ],
+ "related": [
+  [
+   "movies",
+   "Filme",
+   "20 Fragen"
+  ],
+  [
+   "film",
+   "Film",
+   ""
+  ],
+  [
+   "marvel",
+   "Marvel",
+   "20 Fragen"
+  ],
+  [
+   "harry-potter",
+   "Harry Potter",
+   "22 Fragen"
+  ]
+ ],
+ "qz_t": "Disney Quiz",
+ "items": [
+  {
+   "q": "Was war der erste abendfüllende Disney-Zeichentrickfilm?",
+   "o": [
+    "Schneewittchen und die sieben Zwerge",
+    "Pinocchio",
+    "Fantasia",
+    "Bambi"
+   ],
+   "c": 0,
+   "e": "Schneewittchen kam im Dezember 1937 heraus und hieß während der Produktion „Disneys Dummheit“, weil niemand erwartete, dass ein abendfüllender Zeichentrickfilm Erfolg haben würde."
+  },
+  {
+   "q": "In welchem Cartoon von 1928 tauchte Micky Maus zum ersten Mal auf?",
+   "o": [
+    "Fantasia",
+    "Steamboat Willie",
+    "Plane Crazy",
+    "The Gallopin' Gaucho"
+   ],
+   "c": 1,
+   "e": "Steamboat Willie war der erste veröffentlichte Micky-Cartoon mit synchronisiertem Ton — deshalb gilt er als Debüt, obwohl Plane Crazy früher entstanden war."
+  },
+  {
+   "q": "In welchem Disney-Film kommt das Lied „Let It Go“ vor?",
+   "o": [
+    "Encanto",
+    "Rapunzel – Neu verföhnt",
+    "Vaiana",
+    "Die Eiskönigin – Völlig unverfroren"
+   ],
+   "c": 3,
+   "e": "Die Eiskönigin – Völlig unverfroren, erschienen 2013. Das Lied gewann den Oscar für den besten Filmsong und wurde zum kommerziellen Motor des Films."
+  },
+  {
+   "q": "Wo eröffnete Walt Disney 1955 seinen ersten Themenpark?",
+   "o": [
+    "Burbank, Kalifornien",
+    "Anaheim, Kalifornien",
+    "Tokio",
+    "Orlando, Florida"
+   ],
+   "c": 1,
+   "e": "Disneyland eröffnete im Juli 1955 in Anaheim. Die Anlage in Florida folgte 1971, fünf Jahre nach dem Tod von Walt Disney."
+  },
+  {
+   "q": "In welchem Film kommt das Löwenjunge Simba vor?",
+   "o": [
+    "Bambi",
+    "Das Dschungelbuch",
+    "Tarzan",
+    "Der König der Löwen"
+   ],
+   "c": 3,
+   "e": "Der König der Löwen erschien 1994 und war der erste Spielfilm des Studios, der auf einer Originalgeschichte statt auf einem vorhandenen Märchen beruhte."
+  },
+  {
+   "q": "Wie viele Zwerge treten in Schneewittchen auf?",
+   "o": [
+    "Acht",
+    "Fünf",
+    "Sechs",
+    "Sieben"
+   ],
+   "c": 3,
+   "e": "Sieben. Ihre Anzahl wurde bei sieben belassen, damit jeder eine eigene, auf der Leinwand klar erkennbare Persönlichkeit erhalten konnte."
+  },
+  {
+   "q": "Aus welcher Stadt stammt Prinzessin Dschinni (Jasmine)?",
+   "o": [
+    "Atlantica",
+    "Agrabah",
+    "Corona",
+    "Arendelle"
+   ],
+   "c": 1,
+   "e": "Dschinni stammt aus der fiktiven Stadt Agrabah in Aladdin. Arendelle ist aus Die Eiskönigin und Atlantica aus Arielle, die Meerjungfrau."
+  },
+  {
+   "q": "In welchem Film trat Buzz Lightyear zum ersten Mal auf?",
+   "o": [
+    "Das große Krabbeln",
+    "Cars",
+    "Toy Story",
+    "Die Monster AG"
+   ],
+   "c": 2,
+   "e": "Buzz kam 1995 in Toy Story vor, dem ersten komplett mit Computeranimation erstellten Spielfilm."
+  },
+  {
+   "q": "Wie heißt die Meerjungfrau in Arielle, die Meerjungfrau?",
+   "o": [
+    "Eric",
+    "Aurora",
+    "Arielle",
+    "Belle"
+   ],
+   "c": 2,
+   "e": "Arielle ist die Meerjungfrau; Eric ist der Prinz, den sie rettet. Aurora ist Dornröschen und Belle ist die Schöne und das Biest."
+  },
+  {
+   "q": "Welcher Disney-Film basiert auf einer chinesischen Legende über eine Frau, die anstelle ihres Vaters in die Armee geht?",
+   "o": [
+    "Vaiana",
+    "Raya und der letzte Drache",
+    "Mulan",
+    "Pocahontas"
+   ],
+   "c": 2,
+   "e": "Mulan beruht auf der Ballade von Mulan. Der Film von 1998 veränderte die Geschichte stark im Disney-Stil, das Remake von 2020 kehrte näher zum Original zurück."
+  },
+  {
+   "q": "Welches Tier ist Dumbo?",
+   "o": [
+    "Ein Elefant",
+    "Ein Hirsch",
+    "Ein Känguru",
+    "Eine Maus"
+   ],
+   "c": 0,
+   "e": "Dumbo ist ein Elefantenbaby, dessen überdimensionale Ohren ihn fliegen lassen. Der Film dauert nur 64 Minuten und gehört damit zu den kürzesten Disney-Spielfilmen."
+  },
+  {
+   "q": "Wie heißt der Schneemann in Die Eiskönigin?",
+   "o": [
+    "Kristoff",
+    "Olaf",
+    "Sven",
+    "Marshmallow"
+   ],
+   "c": 1,
+   "e": "Olaf ist der Schneemann. Sven ist das Rentier, Kristoff der Eisliefant, und Marshmallow der riesige Schneewächter."
+  },
+  {
+   "q": "Wie heißt in Ratatouille die Ratte, die kochen möchte?",
+   "o": [
+    "Emile",
+    "Gusteau",
+    "Linguini",
+    "Remy"
+   ],
+   "c": 3,
+   "e": "Remy ist die Ratte. Emile ist sein Bruder, Gusteau der tote Chefkoch, und Linguini der Mensch, über den Remy arbeitet."
+  },
+  {
+   "q": "Wer ist die Freundin von Micky Maus?",
+   "o": [
+    "Klarabella Kuh",
+    "Minnie Maus",
+    "Kater Karlo",
+    "Daisy Duck"
+   ],
+   "c": 1,
+   "e": "Minnie ist seit 1928 in den Cartoons zu sehen. Daisy Duck ist Donalds Partnerin — genau das Paar, das oft verwechselt wird."
+  },
+  {
+   "q": "Welches Studio übernahm Disney 2006?",
+   "o": [
+    "DreamWorks",
+    "Pixar",
+    "Lucasfilm",
+    "Marvel"
+   ],
+   "c": 1,
+   "e": "Disney kaufte Pixar 2006, danach Marvel 2009 und Lucasfilm 2012. Die Reihenfolge ist wichtig, wenn gefragt wird, was zuerst kam."
+  },
+  {
+   "q": "In welchem Film kommt das Lied „A Whole New World“ vor?",
+   "o": [
+    "Pocahontas",
+    "Der König der Löwen",
+    "Die Schöne und das Biest",
+    "Aladdin"
+   ],
+   "c": 3,
+   "e": "Aladdin, gesungen von Dschinni und Aladdin auf dem fliegenden Teppich. Es gewann 1993 den Oscar für den besten Filmsong."
+  },
+  {
+   "q": "Welcher Pixar-Film war der erste des Studios, der den Oscar für den besten Animationsfilm gewann?",
+   "o": [
+    "Die Unglaublichen",
+    "Findet Nemo",
+    "Toy Story",
+    "Die Monster AG"
+   ],
+   "c": 1,
+   "e": "Die Kategorie wurde 2001 eingeführt, und Shrek holte die erste Auszeichnung. Findet Nemo gewann sie für 2003 — der erste Pixar-Sieg."
+  },
+  {
+   "q": "Wie heißt der Hund von Micky Maus?",
+   "o": [
+    "Figaro",
+    "Pluto",
+    "Oswald",
+    "Goofy"
+   ],
+   "c": 1,
+   "e": "Pluto ist der Hund. Goofy ist eine eigene Figur, die ebenfalls hundeartig ist — ein Unterschied, den die Filme nie erklärt haben."
+  },
+  {
+   "q": "Wie heißen die drei Neffen von Donald Duck?",
+   "o": [
+    "Tick, Trick und Track",
+    "Huey, Dewey und Louie",
+    "Huey, Louie und Dewey",
+    "Hewey, Dewey und Louie"
+   ],
+   "c": 1,
+   "e": "Im Deutschen heißen sie Tick, Trick und Track, im Englischen Huey, Dewey und Louie — in dieser Reihenfolge: rot, blau und grün. Ihre vollständigen Namen sind Hubert, Deuteronomy und Louis."
+  },
+  {
+   "q": "Wie hieß der Bruder von Walt Disney, der das Studio mitbegründete und es nach Walts Tod leitete?",
+   "o": [
+    "Roy O. Disney",
+    "Walt Disney Jr.",
+    "Roy E. Disney",
+    "Ub Iwerks"
+   ],
+   "c": 0,
+   "e": "Roy O. Disney war der Geschäftsmann der Partnerschaft und trieb nach Walts Tod 1966 den Park in Florida voran."
+  }
+ ],
+ "lang": "de"
+}

@@ -1,0 +1,300 @@
+{
+ "slug": "christmas",
+ "title": "Weihnachtsquiz — 20 Fragen zu Traditionen und ihren Ursprüngen",
+ "desc": "20-Fragen-Weihnachtsquiz darüber, wo die Traditionen wirklich herkommen: der Baum, die Karten, die Rentiere und der rote Anzug. Antworten erklärt, kostenlos spielbar.",
+ "eyebrow": "Feiertagsquiz",
+ "crumb": "Weihnachten",
+ "h1": "Weihnachtsquiz",
+ "intro": [
+  "Fast nichts am Weihnachtsfest ist so alt, wie es sich anfühlt. Der Baum ist ein deutscher Import, die Karten sind viktorianisch, der rote Anzug ist ein Werbebild des zwanzigsten Jahrhunderts, und das Rentier mit der roten Nase wurde 1939 von einem Kaufhaus erfunden.",
+  "Genau darum geht es in diesem Quiz — nicht, ob ihr die Lieder kennt, sondern ob ihr wisst, woher die Ausstattung des Festes stammt. Zwanzig Fragen zu Daten, Ursprungsländern und den konkreten Menschen, die aus einem religiösen Fest das gemacht haben, das wir jeden Dezember schmücken.",
+  "Der vollständige Antwortschlüssel befindet sich unter dem Quiz, gefolgt von einer Übersicht der zwanzig Fragen und kurzen Antworten auf die häufigsten Fragen zu Weihnachtstraditionen."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Mach das Weihnachtsquiz",
+ "coversTitle": "Was dieses Quiz behandelt",
+ "coversProse": [
+  "Viele Weihnachtsfakten sind Folklore, so lange wiederholt wurde, bis sie wie Geschichte klingt. Wo eine Behauptung tatsächlich umstritten ist — etwa ob der Coca-Cola-Weihnachtsmann der alleinige Ursprung des roten Anzugs ist —, sagt die Erklärung das, statt den Mythos zu wiederholen.",
+  "Die Fragen sind so angeordnet, dass die leichten Fragen den Kalender festlegen und die schwereren den Ursprüngen nachgehen — dem Punkt, an dem die meisten merken, dass sie die Tradition kennen, aber nicht das Jahrhundert."
+ ],
+ "covers": [
+  "Daten: warum sich die westliche Kirche auf den 25. Dezember festlegte, wann die zwölf Tage beginnen und was der Boxing Day eigentlich ist.",
+  "Ursprungsländer: der deutsche Baum, die englische Karte, die italienische Geschenkbringerin und das japanische Weihnachtsessen aus Pommeshähnchen (Fried Chicken).",
+  "Die kommerzielle Ebene: die Werbekampagne, die den Weihnachtsmann in Rot festigte, und das Kaufhaus, das Rudolph erfand.",
+  "Musik und Geschichte: Stille Nacht, Der Nussknacker, Eine Weihnachtsgeschichte und die meistverkaufte Single aller Zeiten.",
+  "Die kontraintuitiven — Weihnachten mitten im Sommer und ein Kranz mit vier Kerzen, der eine Saison markiert, die niemand mitzählt."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Warum ist Weihnachten am 25. Dezember?",
+   "Die westliche Kirche legte das Datum im vierten Jahrhundert fest. Es entspricht nicht der wahrscheinlichen Jahreszeit der Geburt Jesu, und die Wahl wird meist damit erklärt, dass sie in die Nähe des römischen Sonnenwendfests fiel, statt aus den Evangelien abgeleitet zu sein."
+  ],
+  [
+   "Woher kommt der Weihnachtsbaum?",
+   "Aus Deutschland. Geschmückte immergrüne Bäume sind ab dem sechzehnten Jahrhundert in deutschen Städten dokumentiert, und der Brauch verbreitete sich im neunzehnten Jahrhundert durch deutschstämmige Königshäuser und Einwanderer nach Großbritannien und Nordamerika."
+  ],
+  [
+   "Wer hat Rudolph the Red-Nosed Reindeer erfunden?",
+   "Robert L. May, ein Werbetexter beim Kaufhaus Montgomery Ward, schrieb die Geschichte 1939 als Gratisheft. Das Kaufhaus hatte bisher Malbücher für Kunden gekauft und wollte damit aufhören."
+  ],
+  [
+   "Was ist der Boxing Day?",
+   "Der 26. Dezember, der Tag nach Weihnachten. Der Name stammt höchstwahrscheinlich vom alten Brauch, Dienstmädchen und Handwerkern an diesem Tag ein eingepacktes Geschenk oder Trinkgeld zu übergeben."
+  ],
+  [
+   "Warum essen die Japaner an Weihnachten Fried Chicken?",
+   "Eine Marketingkampagne von KFC in den 1970ern verkaufte Fried Chicken als Weihnachtsessen — so erfolgreich, dass man in Japan inzwischen vorab einen Eimer reserviert."
+  ]
+ ],
+ "related": [
+  [
+   "food",
+   "Essen",
+   "22 Fragen"
+  ],
+  [
+   "religion",
+   "Religion",
+   ""
+  ],
+  [
+   "modern-history",
+   "Neuere Geschichte",
+   ""
+  ],
+  [
+   "music",
+   "Musik",
+   "20 Fragen"
+  ]
+ ],
+ "qz_t": "Christmas Quiz",
+ "items": [
+  {
+   "q": "An welchem Datum wird Weihnachten in der westlichen christlichen Tradition gefeiert?",
+   "o": [
+    "26. Dezember",
+    "6. Januar",
+    "24. Dezember",
+    "25. Dezember"
+   ],
+   "c": 3,
+   "e": "Westliche Kirchen begehen den 25. Dezember. Orthodoxe Kirchen nach dem julianischen Kalender feiern am 7. Januar des gregorianischen Kalenders."
+  },
+  {
+   "q": "In welchem Land begann die Tradition des geschmückten Weihnachtsbaums?",
+   "o": [
+    "Deutschland",
+    "Norwegen",
+    "England",
+    "Niederlande"
+   ],
+   "c": 0,
+   "e": "Geschmückte immergrüne Bäume sind ab dem sechzehnten Jahrhundert in deutschen Städten belegt, und deutsche Einwanderer brachten den Brauch nach Nordamerika."
+  },
+  {
+   "q": "Der Weihnachtsmann basiert lose auf einem Heiligen aus welcher antiken Stadt?",
+   "o": [
+    "Bethlehem",
+    "Antiochia",
+    "Korinth",
+    "Myra"
+   ],
+   "c": 3,
+   "e": "Der heilige Nikolaus war Bischof von Myra im heutigen Süden der Türkei. Seine Gabenbringer-Legende gelangte als Sinterklaas in die Niederlande und von dort nach Amerika."
+  },
+  {
+   "q": "In welchem Land entstand das Lied 'Stille Nacht'?",
+   "o": [
+    "Deutschland",
+    "Italien",
+    "Irland",
+    "Österreich"
+   ],
+   "c": 3,
+   "e": "Es entstand 1818 in Oberndorf, Österreich, von einem Priester und einem Lehrer. Nach der Überlieferung wurde es erstmals mit Gitarre aufgeführt, weil die Kirchenorgel defekt war."
+  },
+  {
+   "q": "In welchem Land wurden kommerzielle Weihnachtskarten erstmals verkauft?",
+   "o": [
+    "England",
+    "Deutschland",
+    "Vereinigte Staaten",
+    "Frankreich"
+   ],
+   "c": 0,
+   "e": "Henry Cole gab 1843 in London die erste kommerzielle Karte in Auftrag. Nur wenige der Originale sind erhalten."
+  },
+  {
+   "q": "Welches Land machte Fried Chicken zu einer Weihnachtsessen-Tradition?",
+   "o": [
+    "Südkorea",
+    "Japan",
+    "China",
+    "Philippinen"
+   ],
+   "c": 1,
+   "e": "KFC startete in den 1970ern in Japan eine Kampagne, die Fried Chicken als Weihnachtsessen positionierte — und es wurde zur Normalität."
+  },
+  {
+   "q": "Wessen Werbung half, das moderne Bild des Weihnachtsmanns im roten Anzug zu festigen?",
+   "o": [
+    "Sears",
+    "Coca-Cola",
+    "Macy's",
+    "Kodak"
+   ],
+   "c": 1,
+   "e": "Haddon Sundbloms Coca-Cola-Illustrationen aus den 1930ern prägten das Bild eines pauchigen Weihnachtsmanns im roten Anzug, doch rote Gewänder gab es schon vor den Anzeigen."
+  },
+  {
+   "q": "Welches Datum ist der Boxing Day?",
+   "o": [
+    "6. Januar",
+    "25. Dezember",
+    "26. Dezember",
+    "1. Januar"
+   ],
+   "c": 2,
+   "e": "Der Boxing Day folgt auf Weihnachten und ist in Großbritannien und weiten Teilen des Commonwealth ein Feiertag. Der Name stammt vermutlich von eingepackten Geschenken für das Dienstpersonal."
+  },
+  {
+   "q": "An welchem Datum beginnen die zwölf Tage von Weihnachten?",
+   "o": [
+    "1. Dezember",
+    "25. Dezember",
+    "21. Dezember",
+    "13. Dezember"
+   ],
+   "c": 1,
+   "e": "Die zwölf Tage reichen vom Weihnachtstag bis zum Vorabend von Epiphanie — daher fällt der Dreikönigsabend auf den 5. Januar."
+  },
+  {
+   "q": "Welche Pflanze hängt man traditionell auf, damit Menschen darunter küssen?",
+   "o": [
+    "Efeu",
+    "Stechpalme",
+    "Rosmarin",
+    "Mistel"
+   ],
+   "c": 3,
+   "e": "Die Mistel ist die Kusspflanze. Die Stechpalme mit den roten Beeren wird für Kränze verwendet, und beide werden bei der Dekoration oft verwechselt."
+  },
+  {
+   "q": "Welche Pflanze mit roten Beeren und dornigen Blättern ist eine klassische Weihnachtsdekoration?",
+   "o": [
+    "Stechpalme",
+    "Weihnachtsstern",
+    "Mistel",
+    "Lorbeer"
+   ],
+   "c": 0,
+   "e": "Die Stechpalme liefert den Rot-Grün-Kontrast, auf dem die meisten Weihnachtsdekorationen beruhen. Der Weihnachtsstern ist die rotblättrige Topfpflanze aus Mexiko."
+  },
+  {
+   "q": "Welche Figur bringt in Italien traditionell Anfang Januar den Kindern Geschenke?",
+   "o": [
+    "Babbo Natale",
+    "Befana Claus",
+    "La Befana",
+    "San Nicola"
+   ],
+   "c": 2,
+   "e": "La Befana ist eine alte Frau auf einem Besen, die am Vorabend von Epiphanie kommt. Babbo Natale ist der italienische Name für den Weihnachtsmann."
+  },
+  {
+   "q": "Welches Land feiert am 13. Dezember den Lucia-Tag mit Kerzenprozessionen?",
+   "o": [
+    "Norwegen",
+    "Schweden",
+    "Finnland",
+    "Dänemark"
+   ],
+   "c": 1,
+   "e": "Schweden begeht Lucia mit einem Mädchen in weißem Gewand und Kerzenkrone, das eine Prozession anführt — eine Tradition, die mit der Wintersonnenwende und der sizilianischen Heiligen Lucia verbunden ist."
+  },
+  {
+   "q": "Welches Unternehmen schuf Rudolph the Red-Nosed Reindeer als Gratisgabe?",
+   "o": [
+    "Montgomery Ward",
+    "Woolworth",
+    "Macy's",
+    "Sears"
+   ],
+   "c": 0,
+   "e": "Robert L. May schrieb die Geschichte 1939 für Montgomery Ward. Das Kaufhaus verschenkte Millionen Exemplare und überließ später die Rechte May."
+  },
+  {
+   "q": "Wer schrieb 'Eine Weihnachtsgeschichte' (A Christmas Carol)?",
+   "o": [
+    "Washington Irving",
+    "Hans Christian Andersen",
+    "Mark Twain",
+    "Charles Dickens"
+   ],
+   "c": 3,
+   "e": "Dickens veröffentlichte sie im Dezember 1843, und sie war innerhalb von Tagen ausverkauft. Er schrieb sie teilweise, um eine Schuld zu begleichen."
+  },
+  {
+   "q": "Wer komponierte das Ballett 'Der Nussknacker'?",
+   "o": [
+    "Pjotr Tschaikowski",
+    "Igor Strawinski",
+    "Sergei Prokofjew",
+    "Nikolai Rimski-Korsakow"
+   ],
+   "c": 0,
+   "e": "Tschaikowski komponierte ihn 1892. Anfangs war er nur mäßig erfolgreich und wurde Mitte des zwanzigsten Jahrhunderts im Westen zum Weihnachtsklassiker."
+  },
+  {
+   "q": "Wie viele Kerzen hat ein traditioneller Adventskranz?",
+   "o": [
+    "Fünf",
+    "Sieben",
+    "Vier",
+    "Drei"
+   ],
+   "c": 2,
+   "e": "Vier Kerzen, eine für jeden Adventssonntag, oft ergänzt um eine fünfte für den Weihnachtstag selbst."
+  },
+  {
+   "q": "Welches Datum ist Epiphanie (Dreikönigstag), an dem die Heiligen Drei Könige gefeiert werden?",
+   "o": [
+    "6. Januar",
+    "2. Februar",
+    "25. Dezember",
+    "1. Januar"
+   ],
+   "c": 0,
+   "e": "Epiphanie fällt auf den 6. Januar und beschließt die Weihnachtszeit. In Spanien und weiten Teilen Lateinamerikas kommen die Geschenke an diesem Morgen, nicht an Weihnachten."
+  },
+  {
+   "q": "In welche Jahreszeit fällt Weihnachten in Australien?",
+   "o": [
+    "Frühling",
+    "Herbst",
+    "Winter",
+    "Sommer"
+   ],
+   "c": 3,
+   "e": "Australien liegt auf der Südhalbkugel, daher fällt Weihnachten auf den Sommeranfang — deshalb werden die Lieder am Strand gesungen."
+  },
+  {
+   "q": "Wessen Aufnahme von 'White Christmas' ist die meistverkaufte Single aller Zeiten?",
+   "o": [
+    "Nat King Cole",
+    "Elvis Presley",
+    "Bing Crosby",
+    "Frank Sinatra"
+   ],
+   "c": 2,
+   "e": "Bing Crosbys Aufnahme von 1942 hat rund fünfzig Millionen Exemplare verkauft — eine Zahl, die keine andere Single erreicht hat."
+  }
+ ],
+ "lang": "de"
+}

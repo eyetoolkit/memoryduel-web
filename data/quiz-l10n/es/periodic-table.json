@@ -1,0 +1,323 @@
+{
+ "slug": "periodic-table",
+ "title": "Cuestionario de la Tabla Periódica — 22 Preguntas sobre Elementos, Símbolos y Grupos",
+ "desc": "Cuestionario de 22 preguntas sobre la tabla periódica: símbolos, números atómicos, grupos y las tendencias que determinan la reactividad. Cada respuesta explicada, clave completa en la página.",
+ "eyebrow": "cuestionario de química",
+ "crumb": "Tabla periódica",
+ "h1": "Cuestionario de la Tabla Periódica",
+ "intro": [
+  "La tabla periódica premia dos tipos de memoria diferentes. Está la memoria de consulta — Fe es hierro, Au es oro, el número atómico 6 es carbono — y está la memoria estructural, donde sabes por qué el sodio reacciona y el argón no, sin necesidad de recordar una sola fila de la tabla.",
+  "Este cuestionario pone a prueba ambas. 22 preguntas sobre símbolos, números atómicos, nombres de grupos y tendencias periódicas, con una explicación después de cada respuesta para que una conjetura errónea se convierta en una regla y no en un dato suelto.",
+  "La clave de respuestas completa está debajo del cuestionario, seguida de lo que cubren las 22 preguntas y respuestas breves a las preguntas más frecuentes sobre la propia tabla."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "6 easy · 12 medium · 4 hard"
+ ],
+ "playHeading": "Haz el cuestionario de la tabla periódica",
+ "coversTitle": "Qué cubre este cuestionario",
+ "coversProse": [
+  "La mitad de estas preguntas se responde con pura memoria y la otra mitad requiere una regla. Esa división es deliberada: la tabla no es una lista para memorizar, sino un mapa con direcciones, y las preguntas de la vía difícil son aquellas en las que el mapa importa más que la lista.",
+  "Cuando una pregunta depende de una tendencia, la explicación menciona la razón — apantallamiento, carga nuclear, distancia al núcleo — en lugar de solo repetir la respuesta, porque la razón es lo que se transfiere a la siguiente pregunta."
+ ],
+ "covers": [
+  "Símbolos en ambas direcciones: de Au a oro, y de oro a Au — incluyendo los que no coinciden con el nombre en español (Na, K, Fe, Pb, Hg, W).",
+  "Números atómicos y lo que realmente cuentan: protones, que definen el elemento.",
+  "Grupos y familias: gases nobles en el grupo 18, metales alcalinos en el grupo 1, halógenos en el grupo 17.",
+  "Tendencias periódicas: electronegatividad, punto de fusión y primera energía de ionización, y hacia qué rincón de la tabla apuntan.",
+  "Algunos datos estructurales — quién publicó la tabla, cuántos periodos tiene y qué elementos son líquidos a temperatura ambiente."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Cuántos elementos hay en la tabla periódica?",
+   "118, organizados en siete periodos y dieciocho grupos. Los elementos 113 a 118 fueron nombrados formalmente entre 2016 y 2017, lo que completó el séptimo periodo."
+  ],
+  [
+   "¿Quién creó la tabla periódica?",
+   "Dmitri Mendeléyev publicó en 1869 la versión que se convirtió en la estándar. Ordenó los elementos conocidos por peso atómico, dejó huecos para elementos aún no descubiertos y predijo sus propiedades — varias de esas predicciones se confirmaron más tarde."
+  ],
+  [
+   "¿Cuál es la diferencia entre número atómico y número másico?",
+   "El número atómico es el número de protones en el núcleo y define de qué elemento se trata. El número másico es protones más neutrones, así que dos átomos del mismo elemento con distinto número másico son isótopos."
+  ],
+  [
+   "¿Por qué los gases nobles son tan poco reactivos?",
+   "Su capa electrónica externa está llena, por lo que no tienen razón energética para ganar, perder o compartir electrones. Por eso el helio, el neón y el argón se usan donde se necesita una atmósfera químicamente inerte."
+  ],
+  [
+   "¿Qué elementos son líquidos a temperatura ambiente?",
+   "El mercurio y el bromo. El galio, el cesio y el francio se funden ligeramente por encima de la temperatura ambiente, así que son sólidos en la mayoría de las habitaciones pero líquidos en un día cálido."
+  ]
+ ],
+ "related": [
+  [
+   "chemistry",
+   "Química",
+   ""
+  ],
+  [
+   "physics",
+   "Física",
+   ""
+  ],
+  [
+   "biology",
+   "Biología",
+   ""
+  ],
+  [
+   "human-body",
+   "Cuerpo humano",
+   "22 preguntas"
+  ]
+ ],
+ "qz_t": "Periodic Table Quiz",
+ "items": [
+  {
+   "q": "¿Cuál es el símbolo químico del oro?",
+   "o": [
+    "Fe",
+    "Cu",
+    "Ag",
+    "Au"
+   ],
+   "c": 3,
+   "e": "El símbolo del oro proviene del latín 'aurum' y es Au."
+  },
+  {
+   "q": "¿Cuál es el número atómico del carbono?",
+   "o": [
+    "12",
+    "6",
+    "8",
+    "14"
+   ],
+   "c": 1,
+   "e": "El núcleo del carbono contiene 6 protones, lo que le da un número atómico de 6."
+  },
+  {
+   "q": "¿Qué elemento tiene el valor de electronegatividad más alto en la escala de Pauling?",
+   "o": [
+    "Flúor",
+    "Nitrógeno",
+    "Oxígeno",
+    "Cloro"
+   ],
+   "c": 0,
+   "e": "El flúor tiene la electronegatividad más alta (≈3,98) de todos los elementos."
+  },
+  {
+   "q": "¿Qué elemento tiene el símbolo químico 'O'?",
+   "o": [
+    "Oganesón",
+    "Oro",
+    "Osmio",
+    "Oxígeno"
+   ],
+   "c": 3,
+   "e": "El símbolo químico 'O' corresponde al elemento oxígeno, número atómico 8."
+  },
+  {
+   "q": "En la tabla periódica, ¿qué grupo contiene los gases nobles?",
+   "o": [
+    "Grupo 18",
+    "Grupo 2",
+    "Grupo 17",
+    "Grupo 1"
+   ],
+   "c": 0,
+   "e": "Los gases nobles se encuentran en el grupo 18 (anteriormente grupo 0), caracterizado por tener sus capas de valencia completas."
+  },
+  {
+   "q": "¿Qué elemento tiene el punto de fusión más alto conocido?",
+   "o": [
+    "Osmio",
+    "Tungsteno",
+    "Renio",
+    "Carbono"
+   ],
+   "c": 1,
+   "e": "El tungsteno se funde a 3.422 °C (6.192 °F), el punto de fusión más alto entre todos los elementos a presión estándar."
+  },
+  {
+   "q": "¿Cuál es el símbolo químico del sodio?",
+   "o": [
+    "S",
+    "So",
+    "K",
+    "Na"
+   ],
+   "c": 3,
+   "e": "El símbolo químico del sodio es Na, derivado de su nombre latino 'natrium'."
+  },
+  {
+   "q": "¿Cuál de los siguientes es un gas noble?",
+   "o": [
+    "Cloro",
+    "Nitrógeno",
+    "Oxígeno",
+    "Argón"
+   ],
+   "c": 3,
+   "e": "El argón (Ar) pertenece a los gases nobles, un grupo de elementos inertes que rara vez forman compuestos químicos."
+  },
+  {
+   "q": "¿Qué objeto cotidiano contiene el mayor número de elementos químicos distintos?",
+   "o": [
+    "Lápiz",
+    "Teléfono inteligente",
+    "Plátano",
+    "Cuerpo humano"
+   ],
+   "c": 1,
+   "e": "Los teléfonos inteligentes modernos incorporan más de 60 elementos diferentes, incluidos metales de tierras raras, lo que los hace más ricos en elementos distintos que el cuerpo humano o los objetos simples."
+  },
+  {
+   "q": "¿Qué elemento químico es el más abundante en la corteza terrestre?",
+   "o": [
+    "Oxígeno",
+    "Aluminio",
+    "Silicio",
+    "Hierro"
+   ],
+   "c": 0,
+   "e": "El oxígeno constituye aproximadamente el 46 % de la corteza en peso, siendo el elemento más abundante."
+  },
+  {
+   "q": "¿Qué elemento tiene la configuración electrónica en estado fundamental [Ar] 4s² 3d⁶?",
+   "o": [
+    "Co",
+    "Fe",
+    "Ni",
+    "Mn"
+   ],
+   "c": 1,
+   "e": "El hierro (Fe) tiene número atómico 26, lo que da la configuración [Ar]4s²3d⁶."
+  },
+  {
+   "q": "¿Qué elemento es líquido a temperatura ambiente además del mercurio?",
+   "o": [
+    "Bromo",
+    "Cloro",
+    "Yodo",
+    "Galio"
+   ],
+   "c": 0,
+   "e": "El bromo es un líquido rojo pardo a temperatura ambiente. El cloro es un gas y el yodo un sólido a la misma temperatura."
+  },
+  {
+   "q": "¿Quién publicó la primera tabla periódica ampliamente aceptada, en 1869?",
+   "o": [
+    "John Dalton",
+    "Ernest Rutherford",
+    "Antoine Lavoisier",
+    "Dmitri Mendeléyev"
+   ],
+   "c": 3,
+   "e": "Mendeléyev ordenó los elementos conocidos por peso atómico y dejó huecos para elementos que aún no habían sido descubiertos."
+  },
+  {
+   "q": "En un átomo neutro, ¿cuál es la relación entre el número de protones y electrones?",
+   "o": [
+    "Sin relación",
+    "Protones = electrones",
+    "Protones > electrones",
+    "Protones < electrones"
+   ],
+   "c": 1,
+   "e": "Un átomo neutro tiene el mismo número de protones positivos que de electrones negativos."
+  },
+  {
+   "q": "¿Cuántos periodos tiene la tabla periódica estándar?",
+   "o": [
+    "Siete",
+    "Ocho",
+    "Cinco",
+    "Seis"
+   ],
+   "c": 0,
+   "e": "Siete periodos, que corresponden al llenado de las capas electrónicas. El periodo 7 es el que se completó en 2016."
+  },
+  {
+   "q": "En una reacción química, ¿qué partícula subatómica se transfiere cuando se forma un ion?",
+   "o": [
+    "Electrón",
+    "Positrón",
+    "Protón",
+    "Neutrón"
+   ],
+   "c": 0,
+   "e": "La formación de iones implica la ganancia o pérdida de electrones, no de protones ni neutrones."
+  },
+  {
+   "q": "¿Qué gas es el elemento más ligero y el más abundante del universo?",
+   "o": [
+    "Oxígeno",
+    "Hidrógeno",
+    "Nitrógeno",
+    "Helio"
+   ],
+   "c": 1,
+   "e": "El hidrógeno tiene la masa atómica más baja de todos los elementos y es el componente principal de las estrellas."
+  },
+  {
+   "q": "¿Qué elemento tiene el número atómico 79?",
+   "o": [
+    "Cobre",
+    "Oro",
+    "Plata",
+    "Platino"
+   ],
+   "c": 1,
+   "e": "El número atómico del oro es 79, lo que lo sitúa entre los metales de transición de la tabla periódica."
+  },
+  {
+   "q": "¿Qué elemento tiene el símbolo químico 'Na'?",
+   "o": [
+    "Neón",
+    "Níquel",
+    "Nitrógeno",
+    "Sodio"
+   ],
+   "c": 3,
+   "e": "'Na' es la abreviatura moderna del sodio, derivada del latín natrium."
+  },
+  {
+   "q": "¿Qué elemento tiene la primera energía de ionización más alta entre Na, Mg, Al y Si?",
+   "o": [
+    "Si",
+    "Mg",
+    "Na",
+    "Al"
+   ],
+   "c": 0,
+   "e": "La primera energía de ionización generalmente aumenta a lo largo de un periodo; el Si, al estar más a la derecha en este conjunto, tiene el valor más alto."
+  },
+  {
+   "q": "¿Qué grupo de la tabla periódica contiene los metales alcalinos?",
+   "o": [
+    "Grupo 18",
+    "Grupo 1",
+    "Grupo 17",
+    "Grupo 2"
+   ],
+   "c": 1,
+   "e": "El grupo 1 comienza con el litio, el sodio y el potasio. Todos tienen un solo electrón externo, razón por la que reaccionan con tanta facilidad."
+  },
+  {
+   "q": "¿Cuál es el símbolo químico del plomo?",
+   "o": [
+    "Pb",
+    "Ld",
+    "Pl",
+    "Le"
+   ],
+   "c": 0,
+   "e": "Pb proviene del latín plumbum, de donde también viene la palabra plomería."
+  }
+ ],
+ "about": "The periodic table",
+ "lang": "es"
+}

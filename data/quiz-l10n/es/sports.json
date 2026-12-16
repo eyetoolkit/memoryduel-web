@@ -1,0 +1,301 @@
+{
+ "slug": "sports",
+ "title": "Trivia de deportes — 20 preguntas sobre reglas, récords y sedes",
+ "desc": "Trivia de deportes de 20 preguntas sobre las reglas que la gente recuerda a medias: número de jugadores, puntuación, distancias y las sedes que los acogen. Cada respuesta explicada.",
+ "eyebrow": "trivia de deportes",
+ "crumb": "Deportes",
+ "h1": "Trivia de deportes",
+ "intro": [
+  "El conocimiento deportivo es curiosamente desigual. Personas que ven partidos cada fin de semana pueden estar seguras de que un equipo de cricket tiene once jugadores y totalmente inseguras de cuántos puntos vale un touchdown, porque solo ven el número cuando ya está sumado.",
+  "Esta trivia va justo contra esa capa: las reglas y medidas que están debajo de los juegos. Tamaños de equipos, valores de puntuación, distancias y las sedes donde un deporte en particular se define esencialmente. Veinte preguntas, cada una explicada, para que una respuesta incorrecta te diga por qué el número es el que es.",
+  "La clave completa de respuestas está debajo de la trivia, seguida de lo que cubren las veinte preguntas y respuestas breves a las preguntas deportivas que la gente busca más."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Haz la trivia de deportes",
+ "coversTitle": "Qué cubre esta trivia",
+ "coversProse": [
+  "Cada respuesta aquí es una regla, no un resultado, y es a propósito: las preguntas de reglas no caducan y no se pueden discutir. Nada de 'quién ganó el año pasado', ni récords que una sola temporada pueda romper.",
+  "Donde dos deportes comparten un número —el fútbol y el cricket presentan once— las preguntas están escritas para hacer visible la diferencia, porque la razón por la que un equipo de cricket tiene once no es la misma que la de un equipo de fútbol."
+ ],
+ "covers": [
+  "Tamaños de equipos en deportes que no coinciden: once en fútbol y cricket, cinco en baloncesto, seis en una cancha de voleibol.",
+  "Valores de puntuación: seis puntos por un touchdown, tres strikes para un out, y la tacada máxima en snooker.",
+  "Distancias y tamaños: una piscina olímpica, un maratón y una vuelta de golf.",
+  "Sedes y eventos: Wimbledon, los primeros Juegos Olímpicos modernos en 1896 y la primera Copa del Mundo en 1930.",
+  "La capa olímpica —cada cuánto se celebran los Juegos y qué representan realmente los cinco aros."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Cuántos jugadores de un equipo están en la cancha en un partido de fútbol?",
+   "Once, incluido el portero. Un partido no puede continuar si alguno de los dos equipos baja de siete jugadores."
+  ],
+  [
+   "¿Cada cuánto se celebran los Juegos Olímpicos de verano?",
+   "Cada cuatro años. El intervalo se llama Olimpiada, y los Juegos de Invierno pasaron al mismo ciclo de cuatro años en 1994 para que ambos ya no cayeran el mismo año."
+  ],
+  [
+   "¿Cuánto mide un maratón?",
+   "42,195 kilómetros, o 26 millas y 385 yardas. La distancia tan extraña se fijó en los Juegos de Londres de 1908 y luego se estandarizó."
+  ],
+  [
+   "¿Por qué en tenis al cero se le llama 'love'?",
+   "Generalmente se explica como una derivación del francés 'l'oeuf', que significa huevo, por la forma de un cero, aunque la etimología no está clara. La historia alternativa, de que viene de jugar por amor, no tiene pruebas."
+  ],
+  [
+   "¿Cuál es la tacada máxima en snooker?",
+   "147, lograda embocando las quince rojas con negras y luego limpiando los colores. Una bola libre al inicio técnicamente puede llevar el máximo a 155."
+  ]
+ ],
+ "related": [
+  [
+   "football",
+   "Fútbol americano",
+   ""
+  ],
+  [
+   "soccer",
+   "Fútbol",
+   ""
+  ],
+  [
+   "geography",
+   "Geografía",
+   ""
+  ],
+  [
+   "countries",
+   "Países",
+   "20 preguntas"
+  ]
+ ],
+ "qz_t": "Sports Quiz",
+ "items": [
+  {
+   "q": "¿Cuántos jugadores de un equipo están en la cancha en un partido de fútbol?",
+   "o": [
+    "Doce",
+    "Once",
+    "Nueve",
+    "Diez"
+   ],
+   "c": 1,
+   "e": "Once, incluido el portero. Un equipo no puede continuar con menos de siete jugadores en la cancha."
+  },
+  {
+   "q": "¿Cada cuánto se celebran los Juegos Olímpicos de verano?",
+   "o": [
+    "Cada cinco años",
+    "Cada dos años",
+    "Cada tres años",
+    "Cada cuatro años"
+   ],
+   "c": 3,
+   "e": "Cada cuatro años, un periodo llamado Olimpiada. Los Juegos de Invierno pasaron a un ciclo desfasado en 1994 para que los dos eventos se alternen."
+  },
+  {
+   "q": "¿Cuántos jugadores de un equipo están en la cancha en baloncesto?",
+   "o": [
+    "Cinco",
+    "Seis",
+    "Siete",
+    "Cuatro"
+   ],
+   "c": 0,
+   "e": "Cinco. Un equipo debe tener cinco para comenzar un partido, pero si los jugadores se eliminan por faltas puede terminar con menos en lugar de perder por abandono."
+  },
+  {
+   "q": "En tenis, ¿cómo se llama una puntuación de cero?",
+   "o": [
+    "Nil",
+    "Blank",
+    "Duck",
+    "Love"
+   ],
+   "c": 3,
+   "e": "Love, probablemente del francés l'oeuf, huevo. Un juego sin puntos se llama love-all en lugar de cero-cero."
+  },
+  {
+   "q": "¿Cuántos hoyos se juegan en una vuelta estándar de golf?",
+   "o": [
+    "Nueve",
+    "Veinticuatro",
+    "Dieciocho",
+    "Doce"
+   ],
+   "c": 2,
+   "e": "Dieciocho. Un campo de nueve hoyos es media vuelta, por eso se llama los primeros o los últimos nueve."
+  },
+  {
+   "q": "¿Qué deporte se juega con un volante?",
+   "o": [
+    "Pádel",
+    "Tenis de mesa",
+    "Squash",
+    "Bádminton"
+   ],
+   "c": 3,
+   "e": "Bádminton. El volante está diseñado para desacelerar rápidamente, por eso el juego premia la delicadeza tanto como la potencia."
+  },
+  {
+   "q": "¿Cuánto mide una piscina olímpica de natación?",
+   "o": [
+    "50 metros",
+    "100 metros",
+    "25 metros",
+    "40 metros"
+   ],
+   "c": 0,
+   "e": "Cincuenta metros en piscina larga. Las piscinas de curso corto miden 25 metros, y los récords mundiales se registran por separado para cada una."
+  },
+  {
+   "q": "¿Cuántos jugadores tiene un equipo de cricket sobre el campo?",
+   "o": [
+    "Once",
+    "Nueve",
+    "Doce",
+    "Diez"
+   ],
+   "c": 0,
+   "e": "Once por equipo. Un duodécimo hombre puede fildear como suplente, pero en la mayoría de los formatos no puede batear ni lanzar."
+  },
+  {
+   "q": "¿Qué país ganó la primera Copa Mundial de la FIFA, celebrada en 1930?",
+   "o": [
+    "Brasil",
+    "Uruguay",
+    "Italia",
+    "Argentina"
+   ],
+   "c": 1,
+   "e": "Uruguay, que la organizó y venció a Argentina en la final. Ganó también en 1950, de nuevo en casa."
+  },
+  {
+   "q": "¿Cuál es la tacada máxima en una manga estándar de snooker?",
+   "o": [
+    "140",
+    "155",
+    "100",
+    "147"
+   ],
+   "c": 3,
+   "e": "147 — quince rojas seguidas cada una de una negra, y luego los seis colores. Una bola libre concedida antes de la primera roja técnicamente puede elevar el máximo a 155."
+  },
+  {
+   "q": "¿Cuántos puntos vale un touchdown en fútbol americano?",
+   "o": [
+    "Tres",
+    "Seis",
+    "Siete",
+    "Cinco"
+   ],
+   "c": 1,
+   "e": "Seis puntos, y el intento de punto extra posterior hace que el total habitual sea siete. Un gol de campo vale tres."
+  },
+  {
+   "q": "¿Qué deporte se juega en Wimbledon?",
+   "o": [
+    "Remo",
+    "Croquet",
+    "Golf",
+    "Tenis"
+   ],
+   "c": 3,
+   "e": "Tenis, sobre hierba —el único Grand Slam que aún se juega sobre esa superficie. El torneo se celebra desde 1877."
+  },
+  {
+   "q": "¿Cuántos aros hay en la bandera olímpica?",
+   "o": [
+    "Seis",
+    "Siete",
+    "Cinco",
+    "Cuatro"
+   ],
+   "c": 2,
+   "e": "Cinco, uno por cada continente habitado según se contaban en 1913: África, Asia, Europa, América y Oceanía."
+  },
+  {
+   "q": "¿Cuántos strikes hacen un out en béisbol?",
+   "o": [
+    "Cinco",
+    "Cuatro",
+    "Tres",
+    "Dos"
+   ],
+   "c": 2,
+   "e": "Tres strikes. Un falta con dos strikes no cuenta como el tercero salvo que sea atrapado."
+  },
+  {
+   "q": "¿Cuál es la distancia oficial de un maratón?",
+   "o": [
+    "40 kilómetros",
+    "45 kilómetros",
+    "50 kilómetros",
+    "42,195 kilómetros"
+   ],
+   "c": 3,
+   "e": "42,195 kilómetros, o 26 millas y 385 yardas, fijados tras los Juegos Olímpicos de Londres de 1908 y estandarizados en 1921."
+  },
+  {
+   "q": "¿Qué aparato de gimnasia lleva el nombre de un caballo?",
+   "o": [
+    "Anillas",
+    "Barras paralelas",
+    "Caballo con arcos",
+    "Salto"
+   ],
+   "c": 2,
+   "e": "El caballo con arcos, llamado así por las asas que recuerdan a una silla de montar. En competición de élite solo lo usan los hombres."
+  },
+  {
+   "q": "¿En qué ciudad se celebraron los primeros Juegos Olímpicos modernos en 1896?",
+   "o": [
+    "Roma",
+    "París",
+    "Londres",
+    "Atenas"
+   ],
+   "c": 3,
+   "e": "Atenas. París fue sede de los segundos Juegos en 1900, que se celebraron junto a la Exposición Universal y duraron meses."
+  },
+  {
+   "q": "¿Cuántos jugadores de un equipo están en la cancha en voleibol?",
+   "o": [
+    "Cinco",
+    "Seis",
+    "Nueve",
+    "Siete"
+   ],
+   "c": 1,
+   "e": "Seis. El vóley playa usa dos por equipo, por eso las dos versiones parecen deportes diferentes."
+  },
+  {
+   "q": "¿Qué deporte se llama tradicionalmente 'el deporte de los reyes'?",
+   "o": [
+    "Hípica",
+    "Tiro con arco",
+    "Esgrima",
+    "Polo"
+   ],
+   "c": 0,
+   "e": "La hípica, por el costo de criar y mantener pura sangre. El polo también reclama la frase, de ahí la confusión."
+  },
+  {
+   "q": "¿Cuántos asaltos tiene un combate de boxeo de campeonato moderno?",
+   "o": [
+    "Doce",
+    "Veinte",
+    "Quince",
+    "Diez"
+   ],
+   "c": 0,
+   "e": "Doce en los combates de campeonato masculinos. Quince era lo estándar hasta los años 80, cuando se cambiaron las reglas tras una serie de muertes en el ring."
+  }
+ ],
+ "about": "Sports",
+ "lang": "es"
+}

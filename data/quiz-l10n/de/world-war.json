@@ -1,0 +1,323 @@
+{
+ "slug": "world-war",
+ "title": "World War 2 Quiz — 22 Fragen zu Schlachten, Daten & Anführern (mit Antworten)",
+ "desc": "22-Fragen-Quiz zum Zweiten Weltkrieg: die Daten, die Schlachten am Wendepunkt, die Anführer und die Decknamen. Jede Antwort erklärt, vollständiger Lösungsschlüssel auf der Seite.",
+ "eyebrow": "Geschichtsquiz",
+ "crumb": "Zweiter Weltkrieg",
+ "h1": "World War 2 Quiz",
+ "intro": [
+  "Der Zweite Weltkrieg ist das am besten dokumentierte Ereignis der neueren Geschichte, was ihn leicht erkennbar und überraschend schwer präzise zu datieren macht. Die meisten kennen 1945 und den D-Day; weit weniger können Midway, Stalingrad oder die Potsdamer Konferenz ohne Überlegen auf einer Zeitleiste einordnen.",
+  "Dieses Quiz hat 22 Fragen aus beiden Kriegsschauplätzen — Europa und Pazifik — mit Schwerpunkt auf den Momenten, die den Verlauf des Krieges änderten, statt auf Truppenstärken, an die sich niemand erinnern kann.",
+  "Jede Antwort enthält eine einzeilige Erklärung mit Jahreszahl, sodass der Lösungsschlüssel zugleich eine kompakte Zeitleiste ist. Er befindet sich direkt unter dem Quiz."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "8 easy · 7 medium · 7 hard"
+ ],
+ "playHeading": "Machen Sie das World War 2 Quiz",
+ "coversTitle": "Was dieses Quiz behandelt",
+ "coversProse": [
+  "Die Fragen verteilen sich etwa im Verhältnis zwei zu eins auf den europäischen und den pazifischen Kriegsschauplatz, was dem entspricht, wie der Krieg an den meisten Schulen gelehrt wird — aber die Pazifik-Fragen sind kein Nachgedanke, denn Midway und der Inselfeldzug entscheiden mehrere der schwierigeren Fragen.",
+  "Hier hängt nichts vom Auswendiglernen von Opferzahlen ab. Wo eine Zahl eine Rolle spielt, ist es ein Datum, und die Erklärung liefert den Kontext, der das Datum haften lässt."
+ ],
+ "covers": [
+  "Die Zeitleiste: 1939 in Polen, 1940 über Britannien, 1941 in Pearl Harbor, 1944 in der Normandie, 1945 in Potsdam.",
+  "Wendepunkte: Stalingrad an der Ostfront, Midway im Pazifik und warum Historiker genau diese beiden hervorheben.",
+  "Die Anführer: Hitler, Churchill, Roosevelt, Stalin und wer davon während des Krieges die Seiten wechselte.",
+  "Decknamen und Organisationen: Operation Overlord, die Luftwaffe, die Gestapo, das Manhattan-Projekt.",
+  "Das Kriegsende: die beiden Atombombenabwürfe, die Kapitulation Deutschlands und Japans und die Besatzung Deutschlands."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Wann begann und endete der Zweite Weltkrieg?",
+   "In Europa begann er am 1. September 1939 mit dem deutschen Überfall auf Polen und endete am 8. Mai 1945 mit der Kapitulation Deutschlands. Im Pazifik endete er am 2. September 1945, nach den Atombombenabwürfen auf Hiroshima und Nagasaki und der Kapitulation Japans."
+  ],
+  [
+   "Wann trat die Vereinigten Staaten in den Krieg ein?",
+   "Am 8. Dezember 1941, einen Tag nach Japans Angriff auf Pearl Harbor. Die Vereinigten Staaten erklärten Japan an diesem Tag den Krieg, und Deutschland erklärte den Vereinigten Staaten vier Tage später den Krieg."
+  ],
+  [
+   "Welche Länder waren die Achsenmächte?",
+   "Deutschland, Italien und Japan waren die drei wichtigsten Achsenmächte. Ungarn, Rumänien, Bulgarien und mehrere andere traten der Achse zu verschiedenen Zeitpunkten bei oder wurden in sie eingegliedert."
+  ],
+  [
+   "Warum war Stalingrad ein Wendepunkt?",
+   "Die Einkesselung und Kapitulation der deutschen 6. Armee Anfang 1943 beendete jede realistische Chance Deutschlands, die Sowjetunion zu besiegen, und von da an verlagerte sich die Ostfront fast ununterbrochen nach Westen."
+  ],
+  [
+   "Wie unterscheidet sich dieses Quiz von einem Quiz zum Ersten Weltkrieg?",
+   "Es deckt nur 1939 bis 1945 ab. Fragen zum Versailler Vertrag, zu den Mittelmächten oder zum Attentat von Sarajevo 1914 gehören zum Ersten Weltkrieg und sind hier bewusst ausgeschlossen."
+  ]
+ ],
+ "related": [
+  [
+   "us-presidents",
+   "US-Präsidenten",
+   "20 Fragen"
+  ],
+  [
+   "us-states",
+   "US-Bundesstaaten",
+   "24 Fragen"
+  ],
+  [
+   "ancient-history",
+   "Alte Geschichte",
+   ""
+  ],
+  [
+   "periodic-table",
+   "Periodensystem",
+   ""
+  ]
+ ],
+ "qz_t": "World War 2 Quiz",
+ "items": [
+  {
+   "q": "In welchem Jahr begann der Zweite Weltkrieg in Europa?",
+   "o": [
+    "1939",
+    "1941",
+    "1938",
+    "1937"
+   ],
+   "c": 0,
+   "e": "Deutschland überfiel Polen am 1. September 1939, und Britannien und Frankreich erklärten zwei Tage später den Krieg."
+  },
+  {
+   "q": "Der deutsche Überfall auf welches Land löste die Kriegserklärung Großbritanniens aus?",
+   "o": [
+    "Tschechoslowakei",
+    "Frankreich",
+    "Belgien",
+    "Polen"
+   ],
+   "c": 3,
+   "e": "Großbritannien und Frankreich hatten die polnische Unabhängigkeit garantiert, sodass der Überfall am 1. September 1939 sie zum Handeln zwang."
+  },
+  {
+   "q": "In welchem Jahr griff Japan Pearl Harbor an?",
+   "o": [
+    "1939",
+    "1942",
+    "1940",
+    "1941"
+   ],
+   "c": 3,
+   "e": "Der Angriff erfolgte am 7. Dezember 1941 und brachte die Vereinigten Staaten am folgenden Tag in den Krieg."
+  },
+  {
+   "q": "An welchem Datum fanden die D-Day-Landungen statt?",
+   "o": [
+    "6. Juni 1944",
+    "6. Juni 1943",
+    "1. Mai 1945",
+    "11. November 1944"
+   ],
+   "c": 0,
+   "e": "Die Landungen in der Normandie am 6. Juni 1944 waren die größte Seeinvasion der Geschichte und eröffneten die Westfront."
+  },
+  {
+   "q": "Wer war während des Krieges der Anführer Nazi-Deutschlands?",
+   "o": [
+    "Heinrich Himmler",
+    "Hermann Göring",
+    "Adolf Hitler",
+    "Joseph Goebbels"
+   ],
+   "c": 2,
+   "e": "Hitler war ab 1933 Kanzler und nahm 1934 den Titel Führer an; er bekleidete beide Ämter bis zu seinem Suizid 1945."
+  },
+  {
+   "q": "Wer war den Großteil des Krieges britischer Premierminister?",
+   "o": [
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Winston Churchill",
+    "Anthony Eden"
+   ],
+   "c": 2,
+   "e": "Churchill wurde im Mai 1940 Premierminister und führte das Land bis Juli 1945, als Attlee ihn ablöste, bevor der Krieg im Pazifik endete."
+  },
+  {
+   "q": "Welche Schlacht gilt gemeinhin als Wendepunkt der Ostfront?",
+   "o": [
+    "Stalingrad",
+    "Kursk",
+    "Moskau",
+    "Berlin"
+   ],
+   "c": 0,
+   "e": "Die deutsche 6. Armee kapitulierte im Februar 1943 in Stalingrad, nachdem sie den Winter über eingekesselt gewesen war."
+  },
+  {
+   "q": "Welche zwei japanischen Städte wurden von Atombomben getroffen?",
+   "o": [
+    "Kyoto und Nagasaki",
+    "Hiroshima und Nagasaki",
+    "Tokio und Osaka",
+    "Hiroshima und Osaka"
+   ],
+   "c": 1,
+   "e": "Hiroshima wurde am 6. August 1945 bombardiert und Nagasaki am 9. August 1945, sechs Tage bevor Japan seine Kapitulation verkündete."
+  },
+  {
+   "q": "In welchem Jahr endete der Zweite Weltkrieg?",
+   "o": [
+    "1943",
+    "1945",
+    "1946",
+    "1944"
+   ],
+   "c": 1,
+   "e": "Deutschland kapitulierte im Mai 1945 und Japan im September 1945, womit der Krieg auf beiden Kriegsschauplätzen endete."
+  },
+  {
+   "q": "Wie lautete der Deckname für die alliierte Invasion in der Normandie?",
+   "o": [
+    "Operation Market Garden",
+    "Operation Overlord",
+    "Operation Barbarossa",
+    "Operation Torch"
+   ],
+   "c": 1,
+   "e": "Overlord war der Invasionsplan selbst; die See- und Luftlandeoperation am 6. Juni trug den Decknamen Neptune."
+  },
+  {
+   "q": "Wie hieß die deutsche Luftwaffe?",
+   "o": [
+    "Kriegsmarine",
+    "Wehrmacht",
+    "Luftwaffe",
+    "Waffen-SS"
+   ],
+   "c": 2,
+   "e": "Die Luftwaffe war der Luftzweig, während die Wehrmacht die Streitkräfte insgesamt und die Kriegsmarine die Marine war."
+  },
+  {
+   "q": "Wer war den Großteil des Zweiten Weltkriegs US-Präsident?",
+   "o": [
+    "Herbert Hoover",
+    "Harry Truman",
+    "Dwight Eisenhower",
+    "Franklin D. Roosevelt"
+   ],
+   "c": 3,
+   "e": "Roosevelt führte das Land von 1933 bis zu seinem Tod im April 1945, weniger als vier Wochen vor Deutschlands Kapitulation. Danach übernahm Truman."
+  },
+  {
+   "q": "Welche drei Länder bildeten den Kern der Achsenallianz?",
+   "o": [
+    "Deutschland, Italien, Japan",
+    "Deutschland, Japan, Spanien",
+    "Italien, Japan, Ungarn",
+    "Deutschland, Österreich, Italien"
+   ],
+   "c": 0,
+   "e": "Der Dreimächtepakt von September 1940 formalisierte die Allianz zwischen Deutschland, Italien und Japan."
+  },
+  {
+   "q": "In welchem Jahr wurde die Luftschlacht um England ausgetragen?",
+   "o": [
+    "1940",
+    "1939",
+    "1941",
+    "1942"
+   ],
+   "c": 0,
+   "e": "Der Luftkrieg lief von Juli bis Oktober 1940, und sein Scheitern bewog Deutschland, die Pläne zur Invasion Großbritanniens aufzugeben."
+  },
+  {
+   "q": "Wie hieß die Geheimpolizei der Nazis?",
+   "o": [
+    "Gestapo",
+    "KGB",
+    "Stasi",
+    "SS-Reichssicherheitshauptamt"
+   ],
+   "c": 0,
+   "e": "Die Gestapo war die Geheime Staatspolizei, gegründet 1933 und ab 1936 unter Heinrich Himmler geführt."
+  },
+  {
+   "q": "Welche Konferenz 1945 fand nach Deutschlands Kapitulation statt, um die Bedingungen seiner Besatzung festzulegen?",
+   "o": [
+    "Casablanca",
+    "Jalta",
+    "Potsdam",
+    "Teheran"
+   ],
+   "c": 2,
+   "e": "Auf der Konferenz von Potsdam, im Juli und August 1945, wurden die Grundsätze für das besetzte Deutschland vereinbart — Entnazifizierung, Demilitarisierung und Dezentralisierung. Die vier Zonen selbst waren zuvor von der Europäischen Beratenden Kommission ausgearbeitet und in Jalta bestätigt worden."
+  },
+  {
+   "q": "Welche Schlacht 1942 gilt als Wendepunkt im Pazifik?",
+   "o": [
+    "Iwo Jima",
+    "Guadalcanal",
+    "Midway",
+    "Okinawa"
+   ],
+   "c": 2,
+   "e": "In Midway verlor Japan im Juni 1942 vier Flottenträger, was seine Fähigkeit zur Offensive im Pazifik beendete."
+  },
+  {
+   "q": "Wie wird der systematische Mord an den europäischen Juden durch Nazi-Deutschland genannt?",
+   "o": [
+    "Der Holocaust",
+    "Der Terror",
+    "Die Endlösung von 1943",
+    "Die Große Säuberung"
+   ],
+   "c": 0,
+   "e": "Der Holocaust tötete rund sechs Millionen Juden sowie Millionen Roma, Menschen mit Behinderung und andere, die das Regime als unerwünscht einstufte."
+  },
+  {
+   "q": "Welche Stadt wurde während des Krieges fast 900 Tage belagert?",
+   "o": [
+    "Leningrad",
+    "Kiew",
+    "Sewastopol",
+    "Moskau"
+   ],
+   "c": 0,
+   "e": "Die Belagerung Leningrads dauerte von September 1941 bis Januar 1944, und die Zahl der zivilen Opfer lag in den Hunderttausenden."
+  },
+  {
+   "q": "In welchem Jahr kapitulierte Italien gegenüber den Alliierten?",
+   "o": [
+    "1942",
+    "1944",
+    "1941",
+    "1943"
+   ],
+   "c": 3,
+   "e": "Italien verkündete im September 1943 einen Waffenstillstand, nach den alliierten Landungen auf Sizilien. Deutschland besetzte daraufhin Norditalien und kämpfte weiter."
+  },
+  {
+   "q": "Welches Land überfiel Deutschland im Juni 1941 und eröffnete damit die Ostfront?",
+   "o": [
+    "Die Sowjetunion",
+    "Jugoslawien",
+    "Frankreich",
+    "Griechenland"
+   ],
+   "c": 0,
+   "e": "Unternehmen Barbarossa begann am 22. Juni 1941 und umfasste schließlich mehr Truppen als jeder andere Kriegsschauplatz des Krieges."
+  },
+  {
+   "q": "Wie hieß das alliierte Programm zum Bau einer Atombombe?",
+   "o": [
+    "Die Tube Alloys Group",
+    "Operation Alsos",
+    "Das Manhattan-Projekt",
+    "Projekt Trinity"
+   ],
+   "c": 2,
+   "e": "Das Manhattan-Projekt lief ab 1942 und produzierte die in Hiroshima und Nagasaki eingesetzten Waffen. Trinity war der Name des ersten Tests."
+  }
+ ],
+ "about": "World War II",
+ "lang": "de"
+}

@@ -1,0 +1,301 @@
+{
+ "slug": "movies",
+ "title": "Cuestionario de cine — 20 preguntas sobre directores, actores y frases",
+ "desc": "Cuestionario de cine de 20 preguntas: quién lo dirigió, quién actuó y de qué película es la frase. Respuestas explicadas en la página, sin necesidad de registrarse.",
+ "eyebrow": "cuestionario de cine",
+ "crumb": "Películas",
+ "h1": "Cuestionario de cine",
+ "intro": [
+  "La trivia de cine se divide en tres tipos de memoria, y este cuestionario pone a prueba las tres. Está la pregunta del director — quién estaba detrás de la cámara. Está la pregunta del reparto — quién estaba delante de ella. Y está la pregunta de la frase, donde cuatro palabras bastan para identificar una película entera.",
+  "Las preguntas evitan las fechas de estreno y las taquillas, porque son los datos que envejecen y los que generan discusiones. Lo que queda es lo que uno sabe o no sabe: la nave de Han Solo, la primera película completamente animada por ordenador, el actor que ganó un Óscar póstumo por una película de Batman.",
+  "La clave de respuestas completa está debajo del cuestionario, seguida del terreno que cubren las veinte preguntas y respuestas breves a las preguntas que la gente busca más sobre estas películas."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Haz el cuestionario de cine",
+ "coversTitle": "Qué cubre este cuestionario",
+ "coversProse": [
+  "Nada aquí depende de una cifra que cambia. Sin presupuestos, sin récords de taquilla, sin 'la película más taquillera de la historia' — esas respuestas cambian cada pocos años y hacen que un cuestionario parezca estropeado cuando lo hacen.",
+  "La vía difícil se apoya en el oficio más que en la fama: quién dirigió realmente una película que la gente asume que dirigió otra persona, y en qué año se pronunció por primera vez una frase en lugar de qué película es la más citada."
+ ],
+ "covers": [
+  "Directores y sus películas emblemáticas: Tarantino, Spielberg, Cameron, Nolan, Jackson, Hitchcock y los Wachowski.",
+  "Reparto: quién interpretó a Jack Dawson, Hermione Granger, el T-800, James Bond en 2006 y al Joker en 2008.",
+  "Frases y de dónde vienen — 'La vida es como una caja de chocolates' y 'Te miramos volver' ('Here's looking at you, kid').",
+  "Hitos: la primera película completamente animada por ordenador y la película a la que se atribuye la invención del blockbuster de verano.",
+  "Elementos de las sagas: la nave de Han Solo, la película de Star Wars con la famosa revelación y el estudio detrás de Toy Story."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Quién dirigió Pulp Fiction?",
+   "Quentin Tarantino, en 1994. Fue su segundo largometraje tras Reservoir Dogs y ganó la Palma de Oro en Cannes."
+  ],
+  [
+   "¿Qué película usó por primera vez la animación por ordenador para un largometraje completo?",
+   "Toy Story, estrenada por Pixar en 1995. Todos los largometrajes animados anteriores estaban dibujados o rodados fotograma a fotograma a mano."
+  ],
+  [
+   "¿Quién interpretó al Joker en The Dark Knight?",
+   "Heath Ledger, quien ganó un Premio de la Academia póstumo por el papel. Murió en enero de 2008, antes del estreno de la película."
+  ],
+  [
+   "¿Quién dirigió la trilogía de El Señor de los Anillos?",
+   "Peter Jackson, que rodó las tres películas a la vez en Nueva Zelanda. La trilogía se estrenó entre 2001 y 2003."
+  ],
+  [
+   "¿Cómo se llama la nave espacial de Han Solo?",
+   "El Halcón Milenario, una cargo YT-1300 modificada. Aparece por primera vez en Una Nueva Esperanza y se dice que hizo la Carrera Kessel en menos de doce parsecs."
+  ]
+ ],
+ "related": [
+  [
+   "film",
+   "Cine",
+   ""
+  ],
+  [
+   "harry-potter",
+   "Harry Potter",
+   "22 preguntas"
+  ],
+  [
+   "tv-shows",
+   "Series de TV",
+   ""
+  ],
+  [
+   "marvel",
+   "Marvel",
+   "20 preguntas"
+  ]
+ ],
+ "qz_t": "Movie Quiz",
+ "items": [
+  {
+   "q": "¿Quién dirigió la película Pulp Fiction de 1994?",
+   "o": [
+    "Martin Scorsese",
+    "David Fincher",
+    "Quentin Tarantino",
+    "Los hermanos Coen"
+   ],
+   "c": 2,
+   "e": "Pulp Fiction fue el segundo largometraje de Tarantino y ganó la Palma de Oro en Cannes antes de convertirse en una referencia de culto."
+  },
+  {
+   "q": "¿Qué película de Steven Spielberg de 1975 está acreditada con la invención del blockbuster de verano?",
+   "o": [
+    "Tiburón",
+    "Encuentros en la tercera fase",
+    "En busca del arca perdida",
+    "E.T."
+   ],
+   "c": 0,
+   "e": "Tiburón se estrenó ampliamente en el verano de 1975 y demostró que una película podía ganar la mayor parte de su dinero en pocas semanas en lugar de a lo largo de meses."
+  },
+  {
+   "q": "¿Quién dirigió Avatar, estrenada en 2009?",
+   "o": [
+    "James Cameron",
+    "Peter Jackson",
+    "Ridley Scott",
+    "Christopher Nolan"
+   ],
+   "c": 0,
+   "e": "James Cameron escribió y dirigió Avatar, y regresó para las secuelas décadas más tarde tras desarrollar la tecnología de captura submarina."
+  },
+  {
+   "q": "¿Quién dirigió Origen (Inception), estrenada en 2010?",
+   "o": [
+    "Christopher Nolan",
+    "Darren Aronofsky",
+    "Alfonso Cuarón",
+    "Denis Villeneuve"
+   ],
+   "c": 0,
+   "e": "Origen fue escrita y dirigida por Christopher Nolan, quien había propuesto la idea una década antes de poder llevarla a cabo."
+  },
+  {
+   "q": "¿Qué película contiene la frase 'La vida es como una caja de chocolates'?",
+   "o": [
+    "Rain Man",
+    "Forrest Gump",
+    "Sueños de libertad (The Shawshank Redemption)",
+    "Big"
+   ],
+   "c": 1,
+   "e": "Tom Hanks la dice como Forrest en un banco del parque. La frase a menudo se cita mal como 'La vida es una caja de chocolates'."
+  },
+  {
+   "q": "¿Quién interpretó a Jack Dawson en la película Titanic de 1997?",
+   "o": [
+    "Leonardo DiCaprio",
+    "Matt Damon",
+    "Johnny Depp",
+    "Brad Pitt"
+   ],
+   "c": 0,
+   "e": "Leonardo DiCaprio interpretó a Jack junto a Kate Winslet como Rose. Matthew McConaughey estuvo entre los considerados para el papel."
+  },
+  {
+   "q": "¿Quién dirigió la trilogía de El Señor de los Anillos?",
+   "o": [
+    "Guillermo del Toro",
+    "Ridley Scott",
+    "George Lucas",
+    "Peter Jackson"
+   ],
+   "c": 3,
+   "e": "Peter Jackson rodó las tres películas en una sola producción continua en Nueva Zelanda entre 1999 y 2000."
+  },
+  {
+   "q": "¿Qué película ganó el Óscar a la Mejor Película en los premios de 1995, correspondientes a las películas de 1994?",
+   "o": [
+    "Sueños de libertad (The Shawshank Redemption)",
+    "Pulp Fiction",
+    "Quiz Show",
+    "Forrest Gump"
+   ],
+   "c": 3,
+   "e": "Forrest Gump se llevó la Mejor Película. Pulp Fiction ganó el premio al guion original pero perdió el premio principal."
+  },
+  {
+   "q": "¿Quién interpretó al T-800 en la película The Terminator de 1984?",
+   "o": [
+    "Sylvester Stallone",
+    "Dolph Lundgren",
+    "Jean-Claude Van Damme",
+    "Arnold Schwarzenegger"
+   ],
+   "c": 3,
+   "e": "Arnold Schwarzenegger interpretó al Terminator. Cameron consideró a O. J. Simpson para el papel y descartó la idea, juzgando que al público le caía demasiado bien para aceptarlo como un asesino despiadado."
+  },
+  {
+   "q": "¿Quién interpretó a James Bond en Casino Royale, estrenada en 2006?",
+   "o": [
+    "Sean Connery",
+    "Timothy Dalton",
+    "Daniel Craig",
+    "Pierce Brosnan"
+   ],
+   "c": 2,
+   "e": "La primera película de Bond de Daniel Craig fue un reinicio de la serie, y abría con la pelea del baño en blanco y negro que definió su versión."
+  },
+  {
+   "q": "¿Cómo se llama la nave espacial de Han Solo en Star Wars?",
+   "o": [
+    "Halcón Milenario",
+    "Tantive IV",
+    "Naboo Royal",
+    "Slave I"
+   ],
+   "c": 0,
+   "e": "El Halcón Milenario es una cargo YT-1300 fuertemente modificada. La frase de los 'doce parsecs' es un famoso error de unidades — un parsec mide distancia, no tiempo — que historias posteriores explicaron como una ruta más corta en lugar de una nave más rápida."
+  },
+  {
+   "q": "¿En qué película de Star Wars Darth Vader revela que es el padre de Luke?",
+   "o": [
+    "Una Nueva Esperanza",
+    "El Imperio Contraataca",
+    "El Retorno del Jedi",
+    "La Venganza de los Sith"
+   ],
+   "c": 1,
+   "e": "La revelación llega al final de El Imperio Contraataca, en una película que dedica la mayor parte de su duración a separar a los héroes."
+  },
+  {
+   "q": "¿Quién dirigió Matrix, estrenada en 1999?",
+   "o": [
+    "Alex Proyas",
+    "Paul Verhoeven",
+    "Los Wachowski",
+    "Luc Besson"
+   ],
+   "c": 2,
+   "e": "Lana y Lilly Wachowski la escribieron y dirigieron. Habían propuesto la idea con un guion ilustrado estilo cómic antes de que alguien quisiera financiarla."
+  },
+  {
+   "q": "¿Qué estudio produjo Toy Story, la primera película completamente animada por ordenador?",
+   "o": [
+    "DreamWorks",
+    "Pixar",
+    "Disney",
+    "Illumination"
+   ],
+   "c": 1,
+   "e": "Toy Story fue el primer largometraje de Pixar, estrenado en 1995. Disney la distribuyó y más tarde compró el estudio por completo."
+  },
+  {
+   "q": "¿Quién interpretó al Joker en The Dark Knight, estrenada en 2008?",
+   "o": [
+    "Heath Ledger",
+    "Jack Nicholson",
+    "Joaquin Phoenix",
+    "Jared Leto"
+   ],
+   "c": 0,
+   "e": "Heath Ledger ganó un Premio de la Academia póstumo por el papel. Murió en enero de 2008, seis meses antes del estreno de la película."
+  },
+  {
+   "q": "¿Qué película contiene la frase 'Aquí la tienes, chaval' ('Here's looking at you, kid')?",
+   "o": [
+    "Lo que el viento se llevó",
+    "Casablanca",
+    "El halcón maltés",
+    "Encadenados"
+   ],
+   "c": 1,
+   "e": "Humphrey Bogart se la dice a Ingrid Bergman en Casablanca. Bogart afirmó que la frase venía de una expresión que usaba en la mesa de póker, aunque aparece en el guion acreditado a los guionistas."
+  },
+  {
+   "q": "¿Quién dirigió la película Psicosis de 1960?",
+   "o": [
+    "Alfred Hitchcock",
+    "Orson Welles",
+    "Fritz Lang",
+    "Billy Wilder"
+   ],
+   "c": 0,
+   "e": "Hitchcock rodó Psicosis con un presupuesto de televisión e insistió en que los cines no admitiesen a nadie después de que la película hubiera empezado, para proteger la escena de la ducha."
+  },
+  {
+   "q": "¿Qué actriz interpretó a Hermione Granger en las películas de Harry Potter?",
+   "o": [
+    "Emma Watson",
+    "Emma Stone",
+    "Keira Knightley",
+    "Carey Mulligan"
+   ],
+   "c": 0,
+   "e": "Emma Watson interpretó a Hermione en las ocho películas, empezando en 2001 cuando tenía once años."
+  },
+  {
+   "q": "¿Quién interpretó a Vito Corleone en El Padrino, estrenada en 1972?",
+   "o": [
+    "Al Pacino",
+    "James Caan",
+    "Robert De Niro",
+    "Marlon Brando"
+   ],
+   "c": 3,
+   "e": "Marlon Brando interpretó al Vito mayor; Robert De Niro interpretó al mismo personaje de joven en la Parte II, y también ganó un Óscar por ello."
+  },
+  {
+   "q": "¿Quién dirigió Ciudadano Kane, estrenada en 1941?",
+   "o": [
+    "Orson Welles",
+    "John Ford",
+    "Frank Capra",
+    "Howard Hawks"
+   ],
+   "c": 0,
+   "e": "Ciudadano Kane fue el primer largometraje de Orson Welles, hecho cuando tenía veinticinco años tras llegar desde la radio y el teatro."
+  }
+ ],
+ "about": "Movie trivia",
+ "lang": "es"
+}

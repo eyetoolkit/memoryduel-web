@@ -1,0 +1,301 @@
+{
+ "slug": "countries",
+ "title": "Quiz de Países del Mundo — 20 Preguntas con Respuestas",
+ "desc": "Quiz de 20 preguntas sobre países del mundo: los más grandes, los más pequeños, los que no tienen ríos y la ciudad situada en dos continentes. Cada respuesta explicada, clave completa en la página.",
+ "eyebrow": "quiz de geografía mundial",
+ "crumb": "Países",
+ "h1": "Quiz de Países del Mundo",
+ "intro": [
+  "Los quizzes de países suelen ser un test de memoria disfrazado de geografía: nombra la capital, nombra la bandera, nombra la moneda. Este se basa en los datos que realmente se quedan grabados — los extremos, las excepciones y las fronteras que sorprenden a la gente.",
+  "Eso significa preguntas como qué país es también un continente, cuál no tiene ríos permanentes en absoluto y qué dos países sudamericanos no toca Brasil. Veinte preguntas, cada una con explicación, así que una respuesta incorrecta te enseña el motivo y no solo el nombre.",
+  "La clave completa de respuestas está debajo del quiz, seguida de lo que cubren las veinte preguntas y respuestas breves a las preguntas que la gente hace con más frecuencia sobre los países y sus fronteras."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Haz el quiz de países",
+ "coversTitle": "Qué cubre este quiz",
+ "coversProse": [
+  "Cada pregunta aquí se puede verificar con un atlas, y ese es el punto: un quiz de países debe ser infalible ante respuestas erróneas. Cuando las fuentes no coinciden — el número de Estados sin litoral, por ejemplo — la pregunta está redactada para que la respuesta no dependa de esa discrepancia.",
+  "Varias preguntas están escritas como trampas a propósito. El país más grande no es el más poblado, la capital de Australia no es su ciudad más grande, y el país con más volcanes no es el que tiene más montañas."
+ ],
+ "covers": [
+  "Los extremos de tamaño: el país más grande por superficie, el más pequeño y el más grande sin litoral.",
+  "Continentes y costas: qué país es también un continente, quién tiene la costa más larga y qué continente tiene más países.",
+  "Fronteras que vale la pena conocer: la frontera terrestre compartida más larga del mundo y los dos países sudamericanos que no limitan con Brasil.",
+  "Registros físicos que también son datos de países: el país con más volcanes, la selva tropical más grande y el que no tiene ríos permanentes.",
+  "Capitales y continentes que confunden a la gente — la capital australiana que no es Sídney, el país africano con mayor población."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Cuál es el país más grande del mundo?",
+   "Rusia, con unos 17,1 millones de kilómetros cuadrados. Es casi el doble del tamaño de Canadá, el segundo más grande, y abarca once husos horarios."
+  ],
+  [
+   "¿Cuál es el país más pequeño del mundo?",
+   "La Ciudad del Vaticano, con aproximadamente 0,49 kilómetros cuadrados y una población de unos cientos de habitantes. Mónaco es el segundo y Nauru el tercero por superficie."
+  ],
+  [
+   "¿Qué país es también un continente?",
+   "Australia. Es el único país cuyo territorio cubre un continente entero, por eso 'Australia' puede referirse al país o a la masa terrestre según quién hable."
+  ],
+  [
+   "¿Cuántos países hay en el mundo?",
+   "193 Estados miembros de las Naciones Unidas, más dos Estados observadores — la Santa Sede y Palestina. Dependiendo de cómo se cuenten los territorios en disputa, la cifra citada oscila entre 193 y 197."
+  ],
+  [
+   "¿Qué país tiene la costa más larga?",
+   "Canadá, con aproximadamente 202.000 kilómetros. La cifra es tan grande porque incluye el archipiélago ártico, donde la costa está fragmentada en miles de islas."
+  ]
+ ],
+ "related": [
+  [
+   "capitals",
+   "Capitales del mundo",
+   "22 preguntas"
+  ],
+  [
+   "geography",
+   "Geografía",
+   ""
+  ],
+  [
+   "flags",
+   "Banderas del mundo",
+   "20 preguntas"
+  ],
+  [
+   "us-states",
+   "Estados de EE. UU.",
+   "24 preguntas"
+  ]
+ ],
+ "qz_t": "Countries of the World Quiz",
+ "items": [
+  {
+   "q": "¿Qué país es el más grande del mundo por superficie terrestre?",
+   "o": [
+    "Estados Unidos",
+    "China",
+    "Canadá",
+    "Rusia"
+   ],
+   "c": 3,
+   "e": "Rusia cubre unos 17,1 millones de kilómetros cuadrados, casi el doble del área de Canadá, que ocupa el segundo lugar."
+  },
+  {
+   "q": "¿Qué país es el más pequeño del mundo por superficie?",
+   "o": [
+    "Ciudad del Vaticano",
+    "San Marino",
+    "Nauru",
+    "Mónaco"
+   ],
+   "c": 0,
+   "e": "La Ciudad del Vaticano tiene unos 0,49 kilómetros cuadrados. Mónaco es el segundo y Nauru el tercero, ambos mucho más grandes."
+  },
+  {
+   "q": "¿Qué país es el único que cubre un continente entero?",
+   "o": [
+    "Australia",
+    "India",
+    "Rusia",
+    "Brasil"
+   ],
+   "c": 0,
+   "e": "Australia es el único Estado cuyo territorio es también un continente completo. La Antártida no tiene ningún país soberano."
+  },
+  {
+   "q": "¿Qué país tiene la costa más larga del mundo?",
+   "o": [
+    "Australia",
+    "Indonesia",
+    "Canadá",
+    "Rusia"
+   ],
+   "c": 2,
+   "e": "La costa de Canadá alcanza unos 202.000 kilómetros, sobre todo por los miles de islas de su archipiélago ártico."
+  },
+  {
+   "q": "¿Qué dos países comparten la frontera terrestre más larga del mundo?",
+   "o": [
+    "Rusia y China",
+    "Canadá y Estados Unidos",
+    "India y Bangladés",
+    "Chile y Argentina"
+   ],
+   "c": 1,
+   "e": "La frontera entre Canadá y Estados Unidos mide unos 8.891 kilómetros, incluido el tramo de Alaska."
+  },
+  {
+   "q": "¿Cuál es el país más grande de Sudamérica?",
+   "o": [
+    "Perú",
+    "Colombia",
+    "Brasil",
+    "Argentina"
+   ],
+   "c": 2,
+   "e": "Brasil cubre cerca de la mitad del continente y limita con diez de sus otros doce países."
+  },
+  {
+   "q": "Brasil no limita con ¿qué dos países sudamericanos?",
+   "o": [
+    "Perú y Bolivia",
+    "Uruguay y Paraguay",
+    "Guyana y Surinam",
+    "Chile y Ecuador"
+   ],
+   "c": 3,
+   "e": "Brasil toca todos los países sudamericanos excepto Chile y Ecuador, que están en el lado del Pacífico, detrás de los Andes."
+  },
+  {
+   "q": "¿Cuál es el país más grande de África por superficie?",
+   "o": [
+    "República Democrática del Congo",
+    "Argelia",
+    "Nigeria",
+    "Sudán"
+   ],
+   "c": 1,
+   "e": "Argelia es el país africano más grande, en su mayoría Sahara. Sudán era más grande hasta que Sudán del Sur se separó en 2011."
+  },
+  {
+   "q": "¿Qué país no tiene ningún río permanente?",
+   "o": [
+    "Marruecos",
+    "Jordania",
+    "Arabia Saudita",
+    "Egipto"
+   ],
+   "c": 2,
+   "e": "Arabia Saudita no tiene ríos de flujo permanente. Depende de acuíferos y desalinización en su lugar."
+  },
+  {
+   "q": "¿Qué país tiene más volcanes?",
+   "o": [
+    "Indonesia",
+    "Japón",
+    "Chile",
+    "Islandia"
+   ],
+   "c": 0,
+   "e": "Indonesia tiene más volcanes activos que ningún otro país; se sitúa a lo largo del arco de la Sonda, donde la placa indoaustraliana se hunde bajo Eurasia."
+  },
+  {
+   "q": "¿Qué continente contiene más países?",
+   "o": [
+    "África",
+    "Europa",
+    "Asia",
+    "Sudamérica"
+   ],
+   "c": 0,
+   "e": "África tiene 54 países reconocidos, por delante de los 48 de Asia. El conteo de Europa depende de cómo se traten los Estados transcontinentales."
+  },
+  {
+   "q": "¿Cuál es la capital de Australia?",
+   "o": [
+    "Canberra",
+    "Perth",
+    "Sídney",
+    "Melbourne"
+   ],
+   "c": 0,
+   "e": "Canberra fue construida a propósito como compromiso entre Sídney y Melbourne, por eso ninguna de las dos ciudades más grandes es la capital."
+  },
+  {
+   "q": "¿Qué país es dueño de Groenlandia?",
+   "o": [
+    "Canadá",
+    "Dinamarca",
+    "Islandia",
+    "Noruega"
+   ],
+   "c": 1,
+   "e": "Groenlandia es un territorio autónomo dentro del Reino de Dinamarca, no un país independiente."
+  },
+  {
+   "q": "¿Qué país tiene el mayor territorio sin litoral del mundo?",
+   "o": [
+    "Bolivia",
+    "Mongolia",
+    "Kazajistán",
+    "Chad"
+   ],
+   "c": 2,
+   "e": "Kazajistán es el país sin litoral más grande, y el único de más de un millón de kilómetros cuadrados que no toca ningún océano."
+  },
+  {
+   "q": "¿Qué país es llamado a menudo la Tierra del Sol Naciente?",
+   "o": [
+    "Corea",
+    "Vietnam",
+    "Japón",
+    "China"
+   ],
+   "c": 2,
+   "e": "El nombre de Japón, Nihon, significa literalmente origen del sol — la dirección en que se encuentra China desde la perspectiva de Japón, en el borde oriental de Asia."
+  },
+  {
+   "q": "¿Qué país tiene la mayor población de África?",
+   "o": [
+    "Egipto",
+    "Nigeria",
+    "Sudáfrica",
+    "Etiopía"
+   ],
+   "c": 1,
+   "e": "Nigeria superó a Egipto como el país más poblado de África y ahora supera ampliamente los 200 millones de habitantes."
+  },
+  {
+   "q": "¿Qué pequeño país se sitúa en los Pirineos entre Francia y España?",
+   "o": [
+    "Mónaco",
+    "San Marino",
+    "Andorra",
+    "Liechtenstein"
+   ],
+   "c": 2,
+   "e": "Andorra es un coprincipado de unos 468 kilómetros cuadrados, que solo limita con Francia y España."
+  },
+  {
+   "q": "¿Qué país tiene más sitios Patrimonio de la Humanidad de la UNESCO?",
+   "o": [
+    "Italia",
+    "Francia",
+    "China",
+    "España"
+   ],
+   "c": 0,
+   "e": "Italia lidera con 61 sitios frente a los 60 de China en 2025, una diferencia de uno. Los dos han intercambiado el primer puesto más de una vez, así que conviene verificar el margen en lugar de memorizarlo."
+  },
+  {
+   "q": "¿Qué país tiene la capital administrativa más alta del mundo?",
+   "o": [
+    "Ecuador",
+    "Perú",
+    "Nepal",
+    "Bolivia"
+   ],
+   "c": 3,
+   "e": "La Paz se sitúa a unos 3.600 metros. La capital constitucional de Bolivia es Sucre; La Paz es la sede del gobierno."
+  },
+  {
+   "q": "¿Qué ciudad se sitúa en dos continentes, unida por un puente sobre el Bósforo?",
+   "o": [
+    "Estambul",
+    "Moscú",
+    "Atenas",
+    "El Cairo"
+   ],
+   "c": 0,
+   "e": "Estambul tiene barrios tanto en Europa como en Asia, y el estrecho del Bósforo entre ellos es la divisoria continental."
+  }
+ ],
+ "about": "Countries of the world",
+ "lang": "es"
+}

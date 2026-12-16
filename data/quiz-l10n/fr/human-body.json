@@ -1,0 +1,323 @@
+{
+ "slug": "human-body",
+ "title": "Quiz sur le corps humain — 22 questions sur les organes, les os et le sang",
+ "desc": "Quiz de 22 questions sur le corps humain couvrant les organes, les os, les groupes sanguins et les records qui rendent l'anatomie mémorable. Chaque réponse est expliquée sur la page.",
+ "eyebrow": "quiz de biologie",
+ "crumb": "Corps humain",
+ "h1": "Quiz sur le corps humain",
+ "intro": [
+  "L'anatomie humaine est plus souvent mal enseignée que bien enseignée : on mémorise les parties et on embrouille les chiffres. Combien d'os compte un adulte ? La plupart des gens répondent 206, puis hésitent quand on leur demande combien en a un nouveau-né.",
+  "Ce quiz contient 22 questions sur le corps en tant que système fonctionnel — organes, os, sang et le petit ensemble de chiffres qu'il vaut vraiment la peine de connaître. Chaque réponse est expliquée, si bien qu'une mauvaise réponse est corrigée avec une raison plutôt qu'une simple croix rouge.",
+  "Il va du facile au difficile, sans inscription ni minuteur. Le corrigé complet se trouve directement sous le quiz."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "6 easy · 11 medium · 5 hard"
+ ],
+ "playHeading": "Faites le quiz sur le corps humain",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Les questions privilégient ce que vous pouvez vérifier sur votre propre corps — les dents, le pouls au repos, l'os le plus difficile à casser — car ce sont les faits qui restent sans révision. La nomenclature pure est réduite au minimum ; aucune question ne vous demande de nommer un muscle en latin.",
+  "Deux des questions les plus difficiles portent sur des records plutôt que sur la structure, et toutes deux sont signalées comme anecdotes dans l'explication : intéressantes, mais pas ce qu'un examen de biologie demanderait."
+ ],
+ "covers": [
+  "Les organes et leur rôle : la régénération du foie, la filtration des reins, le pancréas et l'insuline, les poumons et leur teneur en eau.",
+  "Les os : 206 chez l'adulte, environ 270 à la naissance, et le plus petit du corps.",
+  "Le sang : le groupe le plus courant, le donneur universel, et le groupe rare surnommé « sang d'or ».",
+  "Les nerfs et les sens : le nerf le plus long, et les parties du corps où les glandes sudoripares sont les plus denses.",
+  "Les chiffres du quotidien : combien de dents a un adulte, combien de cavités compte le cœur, et la fréquence cardiaque au repos normale."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Quel est le plus grand organe du corps humain ?",
+   "La peau. Elle couvre environ deux mètres carrés chez un adulte et représente environ 15 % du poids corporel, ce qui en fait à la fois le plus grand organe en surface et l'un des plus lourds."
+  ],
+  [
+   "Combien d'os compte le corps humain ?",
+   "206 chez un adulte typique. Les bébés naissent avec environ 270 os, et ce nombre diminue parce que certains os fusionnent pendant la croissance — le crâne et le bassin en sont les exemples les plus évidents."
+  ],
+  [
+   "Quel est le plus petit os du corps humain ?",
+   "L'étrier, dans l'oreille moyenne. Il mesure environ trois millimètres de long et transmet les vibrations sonores du tympan à l'oreille interne."
+  ],
+  [
+   "Quel organe peut se régénérer ?",
+   "Le foie. Il peut régénérer une partie importante de lui-même après une chirurgie ou une blessure, c'est pourquoi les transplantations de foie de donneur vivant sont possibles."
+  ],
+  [
+   "Quel groupe sanguin est le donneur universel ?",
+   "Le O négatif. Il ne porte ni les antigènes A ni B, ni l'antigène RhD, et peut donc être transfusé à des patients de n'importe quel groupe sanguin en cas d'urgence."
+  ]
+ ],
+ "related": [
+  [
+   "anatomy",
+   "Anatomie",
+   ""
+  ],
+  [
+   "biology",
+   "Biologie",
+   ""
+  ],
+  [
+   "food",
+   "Cuisine",
+   "22 questions"
+  ],
+  [
+   "periodic-table",
+   "Tableau périodique",
+   ""
+  ]
+ ],
+ "qz_t": "Human Body Quiz",
+ "items": [
+  {
+   "q": "Quel est le plus grand organe du corps humain ?",
+   "o": [
+    "La peau",
+    "Le foie",
+    "Le cœur",
+    "Le cerveau"
+   ],
+   "c": 0,
+   "e": "La peau est le plus grand organe du corps, couvrant toute la surface externe."
+  },
+  {
+   "q": "Quel organe humain peut se régénérer de manière significative après l'ablation d'une partie ?",
+   "o": [
+    "Le foie",
+    "Le cœur",
+    "Les poumons",
+    "Le rein"
+   ],
+   "c": 0,
+   "e": "Le foie peut retrouver sa taille d'origine en quelques semaines après l'ablation chirurgicale de jusqu'à 70 % de celui-ci."
+  },
+  {
+   "q": "Quel organe du corps humain produit l'insuline ?",
+   "o": [
+    "Le pancréas",
+    "La thyroïde",
+    "Le rein",
+    "Le foie"
+   ],
+   "c": 0,
+   "e": "Le pancréas sécrète l'insuline, qui régule le taux de glucose dans le sang."
+  },
+  {
+   "q": "Combien d'os compte le corps humain adulte ?",
+   "o": [
+    "186 os",
+    "226 os",
+    "246 os",
+    "206 os"
+   ],
+   "c": 3,
+   "e": "Le corps humain adulte compte 206 os. Les bébés naissent avec environ 270 os, mais beaucoup fusionnent au cours de la croissance."
+  },
+  {
+   "q": "Quelle partie du corps humain présente la plus forte densité de glandes sudoripares ?",
+   "o": [
+    "Le dos",
+    "Les aisselles",
+    "Le front",
+    "Les paumes des mains"
+   ],
+   "c": 3,
+   "e": "Les paumes et les plantes des pieds contiennent le plus grand nombre de glandes sudoripares eccrines par centimètre carré."
+  },
+  {
+   "q": "Quel groupe sanguin rare est connu sous le nom de « sang d'or » ?",
+   "o": [
+    "Rh-null",
+    "Duffy négatif",
+    "Cis AB",
+    "Groupe sanguin Bombay"
+   ],
+   "c": 0,
+   "e": "Le Rh-null, connu sous le nom de « sang d'or », ne porte aucun antigène Rh et est extrêmement rare."
+  },
+  {
+   "q": "Quel est le groupe sanguin le plus courant chez l'humain ?",
+   "o": [
+    "B positif",
+    "A positif",
+    "O positif",
+    "AB négatif"
+   ],
+   "c": 2,
+   "e": "Le O positif est le groupe sanguin le plus courant dans la population générale."
+  },
+  {
+   "q": "Quel organe humain contient le pourcentage d'eau le plus élevé ?",
+   "o": [
+    "Le cerveau",
+    "Les poumons",
+    "Les reins",
+    "Le cœur"
+   ],
+   "c": 1,
+   "e": "Les poumons sont composés d'environ 83 % d'eau, la teneur en eau la plus élevée de tous les organes majeurs."
+  },
+  {
+   "q": "Quel nerf est le plus long du corps humain ?",
+   "o": [
+    "Le nerf vague",
+    "Le nerf sciatique",
+    "Le nerf fémoral",
+    "Le nerf optique"
+   ],
+   "c": 1,
+   "e": "Le nerf sciatique va de la partie basse de la colonne vertébrale jusqu'au pied et est le nerf le plus long et le plus épais du corps."
+  },
+  {
+   "q": "Quel organe est chargé de pomper le sang chez l'humain ?",
+   "o": [
+    "Les poumons",
+    "Le foie",
+    "Le cœur",
+    "Le rein"
+   ],
+   "c": 2,
+   "e": "Les contractions musculaires du cœur propulsent le sang dans le système circulatoire."
+  },
+  {
+   "q": "Quel organe humain est chargé de filtrer le sang ?",
+   "o": [
+    "Les reins",
+    "Le cœur",
+    "Les poumons",
+    "Le foie"
+   ],
+   "c": 0,
+   "e": "Les reins éliminent les déchets et les substances en excès du sang pour former l'urine."
+  },
+  {
+   "q": "Quel est le plus petit os du corps humain ?",
+   "o": [
+    "Le fémur",
+    "L'étrier",
+    "La phalange",
+    "La rotule"
+   ],
+   "c": 1,
+   "e": "L'étrier, petit os de l'oreille moyenne, est le plus petit os du corps humain. Il est plus petit qu'un grain de riz."
+  },
+  {
+   "q": "Combien de cavités compte le cœur humain ?",
+   "o": [
+    "Trois",
+    "Quatre",
+    "Deux",
+    "Cinq"
+   ],
+   "c": 1,
+   "e": "Quatre : deux oreillettes en haut et deux ventricules en bas. Le côté droit pompe vers les poumons, le côté gauche vers le reste du corps."
+  },
+  {
+   "q": "Quel groupe sanguin est considéré comme le donneur universel ?",
+   "o": [
+    "AB+",
+    "B+",
+    "O-",
+    "A+"
+   ],
+   "c": 2,
+   "e": "Le sang O- ne porte ni les antigènes A et B, ni le facteur Rh, ce qui le rend compatible avec tous les groupes sanguins."
+  },
+  {
+   "q": "Quelle partie du cerveau contrôle l'équilibre et la coordination ?",
+   "o": [
+    "L'hypothalamus",
+    "Le cervelet",
+    "La moelle allongée",
+    "Le cerveau (cérébrum)"
+   ],
+   "c": 1,
+   "e": "Le cervelet se trouve à l'arrière du cerveau et affine les mouvements, la posture et l'équilibre."
+  },
+  {
+   "q": "Quelle vitamine la peau produit-elle exposée au soleil ?",
+   "o": [
+    "La vitamine A",
+    "La vitamine D",
+    "La vitamine C",
+    "La vitamine B12"
+   ],
+   "c": 1,
+   "e": "La lumière ultraviolette permet à la peau de synthétiser la vitamine D, c'est pourquoi une brève exposition quotidienne au soleil est importante pour la santé des os."
+  },
+  {
+   "q": "Quel organe du corps humain est principalement responsable de la détoxification ?",
+   "o": [
+    "La rate",
+    "Le foie",
+    "Les reins",
+    "Les poumons"
+   ],
+   "c": 1,
+   "e": "Le foie filtre le sang, métabolise les médicaments et décompose les toxines."
+  },
+  {
+   "q": "Quel système d'organes est responsable du transport du sang dans tout le corps ?",
+   "o": [
+    "Le système nerveux",
+    "Le système digestif",
+    "Le système circulatoire",
+    "Le système respiratoire"
+   ],
+   "c": 2,
+   "e": "Le système circulatoire, comprenant le cœur et les vaisseaux sanguins, transporte le sang."
+  },
+  {
+   "q": "Combien de dents a généralement un humain adulte ?",
+   "o": [
+    "34",
+    "28",
+    "30",
+    "32"
+   ],
+   "c": 3,
+   "e": "Une dentition adulte complète comprend 32 dents, y compris les quatre dents de sagesse qui peuvent ou non percer."
+  },
+  {
+   "q": "Quelle est la fonction principale de l'hémoglobine dans le corps humain ?",
+   "o": [
+    "Digérer les aliments",
+    "Combattre les infections",
+    "Transmettre les signaux nerveux",
+    "Transporter l'oxygène dans le sang"
+   ],
+   "c": 3,
+   "e": "L'hémoglobine est une protéine des globules rouges qui transporte l'oxygène des poumons vers les tissus du corps et ramène le dioxyde de carbone des tissus vers les poumons."
+  },
+  {
+   "q": "Quel type de cellule sanguine est responsable de la lutte contre les infections dans le corps humain ?",
+   "o": [
+    "Les plaquettes",
+    "Les globules blancs",
+    "Les globules rouges",
+    "Le plasma"
+   ],
+   "c": 1,
+   "e": "Les globules blancs (leucocytes) sont les principaux composants du système immunitaire et aident à défendre le corps contre les infections et les intrus étrangers."
+  },
+  {
+   "q": "Quel est le plus long os du corps humain ?",
+   "o": [
+    "Le fémur",
+    "Le tibia",
+    "L'humérus",
+    "Le péroné"
+   ],
+   "c": 0,
+   "e": "Le fémur, l'os de la cuisse, représente environ un quart de la taille d'une personne et est aussi l'os le plus solide du corps."
+  }
+ ],
+ "about": "Human anatomy",
+ "lang": "fr"
+}

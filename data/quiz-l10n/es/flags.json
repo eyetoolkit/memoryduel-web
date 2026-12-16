@@ -1,0 +1,301 @@
+{
+ "slug": "flags",
+ "title": "Cuestionario de Banderas del Mundo — 20 Preguntas con Respuestas",
+ "desc": "Cuestionario de 20 preguntas sobre banderas del mundo: la hoja de arce, el cedro, el dragón y la única bandera nacional que no es rectangular. Cada respuesta explicada.",
+ "eyebrow": "cuestionario de banderas",
+ "crumb": "Banderas del mundo",
+ "h1": "Cuestionario de Banderas del Mundo",
+ "intro": [
+  "Una bandera es un problema de diseño resuelto bajo restricciones brutales: debe ser reconocible a distancia, desde el reverso y en movimiento. Por eso la mayoría fracasan en las mismas tres formas — franjas, una cruz, o un cantón con algo en la esquina.",
+  "Este cuestionario pone a prueba las excepciones. La bandera que no es rectangular, la que lleva un dragón, los dos países con banderas casi idénticas y la bandera nacional más antigua que aún ondea. Veinte preguntas, cada una con una explicación del origen del diseño.",
+  "La clave completa de respuestas está debajo del cuestionario, seguida de lo que cubren las veinte preguntas y respuestas breves a las preguntas sobre banderas que la gente busca más."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Haz el cuestionario de banderas",
+ "coversTitle": "Qué cubre este cuestionario",
+ "coversProse": [
+  "Las preguntas de banderas son implacables de una manera específica: una opción incorrecta suele ser una bandera real que casi encaja. Eso es deliberado aquí — los distractores son países con diseños similares, así que saber la respuesta implica saber por qué el diseño pertenece a ese país.",
+  "Nada en este cuestionario depende de una bandera que haya cambiado recientemente. Cuando un país ha modificado su bandera en memoria reciente, la pregunta se plantea sobre el cambio en sí más que sobre el diseño actual."
+ ],
+ "covers": [
+  "Plantas y animales en banderas: la hoja de arce, el cedro del Líbano y el dragón de Bután.",
+  "La bandera no rectangular, y la cuadrada que nunca adoptó el rectángulo en primer lugar.",
+  "Sistemas de colores: el tricolor vertical de Francia, el negro-rojo-oro de Alemania y la cruz nórdica en Suecia e Islandia.",
+  "Símbolos religiosos y políticos: la media luna y la estrella de Pakistán y Turquía, el Ashoka Chakra de la India y las cinco estrellas de China.",
+  "Historia de las banderas: cuál es la bandera nacional más antigua aún en uso y qué país reemplazó la Union Jack en su bandera en 1965."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Qué país tiene la única bandera nacional no rectangular?",
+   "Nepal. Su bandera es un doble gallardete formado por dos triángulos apilados, que representa el Himalaya y las dos religiones principales del país. Es la única bandera nacional que no es un cuadrilátero."
+  ],
+  [
+   "¿Cuál es la bandera nacional más antigua aún en uso?",
+   "El Dannebrog de Dinamarca, fechado tradicionalmente en 1219. La leyenda sitúa su origen en la Batalla de Lyndanisse, aunque el diseño tal como se usa hoy se consolidó mucho después."
+  ],
+  [
+   "¿Qué dos países tienen banderas casi idénticas?",
+   "Mónaco e Indonesia ondean una simple franja horizontal roja sobre blanca. La diferencia es la proporción — la de Mónaco es 4:5 y la de Indonesia 2:3 — lo cual es imposible de distinguir en un mástil."
+  ],
+  [
+   "¿Por qué la bandera de Estados Unidos tiene 50 estrellas?",
+   "Una por cada estado. El número ha cambiado con cada incorporación, razón por la cual la bandera ha sido rediseñada 27 veces desde 1777."
+  ],
+  [
+   "¿Qué representa la hoja de arce en la bandera de Canadá?",
+   "La hoja de arce de once puntas es un símbolo nacional más que regional; fue elegida en 1964 tras un debate que duró meses y produjo miles de propuestas."
+  ]
+ ],
+ "related": [
+  [
+   "countries",
+   "Países",
+   "20 preguntas"
+  ],
+  [
+   "capitals",
+   "Capitales del mundo",
+   "22 preguntas"
+  ],
+  [
+   "geography",
+   "Geografía",
+   ""
+  ],
+  [
+   "us-states",
+   "Estados de EE. UU.",
+   "24 preguntas"
+  ]
+ ],
+ "qz_t": "Flags of the World Quiz",
+ "items": [
+  {
+   "q": "¿La bandera de qué país presenta una hoja de arce roja?",
+   "o": [
+    "Nueva Zelanda",
+    "Canadá",
+    "Noruega",
+    "Vermont"
+   ],
+   "c": 1,
+   "e": "Canadá adoptó la bandera roja y blanca con la hoja de arce en 1965, reemplazando un diseño que llevaba la Union Jack en el cantón."
+  },
+  {
+   "q": "¿La bandera de qué país muestra un cedro verde?",
+   "o": [
+    "Chipre",
+    "Jordania",
+    "Israel",
+    "Líbano"
+   ],
+   "c": 3,
+   "e": "El cedro del Líbano está en la bandera porque el árbol se menciona en el nombre del país y aparece en su literatura más antigua."
+  },
+  {
+   "q": "¿Cómo se llama el fondo blanco con un disco rojo de la bandera de Japón?",
+   "o": [
+    "Nisshoki no hata",
+    "Sakura",
+    "Kamon",
+    "Hinomaru"
+   ],
+   "c": 3,
+   "e": "Hinomaru significa círculo del sol. El diseño se ha usado en estandartes durante siglos; fue designado formalmente para uso nacional en 1870 y confirmado como bandera nacional por ley en 1999."
+  },
+  {
+   "q": "¿Cuántas estrellas hay en la bandera de Estados Unidos?",
+   "o": [
+    "49",
+    "48",
+    "50",
+    "52"
+   ],
+   "c": 2,
+   "e": "Cincuenta estrellas por cincuenta estados. La bandera se rediseña cada vez que se une un estado, lo que ha ocurrido 27 veces."
+  },
+  {
+   "q": "¿Qué país tiene la única bandera nacional que no es un rectángulo?",
+   "o": [
+    "Ciudad del Vaticano",
+    "Bután",
+    "Suiza",
+    "Nepal"
+   ],
+   "c": 3,
+   "e": "La bandera de Nepal son dos gallardetes apilados. Suiza y la Ciudad del Vaticano son cuadradas, pero cuadrado sigue siendo un rectángulo."
+  },
+  {
+   "q": "¿La bandera de qué país presenta un dragón blanco?",
+   "o": [
+    "Tailandia",
+    "Nepal",
+    "Mongolia",
+    "Bután"
+   ],
+   "c": 3,
+   "e": "El Druk, o dragón del trueno, es el símbolo nacional de Bután. La bandera está dividida en diagonal en amarillo y naranja."
+  },
+  {
+   "q": "¿La bandera de qué país es verde con una media luna y una estrella blancas?",
+   "o": [
+    "Bangladés",
+    "Pakistán",
+    "Mauritania",
+    "Argelia"
+   ],
+   "c": 1,
+   "e": "La bandera de Pakistán tiene una franja vertical blanca junto al campo verde, que lleva una media luna y una estrella de cinco puntas."
+  },
+  {
+   "q": "En la bandera de Francia, ¿cuál es el orden de los colores desde el mástil hacia afuera?",
+   "o": [
+    "Rojo, blanco, azul",
+    "Blanco, azul, rojo",
+    "Azul, blanco, rojo",
+    "Azul, rojo, blanco"
+   ],
+   "c": 2,
+   "e": "El azul francés está en el asta y el rojo ondea libre. Invertirlos da la bandera holandesa, que además es horizontal."
+  },
+  {
+   "q": "¿La bandera de qué país es una cruz amarilla sobre fondo azul?",
+   "o": [
+    "Finlandia",
+    "Suecia",
+    "Noruega",
+    "Dinamarca"
+   ],
+   "c": 1,
+   "e": "Suecia usa una cruz nórdica amarilla sobre azul. La de Finlandia es azul sobre blanco, y la de Dinamarca es blanca sobre rojo."
+  },
+  {
+   "q": "¿Qué país ondea la bandera nacional más antigua aún en uso?",
+   "o": [
+    "Francia",
+    "Reino Unido",
+    "Países Bajos",
+    "Dinamarca"
+   ],
+   "c": 3,
+   "e": "El Dannebrog de Dinamarca se remonta tradicionalmente a 1219, aunque el diseño moderno se fijó en el siglo XIX."
+  },
+  {
+   "q": "¿La bandera de qué país es roja con una media luna y una estrella blancas?",
+   "o": [
+    "Turquía",
+    "Singapur",
+    "Túnez",
+    "Azerbaiyán"
+   ],
+   "c": 0,
+   "e": "La bandera de Turquía conserva la media luna y la estrella de la tradición otomana sobre un campo rojo liso, con la estrella orientada hacia afuera."
+  },
+  {
+   "q": "¿La bandera de qué país es una sola gran estrella amarilla sobre fondo rojo?",
+   "o": [
+    "China",
+    "Angola",
+    "Vietnam",
+    "Marruecos"
+   ],
+   "c": 2,
+   "e": "La estrella de Vietnam tiene cinco puntas y está centrada sobre rojo. La bandera de China tiene cinco estrellas, una grande y cuatro pequeñas."
+  },
+  {
+   "q": "¿La bandera de qué país tiene franjas horizontales negra, roja y dorada?",
+   "o": [
+    "Belice",
+    "Bélgica",
+    "Alemania",
+    "España"
+   ],
+   "c": 2,
+   "e": "La bandera de Alemania lleva negro, rojo y dorado en horizontal. Bélgica usa los mismos colores en vertical."
+  },
+  {
+   "q": "¿La bandera de qué país es azul con una cruz roja perfilada en blanco?",
+   "o": [
+    "Finlandia",
+    "Escocia",
+    "Noruega",
+    "Islandia"
+   ],
+   "c": 3,
+   "e": "Islandia combinó la paleta noruega con un contorno blanco para que la cruz roja no se perdiera contra el azul."
+  },
+  {
+   "q": "¿La bandera de qué país muestra un león sosteniendo una espada?",
+   "o": [
+    "Etiopía",
+    "Países Bajos",
+    "España",
+    "Sri Lanka"
+   ],
+   "c": 3,
+   "e": "La bandera de Sri Lanka tiene un león dorado sobre campo granate, flanqueado por franjas verdes y naranjas para las otras comunidades del país."
+  },
+  {
+   "q": "¿Qué dos países tienen una bandera horizontal simple roja sobre blanca?",
+   "o": [
+    "Mónaco e Indonesia",
+    "Mónaco y Singapur",
+    "Polonia e Indonesia",
+    "Austria y Letonia"
+   ],
+   "c": 0,
+   "e": "Mónaco e Indonesia son ambas roja sobre blanca; solo difieren las proporciones. La de Polonia es blanca sobre roja, es decir, la inversa."
+  },
+  {
+   "q": "¿Cuántas estrellas aparecen en la bandera de China?",
+   "o": [
+    "Tres",
+    "Cinco",
+    "Una",
+    "Seis"
+   ],
+   "c": 1,
+   "e": "La bandera de China tiene cinco estrellas amarillas — una grande con cuatro más pequeñas dispuestas en arco a su lado."
+  },
+  {
+   "q": "¿Qué país reemplazó la Union Jack en su bandera nacional en 1965?",
+   "o": [
+    "Sudáfrica",
+    "Australia",
+    "Jamaica",
+    "Canadá"
+   ],
+   "c": 3,
+   "e": "La bandera canadiense de la hoja de arce fue adoptada en febrero de 1965 tras un debate conocido como el Gran Debate de la Bandera, que duró meses."
+  },
+  {
+   "q": "¿Cómo se llama la rueda en el centro de la bandera de la India?",
+   "o": [
+    "Rueda de Konark",
+    "Rueda del Dharma de Sarnath",
+    "Ashoka Chakra",
+    "Sudarshana Chakra"
+   ],
+   "c": 2,
+   "e": "El Ashoka Chakra es una rueda de 24 radios tomada del Capital del León de Sarnath, y reemplazó a la rueca del diseño previo a la independencia."
+  },
+  {
+   "q": "¿La bandera de qué país es cuadrada en lugar de rectangular?",
+   "o": [
+    "Bélgica",
+    "Países Bajos",
+    "Suiza",
+    "Austria"
+   ],
+   "c": 2,
+   "e": "La bandera de Suiza es cuadrada tanto como bandera nacional como pabellón civil, algo inusual — la mayoría de los países usan un rectángulo más alargado en el mar."
+  }
+ ],
+ "about": "National flags",
+ "lang": "es"
+}

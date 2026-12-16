@@ -1,0 +1,305 @@
+{
+ "slug": "us-presidents",
+ "title": "Quiz sur les présidents américains — 20 questions sur la présidence américaine (avec réponses)",
+ "desc": "20 questions sur les présidents américains : premières fois, durées de mandat, amendements, assassinats et les hommes derrière les grandes lois. Chaque réponse est expliquée sur la page.",
+ "eyebrow": "quiz d'histoire",
+ "crumb": "présidents américains",
+ "h1": "Quiz sur les présidents américains",
+ "intro": [
+  "Les anecdotes présidentielles sont la partie de l'histoire américaine que tout le monde se rappelle à moitié : vous savez que Lincoln a affranchi les esclaves et que Roosevelt a fait le New Deal, mais les numéros d'ordre, les amendements et les présidents à mandat unique se confondent.",
+  "Ce quiz comporte 20 questions construites autour des distinctions qui sont réellement testées — qui fut le premier, qui a servi le plus longtemps, qui a démissionné, quel amendement a mis fin à un troisième mandat. Sans inscription, sans minuteur, et chaque réponse s'accompagne d'une explication d'une phrase pour que la correction reste en mémoire.",
+  "Le corrigé complet se trouve sous le quiz, suivi d'un court résumé de ce que couvrent les 20 questions et des réponses aux questions que l'on pose le plus souvent sur la présidence elle-même."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Faites le quiz sur les présidents américains",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Les questions évitent les deux écueils des quiz sur les présidents : demander une liste de numéros d'ordre que personne ne retient, et interroger sur la personne en fonction cette semaine. Tout ce qui figure ici est de l'histoire établie, avec une date.",
+  "Si vous obtenez moins de douze bonnes réponses, la prochaine étape utile n'est pas un autre quiz mais une frise chronologique — le corrigé en fait office, car chaque explication mentionne l'année."
+ ],
+ "covers": [
+  "Les premières fois : le premier président, le premier à vivre à la Maison-Blanche, le premier à être destitué (impeached).",
+  "Les règles de mandat : la tradition des deux mandats, les quatre élections de Franklin Roosevelt, et le 22e amendement qui y a mis fin.",
+  "Les présidences la plus courte et la plus longue, et pourquoi la numérotation dépasse le nombre de personnes ayant occupé la fonction.",
+  "Les lois marquantes et le président associé à chacune : la Proclamation d'émancipation, le Civil Rights Act de 1964, la Louisiane Purchase.",
+  "Les carrières avant la politique — le général, le producteur d'arachides, l'acteur."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Qui a été le premier président des États-Unis ?",
+   "George Washington, qui a pris ses fonctions en 1789 et a servi deux mandats. Il a été élu à l'unanimité par le collège électoral en 1789 comme en 1792."
+  ],
+  [
+   "Combien de présidents les États-Unis ont-ils eus ?",
+   "Quarante-cinq personnes ont occupé la fonction, mais la numérotation est plus élevée car deux présidents ont servi deux mandats non consécutifs et sont comptés deux fois. Grover Cleveland, par exemple, est à la fois le 22e et le 24e président."
+  ],
+  [
+   "Quel président a eu le mandat le plus court ?",
+   "William Henry Harrison, mort de maladie 31 jours après son investiture en 1841 et premier président à mourir en fonction."
+  ],
+  [
+   "Un président américain peut-il servir plus de deux mandats ?",
+   "Non. Le 22e amendement, ratifié en 1951, limite un président à deux mandats élus. Auparavant, la limite de deux mandats était une convention plutôt qu'une règle, et Franklin D. Roosevelt a été élu quatre fois."
+  ],
+  [
+   "Quels présidents ont été assassinés ?",
+   "Quatre : Abraham Lincoln en 1865, James Garfield en 1881, William McKinley en 1901 et John F. Kennedy en 1963."
+  ],
+  [
+   "Quels visages figurent sur le mont Rushmore ?",
+   "George Washington, Thomas Jefferson, Theodore Roosevelt et Abraham Lincoln — choisis pour représenter la fondation, l'expansion, le développement et la préservation du pays."
+  ]
+ ],
+ "related": [
+  [
+   "us-states",
+   "États américains",
+   "24 questions"
+  ],
+  [
+   "world-war",
+   "Seconde Guerre mondiale",
+   "22 questions"
+  ],
+  [
+   "ancient-history",
+   "Histoire antique",
+   ""
+  ],
+  [
+   "capitals",
+   "Capitales du monde",
+   ""
+  ]
+ ],
+ "qz_t": "US Presidents Quiz",
+ "items": [
+  {
+   "q": "Qui a été le premier président des États-Unis ?",
+   "o": [
+    "James Madison",
+    "George Washington",
+    "John Adams",
+    "Thomas Jefferson"
+   ],
+   "c": 1,
+   "e": "Washington a pris ses fonctions en 1789 et a été élu à l'unanimité par le collège électoral à ses deux élections."
+  },
+  {
+   "q": "Quel président a rédigé la Déclaration d'indépendance ?",
+   "o": [
+    "Benjamin Franklin",
+    "Thomas Jefferson",
+    "John Adams",
+    "George Washington"
+   ],
+   "c": 1,
+   "e": "Jefferson a rédigé la Déclaration en 1776, seize ans avant de devenir le troisième président."
+  },
+  {
+   "q": "Quel président a promulgué la Proclamation d'émancipation ?",
+   "o": [
+    "Abraham Lincoln",
+    "Ulysses S. Grant",
+    "Andrew Jackson",
+    "Andrew Johnson"
+   ],
+   "c": 0,
+   "e": "Lincoln a publié la proclamation préliminaire en septembre 1862 et la version définitive le 1er janvier 1863."
+  },
+  {
+   "q": "Quel président a été assassiné en 1963 ?",
+   "o": [
+    "Franklin D. Roosevelt",
+    "John F. Kennedy",
+    "Dwight Eisenhower",
+    "Lyndon B. Johnson"
+   ],
+   "c": 1,
+   "e": "Kennedy a été abattu à Dallas le 22 novembre 1963, dans la troisième année de son mandat."
+  },
+  {
+   "q": "Quel président a démissionné ?",
+   "o": [
+    "Andrew Johnson",
+    "Herbert Hoover",
+    "Bill Clinton",
+    "Richard Nixon"
+   ],
+   "c": 3,
+   "e": "Nixon a démissionné en août 1974, seul président à l'avoir fait, alors que l'enquête sur le Watergate le cernait."
+  },
+  {
+   "q": "Quel président a été élu pour quatre mandats ?",
+   "o": [
+    "Franklin D. Roosevelt",
+    "Woodrow Wilson",
+    "Harry Truman",
+    "Theodore Roosevelt"
+   ],
+   "c": 0,
+   "e": "Roosevelt a remporté les élections de 1932, 1936, 1940 et 1944. Le 22e amendement a été adopté après sa mort pour éviter que cela se reproduise."
+  },
+  {
+   "q": "Quel amendement limite un président à deux mandats ?",
+   "o": [
+    "Le 22e",
+    "Le 20e",
+    "Le 25e",
+    "Le 26e"
+   ],
+   "c": 0,
+   "e": "Le 22e amendement a été ratifié en 1951, quatre ans après son adoption par le Congrès."
+  },
+  {
+   "q": "Qui a été le premier président à vivre à la Maison-Blanche ?",
+   "o": [
+    "John Adams",
+    "George Washington",
+    "Thomas Jefferson",
+    "James Monroe"
+   ],
+   "c": 0,
+   "e": "John Adams s'y est installé en 1800, vers la fin de son unique mandat. Washington n'y a jamais vécu — le bâtiment n'était pas achevé pendant son mandat."
+  },
+  {
+   "q": "Quel président a eu le mandat le plus court ?",
+   "o": [
+    "Zachary Taylor",
+    "William Henry Harrison",
+    "Millard Fillmore",
+    "James Garfield"
+   ],
+   "c": 1,
+   "e": "Harrison est mort 31 jours après son investiture en 1841. Selon la vieille légende, il aurait attrapé un rhume lors de la cérémonie, mais les historiens lisent désormais ses symptômes comme une fièvre typhoïde, probablement due à l'eau contaminée de Washington."
+  },
+  {
+   "q": "Qui est la personne la plus jeune élue président ?",
+   "o": [
+    "Bill Clinton",
+    "Barack Obama",
+    "John F. Kennedy",
+    "Theodore Roosevelt"
+   ],
+   "c": 2,
+   "e": "Kennedy avait 43 ans lors de son élection en 1960. Theodore Roosevelt était plus jeune en arrivant au pouvoir, mais il a succédé à un président décédé au lieu d'être élu."
+  },
+  {
+   "q": "Quel président a été destitué (impeached) en 1998 ?",
+   "o": [
+    "Bill Clinton",
+    "Richard Nixon",
+    "Andrew Johnson",
+    "George W. Bush"
+   ],
+   "c": 0,
+   "e": "Clinton a été mis en accusation par la Chambre en décembre 1998 et acquitté par le Sénat en février 1999."
+  },
+  {
+   "q": "Quel président a servi deux mandats non consécutifs au XIXe siècle ?",
+   "o": [
+    "Grover Cleveland",
+    "Chester Arthur",
+    "Benjamin Harrison",
+    "Ulysses S. Grant"
+   ],
+   "c": 0,
+   "e": "Cleveland a gagné en 1884, perdu en 1888 et gagné à nouveau en 1892, c'est pourquoi il est compté comme 22e et 24e président."
+  },
+  {
+   "q": "Quel président a commandé les Rough Riders pendant la guerre hispano-américaine ?",
+   "o": [
+    "William Taft",
+    "Woodrow Wilson",
+    "William McKinley",
+    "Theodore Roosevelt"
+   ],
+   "c": 3,
+   "e": "Roosevelt a commandé le régiment de cavalerie volontaire en 1898, trois ans avant de devenir président."
+  },
+  {
+   "q": "Combien de présidents ont servi avant Abraham Lincoln ?",
+   "o": [
+    "13",
+    "15",
+    "14",
+    "16"
+   ],
+   "c": 1,
+   "e": "Lincoln était le 16e président, donc quinze hommes ont occupé la fonction avant lui, à commencer par Washington en 1789."
+  },
+  {
+   "q": "Quel président a ordonné le pont aérien de Berlin en 1948 ?",
+   "o": [
+    "John F. Kennedy",
+    "Dwight Eisenhower",
+    "Harry Truman",
+    "Franklin D. Roosevelt"
+   ],
+   "c": 2,
+   "e": "Truman a ordonné le pont aérien après le blocus de Berlin-Ouest par l'Union soviétique, et il a duré presque un an."
+  },
+  {
+   "q": "Quel président a signé le Civil Rights Act de 1964 ?",
+   "o": [
+    "Richard Nixon",
+    "Dwight Eisenhower",
+    "Lyndon B. Johnson",
+    "John F. Kennedy"
+   ],
+   "c": 2,
+   "e": "Kennedy a proposé le projet de loi, mais c'est Johnson qui l'a promulgué le 2 juillet 1964, quelques mois après la mort de Kennedy."
+  },
+  {
+   "q": "Quel président était producteur d'arachides avant d'entrer en politique ?",
+   "o": [
+    "Harry Truman",
+    "Gerald Ford",
+    "Jimmy Carter",
+    "Ronald Reagan"
+   ],
+   "c": 2,
+   "e": "Carter exploitait la ferme d'arachides familiale à Plains, en Géorgie, et a utilisé ce passé délibérément dans sa campagne de 1976."
+  },
+  {
+   "q": "Quel président a eu une carrière d'acteur à Hollywood ?",
+   "o": [
+    "John F. Kennedy",
+    "Ronald Reagan",
+    "Gerald Ford",
+    "Richard Nixon"
+   ],
+   "c": 1,
+   "e": "Reagan a tourné dans plus de cinquante films avant de se lancer en politique et a présidé la Screen Actors Guild."
+  },
+  {
+   "q": "Quel président est né à Hawaï ?",
+   "o": [
+    "Bill Clinton",
+    "George W. Bush",
+    "Lyndon B. Johnson",
+    "Barack Obama"
+   ],
+   "c": 3,
+   "e": "Obama est né à Honolulu en 1961, deux ans après que Hawaï est devenue un État."
+  },
+  {
+   "q": "Qui a été le premier président à être destitué (impeached) ?",
+   "o": [
+    "Richard Nixon",
+    "Bill Clinton",
+    "John Tyler",
+    "Andrew Johnson"
+   ],
+   "c": 3,
+   "e": "Andrew Johnson a été mis en accusation par la Chambre en 1868 et a échappé à la révocation d'une seule voix au Sénat."
+  }
+ ],
+ "about": "Presidents of the United States",
+ "lang": "fr"
+}

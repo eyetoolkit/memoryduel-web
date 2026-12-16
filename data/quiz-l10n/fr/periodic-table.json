@@ -1,0 +1,323 @@
+{
+ "slug": "periodic-table",
+ "title": "Quiz sur le tableau périodique — 22 questions sur les éléments, les symboles et les groupes",
+ "desc": "Quiz de 22 questions sur le tableau périodique : symboles, numéros atomiques, groupes et tendances qui déterminent la réactivité. Chaque réponse est expliquée, corrigé complet sur la page.",
+ "eyebrow": "quiz de chimie",
+ "crumb": "Tableau périodique",
+ "h1": "Quiz sur le tableau périodique",
+ "intro": [
+  "Le tableau périodique sollicite deux types de mémoire différents. Il y a la mémoire de consultation — Fe est le fer, Au est l'or, le numéro atomique 6 est le carbone — et il y a la mémoire structurelle, celle qui vous fait savoir pourquoi le sodium réagit et pas l'argon, sans avoir à se rappeler une seule ligne du tableau.",
+  "Ce quiz teste les deux. 22 questions couvrant les symboles, les numéros atomiques, les noms de groupes et les tendances périodiques, avec une explication après chaque réponse pour qu'une mauvaise réponse devienne une règle plutôt qu'un simple fait.",
+  "Le corrigé complet se trouve sous le quiz, suivi de ce que couvrent les 22 questions et de réponses courtes aux questions les plus fréquentes sur le tableau lui-même."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "6 easy · 12 medium · 4 hard"
+ ],
+ "playHeading": "Faire le quiz sur le tableau périodique",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "La moitié de ces questions se répondent par pur rappel et l'autre moitié exige une règle. Cette répartition est délibérée : le tableau n'est pas une liste à mémoriser mais une carte avec des orientations, et les questions du couloir difficile sont celles où la carte importe plus que la liste.",
+  "Lorsqu'une question dépend d'une tendance, l'explication nomme la raison — blindage, charge nucléaire, distance au noyau — au lieu de simplement répéter la réponse, car c'est la raison qui se transfère à la question suivante."
+ ],
+ "covers": [
+  "Les symboles dans les deux sens : Au vers or, et or vers Au — y compris ceux qui ne correspondent pas au nom français (Na, K, Fe, Pb, Hg, W).",
+  "Les numéros atomiques et ce qu'ils comptent réellement : les protons, qui définissent l'élément.",
+  "Les groupes et familles : les gaz nobles dans le groupe 18, les métaux alcalins dans le groupe 1, les halogènes dans le groupe 17.",
+  "Les tendances périodiques : l'électronégativité, le point de fusion et la première énergie d'ionisation, et vers quel coin du tableau ils pointent.",
+  "Quelques faits structurels — qui a publié le tableau, combien de périodes il compte, et quels éléments sont liquides à température ambiante."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Combien d'éléments compte le tableau périodique ?",
+   "118, répartis en sept périodes et dix-huit groupes. Les éléments 113 à 118 ont été officiellement nommés entre 2016 et 2017, ce qui a complété la septième période."
+  ],
+  [
+   "Qui a créé le tableau périodique ?",
+   "Dmitri Mendeleïev a publié en 1869 la version qui est devenue la référence. Il a classé les éléments connus par poids atomique, laissé des cases vides pour les éléments pas encore découverts et prédit leurs propriétés — plusieurs de ces prédictions ont été confirmées par la suite."
+  ],
+  [
+   "Quelle est la différence entre numéro atomique et nombre de masse ?",
+   "Le numéro atomique est le nombre de protons dans le noyau et définit l'élément. Le nombre de masse est protons plus neutrons, donc deux atomes du même élément avec des nombres de masse différents sont des isotopes."
+  ],
+  [
+   "Pourquoi les gaz nobles sont-ils si peu réactifs ?",
+   "Leur couche électronique externe est pleine, donc ils n'ont aucune raison énergétique de gagner, perdre ou partager des électrons. C'est pourquoi l'hélium, le néon et l'argon sont utilisés quand on a besoin d'une atmosphère chimiquement inerte."
+  ],
+  [
+   "Quels éléments sont liquides à température ambiante ?",
+   "Le mercure et le brome. Le gallium, le césium et le francium fondent légèrement au-dessus de la température ambiante, donc ils sont solides dans la plupart des pièces mais liquides par une journée chaude."
+  ]
+ ],
+ "related": [
+  [
+   "chemistry",
+   "Chimie",
+   ""
+  ],
+  [
+   "physics",
+   "Physique",
+   ""
+  ],
+  [
+   "biology",
+   "Biologie",
+   ""
+  ],
+  [
+   "human-body",
+   "Corps humain",
+   "22 questions"
+  ]
+ ],
+ "qz_t": "Periodic Table Quiz",
+ "items": [
+  {
+   "q": "Quel est le symbole chimique de l'or ?",
+   "o": [
+    "Fe",
+    "Cu",
+    "Ag",
+    "Au"
+   ],
+   "c": 3,
+   "e": "Le symbole de l'or vient du latin « aurum » : Au."
+  },
+  {
+   "q": "Quel est le numéro atomique du carbone ?",
+   "o": [
+    "12",
+    "6",
+    "8",
+    "14"
+   ],
+   "c": 1,
+   "e": "Le noyau du carbone contient 6 protons, d'où son numéro atomique 6."
+  },
+  {
+   "q": "Quel élément a l'électronégativité la plus élevée sur l'échelle de Pauling ?",
+   "o": [
+    "Fluor",
+    "Azote",
+    "Oxygène",
+    "Chlore"
+   ],
+   "c": 0,
+   "e": "Le fluor a l'électronégativité la plus élevée (≈3,98) de tous les éléments."
+  },
+  {
+   "q": "Quel élément a le symbole chimique « O » ?",
+   "o": [
+    "Oganesson",
+    "Or",
+    "Osmium",
+    "Oxygène"
+   ],
+   "c": 3,
+   "e": "Le symbole chimique « O » correspond à l'élément oxygène, numéro atomique 8."
+  },
+  {
+   "q": "Dans le tableau périodique, quel groupe contient les gaz nobles ?",
+   "o": [
+    "Groupe 18",
+    "Groupe 2",
+    "Groupe 17",
+    "Groupe 1"
+   ],
+   "c": 0,
+   "e": "Les gaz nobles se trouvent dans le groupe 18 (anciennement groupe 0), caractérisé par des couches électroniques de valence pleines."
+  },
+  {
+   "q": "Quel élément a le point de fusion connu le plus élevé ?",
+   "o": [
+    "Osmium",
+    "Tungstène",
+    "Rhénium",
+    "Carbone"
+   ],
+   "c": 1,
+   "e": "Le tungstène fond à 3 422 °C (6 192 °F), le point de fusion le plus élevé de tous les éléments à pression standard."
+  },
+  {
+   "q": "Quel est le symbole chimique du sodium ?",
+   "o": [
+    "S",
+    "So",
+    "K",
+    "Na"
+   ],
+   "c": 3,
+   "e": "Le symbole chimique du sodium est Na, dérivé de son nom latin « natrium »."
+  },
+  {
+   "q": "Lequel des éléments suivants est un gaz noble ?",
+   "o": [
+    "Chlore",
+    "Azote",
+    "Oxygène",
+    "Argon"
+   ],
+   "c": 3,
+   "e": "L'argon (Ar) appartient aux gaz nobles, un groupe d'éléments inertes qui forment rarement des composés chimiques."
+  },
+  {
+   "q": "Quel objet du quotidien contient le plus grand nombre d'éléments chimiques distincts ?",
+   "o": [
+    "Crayon",
+    "Smartphone",
+    "Banane",
+    "Corps humain"
+   ],
+   "c": 1,
+   "e": "Les smartphones modernes intègrent plus de 60 éléments différents, dont des métaux des terres rares, ce qui les rend plus riches en éléments distincts que le corps humain ou des objets simples."
+  },
+  {
+   "q": "Quel élément chimique est le plus abondant dans la croûte terrestre ?",
+   "o": [
+    "Oxygène",
+    "Aluminium",
+    "Silicium",
+    "Fer"
+   ],
+   "c": 0,
+   "e": "L'oxygène représente environ 46 % de la croûte en poids, ce qui en fait l'élément le plus abondant."
+  },
+  {
+   "q": "Quel élément a la configuration électronique fondamentale [Ar] 4s² 3d⁶ ?",
+   "o": [
+    "Co",
+    "Fe",
+    "Ni",
+    "Mn"
+   ],
+   "c": 1,
+   "e": "Le fer (Fe) a un numéro atomique de 26, d'où la configuration [Ar]4s²3d⁶."
+  },
+  {
+   "q": "Quel élément est liquide à température ambiante en dehors du mercure ?",
+   "o": [
+    "Brome",
+    "Chlore",
+    "Iode",
+    "Gallium"
+   ],
+   "c": 0,
+   "e": "Le brome est un liquide rouge brun à température ambiante. Le chlore est un gaz et l'iode un solide à la même température."
+  },
+  {
+   "q": "Qui a publié le premier tableau périodique largement accepté, en 1869 ?",
+   "o": [
+    "John Dalton",
+    "Ernest Rutherford",
+    "Antoine Lavoisier",
+    "Dmitri Mendeleïev"
+   ],
+   "c": 3,
+   "e": "Mendeleïev a classé les éléments connus par poids atomique et laissé des cases vides pour les éléments pas encore découverts."
+  },
+  {
+   "q": "Dans un atome neutre, quelle est la relation entre le nombre de protons et d'électrons ?",
+   "o": [
+    "Aucune relation",
+    "Protons = électrons",
+    "Protons > électrons",
+    "Protons < électrons"
+   ],
+   "c": 1,
+   "e": "Un atome neutre possède autant de protons positifs que d'électrons négatifs."
+  },
+  {
+   "q": "Combien de périodes compte le tableau périodique standard ?",
+   "o": [
+    "Sept",
+    "Huit",
+    "Cinq",
+    "Six"
+   ],
+   "c": 0,
+   "e": "Sept périodes, correspondant au remplissage des couches électroniques. La période 7 est celle qui a été complétée en 2016."
+  },
+  {
+   "q": "Lors d'une réaction chimique, quelle particule subatomique est transférée quand un ion se forme ?",
+   "o": [
+    "Électron",
+    "Positron",
+    "Proton",
+    "Neutron"
+   ],
+   "c": 0,
+   "e": "La formation d'un ion implique un gain ou une perte d'électrons, pas de protons ou de neutrons."
+  },
+  {
+   "q": "Quel gaz est l'élément le plus léger et le plus abondant dans l'univers ?",
+   "o": [
+    "Oxygène",
+    "Hydrogène",
+    "Azote",
+    "Hélium"
+   ],
+   "c": 1,
+   "e": "L'hydrogène a la masse atomique la plus faible de tous les éléments et est le composant principal des étoiles."
+  },
+  {
+   "q": "Quel élément a le numéro atomique 79 ?",
+   "o": [
+    "Cuivre",
+    "Or",
+    "Argent",
+    "Platine"
+   ],
+   "c": 1,
+   "e": "Le numéro atomique de l'or est 79, ce qui le place parmi les métaux de transition du tableau périodique."
+  },
+  {
+   "q": "Quel élément a le symbole chimique « Na » ?",
+   "o": [
+    "Néon",
+    "Nickel",
+    "Azote",
+    "Sodium"
+   ],
+   "c": 3,
+   "e": "« Na » est l'abréviation moderne du sodium, dérivée du latin natrium."
+  },
+  {
+   "q": "Quel élément a la première énergie d'ionisation la plus élevée parmi Na, Mg, Al et Si ?",
+   "o": [
+    "Si",
+    "Mg",
+    "Na",
+    "Al"
+   ],
+   "c": 0,
+   "e": "La première énergie d'ionisation augmente généralement le long d'une période ; Si, étant le plus à droite de cet ensemble, a la valeur la plus élevée."
+  },
+  {
+   "q": "Quel groupe du tableau périodique contient les métaux alcalins ?",
+   "o": [
+    "Groupe 18",
+    "Groupe 1",
+    "Groupe 17",
+    "Groupe 2"
+   ],
+   "c": 1,
+   "e": "Le groupe 1 commence par le lithium, le sodium et le potassium. Tous ont un seul électron externe, ce qui explique leur grande réactivité."
+  },
+  {
+   "q": "Quel est le symbole chimique du plomb ?",
+   "o": [
+    "Pb",
+    "Ld",
+    "Pl",
+    "Le"
+   ],
+   "c": 0,
+   "e": "Pb vient du latin plumbum, d'où vient aussi le mot « plomberie »."
+  }
+ ],
+ "about": "The periodic table",
+ "lang": "fr"
+}

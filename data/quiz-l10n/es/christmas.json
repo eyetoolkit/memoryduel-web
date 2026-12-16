@@ -1,0 +1,301 @@
+{
+ "slug": "christmas",
+ "title": "Trivia de Navidad — 20 preguntas sobre tradiciones y sus orígenes",
+ "desc": "Trivia de Navidad de 20 preguntas sobre el origen real de las tradiciones: el árbol, las tarjetas, los renos y el traje rojo. Respuestas explicadas, gratis para jugar.",
+ "eyebrow": "trivia de fiestas",
+ "crumb": "Navidad",
+ "h1": "Trivia de Navidad",
+ "intro": [
+  "Casi nada de la Navidad es tan antiguo como parece. El árbol es una importación alemana, las tarjetas son victorianas, el traje rojo es una imagen publicitaria del siglo XX, y el reno de la nariz roja fue inventado por unos grandes almacenes en 1939.",
+  "De eso trata esta trivia —no de si conoces las canciones, sino de si sabes de dónde salió el ornamento de la fiesta. Veinte preguntas sobre fechas, países de origen y las personas concretas que convirtieron una fiesta religiosa en lo que decoramos cada diciembre.",
+  "La clave de respuestas completa está debajo de la trivia, seguida de lo que cubren las veinte preguntas y respuestas breves a las dudas más frecuentes sobre las tradiciones navideñas."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Haz la trivia de Navidad",
+ "coversTitle": "Qué cubre esta trivia",
+ "coversProse": [
+  "Mucha trivia navideña es folclore repetido hasta que suena a historia. Donde una afirmación está realmente en disputa —por ejemplo, que el Santa de Coca-Cola sea el único origen del traje rojo—, la explicación lo dice en lugar de repetir el mito.",
+  "Las preguntas están ordenadas para que las fáciles establezcan el calendario y las más difíciles vayan tras los orígenes, que es donde la mayoría descubre que conoce la tradición pero no el siglo."
+ ],
+ "covers": [
+  "Fechas: por qué la iglesia occidental se fijó en el 25 de diciembre, cuándo empiezan los doce días y qué es realmente el Boxing Day.",
+  "Países de origen: el árbol alemán, la tarjeta inglesa, la repartidora de regalos italiana y la cena de Navidad japonesa que es pollo frito.",
+  "La capa comercial: la campaña publicitaria que fijó a Santa de rojo y los grandes almacenes que inventaron a Rudolph.",
+  "Música e historia: Silent Night, El cascanueces, A Christmas Carol y el sencillo más vendido de la historia.",
+  "Las contraintuitivas —una Navidad en pleno verano y una corona de cuatro velas que marca una temporada que nadie cuenta."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Por qué la Navidad es el 25 de diciembre?",
+   "La iglesia occidental fijó la fecha en el siglo IV. No coincide con la estación probable del nacimiento, y la elección se suele explicar porque cae cerca de la fiesta romana del solsticio, no porque derive de los evangelios."
+  ],
+  [
+   "¿De dónde viene el árbol de Navidad?",
+   "De Alemania. Los árboles de hoja perenne decorados están documentados en ciudades alemanas desde el siglo XVI, y la costumbre se extendió a Gran Bretaña y Norteamérica en el siglo XIX a través de la realeza de origen alemán y los inmigrantes."
+  ],
+  [
+   "¿Quién inventó a Rudolph el reno de la nariz roja?",
+   "Robert L. May, un redactor publicitario de los grandes almacenes Montgomery Ward, escribió la historia en 1939 como un cuadernillo de regalo. La tienda había estado comprando libros para colorear a los clientes y quería dejar de hacerlo."
+  ],
+  [
+   "¿Qué es el Boxing Day?",
+   "El 26 de diciembre, el día después de Navidad. El nombre probablemente viene de la antigua práctica de dar a los sirvientes y comerciantes un regalo en caja o una propina ese día."
+  ],
+  [
+   "¿Por qué Japón come pollo frito en Navidad?",
+   "Una campaña de marketing de KFC en los años setenta vendió el pollo frito como la comida de Navidad, y funcionó tan bien que reservar un cubo con antelación es ahora normal en Japón."
+  ]
+ ],
+ "related": [
+  [
+   "food",
+   "Comida",
+   "22 preguntas"
+  ],
+  [
+   "religion",
+   "Religión",
+   ""
+  ],
+  [
+   "modern-history",
+   "Historia moderna",
+   ""
+  ],
+  [
+   "music",
+   "Música",
+   "20 preguntas"
+  ]
+ ],
+ "qz_t": "Christmas Quiz",
+ "items": [
+  {
+   "q": "¿En qué fecha se celebra la Navidad en la tradición cristiana occidental?",
+   "o": [
+    "26 de diciembre",
+    "6 de enero",
+    "24 de diciembre",
+    "25 de diciembre"
+   ],
+   "c": 3,
+   "e": "Las iglesias occidentales celebran el 25 de diciembre. Las iglesias ortodoxas que usan el calendario juliano celebran lo que es el 7 de enero en el calendario gregoriano."
+  },
+  {
+   "q": "¿En qué país comenzó la tradición del árbol de Navidad decorado?",
+   "o": [
+    "Alemania",
+    "Noruega",
+    "Inglaterra",
+    "Países Bajos"
+   ],
+   "c": 0,
+   "e": "Los árboles de hoja perenne decorados están registrados en ciudades alemanas desde el siglo XVI, y los inmigrantes alemanes llevaron la costumbre a Norteamérica."
+  },
+  {
+   "q": "Santa Claus se basa vagamente en un santo de qué ciudad antigua?",
+   "o": [
+    "Belén",
+    "Antioquía",
+    "Corinto",
+    "Mira"
+   ],
+   "c": 3,
+   "e": "San Nicolás fue obispo de Mira, en lo que hoy es el sur de Turquía. Su leyenda de los regalos llegó a los Países Bajos como Sinterklaas y luego a América."
+  },
+  {
+   "q": "¿Cuál es el país natal del villancico 'Silent Night'?",
+   "o": [
+    "Alemania",
+    "Italia",
+    "Irlanda",
+    "Austria"
+   ],
+   "c": 3,
+   "e": "Fue escrito en 1818 en Oberndorf, Austria, por un sacerdote y un maestro de escuela. Según el relato tradicional, se interpretó por primera vez con guitarra porque el órgano de la iglesia estaba roto."
+  },
+  {
+   "q": "¿En qué país se vendieron las primeras tarjetas navideñas comerciales?",
+   "o": [
+    "Inglaterra",
+    "Alemania",
+    "Estados Unidos",
+    "Francia"
+   ],
+   "c": 0,
+   "e": "Henry Cole encargó la primera tarjeta comercial en Londres en 1843. Solo sobrevive un pequeño número de los originales."
+  },
+  {
+   "q": "¿Qué país convirtió el pollo frito en una tradición de cena navideña?",
+   "o": [
+    "Corea del Sur",
+    "Japón",
+    "China",
+    "Filipinas"
+   ],
+   "c": 1,
+   "e": "KFC lanzó una campaña en Japón en los años setenta posicionando el pollo frito como la comida de Navidad, y se convirtió en la opción por defecto."
+  },
+  {
+   "q": "¿La publicidad de qué marca ayudó a fijar la imagen moderna de Santa con traje rojo?",
+   "o": [
+    "Sears",
+    "Coca-Cola",
+    "Macy's",
+    "Kodak"
+   ],
+   "c": 1,
+   "e": "Las ilustraciones de Coca-Cola de Haddon Sundblom en los años treinta fijaron en la imaginación popular a un Santa regordete y de traje rojo, aunque las túnicas rojas son anteriores a los anuncios."
+  },
+  {
+   "q": "¿Qué fecha es el Boxing Day?",
+   "o": [
+    "6 de enero",
+    "25 de diciembre",
+    "26 de diciembre",
+    "1 de enero"
+   ],
+   "c": 2,
+   "e": "El Boxing Day sigue al día de Navidad y es fiesta pública en Gran Bretaña y gran parte de la Commonwealth. El nombre probablemente viene de los regalos en caja para los sirvientes."
+  },
+  {
+   "q": "¿En qué fecha empiezan los doce días de Navidad?",
+   "o": [
+    "1 de diciembre",
+    "25 de diciembre",
+    "21 de diciembre",
+    "13 de diciembre"
+   ],
+   "c": 1,
+   "e": "Los doce días van del día de Navidad a la víspera de la Epifanía, por eso la duodécima noche cae el 5 de enero."
+  },
+  {
+   "q": "¿Qué planta se cuelga tradicionalmente para que la gente se bese debajo?",
+   "o": [
+    "Hiedra",
+    "Acebo",
+    "Romero",
+    "Muérdago"
+   ],
+   "c": 3,
+   "e": "El muérdago es la planta de los besos. El acebo es el de bayas rojas usado en coronas, y ambos suelen confundirse en la decoración."
+  },
+  {
+   "q": "¿Las bayas rojas y hojas espinosas de qué planta son una decoración navideña estándar?",
+   "o": [
+    "Acebo",
+    "Flor de Pascua",
+    "Muérdago",
+    "Laurel"
+   ],
+   "c": 0,
+   "e": "El acebo aporta el contraste rojo y verde sobre el que se construye la mayoría de la decoración navideña. La flor de Pascua es la planta de maceta de hojas rojas de México."
+  },
+  {
+   "q": "En Italia, ¿qué figura lleva tradicionalmente regalos a los niños a principios de enero?",
+   "o": [
+    "Babbo Natale",
+    "Befana Claus",
+    "La Befana",
+    "San Nicolás"
+   ],
+   "c": 2,
+   "e": "La Befana es una anciana en escoba que llega la víspera de la Epifanía. Babbo Natale es el nombre italiano de Papá Noel."
+  },
+  {
+   "q": "¿Qué país celebra el Día de Santa Lucía el 13 de diciembre con procesiones a la luz de las velas?",
+   "o": [
+    "Noruega",
+    "Suecia",
+    "Finlandia",
+    "Dinamarca"
+   ],
+   "c": 1,
+   "e": "Suecia celebra a Lucía con una niña de túnica blanca y corona de velas guiando una procesión, tradición ligada al solsticio de invierno y a santa Lucía de Sicilia."
+  },
+  {
+   "q": "¿Qué empresa creó a Rudolph el reno de la nariz roja como regalo promocional?",
+   "o": [
+    "Montgomery Ward",
+    "Woolworth",
+    "Macy's",
+    "Sears"
+   ],
+   "c": 0,
+   "e": "Robert L. May lo escribió para Montgomery Ward en 1939. La tienda regaló millones de copias y luego cedió los derechos a May."
+  },
+  {
+   "q": "¿Quién escribió A Christmas Carol?",
+   "o": [
+    "Washington Irving",
+    "Hans Christian Andersen",
+    "Mark Twain",
+    "Charles Dickens"
+   ],
+   "c": 3,
+   "e": "Dickens lo publicó en diciembre de 1843 y se agotó en cuestión de días. Lo escribió en parte para pagar una deuda."
+  },
+  {
+   "q": "¿Quién compuso el ballet El cascanueces?",
+   "o": [
+    "Pyotr Tchaikovsky",
+    "Igor Stravinsky",
+    "Serguéi Prokófiev",
+    "Nikolái Rimski-Kórsakov"
+   ],
+   "c": 0,
+   "e": "Tchaikovsky lo compuso en 1892. Al principio tuvo un éxito modesto y a mediados del siglo XX se convirtió en un clásico navideño en Occidente."
+  },
+  {
+   "q": "¿Cuántas velas tiene una corona de Adviento tradicional?",
+   "o": [
+    "Cinco",
+    "Siete",
+    "Cuatro",
+    "Tres"
+   ],
+   "c": 2,
+   "e": "Cuatro velas, una por cada domingo de Adviento, a menudo con una quinta añadida para el propio día de Navidad."
+  },
+  {
+   "q": "¿Qué fecha es la Epifanía, cuando se celebra a los Reyes Magos?",
+   "o": [
+    "6 de enero",
+    "2 de febrero",
+    "25 de diciembre",
+    "1 de enero"
+   ],
+   "c": 0,
+   "e": "La Epifanía cae el 6 de enero y cierra la temporada navideña. En España y gran parte de Latinoamérica los regalos llegan esa mañana, no el día de Navidad."
+  },
+  {
+   "q": "¿En qué estación cae la Navidad en Australia?",
+   "o": [
+    "Primavera",
+    "Otoño",
+    "Invierno",
+    "Verano"
+   ],
+   "c": 3,
+   "e": "Australia está en el hemisferio sur, así que la Navidad cae al inicio del verano —por eso los villancicos se cantan en la playa."
+  },
+  {
+   "q": "¿La grabación de quién de 'White Christmas' es el sencillo más vendido de la historia?",
+   "o": [
+    "Nat King Cole",
+    "Elvis Presley",
+    "Bing Crosby",
+    "Frank Sinatra"
+   ],
+   "c": 2,
+   "e": "La grabación de Bing Crosby de 1942 ha vendido del orden de cincuenta millones de copias, una cifra que ningún otro sencillo ha igualado."
+  }
+ ],
+ "about": "Christmas traditions",
+ "lang": "es"
+}

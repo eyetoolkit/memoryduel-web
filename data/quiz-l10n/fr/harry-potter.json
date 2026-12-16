@@ -1,0 +1,323 @@
+{
+ "slug": "harry-potter",
+ "title": "Quiz Harry Potter — 22 questions sur Poudlard, les personnages et les sorts",
+ "desc": "Quiz Harry Potter de 22 questions portant sur les maisons de Poudlard, les personnages, les sorts et le Tournoi des Trois Sorciers. Réponses et explications sur la page, sans inscription.",
+ "eyebrow": "quiz livres & films",
+ "crumb": "Harry Potter",
+ "h1": "Quiz Harry Potter",
+ "intro": [
+  "Il existe deux types de connaissances sur Harry Potter : l'intrigue que l'on peut résumer en une minute, et les détails qui ne survivent qu'à une seconde lecture — la maison que le Choixpeau a failli choisir, la forme que prend le Patronus de Harry, combien de morceaux d'âme Voldemort a réellement séparés.",
+  "Ce quiz est conçu pour le second type. 22 questions couvrant les sept livres et les huit films, sans inscription, sans chronomètre, et une explication après chaque réponse pour qu'une erreur vous indique où chercher plutôt que de simplement vous coûter un point.",
+  "Le corrigé se trouve juste sous le quiz. Contient des spoilers pour toute la série, y compris la fin — si vous êtes en pleine lecture, revenez plus tard."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "8 easy · 7 medium · 7 hard"
+ ],
+ "playHeading": "Faites le quiz Harry Potter",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Chaque question ici est répondable à partir des livres ou des films — le quiz évite délibérément les détails qui n'existent que dans une seule version, car un quiz qui vous punit d'avoir vu le film au lieu de lire le livre teste la mauvaise chose.",
+  "La difficulté réside dans le rappel de mémoire, pas dans l'obscurité. Rien ici ne vous demande de retenir le deuxième prénom d'un personnage secondaire ; plusieurs questions exigent toutefois d'avoir terminé la série."
+ ],
+ "covers": [
+  "Poudlard : les maisons, le directeur, le quai et le chien derrière la porte du troisième étage.",
+  "Les personnages : le hibou de Harry, le rat de Ron, le chat d'Hermione, et l'elfe de maison qui ne cesse de réapparaître.",
+  "Sorts et magie : ce que fait Expelliarmus, à quoi ressemble un Patronus, et combien d'Horcruxes ont été créés intentionnellement.",
+  "Le tournoi : combien d'épreuves, et en quelle année il se déroule.",
+  "Les détails livre-film : l'acteur derrière Rogue, et quel livre clôt la série."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Combien y a-t-il de livres et de films ?",
+   "Sept livres, publiés entre 1997 et 2007, et huit films, car le dernier livre a été divisé en deux parties sorties en 2010 et 2011."
+  ],
+  [
+   "Faut-il avoir lu les livres pour bien réussir ?",
+   "Non. Les 22 questions peuvent être répondues à partir des seuls films, et plusieurs sont plus faciles si vous n'avez vu que les films. Le quiz évite volontairement les anecdotes propres aux livres."
+  ],
+  [
+   "Le quiz contient-il des spoilers ?",
+   "Oui. Plusieurs questions font référence à des événements des deux derniers livres, y compris le sort de personnages majeurs. Si vous êtes au milieu de la série, le quiz la révélera."
+  ],
+  [
+   "Est-ce un quiz officiel Harry Potter ?",
+   "Non. C'est un quiz de fan non officiel sur MemoryDuel, non affilié à ni approuvé par J.K. Rowling, Warner Bros. ou tout détenteur de droits. Les noms sont utilisés à titre descriptif."
+  ],
+  [
+   "Puis-je le refaire ?",
+   "Oui, autant de fois que vous le souhaitez, sans compte nécessaire. L'ordre des questions est fixe, donc une deuxième tentative est un test de mémoire plutôt qu'une nouvelle série — le corrigé est le meilleur outil d'étude une fois que vous avez joué une fois."
+  ]
+ ],
+ "related": [
+  [
+   "movies",
+   "Films",
+   ""
+  ],
+  [
+   "american-literature",
+   "Littérature américaine",
+   ""
+  ],
+  [
+   "video-games",
+   "Jeux vidéo",
+   ""
+  ],
+  [
+   "periodic-table",
+   "Tableau périodique",
+   "22 questions"
+  ]
+ ],
+ "qz_t": "Harry Potter Quiz",
+ "items": [
+  {
+   "q": "Dans quelle maison de Poudlard Harry Potter est-il réparti ?",
+   "o": [
+    "Serdaigle",
+    "Serpentard",
+    "Gryffondor",
+    "Poufsouffle"
+   ],
+   "c": 2,
+   "e": "Le Choixpeau hésite et envisage Serpentard, mais Harry demande à ne pas y aller et est placé à Gryffondor."
+  },
+  {
+   "q": "Comment s'appelle l'école de sorcellerie que Harry fréquente ?",
+   "o": [
+    "Beauxbâtons",
+    "Poudlard",
+    "Durmstrang",
+    "Ilvermorny"
+   ],
+   "c": 1,
+   "e": "L'école de sorcellerie de Poudlard se trouve en Écosse, et les trois autres écoles apparaissent lors du Tournoi des Trois Sorciers."
+  },
+  {
+   "q": "Qui est le directeur de Poudlard pendant la majeure partie de la série ?",
+   "o": [
+    "Severus Rogue",
+    "Albus Dumbledore",
+    "Minerva McGonagall",
+    "Horace Slughorn"
+   ],
+   "c": 1,
+   "e": "Dumbledore dirige l'école du premier livre jusqu'à sa mort, après quoi McGonagall prend le relais."
+  },
+  {
+   "q": "Quel poste Harry occupe-t-il dans son équipe de Quidditch ?",
+   "o": [
+    "Gardien",
+    "Attrapeur",
+    "Poursuiveur",
+    "Batteur"
+   ],
+   "c": 1,
+   "e": "Harry est Attrapeur, le joueur dont le rôle est d'attraper le Vif d'or et de mettre fin au match."
+  },
+  {
+   "q": "Combien d'Horcruxes Voldemort a-t-il créés délibérément ?",
+   "o": [
+    "Sept",
+    "Cinq",
+    "Six",
+    "Trois"
+   ],
+   "c": 2,
+   "e": "Il comptait créer six Horcruxes, ce qui, avec le fragment resté dans son propre corps, aurait divisé son âme en sept parties. Le fragment logé dans Harry fut créé accidentellement lorsque le sortilège s'est retourné contre lui, et Voldemort n'a jamais su qu'il existait."
+  },
+  {
+   "q": "Comment s'appelle le hibou de Harry ?",
+   "o": [
+    "Errol",
+    "Pattenrond",
+    "Gwadobigorn",
+    "Hedwige"
+   ],
+   "c": 3,
+   "e": "Hagrid achète Hedwige pour le onzième anniversaire de Harry, et elle est tuée pendant l'évasion de Privet Drive."
+  },
+  {
+   "q": "Quel sort sert à désarmer un adversaire ?",
+   "o": [
+    "Stupéfix",
+    "Expelliarmus",
+    "Lumos",
+    "Petrificus Totalus"
+   ],
+   "c": 1,
+   "e": "Expelliarmus fait voler la baguette de la main d'un adversaire. Harry l'utilise si souvent qu'elle devient sa signature."
+  },
+  {
+   "q": "Comment s'appelle le chien à trois têtes qui garde la trappe ?",
+   "o": [
+    "Aragog",
+    "Touffu",
+    "Crockdur",
+    "Norbert"
+   ],
+   "c": 1,
+   "e": "Touffu appartient à Hagrid et peut être endormi avec de la musique, ce qui permet au trio de passer."
+  },
+  {
+   "q": "Quel quai de King's Cross mène au Poudlard Express ?",
+   "o": [
+    "Quai 13",
+    "Quai 9",
+    "Quai 9¾",
+    "Quai 7"
+   ],
+   "c": 2,
+   "e": "Les étudiants traversent le mur entre les quais neuf et dix pour atteindre le quai 9¾ caché."
+  },
+  {
+   "q": "Qui enseigne les Potions pendant la première année de Harry ?",
+   "o": [
+    "Gilderoy Lockhart",
+    "Remus Lupin",
+    "Severus Rogue",
+    "Horace Slughorn"
+   ],
+   "c": 2,
+   "e": "Rogue enseigne les Potions du premier livre jusqu'à ce que Slughorn le remplace, après quoi Rogue obtient enfin le poste de Défense contre les Forces du Mal."
+  },
+  {
+   "q": "Comment s'appelle la prison des sorciers ?",
+   "o": [
+    "Le Manor Malfoy",
+    "Nurmengard",
+    "Azkaban",
+    "Gringotts"
+   ],
+   "c": 2,
+   "e": "Azkaban est gardée par des Détraqueurs jusqu'à ce que le Ministère en perde le contrôle pendant la deuxième guerre."
+  },
+  {
+   "q": "Quelle boutique dechemin de Traverse vend des baguettes ?",
+   "o": [
+    "Weasleys' Wizard Wheezes",
+    "Ollivanders",
+    "Quality Quidditch Supplies",
+    "Fleury et Bott"
+   ],
+   "c": 1,
+   "e": "Ollivanders est l'endroit où Harry achète sa baguette, et où les cœurs jumeaux de sa baguette et de celle de Voldemort sont remarqués pour la première fois."
+  },
+  {
+   "q": "Comment s'appelle le rat de Ron Weasley ?",
+   "o": [
+    "Trevor",
+    "Croûtard",
+    "Arnold",
+    "Gwadobigorn"
+   ],
+   "c": 1,
+   "e": "Croûtard se révèle plus tard être Peter Pettigrew sous sa forme d'Animagus, un rat."
+  },
+  {
+   "q": "Dobby est quel type de créature magique ?",
+   "o": [
+    "Elfe de maison",
+    "Cousin de Kreacher",
+    "Centaure",
+    "Gobelin"
+   ],
+   "c": 0,
+   "e": "Dobby est un elfe de maison, d'abord au service des Malfoy, ensuite libéré par Harry et finalement tué par Bellatrix."
+  },
+  {
+   "q": "Comment s'appelle la compétition organisée pendant la quatrième année de Harry ?",
+   "o": [
+    "La Coupe du Monde de Quidditch",
+    "Le Club de Duel",
+    "Le Tournoi des Trois Sorciers",
+    "Les Épreuves des B.U.S."
+   ],
+   "c": 2,
+   "e": "Le Tournoi des Trois Sorciers oppose un champion de chacune des trois écoles à trois épreuves."
+  },
+  {
+   "q": "Combien d'épreuves compte le Tournoi des Trois Sorciers ?",
+   "o": [
+    "Deux",
+    "Trois",
+    "Quatre",
+    "Cinq"
+   ],
+   "c": 1,
+   "e": "Trois : les dragons, le lac et le labyrinthe. C'est lors de la dernière épreuve que le Portoloin emmène Harry au cimetière."
+  },
+  {
+   "q": "Quelle forme prend le Patronus de Harry ?",
+   "o": [
+    "Un loup",
+    "Un phénix",
+    "Une loutre",
+    "Un cerf"
+   ],
+   "c": 3,
+   "e": "Le Patronus de Harry est un cerf, à l'image de son père James, dont la forme d'Animagus était aussi un cerf."
+  },
+  {
+   "q": "Quel est le nom de naissance de Voldemort ?",
+   "o": [
+    "Marvolo Slytherin",
+    "Tom Malfoy",
+    "Tom Riddle",
+    "Tom Gaunt"
+   ],
+   "c": 2,
+   "e": "Tom Elvis Jedusor (dans la traduction française) a réorganisé les lettres de son nom en « Je suis Voldemort » ; en anglais, Tom Marvolo Riddle devient « I am Lord Voldemort »."
+  },
+  {
+   "q": "Dans quelle maison Draco Malfoy est-il réparti ?",
+   "o": [
+    "Gryffondor",
+    "Poufsouffle",
+    "Serdaigle",
+    "Serpentard"
+   ],
+   "c": 3,
+   "e": "Draco suit sa famille à Serpentard, la maison qui a produit la plupart des premiers partisans de Voldemort."
+  },
+  {
+   "q": "Quel professeur se révèle être un loup-garou ?",
+   "o": [
+    "Severus Rogue",
+    "Gilderoy Lockhart",
+    "Remus Lupin",
+    "Alastor Moody"
+   ],
+   "c": 2,
+   "e": "Lupin est un loup-garou, c'est pourquoi il prend le potion Tue-Loup et pourquoi il démissionne à la fin du troisième livre."
+  },
+  {
+   "q": "Comment s'appelle le dernier livre de la série ?",
+   "o": [
+    "Harry Potter et l'Ordre du Phénix",
+    "Harry Potter et les Reliques de la Mort",
+    "Harry Potter et la Coupe de Feu",
+    "Harry Potter et le Prince de Sang-Mêlé"
+   ],
+   "c": 1,
+   "e": "Les Reliques de la Mort ont été publiées en 2007 et adaptées en deux films sortis en 2010 et 2011."
+  },
+  {
+   "q": "Quel acteur a joué Severus Rogue dans les films ?",
+   "o": [
+    "Alan Rickman",
+    "Gary Oldman",
+    "Jason Isaacs",
+    "Ralph Fiennes"
+   ],
+   "c": 0,
+   "e": "Alan Rickman a joué Rogue dans les huit films, un rôle dont il avait discuté avec J.K. Rowling avant le début du tournage."
+  }
+ ],
+ "about": "Harry Potter series",
+ "lang": "fr"
+}

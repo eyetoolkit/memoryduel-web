@@ -1,0 +1,301 @@
+{
+ "slug": "music",
+ "title": "Musik-Quiz — 20 Fragen zu Theorie, Instrumenten und Künstlern",
+ "desc": "20-Fragen-Musikquiz, das Theorie mit Platten verbindet: Notenlinien, Saitenzahlen, Stimmarten und die Band hinter Bohemian Rhapsody. Jede Antwort wird erklärt.",
+ "eyebrow": "Musik-Quiz",
+ "crumb": "Musik",
+ "h1": "Musik-Quiz",
+ "intro": [
+  "Die meisten Musik-Quiz suchen sich ein Jahrzehnt aus und fragen, wer was gesungen hat. Dieses geht den Mittelweg: Die Hälfte der Fragen dreht sich ums Handwerk — wie viele Saiten, wie viele Linien, was eine Anweisung auf der Partitur tatsächlich verlangt — die andere Hälfte um Platten und Künstler.",
+  "Im Handwerksteil staunen die meisten. Fast jeder hat schon einmal ein Notensystem gesehen, und wenige können sagen, wie viele Linien es hat; fast jeder kennt das Wort Crescendo, und weniger können genau sagen, was sich dabei verändert. Zwanzig Fragen, beantwortet mit der Begründung statt nur mit dem Fachbegriff.",
+  "Der vollständige Lösungsschlüssel befindet sich unterhalb des Quiz, gefolgt von einer Übersicht, was die zwanzig Fragen abdecken, und kurzen Antworten auf die am häufigsten gesuchten Musikfragen."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Mach das Musik-Quiz",
+ "coversTitle": "Worum es in diesem Quiz geht",
+ "coversProse": [
+  "Die Theoriefragen sind so geschrieben, dass eine falsche Antwort dir etwas sagt. Wenn du die falsche Anzahl an Notenlinien wählst, wirst du dich an die richtige erinnern, weil die Erklärung erklärt, wozu die Linien da sind, statt sie nur zu zählen.",
+  "Nichts hier hängt von einer Chartposition oder einer Verkaufszahl ab, die sich ändert — mit einer Ausnahme: dem Titel „King of Pop“, der ein Spitzname und keine Statistik ist."
+ ],
+ "covers": [
+  "Notations- und Instrumentengrundlagen: das fünflinige Notensystem, das 88-Tasten-Klavier, die sechs Gitarrensaiten und die chromatische Tonleiter.",
+  "Italienische Begriffe, die eigentlich Anweisungen sind: forte, crescendo und was jeder Einzelne den Spieler verändern lässt.",
+  "Stimme und Ensemble: die höchste weibliche Stimmart und wie man eine Gruppe von vier Spielern nennt.",
+  "Künstler und Platten: Queen, The Beatles, Michael Jackson und der Bassist, den jeder benennen kann, aber meist falsch zuordnet.",
+  "Ursprünge: wo der Jazz geboren wurde, woher Reggae kommt und zu welchem Land Flamenco gehört."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Wie viele Linien hat ein Notensystem?",
+   "Fünf. Die Noten sitzen auf den Linien und in den vier Zwischenräumen, und Hilfslinien verlängern das System, wenn eine Note außerhalb dieses Bereichs liegt."
+  ],
+  [
+   "Wie viele Tasten hat ein Standardklavier?",
+   "88 — 52 weiße und 36 schwarze. Diese Spanne umfasst etwas mehr als sieben Oktaven, und deshalb kann das Klavier praktisch jede notierte Stimme spielen."
+  ],
+  [
+   "Wer ist als King of Pop bekannt?",
+   "Michael Jackson. Der Spitzname wurde in den 1980er-Jahren populär, teilweise durch Elizabeth Taylor, die ihn bei einer Preisverleihung so vorstellte."
+  ],
+  [
+   "Wo entstand der Jazz?",
+   "In New Orleans, um die Wende zum zwanzigsten Jahrhundert. Er wuchs aus Blasmusik, Blues und Ragtime heraus, und der kulturelle Mix der Stadt ist der Grund für seinen Klang."
+  ],
+  [
+   "Was bedeutet a cappella?",
+   "Singen ohne instrumentale Begleitung. Die Phrase ist italienisch für „nach Art der Kapelle“, wo Stimmen ohne Instrumente eingesetzt wurden."
+  ]
+ ],
+ "related": [
+  [
+   "popular-music",
+   "Populäre Musik",
+   ""
+  ],
+  [
+   "jazz",
+   "Jazz",
+   ""
+  ],
+  [
+   "movies",
+   "Filme",
+   "20 Fragen"
+  ],
+  [
+   "christmas",
+   "Weihnachten",
+   "20 Fragen"
+  ]
+ ],
+ "qz_t": "Music Quiz",
+ "items": [
+  {
+   "q": "Wie viele Linien hat ein Standard-Notensystem?",
+   "o": [
+    "Fünf",
+    "Sieben",
+    "Sechs",
+    "Vier"
+   ],
+   "c": 0,
+   "e": "Fünf Linien und vier Zwischenräume. Hilfslinien werden ober- oder unterhalb ergänzt, wenn eine Note außerhalb dieses Bereichs liegt."
+  },
+  {
+   "q": "Wie viele Tasten hat ein Standardklavier?",
+   "o": [
+    "88",
+    "76",
+    "104",
+    "96"
+   ],
+   "c": 0,
+   "e": "Achtundachtzig Tasten, 52 weiße und 36 schwarze, über etwas mehr als sieben Oktaven."
+  },
+  {
+   "q": "Welche Band nahm Bohemian Rhapsody auf?",
+   "o": [
+    "Pink Floyd",
+    "The Beatles",
+    "Led Zeppelin",
+    "Queen"
+   ],
+   "c": 3,
+   "e": "Queen veröffentlichte den Song 1975. Er dauert fast sechs Minuten und war ungewöhnlich, weil er gar keinen Refrain hat."
+  },
+  {
+   "q": "Wie viele Saiten hat eine Standard-Akustikgitarre?",
+   "o": [
+    "Sechs",
+    "Fünf",
+    "Vier",
+    "Zwölf"
+   ],
+   "c": 0,
+   "e": "Sechs. Eine zwölsaitige Gitarre verdoppelt jede dieser Saiten im Paar, daher kommt ihr schimmernder Klang."
+  },
+  {
+   "q": "Welcher Sänger ist als King of Pop bekannt?",
+   "o": [
+    "Prince",
+    "Michael Jackson",
+    "Elvis Presley",
+    "James Brown"
+   ],
+   "c": 1,
+   "e": "Michael Jackson. Elvis ist der King of Rock and Roll; James Brown ist der Godfather of Soul."
+  },
+  {
+   "q": "Welches Mitglied von The Beatles spielte Bass?",
+   "o": [
+    "John Lennon",
+    "Ringo Starr",
+    "Paul McCartney",
+    "George Harrison"
+   ],
+   "c": 2,
+   "e": "Paul McCartney spielte Bass, obwohl er als Gitarrist begann. Lennon spielte Rhythmusgitarre, Starr Schlagzeug."
+  },
+  {
+   "q": "Was sagt die italienische Bezeichnung forte dem Interpreten?",
+   "o": [
+    "Schneller werden",
+    "Leise spielen",
+    "Langsamer werden",
+    "Laut spielen"
+   ],
+   "c": 3,
+   "e": "Forte bedeutet stark oder laut. Piano bedeutet leise — daher auch der Name des Instruments, das „leise-laut“, also Pianoforte, heißt."
+  },
+  {
+   "q": "Zu welcher Instrumentenfamilie gehört die Trompete?",
+   "o": [
+    "Blechblasinstrumente",
+    "Holzblasinstrumente",
+    "Saiteninstrumente",
+    "Schlaginstrumente"
+   ],
+   "c": 0,
+   "e": "Blech. Die Trompete wird gespielt, indem die Lippen in ein Mundstück vibrieren — nicht durch ein schwingendes Rohrblatt, und das unterscheidet Blech von Holz."
+  },
+  {
+   "q": "Wer komponierte Die vier Jahreszeiten?",
+   "o": [
+    "George Handel",
+    "Antonio Vivaldi",
+    "Johann Sebastian Bach",
+    "Joseph Haydn"
+   ],
+   "c": 1,
+   "e": "Vivaldi schrieb die vier Violinkonzerte um 1723. Zu jeder Jahreszeit gehört ein Sonett, möglicherweise von Vivaldi selbst verfasst."
+  },
+  {
+   "q": "Wie nennt man eine Gruppe von vier Musikern?",
+   "o": [
+    "Sextett",
+    "Quintett",
+    "Quartett",
+    "Trio"
+   ],
+   "c": 2,
+   "e": "Ein Quartett. Das Streichquartett — zwei Violinen, eine Viola und ein Cello — ist die Standardform, und die meisten klassischen Komponisten schrieben mehrere."
+  },
+  {
+   "q": "In welcher Stadt entstand der Jazz?",
+   "o": [
+    "New York",
+    "New Orleans",
+    "Memphis",
+    "Chicago"
+   ],
+   "c": 1,
+   "e": "New Orleans, zu Beginn des zwanzigsten Jahrhunderts. Chicago und New York wurden später die Zentren, als die Musiker nach Norden zogen."
+  },
+  {
+   "q": "Was misst BPM in der Musik?",
+   "o": [
+    "Dauer",
+    "Tonhöhe",
+    "Tempo",
+    "Lautstärke"
+   ],
+   "c": 2,
+   "e": "Beats per minute, also Schläge pro Minute — das Tempo. Ein typischer Popsong liegt zwischen 90 und 120 BPM."
+  },
+  {
+   "q": "Wer komponierte die Oper Die Zauberflöte?",
+   "o": [
+    "Ludwig van Beethoven",
+    "Giuseppe Verdi",
+    "Richard Wagner",
+    "Wolfgang Amadeus Mozart"
+   ],
+   "c": 3,
+   "e": "Mozart, 1791, im Jahr seines Todes. Sie hatte ihre Uraufführung in Wien und war sofort ein Publikumserfolg."
+  },
+  {
+   "q": "Welche ist die höchste weibliche Stimmart?",
+   "o": [
+    "Mezzosopran",
+    "Alt",
+    "Kontraalt",
+    "Sopran"
+   ],
+   "c": 3,
+   "e": "Sopran. Mezzosopran und Kontraalt liegen darunter, und Alt bezeichnet meist eine Chorstimme statt einer Solostimme."
+  },
+  {
+   "q": "Aus welchem Land kommt Reggae?",
+   "o": [
+    "Jamaika",
+    "Trinidad",
+    "Barbados",
+    "Kuba"
+   ],
+   "c": 0,
+   "e": "Jamaika, Ende der 1960er-Jahre. Er wuchs aus Ska und Rocksteady heraus, und Bob Marley machte ihn in den 1970er-Jahren weltbekannt."
+  },
+  {
+   "q": "Was bedeutet Crescendo?",
+   "o": [
+    "Allmählich leiser",
+    "Allmählich schneller",
+    "Allmählich lauter",
+    "Plötzlich lauter"
+   ],
+   "c": 2,
+   "e": "Allmählich lauter. Ein plötzlicher lauter Akzent ist ein Sforzando, allmählich schneller ist Accelerando."
+  },
+  {
+   "q": "Welches Album veröffentlichten The Beatles 1969 mit einem Foto der Band auf einem Zebrastreifen?",
+   "o": [
+    "Abbey Road",
+    "Let It Be",
+    "Sgt. Pepper's",
+    "Revolver"
+   ],
+   "c": 0,
+   "e": "Abbey Road. Das Cover wurde vor den EMI-Studios im Norden Londens aufgenommen und wird seither ständig imitiert."
+  },
+  {
+   "q": "Was bedeutet Singen a cappella?",
+   "o": [
+    "Ohne Instrumente",
+    "Im Kanon",
+    "In hoher Lage",
+    "Ohne Worte"
+   ],
+   "c": 0,
+   "e": "Ohne instrumentale Begleitung. Der Begriff stammt aus dem Italienischen für „nach Art der Kapelle“."
+  },
+  {
+   "q": "Wie viele Töne hat eine chromatische Tonleiter über eine Oktave?",
+   "o": [
+    "Vierzehn",
+    "Acht",
+    "Zwölf",
+    "Zehn"
+   ],
+   "c": 2,
+   "e": "Zwölf, einer pro Halbton. Eine Dur-Tonleiter nutzt sieben dieser zwölf Töne — deshalb klingt sie wie eine Tonleiter und nicht wie ein Gleiten."
+  },
+  {
+   "q": "Aus welchem Land stammt Flamenco-Musik?",
+   "o": [
+    "Argentinien",
+    "Mexiko",
+    "Portugal",
+    "Spanien"
+   ],
+   "c": 3,
+   "e": "Spanien, genauer: Andalusien. Er verbindet Roma-, maurische und andalusische Traditionen, mit Gitarre, Gesang und Tanz als eine Einheit."
+  }
+ ],
+ "about": "Music",
+ "lang": "de"
+}

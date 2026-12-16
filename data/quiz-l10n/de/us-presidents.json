@@ -1,0 +1,305 @@
+{
+ "slug": "us-presidents",
+ "title": "US-Präsidenten-Quiz — 20 Fragen zur amerikanischen Präsidentschaft (mit Antworten)",
+ "desc": "20 Fragen zu US-Präsidenten: Premieren, Amtszeiten, Verfassungszusätze, Attentate und die Männer hinter den berühmten Gesetzen. Jede Antwort wird auf der Seite erklärt.",
+ "eyebrow": "Geschichtsquiz",
+ "crumb": "US-Präsidenten",
+ "h1": "US-Präsidenten-Quiz",
+ "intro": [
+  "Präsidenten-Wissen ist der Teil der amerikanischen Geschichte, an den sich die meisten nur halb erinnern: Man weiß, dass Lincoln die Sklaven befreite und Roosevelt den New Deal machte, aber die Ordnungszahlen, die Verfassungszusätze und die Präsidenten mit nur einer Amtszeit verschwimmen.",
+  "Dieses Quiz enthält 20 Fragen rund um die Unterscheidungen, die tatsächlich abgefragt werden — wer der Erste war, wer am längsten diente, wer zurücktrat, welcher Zusatz die dritte Amtszeit verhinderte. Keine Registrierung, kein Timer, und jede Antwort enthält eine Erklärung in einem Satz, damit das Gelernte hängen bleibt.",
+  "Der vollständige Antwortschlüssel befindet sich unter dem Quiz, gefolgt von einer kurzen Zusammenfassung dessen, was die 20 Fragen abdecken, und den Antworten auf die am häufigsten gestellten Fragen zur Präsidentschaft selbst."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Mach das US-Präsidenten-Quiz",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Die Fragen vermeiden die zwei typischen Schwächen von Präsidenten-Quizzes: die Frage nach einer Liste von Ordnungszahlen, die sich niemand merkt, und die Frage nach demjenigen, der gerade in dieser Woche im Amt ist. Alles hier ist feststehende Geschichte mit einem Datum.",
+  "Wenn du weniger als zwölf erreichst, ist der sinnvolle nächste Schritt nicht ein weiteres Quiz, sondern eine Zeitleiste — der Antwortschlüssel fungiert gleich mit, weil jede Erklärung das Jahr nennt."
+ ],
+ "covers": [
+  "Premieren: der erste Präsident, der erste im Weißen Haus, der erste, der impeached wurde.",
+  "Amtszeiten-Regeln: die Zwei-Amtszeiten-Tradition, Franklin Roosevelts vier Wahlen und der 22. Verfassungszusatz, der ihr ein Ende setzte.",
+  "Die kürzeste und die längste Präsidentschaft — und warum die Nummerierung höher ist als die Zahl der Personen, die das Amt innehatten.",
+  "Meilensteingesetze und der jeweilige Präsident: die Emanzipationsproklamation, der Civil Rights Act von 1964, der Louisiana Purchase.",
+  "Karrieren vor der Politik — der General, der Erdnussfarmer, der Schauspieler."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Wer war der erste Präsident der Vereinigten Staaten?",
+   "George Washington, der 1789 sein Amt antrat und zwei Amtszeiten diente. Er wurde 1789 und 1792 jeweils einstimmig vom Electoral College gewählt."
+  ],
+  [
+   "Wie viele Präsidenten hatte die Vereinigten Staaten?",
+   "Vierundvierzig Personen haben das Amt innegehabt, aber die Nummerierung ist höher, weil zwei Präsidenten zwei nicht aufeinanderfolgende Amtszeiten hatten und doppelt gezählt werden. Grover Cleveland ist zum Beispiel sowohl der 22. als auch der 24. Präsident."
+  ],
+  [
+   "Welcher Präsident hatte die kürzeste Amtszeit?",
+   "William Henry Harrison, der 31 Tage nach seiner Vereidigung 1841 an einer Krankheit starb und der erste Präsident war, der im Amt verstarb."
+  ],
+  [
+   "Kann ein US-Präsident mehr als zwei Amtszeiten dienen?",
+   "Nein. Der 22. Verfassungszusatz, ratifiziert 1951, begrenzt einen Präsidenten auf zwei gewählte Amtszeiten. Davor war die Zwei-Amtszeiten-Grenze eine Konvention statt einer Regel, und Franklin D. Roosevelt wurde viermal gewählt."
+  ],
+  [
+   "Welche Präsidenten wurden ermordet?",
+   "Vier: Abraham Lincoln 1865, James Garfield 1881, William McKinley 1901 und John F. Kennedy 1963."
+  ],
+  [
+   "Wessen Gesichter sind auf dem Mount Rushmore?",
+   "George Washington, Thomas Jefferson, Theodore Roosevelt und Abraham Lincoln — gewählt, um Gründung, Expansion, Entwicklung und Bewahrung des Landes darzustellen."
+  ]
+ ],
+ "related": [
+  [
+   "us-states",
+   "US-Bundesstaaten",
+   "24 Fragen"
+  ],
+  [
+   "world-war",
+   "Zweiter Weltkrieg",
+   "22 Fragen"
+  ],
+  [
+   "ancient-history",
+   "Antike",
+   ""
+  ],
+  [
+   "capitals",
+   "Welthauptstädte",
+   ""
+  ]
+ ],
+ "qz_t": "US Presidents Quiz",
+ "items": [
+  {
+   "q": "Wer war der erste Präsident der Vereinigten Staaten?",
+   "o": [
+    "James Madison",
+    "George Washington",
+    "John Adams",
+    "Thomas Jefferson"
+   ],
+   "c": 1,
+   "e": "Washington trat sein Amt 1789 an und wurde bei beiden Wahlen einstimmig vom Electoral College gewählt."
+  },
+  {
+   "q": "Welcher Präsident schrieb die Unabhängigkeitserklärung?",
+   "o": [
+    "Benjamin Franklin",
+    "Thomas Jefferson",
+    "John Adams",
+    "George Washington"
+   ],
+   "c": 1,
+   "e": "Jefferson entwarf die Erklärung 1776, sechzehn Jahre bevor er der dritte Präsident wurde."
+  },
+  {
+   "q": "Welcher Präsident verkündete die Emanzipationsproklamation?",
+   "o": [
+    "Abraham Lincoln",
+    "Ulysses S. Grant",
+    "Andrew Jackson",
+    "Andrew Johnson"
+   ],
+   "c": 0,
+   "e": "Lincoln verkündete die vorläufige Proklamation im September 1862 und die endgültige Fassung am 1. Januar 1863."
+  },
+  {
+   "q": "Welcher Präsident wurde 1963 ermordet?",
+   "o": [
+    "Franklin D. Roosevelt",
+    "John F. Kennedy",
+    "Dwight Eisenhower",
+    "Lyndon B. Johnson"
+   ],
+   "c": 1,
+   "e": "Kennedy wurde am 22. November 1963 in Dallas erschossen, im dritten Jahr seiner Amtszeit."
+  },
+  {
+   "q": "Welcher Präsident trat von seinem Amt zurück?",
+   "o": [
+    "Andrew Johnson",
+    "Herbert Hoover",
+    "Bill Clinton",
+    "Richard Nixon"
+   ],
+   "c": 3,
+   "e": "Nixon trat im August 1974 zurück, als einziger Präsident, nachdem ihn die Watergate-Untersuchung immer stärker bedrängte."
+  },
+  {
+   "q": "Welcher Präsident wurde für vier Amtszeiten gewählt?",
+   "o": [
+    "Franklin D. Roosevelt",
+    "Woodrow Wilson",
+    "Harry Truman",
+    "Theodore Roosevelt"
+   ],
+   "c": 0,
+   "e": "Roosevelt gewann 1932, 1936, 1940 und 1944. Der 22. Verfassungszusatz wurde nach seinem Tod verabschiedet, um eine Wiederholung zu verhindern."
+  },
+  {
+   "q": "Welcher Verfassungszusatz begrenzt einen Präsidenten auf zwei Amtszeiten?",
+   "o": [
+    "Der 22.",
+    "Der 20.",
+    "Der 25.",
+    "Der 26."
+   ],
+   "c": 0,
+   "e": "Der 22. Verfassungszusatz wurde 1951 ratifiziert, vier Jahre nach seiner Verabschiedung durch den Kongress."
+  },
+  {
+   "q": "Wer war der erste Präsident, der im Weißen Haus wohnte?",
+   "o": [
+    "John Adams",
+    "George Washington",
+    "Thomas Jefferson",
+    "James Monroe"
+   ],
+   "c": 0,
+   "e": "John Adams zog 1800 ein, gegen Ende seiner einzigen Amtszeit. Washington wohnte nie dort — das Gebäude war während seiner Amtszeit noch nicht fertig."
+  },
+  {
+   "q": "Welcher Präsident hatte die kürzeste Amtszeit?",
+   "o": [
+    "Zachary Taylor",
+    "William Henry Harrison",
+    "Millard Fillmore",
+    "James Garfield"
+   ],
+   "c": 1,
+   "e": "Harrison starb 31 Tage nach seiner Vereidigung 1841. Die alte Geschichte macht eine bei der Zeremonie erkältete Erkältung verantwortlich, aber Historiker deuten seine Symptome heute als typhoide Fiebererkrankung, höchstwahrscheinlich durch kontaminiertes Wasser in Washington."
+  },
+  {
+   "q": "Wer war die jüngste Person, die zum Präsidenten gewählt wurde?",
+   "o": [
+    "Bill Clinton",
+    "Barack Obama",
+    "John F. Kennedy",
+    "Theodore Roosevelt"
+   ],
+   "c": 2,
+   "e": "Kennedy war 43 Jahre alt, als er 1960 gewählt wurde. Theodore Roosevelt war jünger, als er das Amt antrat, aber er übernahm das Amt nach dem Tod eines Präsidenten, statt gewählt worden zu sein."
+  },
+  {
+   "q": "Welcher Präsident wurde 1998 impeached?",
+   "o": [
+    "Bill Clinton",
+    "Richard Nixon",
+    "Andrew Johnson",
+    "George W. Bush"
+   ],
+   "c": 0,
+   "e": "Clinton wurde im Dezember 1998 vom Repräsentantenhaus impeached und im Februar 1999 vom Senat freigesprochen."
+  },
+  {
+   "q": "Welcher Präsident hatte im 19. Jahrhundert zwei nicht aufeinanderfolgende Amtszeiten?",
+   "o": [
+    "Grover Cleveland",
+    "Chester Arthur",
+    "Benjamin Harrison",
+    "Ulysses S. Grant"
+   ],
+   "c": 0,
+   "e": "Cleveland gewann 1884, verlor 1888 und gewann erneut 1892 — deshalb wird er als 22. und 24. Präsident gezählt."
+  },
+  {
+   "q": "Welcher Präsident führte die Rough Riders im Spanisch-Amerikanischen Krieg?",
+   "o": [
+    "William Taft",
+    "Woodrow Wilson",
+    "William McKinley",
+    "Theodore Roosevelt"
+   ],
+   "c": 3,
+   "e": "Roosevelt führte das Freiwilligen-Kavallerieregiment 1898, drei Jahre bevor er Präsident wurde."
+  },
+  {
+   "q": "Wie viele Präsidenten dienten vor Abraham Lincoln?",
+   "o": [
+    "13",
+    "15",
+    "14",
+    "16"
+   ],
+   "c": 1,
+   "e": "Lincoln war der 16. Präsident, also hatten vor ihm fünfzehn Männer das Amt inne, beginnend mit Washington 1789."
+  },
+  {
+   "q": "Welcher Präsident ordnete 1948 die Berliner Luftbrücke an?",
+   "o": [
+    "John F. Kennedy",
+    "Dwight Eisenhower",
+    "Harry Truman",
+    "Franklin D. Roosevelt"
+   ],
+   "c": 2,
+   "e": "Truman ordnete die Luftbrücke an, nachdem die Sowjetunion West-Berlin blockiert hatte; sie dauerte fast ein Jahr."
+  },
+  {
+   "q": "Welcher Präsident unterzeichnete den Civil Rights Act von 1964?",
+   "o": [
+    "Richard Nixon",
+    "Dwight Eisenhower",
+    "Lyndon B. Johnson",
+    "John F. Kennedy"
+   ],
+   "c": 2,
+   "e": "Kennedy brachte das Gesetz ein, aber Johnson unterzeichnete es am 2. Juli 1964, Monate nach Kennedys Tod."
+  },
+  {
+   "q": "Welcher Präsident arbeitete vor der Politik als Erdnussfarmer?",
+   "o": [
+    "Harry Truman",
+    "Gerald Ford",
+    "Jimmy Carter",
+    "Ronald Reagan"
+   ],
+   "c": 2,
+   "e": "Carter leitete die Erdnussfarm der Familie in Plains, Georgia, und nutzte diesen Hintergrund gezielt in seinem Wahlkampf 1976."
+  },
+  {
+   "q": "Welcher Präsident hatte eine Karriere als Hollywood-Schauspieler?",
+   "o": [
+    "John F. Kennedy",
+    "Ronald Reagan",
+    "Gerald Ford",
+    "Richard Nixon"
+   ],
+   "c": 1,
+   "e": "Reagan trat in mehr als fünfzig Filmen auf, bevor er in die Politik wechselte, und war Präsident der Screen Actors Guild."
+  },
+  {
+   "q": "Welcher Präsident wurde in Hawaii geboren?",
+   "o": [
+    "Bill Clinton",
+    "George W. Bush",
+    "Lyndon B. Johnson",
+    "Barack Obama"
+   ],
+   "c": 3,
+   "e": "Obama wurde 1961 in Honolulu geboren, zwei Jahre nachdem Hawaii ein Bundesstaat geworden war."
+  },
+  {
+   "q": "Wer war der erste Präsident, der impeached wurde?",
+   "o": [
+    "Richard Nixon",
+    "Bill Clinton",
+    "John Tyler",
+    "Andrew Johnson"
+   ],
+   "c": 3,
+   "e": "Andrew Johnson wurde 1868 vom Repräsentantenhaus impeached und entging dem Amtsverlust nur um eine einzige Senatsstimme."
+  }
+ ],
+ "about": "Presidents of the United States",
+ "lang": "de"
+}

@@ -1,0 +1,322 @@
+{
+ "slug": "capitals",
+ "title": "Hauptstädte-Quiz — 22 Fragen zu Hauptstädten der Welt (mit Antworten)",
+ "desc": "Hauptstädte-Quiz mit 22 Fragen: die leichten, die umgezogenen und die Hauptstädte, die nicht die größte Stadt sind. Jede Antwort wird auf der Seite erklärt.",
+ "eyebrow": "Geografie-Quiz",
+ "crumb": "Hauptstädte der Welt",
+ "h1": "Hauptstädte-Quiz",
+ "intro": [
+  "Hauptstädte sind eine seltsame Kategorie des Wissens: Jeder kann Paris und Tokio nennen, und kaum jemand kann Naypyidaw oder Ngerulmud ohne Hilfe nennen. Zwischen diesen beiden Enden liegt genau dieses Quiz.",
+  "Es umfasst 22 Fragen von leicht bis schwer und enthält absichtlich die Hauptstädte, bei denen viele stolpern — die eigens gebauten wie Canberra und Brasília, die umgezogenen wie Astana und diejenigen, bei denen die größte Stadt gar nicht die Hauptstadt ist.",
+  "Jede Antwort kommt mit Begründung, und der vollständige Lösungsschlüssel steht unter dem Quiz. Keine Anmeldung, kein Timer, keine regionalen Beschränkungen — wenn Sie dies in einem Land lesen, das im Quiz vorkommt, zählt die Hauptstadtfrage trotzdem."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "2 easy · 13 medium · 7 hard"
+ ],
+ "playHeading": "Machen Sie das Hauptstädte-Quiz",
+ "coversTitle": "Worum es in diesem Quiz geht",
+ "coversProse": [
+  "Das Quiz konzentriert sich auf die beiden Dinge, die Hauptstädte schwierig machen: Länder, die ihre Hauptstadt verlegt haben, und Länder, deren Hauptstadt eine kleine, aus politischen Gründen gewählte Stadt ist statt einer großen, die von selbst gewachsen ist.",
+  "Etwa die Hälfte der Fragen geht von Land zu Hauptstadt und die andere Hälfte von Hauptstadt zu Land, denn das sind getrennte Fähigkeiten — zu wissen, dass Canberra die Hauptstadt Australiens ist, hilft nicht immer, wenn gefragt wird, welches Land Canberra als Hauptstadt hat."
+ ],
+ "covers": [
+  "Die Klassiker: Paris, Tokio, Ottawa, Canberra, Brasília — die, die man kennen sollte.",
+  "Das schwierige Ende: Naypyidaw, Ulaanbaatar, Ngerulmud, Juba und die Hauptstädte Zentralasiens.",
+  "Hauptstädte, die umgezogen sind oder umbenannt wurden, einschließlich der Verlegung von Almaty in Kasachstan und der späteren Umbenennungen.",
+  "Rekorde: die höchstgelegene Hauptstadt, die kleinste nach Fläche, die nördlichste Hauptstadt, die auf vierzehn Inseln gebaute.",
+  "Städte, die an ihrem Fluss statt an ihrem Land erkannt werden — die Themse, die Donau, der Nil."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Welches Land hat drei Hauptstädte?",
+   "Südafrika. Pretoria ist die Exekutivhauptstadt, Kapstadt die Legislativhauptstadt und Bloemfontein die Judikativhauptstadt. Bolivien wird oft ähnlich beschrieben, mit Sucre als verfassungsmäßiger Hauptstadt und La Paz als Regierungssitz."
+  ],
+  [
+   "Welche ist die höchstgelegene Hauptstadt der Welt?",
+   "La Paz in Bolivien, auf etwa 3.600 Metern. Sie ist die höchstgelegene Verwaltungshauptstadt; Boliviens verfassungsmäßige Hauptstadt ist Sucre, die deutlich niedriger liegt."
+  ],
+  [
+   "Welche Hauptstadt wurde zuletzt verlegt?",
+   "Kasachstan hat den Namen seiner Hauptstadt zweimal geändert, ohne sie zu verlegen. Almaty wurde 1997 durch Astana ersetzt, die Stadt 2019 in Nur-Sultan umbenannt, und 2022 kehrte der Name Astana zurück."
+  ],
+  [
+   "Warum sind so viele Hauptstädte nicht die größte Stadt ihres Landes?",
+   "Weil Hauptstädte aus politischen Gründen gewählt werden, nicht wegen der Bevölkerung. Canberra, Brasília, Ottawa und Washington wurden alle gebaut oder bestimmt, um die Regierung von einem etablierten Wirtschaftszentrum fernzuhalten oder eine Rivalität zwischen zwei Regionen zu schlichten."
+  ],
+  [
+   "Was ist die kleinste Hauptstadt der Welt?",
+   "Nach Fläche: die Vatikanstadt. Nach Bevölkerung: Ngerulmud in Palau mit nur wenigen hundert Einwohnern, was es zu einer der kleinsten Hauptstädten der Welt nach Einwohnerzahl macht."
+  ]
+ ],
+ "related": [
+  [
+   "us-states",
+   "US-Bundesstaaten",
+   "24 Fragen"
+  ],
+  [
+   "rivers",
+   "Flüsse",
+   ""
+  ],
+  [
+   "mountains",
+   "Gebirge",
+   ""
+  ],
+  [
+   "africa",
+   "Afrika",
+   ""
+  ]
+ ],
+ "qz_t": "World Capitals Quiz",
+ "items": [
+  {
+   "q": "Was ist die Hauptstadt von Frankreich?",
+   "o": [
+    "Paris",
+    "London",
+    "Berlin",
+    "Madrid"
+   ],
+   "c": 0,
+   "e": "Paris ist seit dem 10. Jahrhundert die Hauptstadt Frankreichs."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Kanada?",
+   "o": [
+    "Vancouver",
+    "Ottawa",
+    "Toronto",
+    "Montreal"
+   ],
+   "c": 1,
+   "e": "Ottawa wurde 1857 als Bundeshauptstadt ausgewählt, um die englisch- und französischsprachige Bevölkerung auszugleichen."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Myanmar (ehemals Birma)?",
+   "o": [
+    "Mandalay",
+    "Naypyidaw",
+    "Yangon (Rangun)",
+    "Bago"
+   ],
+   "c": 1,
+   "e": "2005 wurde die Hauptstadt von Yangon in die neu gebaute Stadt Naypyidaw verlegt, um die Verwaltung besser zu zentralisieren."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Japan?",
+   "o": [
+    "Tokio",
+    "Kyoto",
+    "Osaka",
+    "Hiroshima"
+   ],
+   "c": 0,
+   "e": "Tokio ist seit 1868 Japans Hauptstadt, als der Kaiser seinen Hof von Kyoto nach Tokio verlegte."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Australien?",
+   "o": [
+    "Perth",
+    "Sydney",
+    "Canberra",
+    "Melbourne"
+   ],
+   "c": 2,
+   "e": "Canberra wurde 1908 als Hauptstadt gewählt, als Kompromiss zwischen Sydney und Melbourne."
+  },
+  {
+   "q": "Was ist die Hauptstadt der Mongolei?",
+   "o": [
+    "Astana",
+    "Ulaanbaatar",
+    "Taschkent",
+    "Bischkek"
+   ],
+   "c": 1,
+   "e": "Ulaanbaatar, früher Ulan-Bator genannt, ist die Hauptstadt und größte Stadt der Mongolei."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Brasilien?",
+   "o": [
+    "São Paulo",
+    "Rio de Janeiro",
+    "Salvador",
+    "Brasília"
+   ],
+   "c": 3,
+   "e": "Brasília wurde 1960 Hauptstadt und löste Rio de Janeiro ab, um das politische Zentrum ins Landesinnere zu verlegen."
+  },
+  {
+   "q": "Welche europäische Hauptstadt ist berühmt dafür, auf 14 Inseln gebaut zu sein?",
+   "o": [
+    "Stockholm",
+    "Amsterdam",
+    "Venedig",
+    "Helsinki"
+   ],
+   "c": 0,
+   "e": "Stockholm, die Hauptstadt Schwedens, erstreckt sich über 14 Inseln in der Ostsee."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Kasachstan?",
+   "o": [
+    "Almaty",
+    "Astana",
+    "Karaganda",
+    "Schymkent"
+   ],
+   "c": 1,
+   "e": "Astana (jetzt Nur-Sultan) ist seit 1997 die Hauptstadt Kasachstans."
+  },
+  {
+   "q": "Welche Hauptstadt liegt am höchsten über dem Meeresspiegel?",
+   "o": [
+    "Thimphu (Bhutan)",
+    "Quito (Ecuador)",
+    "Addis Abeba (Äthiopien)",
+    "La Paz (Bolivien)"
+   ],
+   "c": 3,
+   "e": "La Paz' Verwaltungszentrum liegt auf etwa 3.650 m und ist damit die höchstgelegene Hauptstadt der Welt."
+  },
+  {
+   "q": "Welche europäische Hauptstadt liegt an der Themse?",
+   "o": [
+    "London",
+    "Dublin",
+    "Manchester",
+    "Edinburgh"
+   ],
+   "c": 0,
+   "e": "London, die Hauptstadt des Vereinigten Königreichs, liegt an der Themse."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Palau?",
+   "o": [
+    "Koror",
+    "Melekeok",
+    "Ngerulmud",
+    "Palau"
+   ],
+   "c": 2,
+   "e": "Ngerulmud wurde 2006 Hauptstadt und löste die größere Stadt Koror ab."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Argentinien?",
+   "o": [
+    "Montevideo",
+    "Buenos Aires",
+    "Santiago",
+    "Asunción"
+   ],
+   "c": 1,
+   "e": "Buenos Aires ist seit dem 19. Jahrhundert die Hauptstadt Argentiniens und eine der größten Städte Südamerikas."
+  },
+  {
+   "q": "Was ist die Hauptstadt des Südsudan?",
+   "o": [
+    "Malakal",
+    "Juba",
+    "Wau",
+    "Yei"
+   ],
+   "c": 1,
+   "e": "Juba ist seit der Unabhängigkeit 2011 die Hauptstadt des Südsudan."
+  },
+  {
+   "q": "Welche europäische Hauptstadt liegt an der Donau?",
+   "o": [
+    "Budapest",
+    "Berlin",
+    "Warschau",
+    "Prag"
+   ],
+   "c": 0,
+   "e": "Budapest liegt an beiden Seiten der Donau, wobei die historischen Bezirke Buda und das moderne Pest durch den Fluss getrennt sind."
+  },
+  {
+   "q": "Welche der folgenden Hauptstädte liegt am weitesten im Norden?",
+   "o": [
+    "Reykjavik",
+    "Oslo",
+    "Helsinki",
+    "Stockholm"
+   ],
+   "c": 0,
+   "e": "Reykjavik liegt bei etwa 64° N und damit weiter nördlich als die anderen genannten Hauptstädte."
+  },
+  {
+   "q": "Welche Stadt ist die Verwaltungshauptstadt Südafrikas?",
+   "o": [
+    "Bloemfontein",
+    "Pretoria",
+    "Johannesburg",
+    "Kapstadt"
+   ],
+   "c": 1,
+   "e": "Pretoria ist die Exekutiv- (Verwaltungs-)Hauptstadt, während Kapstadt die Legislative und Bloemfontein die Judikative beherbergt."
+  },
+  {
+   "q": "Welche der folgenden ist die kleinste Hauptstadt nach Fläche?",
+   "o": [
+    "Luxemburg-Stadt",
+    "Monaco",
+    "San Marino",
+    "Vatikanstadt"
+   ],
+   "c": 3,
+   "e": "Die Vatikanstadt umfasst nur etwa 0,44 km² und ist damit die kleinste Nationalhauptstadt."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Südkorea?",
+   "o": [
+    "Busan",
+    "Daegu",
+    "Incheon",
+    "Seoul"
+   ],
+   "c": 3,
+   "e": "Seoul, offiziell die Besondere Stadt Seoul, ist seit der Joseon-Dynastie die Hauptstadt."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Usbekistan?",
+   "o": [
+    "Samarkand",
+    "Fergana",
+    "Buchara",
+    "Taschkent"
+   ],
+   "c": 3,
+   "e": "Taschkent ist die größte Stadt und die Hauptstadt Usbekistans."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Neuseeland?",
+   "o": [
+    "Wellington",
+    "Christchurch",
+    "Hamilton",
+    "Auckland"
+   ],
+   "c": 0,
+   "e": "Wellington auf der Nordinsel ist die Hauptstadt Neuseelands."
+  },
+  {
+   "q": "Welche Hauptstadt liegt auf der Insel Luzon?",
+   "o": [
+    "Manila",
+    "Bangkok",
+    "Hanoi",
+    "Seoul"
+   ],
+   "c": 0,
+   "e": "Manila, die Hauptstadt der Philippinen, liegt auf der Insel Luzon."
+  }
+ ],
+ "lang": "de"
+}

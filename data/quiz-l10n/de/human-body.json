@@ -1,0 +1,323 @@
+{
+ "slug": "human-body",
+ "title": "Menschlicher Körper Quiz — 22 Fragen zu Organen, Knochen & Blut",
+ "desc": "22-Fragen-Quiz über den menschlichen Körper mit Organen, Knochen, Blutgruppen und den Rekorden, die Anatomie einprägsam machen. Jede Antwort wird auf der Seite erklärt.",
+ "eyebrow": "Biologie-Quiz",
+ "crumb": "Menschlicher Körper",
+ "h1": "Menschlicher Körper Quiz",
+ "intro": [
+  "Die Anatomie wird häufiger schlecht als gut gelehrt: Die Teile werden auswendig gelernt und die Zahlen geraten durcheinander. Wie viele Knochen hat ein Erwachsener? Die meisten sagen 206 und zögern dann, wenn gefragt wird, wie viele ein Neugeborenes hat.",
+  "Dieses Quiz enthält 22 Fragen zum Körper als funktionierendem System — Organe, Knochen, Blut und die kleine Zahl an Fakten, die man wirklich kennen sollte. Jede Antwort wird erklärt, sodass eine falsche Vermutung mit einer Begründung korrigiert wird statt mit einem roten Kreuz.",
+  "Es läuft von leicht bis schwer, ohne Anmeldung und ohne Timer. Der vollständige Antwortschlüssel befindet sich direkt unter dem Quiz."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "6 easy · 11 medium · 5 hard"
+ ],
+ "playHeading": "Mache das Quiz zum menschlichen Körper",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Die Fragen bevorzugen Dinge, die man am eigenen Körper überprüfen kann — Zähne, Ruhepuls, der Knochen, der am schwersten zu brechen ist —, denn diese Fakten bleiben ohne Wiederholung im Gedächtnis. Reine Terminologie wird auf ein Minimum beschränkt; es gibt keine Frage, die verlangt, einen Muskel auf Latein zu benennen.",
+  "Zwei der schwierigeren Fragen drehen sich um Rekorde statt um Strukturen, und beide werden in der Erklärung als Trivia gekennzeichnet: interessant, aber nichts, was eine Biologieprüfung verlangen würde."
+ ],
+ "covers": [
+  "Organe und ihre Aufgaben: die Regeneration der Leber, die Filterung der Nieren, Bauchspeicheldrüse und Insulin, die Lunge und der Wassergehalt.",
+  "Knochen: 206 beim Erwachsenen, rund 270 bei der Geburt und der kleinste Knochen des Körpers.",
+  "Blut: die häufigste Blutgruppe, der Universalspender und die seltene Gruppe mit dem Spitznamen „goldenes Blut“.",
+  "Nerven und Sinne: der längste Nerv und die Körperteile mit der dichtesten Verteilung von Schweißdrüsen.",
+  "Alltagszahlen: wie viele Zähne ein Erwachsener hat, wie viele Kammern das Herz hat und die normale Ruheherzfrequenz."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Was ist das größte Organ des menschlichen Körpers?",
+   "Die Haut. Sie bedeckt beim Erwachsenen rund zwei Quadratmeter und macht etwa 15 Prozent des Körpergewichts aus, womit sie sowohl das größte Organ nach Fläche als auch eines der schwersten ist."
+  ],
+  [
+   "Wie viele Knochen hat der menschliche Körper?",
+   "206 bei einem typischen Erwachsenen. Babys werden mit etwa 270 Knochen geboren, und die Zahl sinkt, weil sich einige Knochen beim Wachstum verbinden — Schädel und Becken sind die deutlichsten Beispiele."
+  ],
+  [
+   "Was ist der kleinste Knochen im menschlichen Körper?",
+   "Der Steigbügel im Mittelohr. Er ist etwa drei Millimeter lang und überträgt Schwingungen vom Trommelfell zum Innenohr."
+  ],
+  [
+   "Welches Organ kann sich selbst regenerieren?",
+   "Die Leber. Sie kann nach einer Operation oder Verletzung einen erheblichen Teil von sich neu ausbilden, weshalb Lebertransplantationen von Lebendspendern möglich sind."
+  ],
+  [
+   "Welche Blutgruppe ist der Universalspender?",
+   "0 negativ. Sie trägt weder A- noch B-Antigene noch das RhD-Antigen und kann daher im Notfall Patienten jeder Blutgruppe gegeben werden."
+  ]
+ ],
+ "related": [
+  [
+   "anatomy",
+   "Anatomie",
+   ""
+  ],
+  [
+   "biology",
+   "Biologie",
+   ""
+  ],
+  [
+   "food",
+   "Essen",
+   "22 Fragen"
+  ],
+  [
+   "periodic-table",
+   "Periodensystem",
+   ""
+  ]
+ ],
+ "qz_t": "Human Body Quiz",
+ "items": [
+  {
+   "q": "Was ist das größte Organ des menschlichen Körpers?",
+   "o": [
+    "Haut",
+    "Leber",
+    "Herz",
+    "Gehirn"
+   ],
+   "c": 0,
+   "e": "Die Haut ist das größte Organ des Körpers und bedeckt die gesamte äußere Oberfläche."
+  },
+  {
+   "q": "Welches menschliche Organ kann sich nach Entfernung eines Teils in erheblichem Maße regenerieren?",
+   "o": [
+    "Leber",
+    "Herz",
+    "Lunge",
+    "Niere"
+   ],
+   "c": 0,
+   "e": "Die Leber kann innerhalb weniger Wochen wieder ihre ursprüngliche Größe erreichen, nachdem chirurgisch bis zu 70 % entfernt wurden."
+  },
+  {
+   "q": "Welches Organ im menschlichen Körper produziert Insulin?",
+   "o": [
+    "Bauchspeicheldrüse",
+    "Schilddrüse",
+    "Niere",
+    "Leber"
+   ],
+   "c": 0,
+   "e": "Die Bauchspeicheldrüse sondert Insulin ab und reguliert damit den Blutzuckerspiegel."
+  },
+  {
+   "q": "Wie viele Knochen hat der erwachsene menschliche Körper?",
+   "o": [
+    "186 Knochen",
+    "226 Knochen",
+    "246 Knochen",
+    "206 Knochen"
+   ],
+   "c": 3,
+   "e": "Der erwachsene menschliche Körper hat 206 Knochen. Babys werden mit rund 270 Knochen geboren, aber viele verschmelzen beim Wachstum."
+  },
+  {
+   "q": "Welcher Körperteil hat die höchste Dichte an Schweißdrüsen?",
+   "o": [
+    "Rücken",
+    "Achselhöhlen",
+    "Stirn",
+    "Handflächen"
+   ],
+   "c": 3,
+   "e": "Handflächen und Fußsohlen enthalten die größte Anzahl ekkriner Schweißdrüsen pro Quadratzentimeter."
+  },
+  {
+   "q": "Welche seltene Blutgruppe ist als „goldenes Blut“ bekannt?",
+   "o": [
+    "Rh-null",
+    "Duffy-negativ",
+    "Cis-AB",
+    "Bombay-Blutgruppe"
+   ],
+   "c": 0,
+   "e": "Rh-null, bekannt als „goldenes Blut“, lacks fehlt alle Rh-Antigene und ist extrem selten."
+  },
+  {
+   "q": "Was ist die häufigste Blutgruppe beim Menschen?",
+   "o": [
+    "B positiv",
+    "A positiv",
+    "0 positiv",
+    "AB negativ"
+   ],
+   "c": 2,
+   "e": "0 positiv ist die häufigste Blutgruppe in der Allgemeinbevölkerung."
+  },
+  {
+   "q": "Welches menschliche Organ enthält den höchsten Prozentsatz an Wasser?",
+   "o": [
+    "Gehirn",
+    "Lunge",
+    "Nieren",
+    "Herz"
+   ],
+   "c": 1,
+   "e": "Die Lunge besteht zu etwa 83 % aus Wasser, dem höchsten Wassergehalt eines größeren Organs."
+  },
+  {
+   "q": "Welcher Nerv ist der längste im menschlichen Körper?",
+   "o": [
+    "Vagusnerv",
+    "Ischiasnerv",
+    "Oberschenkelnerve (Nervus femoralis)",
+    "Sehnerv"
+   ],
+   "c": 1,
+   "e": "Der Ischiasnerv verläuft von der unteren Wirbelsäule bis zum Fuß und ist der längste und dickste Nerv des Körpers."
+  },
+  {
+   "q": "Welches Organ ist beim Menschen für das Pumpen des Blutes verantwortlich?",
+   "o": [
+    "Lunge",
+    "Leber",
+    "Herz",
+    "Niere"
+   ],
+   "c": 2,
+   "e": "Die muskulären Kontraktionen des Herzens treiben das Blut durch den Kreislauf."
+  },
+  {
+   "q": "Welches menschliche Organ ist für die Filterung des Blutes verantwortlich?",
+   "o": [
+    "Nieren",
+    "Herz",
+    "Lunge",
+    "Leber"
+   ],
+   "c": 0,
+   "e": "Die Nieren entfernen Abfallprodukte und überschüssige Stoffe aus dem Blut und bilden dabei Urin."
+  },
+  {
+   "q": "Was ist der kleinste Knochen im menschlichen Körper?",
+   "o": [
+    "Der Oberschenkelknochen",
+    "Der Steigbügel",
+    "Das Fingerglied",
+    "Die Kniescheibe"
+   ],
+   "c": 1,
+   "e": "Der Steigbügel, ein winziger Knochen im Mittelohr, ist der kleinste Knochen im menschlichen Körper. Er ist kleiner als ein Reiskorn."
+  },
+  {
+   "q": "Wie viele Kammern hat das menschliche Herz?",
+   "o": [
+    "Drei",
+    "Vier",
+    "Zwei",
+    "Fünf"
+   ],
+   "c": 1,
+   "e": "Vier: zwei Vorhöfe oben und zwei Ventrikel unten. Die rechte Seite pumpt zur Lunge, die linke zum Rest des Körpers."
+  },
+  {
+   "q": "Welche Blutgruppe gilt als Universalspender?",
+   "o": [
+    "AB+",
+    "B+",
+    "0-",
+    "A+"
+   ],
+   "c": 2,
+   "e": "0--Blut fehlt die A- und B-Antigene sowie der Rh-Faktor, wodurch es mit allen Blutgruppen kompatibel ist."
+  },
+  {
+   "q": "Welcher Teil des Gehirns steuert Gleichgewicht und Koordination?",
+   "o": [
+    "Hypothalamus",
+    "Kleinhirn",
+    "Verlängertes Mark",
+    "Großhirn"
+   ],
+   "c": 1,
+   "e": "Das Kleinhirn sitzt im hinteren Teil des Gehirns und feinjustiert Bewegung, Haltung und Gleichgewicht."
+  },
+  {
+   "q": "Welches Vitamin produziert die Haut bei Sonneneinstrahlung?",
+   "o": [
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin C",
+    "Vitamin B12"
+   ],
+   "c": 1,
+   "e": "Ultraviolettes Licht ermöglicht der Haut, Vitamin D zu synthetisieren — deshalb ist kurze tägliche Sonneneinstrahlung wichtig für die Knochengesundheit."
+  },
+  {
+   "q": "Welches Organ im menschlichen Körper ist hauptsächlich für die Entgiftung verantwortlich?",
+   "o": [
+    "Milz",
+    "Leber",
+    "Nieren",
+    "Lunge"
+   ],
+   "c": 1,
+   "e": "Die Leber filtert das Blut, verstoffwechselt Medikamente und baut Giftstoffe ab."
+  },
+  {
+   "q": "Welches Organsystem ist für den Transport des Blutes im gesamten Körper verantwortlich?",
+   "o": [
+    "Nervensystem",
+    "Verdauungssystem",
+    "Kreislaufsystem",
+    "Atmungssystem"
+   ],
+   "c": 2,
+   "e": "Das Kreislaufsystem, bestehend aus Herz und Blutgefäßen, transportiert das Blut."
+  },
+  {
+   "q": "Wie viele Zähne hat ein erwachsener Mensch typischerweise?",
+   "o": [
+    "34",
+    "28",
+    "30",
+    "32"
+   ],
+   "c": 3,
+   "e": "Ein vollständiges Gebiss umfasst 32 Zähne, einschließlich der vier Weisheitszähne, die durchaus auch fehlen können."
+  },
+  {
+   "q": "Was ist die Hauptfunktion des Hämoglobins im menschlichen Körper?",
+   "o": [
+    "Nahrung verdauen",
+    "Infektionen bekämpfen",
+    "Nervensignale übertragen",
+    "Sauerstoff im Blut transportieren"
+   ],
+   "c": 3,
+   "e": "Hämoglobin ist ein Protein in den roten Blutkörperchen, das Sauerstoff von der Lunge zu den Körpergeweben transportiert und Kohlendioxid von den Geweben zurück zur Lunge bringt."
+  },
+  {
+   "q": "Welche Art von Blutzellen ist für die Bekämpfung von Infektionen im menschlichen Körper verantwortlich?",
+   "o": [
+    "Blutplättchen",
+    "Weiße Blutkörperchen",
+    "Rote Blutkörperchen",
+    "Plasma"
+   ],
+   "c": 1,
+   "e": "Weiße Blutkörperchen (Leukozyten) sind die Hauptbestandteile des Immunsystems und helfen, den Körper gegen Infektionen und fremde Eindringlinge zu verteidigen."
+  },
+  {
+   "q": "Was ist der längste Knochen im menschlichen Körper?",
+   "o": [
+    "Femur",
+    "Tibia",
+    "Humerus",
+    "Fibula"
+   ],
+   "c": 0,
+   "e": "Der Femur, der Oberschenkelknochen, macht ungefähr ein Viertel der Körpergröße aus und ist zugleich der stärkste Knochen des Körpers."
+  }
+ ],
+ "about": "Human anatomy",
+ "lang": "de"
+}

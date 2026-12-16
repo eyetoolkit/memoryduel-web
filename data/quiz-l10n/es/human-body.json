@@ -1,0 +1,323 @@
+{
+ "slug": "human-body",
+ "title": "Quiz del cuerpo humano — 22 preguntas sobre órganos, huesos y sangre",
+ "desc": "Quiz del cuerpo humano de 22 preguntas que cubre órganos, huesos, tipos de sangre y los récords que hacen memorable la anatomía. Cada respuesta explicada en la página.",
+ "eyebrow": "quiz de biología",
+ "crumb": "Cuerpo humano",
+ "h1": "Quiz del cuerpo humano",
+ "intro": [
+  "La anatomía humana se enseña mal más a menudo de lo que se enseña bien: las partes se memorizan y las cifras se confunden. ¿Cuántos huesos tiene un adulto? La mayoría dice 206 y luego duda cuando se le pregunta cuántos tiene un recién nacido.",
+  "Este quiz tiene 22 preguntas sobre el cuerpo como sistema funcional — órganos, huesos, sangre y el pequeño conjunto de números que de verdad merece la pena conocer. Cada respuesta está explicada, así que un fallo se corrige con una razón y no con una cruz roja.",
+  "Va de fácil a difícil, sin registro ni temporizador. La solución completa está justo debajo del quiz."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "6 easy · 11 medium · 5 hard"
+ ],
+ "playHeading": "Haz el quiz del cuerpo humano",
+ "coversTitle": "Qué cubre este quiz",
+ "coversProse": [
+  "Las preguntas favorecen cosas que puedes comprobar en tu propio cuerpo — los dientes, el pulso en reposo, el hueso más difícil de romper — porque son los datos que se conservan sin repasar. La nomenclatura pura se reduce al mínimo; no hay ninguna pregunta que te pida nombrar un músculo en latín.",
+  "Dos de las preguntas más difíciles tratan sobre récords en lugar de estructura, y ambas se señalan en la explicación como curiosidades: interesantes, pero no algo que un examen de biología pediría."
+ ],
+ "covers": [
+  "Órganos y sus funciones: la regeneración del hígado, el filtrado de los riñones, el páncreas y la insulina, los pulmones y el contenido de agua.",
+  "Huesos: 206 en un adulto, unos 270 al nacer, y el más pequeño del cuerpo.",
+  "Sangre: el tipo más común, el donante universal y el tipo raro apodado sangre dorada.",
+  "Nervios y sentidos: el nervio más largo y las partes del cuerpo con mayor densidad de glándulas sudoríparas.",
+  "Cifras cotidianas: cuántos dientes tiene un adulto, cuántas cavidades tiene el corazón y el ritmo cardíaco en reposo normal."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Cuál es el órgano más grande del cuerpo humano?",
+   "La piel. Cubre aproximadamente dos metros cuadrados en un adulto y representa cerca del 15 por ciento del peso corporal, lo que la convierte en el órgano más grande por superficie y en uno de los más pesados."
+  ],
+  [
+   "¿Cuántos huesos tiene el cuerpo humano?",
+   "206 en un adulto típico. Los bebés nacen con unos 270, y la cifra disminuye porque algunos huesos se fusionan durante el crecimiento — el cráneo y la pelvis son los ejemplos más claros."
+  ],
+  [
+   "¿Cuál es el hueso más pequeño del cuerpo humano?",
+   "El estribo, en el oído medio. Mide unos tres milímetros de largo y transmite las vibraciones del sonido del tímpano al oído interno."
+  ],
+  [
+   "¿Qué órgano puede regenerarse?",
+   "El hígado. Puede volver a crecer una parte sustancial de sí mismo tras una cirugía o una lesión, por eso son posibles los trasplantes de hígado de donante vivo."
+  ],
+  [
+   "¿Qué tipo de sangre es el donante universal?",
+   "El O negativo. No porta antígenos A ni B ni el antígeno RhD, por lo que puede transfundirse a pacientes de cualquier tipo de sangre en una emergencia."
+  ]
+ ],
+ "related": [
+  [
+   "anatomy",
+   "Anatomía",
+   ""
+  ],
+  [
+   "biology",
+   "Biología",
+   ""
+  ],
+  [
+   "food",
+   "Comida",
+   "22 preguntas"
+  ],
+  [
+   "periodic-table",
+   "Tabla periódica",
+   ""
+  ]
+ ],
+ "qz_t": "Human Body Quiz",
+ "items": [
+  {
+   "q": "¿Cuál es el órgano más grande del cuerpo humano?",
+   "o": [
+    "La piel",
+    "El hígado",
+    "El corazón",
+    "El cerebro"
+   ],
+   "c": 0,
+   "e": "La piel es el órgano más grande del cuerpo y cubre toda la superficie externa."
+  },
+  {
+   "q": "¿Qué órgano humano puede regenerarse en gran medida tras la extracción de una parte?",
+   "o": [
+    "El hígado",
+    "El corazón",
+    "Los pulmones",
+    "El riñón"
+   ],
+   "c": 0,
+   "e": "El hígado puede volver a alcanzar su tamaño original en pocas semanas después de que se extirpe quirúrgicamente hasta el 70% de él."
+  },
+  {
+   "q": "¿Qué órgano del cuerpo humano produce insulina?",
+   "o": [
+    "El páncreas",
+    "La tiroides",
+    "El riñón",
+    "El hígado"
+   ],
+   "c": 0,
+   "e": "El páncreas secreta insulina, que regula los niveles de glucosa en sangre."
+  },
+  {
+   "q": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+   "o": [
+    "186 huesos",
+    "226 huesos",
+    "246 huesos",
+    "206 huesos"
+   ],
+   "c": 3,
+   "e": "El cuerpo humano adulto tiene 206 huesos. Los bebés nacen con unos 270, pero muchos se fusionan a medida que crecemos."
+  },
+  {
+   "q": "¿Qué parte del cuerpo humano tiene la mayor densidad de glándulas sudoríparas?",
+   "o": [
+    "La espalda",
+    "Las axilas",
+    "La frente",
+    "Las palmas de las manos"
+   ],
+   "c": 3,
+   "e": "Las palmas y las plantas contienen la mayor cantidad de glándulas sudoríparas ecrinas por centímetro cuadrado."
+  },
+  {
+   "q": "¿Qué tipo de sangre raro se conoce como «sangre dorada»?",
+   "o": [
+    "Rh-nulo",
+    "Duffy negativo",
+    "Cis AB",
+    "Grupo sanguíneo Bombay"
+   ],
+   "c": 0,
+   "e": "El Rh-nulo, conocido como «sangre dorada», carece de todos los antígenos Rh y es extremadamente raro."
+  },
+  {
+   "q": "¿Cuál es el tipo de sangre más común entre los humanos?",
+   "o": [
+    "B positivo",
+    "A positivo",
+    "O positivo",
+    "AB negativo"
+   ],
+   "c": 2,
+   "e": "El O positivo es el tipo de sangre más común en la población general."
+  },
+  {
+   "q": "¿Qué órgano humano contiene el mayor porcentaje de agua?",
+   "o": [
+    "El cerebro",
+    "Los pulmones",
+    "Los riñones",
+    "El corazón"
+   ],
+   "c": 1,
+   "e": "Los pulmones son aproximadamente un 83 % agua, el mayor contenido de agua de cualquier órgano principal."
+  },
+  {
+   "q": "¿Cuál es el nervio más largo del cuerpo humano?",
+   "o": [
+    "El nervio vago",
+    "El nervio ciático",
+    "El nervio femoral",
+    "El nervio óptico"
+   ],
+   "c": 1,
+   "e": "El nervio ciático va de la parte baja de la columna al pie y es el nervio más largo y grueso del cuerpo."
+  },
+  {
+   "q": "¿Qué órgano se encarga de bombear la sangre en los humanos?",
+   "o": [
+    "Los pulmones",
+    "El hígado",
+    "El corazón",
+    "El riñón"
+   ],
+   "c": 2,
+   "e": "Las contracciones musculares del corazón impulsan la sangre por el sistema circulatorio."
+  },
+  {
+   "q": "¿Qué órgano humano se encarga de filtrar la sangre?",
+   "o": [
+    "Los riñones",
+    "El corazón",
+    "Los pulmones",
+    "El hígado"
+   ],
+   "c": 0,
+   "e": "Los riñones eliminan los productos de desecho y las sustancias en exceso de la sangre, formando la orina."
+  },
+  {
+   "q": "¿Cuál es el hueso más pequeño del cuerpo humano?",
+   "o": [
+    "El fémur",
+    "El estribo",
+    "La falange",
+    "La rótula"
+   ],
+   "c": 1,
+   "e": "El estribo, un hueso diminuto del oído medio, es el hueso más pequeño del cuerpo humano. Es más pequeño que un grano de arroz."
+  },
+  {
+   "q": "¿Cuántas cavidades tiene el corazón humano?",
+   "o": [
+    "Tres",
+    "Cuatro",
+    "Dos",
+    "Cinco"
+   ],
+   "c": 1,
+   "e": "Cuatro: dos aurículas arriba y dos ventrículos abajo. El lado derecho bombea hacia los pulmones y el izquierdo hacia el resto del cuerpo."
+  },
+  {
+   "q": "¿Qué tipo de sangre se considera el donante universal?",
+   "o": [
+    "AB+",
+    "B+",
+    "O-",
+    "A+"
+   ],
+   "c": 2,
+   "e": "La sangre O- carece de los antígenos A y B y del factor Rh, lo que la hace compatible con todos los tipos de sangre."
+  },
+  {
+   "q": "¿Qué parte del cerebro controla el equilibrio y la coordinación?",
+   "o": [
+    "El hipotálamo",
+    "El cerebelo",
+    "La médula oblonga",
+    "El cerebro"
+   ],
+   "c": 1,
+   "e": "El cerebelo se encuentra en la parte trasera del cerebro y ajusta el movimiento, la postura y el equilibrio."
+  },
+  {
+   "q": "¿Qué vitamina produce la piel al exponerse a la luz solar?",
+   "o": [
+    "Vitamina A",
+    "Vitamina D",
+    "Vitamina C",
+    "Vitamina B12"
+   ],
+   "c": 1,
+   "e": "La luz ultravioleta permite a la piel sintetizar vitamina D, por eso la exposición diaria al sol es importante para la salud de los huesos."
+  },
+  {
+   "q": "¿Qué órgano del cuerpo humano es el principal responsable de la desintoxicación?",
+   "o": [
+    "El bazo",
+    "El hígado",
+    "Los riñones",
+    "Los pulmones"
+   ],
+   "c": 1,
+   "e": "El hígado filtra la sangre, metaboliza los fármacos y descompone las toxinas."
+  },
+  {
+   "q": "¿Qué sistema de órganos se encarga de transportar la sangre por todo el cuerpo?",
+   "o": [
+    "El sistema nervioso",
+    "El sistema digestivo",
+    "El sistema circulatorio",
+    "El sistema respiratorio"
+   ],
+   "c": 2,
+   "e": "El sistema circulatorio, que incluye el corazón y los vasos sanguíneos, transporta la sangre."
+  },
+  {
+   "q": "¿Cuántos dientes tiene normalmente un adulto?",
+   "o": [
+    "34",
+    "28",
+    "30",
+    "32"
+   ],
+   "c": 3,
+   "e": "Una dentadura adulta completa incluye 32 dientes, incluidas las cuatro muelas del juicio que pueden salir o no."
+  },
+  {
+   "q": "¿Cuál es la función principal de la hemoglobina en el cuerpo humano?",
+   "o": [
+    "Digerir los alimentos",
+    "Combatir las infecciones",
+    "Transmitir señales nerviosas",
+    "Transportar oxígeno en la sangre"
+   ],
+   "c": 3,
+   "e": "La hemoglobina es una proteína de los glóbulos rojos que transporta oxígeno desde los pulmones a los tejidos del cuerpo y devuelve el dióxido de carbono de los tejidos a los pulmones."
+  },
+  {
+   "q": "¿Qué tipo de células sanguíneas se encargan de combatir las infecciones en el cuerpo humano?",
+   "o": [
+    "Las plaquetas",
+    "Los glóbulos blancos",
+    "Los glóbulos rojos",
+    "El plasma"
+   ],
+   "c": 1,
+   "e": "Los glóbulos blancos (leucocitos) son los principales componentes del sistema inmunitario y ayudan a defender el cuerpo contra infecciones e invasores extraños."
+  },
+  {
+   "q": "¿Cuál es el hueso más largo del cuerpo humano?",
+   "o": [
+    "El fémur",
+    "La tibia",
+    "El húmero",
+    "El peroné"
+   ],
+   "c": 0,
+   "e": "El fémur, o hueso del muslo, mide aproximadamente un cuarto de la altura de una persona y también es el hueso más fuerte del cuerpo."
+  }
+ ],
+ "about": "Human anatomy",
+ "lang": "es"
+}

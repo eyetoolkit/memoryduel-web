@@ -1,0 +1,349 @@
+{
+ "slug": "us-states",
+ "title": "US-Bundesstaaten-Quiz — Hauptstädte, Abkürzungen & Geografie (mit Antworten)",
+ "desc": "US-Bundesstaaten-Quiz mit 24 Fragen zu Hauptstädten, Abkürzungen, Grenzen und Rekorden. Jede Antwort wird erklärt, und der vollständige Lösungsschlüssel befindet sich auf derselben Seite.",
+ "eyebrow": "Geografie-Quiz",
+ "crumb": "US-Bundesstaaten",
+ "h1": "US-Bundesstaaten-Quiz",
+ "intro": [
+  "Die meisten Menschen können alle fünfzig Bundesstaaten aufzählen. Weniger können die passende Hauptstadt zu jedem nennen, und fast niemand kann das unter Druck. Dieses Quiz richtet sich an den Teil des Bundesstaaten-Wissens, der wirklich hängen bleibt: Hauptstädte, Abkürzungen, Grenzen und die kleine Sammlung von Fakten, die bei jedem Quizabend auftauchen.",
+  "Es umfasst 24 Fragen über drei Schwierigkeitsstufen, ohne Anmeldung und ohne Zeitlimit – es sei denn, Sie möchten eines. Tippen Sie auf eine Antwort, und die Erklärung erscheint sofort, sodass aus einer falschen Vermutung eine Information wird, die Sie behalten, statt einer Zahl, die Sie vergessen.",
+  "Unterhalb des Quiz finden Sie den vollständigen Lösungsschlüssel mit der Begründung zu jeder Frage, eine Liste dessen, was das Quiz genau abdeckt, sowie die Fragen, die Menschen am häufigsten zu Hauptstädten und Abkürzungen stellen."
+ ],
+ "stats": [
+  "24 questions",
+  "every answer explained",
+  "8 easy · 8 medium · 8 hard"
+ ],
+ "playHeading": "Machen Sie das US-Bundesstaaten-Quiz",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Die Fragen hier sind nach den tatsächlichen Schwächen der Menschen ausgewählt. Jeder kann Texas nennen; viel weniger können seine Hauptstadt ohne Zögern nennen. Jeder weiß, dass Alaska groß ist; weniger wissen, dass es eine längere Küstenlinie hat als alle anderen Bundesstaaten zusammen, oder dass es einer von nur zwei Bundesstaaten außerhalb der 48 zusammenhängenden Bundesstaaten ist.",
+  "Die Schwierigkeit ist absichtlich gemischt. Die leichte Stufe hält die ersten Minuten in Bewegung, die schwere Stufe ist die, wo das Quiz die Menschen unterscheidet, und der Lösungsschlüssel erklärt jede davon – auch die, die Sie durch Ausschluss richtig hatten."
+ ],
+ "covers": [
+  "Bundesstaaten-Hauptstädte – einschließlich derjenigen, die absichtlich nicht die größte Stadt des Bundesstaates sind: Sacramento, Albany, Tallahassee, Austin.",
+  "Post-Abkürzungen, einschließlich der vier M-Bundesstaaten, an denen sich viele verschätzen: MI, MN, MO und MS.",
+  "Die Geografie, die Grenzen bestimmt: Welcher Bundesstaat grenzt nur an einen anderen, wo die Four Corners liegen, welcher Bundesstaat am größten und welcher am kleinsten ist.",
+  "Rekorde und Premieren: der erste Bundesstaat, der die Verfassung ratifizierte, der zuletzt aufgenommene Bundesstaat, der Bundesstaat mit der kleinsten Bevölkerung.",
+  "Spitznamen der Bundesstaaten und die Fakten dahinter – Lone Star, Aloha, Granite, First State."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Was ist die Hauptstadt der Vereinigten Staaten?",
+   "Washington, D.C. Es ist ein Bundesdistrikt und kein Bundesstaat, weshalb es nicht in einer Liste der fünfzig Hauptstädte auftaucht und auch keine Post-Abkürzung im Zweibuchstaben-Format der Bundesstaaten hat."
+  ],
+  [
+   "Welche Hauptstädte sind auch die größte Stadt ihres Bundesstaates?",
+   "Nur eine Minderheit. Phoenix, Boston, Atlanta, Denver, Indianapolis, Columbus und Oklahoma City sind sowohl Hauptstadt als auch größte Stadt. In den meisten Bundesstaaten ist die Hauptstadt eine kleinere Stadt – Sacramento, Albany und Tallahassee sind die klassischen Beispiele."
+  ],
+  [
+   "Wie viele Bundesstaaten gibt es, und welche waren die letzten beiden?",
+   "Fünfzig. Alaska wurde am 3. Januar 1959 aufgenommen und Hawaii am 21. August 1959, wodurch Hawaii der jüngste Bundesstaat ist. Vor 1959 lag die Zahl seit 1912 bei achtundvierzig."
+  ],
+  [
+   "Welcher US-Bundesstaat ist der kleinste nach Fläche?",
+   "Rhode Island, mit etwa 4.000 Quadratkilometern. Delaware wird oft geraten, ist aber fast doppelt so groß. Nach Bevölkerung ist Wyoming der kleinste Bundesstaat."
+  ],
+  [
+   "Deckt dieses Quiz alle fünfzig Hauptstädte ab?",
+   "Nein. Es sind 24 Fragen aus einem größeren Pool von Fakten, sodass ein Durchlauf nicht jeden Bundesstaat trifft. Der Lösungsschlüssel listet genau auf, welche vorkamen, was es leicht macht, Lücken zu erkennen, die man nacharbeiten sollte."
+  ],
+  [
+   "Gibt es eine druckbare Version?",
+   "Ein separates PDF gibt es nicht. Der Lösungsschlüssel ist einfaches HTML, sodass die Druckfunktion Ihres Browsers eine saubere zweiseitige Version liefert – zuerst das Quiz, dann der Schlüssel. Nutzen Sie die Druckvorschau, um die Seitenumbrüche zu prüfen, bevor Sie es für eine Klasse kopieren."
+  ]
+ ],
+ "related": [
+  [
+   "capitals",
+   "Hauptstädte der Welt",
+   "22 Fragen"
+  ],
+  [
+   "us-presidents",
+   "US-Präsidenten",
+   "20 Fragen"
+  ],
+  [
+   "rivers",
+   "Flüsse",
+   ""
+  ],
+  [
+   "mountains",
+   "Gebirge",
+   ""
+  ]
+ ],
+ "qz_t": "US States Quiz",
+ "items": [
+  {
+   "q": "Wie viele Bundesstaaten gibt es in den Vereinigten Staaten?",
+   "o": [
+    "50",
+    "52",
+    "48",
+    "49"
+   ],
+   "c": 0,
+   "e": "Fünfzig Bundesstaaten, plus der Bundesdistrikt Columbia und mehrere Territorien, die keine Bundesstaaten sind."
+  },
+  {
+   "q": "Welcher Bundesstaat ist der größte nach Fläche?",
+   "o": [
+    "Texas",
+    "Alaska",
+    "Kalifornien",
+    "Montana"
+   ],
+   "c": 1,
+   "e": "Alaska ist mehr als doppelt so groß wie Texas, der zweitgrößte Bundesstaat ist."
+  },
+  {
+   "q": "Welcher Bundesstaat ist der kleinste nach Fläche?",
+   "o": [
+    "Rhode Island",
+    "Delaware",
+    "Connecticut",
+    "Hawaii"
+   ],
+   "c": 0,
+   "e": "Rhode Island ist der kleinste Bundesstaat nach Landfläche. Delaware ist die übliche Vermutung, ist aber fast doppelt so groß."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Kalifornien?",
+   "o": [
+    "San Diego",
+    "Sacramento",
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "c": 1,
+   "e": "Sacramento ist seit 1854 die Hauptstadt des Bundesstaates. Los Angeles ist größer, aber die Größe ist nicht das Kriterium für die Wahl der Hauptstadt."
+  },
+  {
+   "q": "Was ist die Hauptstadt von New York?",
+   "o": [
+    "Albany",
+    "New York City",
+    "Syracuse",
+    "Buffalo"
+   ],
+   "c": 0,
+   "e": "Albany ist seit 1797 die Hauptstadt. New York City ist die größte Stadt des Bundesstaates, war aber nie seine Hauptstadt."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Texas?",
+   "o": [
+    "Dallas",
+    "Houston",
+    "San Antonio",
+    "Austin"
+   ],
+   "c": 3,
+   "e": "Austin wurde 1839 Hauptstadt, als Texas noch eine unabhängige Republik war."
+  },
+  {
+   "q": "Was ist die Hauptstadt von Florida?",
+   "o": [
+    "Miami",
+    "Orlando",
+    "Tallahassee",
+    "Tampa"
+   ],
+   "c": 2,
+   "e": "Tallahassee wurde 1824 gewählt, um etwa auf halbem Weg zwischen den beiden Bevölkerungszentren des Territoriums zu liegen, St. Augustine und Pensacola."
+  },
+  {
+   "q": "Der Grand Canyon liegt in welchem Bundesstaat?",
+   "o": [
+    "Utah",
+    "Nevada",
+    "New Mexico",
+    "Arizona"
+   ],
+   "c": 3,
+   "e": "Der Grand Canyon liegt vollständig in Arizona und wurde vom Colorado River geformt."
+  },
+  {
+   "q": "Welcher Bundesstaat grenzt an genau einen anderen Bundesstaat?",
+   "o": [
+    "Vermont",
+    "Florida",
+    "Maine",
+    "Alaska"
+   ],
+   "c": 2,
+   "e": "Maine grenzt nur an New Hampshire. Alle anderen Bundesstaaten der 48 zusammenhängenden Bundesstaaten teilen eine Grenze mit mindestens zwei anderen."
+  },
+  {
+   "q": "Welcher Bundesstaat hat die längste Küstenlinie?",
+   "o": [
+    "Florida",
+    "Alaska",
+    "Kalifornien",
+    "Texas"
+   ],
+   "c": 1,
+   "e": "Alaskas Küstenlinie ist länger als die aller anderen Bundesstaaten zusammen, vor allem wegen seiner Fjorde und Tausenden von Inseln."
+  },
+  {
+   "q": "Welcher Bundesstaat ist als der Lone Star State bekannt?",
+   "o": [
+    "Texas",
+    "Kansas",
+    "Nevada",
+    "Oklahoma"
+   ],
+   "c": 0,
+   "e": "Der einzelne Stern auf der Flagge von Texas verweist auf Texas als unabhängige Republik, bevor es 1845 der Union beitrat."
+  },
+  {
+   "q": "Welcher Bundesstaat ist als der Aloha State bekannt?",
+   "o": [
+    "Florida",
+    "Louisiana",
+    "Hawaii",
+    "Kalifornien"
+   ],
+   "c": 2,
+   "e": "Hawaii übernahm den Spitznamen offiziell 1959, im Jahr, in dem es Bundesstaat wurde."
+  },
+  {
+   "q": "Welcher Bundesstaat wurde zuletzt in die Union aufgenommen?",
+   "o": [
+    "Hawaii",
+    "Alaska",
+    "New Mexico",
+    "Arizona"
+   ],
+   "c": 0,
+   "e": "Hawaii wurde am 21. August 1959 aufgenommen, sieben Monate nach Alaska, und ist damit der fünfzigste und jüngste Bundesstaat."
+  },
+  {
+   "q": "Welche zwei Bundesstaaten liegen außerhalb der zusammenhängenden Vereinigten Staaten?",
+   "o": [
+    "Alaska und Washington",
+    "Hawaii und Florida",
+    "Alaska und Hawaii",
+    "Maine und Alaska"
+   ],
+   "c": 2,
+   "e": "Alaska und Hawaii sind die einzigen beiden Bundesstaaten, die keine Landgrenze mit dem Rest des Landes teilen."
+  },
+  {
+   "q": "Welche vier Bundesstaaten treffen sich an den Four Corners?",
+   "o": [
+    "Arizona, Utah, Colorado, New Mexico",
+    "Wyoming, Colorado, Utah, Idaho",
+    "Nevada, Utah, Arizona, Kalifornien",
+    "Texas, Oklahoma, Kansas, Colorado"
+   ],
+   "c": 0,
+   "e": "Die Four Corners sind der einzige Punkt in den Vereinigten Staaten, an dem sich vier Bundesstaatengrenzen treffen."
+  },
+  {
+   "q": "Mount Rushmore liegt in welchem Bundesstaat?",
+   "o": [
+    "Wyoming",
+    "North Dakota",
+    "South Dakota",
+    "Montana"
+   ],
+   "c": 2,
+   "e": "Mount Rushmore liegt in den Black Hills von South Dakota und wurde zwischen 1927 und 1941 in den Fels gemeißelt."
+  },
+  {
+   "q": "Welcher Bundesstaat hat die kleinste Bevölkerung?",
+   "o": [
+    "North Dakota",
+    "Vermont",
+    "Alaska",
+    "Wyoming"
+   ],
+   "c": 3,
+   "e": "Wyoming hat die kleinste Bevölkerung aller Bundesstaaten, mit weniger als 600.000 Einwohnern, und belegt bei der Fläche dennoch Rang zehn."
+  },
+  {
+   "q": "Welcher Fluss bildet die Südgrenze von Texas?",
+   "o": [
+    "Colorado River",
+    "Red River",
+    "Rio Grande",
+    "Pecos River"
+   ],
+   "c": 2,
+   "e": "Der Rio Grande trennt Texas entlang der gesamten Südgrenze des Bundesstaates von Mexiko."
+  },
+  {
+   "q": "Abraham Lincoln wurde in welchem Bundesstaat geboren?",
+   "o": [
+    "Illinois",
+    "Indiana",
+    "Ohio",
+    "Kentucky"
+   ],
+   "c": 3,
+   "e": "Lincoln wurde 1809 in einer Blockhütte in Kentucky geboren und lebte später in Indiana und Illinois."
+  },
+  {
+   "q": "Welcher Bundesstaat produziert die meisten Kartoffeln in den USA?",
+   "o": [
+    "Washington",
+    "Idaho",
+    "Wisconsin",
+    "Maine"
+   ],
+   "c": 1,
+   "e": "Idaho erzeugt etwa ein Drittel der US-Kartoffelernte, deutlich vor jedem anderen Bundesstaat."
+  },
+  {
+   "q": "Welcher Bundesstaat verwendet die Post-Abkürzung MS?",
+   "o": [
+    "Minnesota",
+    "Michigan",
+    "Mississippi",
+    "Missouri"
+   ],
+   "c": 2,
+   "e": "MS ist Mississippi. An den M-Bundesstaaten verschätzen sich viele: MI ist Michigan, MN ist Minnesota und MO ist Missouri."
+  },
+  {
+   "q": "Welcher Bundesstaat trägt den Spitznamen Granite State?",
+   "o": [
+    "Massachusetts",
+    "Maine",
+    "New Hampshire",
+    "Vermont"
+   ],
+   "c": 2,
+   "e": "New Hampshire ist der Granite State, benannt nach seinen Granitsteinbrüchen und nicht nach einer politischen Eigenart."
+  },
+  {
+   "q": "Welcher Bundesstaat ratifizierte als erster die US-Verfassung?",
+   "o": [
+    "Massachusetts",
+    "Delaware",
+    "Pennsylvania",
+    "Virginia"
+   ],
+   "c": 1,
+   "e": "Delaware ratifizierte am 7. Dezember 1787 und wird deshalb als First State bezeichnet."
+  },
+  {
+   "q": "Welcher Bundesstaat hat die meisten Nationalparks?",
+   "o": [
+    "Kalifornien",
+    "Colorado",
+    "Utah",
+    "Alaska"
+   ],
+   "c": 0,
+   "e": "Kalifornien hat neun Nationalparks, einen mehr als Alaska, obwohl Alaskas Parks weit mehr Land bedecken."
+  }
+ ],
+ "about": "United States geography",
+ "lang": "de"
+}

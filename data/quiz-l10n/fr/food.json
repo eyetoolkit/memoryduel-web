@@ -1,0 +1,323 @@
+{
+ "slug": "food",
+ "title": "Quiz sur la nourriture — 22 questions sur les ingrédients, les origines et les faits culinaires",
+ "desc": "Quiz culinaire de 22 questions sur les ingrédients, les plats nationaux et les faits qui les entourent : de quoi est fait le guacamole, d'où vient la pizza, quelle épice coûte le plus cher.",
+ "eyebrow": "quiz food & culture",
+ "crumb": "Nourriture",
+ "h1": "Quiz sur la nourriture",
+ "intro": [
+  "Les anecdotes culinaires se divisent nettement en deux : les questions sur la composition d'un plat, que l'on sait ou non, et les questions sur son origine, qui sont souvent plus surprenantes qu'on ne l'imagine.",
+  "Ce quiz compte 22 questions couvrant les deux — ingrédients, plats nationaux, fêtes construites autour de la nourriture, et quelques faits de production souvent cités à tort plus qu'à raison.",
+  "Chaque réponse est expliquée, le corrigé complet se trouve sous le quiz, et aucune inscription n'est requise. Les questions portent sur la nourriture en général plutôt que sur une seule cuisine, donc attendez-vous à passer du Mexique au Japon en passant par l'Éthiopie."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "11 easy · 10 medium · 1 hard"
+ ],
+ "playHeading": "Faites le quiz sur la nourriture",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "La plupart des quiz culinaires penchent soit vers une seule cuisine, soit vers une liste de marques. Celui-ci se concentre délibérément sur des éléments stables — les ingrédients d'un plat et le pays auquel il est associé ne changent pas, contrairement à la chaîne qui vend le plus de burgers.",
+  "Lorsqu'un fait est communément répété à tort, l'explication le signale. La céréale la plus produite et l'aliment de base le plus consommé sont deux réponses différentes, par exemple, et le quiz demande de faire la distinction plutôt que de retenir le titre."
+ ],
+ "covers": [
+  "Ingrédients : de quoi le guacamole, le houmous, la soupe miso et le pesto sont réellement faits.",
+  "Origines : d'où viennent la pizza, le thé, la fête des bateaux-dragons et le King Cake.",
+  "Nourriture de fête : les mooncakes, les latkes, le pan de muerto et la pièce cachée dans un Christmas pudding.",
+  "Production et consommation : la céréale la plus produite, le plus grand producteur de café, le pays qui mange le plus de chocolat par habitant.",
+  "Le haut du panier : l'épice qui coûte plus cher au poids que la plupart des métaux."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Quel est l'aliment le plus consommé au monde ?",
+   "Le riz est l'aliment de base le plus largement consommé en nombre de personnes qui en dépendent quotidiennement. Le maïs est la céréale la plus produite en poids, mais une grande partie sert d'alimentation animale ou de carburant plutôt que d'arriver directement dans les assiettes."
+  ],
+  [
+   "Quelle est l'épice la plus chère au monde ?",
+   "Le safran, de loin. Il est récolté à la main sur des fleurs de crocus et il faut environ 150 000 fleurs pour produire un seul kilogramme."
+  ],
+  [
+   "La tomate est-elle un fruit ou un légume ?",
+   "Botaniquement un fruit, car elle se développe à partir de la fleur et contient des graines. En cuisine et selon le droit tarifaire américain, elle a été traitée comme un légume, d'où la confusion."
+  ],
+  [
+   "Quel pays a inventé la pizza ?",
+   "L'Italie, et plus précisément Naples, où le pain plat moderne à la tomate était vendu aux travailleurs aux XVIIIe et XIXe siècles. La version Margherita porte le nom d'une reine d'Italie."
+  ],
+  [
+   "Pourquoi ce quiz mélange-t-il les cuisines ?",
+   "Parce que les questions portent sur la nourriture en tant que sujet plutôt que sur une seule tradition. Un quiz qui ne parle que de cuisine italienne teste si vous avez mangé en Italie, pas si vous savez comment fonctionne la nourriture."
+  ]
+ ],
+ "related": [
+  [
+   "human-body",
+   "Corps humain",
+   "22 questions"
+  ],
+  [
+   "biology",
+   "Biologie",
+   ""
+  ],
+  [
+   "plants",
+   "Plantes",
+   ""
+  ],
+  [
+   "capitals",
+   "Capitales du monde",
+   ""
+  ]
+ ],
+ "qz_t": "Food Quiz",
+ "items": [
+  {
+   "q": "Quel fruit est célèbrement surnommé le « roi des fruits » ?",
+   "o": [
+    "Mangue",
+    "Durian",
+    "Banane",
+    "Pomme"
+   ],
+   "c": 1,
+   "e": "Le durian est largement connu comme le « roi des fruits » en raison de sa grande taille et de son odeur forte."
+  },
+  {
+   "q": "Quel fruit contient la plus grande quantité de vitamine C pour 100 g ?",
+   "o": [
+    "Pomme",
+    "Orange",
+    "Banane",
+    "Goyave"
+   ],
+   "c": 3,
+   "e": "La goyave apporte environ 228 mg de vitamine C pour 100 g, plus que l'orange ou d'autres fruits courants."
+  },
+  {
+   "q": "Quel fromage est traditionnellement utilisé sur une pizza Margherita ?",
+   "o": [
+    "Gorgonzola",
+    "Parmesan",
+    "Mozzarella",
+    "Pecorino"
+   ],
+   "c": 2,
+   "e": "La mozzarella, idéalement la version fraîche de bufflonne, avec la tomate et le basilic — les trois couleurs du drapeau italien."
+  },
+  {
+   "q": "Quelle céréale est la plus produite au monde ?",
+   "o": [
+    "Orge",
+    "Blé",
+    "Maïs",
+    "Riz"
+   ],
+   "c": 2,
+   "e": "Le maïs est la céréale la plus produite au monde, avec une production annuelle dépassant 1 000 millions de tonnes."
+  },
+  {
+   "q": "Quel pays consomme le plus de chocolat par habitant ?",
+   "o": [
+    "Allemagne",
+    "Japon",
+    "États-Unis",
+    "Suisse"
+   ],
+   "c": 3,
+   "e": "La Suisse a la plus haute consommation de chocolat par habitant, avec une moyenne d'environ 12 kilos par personne et par an."
+  },
+  {
+   "q": "À quel pays est attribuée l'invention de la pizza ?",
+   "o": [
+    "Grèce",
+    "États-Unis",
+    "Italie",
+    "Turquie"
+   ],
+   "c": 2,
+   "e": "La pizza moderne est née à Naples, en Italie, au XVIIIe siècle."
+  },
+  {
+   "q": "Quel pays est le plus grand producteur de café au monde ?",
+   "o": [
+    "Éthiopie",
+    "Brésil",
+    "Colombie",
+    "Vietnam"
+   ],
+   "c": 1,
+   "e": "Le Brésil produit environ un tiers du café mondial, ce qui en fait le premier producteur."
+  },
+  {
+   "q": "Quel est l'ingrédient principal du houmous traditionnel ?",
+   "o": [
+    "Haricots noirs",
+    "Cacahuètes",
+    "Pois chiches",
+    "Lentilles"
+   ],
+   "c": 2,
+   "e": "Le houmous traditionnel est fait principalement de pois chiches mixés, avec du tahini, du jus de citron et de l'ail."
+  },
+  {
+   "q": "Quel pays a la plus haute consommation de café par habitant au monde ?",
+   "o": [
+    "États-Unis",
+    "Italie",
+    "Finlande",
+    "Brésil"
+   ],
+   "c": 2,
+   "e": "Selon l'Organisation internationale du café, la Finlande arrive en tête avec environ 12 kg par personne et par an."
+  },
+  {
+   "q": "Quel est l'ingrédient principal du guacamole ?",
+   "o": [
+    "Oignon",
+    "Avocat",
+    "Tomate",
+    "Poivron"
+   ],
+   "c": 1,
+   "e": "Le guacamole est fait principalement d'avocats écrasés, assaisonnés de sel, de jus de citron vert, et souvent d'oignon, de tomate et de coriandre."
+  },
+  {
+   "q": "Quel est l'ingrédient principal de la soupe miso japonaise traditionnelle ?",
+   "o": [
+    "Algues",
+    "Vinaigre de riz",
+    "Pâte de soja fermentée",
+    "Gingembre"
+   ],
+   "c": 2,
+   "e": "La soupe miso est faite de dashi (bouillon) et de miso, une pâte fermentée à base de soja, de sel et de koji."
+  },
+  {
+   "q": "Pendant la fête juive de Hanouka, lequel des aliments suivants est traditionnellement frit dans l'huile pour commémorer le miracle du temple ?",
+   "o": [
+    "Latkes",
+    "Sufganiyot",
+    "Matzo",
+    "Bagels"
+   ],
+   "c": 0,
+   "e": "Les latkes (galettes de pommes de terre) sont un aliment traditionnel de Hanouka, frits dans l'huile pour célébrer le miracle de l'huile ayant duré huit nuits lors de la redédicace du Second Temple."
+  },
+  {
+   "q": "La « fête des bateaux-dragons » (fête de Duanwu), célébrée avec des courses de bateaux et la dégustation de zongzi, est originaire de quel pays ?",
+   "o": [
+    "Corée du Sud",
+    "Japon",
+    "Vietnam",
+    "Chine"
+   ],
+   "c": 3,
+   "e": "La fête des bateaux-dragons est originaire de Chine il y a plus de 2 000 ans, en commémoration de la mort du poète Qu Yuan. Elle comprend des courses de bateaux-dragons et la dégustation de boulettes de riz gluant appelées zongzi."
+  },
+  {
+   "q": "Dans quel pays la tradition de boire du thé est-elle née il y a des milliers d'années ?",
+   "o": [
+    "Angleterre",
+    "Inde",
+    "Chine",
+    "Japon"
+   ],
+   "c": 2,
+   "e": "Le thé est originaire de la Chine ancienne, où il fut d'abord utilisé comme boisson médicinale avant de devenir une boisson quotidienne et une part intégrante de la culture chinoise."
+  },
+  {
+   "q": "Quel est l'ingrédient principal des sushis japonais traditionnels ?",
+   "o": [
+    "Tofu",
+    "Pain",
+    "Riz",
+    "Nouilles"
+   ],
+   "c": 2,
+   "e": "Les sushis se définissent par l'utilisation de riz vinaigré, l'ingrédient principal, souvent combiné avec des fruits de mer et des légumes."
+  },
+  {
+   "q": "Pendant quelle fête mange-t-on traditionnellement des mooncakes (gâteaux de lune) ?",
+   "o": [
+    "Nouvel An lunaire",
+    "Fête de la mi-automne",
+    "Fête de Qingming",
+    "Fête des bateaux-dragons"
+   ],
+   "c": 1,
+   "e": "Les mooncakes sont une pâtisserie traditionnelle chinoise consommée pendant la fête de la mi-automne, symbole de réunion familiale et d'union."
+  },
+  {
+   "q": "Dans de nombreux pays occidentaux, que cache-t-on traditionnellement dans un Christmas pudding (pudding de Noël) pour porter chance ?",
+   "o": [
+    "Une cerise",
+    "Un petit charm en argent",
+    "Une pièce de monnaie",
+    "Un morceau de chocolat"
+   ],
+   "c": 2,
+   "e": "Il est d'usage de cacher une pièce dans le pudding ; la trouver porterait bonheur."
+  },
+  {
+   "q": "Quel plat traditionnel mexicain est associé au Jour des Morts ?",
+   "o": [
+    "Tamales",
+    "Pan de Muerto",
+    "Pozole",
+    "Churros"
+   ],
+   "c": 1,
+   "e": "Le pan de Muerto est un pain sucré traditionnellement préparé et dégusté pendant les célébrations du Jour des Morts."
+  },
+  {
+   "q": "Quelle est l'herbe principale du pesto italien traditionnel ?",
+   "o": [
+    "Romarin",
+    "Persil",
+    "Origan",
+    "Basilic"
+   ],
+   "c": 3,
+   "e": "Le pesto alla genovese repose sur le basilic, les pignons, l'ail, le parmesan et l'huile d'olive, pilés ensemble plutôt que cuits."
+  },
+  {
+   "q": "Quelle est l'épice la plus chère au monde au poids ?",
+   "o": [
+    "Cannelle",
+    "Vanille",
+    "Safran",
+    "Cardamome"
+   ],
+   "c": 2,
+   "e": "Le safran est récolté à la main sur des fleurs de crocus, et il faut environ 150 000 fleurs pour un kilogramme d'épice séchée."
+  },
+  {
+   "q": "Le tofu est fait à partir de quel ingrédient ?",
+   "o": [
+    "Riz",
+    "Pois chiches",
+    "Blé",
+    "Soja"
+   ],
+   "c": 3,
+   "e": "Le tofu est du lait de soja caillé, pressé en blocs. Le processus est proche de la fabrication du fromage, ce qui explique que la texture varie selon la pression exercée."
+  },
+  {
+   "q": "Le massepain est fait principalement à partir de quelle noix ?",
+   "o": [
+    "Noix",
+    "Noix de cajou",
+    "Amande",
+    "Noisette"
+   ],
+   "c": 2,
+   "e": "Le massepain est un mélange d'amandes moulues et de sucre. Le ratio détermine s'il sert au modelage ou à la dégustation."
+  }
+ ],
+ "about": "Food and cooking",
+ "lang": "fr"
+}

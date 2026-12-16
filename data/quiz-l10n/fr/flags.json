@@ -1,0 +1,301 @@
+{
+ "slug": "flags",
+ "title": "Quiz des drapeaux du monde — 20 questions avec réponses",
+ "desc": "Quiz de 20 questions sur les drapeaux du monde : la feuille d'érable, le cèdre, le dragon et le seul drapeau national qui n'est pas un rectangle. Chaque réponse expliquée.",
+ "eyebrow": "quiz des drapeaux",
+ "crumb": "Drapeaux du monde",
+ "h1": "Quiz des drapeaux du monde",
+ "intro": [
+  "Un drapeau est un problème de design résolu sous des contraintes brutales : il doit être reconnaissable à distance, de l'envers, et en mouvement. C'est pourquoi la plupart échouent dans les mêmes trois formes — des bandes, une croix, ou un canton avec quelque chose dans le coin.",
+  "Ce quiz teste les exceptions. Le drapeau qui n'est pas un rectangle, celui avec un dragon, les deux pays aux drapeaux quasi identiques, et le plus ancien drapeau national toujours en usage. Vingt questions, chacune avec une explication de l'origine du design.",
+  "Le corrigé complet se trouve sous le quiz, suivi de ce que couvrent les vingt questions et de brèves réponses aux questions sur les drapeaux les plus recherchées."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Faire le quiz des drapeaux",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Les questions sur les drapeaux sont impitoyables d'une manière précise : une mauvaise option est généralement un vrai drapeau qui s'en rapproche presque. C'est délibéré ici — les distracteurs sont des pays aux designs similaires, donc connaître la réponse signifie savoir pourquoi le design appartient à ce pays.",
+  "Rien dans ce quiz ne dépend d'un drapeau récemment modifié. Lorsqu'un pays a changé son drapeau de mémoire récente, la question porte sur le changement lui-même plutôt que sur le design actuel."
+ ],
+ "covers": [
+  "Plantes et animaux sur les drapeaux : la feuille d'érable, le cèdre du Liban et le dragon du Bhoutan.",
+  "Le drapeau non rectangulaire, et celui carré qui n'a jamais adopté le rectangle.",
+  "Systèmes de couleurs : le tricolore vertical de la France, le noir-rouge-or de l'Allemagne et la croix nordique en Suède et en Islande.",
+  "Symboles religieux et politiques : le croissant et l'étoile du Pakistan et de la Turquie, l'Ashoka Chakra de l'Inde et les cinq étoiles de la Chine.",
+  "Histoire des drapeaux : quel drapeau national est le plus ancien encore en usage, et quel pays a remplacé l'Union Jack sur son drapeau en 1965."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Quel pays a le seul drapeau national non rectangulaire ?",
+   "Le Népal. Son drapeau est un double pennon composé de deux triangles superposés, représentant l'Himalaya et les deux principales religions du pays. C'est le seul drapeau national qui n'est pas un quadrilatère."
+  ],
+  [
+   "Quel est le plus ancien drapeau national encore en usage ?",
+   "Le Dannebrog du Danemark, traditionnellement daté de 1219. La légende situe son origine à la bataille de Lyndanisse, bien que le design utilisé aujourd'hui se soit fixé bien plus tard."
+  ],
+  [
+   "Quels deux pays ont des drapeaux presque identiques ?",
+   "Monaco et l'Indonésie arborent tous deux un simple drapeau horizontal rouge sur blanc. La différence est la proportion — celui de Monaco est en 4:5 et celui de l'Indonésie en 2:3 — impossible à distinguer sur un mât."
+  ],
+  [
+   "Pourquoi le drapeau des États-Unis a-t-il 50 étoiles ?",
+   "Une pour chaque État. Le nombre a changé à chaque admission, c'est pourquoi le drapeau a été redessiné 27 fois depuis 1777."
+  ],
+  [
+   "Que représente la feuille d'érable du drapeau canadien ?",
+   "La feuille d'érable à onze pointes est un symbole national plutôt que régional ; elle a été choisie en 1964 après un débat qui a duré des mois et produit des milliers de propositions."
+  ]
+ ],
+ "related": [
+  [
+   "countries",
+   "Pays",
+   "20 questions"
+  ],
+  [
+   "capitals",
+   "Capitales du monde",
+   "22 questions"
+  ],
+  [
+   "geography",
+   "Géographie",
+   ""
+  ],
+  [
+   "us-states",
+   "États américains",
+   "24 questions"
+  ]
+ ],
+ "qz_t": "Flags of the World Quiz",
+ "items": [
+  {
+   "q": "Le drapeau de quel pays arbore une feuille d'érable rouge ?",
+   "o": [
+    "Nouvelle-Zélande",
+    "Canada",
+    "Norvège",
+    "Vermont"
+   ],
+   "c": 1,
+   "e": "Le Canada a adopté le drapeau rouge et blanc à la feuille d'érable en 1965, remplaçant un design qui portait l'Union Jack dans le canton."
+  },
+  {
+   "q": "Le drapeau de quel pays montre un cèdre vert ?",
+   "o": [
+    "Chypre",
+    "Jordanie",
+    "Israël",
+    "Liban"
+   ],
+   "c": 3,
+   "e": "Le cèdre du Liban figure sur le drapeau car l'arbre est mentionné dans le nom du pays et apparaît dans sa littérature la plus ancienne."
+  },
+  {
+   "q": "Comment s'appelle le fond blanc avec un disque rouge du drapeau japonais ?",
+   "o": [
+    "Nisshoki no hata",
+    "Sakura",
+    "Kamon",
+    "Hinomaru"
+   ],
+   "c": 3,
+   "e": "Hinomaru signifie « disque du soleil ». Ce design est utilisé sur des bannières depuis des siècles ; il a été officiellement désigné pour un usage national en 1870 et confirmé comme drapeau national par la loi en 1999."
+  },
+  {
+   "q": "Combien d'étoiles y a-t-il sur le drapeau des États-Unis ?",
+   "o": [
+    "49",
+    "48",
+    "50",
+    "52"
+   ],
+   "c": 2,
+   "e": "Cinquante étoiles pour cinquante États. Le drapeau est redessiné chaque fois qu'un État rejoint l'Union, ce qui s'est produit 27 fois."
+  },
+  {
+   "q": "Quel pays a le seul drapeau national qui n'est pas un rectangle ?",
+   "o": [
+    "Cité du Vatican",
+    "Bhoutan",
+    "Suisse",
+    "Népal"
+   ],
+   "c": 3,
+   "e": "Le drapeau du Népal est composé de deux pennons superposés. La Suisse et la Cité du Vatican sont carrées, mais un carré reste un rectangle."
+  },
+  {
+   "q": "Le drapeau de quel pays arbore un dragon blanc ?",
+   "o": [
+    "Thaïlande",
+    "Népal",
+    "Mongolie",
+    "Bhoutan"
+   ],
+   "c": 3,
+   "e": "Le Druk, ou dragon du tonnerre, est le symbole national du Bhoutan. Le drapeau est divisé en diagonale en jaune et orange."
+  },
+  {
+   "q": "Le drapeau de quel pays est vert avec un croissant et une étoile blancs ?",
+   "o": [
+    "Bangladesh",
+    "Pakistan",
+    "Mauritanie",
+    "Algérie"
+   ],
+   "c": 1,
+   "e": "Le drapeau du Pakistan comporte une bande verticale blanche à côté du fond vert, qui porte un croissant et une étoile à cinq branches."
+  },
+  {
+   "q": "Sur le drapeau français, quel est l'ordre des couleurs à partir du mât ?",
+   "o": [
+    "Rouge, blanc, bleu",
+    "Blanc, bleu, rouge",
+    "Bleu, blanc, rouge",
+    "Bleu, rouge, blanc"
+   ],
+   "c": 2,
+   "e": "Le bleu français est à la hampe et le rouge flotte librement. Les inverser donne le drapeau néerlandais, qui est de toute façon horizontal."
+  },
+  {
+   "q": "Le drapeau de quel pays est une croix jaune sur fond bleu ?",
+   "o": [
+    "Finlande",
+    "Suède",
+    "Norvège",
+    "Danemark"
+   ],
+   "c": 1,
+   "e": "La Suède utilise une croix nordique jaune sur fond bleu. Celle de la Finlande est bleue sur blanc, et celle du Danemark blanche sur rouge."
+  },
+  {
+   "q": "Quel pays arbore le plus ancien drapeau national encore en usage ?",
+   "o": [
+    "France",
+    "Royaume-Uni",
+    "Pays-Bas",
+    "Danemark"
+   ],
+   "c": 3,
+   "e": "Le Dannebrog danois est traditionnellement attribué à 1219, bien que le design moderne ait été fixé au XIXe siècle."
+  },
+  {
+   "q": "Le drapeau de quel pays est rouge avec un croissant et une étoile blancs ?",
+   "o": [
+    "Turquie",
+    "Singapour",
+    "Tunisie",
+    "Azerbaïdjan"
+   ],
+   "c": 0,
+   "e": "Le drapeau turc conserve le croissant et l'étoile de la tradition ottomane sur un fond rouge uni, l'étoile étant tournée vers l'extérieur."
+  },
+  {
+   "q": "Le drapeau de quel pays est une seule grande étoile jaune sur fond rouge ?",
+   "o": [
+    "Chine",
+    "Angola",
+    "Viêt Nam",
+    "Maroc"
+   ],
+   "c": 2,
+   "e": "L'étoile du Viêt Nam a cinq branches et est centrée sur fond rouge. Le drapeau chinois comporte cinq étoiles, une grande et quatre petites."
+  },
+  {
+   "q": "Le drapeau de quel pays comporte des bandes horizontales noire, rouge et or ?",
+   "o": [
+    "Belize",
+    "Belgique",
+    "Allemagne",
+    "Espagne"
+   ],
+   "c": 2,
+   "e": "Le drapeau allemand est noir, rouge et or en bandes horizontales. La Belgique utilise les mêmes couleurs verticalement."
+  },
+  {
+   "q": "Le drapeau de quel pays est bleu avec une croix rouge bordée de blanc ?",
+   "o": [
+    "Finlande",
+    "Écosse",
+    "Norvège",
+    "Islande"
+   ],
+   "c": 3,
+   "e": "L'Islande a combiné le schéma de couleurs norvégien avec une bordure blanche pour que la croix rouge ne se perde pas sur le bleu."
+  },
+  {
+   "q": "Le drapeau de quel pays montre un lion tenant une épée ?",
+   "o": [
+    "Éthiopie",
+    "Pays-Bas",
+    "Espagne",
+    "Sri Lanka"
+   ],
+   "c": 3,
+   "e": "Le drapeau du Sri Lanka arbore un lion doré sur fond bordeaux, encadré de bandes vertes et orange représentant les autres communautés du pays."
+  },
+  {
+   "q": "Quels deux pays ont un drapeau horizontal uni rouge sur blanc ?",
+   "o": [
+    "Monaco et Indonésie",
+    "Monaco et Singapour",
+    "Pologne et Indonésie",
+    "Autriche et Lettonie"
+   ],
+   "c": 0,
+   "e": "Monaco et l'Indonésie ont tous deux du rouge sur blanc ; seules les proportions diffèrent. Celui de la Pologne est blanc sur rouge, soit l'inverse."
+  },
+  {
+   "q": "Combien d'étoiles figurent sur le drapeau de la Chine ?",
+   "o": [
+    "Trois",
+    "Cinq",
+    "Une",
+    "Six"
+   ],
+   "c": 1,
+   "e": "Le drapeau chinois comporte cinq étoiles jaunes — une grande étoile avec quatre plus petites disposées en arc à ses côtés."
+  },
+  {
+   "q": "Quel pays a remplacé l'Union Jack sur son drapeau national en 1965 ?",
+   "o": [
+    "Afrique du Sud",
+    "Australie",
+    "Jamaïque",
+    "Canada"
+   ],
+   "c": 3,
+   "e": "Le drapeau canadien à la feuille d'érable a été adopté en février 1965 après un débat connu sous le nom de « Grand Débat du drapeau », qui a duré des mois."
+  },
+  {
+   "q": "Comment s'appelle la roue au centre du drapeau indien ?",
+   "o": [
+    "Roue de Konark",
+    "Roue du Dharma de Sarnath",
+    "Ashoka Chakra",
+    "Sudarshana Chakra"
+   ],
+   "c": 2,
+   "e": "L'Ashoka Chakra est une roue à 24 rayons tirée du Chapiteau aux Lions de Sarnath, et elle a remplacé la roue à filer du design d'avant l'indépendance."
+  },
+  {
+   "q": "Le drapeau de quel pays est carré plutôt que rectangulaire ?",
+   "o": [
+    "Belgique",
+    "Pays-Bas",
+    "Suisse",
+    "Autriche"
+   ],
+   "c": 2,
+   "e": "Le drapeau suisse est carré tant pour le drapeau national que pour le pavillon civil, ce qui est inhabituel — la plupart des pays utilisent un rectangle plus allongé en mer."
+  }
+ ],
+ "about": "National flags",
+ "lang": "fr"
+}

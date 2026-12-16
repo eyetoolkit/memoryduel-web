@@ -1,0 +1,349 @@
+{
+ "slug": "us-states",
+ "title": "Quiz sur les États américains — Capitales, abréviations et géographie (avec réponses)",
+ "desc": "Quiz de 24 questions sur les États américains : capitales, abréviations, frontières et records d'États. Chaque réponse est expliquée, et le corrigé complet figure sur la même page.",
+ "eyebrow": "quiz de géographie",
+ "crumb": "États américains",
+ "h1": "Quiz sur les États américains",
+ "intro": [
+  "La plupart des gens peuvent réciter les cinquante États. Moins nombreux sont ceux qui peuvent associer la bonne capitale à chacun, et presque personne ne sait le faire sous pression. Ce quiz cible la partie des connaissances sur les États qui reste vraiment en mémoire : les capitales, les abréviations, les frontières et le petit ensemble de faits sur les États qui revient à chaque soirée de trivia.",
+  "Il se compose de 24 questions réparties sur trois niveaux de difficulté, sans inscription et sans minuteur, sauf si vous en voulez un. Touchez une réponse et l'explication apparaît immédiatement, de sorte qu'une mauvaise réponse devient un fait que vous retenez plutôt qu'un chiffre que vous oubliez.",
+  "Sous le quiz se trouvent le corrigé complet avec le raisonnement de chaque question, une liste précise de ce que le quiz couvre, et les questions que les gens posent le plus souvent sur les capitales et les abréviations des États."
+ ],
+ "stats": [
+  "24 questions",
+  "every answer explained",
+  "8 easy · 8 medium · 8 hard"
+ ],
+ "playHeading": "Faire le quiz sur les États américains",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Les questions ici sont choisies en fonction des erreurs que les gens commettent réellement. Tout le monde peut nommer le Texas ; bien moins de gens peuvent nommer sa capitale sans hésiter. Tout le monde sait que l'Alaska est grand ; moins savent qu'il a plus de littoral que tous les autres États réunis, ou qu'il est l'un des deux seuls États hors des quarante-huit contigus.",
+  "La difficulté est mélangée à dessein. Le niveau facile maintient le rythme pendant les premières minutes, le niveau difficile est là où le quiz départage les joueurs, et le corrigé explique chacune d'elles — y compris celles que vous avez trouvées par élimination."
+ ],
+ "covers": [
+  "Les capitales des États — y compris celles qui ne sont délibérément pas la plus grande ville de leur État : Sacramento, Albany, Tallahassee, Austin.",
+  "Les abréviations postales, y compris les quatre États en M qui piègent les gens : MI, MN, MO et MS.",
+  "La géographie qui décide des frontières : quel État ne touche qu'un seul autre, où se situe Four Corners, quel État est le plus grand et lequel est le plus petit.",
+  "Les records et les premières : le premier État à ratifier la Constitution, le dernier État admis, l'État le moins peuplé.",
+  "Les surnoms des États et les faits qui les accompagnent — Lone Star, Aloha, Granite, First State."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Quelle est la capitale des États-Unis ?",
+   "Washington, D.C. C'est un district fédéral plutôt qu'un État, c'est pourquoi il n'apparaît pas dans la liste des cinquante capitales d'États, et pourquoi il n'a pas d'abréviation postale de type deux lettres propre aux États."
+  ],
+  [
+   "Quelles capitales d'États sont aussi la plus grande ville de leur État ?",
+   "Seule une minorité. Phoenix, Boston, Atlanta, Denver, Indianapolis, Columbus et Oklahoma City sont à la fois la capitale et la plus grande ville. Dans la plupart des États, la capitale est une ville plus petite — Sacramento, Albany et Tallahassee en sont les exemples classiques."
+  ],
+  [
+   "Combien y a-t-il d'États, et quels sont les deux derniers admis ?",
+   "Cinquante. L'Alaska a été admis le 3 janvier 1959 et Hawaï le 21 août 1959, ce qui fait de Hawaï l'État le plus récent. Avant 1959, le compte était de quarante-huit depuis 1912."
+  ],
+  [
+   "Quel est le plus petit État des États-Unis en superficie ?",
+   "Rhode Island, avec environ 4 000 kilomètres carrés. Le Delaware est souvent deviné, mais il est près de deux fois plus grand. En population, le plus petit État est le Wyoming."
+  ],
+  [
+   "Ce quiz couvre-t-il les cinquante capitales d'États ?",
+   "Non. Il s'agit de 24 questions tirées d'un bassin plus large de faits sur les États, donc une partie ne touchera pas tous les États. Le corrigé liste exactement lesquels sont apparus, ce qui facilite le repérage des lacunes à réviser."
+  ],
+  [
+   "Existe-t-il une version imprimable ?",
+   "Il n'y a pas de PDF séparé. Le corrigé est en HTML simple, donc la fonction d'impression de votre navigateur donne une version propre de deux pages — quiz d'abord, corrigé ensuite. Utilisez l'aperçu avant impression pour vérifier les sauts de page avant de le photocopier pour une classe."
+  ]
+ ],
+ "related": [
+  [
+   "capitals",
+   "Capitales du monde",
+   "22 questions"
+  ],
+  [
+   "us-presidents",
+   "Présidents américains",
+   "20 questions"
+  ],
+  [
+   "rivers",
+   "Fleuves et rivières",
+   ""
+  ],
+  [
+   "mountains",
+   "Montagnes",
+   ""
+  ]
+ ],
+ "qz_t": "US States Quiz",
+ "items": [
+  {
+   "q": "Combien y a-t-il d'États aux États-Unis ?",
+   "o": [
+    "50",
+    "52",
+    "48",
+    "49"
+   ],
+   "c": 0,
+   "e": "Cinquante États, plus le district fédéral de Columbia et plusieurs territoires qui ne sont pas des États."
+  },
+  {
+   "q": "Quel État est le plus grand en superficie ?",
+   "o": [
+    "Texas",
+    "Alaska",
+    "Californie",
+    "Montana"
+   ],
+   "c": 1,
+   "e": "L'Alaska est plus de deux fois plus grand que le Texas, qui est le deuxième plus grand État."
+  },
+  {
+   "q": "Quel État est le plus petit en superficie ?",
+   "o": [
+    "Rhode Island",
+    "Delaware",
+    "Connecticut",
+    "Hawaï"
+   ],
+   "c": 0,
+   "e": "Rhode Island est le plus petit État en superficie terrestre. Le Delaware est la réponse habituelle, mais il est près de deux fois plus grand."
+  },
+  {
+   "q": "Quelle est la capitale de la Californie ?",
+   "o": [
+    "San Diego",
+    "Sacramento",
+    "Los Angeles",
+    "San Francisco"
+   ],
+   "c": 1,
+   "e": "Sacramento est la capitale de l'État depuis 1854. Los Angeles est plus grande, mais la taille n'est pas le critère de choix des capitales."
+  },
+  {
+   "q": "Quelle est la capitale de l'État de New York ?",
+   "o": [
+    "Albany",
+    "New York",
+    "Syracuse",
+    "Buffalo"
+   ],
+   "c": 0,
+   "e": "Albany est la capitale depuis 1797. New York est la plus grande ville de l'État mais n'en a jamais été la capitale."
+  },
+  {
+   "q": "Quelle est la capitale du Texas ?",
+   "o": [
+    "Dallas",
+    "Houston",
+    "San Antonio",
+    "Austin"
+   ],
+   "c": 3,
+   "e": "Austin est devenue la capitale en 1839, alors que le Texas était encore une république indépendante."
+  },
+  {
+   "q": "Quelle est la capitale de la Floride ?",
+   "o": [
+    "Miami",
+    "Orlando",
+    "Tallahassee",
+    "Tampa"
+   ],
+   "c": 2,
+   "e": "Tallahassee a été choisie en 1824 pour se situer approximativement à mi-chemin entre les deux centres de population du territoire, St. Augustine et Pensacola."
+  },
+  {
+   "q": "Dans quel État se trouve le Grand Canyon ?",
+   "o": [
+    "Utah",
+    "Nevada",
+    "Nouveau-Mexique",
+    "Arizona"
+   ],
+   "c": 3,
+   "e": "Le Grand Canyon se trouve entièrement en Arizona, creusé par le fleuve Colorado."
+  },
+  {
+   "q": "Quel État ne borde qu'un seul autre État ?",
+   "o": [
+    "Vermont",
+    "Floride",
+    "Maine",
+    "Alaska"
+   ],
+   "c": 2,
+   "e": "Le Maine ne touche que le New Hampshire. Tous les autres États des quarante-huit contigus partagent une frontière avec au moins deux États."
+  },
+  {
+   "q": "Quel État a le plus long littoral ?",
+   "o": [
+    "Floride",
+    "Alaska",
+    "Californie",
+    "Texas"
+   ],
+   "c": 1,
+   "e": "Le littoral de l'Alaska est plus long que celui de tous les autres États réunis, principalement grâce à ses fjords et à ses milliers d'îles."
+  },
+  {
+   "q": "Quel État est surnommé le Lone Star State (État de l'Étoile solitaire) ?",
+   "o": [
+    "Texas",
+    "Kansas",
+    "Nevada",
+    "Oklahoma"
+   ],
+   "c": 0,
+   "e": "L'étoile unique sur le drapeau du Texas fait référence au Texas en tant que république indépendante avant son entrée dans l'Union en 1845."
+  },
+  {
+   "q": "Quel État est surnommé l'Aloha State (État de l'Aloha) ?",
+   "o": [
+    "Floride",
+    "Louisiane",
+    "Hawaï",
+    "Californie"
+   ],
+   "c": 2,
+   "e": "Hawaï a adopté officiellement ce surnom en 1959, l'année où il est devenu un État."
+  },
+  {
+   "q": "Quel État a été admis dans l'Union le plus récemment ?",
+   "o": [
+    "Hawaï",
+    "Alaska",
+    "Nouveau-Mexique",
+    "Arizona"
+   ],
+   "c": 0,
+   "e": "Hawaï a été admis le 21 août 1959, sept mois après l'Alaska, ce qui en fait le cinquantième et dernier État."
+  },
+  {
+   "q": "Quels deux États se trouvent hors des États-Unis contigus ?",
+   "o": [
+    "Alaska et Washington",
+    "Hawaï et Floride",
+    "Alaska et Hawaï",
+    "Maine et Alaska"
+   ],
+   "c": 2,
+   "e": "L'Alaska et Hawaï sont les deux seuls États qui ne partagent pas de frontière terrestre avec le reste du pays."
+  },
+  {
+   "q": "Quels quatre États se rencontrent à Four Corners ?",
+   "o": [
+    "Arizona, Utah, Colorado, Nouveau-Mexique",
+    "Wyoming, Colorado, Utah, Idaho",
+    "Nevada, Utah, Arizona, Californie",
+    "Texas, Oklahoma, Kansas, Colorado"
+   ],
+   "c": 0,
+   "e": "Four Corners est le seul point des États-Unis où quatre frontières d'États se rencontrent."
+  },
+  {
+   "q": "Dans quel État se trouve le mont Rushmore ?",
+   "o": [
+    "Wyoming",
+    "Dakota du Nord",
+    "Dakota du Sud",
+    "Montana"
+   ],
+   "c": 2,
+   "e": "Le mont Rushmore se situe dans les Black Hills du Dakota du Sud et a été sculpté entre 1927 et 1941."
+  },
+  {
+   "q": "Quel État a la plus petite population ?",
+   "o": [
+    "Dakota du Nord",
+    "Vermont",
+    "Alaska",
+    "Wyoming"
+   ],
+   "c": 3,
+   "e": "Le Wyoming a la plus petite population de tous les États, avec moins de 600 000 habitants, tout en se classant dixième en superficie."
+  },
+  {
+   "q": "Quel fleuve forme la frontière sud du Texas ?",
+   "o": [
+    "Rivière Colorado",
+    "Rivière Rouge",
+    "Rio Grande",
+    "Rivière Pecos"
+   ],
+   "c": 2,
+   "e": "Le Rio Grande sépare le Texas du Mexique le long de toute la frontière sud de l'État."
+  },
+  {
+   "q": "Abraham Lincoln est né dans quel État ?",
+   "o": [
+    "Illinois",
+    "Indiana",
+    "Ohio",
+    "Kentucky"
+   ],
+   "c": 3,
+   "e": "Lincoln est né dans une cabane en rondins dans le Kentucky en 1809, puis a vécu dans l'Indiana et l'Illinois."
+  },
+  {
+   "q": "Quel État produit le plus de pommes de terre aux États-Unis ?",
+   "o": [
+    "Washington",
+    "Idaho",
+    "Wisconsin",
+    "Maine"
+   ],
+   "c": 1,
+   "e": "L'Idaho cultive environ un tiers de la production américaine de pommes de terre, bien devant tous les autres États."
+  },
+  {
+   "q": "Quel État utilise l'abréviation postale MS ?",
+   "o": [
+    "Minnesota",
+    "Michigan",
+    "Mississippi",
+    "Missouri"
+   ],
+   "c": 2,
+   "e": "MS est le Mississippi. Les États en M sont ceux que les gens confondent : MI est le Michigan, MN le Minnesota et MO le Missouri."
+  },
+  {
+   "q": "Quel État est surnommé le Granite State (État du Granit) ?",
+   "o": [
+    "Massachusetts",
+    "Maine",
+    "New Hampshire",
+    "Vermont"
+   ],
+   "c": 2,
+   "e": "Le New Hampshire est le Granite State, nommé ainsi pour ses carrières de granit plutôt que pour un trait politique."
+  },
+  {
+   "q": "Quel État a été le premier à ratifier la Constitution américaine ?",
+   "o": [
+    "Massachusetts",
+    "Delaware",
+    "Pennsylvanie",
+    "Virginie"
+   ],
+   "c": 1,
+   "e": "Le Delaware a ratifié le 7 décembre 1787 et est de ce fait connu comme le First State (Premier État)."
+  },
+  {
+   "q": "Quel État compte le plus de parcs nationaux ?",
+   "o": [
+    "Californie",
+    "Colorado",
+    "Utah",
+    "Alaska"
+   ],
+   "c": 0,
+   "e": "La Californie compte neuf parcs nationaux, un de plus que l'Alaska, même si les parcs de l'Alaska couvrent une superficie bien plus vaste."
+  }
+ ],
+ "about": "United States geography",
+ "lang": "fr"
+}

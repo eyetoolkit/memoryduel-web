@@ -1,0 +1,301 @@
+{
+ "slug": "sports",
+ "title": "Sport-Quiz — 20 Fragen zu Regeln, Rekorden und Spielstätten",
+ "desc": "Sport-Quiz mit 20 Fragen zu Regeln, an die sich die Leute nur halb erinnern: Teamgrößen, Wertungen, Distanzen und die Spielstätten, an denen sie ausgetragen werden. Jede Antwort erklärt.",
+ "eyebrow": "Sport-Quiz",
+ "crumb": "Sport",
+ "h1": "Sport-Quiz",
+ "intro": [
+  "Sportwissen ist seltsam ungleich verteilt. Menschen, die jedes Wochenende zuschauen, wissen sicher, dass eine Cricket-Mannschaft elf Spieler hat, sind sich aber völlig unsicher, wie viele Punkte ein Touchdown wert ist – weil sie die Zahl immer erst nach dem Zusammenzählen sehen.",
+  "Dieses Quiz greift genau diese Ebene auf – die Regeln und Maße, die unter den Spielen liegen. Teamgrößen, Punktewerte, Distanzen und die Spielstätten, an denen eine bestimmte Sportart im Wesentlichen definiert wird. Zwanzig Fragen, jede erklärt, sodass eine falsche Antwort verrät, warum die Zahl so ist, wie sie ist.",
+  "Der vollständige Antwort Schlüssel befindet sich unterhalb des Quiz, gefolgt von einer Übersicht der zwanzig Fragen und kurzen Antworten auf die am häufigsten gesuchten Sportfragen."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Mach das Sport-Quiz",
+ "coversTitle": "Worum es in diesem Quiz geht",
+ "coversProse": [
+  "Jede Antwort hier ist eine Regel, kein Ergebnis – das ist Absicht: Regelfragen veralten nicht und sind nicht diskutierbar. Kein „Wer hat letztes Jahr gewonnen“, keine Rekorde, die eine einzige Saison brechen kann.",
+  "Wo zwei Sportarten eine Zahl teilen – Fußball und Cricket haben beide elf Feldspieler bzw. Spieler – sind die Fragen so formuliert, dass der Unterschied sichtbar wird, denn der Grund, warum eine Cricket-Mannschaft elf Spieler hat, ist nicht derselbe wie bei einer Fußballmannschaft."
+ ],
+ "covers": [
+  "Teamgrößen in Sportarten, die sich nicht einig sind: elf im Fußball und Cricket, fünf im Basketball, sechs auf dem Volleyballfeld.",
+  "Punktewerte: sechs Punkte für einen Touchdown, drei Strikes für ein Out und das Maximum Break im Snooker.",
+  "Distanzen und Größen: ein Olympiapool, ein Marathon und eine Golf-Standardrunde.",
+  "Spielstätten und Ereignisse: Wimbledon, die ersten modernen Olympischen Spiele 1896 und die erste Fußball-Weltmeisterschaft 1930.",
+  "Die olympische Ebene – wie oft die Spiele stattfinden und was die fünf Ringe tatsächlich bedeuten."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Wie viele Spieler einer Fußballmannschaft stehen auf dem Platz?",
+   "Elf, einschließlich des Torwarts. Ein Spiel kann nicht fortgesetzt werden, wenn eine Mannschaft weniger als sieben Spieler hat."
+  ],
+  [
+   "Wie oft finden die Sommer-Olympischen Spiele statt?",
+   "Alle vier Jahre. Der Abstand wird Olympiade genannt, und die Winterspiele wurden 1994 auf denselben Vierjahresrhythmus versetzt, sodass die beiden nicht mehr im selben Jahr stattfinden."
+  ],
+  [
+   "Wie lang ist ein Marathon?",
+   "42,195 Kilometer bzw. 26 Meilen 385 Yards. Die kuriose Distanz wurde bei den Olympischen Spielen 1908 in London festgelegt und später standardisiert."
+  ],
+  [
+   "Warum heißt null im Tennis „love“?",
+   "Üblicherweise wird erklärt, dass es vom französischen „l'oeuf“ (Ei) kommt, wegen der Form einer Null, allerdings ist die Etymologie nicht geklärt. Die alternative Geschichte, es komme vom „Spielmen aus Liebe“, hat keine Belege."
+  ],
+  [
+   "Was ist das Maximum Break im Snooker?",
+   "147, erreicht, indem alle fünfzehn Roten mit Schwarz gelocht werden und anschließend die Farben. Ein Freiball zu Beginn kann das Maximum theoretisch auf 155 erhöhen."
+  ]
+ ],
+ "related": [
+  [
+   "football",
+   "Fußball",
+   ""
+  ],
+  [
+   "soccer",
+   "Soccer",
+   ""
+  ],
+  [
+   "geography",
+   "Geografie",
+   ""
+  ],
+  [
+   "countries",
+   "Länder",
+   "20 Fragen"
+  ]
+ ],
+ "qz_t": "Sports Quiz",
+ "items": [
+  {
+   "q": "Wie viele Spieler einer Mannschaft stehen bei einem Fußballspiel auf dem Platz?",
+   "o": [
+    "Zwölf",
+    "Elf",
+    "Neun",
+    "Zehn"
+   ],
+   "c": 1,
+   "e": "Elf, einschließlich des Torwarts. Eine Mannschaft darf nicht mit weniger als sieben Spielern auf dem Platz weiterspielen."
+  },
+  {
+   "q": "Wie oft finden die Sommer-Olympischen Spiele statt?",
+   "o": [
+    "Alle fünf Jahre",
+    "Alle zwei Jahre",
+    "Alle drei Jahre",
+    "Alle vier Jahre"
+   ],
+   "c": 3,
+   "e": "Alle vier Jahre, ein Zeitraum, der Olympiade genannt wird. Die Winterspiele wurden 1994 auf einen versetzten Rhythmus verlegt, sodass sich die beiden Ereignisse abwechseln."
+  },
+  {
+   "q": "Wie viele Spieler einer Mannschaft stehen beim Basketball auf dem Feld?",
+   "o": [
+    "Fünf",
+    "Sechs",
+    "Sieben",
+    "Vier"
+   ],
+   "c": 0,
+   "e": "Fünf. Eine Mannschaft muss mit fünf beginnen, aber wenn Spieler durch Fouls ausscheiden, kann sie mit weniger zu Ende spielen, statt aufzugeben."
+  },
+  {
+   "q": "Wie wird ein Stand von null im Tennis genannt?",
+   "o": [
+    "Nil",
+    "Blank",
+    "Duck",
+    "Love"
+   ],
+   "c": 3,
+   "e": "Love, wahrscheinlich vom französischen l'oeuf für Ei. Ein Spiel ohne Punkte heißt „love-all“ statt null-null."
+  },
+  {
+   "q": "Wie viele Löcher werden bei einer Standardrunde Golf gespielt?",
+   "o": [
+    "Neun",
+    "Vierundzwanzig",
+    "Achtzehn",
+    "Zwölf"
+   ],
+   "c": 2,
+   "e": "Achtzehn. Ein Neun-Loch-Platz ist eine halbe Runde, daher die Bezeichnung erste bzw. zweite Neun."
+  },
+  {
+   "q": "Welche Sportart wird mit einem Federball gespielt?",
+   "o": [
+    "Padel",
+    "Tischtennis",
+    "Squash",
+    "Badminton"
+   ],
+   "c": 3,
+   "e": "Badminton. Der Federball ist so konstruiert, dass er schnell abbremst – deshalb belohnt das Spiel Fingerspitzengefühl genauso wie Kraft."
+  },
+  {
+   "q": "Wie lang ist ein Olympiaschwimmbecken?",
+   "o": [
+    "50 Meter",
+    "100 Meter",
+    "25 Meter",
+    "40 Meter"
+   ],
+   "c": 0,
+   "e": "Fünfzig Meter auf der Langbahn. Kurzbahnbecken sind 25 Meter lang, und die Weltrekorde werden getrennt geführt."
+  },
+  {
+   "q": "Wie viele Spieler hat eine Cricket-Mannschaft auf dem Feld?",
+   "o": [
+    "Elf",
+    "Neun",
+    "Zwölf",
+    "Zehn"
+   ],
+   "c": 0,
+   "e": "Elf pro Mannschaft. Ein zwölfter Mann darf als Ersatzfeldspieler auf das Feld, darf aber in den meisten Formaten nicht schlagen oder bowlen."
+  },
+  {
+   "q": "Welches Land gewann die erste Fußball-Weltmeisterschaft 1930?",
+   "o": [
+    "Brasilien",
+    "Uruguay",
+    "Italien",
+    "Argentinien"
+   ],
+   "c": 1,
+   "e": "Uruguay, das sie ausrichtete und im Finale Argentinien besiegte. 1950 gewann Uruguay erneut, ebenfalls im eigenen Land."
+  },
+  {
+   "q": "Was ist das Maximum Break in einem Standard-Frame im Snooker?",
+   "o": [
+    "140",
+    "155",
+    "100",
+    "147"
+   ],
+   "c": 3,
+   "e": "147 – fünfzehn Rote, jeweils mit Schwarz gefolgt, dann die sechs Farben. Ein Freiball vor der ersten Roten kann das Maximum theoretisch auf 155 erhöhen."
+  },
+  {
+   "q": "Wie viele Punkte ist ein Touchdown im American Football wert?",
+   "o": [
+    "Drei",
+    "Sechs",
+    "Sieben",
+    "Fünf"
+   ],
+   "c": 1,
+   "e": "Sechs Punkte; mit dem anschließenden Extrapunktversuch sind es üblicherweise sieben. Ein Field Goal ist drei Punkte wert."
+  },
+  {
+   "q": "Welche Sportart wird in Wimbledon gespielt?",
+   "o": [
+    "Rudern",
+    "Krocket",
+    "Golf",
+    "Tennis"
+   ],
+   "c": 3,
+   "e": "Tennis, auf Rasen – das einzige Grand-Slam-Turnier, das noch auf diesem Belag ausgetragen wird. Das Turnier findet seit 1877 statt."
+  },
+  {
+   "q": "Wie viele Ringe sind auf der olympischen Flagge?",
+   "o": [
+    "Sechs",
+    "Sieben",
+    "Fünf",
+    "Vier"
+   ],
+   "c": 2,
+   "e": "Fünf, einer für jeden bewohnten Kontinent, wie sie 1913 gezählt wurden: Afrika, Asien, Europa, Amerika und Ozeanien."
+  },
+  {
+   "q": "Wie viele Strikes ergeben ein Out im Baseball?",
+   "o": [
+    "Fünf",
+    "Vier",
+    "Drei",
+    "Zwei"
+   ],
+   "c": 2,
+   "e": "Drei Strikes. Ein Foul bei zwei Strikes zählt nicht als dritter – außer er wird gefangen."
+  },
+  {
+   "q": "Wie lang ist die offizielle Marathondistanz?",
+   "o": [
+    "40 Kilometer",
+    "45 Kilometer",
+    "50 Kilometer",
+    "42,195 Kilometer"
+   ],
+   "c": 3,
+   "e": "42,195 Kilometer bzw. 26 Meilen 385 Yards, festgelegt nach den Olympischen Spielen 1908 in London und 1921 standardisiert."
+  },
+  {
+   "q": "Welches Turngerät ist nach einem Pferd benannt?",
+   "o": [
+    "Ringe",
+    "Barren",
+    "Pauschenpferd",
+    "Sprung"
+   ],
+   "c": 2,
+   "e": "Das Pauschenpferd, benannt nach den Griffen, die einem Sattel ähneln. Im Leistungssport wird es nur von Männern verwendet."
+  },
+  {
+   "q": "In welcher Stadt fanden 1896 die ersten modernen Olympischen Spiele statt?",
+   "o": [
+    "Rom",
+    "Paris",
+    "London",
+    "Athen"
+   ],
+   "c": 3,
+   "e": "Athen. Paris richtete 1900 die zweiten Spiele aus, die neben der Weltausstellung stattfanden und monatelang dauerten."
+  },
+  {
+   "q": "Wie viele Spieler einer Mannschaft stehen beim Volleyball auf dem Feld?",
+   "o": [
+    "Fünf",
+    "Sechs",
+    "Neun",
+    "Sieben"
+   ],
+   "c": 1,
+   "e": "Sechs. Beachvolleyball wird mit zwei pro Mannschaft gespielt – daher fühlen sich die beiden Varianten wie verschiedene Sportarten an."
+  },
+  {
+   "q": "Welche Sportart wird traditionell „Sport der Könige“ genannt?",
+   "o": [
+    "Pferderennen",
+    "Bogenschießen",
+    "Fechten",
+    "Polo"
+   ],
+   "c": 0,
+   "e": "Pferderennen, wegen der Kosten der Zucht und Haltung von Vollblütern. Auch Polo erhebt Anspruch auf den Ausdruck, daher die Verwirrung."
+  },
+  {
+   "q": "Wie viele Runden hat ein moderner Meisterschaftsboxkampf?",
+   "o": [
+    "Zwölf",
+    "Zwanzig",
+    "Fünfzehn",
+    "Zehn"
+   ],
+   "c": 0,
+   "e": "Zwölf bei Meisterschaftskämpfen der Männer. Fünfzehn waren bis in die 1980er Standard, bis die Regeln nach einer Reihe von Todesfällen im Ring geändert wurden."
+  }
+ ],
+ "about": "Sports",
+ "lang": "de"
+}

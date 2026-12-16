@@ -1,0 +1,301 @@
+{
+ "slug": "christmas",
+ "title": "Quiz de Noël — 20 questions sur les traditions et leurs origines",
+ "desc": "Quiz de Noël de 20 questions sur l'origine réelle des traditions : le sapin, les cartes, les rennes et le costume rouge. Réponses expliquées, jeu gratuit.",
+ "eyebrow": "quiz de fête",
+ "crumb": "Noël",
+ "h1": "Quiz de Noël",
+ "intro": [
+  "Presque rien de ce qui touche à Noël n'est aussi ancien qu'il y paraît. Le sapin est une importation allemande, les cartes sont victoriennes, le costume rouge est une image publicitaire du XXe siècle, et le renne au nez rouge a été inventé par un grand magasin en 1939.",
+  "C'est de cela qu'il s'agit dans ce quiz — non pas de savoir si vous connaissez les chansons, mais si vous savez d'où viennent les éléments du décor de la fête. Vingt questions sur les dates, les pays d'origine et les personnes précises qui ont transformé une fête religieuse en ce que nous décorons chaque décembre.",
+  "Le corrigé complet se trouve sous le quiz, suivi de ce que couvrent les vingt questions et de réponses brèves aux questions que les gens posent le plus souvent sur les traditions de Noël."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Faites le quiz de Noël",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Beaucoup d'anecdotes sur Noël sont du folklore répété jusqu'à ressembler à de l'histoire. Lorsqu'une affirmation est réellement contestée — par exemple, le Père Noël de Coca-Cola comme unique origine du costume rouge — l'explication le dit au lieu de répéter le mythe.",
+  "Les questions sont ordonnées de sorte que les faciles établissent le calendrier et que les plus difficiles s'attaquent aux origines, c'est-à-dire là où la plupart des gens découvrent qu'ils connaissent la tradition mais pas le siècle."
+ ],
+ "covers": [
+  "Les dates : pourquoi l'Église occidentale a retenu le 25 décembre, quand commencent les douze jours, et ce qu'est réellement le Boxing Day.",
+  "Les pays d'origine : le sapin allemand, la carte anglaise, la distributrice de cadeaux italienne, et le dîner de Noël japonais fait de poulet frit.",
+  "La couche commerciale : la campagne publicitaire qui a fixé le Père Noël en rouge, et le grand magasin qui a inventé Rudolph.",
+  "La musique et l'histoire : Silent Night, Casse-Noisette, Un chant de Noël, et la chanson la plus vendue de tous les temps.",
+  "Les cas contre-intuitifs — un Noël en plein été, et une couronne de quatre bougies qui marque une saison que personne ne compte."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Pourquoi Noël tombe-t-il le 25 décembre ?",
+   "L'Église occidentale a fixé la date au IVe siècle. Elle ne correspond pas à la saison probable de la nativité, et ce choix est généralement expliqué par la proximité de la fête romaine du solstice plutôt que par une déduction des évangiles."
+  ],
+  [
+   "D'où vient le sapin de Noël ?",
+   "D'Allemagne. Les sapins décorés sont documentés dans les villes allemandes dès le XVIe siècle, et la coutume s'est répandue en Grande-Bretagne et en Amérique du Nord au XIXe siècle grâce à la royauté et aux immigrants d'origine allemande."
+  ],
+  [
+   "Qui a inventé Rudolph le renne au nez rouge ?",
+   "Robert L. May, rédacteur publicitaire au grand magasin Montgomery Ward, a écrit l'histoire en 1939 comme livret offert en cadeau. Le magasin achetait des livres de coloriage pour ses clients et voulait arrêter."
+  ],
+  [
+   "Qu'est-ce que le Boxing Day ?",
+   "Le 26 décembre, le lendemain de Noël. Le nom vient probablement de l'ancienne pratique consistant à offrir aux domestiques et aux artisans un cadeau ou un pourboire dans une boîte ce jour-là."
+  ],
+  [
+   "Pourquoi le Japon mange-t-il du poulet frit à Noël ?",
+   "Une campagne marketing de KFC dans les années 1970 a présenté le poulet frit comme le repas de Noël, et cela a si bien fonctionné que réserver un seau à l'avance est désormais courant au Japon."
+  ]
+ ],
+ "related": [
+  [
+   "food",
+   "Cuisine",
+   "22 questions"
+  ],
+  [
+   "religion",
+   "Religion",
+   ""
+  ],
+  [
+   "modern-history",
+   "Histoire moderne",
+   ""
+  ],
+  [
+   "music",
+   "Musique",
+   "20 questions"
+  ]
+ ],
+ "qz_t": "Christmas Quiz",
+ "items": [
+  {
+   "q": "À quelle date célèbre-t-on Noël dans la tradition chrétienne occidentale ?",
+   "o": [
+    "26 décembre",
+    "6 janvier",
+    "24 décembre",
+    "25 décembre"
+   ],
+   "c": 3,
+   "e": "Les Églises occidentales fêtent le 25 décembre. Les Églises orthodoxes suivant le calendrier julien célèbrent le 7 janvier du calendrier grégorien."
+  },
+  {
+   "q": "Dans quel pays la tradition du sapin de Noël décoré a-t-elle débuté ?",
+   "o": [
+    "Allemagne",
+    "Norvège",
+    "Angleterre",
+    "Pays-Bas"
+   ],
+   "c": 0,
+   "e": "Les conifères décorés sont attestés dans les villes allemandes dès le XVIe siècle, et les immigrants allemands ont emporté cette coutume en Amérique du Nord."
+  },
+  {
+   "q": "Le père Noël s'inspire librement d'un saint originaire de quelle cité antique ?",
+   "o": [
+    "Bethléem",
+    "Antioche",
+    "Corinthe",
+    "Myre"
+   ],
+   "c": 3,
+   "e": "Saint Nicolas était évêque de Myre, dans l'actuelle Turquie méridionale. Sa légende de distributeur de cadeaux a voyagé aux Pays-Bas sous le nom de Sinterklaas, puis vers l'Amérique."
+  },
+  {
+   "q": "Quel pays est le berceau du chant 'Silent Night' (Douce Nuit) ?",
+   "o": [
+    "Allemagne",
+    "Italie",
+    "Irlande",
+    "Autriche"
+   ],
+   "c": 3,
+   "e": "Il a été écrit en 1818 à Oberndorf, en Autriche, par un prêtre et un instituteur. Selon le récit traditionnel, il aurait été interprété pour la première fois à la guitare parce que l'orgue de l'église était en panne."
+  },
+  {
+   "q": "Dans quel pays les premières cartes de vœux commerciales de Noël ont-elles été vendues ?",
+   "o": [
+    "Angleterre",
+    "Allemagne",
+    "États-Unis",
+    "France"
+   ],
+   "c": 0,
+   "e": "Henry Cole a commandé la première carte commerciale à Londres en 1843. Seuls quelques exemplaires originaux subsistent."
+  },
+  {
+   "q": "Quel pays a fait du poulet frit une tradition du dîner de Noël ?",
+   "o": [
+    "Corée du Sud",
+    "Japon",
+    "Chine",
+    "Philippines"
+   ],
+   "c": 1,
+   "e": "KFC a lancé une campagne au Japon dans les années 1970 présentant le poulet frit comme le repas de Noël, et cela est devenu la norme."
+  },
+  {
+   "q": "La publicité de quelle marque a contribué à fixer l'image moderne du père Noël en costume rouge ?",
+   "o": [
+    "Sears",
+    "Coca-Cola",
+    "Macy's",
+    "Kodak"
+   ],
+   "c": 1,
+   "e": "Les illustrations de Coca-Cola par Haddon Sundblom dans les années 1930 ont ancré dans l'imaginaire collectif un père Noël bedonnant en costume rouge, même si les robes rouges précédaient ces publicités."
+  },
+  {
+   "q": "À quelle date tombe le Boxing Day ?",
+   "o": [
+    "6 janvier",
+    "25 décembre",
+    "26 décembre",
+    "1er janvier"
+   ],
+   "c": 2,
+   "e": "Le Boxing Day suit le jour de Noël et est un jour férié en Grande-Bretagne et dans une grande partie du Commonwealth. Le nom vient probablement des cadeaux en boîte offerts aux domestiques."
+  },
+  {
+   "q": "À quelle date commencent les douze jours de Noël ?",
+   "o": [
+    "1er décembre",
+    "25 décembre",
+    "21 décembre",
+    "13 décembre"
+   ],
+   "c": 1,
+   "e": "Les douze jours vont du jour de Noël à la veille de l'Épiphanie, c'est pourquoi la nuit des Rois tombe le 5 janvier."
+  },
+  {
+   "q": "Quelle plante est traditionnellement suspendue pour que l'on s'embrasse dessous ?",
+   "o": [
+    "Lierre",
+    "Houx",
+    "Romarin",
+    "Gui"
+   ],
+   "c": 3,
+   "e": "Le gui est la plante des baisers. Le houx, avec ses baies rouges, sert aux couronnes, et les deux sont souvent confondus dans les décorations."
+  },
+  {
+   "q": "Les baies rouges et les feuilles épineuses de quelle plante sont une décoration de Noël classique ?",
+   "o": [
+    "Houx",
+    "Poinsettia",
+    "Gui",
+    "Laurier"
+   ],
+   "c": 0,
+   "e": "Le houx fournit le contraste rouge et vert sur lequel repose l'essentiel de la décoration de Noël. Le poinsettia est la plante en pot aux feuilles rouges originaire du Mexique."
+  },
+  {
+   "q": "En Italie, quelle figure apporte traditionnellement des cadeaux aux enfants début janvier ?",
+   "o": [
+    "Babbo Natale",
+    "Befana Claus",
+    "La Befana",
+    "San Nicola"
+   ],
+   "c": 2,
+   "e": "La Befana est une vieille femme sur un balai qui arrive la veille de l'Épiphanie. Babbo Natale est le nom italien du père Noël."
+  },
+  {
+   "q": "Quel pays célèbre la Sainte-Lucie le 13 décembre avec des processions aux chandelles ?",
+   "o": [
+    "Norvège",
+    "Suède",
+    "Finlande",
+    "Danemark"
+   ],
+   "c": 1,
+   "e": "La Suède célèbre Lucie avec une fille en robe blanche et couronne de bougies à la tête d'une procession, tradition liée au solstice d'hiver et à sainte Lucie de Sicile."
+  },
+  {
+   "q": "Quelle entreprise a créé Rudolph le renne au nez rouge comme cadeau promotionnel ?",
+   "o": [
+    "Montgomery Ward",
+    "Woolworth",
+    "Macy's",
+    "Sears"
+   ],
+   "c": 0,
+   "e": "Robert L. May l'a écrit pour Montgomery Ward en 1939. Le magasin en a distribué des millions d'exemplaires et a ensuite cédé les droits à May."
+  },
+  {
+   "q": "Qui a écrit Un chant de Noël (A Christmas Carol) ?",
+   "o": [
+    "Washington Irving",
+    "Hans Christian Andersen",
+    "Mark Twain",
+    "Charles Dickens"
+   ],
+   "c": 3,
+   "e": "Dickens l'a publié en décembre 1843 et l'édition s'est épuisée en quelques jours. Il l'a écrit en partie pour rembourser une dette."
+  },
+  {
+   "q": "Qui a composé le ballet Casse-Noisette ?",
+   "o": [
+    "Piotr Tchaïkovski",
+    "Igor Stravinski",
+    "Sergueï Prokofiev",
+    "Nikolaï Rimski-Korsakov"
+   ],
+   "c": 0,
+   "e": "Tchaïkovski l'a composé en 1892. Il n'a connu qu'un succès modéré au début et est devenu un incontournable de Noël en Occident au milieu du XXe siècle."
+  },
+  {
+   "q": "Combien de bougies compte une couronne de l'Avent traditionnelle ?",
+   "o": [
+    "Cinq",
+    "Sept",
+    "Quatre",
+    "Trois"
+   ],
+   "c": 2,
+   "e": "Quatre bougies, une pour chaque dimanche de l'Avent, avec souvent une cinquième ajoutée pour le jour de Noël lui-même."
+  },
+  {
+   "q": "À quelle date tombe l'Épiphanie, fête des Rois mages ?",
+   "o": [
+    "6 janvier",
+    "2 février",
+    "25 décembre",
+    "1er janvier"
+   ],
+   "c": 0,
+   "e": "L'Épiphanie tombe le 6 janvier et clôt la saison de Noël. En Espagne et dans une grande partie de l'Amérique latine, les cadeaux arrivent ce matin-là, et non le jour de Noël."
+  },
+  {
+   "q": "À quelle saison tombe Noël en Australie ?",
+   "o": [
+    "Printemps",
+    "Automne",
+    "Hiver",
+    "Été"
+   ],
+   "c": 3,
+   "e": "L'Australie se trouve dans l'hémisphère sud, donc Noël tombe au début de l'été — c'est pourquoi les chants de Noël y sont chantés à la plage."
+  },
+  {
+   "q": "Quel enregistrement de 'White Christmas' est le single le plus vendu de tous les temps ?",
+   "o": [
+    "Nat King Cole",
+    "Elvis Presley",
+    "Bing Crosby",
+    "Frank Sinatra"
+   ],
+   "c": 2,
+   "e": "L'enregistrement de Bing Crosby en 1942 s'est vendu à environ cinquante millions d'exemplaires, un chiffre qu'aucun autre single n'a atteint."
+  }
+ ],
+ "about": "Christmas traditions",
+ "lang": "fr"
+}

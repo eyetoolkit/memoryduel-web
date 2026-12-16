@@ -1,0 +1,323 @@
+{
+ "slug": "food",
+ "title": "Quiz de comida — 22 preguntas sobre ingredientes, orígenes y datos gastronómicos",
+ "desc": "Quiz de comida de 22 preguntas sobre ingredientes, platos nacionales y los datos detrás de ellos: de qué está hecho el guacamole, de dónde viene la pizza, qué especia cuesta más.",
+ "eyebrow": "quiz de comida y cultura",
+ "crumb": "Comida",
+ "h1": "Quiz de comida",
+ "intro": [
+  "Las curiosidades gastronómicas se dividen claramente en dos: las preguntas sobre de qué está hecho un plato, que o sabes o no sabes, y las preguntas sobre de dónde vino, que suelen ser más sorprendentes de lo que la gente espera.",
+  "Este quiz tiene 22 preguntas que abarcan ambas: ingredientes, platos nacionales, festividades centradas en la comida y algunos datos de producción que se citan mal más a menudo de lo que se citan bien.",
+  "Cada respuesta está explicada, la clave completa está debajo del quiz y no hay que registrarse. Las preguntas tratan sobre la comida en general y no sobre una sola cocina, así que espera un abanico que salta de México a Japón a Etiopía."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "11 easy · 10 medium · 1 hard"
+ ],
+ "playHeading": "Haz el quiz de comida",
+ "coversTitle": "Qué cubre este quiz",
+ "coversProse": [
+  "La mayoría de los quizzes de comida derivan hacia una sola cocina o una lista de marcas. Este se mantiene deliberadamente en cosas estables — los ingredientes de un plato y el país con el que se asocia no cambian, mientras que qué cadena vende más hamburguesas sí.",
+  "Cuando un dato se repite comúnmente de forma incorrecta, la explicación lo indica. El cereal más producido y el alimento básico más consumido son respuestas diferentes, por ejemplo, y el quiz pide la distinción en lugar del titular."
+ ],
+ "covers": [
+  "Ingredientes: de qué están hechos realmente el guacamole, el hummus, la sopa de miso y el pesto.",
+  "Orígenes: de dónde vienen la pizza, el té, el Festival de los Barcos Dragón y el King Cake.",
+  "Comida festiva: los pasteles de luna, los latkes, el pan de muerto y la moneda escondida en un pudding navideño.",
+  "Producción y consumo: el cereal más producido, el mayor productor de café, el país que come más chocolate por persona.",
+  "El extremo caro: la especia que cuesta más por peso que la mayoría de los metales."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Cuál es el alimento más consumido del mundo?",
+   "El arroz es el alimento básico más consumido por número de personas que dependen de él a diario. El maíz es el cereal más producido por peso, pero gran parte se destina a piensos y combustible en lugar de ir directamente al plato."
+  ],
+  [
+   "¿Qué especia es la más cara del mundo?",
+   "El azafrán, con mucha diferencia. Se cosecha a mano de flores de azafrán y se necesitan unas 150.000 flores para producir un solo kilogramo."
+  ],
+  [
+   "¿El tomate es una fruta o una verdura?",
+   "Botánicamente es una fruta, porque se desarrolla de la flor y contiene semillas. En la cocina y en la legislación arancelaria de EE. UU. se ha tratado como verdura, de ahí viene la confusión."
+  ],
+  [
+   "¿Qué país inventó la pizza?",
+   "Italia, y concretamente Nápoles, donde el pan plano moderno con tomate se vendía a los trabajadores en los siglos XVIII y XIX. La versión Margherita lleva el nombre de una reina de Italia."
+  ],
+  [
+   "¿Por qué este quiz mezcla cocinas?",
+   "Porque las preguntas tratan sobre la comida como tema y no sobre una sola tradición. Un quiz que solo pregunta sobre comida italiana comprueba si has comido en Italia, no si sabes cómo funciona la comida."
+  ]
+ ],
+ "related": [
+  [
+   "human-body",
+   "Cuerpo humano",
+   "22 preguntas"
+  ],
+  [
+   "biology",
+   "Biología",
+   ""
+  ],
+  [
+   "plants",
+   "Plantas",
+   ""
+  ],
+  [
+   "capitals",
+   "Capitales del mundo",
+   ""
+  ]
+ ],
+ "qz_t": "Food Quiz",
+ "items": [
+  {
+   "q": "¿Qué fruta es famosa por llamarse la \"reina de las frutas\"... es decir, el \"rey de las frutas\"?",
+   "o": [
+    "Mango",
+    "Durazno",
+    "Plátano",
+    "Manzana"
+   ],
+   "c": 1,
+   "e": "El durián es conocido ampliamente como el \"rey de las frutas\" por su gran tamaño y su fuerte olor."
+  },
+  {
+   "q": "¿Qué fruta contiene la mayor cantidad de vitamina C por 100 g?",
+   "o": [
+    "Manzana",
+    "Naranja",
+    "Plátano",
+    "Guayaba"
+   ],
+   "c": 3,
+   "e": "La guayaba aporta unos 228 mg de vitamina C por 100 g, más que las naranjas u otras frutas comunes."
+  },
+  {
+   "q": "¿Qué queso se usa tradicionalmente en una pizza Margherita?",
+   "o": [
+    "Gorgonzola",
+    "Parmesano",
+    "Mozzarella",
+    "Pecorino"
+   ],
+   "c": 2,
+   "e": "Mozzarella, idealmente la versión fresca de búfala, junto con tomate y albahaca — los tres colores de la bandera italiana."
+  },
+  {
+   "q": "¿Qué cereal es el más producido en el mundo?",
+   "o": [
+    "Cebada",
+    "Trigo",
+    "Maíz",
+    "Arroz"
+   ],
+   "c": 2,
+   "e": "El maíz es el cereal más producido a nivel mundial, con una producción anual que supera los 1.000 millones de toneladas."
+  },
+  {
+   "q": "¿Qué país consume más chocolate per cápita?",
+   "o": [
+    "Alemania",
+    "Japón",
+    "Estados Unidos",
+    "Suiza"
+   ],
+   "c": 3,
+   "e": "Suiza tiene el mayor consumo de chocolate per cápita, con una media de unos 12 kilogramos por persona al año."
+  },
+  {
+   "q": "¿A qué país se le atribuye la invención de la pizza?",
+   "o": [
+    "Grecia",
+    "Estados Unidos",
+    "Italia",
+    "Turquía"
+   ],
+   "c": 2,
+   "e": "La pizza moderna se originó en Nápoles, Italia, durante el siglo XVIII."
+  },
+  {
+   "q": "¿Qué país es el mayor productor de café del mundo?",
+   "o": [
+    "Etiopía",
+    "Brasil",
+    "Colombia",
+    "Vietnam"
+   ],
+   "c": 1,
+   "e": "Brasil produce aproximadamente un tercio del café del mundo; es el principal productor."
+  },
+  {
+   "q": "¿Cuál es el ingrediente principal del hummus tradicional?",
+   "o": [
+    "Frijoles negros",
+    "Cacahuetes",
+    "Garbanzos",
+    "Lentejas"
+   ],
+   "c": 2,
+   "e": "El hummus tradicional se hace principalmente de garbanzos triturados, mezclados con tahini, zumo de limón y ajo."
+  },
+  {
+   "q": "¿Qué país tiene el mayor consumo de café per cápita del mundo?",
+   "o": [
+    "Estados Unidos",
+    "Italia",
+    "Finlandia",
+    "Brasil"
+   ],
+   "c": 2,
+   "e": "Según la Organización Internacional del Café, Finlandia encabeza la lista con unos 12 kg por persona al año."
+  },
+  {
+   "q": "¿Cuál es el ingrediente principal del guacamole?",
+   "o": [
+    "Cebolla",
+    "Aguacate",
+    "Tomate",
+    "Pimiento"
+   ],
+   "c": 1,
+   "e": "El guacamole se hace principalmente de aguacates machacados, sazonados con sal, zumo de lima y, a menudo, cebolla, tomate y cilantro."
+  },
+  {
+   "q": "¿Cuál es el ingrediente principal de la sopa de miso japonesa tradicional?",
+   "o": [
+    "Algas",
+    "Vinagre de arroz",
+    "Pasta de soja fermentada",
+    "Jengibre"
+   ],
+   "c": 2,
+   "e": "La sopa de miso se hace con dashi (caldo) y miso, una pasta fermentada hecha de soja, sal y koji."
+  },
+  {
+   "q": "Durante la festividad judía del Hanukkah, ¿cuál de los siguientes se fríe tradicionalmente en aceite para conmemorar el milagro del templo?",
+   "o": [
+    "Latkes",
+    "Sufganiyot",
+    "Matzá",
+    "Bagels"
+   ],
+   "c": 0,
+   "e": "Los latkes (tortitas de patata) son una comida tradicional de Hanukkah, fritos en aceite para celebrar el milagro del aceite que duró ocho noches en la rededicación del Segundo Templo."
+  },
+  {
+   "q": "El 'Festival de los Barcos Dragón' (Festival Duanwu), celebrado con carreras de barcos y el consumo de zongzi, se originó en qué país?",
+   "o": [
+    "Corea del Sur",
+    "Japón",
+    "Vietnam",
+    "China"
+   ],
+   "c": 3,
+   "e": "El Festival de los Barcos Dragón se originó en China hace más de 2.000 años, en conmemoración de la muerte del poeta Qu Yuan. Incluye carreras de barcos dragón y el consumo de bolas de arroz glutinoso llamadas zongzi."
+  },
+  {
+   "q": "¿En qué país se originó la tradición de beber té hace miles de años?",
+   "o": [
+    "Inglaterra",
+    "India",
+    "China",
+    "Japón"
+   ],
+   "c": 2,
+   "e": "El té se originó en la antigua China, donde se usó primero como bebida medicinal antes de convertirse en una bebida diaria y parte integral de la cultura china."
+  },
+  {
+   "q": "¿Cuál es el ingrediente principal del sushi japonés tradicional?",
+   "o": [
+    "Tofu",
+    "Pan",
+    "Arroz",
+    "Fideos"
+   ],
+   "c": 2,
+   "e": "El sushi se define por el uso de arroz avinagrado, que es el ingrediente principal, a menudo combinado con mariscos y verduras."
+  },
+  {
+   "q": "¿Durante qué festival se comen tradicionalmente los pasteles de luna?",
+   "o": [
+    "Año Nuevo Lunar",
+    "Festival de Medio Otoño",
+    "Festival Qingming",
+    "Festival de los Barcos Dragón"
+   ],
+   "c": 1,
+   "e": "Los pasteles de luna son un producto tradicional de pastelería china que se come durante el Festival de Medio Otoño, simbolizando la reunión y unión familiar."
+  },
+  {
+   "q": "En muchos países occidentales, ¿qué se esconde tradicionalmente en un pudding navideño para dar buena suerte?",
+   "o": [
+    "Una cereza",
+    "Un pequeño dije de plata",
+    "Una moneda",
+    "Un trozo de chocolate"
+   ],
+   "c": 2,
+   "e": "Es costumbre esconder una moneda en el pudding; se dice que encontrarla trae buena fortuna."
+  },
+  {
+   "q": "¿Qué plato tradicional mexicano se asocia con el Día de los Muertos?",
+   "o": [
+    "Tamales",
+    "Pan de Muerto",
+    "Pozole",
+    "Churros"
+   ],
+   "c": 1,
+   "e": "El Pan de Muerto es un pan dulce que se hornea y se come tradicionalmente durante las celebraciones del Día de los Muertos."
+  },
+  {
+   "q": "¿Cuál es la hierba principal del pesto italiano tradicional?",
+   "o": [
+    "Romero",
+    "Perejil",
+    "Orégano",
+    "Albahaca"
+   ],
+   "c": 3,
+   "e": "El pesto alla genovese se basa en albahaca, piñones, ajo, parmesano y aceite de oliva, machacados juntos en lugar de cocinados."
+  },
+  {
+   "q": "¿Qué especia es la más cara del mundo por peso?",
+   "o": [
+    "Canela",
+    "Vainilla",
+    "Azafrán",
+    "Cardamomo"
+   ],
+   "c": 2,
+   "e": "El azafrán se cosecha a mano de las flores de azafrán, y se necesitan unas 150.000 flores para un kilogramo de la especia seca."
+  },
+  {
+   "q": "¿Con qué ingrediente se hace el tofu?",
+   "o": [
+    "Arroz",
+    "Garbanzos",
+    "Trigo",
+    "Soja"
+   ],
+   "c": 3,
+   "e": "El tofu es leche de soja cuajada, prensada en bloques. El proceso se parece a la elaboración del queso, por eso la textura varía según la presión aplicada."
+  },
+  {
+   "q": "¿Con qué fruto seco se hace principalmente el mazapán?",
+   "o": [
+    "Nuez",
+    "Anacardo",
+    "Almendra",
+    "Avellana"
+   ],
+   "c": 2,
+   "e": "El mazapán es almendra molida y azúcar. La proporción decide si se usa para modelar o para comer."
+  }
+ ],
+ "about": "Food and cooking",
+ "lang": "es"
+}

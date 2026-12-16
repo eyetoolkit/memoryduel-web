@@ -1,0 +1,323 @@
+{
+ "slug": "periodic-table",
+ "title": "Periodensystem-Quiz — 22 Fragen zu Elementen, Symbolen & Gruppen",
+ "desc": "Periodensystem-Quiz mit 22 Fragen: Symbole, Ordnungszahlen, Gruppen und die Trends, die die Reaktivität bestimmen. Jede Antwort erklärt, vollständiger Lösungsschlüssel auf der Seite.",
+ "eyebrow": "Chemie-Quiz",
+ "crumb": "Periodensystem",
+ "h1": "Periodensystem-Quiz",
+ "intro": [
+  "Das Periodensystem belohnt zwei verschiedene Arten von Gedächtnis. Da gibt es das Nachschlage-Gedächtnis — Fe ist Eisen, Au ist Gold, Ordnungszahl 6 ist Kohlenstoff — und das strukturelle, bei dem man weiß, warum Natrium reagiert und Argon nicht, ohne eine einzige Zeile der Tabelle auswendig zu müssen.",
+  "Dieses Quiz testet beides. 22 Fragen zu Symbolen, Ordnungszahlen, Gruppennamen und periodischen Trends, mit einer Erklärung nach jeder Antwort, damit aus einem falschen Tipp eine Regel statt einer bloßen Tatsache wird.",
+  "Der vollständige Lösungsschlüssel befindet sich unterhalb des Quiz, gefolgt von einer Übersicht über die Themen der 22 Fragen und kurzen Antworten auf die häufigsten Fragen zum Periodensystem selbst."
+ ],
+ "stats": [
+  "22 questions",
+  "every answer explained",
+  "6 easy · 12 medium · 4 hard"
+ ],
+ "playHeading": "Mach das Periodensystem-Quiz",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Die Hälfte dieser Fragen lässt sich durch reines Wissen beantworten, die andere Hälfte erfordert eine Regel. Diese Aufteilung ist absichtlich: Die Tabelle ist keine Liste zum Auswendiglernen, sondern eine Karte mit Wegbeschreibungen — und die Fragen im schweren Bereich sind genau die, bei denen die Karte mehr zählt als die Liste.",
+  "Wenn eine Frage von einem Trend abhängt, nennt die Erklärung den Grund — Abschirmung, Kernladung, Abstand vom Kern — statt nur die Antwort zu wiederholen, denn der Grund ist das, was auf die nächste Frage übertragbar ist."
+ ],
+ "covers": [
+  "Symbole in beide Richtungen: Au zu Gold und zurück zu Au — einschließlich derer, die nicht zum englischen/deutschen Namen passen (Na, K, Fe, Pb, Hg, W).",
+  "Ordnungszahlen und was sie tatsächlich zählen: Protonen, die das Element definieren.",
+  "Gruppen und Familien: Edelgase in Gruppe 18, Alkalimetalle in Gruppe 1, Halogene in Gruppe 17.",
+  "Periodische Trends: Elektronegativität, Schmelzpunkt und erste Ionisierungsenergie — und in welche Ecke der Tabelle sie zeigen.",
+  "Einige strukturelle Fakten — wer die Tabelle veröffentlicht hat, wie viele Perioden sie hat und welche Elemente bei Raumtemperatur flüssig sind."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Wie viele Elemente enthält das Periodensystem?",
+   "118, angeordnet in sieben Perioden und achtzehn Gruppen. Die Elemente 113 bis 118 wurden zwischen 2016 und 2017 offiziell benannt, womit die siebte Periode vollständig war."
+  ],
+  [
+   "Wer hat das Periodensystem erstellt?",
+   "Dmitri Mendelejew veröffentlichte 1869 die Version, die zum Standard wurde. Er ordnete die bekannten Elemente nach Atommasse, ließ Lücken für noch nicht entdeckte Elemente und sagte deren Eigenschaften voraus — mehrere dieser Vorhersagen wurden später bestätigt."
+  ],
+  [
+   "Was ist der Unterschied zwischen Ordnungszahl und Massenzahl?",
+   "Die Ordnungszahl ist die Anzahl der Protonen im Kern und definiert, um welches Element es sich handelt. Die Massenzahl ist Protonen plus Neutronen; zwei Atome desselben Elements mit unterschiedlicher Massenzahl sind Isotope."
+  ],
+  [
+   "Warum sind Edelgase so reaktionsträge?",
+   "Ihre äußere Elektronenschale ist voll, daher haben sie keinen energetischen Grund, Elektronen aufzunehmen, abzugeben oder zu teilen. Deshalb werden Helium, Neon und Argon dort verwendet, wo eine chemisch inerte Atmosphäre nötig ist."
+  ],
+  [
+   "Welche Elemente sind bei Raumtemperatur flüssig?",
+   "Quecksilber und Brom. Gallium, Cäsium und Francium schmelzen knapp oberhalb der Raumtemperatur — in den meisten Räumen sind sie fest, an einem warmen Tag jedoch flüssig."
+  ]
+ ],
+ "related": [
+  [
+   "chemistry",
+   "Chemie",
+   ""
+  ],
+  [
+   "physics",
+   "Physik",
+   ""
+  ],
+  [
+   "biology",
+   "Biologie",
+   ""
+  ],
+  [
+   "human-body",
+   "Menschlicher Körper",
+   "22 Fragen"
+  ]
+ ],
+ "qz_t": "Periodic Table Quiz",
+ "items": [
+  {
+   "q": "Was ist das chemische Symbol für Gold?",
+   "o": [
+    "Fe",
+    "Cu",
+    "Ag",
+    "Au"
+   ],
+   "c": 3,
+   "e": "Das Symbol für Gold stammt vom lateinischen 'aurum' und lautet Au."
+  },
+  {
+   "q": "Wie lautet die Ordnungszahl von Kohlenstoff?",
+   "o": [
+    "12",
+    "6",
+    "8",
+    "14"
+   ],
+   "c": 1,
+   "e": "Der Kern von Kohlenstoff enthält 6 Protonen, daher beträgt seine Ordnungszahl 6."
+  },
+  {
+   "q": "Welches Element hat den höchsten Elektronegativitätswert auf der Pauling-Skala?",
+   "o": [
+    "Fluor",
+    "Stickstoff",
+    "Sauerstoff",
+    "Chlor"
+   ],
+   "c": 0,
+   "e": "Fluor hat mit ≈3,98 die höchste Elektronegativität aller Elemente."
+  },
+  {
+   "q": "Welches Element hat das chemische Symbol 'O'?",
+   "o": [
+    "Oganesson",
+    "Gold",
+    "Osmium",
+    "Sauerstoff"
+   ],
+   "c": 3,
+   "e": "Das chemische Symbol 'O' steht für Sauerstoff, Ordnungszahl 8."
+  },
+  {
+   "q": "In welcher Gruppe des Periodensystems befinden sich die Edelgase?",
+   "o": [
+    "Gruppe 18",
+    "Gruppe 2",
+    "Gruppe 17",
+    "Gruppe 1"
+   ],
+   "c": 0,
+   "e": "Die Edelgase stehen in Gruppe 18 (früher Gruppe 0) und zeichnen sich durch volle Außenelektronenschalen aus."
+  },
+  {
+   "q": "Welches Element hat den höchsten bekannten Schmelzpunkt?",
+   "o": [
+    "Osmium",
+    "Wolfram",
+    "Rhenium",
+    "Kohlenstoff"
+   ],
+   "c": 1,
+   "e": "Wolfram schmilzt bei 3.422 °C — der höchste Schmelzpunkt aller Elemente unter Normaldruck."
+  },
+  {
+   "q": "Was ist das chemische Symbol für Natrium?",
+   "o": [
+    "S",
+    "So",
+    "K",
+    "Na"
+   ],
+   "c": 3,
+   "e": "Das chemische Symbol für Natrium ist Na, abgeleitet vom lateinischen Namen 'natrium'."
+  },
+  {
+   "q": "Welches der folgenden Elemente ist ein Edelgas?",
+   "o": [
+    "Chlor",
+    "Stickstoff",
+    "Sauerstoff",
+    "Argon"
+   ],
+   "c": 3,
+   "e": "Argon (Ar) gehört zu den Edelgasen, einer Gruppe reaktionsträger Elemente, die nur selten chemische Verbindungen eingehen."
+  },
+  {
+   "q": "Welcher Alltagsgegenstand enthält die meisten verschiedenen chemischen Elemente?",
+   "o": [
+    "Bleistift",
+    "Smartphone",
+    "Banane",
+    "Menschlicher Körper"
+   ],
+   "c": 1,
+   "e": "Moderne Smartphones enthalten mehr als 60 verschiedene Elemente, darunter seltenerdige Metalle — damit sind sie reicher an unterschiedlichen Elementen als der menschliche Körper oder einfache Gegenstände."
+  },
+  {
+   "q": "Welches chemische Element ist am häufigsten in der Erdkruste vertreten?",
+   "o": [
+    "Sauerstoff",
+    "Aluminium",
+    "Silizium",
+    "Eisen"
+   ],
+   "c": 0,
+   "e": "Sauerstoff macht mit etwa 46 Gew.-% den größten Teil der Erdkruste aus und ist ihr häufigstes Element."
+  },
+  {
+   "q": "Welches Element hat die Elektronenkonfiguration [Ar] 4s² 3d⁶ im Grundzustand?",
+   "o": [
+    "Co",
+    "Fe",
+    "Ni",
+    "Mn"
+   ],
+   "c": 1,
+   "e": "Eisen (Fe) hat die Ordnungszahl 26, was der Konfiguration [Ar]4s²3d⁶ entspricht."
+  },
+  {
+   "q": "Welches Element ist neben Quecksilber bei Raumtemperatur flüssig?",
+   "o": [
+    "Brom",
+    "Chlor",
+    "Iod",
+    "Gallium"
+   ],
+   "c": 0,
+   "e": "Brom ist bei Raumtemperatur eine rotbraune Flüssigkeit. Chlor ist bei derselben Temperatur ein Gas und Iod ein Feststoff."
+  },
+  {
+   "q": "Wer veröffentlichte 1869 die erste allgemein anerkannte periodische Tabelle?",
+   "o": [
+    "John Dalton",
+    "Ernest Rutherford",
+    "Antoine Lavoisier",
+    "Dmitri Mendelejew"
+   ],
+   "c": 3,
+   "e": "Mendelejew ordnete die bekannten Elemente nach Atommasse und ließ Lücken für noch nicht entdeckte Elemente."
+  },
+  {
+   "q": "Welche Beziehung besteht in einem neutralen Atom zwischen der Zahl der Protonen und der der Elektronen?",
+   "o": [
+    "Keine Beziehung",
+    "Protonen = Elektronen",
+    "Protonen > Elektronen",
+    "Protonen < Elektronen"
+   ],
+   "c": 1,
+   "e": "Ein neutrales Atom enthält gleich viele positive Protonen wie negative Elektronen."
+  },
+  {
+   "q": "Wie viele Perioden hat das Standard-Periodensystem?",
+   "o": [
+    "Sieben",
+    "Acht",
+    "Fünf",
+    "Sechs"
+   ],
+   "c": 0,
+   "e": "Sieben Perioden, entsprechend dem schrittweisen Auffüllen der Elektronenschalen. Periode 7 wurde 2016 vervollständigt."
+  },
+  {
+   "q": "Welches subatomare Teilchen wird bei der Bildung eines Ions in einer chemischen Reaktion übertragen?",
+   "o": [
+    "Elektron",
+    "Positron",
+    "Proton",
+    "Neutron"
+   ],
+   "c": 0,
+   "e": "Bei der Ionenbildung werden Elektronen aufgenommen oder abgegeben — nicht Protonen oder Neutronen."
+  },
+  {
+   "q": "Welches Gas ist das leichteste Element und das häufigste im Universum?",
+   "o": [
+    "Sauerstoff",
+    "Wasserstoff",
+    "Stickstoff",
+    "Helium"
+   ],
+   "c": 1,
+   "e": "Wasserstoff hat die geringste Atommasse aller Elemente und ist der Hauptbestandteil der Sterne."
+  },
+  {
+   "q": "Welches Element hat die Ordnungszahl 79?",
+   "o": [
+    "Kupfer",
+    "Gold",
+    "Silber",
+    "Platin"
+   ],
+   "c": 1,
+   "e": "Gold hat die Ordnungszahl 79 und gehört damit zu den Übergangsmetallen im Periodensystem."
+  },
+  {
+   "q": "Welches Element hat das chemische Symbol 'Na'?",
+   "o": [
+    "Neon",
+    "Nickel",
+    "Stickstoff",
+    "Natrium"
+   ],
+   "c": 3,
+   "e": "'Na' ist die moderne Abkürzung für Natrium, abgeleitet vom lateinischen natrium."
+  },
+  {
+   "q": "Welches Element hat unter Na, Mg, Al und Si die höchste erste Ionisierungsenergie?",
+   "o": [
+    "Si",
+    "Mg",
+    "Na",
+    "Al"
+   ],
+   "c": 0,
+   "e": "Die erste Ionisierungsenergie steigt innerhalb einer Periode im Allgemeinen an; Si, am weitesten rechts in dieser Auswahl, hat den höchsten Wert."
+  },
+  {
+   "q": "Welche Gruppe des Periodensystems enthält die Alkalimetalle?",
+   "o": [
+    "Gruppe 18",
+    "Gruppe 1",
+    "Gruppe 17",
+    "Gruppe 2"
+   ],
+   "c": 1,
+   "e": "Gruppe 1 beginnt mit Lithium, Natrium und Kalium. Alle haben genau ein äußeres Elektron — deshalb reagieren sie so leicht."
+  },
+  {
+   "q": "Was ist das chemische Symbol für Blei?",
+   "o": [
+    "Pb",
+    "Ld",
+    "Pl",
+    "Le"
+   ],
+   "c": 0,
+   "e": "Pb stammt vom lateinischen plumbum — daher kommt auch das Wort Installateur (englisch 'plumber')."
+  }
+ ],
+ "about": "The periodic table",
+ "lang": "de"
+}

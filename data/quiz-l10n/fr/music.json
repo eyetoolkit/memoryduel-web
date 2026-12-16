@@ -1,0 +1,301 @@
+{
+ "slug": "music",
+ "title": "Quiz Musical — 20 Questions sur la Théorie, les Instruments et les Artistes",
+ "desc": "Quiz musical de 20 questions mêlant théorie et disques : lignes de la portée, nombre de cordes, types de voix, et le groupe derrière Bohemian Rhapsody. Chaque réponse est expliquée.",
+ "eyebrow": "quiz musical",
+ "crumb": "Musique",
+ "h1": "Quiz Musical",
+ "intro": [
+  "La plupart des quiz musicaux choisissent une décennie et demandent qui a chanté quoi. Celui-ci partage la différence : la moitié des questions portent sur le métier — combien de cordes, combien de lignes, ce qu'un mot sur la partition vous demande réellement de faire — et l'autre moitié sur les disques et les artistes.",
+  "La partie sur le métier est celle qui surprend. Presque tout le monde a vu une portée et peu peuvent dire combien de lignes elle compte ; presque tout le monde connaît le mot crescendo et moins nombreux sont ceux qui savent précisément ce qui change. Vingt questions, accompagnées de la raison plutôt que du simple terme.",
+  "Le corrigé complet se trouve sous le quiz, suivi de ce que couvrent les vingt questions et de réponses courtes aux questions musicales les plus recherchées."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Faites le quiz musical",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Les questions de théorie sont rédigées pour qu'une mauvaise réponse vous apprenne quelque chose. Si vous choisissez le mauvais nombre de lignes de portée, vous retiendrez le bon, car l'explique ce à quoi servent les lignes plutôt que de simplement les compter.",
+  "Rien ici ne dépend d'un classement ou d'une figure de ventes susceptible de changer, à une exception près — le titre de Roi de la Pop, qui est un surnom plutôt qu'une statistique."
+ ],
+ "covers": [
+  "Notation et bases des instruments : la portée de cinq lignes, le piano à 88 touches, les six cordes de la guitare et la gamme chromatique.",
+  "Les termes italiens qui sont en réalité des instructions : forte, crescendo, et ce que chacun demande à l'interprète de modifier.",
+  "Voix et ensembles : le type de voix féminine la plus aiguë, et comment s'appelle un groupe de quatre musiciens.",
+  "Artistes et disques : Queen, The Beatles, Michael Jackson, et le bassiste que tout le monde peut nommer mais qu'on identifie mal.",
+  "Origines : où le jazz est né, d'où vient le reggae, et à quel pays appartient le flamenco."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Combien de lignes compte une portée musicale ?",
+   "Cinq. Les notes se placent sur les lignes et dans les quatre interlignes, et les lignes supplémentaires prolongent la portée lorsqu'une note sort de sa tessiture."
+  ],
+  [
+   "Combien de touches a un piano standard ?",
+   "88 — 52 blanches et 36 noires. Cette étendue couvre un peu plus de sept octaves, et c'est la raison pour laquelle le piano peut jouer presque toute partition écrite."
+  ],
+  [
+   "Qui est connu comme le Roi de la Pop ?",
+   "Michael Jackson. Le surnom s'est popularisé dans les années 1980, en partie grâce à Elizabeth Taylor qui l'a présenté ainsi lors d'une cérémonie de remise de prix."
+  ],
+  [
+   "Où le jazz est-il né ?",
+   "À La Nouvelle-Orléans, vers le début du vingtième siècle. Il est né de la musique de fanfare, du blues et du ragtime, et le mélange de cultures de la ville explique sa sonorité."
+  ],
+  [
+   "Que signifie a cappella ?",
+   "Chanter sans accompagnement instrumental. L'expression est italienne pour « à la manière de la chapelle », où les voix étaient utilisées sans instruments."
+  ]
+ ],
+ "related": [
+  [
+   "popular-music",
+   "Musique populaire",
+   ""
+  ],
+  [
+   "jazz",
+   "Jazz",
+   ""
+  ],
+  [
+   "movies",
+   "Films",
+   "20 questions"
+  ],
+  [
+   "christmas",
+   "Noël",
+   "20 questions"
+  ]
+ ],
+ "qz_t": "Music Quiz",
+ "items": [
+  {
+   "q": "Combien de lignes compte une portée musicale standard ?",
+   "o": [
+    "Cinq",
+    "Sept",
+    "Six",
+    "Quatre"
+   ],
+   "c": 0,
+   "e": "Cinq lignes et quatre interlignes. Des lignes supplémentaires sont ajoutées au-dessus ou en dessous lorsqu'une note sort de cette étendue."
+  },
+  {
+   "q": "Combien de touches a un piano standard ?",
+   "o": [
+    "88",
+    "76",
+    "104",
+    "96"
+   ],
+   "c": 0,
+   "e": "Quatre-vingt-huit touches, 52 blanches et 36 noires, couvrant un peu plus de sept octaves."
+  },
+  {
+   "q": "Quel groupe a enregistré Bohemian Rhapsody ?",
+   "o": [
+    "Pink Floyd",
+    "The Beatles",
+    "Led Zeppelin",
+    "Queen"
+   ],
+   "c": 3,
+   "e": "Queen l'a sortie en 1975. Elle dure près de six minutes et était inhabituelle car elle n'a pas de refrain du tout."
+  },
+  {
+   "q": "Combien de cordes a une guitare acoustique standard ?",
+   "o": [
+    "Six",
+    "Cinq",
+    "Quatre",
+    "Douze"
+   ],
+   "c": 0,
+   "e": "Six. Une guitare douze cordes double chacune de ces cordes par paires, d'où son éclat."
+  },
+  {
+   "q": "Quel chanteur est connu comme le Roi de la Pop ?",
+   "o": [
+    "Prince",
+    "Michael Jackson",
+    "Elvis Presley",
+    "James Brown"
+   ],
+   "c": 1,
+   "e": "Michael Jackson. Elvis est le Roi du Rock and Roll ; James Brown est le Parrain de la Soul."
+  },
+  {
+   "q": "Quel membre des Beatles jouait de la basse ?",
+   "o": [
+    "John Lennon",
+    "Ringo Starr",
+    "Paul McCartney",
+    "George Harrison"
+   ],
+   "c": 2,
+   "e": "Paul McCartney jouait de la basse, bien qu'il ait commencé comme guitariste. Lennon jouait de la guitare rythmique et Starr de la batterie."
+  },
+  {
+   "q": "Que demande l'indication italienne forte à un interprète ?",
+   "o": [
+    "Accélérer",
+    "Jouer doucement",
+    "Ralentir",
+    "Jouer fort"
+   ],
+   "c": 3,
+   "e": "Forte signifie fort. Piano signifie doucement, c'est pourquoi l'instrument s'appelle le soft-fort, ou pianoforte."
+  },
+  {
+   "q": "À quelle famille d'instruments appartient la trompette ?",
+   "o": [
+    "Cuivres",
+    "Bois",
+    "Cordes",
+    "Percussions"
+   ],
+   "c": 0,
+   "e": "Les cuivres. La trompette se joue en faisant vibrer les lèvres dans un embout, et non par une anche vibrant, ce qui distingue les cuivres des bois."
+  },
+  {
+   "q": "Qui a composé Les Quatre Saisons ?",
+   "o": [
+    "George Handel",
+    "Antonio Vivaldi",
+    "Johann Sebastian Bach",
+    "Joseph Haydn"
+   ],
+   "c": 1,
+   "e": "Vivaldi a écrit les quatre concertos pour violon vers 1723. Chaque saison est accompagnée d'un sonnet, peut-être écrit par Vivaldi lui-même."
+  },
+  {
+   "q": "Comment s'appelle un groupe de quatre musiciens ?",
+   "o": [
+    "Sextuor",
+    "Quintette",
+    "Quatuor",
+    "Trio"
+   ],
+   "c": 2,
+   "e": "Un quatuor. Le quatuor à cordes — deux violons, un alto et un violoncelle — est la forme standard, et la plupart des compositeurs classiques en ont écrit plusieurs."
+  },
+  {
+   "q": "Dans quelle ville le jazz est-il né ?",
+   "o": [
+    "New York",
+    "La Nouvelle-Orléans",
+    "Memphis",
+    "Chicago"
+   ],
+   "c": 1,
+   "e": "À La Nouvelle-Orléans, au début du vingtième siècle. Chicago et New York sont devenues les centres plus tard, lorsque les musiciens ont migré vers le nord."
+  },
+  {
+   "q": "Que mesure le BPM en musique ?",
+   "o": [
+    "La durée",
+    "La hauteur",
+    "Le tempo",
+    "Le volume"
+   ],
+   "c": 2,
+   "e": "Battements par minute, c'est-à-dire le tempo. Une chanson pop typique se situe entre 90 et 120 BPM."
+  },
+  {
+   "q": "Qui a composé l'opéra La Flûte enchantée ?",
+   "o": [
+    "Ludwig van Beethoven",
+    "Giuseppe Verdi",
+    "Richard Wagner",
+    "Wolfgang Amadeus Mozart"
+   ],
+   "c": 3,
+   "e": "Mozart, en 1791, l'année de sa mort. Il a été créé à Vienne et a connu un succès populaire immédiat."
+  },
+  {
+   "q": "Quel est le type de voix féminine le plus aigu ?",
+   "o": [
+    "Mezzo-soprano",
+    "Alto",
+    "Contralto",
+    "Soprano"
+   ],
+   "c": 3,
+   "e": "Le soprano. Le mezzo-soprano et le contralto se situent en dessous, et alto désigne généralement une partie chorale plutôt qu'une voix solo."
+  },
+  {
+   "q": "De quel pays vient le reggae ?",
+   "o": [
+    "Jamaïque",
+    "Trinité",
+    "Barbade",
+    "Cuba"
+   ],
+   "c": 0,
+   "e": "De la Jamaïque, à la fin des années 1960. Il est né du ska et du rocksteady, et Bob Marley l'a fait connaître dans le monde entier dans les années 1970."
+  },
+  {
+   "q": "Que signifie crescendo ?",
+   "o": [
+    "Progressivement plus doux",
+    "Progressivement plus rapide",
+    "Progressivement plus fort",
+    "Soudainement plus fort"
+   ],
+   "c": 2,
+   "e": "Progressivement plus fort. Un accent soudain et fort est un sforzando, et progressivement plus rapide est un accelerando."
+  },
+  {
+   "q": "Quel album les Beatles ont-ils sorti en 1969 avec une photo du groupe sur un passage piéton ?",
+   "o": [
+    "Abbey Road",
+    "Let It Be",
+    "Sgt. Pepper's",
+    "Revolver"
+   ],
+   "c": 0,
+   "e": "Abbey Road. La pochette a été photographiée devant les studios EMI au nord de Londres et a été imitée depuis."
+  },
+  {
+   "q": "Que signifie chanter a cappella ?",
+   "o": [
+    "Sans instruments",
+    "En canon",
+    "Dans un registre aigu",
+    "Sans paroles"
+   ],
+   "c": 0,
+   "e": "Sans accompagnement instrumental. Le terme vient de l'italien « à la manière de la chapelle »."
+  },
+  {
+   "q": "Combien de notes compte une gamme chromatique sur une octave ?",
+   "o": [
+    "Quatorze",
+    "Huit",
+    "Douze",
+    "Dix"
+   ],
+   "c": 2,
+   "e": "Douze, une par demi-ton. Une gamme majeure utilise sept de ces douze notes, c'est pourquoi elle sonne comme une gamme plutôt qu'un glissement."
+  },
+  {
+   "q": "La musique flamenco vient de quel pays ?",
+   "o": [
+    "Argentine",
+    "Mexique",
+    "Portugal",
+    "Espagne"
+   ],
+   "c": 3,
+   "e": "L'Espagne, plus précisément l'Andalousie. Elle combine les traditions rom, mauresques et andalouses, avec guitare, chant et danse en une seule forme."
+  }
+ ],
+ "about": "Music",
+ "lang": "fr"
+}

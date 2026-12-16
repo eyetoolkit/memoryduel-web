@@ -1,0 +1,300 @@
+{
+ "slug": "countries",
+ "title": "Länder-Quiz der Welt — 20 Fragen mit Antworten",
+ "desc": "Länder-Quiz der Welt mit 20 Fragen: die größten, die kleinsten, die ohne Flüsse und die Stadt auf zwei Kontinenten. Jede Antwort erklärt, vollständiger Lösungsschlüssel auf der Seite.",
+ "eyebrow": "Erdkunde-Quiz der Welt",
+ "crumb": "Länder",
+ "h1": "Länder-Quiz der Welt",
+ "intro": [
+  "Länder-Quizze sind meist ein Gedächtnistest im Erdkundegewand: Nenne die Hauptstadt, nenne die Flagge, nenne die Währung. Dieses setzt auf die Fakten, die wirklich hängen bleiben — die Extreme, die Ausnahmen und die Grenzen, die Leute überraschen.",
+  "Das heißt Fragen wie: Welches Land ist auch ein Kontinent, welches hat überhaupt keine permanenten Flüsse und welche zwei südamerikanischen Länder berührt Brasilien nicht. Zwanzig Fragen, jede mit Erklärung, sodass eine falsche Antwort den Grund verrät statt nur den Namen.",
+  "Der vollständige Lösungsschlüssel befindet sich unter dem Quiz, gefolgt von einer Übersicht über die zwanzig Fragen und kurzen Antworten auf die häufigsten Fragen zu Ländern und ihren Grenzen."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Mach das Länder-Quiz",
+ "coversTitle": "Worum es in diesem Quiz geht",
+ "coversProse": [
+  "Jede Frage hier lässt sich mit einem Atlas überprüfen — genau das ist der Punkt: Ein Länder-Quiz sollte gegen Falschantworten gefeit sein. Wo Quellen widersprüchlich sind — etwa bei der Zahl der Binnenstaaten —, sind die Fragen so formuliert, dass die Antwort nicht von der Unstimmigkeit abhängt.",
+  "Mehrere Fragen sind absichtlich als Fallen formuliert. Das größte Land ist nicht das bevölkerungsreichste, die Hauptstadt Australiens ist nicht seine größte Stadt, und das Land mit den meisten Vulkanen ist nicht das mit den meisten Bergen."
+ ],
+ "covers": [
+  "Die Extreme der Größe: das größte Land nach Fläche, das kleinste nach Fläche und das größte Binnenland.",
+  "Kontinente und Küsten: welches Land auch ein Kontinent ist, wer die längste Küste hat und welcher Kontinent die meisten Länder enthält.",
+  "Grenzen, die man kennen sollte: die längste gemeinsame Grenze der Welt und die zwei südamerikanischen Länder, die Brasilien nicht grenzt.",
+  "Physische Rekorde, die auch Länderfakten sind: das Land mit den meisten Vulkanen, der größte Regenwald und das ohne permanente Flüsse.",
+  "Hauptstädte und Kontinente, die Leute aus dem Konzept bringen — die australische Hauptstadt, die nicht Sydney ist, und das afrikanische Land mit der größten Bevölkerung."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Was ist das größte Land der Welt?",
+   "Russland, mit etwa 17,1 Millionen Quadratkilometern. Es ist fast doppelt so groß wie Kanada, das zweitgrößte Land, und umfasst elf Zeitzonen."
+  ],
+  [
+   "Was ist das kleinste Land der Welt?",
+   "Die Vatikanstadt, mit rund 0,49 Quadratkilometern und einer Bevölkerung im Hundertbereich. Monaco liegt bei der Fläche auf Platz zwei, Nauru auf Platz drei."
+  ],
+  [
+   "Welches Land ist auch ein Kontinent?",
+   "Australien. Es ist das einzige Land, dessen Gebiet einen ganzen Kontinent umfasst — deshalb kann „Australien“ je nach Kontext das Land oder die Landmasse bedeuten."
+  ],
+  [
+   "Wie viele Länder gibt es auf der Welt?",
+   "193 Mitgliedstaaten der Vereinten Nationen plus zwei Beobachterstaaten — der Heilige Stuhl und Palästina. Je nachdem, wie man umstrittene Gebiete zählt, liegen die Angaben zwischen 193 und 197."
+  ],
+  [
+   "Welches Land hat die längste Küste?",
+   "Kanada, mit rund 202.000 Kilometern. Die Zahl ist so groß, weil sie den arktischen Archipel einbezieht, wo die Küste in Tausende von Inseln zerfasert ist."
+  ]
+ ],
+ "related": [
+  [
+   "capitals",
+   "Welthauptstädte",
+   "22 Fragen"
+  ],
+  [
+   "geography",
+   "Geografie",
+   ""
+  ],
+  [
+   "flags",
+   "Flaggen der Welt",
+   "20 Fragen"
+  ],
+  [
+   "us-states",
+   "US-Bundesstaaten",
+   "24 Fragen"
+  ]
+ ],
+ "qz_t": "Countries of the World Quiz",
+ "items": [
+  {
+   "q": "Welches Land ist das größte der Welt nach Landfläche?",
+   "o": [
+    "Vereinigte Staaten",
+    "China",
+    "Kanada",
+    "Russland"
+   ],
+   "c": 3,
+   "e": "Russland umfasst etwa 17,1 Millionen Quadratkilometer, fast doppelt so viel wie das zweitplatzierte Kanada."
+  },
+  {
+   "q": "Welches Land ist das kleinste der Welt nach Fläche?",
+   "o": [
+    "Vatikanstadt",
+    "San Marino",
+    "Nauru",
+    "Monaco"
+   ],
+   "c": 0,
+   "e": "Die Vatikanstadt ist etwa 0,49 Quadratkilometer groß. Monaco liegt auf Platz zwei, Nauru auf Platz drei — beide weit größer."
+  },
+  {
+   "q": "Welches Land ist das einzige, das einen ganzen Kontinent umfasst?",
+   "o": [
+    "Australien",
+    "Indien",
+    "Russland",
+    "Brasilien"
+   ],
+   "c": 0,
+   "e": "Australien ist der einzige Staat, dessen Gebiet auch ein ganzer Kontinent ist. Die Antarktis gehört keinem souveränen Land."
+  },
+  {
+   "q": "Welches Land hat die längste Küste der Welt?",
+   "o": [
+    "Australien",
+    "Indonesien",
+    "Kanada",
+    "Russland"
+   ],
+   "c": 2,
+   "e": "Kanadas Küste erstreckt sich über rund 202.000 Kilometer, vor allem wegen der Tausenden Inseln seines arktischen Archipels."
+  },
+  {
+   "q": "Welche zwei Länder teilen sich die längste Landgrenze der Welt?",
+   "o": [
+    "Russland und China",
+    "Kanada und die Vereinigten Staaten",
+    "Indien und Bangladesch",
+    "Chile und Argentinien"
+   ],
+   "c": 1,
+   "e": "Die Grenze zwischen Kanada und den USA verläuft über etwa 8.891 Kilometer, einschließlich des Alaska-Abschnitts."
+  },
+  {
+   "q": "Welches ist das größte Land Südamerikas?",
+   "o": [
+    "Peru",
+    "Kolumbien",
+    "Brasilien",
+    "Argentinien"
+   ],
+   "c": 2,
+   "e": "Brasilien bedeckt etwa die Hälfte des Kontinents und grenzt an zehn der zwölf anderen Länder."
+  },
+  {
+   "q": "Welche zwei südamerikanischen Länder grenzen nicht an Brasilien?",
+   "o": [
+    "Peru und Bolivien",
+    "Uruguay und Paraguay",
+    "Guyana und Suriname",
+    "Chile und Ecuador"
+   ],
+   "c": 3,
+   "e": "Brasilien grenzt an jedes südamerikanische Land außer Chile und Ecuador, die auf der pazifischen Seite hinter den Anden liegen."
+  },
+  {
+   "q": "Welches ist das größte Land Afrikas nach Fläche?",
+   "o": [
+    "Demokratische Republik Kongo",
+    "Algerien",
+    "Nigeria",
+    "Sudan"
+   ],
+   "c": 1,
+   "e": "Algerien ist das größte Land Afrikas, der größte Teil davon Sahara. Sudan war größer, bis sich 2011 der Südsudan abspaltete."
+  },
+  {
+   "q": "Welches Land hat überhaupt keine permanenten Flüsse?",
+   "o": [
+    "Marokko",
+    "Jordanien",
+    "Saudi-Arabien",
+    "Ägypten"
+   ],
+   "c": 2,
+   "e": "Saudi-Arabien hat keine ganzjährig fließenden Flüsse. Es stützt sich stattdessen auf Grundwasserleiter und Entsalzung."
+  },
+  {
+   "q": "Welches Land hat die meisten Vulkane?",
+   "o": [
+    "Indonesien",
+    "Japan",
+    "Chile",
+    "Island"
+   ],
+   "c": 0,
+   "e": "Indonesien hat die meisten aktiven Vulkane aller Länder, entlang des Sunda-Bogens, wo die Indo-Australische Platte unter Eurasien taucht."
+  },
+  {
+   "q": "Welcher Kontinent enthält die meisten Länder?",
+   "o": [
+    "Afrika",
+    "Europa",
+    "Asien",
+    "Südamerika"
+   ],
+   "c": 0,
+   "e": "Afrika hat 54 anerkannte Länder, vor Asien mit 48. Bei Europa hängt die Zahl davon ab, wie man transkontinentale Staaten behandelt."
+  },
+  {
+   "q": "Was ist die Hauptstadt Australiens?",
+   "o": [
+    "Canberra",
+    "Perth",
+    "Sydney",
+    "Melbourne"
+   ],
+   "c": 0,
+   "e": "Canberra wurde als Kompromiss zwischen Sydney und Melbourne eigens erbaut — deshalb ist keine der beiden größten Städte die Hauptstadt."
+  },
+  {
+   "q": "Zu welchem Land gehört Grönland?",
+   "o": [
+    "Kanada",
+    "Dänemark",
+    "Island",
+    "Norwegen"
+   ],
+   "c": 1,
+   "e": "Grönland ist ein autonomes Gebiet innerhalb des Königreichs Dänemark, kein unabhängiges Land."
+  },
+  {
+   "q": "Welches Land hat das größte Binnengebiet der Welt?",
+   "o": [
+    "Bolivien",
+    "Mongolei",
+    "Kasachstan",
+    "Tschad"
+   ],
+   "c": 2,
+   "e": "Kasachstan ist der größte Binnenstaat und der einzige über eine Million Quadratkilometer, der kein Meer berührt."
+  },
+  {
+   "q": "Welches Land wird oft Land der aufgehenden Sonne genannt?",
+   "o": [
+    "Korea",
+    "Vietnam",
+    "Japan",
+    "China"
+   ],
+   "c": 2,
+   "e": "Japans Name, Nihon, bedeutet wörtlich Ursprung der Sonne — die Richtung, aus der China aus japanischer Sicht am östlichen Rand Asiens liegt."
+  },
+  {
+   "q": "Welches Land hat die größte Bevölkerung in Afrika?",
+   "o": [
+    "Ägypten",
+    "Nigeria",
+    "Südafrika",
+    "Äthiopien"
+   ],
+   "c": 1,
+   "e": "Nigeria hat Ägypten als bevölkerungsreichstes Land Afrikas überholt und zählt inzwischen deutlich über 200 Millionen Menschen."
+  },
+  {
+   "q": "Welches kleine Land liegt in den Pyrenäen zwischen Frankreich und Spanien?",
+   "o": [
+    "Monaco",
+    "San Marino",
+    "Andorra",
+    "Liechtenstein"
+   ],
+   "c": 2,
+   "e": "Andorra ist ein Kofürstentum von etwa 468 Quadratkilometern, das nur an Frankreich und Spanien grenzt."
+  },
+  {
+   "q": "Welches Land hat die meisten UNESCO-Welterbestätten?",
+   "o": [
+    "Italien",
+    "Frankreich",
+    "China",
+    "Spanien"
+   ],
+   "c": 0,
+   "e": "Italien führt mit 61 Stätten gegenüber 60 in China (Stand 2025) — ein Abstand von genau einer. Die beiden haben die Spitzenposition mehrfach getauscht, daher lohnt es sich, den Vorsprung nachzuprüfen statt ihn auswendig zu lernen."
+  },
+  {
+   "q": "Welches Land hat die höchste Verwaltungshauptstadt der Welt?",
+   "o": [
+    "Ecuador",
+    "Peru",
+    "Nepal",
+    "Bolivien"
+   ],
+   "c": 3,
+   "e": "La Paz liegt auf etwa 3.600 Metern. Boliviens verfassungsmäßige Hauptstadt ist Sucre; La Paz ist Regierungssitz."
+  },
+  {
+   "q": "Welche Stadt liegt auf zwei Kontinenten, verbunden durch eine Brücke über den Bosporus?",
+   "o": [
+    "Istanbul",
+    "Moskau",
+    "Athen",
+    "Kairo"
+   ],
+   "c": 0,
+   "e": "Istanbul hat Stadtteile sowohl in Europa als auch in Asien, und die Meerenge des Bosporus dazwischen bildet die Kontinentalgrenze."
+  }
+ ],
+ "lang": "de"
+}

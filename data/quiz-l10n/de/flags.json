@@ -1,0 +1,300 @@
+{
+ "slug": "flags",
+ "title": "Flaggen-Quiz der Welt — 20 Fragen mit Antworten",
+ "desc": "Flaggen-Quiz der Welt mit 20 Fragen: das Ahornblatt, die Zeder, der Drache und die eine Nationalflagge, die kein Rechteck ist. Jede Antwort erklärt.",
+ "eyebrow": "Flaggen-Quiz",
+ "crumb": "Flaggen der Welt",
+ "h1": "Flaggen-Quiz der Welt",
+ "intro": [
+  "Eine Flagge ist ein Designproblem, das unter harten Bedingungen gelöst werden muss: Sie muss aus der Ferne erkennbar sein, von der falschen Seite aus und während sie sich bewegt. Deshalb scheitern die meisten an denselben drei Formen — Streifen, ein Kreuz oder ein Gösch mit etwas in der Ecke.",
+  "Dieses Quiz testet die Ausnahmen. Die Flagge, die kein Rechteck ist, die mit einem Drachen darauf, die zwei Länder mit fast identischen Flaggen und die älteste Nationalflagge, die noch weht. Zwanzig Fragen, jede mit einer Erklärung, woher das Design stammt.",
+  "Der vollständige Antwort Schlüssel befindet sich unter dem Quiz, gefolgt von einer Übersicht der zwanzig Fragen und kurzen Antworten auf die am häufigsten gesuchten Flaggenfragen."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Flaggen-Quiz starten",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Flaggenfragen sind in einer Hinsicht gnadenlos: Eine falsche Option ist meist eine echte Flagge, die fast passt. Das ist hier Absicht — die Ablenker sind Länder mit ähnlichen Designs. Wer die Antwort kennt, weiß also auch, warum das Design zu jenem Land gehört.",
+  "Nichts in diesem Quiz hängt von einer kürzlich geänderten Flagge ab. Wo ein Land seine Flagge innerhalb der jüngeren Geschichte geändert hat, dreht sich die Frage um die Änderung selbst und nicht um das aktuelle Design."
+ ],
+ "covers": [
+  "Pflanzen und Tiere auf Flaggen: das Ahornblatt, die Zeder des Libanon und der Drache Bhutans.",
+  "Die nicht-rechteckige Flagge und die quadratische, die nie zum Rechteck überging.",
+  "Farbsysteme: der vertikale Dreiklang Frankreichs, das Schwarz-Rot-Gold Deutschlands und das Nordische Kreuz in Schweden und Island.",
+  "Religiöse und politische Symbole: Halbmond und Stern von Pakistan und der Türkei, das Ashoka-Chakra Indiens und die fünf Sterne Chinas.",
+  "Flaggengeschichte: welche Nationalflagge die älteste noch verwendete ist und welches Land 1965 den Union Jack auf seiner Flagge ersetzte."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Welches Land hat die einzige nicht-rechteckige Nationalflagge?",
+   "Nepal. Seine Flagge ist ein Doppelwimpel aus zwei übereinander gestapelten Dreiecken, die den Himalaya und die beiden wichtigsten Religionen des Landes darstellen. Sie ist die einzige Nationalflagge, die kein Viereck ist."
+  ],
+  [
+   "Welche ist die älste Nationalflagge, die noch verwendet wird?",
+   "Der Dannebrog Dänemarks, traditionell auf 1219 datiert. Die Legende verortet seinen Ursprung in der Schlacht von Lyndanisse, auch wenn das heutige Design sich viel später festigte."
+  ],
+  [
+   "Welche zwei Länder haben fast identische Flaggen?",
+   "Monaco und Indonesien führen beide ein einfaches horizontales Rot über Weiß. Der Unterschied liegt im Proportionen — Monacos Flagge ist 4:5, Indonesiens 2:3 — was an einer Flaggenstange nicht zu erkennen ist."
+  ],
+  [
+   "Warum hat die Flagge der Vereinigten Staaten 50 Sterne?",
+   "Einen für jeden Bundesstaat. Die Zahl änderte sich mit jeder Aufnahme, weshalb die Flagge seit 1777 27-mal neu gestaltet wurde."
+  ],
+  [
+   "Was bedeutet das Ahornblatt auf der kanadischen Flagge?",
+   "Das elfenspitzige Ahornblatt ist ein nationales Symbol und kein regionales; es wurde 1964 nach einer monatelangen Debatte mit Tausenden Einsendungen ausgewählt."
+  ]
+ ],
+ "related": [
+  [
+   "countries",
+   "Länder",
+   "20 Fragen"
+  ],
+  [
+   "capitals",
+   "Welthauptstädte",
+   "22 Fragen"
+  ],
+  [
+   "geography",
+   "Geografie",
+   ""
+  ],
+  [
+   "us-states",
+   "US-Bundesstaaten",
+   "24 Fragen"
+  ]
+ ],
+ "qz_t": "Flags of the World Quiz",
+ "items": [
+  {
+   "q": "Auf der Flagge welches Landes ist ein rotes Ahornblatt zu sehen?",
+   "o": [
+    "Neuseeland",
+    "Kanada",
+    "Norwegen",
+    "Vermont"
+   ],
+   "c": 1,
+   "e": "Kanada führte 1965 die Rot-Weiß-Ahornblatt-Flagge ein und ersetzte damit ein Design, das den Union Jack in der Gösch trug."
+  },
+  {
+   "q": "Auf der Flagge welches Landes ist eine grüne Zeder zu sehen?",
+   "o": [
+    "Zypern",
+    "Jordanien",
+    "Israel",
+    "Libanon"
+   ],
+   "c": 3,
+   "e": "Die Zeder des Libanon ist auf der Flagge, weil der Baum im Namen des Landes vorkommt und in seiner ältesten Literatur erscheint."
+  },
+  {
+   "q": "Wie heißt das weiße Feld mit roter Scheibe auf der japanischen Flagge?",
+   "o": [
+    "Nisshoki no hata",
+    "Sakura",
+    "Kamon",
+    "Hinomaru"
+   ],
+   "c": 3,
+   "e": "Hinomaru bedeutet Kreis der Sonne. Das Design wird seit Jahrhunderten auf Bannern verwendet; 1870 wurde es offiziell für den nationalen Gebrauch festgelegt und 1999 per Gesetz als Nationalflagge bestätigt."
+  },
+  {
+   "q": "Wie viele Sterne sind auf der Flagge der Vereinigten Staaten?",
+   "o": [
+    "49",
+    "48",
+    "50",
+    "52"
+   ],
+   "c": 2,
+   "e": "Fünfzig Sterne für fünfzig Bundesstaaten. Die Flagge wird bei jedem Beitritt eines Staates neu gestaltet, was bisher 27-mal geschah."
+  },
+  {
+   "q": "Welches Land hat die einzige Nationalflagge, die kein Rechteck ist?",
+   "o": [
+    "Vatikanstadt",
+    "Bhutan",
+    "Schweiz",
+    "Nepal"
+   ],
+   "c": 3,
+   "e": "Nepals Flagge besteht aus zwei gestapelten Wimpeln. Die Schweiz und Vatikanstadt sind quadratisch, aber quadratisch ist immer noch ein Rechteck."
+  },
+  {
+   "q": "Auf der Flagge welches Landes ist ein weißer Drache zu sehen?",
+   "o": [
+    "Thailand",
+    "Nepal",
+    "Mongolei",
+    "Bhutan"
+   ],
+   "c": 3,
+   "e": "Der Druk, der Donnerdrache, ist das Nationalsymbol Bhutans. Die Flagge ist diagonal in Gelb und Orange geteilt."
+  },
+  {
+   "q": "Die Flagge welches Landes ist grün mit weißem Halbmond und Stern?",
+   "o": [
+    "Bangladesch",
+    "Pakistan",
+    "Mauretanien",
+    "Algerien"
+   ],
+   "c": 1,
+   "e": "Pakistans Flagge hat ein weißes vertikales Band neben dem grünen Feld, das einen Halbmond und einen fünfzackigen Stern trägt."
+  },
+  {
+   "q": "Welche Farbfolge hat die französische Flagge von der Flaggenstange nach außen?",
+   "o": [
+    "Rot, weiß, blau",
+    "Weiß, blau, rot",
+    "Blau, weiß, rot",
+    "Blau, rot, weiß"
+   ],
+   "c": 2,
+   "e": "Das französische Blau steht am Mast, das Rot weht frei. Vertauscht man sie, erhält man die niederländische Flagge, die ohnehin horizontal ist."
+  },
+  {
+   "q": "Die Flagge welches Landes zeigt ein gelbes Kreuz auf blauem Grund?",
+   "o": [
+    "Finnland",
+    "Schweden",
+    "Norwegen",
+    "Dänemark"
+   ],
+   "c": 1,
+   "e": "Schweden verwendet ein gelbes Nordisches Kreuz auf Blau. Finnlands Flagge ist blau auf Weiß, Dänemarks weiß auf Rot."
+  },
+  {
+   "q": "Welches Land führt die älteste noch verwendete Nationalflagge?",
+   "o": [
+    "Frankreich",
+    "Vereinigtes Königreich",
+    "Niederlande",
+    "Dänemark"
+   ],
+   "c": 3,
+   "e": "Dänemarks Dannebrog wird traditionell auf 1219 zurückgeführt, auch wenn das moderne Design erst im 19. Jahrhundert festgelegt wurde."
+  },
+  {
+   "q": "Die Flagge welches Landes ist rot mit weißem Halbmond und Stern?",
+   "o": [
+    "Türkei",
+    "Singapur",
+    "Tunesien",
+    "Aserbaidschan"
+   ],
+   "c": 0,
+   "e": "Die Flagge der Türkei bewahrt Halbmond und Stern der osmanischen Tradition auf schlicht rotem Grund, mit nach außen gerichtetem Stern."
+  },
+  {
+   "q": "Die Flagge welches Landes zeigt einen einzelnen großen gelben Stern auf rotem Grund?",
+   "o": [
+    "China",
+    "Angola",
+    "Vietnam",
+    "Marokko"
+   ],
+   "c": 2,
+   "e": "Vietnams Stern hat fünf Zacken und steht zentriert auf Rot. Chinas Flagge hat fünf Sterne, einen großen und vier kleine."
+  },
+  {
+   "q": "Die Flagge welches Landes hat horizontale Streifen in Schwarz, Rot und Gold?",
+   "o": [
+    "Belize",
+    "Belgien",
+    "Deutschland",
+    "Spanien"
+   ],
+   "c": 2,
+   "e": "Deutschlands Flagge verläuft horizontal in Schwarz, Rot und Gold. Belgien verwendet dieselben Farben vertikal."
+  },
+  {
+   "q": "Die Flagge welches Landes ist blau mit einem weiß umrandeten roten Kreuz?",
+   "o": [
+    "Finnland",
+    "Schottland",
+    "Norwegen",
+    "Island"
+   ],
+   "c": 3,
+   "e": "Island kombinierte das norwegische Farbschema mit einer weißen Umrandung, damit das rote Kreuz auf dem Blau nicht verschwand."
+  },
+  {
+   "q": "Auf der Flagge welches Landes ist ein Löwe mit einem Schwert zu sehen?",
+   "o": [
+    "Äthiopien",
+    "Niederlande",
+    "Spanien",
+    "Sri Lanka"
+   ],
+   "c": 3,
+   "e": "Sri Lankas Flagge zeigt einen goldenen Löwen auf kastanienbraunem Grund, flankiert von grünen und orangefarbenen Streifen für die anderen Gemeinschaften des Landes."
+  },
+  {
+   "q": "Welche zwei Länder haben eine schlichte horizontal rot-über-weiße Flagge?",
+   "o": [
+    "Monaco und Indonesien",
+    "Monaco und Singapur",
+    "Polen und Indonesien",
+    "Österreich und Lettland"
+   ],
+   "c": 0,
+   "e": "Monaco und Indonesien führen beide Rot über Weiß; nur die Proportionen unterscheiden sich. Polens Flagge ist Weiß über Rot, also umgekehrt."
+  },
+  {
+   "q": "Wie viele Sterne erscheinen auf der Flagge Chinas?",
+   "o": [
+    "Drei",
+    "Fünf",
+    "Eins",
+    "Sechs"
+   ],
+   "c": 1,
+   "e": "Chinas Flagge hat fünf gelbe Sterne — einen großen Stern mit vier kleineren, die in einem Bogen daneben angeordnet sind."
+  },
+  {
+   "q": "Welches Land ersetzte 1965 den Union Jack auf seiner Nationalflagge?",
+   "o": [
+    "Südafrika",
+    "Australien",
+    "Jamaika",
+    "Kanada"
+   ],
+   "c": 3,
+   "e": "Kanadas Ahornblatt-Flagge wurde im Februar 1965 eingeführt, nach einer Debatte, die als Great Flag Debate bekannt ist und monatelang dauerte."
+  },
+  {
+   "q": "Wie heißt das Rad im Zentrum der Flagge Indiens?",
+   "o": [
+    "Konark-Rad",
+    "Dharmarad von Sarnath",
+    "Ashoka Chakra",
+    "Sudarshana Chakra"
+   ],
+   "c": 2,
+   "e": "Das Ashoka Chakra ist ein 24-speichiges Rad vom Löwenkapitell in Sarnath; es ersetzte das Spinnrad des Designs aus der Zeit vor der Unabhängigkeit."
+  },
+  {
+   "q": "Die Flagge welches Landes ist quadratisch statt rechteckig?",
+   "o": [
+    "Belgien",
+    "Niederlande",
+    "Schweiz",
+    "Österreich"
+   ],
+   "c": 2,
+   "e": "Die Flagge der Schweiz ist sowohl als Nationalflagge als auch als Handelsflagge quadratisch, was ungewöhnlich ist — die meisten Länder verwenden auf See ein längeres Rechteck."
+  }
+ ],
+ "lang": "de"
+}

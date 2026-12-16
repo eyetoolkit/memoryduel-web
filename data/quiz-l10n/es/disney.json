@@ -1,0 +1,301 @@
+{
+ "slug": "disney",
+ "title": "Quiz de Disney — 20 preguntas sobre películas, personajes y estudios",
+ "desc": "Quiz de Disney de 20 preguntas: la primera película animada, el primer corto de Mickey y qué película le dio al estudio su primer Óscar de animación. Todas las respuestas explicadas.",
+ "eyebrow": "quiz de animación",
+ "crumb": "Disney",
+ "h1": "Quiz de Disney",
+ "intro": [
+  "La trivia de Disney tiene una cualidad que la mayoría de las trivias no tienen: las respuestas son verificables, porque el estudio conserva su propio archivo y las fechas de estreno están documentadas al día. Así que este quiz evita las opiniones y se apega a lo que ocurrió.",
+  "Veinte preguntas sobre los largometrajes animados, los personajes y las decisiones de negocio que dieron forma a ambos: el corto de 1928 que presentó a Mickey, la película de 1937 que todos decían que quebraría al estudio, la compra de 2006 que trajo a Pixar adentro.",
+  "La clave de respuestas completa está debajo del quiz, seguida de lo que cubren las veinte preguntas y respuestas breves a las preguntas sobre Disney que la gente busca más."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Haz el quiz de Disney",
+ "coversTitle": "Qué cubre este quiz",
+ "coversProse": [
+  "Las preguntas asumen que has visto las películas en lugar de solo leer sobre ellas, por eso no hay cifras de taquilla. Cuando un dato es sobre una fecha, es una fecha que realmente forma parte de la historia — 1928, 1937, 1955, 2006.",
+  "Algunas son deliberadamente más difíciles de lo que iría normalmente un quiz familiar. Las preguntas sobre personajes en particular usan los pares casi idénticos — Pluto y Goofy, Minnie y Daisy — porque ahí es donde se esconde una respuesta incorrecta dada con confianza."
+ ],
+ "covers": [
+  "Primeras veces: el primer corto de Mickey Mouse, la primera película animada y el primer parque temático de Disney.",
+  "Personajes y a qué película pertenecen: Simba, Ariel, Olaf, Remy, Buzz Lightyear, Pluto y los tres sobrinos patos.",
+  "Canciones ligadas a películas específicas — 'Let It Go' y 'A Whole New World' — y quién las canta.",
+  "Historia del estudio: la adquisición de Pixar en 2006 y la primera película de Pixar en ganar el Óscar de animación.",
+  "Las personas detrás del nombre: Walt Disney, su hermano Roy y qué dirigía cada uno realmente."
+ ],
+ "faqTitle": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Cuál fue la primera película animada de Disney?",
+   "Blancanieves y los siete enanitos, estrenada en diciembre de 1937. Fue apodada 'la locura de Disney' durante su producción porque la industria esperaba que un largometraje animado fracasara."
+  ],
+  [
+   "¿Cuándo apareció por primera vez Mickey Mouse?",
+   "En Steamboat Willie, estrenado en noviembre de 1928. Fue el primer corto con sonido sincronizado en distribuirse ampliamente, e hizo al personaje y al estudio."
+  ],
+  [
+   "¿Cuándo compró Disney Pixar?",
+   "En 2006, en un acuerdo pagado íntegramente en acciones que hizo de Steve Jobs el mayor accionista individual de Disney. Pixar venía distribuyendo a través de Disney desde Toy Story en 1995."
+  ],
+  [
+   "¿Dónde estuvo el primer parque temático de Disney?",
+   "En Anaheim, California, abierto en julio de 1955. Walt Disney World en Florida siguió en 1971, tras la muerte de Walt, y fue dirigido por su hermano Roy."
+  ],
+  [
+   "¿Cuántos enanitos hay en Blancanieves?",
+   "Siete. Los nombres se definieron tras una larga lista de candidatos rechazados, y el número del grupo se eligió para que los animadores pudieran mantener a cada uno bien diferenciado."
+  ]
+ ],
+ "related": [
+  [
+   "movies",
+   "Películas",
+   "20 preguntas"
+  ],
+  [
+   "film",
+   "Cine",
+   ""
+  ],
+  [
+   "marvel",
+   "Marvel",
+   "20 preguntas"
+  ],
+  [
+   "harry-potter",
+   "Harry Potter",
+   "22 preguntas"
+  ]
+ ],
+ "qz_t": "Disney Quiz",
+ "items": [
+  {
+   "q": "¿Cuál fue el primer largometraje animado de Disney?",
+   "o": [
+    "Blancanieves y los siete enanitos",
+    "Pinocho",
+    "Fantasía",
+    "Bambi"
+   ],
+   "c": 0,
+   "e": "Blancanieves se estrenó en diciembre de 1937 y fue llamada 'la locura de Disney' durante su producción porque nadie esperaba que un largometraje animado tuviera éxito."
+  },
+  {
+   "q": "¿En qué corto de 1928 apareció por primera vez Mickey Mouse?",
+   "o": [
+    "Fantasía",
+    "Steamboat Willie",
+    "Plane Crazy",
+    "The Gallopin' Gaucho"
+   ],
+   "c": 1,
+   "e": "Steamboat Willie fue el primer corto de Mickey estrenado con sonido sincronizado, por eso se considera su debut aunque Plane Crazy se hizo antes."
+  },
+  {
+   "q": "¿Qué película de Disney incluye la canción 'Let It Go'?",
+   "o": [
+    "Encanto",
+    "Enredados",
+    "Moana",
+    "Frozen"
+   ],
+   "c": 3,
+   "e": "Frozen, estrenada en 2013. La canción ganó el Óscar a la Mejor Canción Original y se convirtió en el motor comercial de la película."
+  },
+  {
+   "q": "¿Dónde abrió Walt Disney su primer parque temático en 1955?",
+   "o": [
+    "Burbank, California",
+    "Anaheim, California",
+    "Tokio",
+    "Orlando, Florida"
+   ],
+   "c": 1,
+   "e": "Disneyland abrió en Anaheim en julio de 1955. El resort de Florida llegó en 1971, cinco años después de la muerte de Walt Disney."
+  },
+  {
+   "q": "¿Qué película presenta al cachorro de león Simba?",
+   "o": [
+    "Bambi",
+    "El libro de la selva",
+    "Tarzán",
+    "El rey león"
+   ],
+   "c": 3,
+   "e": "El rey león se estrenó en 1994 y fue el primer largometraje del estudio basado en una historia original en lugar de un cuento de hadas existente."
+  },
+  {
+   "q": "¿Cuántos enanitos aparecen en Blancanieves?",
+   "o": [
+    "Ocho",
+    "Cinco",
+    "Seis",
+    "Siete"
+   ],
+   "c": 3,
+   "e": "Siete. Su número se mantuvo en siete para que a cada uno se le pudiera dar una personalidad distinta que se percibiera en pantalla."
+  },
+  {
+   "q": "¿De qué ciudad es la princesa Jazmín?",
+   "o": [
+    "Atlántica",
+    "Agrabah",
+    "Corona",
+    "Arendelle"
+   ],
+   "c": 1,
+   "e": "Jazmín es de la ciudad ficticia de Agrabah en Aladdín. Arendelle es de Frozen y Atlántica es de La sirenita."
+  },
+  {
+   "q": "¿Qué película introdujo a Buzz Lightyear?",
+   "o": [
+    "Bichos",
+    "Cars",
+    "Toy Story",
+    "Monsters, Inc."
+   ],
+   "c": 2,
+   "e": "Buzz llegó en Toy Story en 1995, el primer largometraje hecho completamente con animación por computadora."
+  },
+  {
+   "q": "¿Cómo se llama la sirena de La sirenita?",
+   "o": [
+    "Eric",
+    "Aurora",
+    "Ariel",
+    "Bella"
+   ],
+   "c": 2,
+   "e": "Ariel es la sirena; Eric es el príncipe al que rescata. Aurora es La bella durmiente y Bella es La bella y la bestia."
+  },
+  {
+   "q": "¿Qué película de Disney está basada en una leyenda china sobre una mujer que ocupa el lugar de su padre en el ejército?",
+   "o": [
+    "Moana",
+    "Raya y el último dragón",
+    "Mulan",
+    "Pocahontas"
+   ],
+   "c": 2,
+   "e": "Mulan proviene de la Balada de Mulan. La película de 1998 adaptó la historia bastante al estilo Disney, y el remake de 2020 volvió más hacia la original."
+  },
+  {
+   "q": "¿Qué tipo de animal es Dumbo?",
+   "o": [
+    "Un elefante",
+    "Un ciervo",
+    "Un canguro",
+    "Un ratón"
+   ],
+   "c": 0,
+   "e": "Dumbo es un elefante bebé cuyas orejas demasiado grandes le permiten volar. La película dura solo 64 minutos, uno de los largometrajes de Disney más cortos."
+  },
+  {
+   "q": "¿Cómo se llama el muñeco de nieve de Frozen?",
+   "o": [
+    "Kristoff",
+    "Olaf",
+    "Sven",
+    "Marshmallow"
+   ],
+   "c": 1,
+   "e": "Olaf es el muñeco de nieve. Sven es el reno, Kristoff es el recolector de hielo y Marshmallow es el gigante guardia de nieve."
+  },
+  {
+   "q": "En Ratatouille, ¿cómo se llama la rata que quiere cocinar?",
+   "o": [
+    "Emile",
+    "Gusteau",
+    "Linguini",
+    "Remy"
+   ],
+   "c": 3,
+   "e": "Remy es la rata. Emile es su hermano, Gusteau es el chef fallecido y Linguini es el humano a través del cual trabaja."
+  },
+  {
+   "q": "¿Quién es la novia de Mickey Mouse?",
+   "o": [
+    "Clarabelle Cow",
+    "Minnie Mouse",
+    "Peg-Leg Pete",
+    "Daisy Duck"
+   ],
+   "c": 1,
+   "e": "Minnie ha estado en los cortos desde 1928. Daisy Duck es la pareja de Donald, que es el par con el que la gente se confunde."
+  },
+  {
+   "q": "¿Qué estudio adquirió Disney en 2006?",
+   "o": [
+    "DreamWorks",
+    "Pixar",
+    "Lucasfilm",
+    "Marvel"
+   ],
+   "c": 1,
+   "e": "Disney compró Pixar en 2006, luego Marvel en 2009 y Lucasfilm en 2012. El orden importa si te preguntan cuál fue primero."
+  },
+  {
+   "q": "¿Qué película incluye la canción 'A Whole New World'?",
+   "o": [
+    "Pocahontas",
+    "El rey león",
+    "La bella y la bestia",
+    "Aladdín"
+   ],
+   "c": 3,
+   "e": "Aladdín, cantada por Jazmín y Aladdín en la alfombra mágica. Ganó el Óscar a la Mejor Canción Original en 1993."
+  },
+  {
+   "q": "¿Qué película de Pixar fue la primera del estudio en ganar el Óscar a la Mejor Película de Animación?",
+   "o": [
+    "Los Increíbles",
+    "Buscando a Nemo",
+    "Toy Story",
+    "Monsters, Inc."
+   ],
+   "c": 1,
+   "e": "La categoría comenzó en 2001 y Shrek se llevó el primer premio. Buscando a Nemo lo ganó por 2003, la primera victoria de Pixar."
+  },
+  {
+   "q": "¿Cómo se llama el perro mascota de Mickey Mouse?",
+   "o": [
+    "Figaro",
+    "Pluto",
+    "Oswald",
+    "Goofy"
+   ],
+   "c": 1,
+   "e": "Pluto es el perro. Goofy es un personaje aparte que también es similar a un perro, una distinción que las películas nunca han explicado."
+  },
+  {
+   "q": "¿Cómo se llaman los tres sobrinos del Pato Donald?",
+   "o": [
+    "Dewey, Louie y Dooley",
+    "Huey, Dewey y Louie",
+    "Huey, Louie y Dewey",
+    "Hewey, Dewey y Louie"
+   ],
+   "c": 1,
+   "e": "Huey, Dewey y Louie, en ese orden — rojo, azul y verde. Sus nombres completos son Hubert, Deuteronomy y Louis."
+  },
+  {
+   "q": "¿Cómo se llamaba el hermano de Walt Disney, quien cofundó el estudio y lo dirigió tras la muerte de Walt?",
+   "o": [
+    "Roy O. Disney",
+    "Walt Disney Jr.",
+    "Roy E. Disney",
+    "Ub Iwerks"
+   ],
+   "c": 0,
+   "e": "Roy O. Disney era la mitad empresarial de la sociedad e impulsó el parque de Florida tras la muerte de Walt en 1966."
+  }
+ ],
+ "about": "Disney films",
+ "lang": "es"
+}

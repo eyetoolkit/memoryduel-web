@@ -1,0 +1,301 @@
+{
+ "slug": "movies",
+ "title": "Film-Quiz — 20 Fragen zu Regisseuren, Schauspielern und Zitaten",
+ "desc": "Film-Quiz mit 20 Fragen: Wer hat Regie geführt, wer hat gespielt und aus welchem Film stammt das Zitat? Antworten werden auf der Seite erklärt, keine Anmeldung nötig.",
+ "eyebrow": "film-quiz",
+ "crumb": "Filme",
+ "h1": "Film-Quiz",
+ "intro": [
+  "Filmwissen teilt sich in drei Arten von Erinnerung, und dieses Quiz prüft alle drei. Da ist die Regie-Frage — wer hinter der Kamera saß. Da ist die Besetzungs-Frage — wer davor stand. Und da ist die Zitat-Frage, bei der vier Worte genügen, um einen ganzen Film zu verorten.",
+  "Die Fragen vermeiden Erscheinungsjahre und Kinokasse-Einnahmen, denn das sind die Fakten, die veralten und über die man sich streitet. Übrig bleibt das, was man entweder weiß oder nicht: Han Solos Schiff, der erste vollständig computeranimierte Spielfilm, der Schauspieler, der posthum einen Oscar für einen Batman-Film gewann.",
+  "Die vollständige Lösungsübersicht findet sich unterhalb des Quiz, gefolgt von den Themen der zwanzig Fragen und kurzen Antworten auf die Fragen, nach denen Menschen bei diesen Filmen am häufigsten suchen."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Mach das Film-Quiz",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Nichts hier hängt von einer Zahl ab, die sich ändert. Keine Budgets, keine Rekord-Einnahmen, kein „erfolgreichster Film aller Zeiten“ — diese Antworten wechseln alle paar Jahre und lassen ein Quiz kaputt wirken, wenn sie es tun.",
+  "Die schwere Spur setzt auf Handwerk statt Ruhm: wer einen Film tatsächlich inszeniert hat, von dem man annimmt, dass jemand anderes Regie führte, und in welchem Jahr ein Zitat zum ersten Mal fiel — nicht, welcher Film am häufigsten zitiert wird."
+ ],
+ "covers": [
+  "Regisseure und ihre Signature-Filme: Tarantino, Spielberg, Cameron, Nolan, Jackson, Hitchcock und die Wachowskis.",
+  "Besetzung: Wer spielte Jack Dawson, Hermine Granger, den T-800, James Bond 2006 und den Joker 2008.",
+  "Zitate und ihre Herkunft — „Life is like a box of chocolates“ und „Here's looking at you, kid“.",
+  "Meilensteine: der erste vollständig computeranimierte Spielfilm und der Film, dem die Erfindung des Sommer-Blockbusters zugeschrieben wird.",
+  "Franchise-Wissen: Han Solos Schiff, der Star-Wars-Film mit der berühmten Enthüllung und das Studio hinter Toy Story."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Wer führte Regie bei Pulp Fiction?",
+   "Quentin Tarantino, 1994. Es war sein zweiter Spielfilm nach Reservoir Dogs und gewann die Goldene Palme in Cannes."
+  ],
+  [
+   "Welcher Film verwendete erstmals Computeranimation für einen kompletten Spielfilm?",
+   "Toy Story, veröffentlicht von Pixar 1995. Alle früheren animierten Spielfilme wurden von Hand gezeichnet oder Bild für Bild gefilmt."
+  ],
+  [
+   "Wer spielte den Joker in The Dark Knight?",
+   "Heath Ledger, der posthum einen Oscar für die Rolle gewann. Er starb im Januar 2008, vor der Veröffentlichung des Films."
+  ],
+  [
+   "Wer führte Regie bei der Herr-der-Ringe-Trilogie?",
+   "Peter Jackson, der alle drei Filme zusammen in Neuseeland drehte. Die Trilogie wurde zwischen 2001 und 2003 veröffentlicht."
+  ],
+  [
+   "Wie heißt Han Solos Raumschiff?",
+   "Der Millennium Falke, ein modifizierter YT-1300-Frachter. Er erscheint erstmals in Eine neue Hoffnung und hat angeblich den Kessel-Run in weniger als zwölf Parsecs geschafft."
+  ]
+ ],
+ "related": [
+  [
+   "film",
+   "Film",
+   ""
+  ],
+  [
+   "harry-potter",
+   "Harry Potter",
+   "22 Fragen"
+  ],
+  [
+   "tv-shows",
+   "TV-Serien",
+   ""
+  ],
+  [
+   "marvel",
+   "Marvel",
+   "20 Fragen"
+  ]
+ ],
+ "qz_t": "Movie Quiz",
+ "items": [
+  {
+   "q": "Wer führte Regie bei dem Film Pulp Fiction von 1994?",
+   "o": [
+    "Martin Scorsese",
+    "David Fincher",
+    "Quentin Tarantino",
+    "Coen-Brüder"
+   ],
+   "c": 2,
+   "e": "Pulp Fiction war Tarantinos zweiter Spielfilm und gewann die Goldene Palme in Cannes, bevor er zum Kult-Referenzpunkt wurde."
+  },
+  {
+   "q": "Welcher Steven-Spielberg-Film von 1975 wird die Erfindung des Sommer-Blockbusters zugeschrieben?",
+   "o": [
+    "Der weiße Hai",
+    "Unheimliche Begegnung der dritten Art",
+    "Jäger des verlorenen Schatzes",
+    "E.T."
+   ],
+   "c": 0,
+   "e": "Der weiße Hai startete im Sommer 1975 breit in den Kinos und bewies, dass ein Film den Großteil seines Geldes in wenigen Wochen statt über Monate verdienen kann."
+  },
+  {
+   "q": "Wer führte Regie bei Avatar, erschienen 2009?",
+   "o": [
+    "James Cameron",
+    "Peter Jackson",
+    "Ridley Scott",
+    "Christopher Nolan"
+   ],
+   "c": 0,
+   "e": "James Cameron schrieb und inszenierte Avatar und kehrte Jahrzehnte später für die Fortsetzungen zurück, nachdem er die Unterwasser-Capture-Technologie entwickelt hatte."
+  },
+  {
+   "q": "Wer führte Regie bei Inception, erschienen 2010?",
+   "o": [
+    "Christopher Nolan",
+    "Darren Aronofsky",
+    "Alfonso Cuarón",
+    "Denis Villeneuve"
+   ],
+   "c": 0,
+   "e": "Inception wurde von Christopher Nolan geschrieben und inszeniert, der die Idee ein Jahrzehnt zuvor pitched, bevor er sie umsetzen konnte."
+  },
+  {
+   "q": "In welchem Film fällt der Satz „Life is like a box of chocolates“?",
+   "o": [
+    "Rain Man",
+    "Forrest Gump",
+    "Die Verurteilten",
+    "Big"
+   ],
+   "c": 1,
+   "e": "Tom Hanks sagt ihn als Forrest auf einer Parkbank. Der Satz wird oft falsch zitiert als „Life is a box of chocolates“."
+  },
+  {
+   "q": "Wer spielte Jack Dawson im Film Titanic von 1997?",
+   "o": [
+    "Leonardo DiCaprio",
+    "Matt Damon",
+    "Johnny Depp",
+    "Brad Pitt"
+   ],
+   "c": 0,
+   "e": "Leonardo DiCaprio spielte Jack an der Seite von Kate Winslets Rose. Matthew McConaughey gehörte zu den Kandidaten für die Rolle."
+  },
+  {
+   "q": "Wer führte Regie bei der Herr-der-Ringe-Trilogie?",
+   "o": [
+    "Guillermo del Toro",
+    "Ridley Scott",
+    "George Lucas",
+    "Peter Jackson"
+   ],
+   "c": 3,
+   "e": "Peter Jackson drehte alle drei Filme in einer einzigen durchgehenden Produktion in Neuseeland zwischen 1999 und 2000."
+  },
+  {
+   "q": "Welcher Film gewann bei der Oscar-Verleihung 1995 den Preis für den Besten Film (Jahrgang 1994)?",
+   "o": [
+    "Die Verurteilten",
+    "Pulp Fiction",
+    "Quiz Show",
+    "Forrest Gump"
+   ],
+   "c": 3,
+   "e": "Forrest Gump holte den Preis als Bester Film. Pulp Fiction gewann das Drehbuch-Oscar für das Originaldrehbuch, unterlag aber in der Hauptkategorie."
+  },
+  {
+   "q": "Wer spielte den T-800 im Film The Terminator von 1984?",
+   "o": [
+    "Sylvester Stallone",
+    "Dolph Lundgren",
+    "Jean-Claude Van Damme",
+    "Arnold Schwarzenegger"
+   ],
+   "c": 3,
+   "e": "Arnold Schwarzenegger spielte den Terminator. Cameron erwog O. J. Simpson für die Rolle, verwarf die Idee aber, weil das Publikum ihn seiner Meinung nach zu sehr mochte, um ihn als skrupellosen Killer zu akzeptieren."
+  },
+  {
+   "q": "Wer spielte James Bond in Casino Royale, erschienen 2006?",
+   "o": [
+    "Sean Connery",
+    "Timothy Dalton",
+    "Daniel Craig",
+    "Pierce Brosnan"
+   ],
+   "c": 2,
+   "e": "Daniel Craigs erster Bond-Film war ein Reboot der Reihe und eröffnete mit dem Schwarz-Weiß-Badezimmerkampf, der seine Version prägte."
+  },
+  {
+   "q": "Wie heißt Han Solos Raumschiff in Star Wars?",
+   "o": [
+    "Millennium Falke",
+    "Tantive IV",
+    "Naboo Royal",
+    "Slave I"
+   ],
+   "c": 0,
+   "e": "Der Millennium Falke ist ein stark modifizierter YT-1300-Frachter. Der Satz mit den „zwölf Parsecs“ ist ein berühmter Einheiten-Fehler — ein Parsec misst Entfernung, nicht Zeit — den spätere Geschichten als kürzere Route statt schnelleres Schiff erklärten."
+  },
+  {
+   "q": "In welchem Star-Wars-Film enthüllt Darth Vader, dass er Lukes Vater ist?",
+   "o": [
+    "Eine neue Hoffnung",
+    "Das Imperium schlägt zurück",
+    "Die Rückkehr der Jedi-Ritter",
+    "Die Rache der Sith"
+   ],
+   "c": 1,
+   "e": "Die Enthüllung kommt am Ende von Das Imperium schlägt zurück, einem Film, der den Großteil seiner Laufzeit damit verbringt, die Helden zu trennen."
+  },
+  {
+   "q": "Wer führte Regie bei Matrix, erschienen 1999?",
+   "o": [
+    "Alex Proyas",
+    "Paul Verhoeven",
+    "Die Wachowskis",
+    "Luc Besson"
+   ],
+   "c": 2,
+   "e": "Lana und Lilly Wachowski schrieben und inszenierten den Film. Sie pitchten die Idee mit einem Comic-Storyboard, bevor jemand sie finanzieren wollte."
+  },
+  {
+   "q": "Welches Studio produzierte Toy Story, den ersten vollständig computeranimierten Spielfilm?",
+   "o": [
+    "DreamWorks",
+    "Pixar",
+    "Disney",
+    "Illumination"
+   ],
+   "c": 1,
+   "e": "Toy Story war Pixars erster Spielfilm, erschienen 1995. Disney vertrieb ihn und kaufte das Studio später vollständig."
+  },
+  {
+   "q": "Wer spielte den Joker in The Dark Knight, erschienen 2008?",
+   "o": [
+    "Heath Ledger",
+    "Jack Nicholson",
+    "Joaquin Phoenix",
+    "Jared Leto"
+   ],
+   "c": 0,
+   "e": "Heath Ledger gewann posthum einen Oscar für die Rolle. Er starb im Januar 2008, sechs Monate vor dem Kinostart."
+  },
+  {
+   "q": "In welchem Film fällt der Satz „Here's looking at you, kid“?",
+   "o": [
+    "Vom Winde verweht",
+    "Casablanca",
+    "Die Spur des Falken",
+    "Berüchtigt"
+   ],
+   "c": 1,
+   "e": "Humphrey Bogart sagt ihn zu Ingrid Bergman in Casablanca. Bogart behauptete, der Satz stamme aus einer Redewendung am Pokertisch, obwohl er im Drehbuch der Drehbuchautoren auftaucht."
+  },
+  {
+   "q": "Wer führte Regie bei dem Film Psycho von 1960?",
+   "o": [
+    "Alfred Hitchcock",
+    "Orson Welles",
+    "Fritz Lang",
+    "Billy Wilder"
+   ],
+   "c": 0,
+   "e": "Hitchcock drehte Psycho mit einem Fernseh-Budget und bestand darauf, dass Kinos niemanden nach Filmbeginn einließen, um die Duschszene zu schützen."
+  },
+  {
+   "q": "Welche Schauspielerin spielte Hermine Granger in den Harry-Potter-Filmen?",
+   "o": [
+    "Emma Watson",
+    "Emma Stone",
+    "Keira Knightley",
+    "Carey Mulligan"
+   ],
+   "c": 0,
+   "e": "Emma Watson spielte Hermine in allen acht Filmen, beginnend 2001, als sie elf Jahre alt war."
+  },
+  {
+   "q": "Wer spielte Vito Corleone in Der Pate, erschienen 1972?",
+   "o": [
+    "Al Pacino",
+    "James Caan",
+    "Robert De Niro",
+    "Marlon Brando"
+   ],
+   "c": 3,
+   "e": "Marlon Brando spielte den älteren Vito; Robert De Niro spielte dieselbe Figur als junger Mann in Teil II und gewann dafür ebenfalls einen Oscar."
+  },
+  {
+   "q": "Wer führte Regie bei Citizen Kane, erschienen 1941?",
+   "o": [
+    "Orson Welles",
+    "John Ford",
+    "Frank Capra",
+    "Howard Hawks"
+   ],
+   "c": 0,
+   "e": "Citizen Kane war Orson Welles' erster Spielfilm, gedreht mit 25 Jahren, nachdem er vom Radio und Theater gekommen war."
+  }
+ ],
+ "about": "Movie trivia",
+ "lang": "de"
+}

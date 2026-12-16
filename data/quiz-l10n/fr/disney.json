@@ -1,0 +1,301 @@
+{
+ "slug": "disney",
+ "title": "Quiz Disney — 20 questions sur les films, les personnages et les studios",
+ "desc": "Quiz Disney de 20 questions : le premier long-métrage d'animation, le premier dessin animé de Mickey, et le film qui a valu au studio son premier Oscar d'animation. Chaque réponse est expliquée.",
+ "eyebrow": "quiz d'animation",
+ "crumb": "Disney",
+ "h1": "Quiz Disney",
+ "intro": [
+  "Les anecdotes sur Disney ont une propriété utile que la plupart des anecdotes n'ont pas : les réponses sont vérifiables, car le studio conserve ses propres archives et les dates de sortie sont documentées au jour près. Ce quiz évite donc les opinions et s'en tient aux faits.",
+  "Vingt questions couvrant les longs-métrages d'animation, les personnages et les décisions commerciales qui ont façonné les deux — le dessin animé de 1928 qui a fait connaître Mickey, le long-métrage de 1937 que tout le monde prédisait comme la faillite du studio, l'acquisition de 2006 qui a intégré Pixar.",
+  "Le corrigé complet se trouve sous le quiz, suivi de ce que les vingt questions couvrent et de brèves réponses aux questions sur Disney les plus recherchées."
+ ],
+ "stats": [
+  "20 questions",
+  "every answer explained",
+  "7 easy · 7 medium · 6 hard"
+ ],
+ "playHeading": "Faites le quiz Disney",
+ "coversTitle": "Ce que couvre ce quiz",
+ "coversProse": [
+  "Les questions supposent que vous avez vu les films plutôt que lu des articles à leur sujet, c'est pourquoi il n'y a aucun chiffre de box-office. Quand un fait concerne une date, c'est une date qui fait réellement partie de l'histoire — 1928, 1937, 1955, 2006.",
+  "Quelques questions sont volontairement plus difficiles que ce qu'un quiz familial propose habituellement. Les questions sur les personnages utilisent notamment les paires trompeuses — Pluto et Dingo, Minnie et Daisy — car ce sont là qu'une mauvaise réponse donnée avec assurance se cache."
+ ],
+ "covers": [
+  "Les premières fois : le premier dessin animé de Mickey Mouse, le premier long-métrage d'animation, et le premier parc à thème Disney.",
+  "Les personnages et leur univers : Simba, Ariel, Olaf, Rémy, Buzz l'Éclair, Pluto et les trois neveux canards.",
+  "Les chansons liées à des films précis — « Let It Go » et « A Whole New World » — et qui les chante.",
+  "L'histoire du studio : l'acquisition de Pixar en 2006, et le premier film Pixar à remporter l'Oscar du meilleur film d'animation.",
+  "Les personnes derrière le nom : Walt Disney, son frère Roy, et ce que chacun d'eux dirigeait réellement."
+ ],
+ "faqTitle": "Questions fréquentes",
+ "faq": [
+  [
+   "Quel a été le premier long-métrage d'animation de Disney ?",
+   "Blanche-Neige et les Sept Nains, sorti en décembre 1973. Pendant sa production, il était surnommé la « Folie de Disney » car l'industrie s'attendait à l'échec d'un dessin animé en long-métrage."
+  ],
+  [
+   "Quand Mickey Mouse est-il apparu pour la première fois ?",
+   "Dans Steamboat Willie, sorti en novembre 1928. C'était le premier dessin animé avec son synchronisé à être largement distribué, et il a fait la réputation du personnage comme du studio."
+  ],
+  [
+   "Quand Disney a-t-il acheté Pixar ?",
+   "En 2006, dans une transaction entièrement en actions qui a fait de Steve Jobs le premier actionnaire individuel de Disney. Pixar était distribué par Disney depuis Toy Story en 1995."
+  ],
+  [
+   "Où se trouvait le premier parc à thème Disney ?",
+   "À Anaheim, en Californie, ouvert en juillet 1955. Walt Disney World en Floride a suivi en 1971, après la mort de Walt, et a été dirigé par son frère Roy."
+  ],
+  [
+   "Combien de nains y a-t-il dans Blanche-Neige ?",
+   "Sept. Leurs noms ont été arrêtés après une longue liste de candidats rejetés, et leur nombre a été choisi pour que les animateurs puissent garder chacun distinct."
+  ]
+ ],
+ "related": [
+  [
+   "movies",
+   "Cinéma",
+   "20 questions"
+  ],
+  [
+   "film",
+   "Films",
+   ""
+  ],
+  [
+   "marvel",
+   "Marvel",
+   "20 questions"
+  ],
+  [
+   "harry-potter",
+   "Harry Potter",
+   "22 questions"
+  ]
+ ],
+ "qz_t": "Disney Quiz",
+ "items": [
+  {
+   "q": "Quel a été le premier long-métrage d'animation de Disney ?",
+   "o": [
+    "Blanche-Neige et les Sept Nains",
+    "Pinocchio",
+    "Fantasia",
+    "Bambi"
+   ],
+   "c": 0,
+   "e": "Blanche-Neige est sorti en décembre 1937 et a été surnommé la « Folie de Disney » pendant sa production car personne ne s'attendait à ce qu'un dessin animé en long-métrage réussisse."
+  },
+  {
+   "q": "Dans quel dessin animé de 1928 Mickey Mouse est-il apparu pour la première fois ?",
+   "o": [
+    "Fantasia",
+    "Steamboat Willie",
+    "Plane Crazy",
+    "The Gallopin' Gaucho"
+   ],
+   "c": 1,
+   "e": "Steamboat Willie a été le premier dessin animé de Mickey sorti avec son synchronisé, c'est pourquoi il est considéré comme ses débuts même si Plane Crazy avait été produit plus tôt."
+  },
+  {
+   "q": "Dans quel film Disney figure la chanson « Let It Go » ?",
+   "o": [
+    "Encanto",
+    "Raiponce",
+    "Moana",
+    "La Reine des neiges"
+   ],
+   "c": 3,
+   "e": "La Reine des neiges, sorti en 2013. La chanson a remporté l'Oscar de la meilleure chanson originale et est devenue le moteur commercial du film."
+  },
+  {
+   "q": "Où Walt Disney a-t-il ouvert son premier parc à thème en 1955 ?",
+   "o": [
+    "Burbank, Californie",
+    "Anaheim, Californie",
+    "Tokyo",
+    "Orlando, Floride"
+   ],
+   "c": 1,
+   "e": "Disneyland a ouvert à Anaheim en juillet 1955. Le complexe de Floride est arrivé en 1971, cinq ans après la mort de Walt Disney."
+  },
+  {
+   "q": "Dans quel film figure le lionceau Simba ?",
+   "o": [
+    "Bambi",
+    "Le Livre de la jungle",
+    "Tarzan",
+    "Le Roi Lion"
+   ],
+   "c": 3,
+   "e": "Le Roi Lion est sorti en 1994 et a été le premier long-métrage du studio bâti sur une histoire originale plutôt que sur un conte existant."
+  },
+  {
+   "q": "Combien de nains apparaissent dans Blanche-Neige ?",
+   "o": [
+    "Huit",
+    "Cinq",
+    "Six",
+    "Sept"
+   ],
+   "c": 3,
+   "e": "Sept. Leur nombre a été maintenu à sept pour que chacun puisse avoir une personnalité distincte et reconnaissable à l'écran."
+  },
+  {
+   "q": "De quelle ville vient la princesse Jasmine ?",
+   "o": [
+    "Atlantica",
+    "Agrabah",
+    "Corona",
+    "Arendelle"
+   ],
+   "c": 1,
+   "e": "Jasmine vient de la ville fictive d'Agrabah dans Aladdin. Arendelle est celle de La Reine des neiges et Atlantica celle de La Petite Sirène."
+  },
+  {
+   "q": "Quel film a fait découvrir Buzz l'Éclair ?",
+   "o": [
+    "1001 pattes",
+    "Cars",
+    "Toy Story",
+    "Monstres et Cie"
+   ],
+   "c": 2,
+   "e": "Buzz est apparu dans Toy Story en 1995, le premier long-métrage entièrement réalisé en animation par ordinateur."
+  },
+  {
+   "q": "Comment s'appelle la sirène de La Petite Sirène ?",
+   "o": [
+    "Eric",
+    "Aurore",
+    "Ariel",
+    "Belle"
+   ],
+   "c": 2,
+   "e": "Ariel est la sirène ; Eric est le prince qu'elle sauve. Aurore est celle de La Belle au bois dormant et Belle celle de La Belle et la Bête."
+  },
+  {
+   "q": "Quel film Disney est basé sur une légende chinoise racontant l'histoire d'une femme qui prend la place de son père dans l'armée ?",
+   "o": [
+    "Moana",
+    "Raya et le Dernier Dragon",
+    "Mulan",
+    "Pocahontas"
+   ],
+   "c": 2,
+   "e": "Mulan est tirée de la Ballade de Mulan. Le film de 1998 a considérablement « disneyfié » l'histoire, et le remake de 2020 est revenu vers l'originale."
+  },
+  {
+   "q": "Quel genre d'animal est Dumbo ?",
+   "o": [
+    "Un éléphant",
+    "Un cerf",
+    "Un kangourou",
+    "Une souris"
+   ],
+   "c": 0,
+   "e": "Dumbo est un éléphanteau dont les oreilles démesurées lui permettent de voler. Le film dure à peine 64 minutes, l'un des plus courts longs-métrages Disney."
+  },
+  {
+   "q": "Comment s'appelle le bonhomme de neige de La Reine des neiges ?",
+   "o": [
+    "Kristoff",
+    "Olaf",
+    "Sven",
+    "Marshmallow"
+   ],
+   "c": 1,
+   "e": "Olaf est le bonhomme de neige. Sven est le renne, Kristoff le récolteur de glace, et Marshmallow le géant gardien de neige."
+  },
+  {
+   "q": "Dans Ratatouille, comment s'appelle le rat qui veut cuisiner ?",
+   "o": [
+    "Émile",
+    "Gusteau",
+    "Linguini",
+    "Rémy"
+   ],
+   "c": 3,
+   "e": "Rémy est le rat. Émile est son frère, Gusteau le chef décédé, et Linguini l'humain par lequel il agit."
+  },
+  {
+   "q": "Qui est la petite amie de Mickey Mouse ?",
+   "o": [
+    "Clarabelle Cow",
+    "Minnie Mouse",
+    "Peg-Leg Pete",
+    "Daisy Duck"
+   ],
+   "c": 1,
+   "e": "Minnie est présente dans les dessins animés depuis 1928. Daisy Duck est la compagne de Donald, c'est la paire que les gens confondent."
+  },
+  {
+   "q": "Quel studio Disney a-t-il acquis en 2006 ?",
+   "o": [
+    "DreamWorks",
+    "Pixar",
+    "Lucasfilm",
+    "Marvel"
+   ],
+   "c": 1,
+   "e": "Disney a acheté Pixar en 2006, puis Marvel en 2009 et Lucasfilm en 2012. L'ordre compte si l'on vous demande lequel est venu en premier."
+  },
+  {
+   "q": "Dans quel film figure la chanson « A Whole New World » ?",
+   "o": [
+    "Pocahontas",
+    "Le Roi Lion",
+    "La Belle et la Bête",
+    "Aladdin"
+   ],
+   "c": 3,
+   "e": "Aladdin, chantée par Jasmine et Aladdin sur le tapis volant. Elle a remporté l'Oscar de la meilleure chanson originale en 1993."
+  },
+  {
+   "q": "Quel film Pixar a été le premier du studio à remporter l'Oscar du meilleur film d'animation ?",
+   "o": [
+    "Les Indestructibles",
+    "Le Monde de Nemo",
+    "Toy Story",
+    "Monstres et Cie"
+   ],
+   "c": 1,
+   "e": "La catégorie a été créée en 2001 et Shrek a remporté le premier trophée. Le Monde de Nemo l'a obtenu pour 2003, la première victoire de Pixar."
+  },
+  {
+   "q": "Comment s'appelle le chien de compagnie de Mickey Mouse ?",
+   "o": [
+    "Figaro",
+    "Pluto",
+    "Oswald",
+    "Dingo"
+   ],
+   "c": 1,
+   "e": "Pluto est le chien. Dingo est un personnage distinct qui ressemble aussi à un chien, une distinction que les films n'ont jamais expliquée."
+  },
+  {
+   "q": "Comment s'appellent les trois neveux de Donald Duck ?",
+   "o": [
+    "Dewey, Louie et Dooley",
+    "Riri, Fifi et Loulou",
+    "Huey, Louie et Dewey",
+    "Hewey, Dewey et Louie"
+   ],
+   "c": 1,
+   "e": "Riri, Fifi et Loulou — en anglais Huey, Dewey et Louie, dans cet ordre : rouge, bleu et vert. Leurs prénoms complets sont Hubert, Deuteronomy et Louis."
+  },
+  {
+   "q": "Comment s'appelait le frère de Walt Disney, qui a co-fondé le studio et l'a dirigé après la mort de Walt ?",
+   "o": [
+    "Roy O. Disney",
+    "Walt Disney Jr.",
+    "Roy E. Disney",
+    "Ub Iwerks"
+   ],
+   "c": 0,
+   "e": "Roy O. Disney était la partie commerçante du duo et a mené à bien le parc de Floride après la mort de Walt en 1966."
+  }
+ ],
+ "about": "Disney films",
+ "lang": "fr"
+}
