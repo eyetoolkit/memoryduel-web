@@ -94,7 +94,9 @@ const $ = (s, r) => (r || document).querySelector(s);
         const c = j && ((j.data && j.data.counts) || j.counts);
         if (!c || typeof c !== 'object') return;
         const total = Object.values(c).reduce((a, b) => a + (Number(b) || 0), 0);
-        if (total > 0) el.innerHTML = total.toLocaleString('en-US') + '<span>+</span>';
+        // 2026-12-16：取整到千位，与首页文案 / meta / /quiz/ 的 "66,000+" 单一写法对齐；
+        // 否则 Hero 动态显示 66,359+、正文写 66,000+，同一屏又会出现两个数字。
+        if (total > 0) el.innerHTML = (Math.floor(total / 1000) * 1000).toLocaleString('en-US') + '<span>+</span>';
       })
       .catch(() => { /* 保留静态兜底 */ });
   }
