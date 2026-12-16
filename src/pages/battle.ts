@@ -158,6 +158,34 @@ function flushTiers() {
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T | null;
 
+/* i18n（2026-12-16）：静态节点走 data-i18n，动态文案走 T()。
+   第四参 fallback 保证词典未加载/缺键时仍显示英文而不是裸 key。 */
+function T(key: string, vars?: Record<string, string | number>, fb?: string): string {
+  const i = (window as any).i18n;
+  if (i && typeof i.t === 'function') {
+    try {
+      const v = i.t(key, vars || {}, null, fb ?? key);
+      if (v && v !== key) return v;
+    } catch { /* fall through to English */ }
+  }
+  return fb ?? key;
+}
+
+/** 等 i18n 词典就绪（最多等 1.2s，超时按当前状态继续，不阻塞开局） */
+function whenI18nReady(): Promise<void> {
+  return new Promise((resolve) => {
+    const ready = () => {
+      const st = document.documentElement.getAttribute('data-i18n-ready');
+      return st === 'true' || st === 'error';
+    };
+    if (ready()) return resolve();
+    let done = false;
+    const fin = () => { if (!done) { done = true; resolve(); } };
+    window.addEventListener('i18n:ready', fin, { once: true });
+    setTimeout(fin, 1200);
+  });
+}
+
 function show(elId: string) {
   document.querySelectorAll<HTMLElement>('.bd-card').forEach((c) => (c.hidden = true));
   $(elId)?.removeAttribute('hidden');
@@ -209,7 +237,7 @@ function renderQuestion(q: Question, idx: number) {
   const qEl = $<HTMLHeadingElement>('bd-question');
   const optsEl = $<HTMLDivElement>('bd-options');
   const fbEl = $<HTMLDivElement>('bd-feedback');
-  if (headEl) headEl.textContent = `Q ${idx + 1} / ${TOTAL}`;
+  if (headEl) headEl.textContent = T('bd.progress', { n: idx + 1, total: TOTAL }, `Q ${idx + 1} / ${TOTAL}`);
   if (qEl) qEl.textContent = qText(q, curLang());
   if (fbEl) { fbEl.textContent = ''; fbEl.className = 'bd-feedback'; }
   if (optsEl) optsEl.innerHTML = '';
@@ -218,11 +246,11 @@ function renderQuestion(q: Question, idx: number) {
   // 倒计时
   let remaining = SECS_PER_Q;
   const tEl = $<HTMLSpanElement>('bd-timer');
-  if (tEl) tEl.textContent = `${remaining}s`;
+  if (tEl) tEl.textContent = T('bd.seconds', { n: remaining }, `${remaining}s`);
   clearTimer();
   timerHandle = window.setInterval(() => {
     remaining -= 1;
-    if (tEl) tEl.textContent = `${remaining}s`;
+    if (tEl) tEl.textContent = T('bd.seconds', { n: remaining }, `${remaining}s`);
     if (remaining <= 0) {
       clearTimer();
       onAnswer(false);          // 超时算错
@@ -317,12 +345,13 @@ function onAnswer(correct: boolean, chosenIdx = -1, correctIdx = -1, opts: strin
   const fb = $<HTMLDivElement>('bd-feedback');
   if (fb) {
     const head = correct
-      ? '✓ Correct'
+      ? T('bd.correct', undefined, '✓ Correct')
       : chosenIdx < 0
-        ? '⏱ Time up'
-        : '✗ Not quite';
+        ? T('bd.time_up', undefined, '⏱ Time up')
+        : T('bd.wrong', undefined, '✗ Not quite');
+    const answerText = correctIdx >= 0 && opts[correctIdx] !== undefined ? escHtml(String(opts[correctIdx])) : '';
     const answer = !correct && correctIdx >= 0 && opts[correctIdx] !== undefined
-      ? `<div class="bd-fb-answer">The answer was <b>${escHtml(String(opts[correctIdx]))}</b></div>`
+      ? `<div class="bd-fb-answer">${T('bd.answer_was', { answer: answerText }, `The answer was <b>${answerText}</b>`)}</div>`
       : '';
     const ex = explain ? `<div class="bd-fb-explain">${escHtml(explain)}</div>` : '';
     fb.className = 'bd-feedback ' + (correct ? 'is-ok' : 'is-bad');
@@ -368,19 +397,19 @@ function finish() {
   const scoreEl = $<HTMLParagraphElement>('bd-result-score');
   const detailEl = $<HTMLParagraphElement>('bd-result-detail');
   const pct = Math.round((solvedCount / TOTAL) * 100);
-  if (scoreEl) scoreEl.textContent = `${solvedCount} / ${TOTAL} correct`;
+  if (scoreEl) scoreEl.textContent = T('bd.score', { n: solvedCount, total: TOTAL }, `${solvedCount} / ${TOTAL} correct`);
   if (detailEl) {
     if (roomCode) {
       // 课堂局：保留教师视角文案
       detailEl.textContent = pass
-        ? `Pass · ${pct}% · Your teacher will see this result.`
-        : `Below threshold (${pct}%) · Keep practicing!`;
+        ? T('bd.class_pass', { pct }, `Pass · ${pct}% · Your teacher will see this result.`)
+        : T('bd.class_fail', { pct }, `Below threshold (${pct}%) · Keep practicing!`);
     } else {
       // 公开自由局：🔴 绝不能出现 "Your teacher" —— 公开访客没有教师，
       // 那句话在投放落地页上既假又劝退。
       detailEl.textContent = pass
-        ? `${pct}% · Sharp. Try to beat it.`
-        : `${pct}% · Play again and beat it.`;
+        ? T('bd.free_pass', { pct }, `${pct}% · Sharp. Try to beat it.`)
+        : T('bd.free_fail', { pct }, `${pct}% · Play again and beat it.`);
     }
   }
 
@@ -392,12 +421,14 @@ function finish() {
     } else {
       const items = roundRecords.map((r) => {
         const mark = r.correct ? '✅' : (r.chosenIdx < 0 ? '⏱' : '❌');
+        const picked = escHtml(r.chosenText);
+        const rightText = escHtml(r.correctText);
         const your = r.chosenIdx < 0
-          ? '<span class="bd-rv-miss">No answer</span>'
-          : `You: <b>${escHtml(r.chosenText)}</b>`;
+          ? `<span class="bd-rv-miss">${T('bd.no_answer', undefined, 'No answer')}</span>`
+          : T('bd.you', { answer: picked }, `You: <b>${picked}</b>`);
         const right = r.correct || !r.correctText
           ? ''
-          : `<div class="bd-rv-right">Answer: <b>${escHtml(r.correctText)}</b></div>`;
+          : `<div class="bd-rv-right">${T('bd.answer_line', { answer: rightText }, `Answer: <b>${rightText}</b>`)}</div>`;
         const ex = r.explain ? `<div class="bd-rv-ex">${escHtml(r.explain)}</div>` : '';
         const secs = r.ms > 0 ? ` · ${(r.ms / 1000).toFixed(1)}s` : '';
         return `<li><div class="bd-rv-q">${mark} #${r.idx + 1}${secs} — ${escHtml(r.question)}</div>` +
@@ -411,6 +442,7 @@ function finish() {
 }
 
 async function bootstrap() {
+  await whenI18nReady();
   const ic = urlRoomCode();
   /* 2026-10-14：房码改为**可选**。
    * 原来没有 ?c= 就直接跳终局并提示「从教师邀请链接进入」—— 那是课堂场景的设计，
@@ -422,9 +454,11 @@ async function bootstrap() {
   if (roomCode) {
     const codeEl = $<HTMLSpanElement>('bd-code');
     if (codeEl) codeEl.textContent = roomCode;
+    const roomEl = $<HTMLSpanElement>('bd-room');
+    if (roomEl) roomEl.textContent = T('bd.room_label', undefined, 'Room — ');
   } else {
     const roomEl = $<HTMLSpanElement>('bd-room');
-    if (roomEl) roomEl.textContent = 'Free play';
+    if (roomEl) roomEl.textContent = T('bd.free_play', undefined, 'Free play');
   }
 
   // M3（2026-10-01）：classroom 邀请链接先弹代号（无房码的公开局不需要）
@@ -437,7 +471,7 @@ async function bootstrap() {
   if (!Q) {
     show('bd-result');
     const s = $<HTMLParagraphElement>('bd-result-score');
-    if (s) s.textContent = 'Quiz data failed to load — please refresh.';
+    if (s) s.textContent = T('bd.quiz_fail', undefined, 'Quiz data failed to load — please refresh.');
     return;
   }
   try {
@@ -456,8 +490,8 @@ async function bootstrap() {
     show('bd-result');
     const s = $<HTMLParagraphElement>('bd-result-score');
     if (s) s.textContent = roomCode
-      ? `Question pool is short (${questions.length}/${TOTAL}) — please ask your teacher.`
-      : `Question pool is short (${questions.length}/${TOTAL}) — please try again later.`;
+      ? T('bd.pool_short_class', { n: questions.length, total: TOTAL }, `Question pool is short (${questions.length}/${TOTAL}) — please ask your teacher.`)
+      : T('bd.pool_short_free', { n: questions.length, total: TOTAL }, `Question pool is short (${questions.length}/${TOTAL}) — please try again later.`);
     return;
   }
 

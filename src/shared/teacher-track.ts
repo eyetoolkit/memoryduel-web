@@ -72,6 +72,18 @@ export interface RoundPayload {
   skills?: string[];   // G2.5-M1：技能标签（服务端白名单过滤）
 }
 
+/* i18n（2026-12-16）：弹窗文案走 bd.cls_* 键；字典未就绪时回退英文 */
+function Tt(key: string, fb?: string): string {
+  const i = (window as any).i18n;
+  if (i && typeof i.t === 'function') {
+    try {
+      const v = i.t(key, {}, null, fb ?? key);
+      if (v && v !== key) return v;
+    } catch { /* fall through */ }
+  }
+  return fb ?? key;
+}
+
 /* ─── 代号输入弹窗 ─── */
 let promptEl: HTMLDivElement | null = null;
 
@@ -107,12 +119,12 @@ export function ensureStudentCode(room: string): Promise<string | null> {
     wrap.className = 'mdcls-wrap';
     wrap.innerHTML = `
       <div class="mdcls-box">
-        <h3>Enter your class code</h3>
-        <p>Your teacher gave you a code (like <b>S07</b>). It's how your work gets counted — no name needed.</p>
+        <h3>${Tt('bd.cls_title', 'Enter your class code')}</h3>
+        <p>${Tt('bd.cls_desc', "Your teacher gave you a code (like <b>S07</b>). It's how your work gets counted — no name needed.")}</p>
         <input id="mdclsInput" maxlength="12" autocomplete="off" placeholder="S07" />
         <div class="mdcls-err" id="mdclsErr"></div>
-        <button id="mdclsOk">Start</button>
-        <button class="mdcls-skip" id="mdclsSkip">Skip for now</button>
+        <button id="mdclsOk">${Tt('bd.cls_start', 'Start')}</button>
+        <button class="mdcls-skip" id="mdclsSkip">${Tt('bd.cls_skip', 'Skip for now')}</button>
       </div>`;
     document.body.appendChild(wrap);
     promptEl = wrap as HTMLDivElement;
@@ -131,9 +143,9 @@ export function ensureStudentCode(room: string): Promise<string | null> {
 
     const submit = async () => {
       const code = input.value.trim().toUpperCase();
-      if (!code) { errEl.textContent = 'Please enter your code.'; return; }
+      if (!code) { errEl.textContent = Tt('bd.cls_empty', 'Please enter your code.'); return; }
       okBtn.disabled = true;
-      okBtn.textContent = 'Checking…';
+      okBtn.textContent = Tt('bd.cls_checking', 'Checking…');
       try {
         const res = await fetch('/api/teacher/join', {
           method: 'POST',
@@ -144,27 +156,27 @@ export function ensureStudentCode(room: string): Promise<string | null> {
         const j = await res.json().catch(() => ({}));
         if (!res.ok) {
           errEl.textContent = (j && j.error === 'room_not_found')
-            ? 'This room has expired — ask your teacher for a new link.'
-            : 'Could not join. Please check the code.';
+            ? Tt('bd.cls_room_expired', 'This room has expired — ask your teacher for a new link.')
+            : Tt('bd.cls_join_fail', 'Could not join. Please check the code.');
           okBtn.disabled = false;
-          okBtn.textContent = 'Start';
+          okBtn.textContent = Tt('bd.cls_start', 'Start');
           return;
         }
         if (j && j.ok === false) {
           errEl.textContent = j.reason === 'not_on_roster'
-            ? 'This code is not on the class list — check with your teacher.'
+            ? Tt('bd.cls_not_roster', 'This code is not on the class list — check with your teacher.')
             : j.reason === 'expired'
-              ? 'This assignment has closed — ask your teacher.'
-              : 'Not accepted. Check with your teacher.';
+              ? Tt('bd.cls_assignment_closed', 'This assignment has closed — ask your teacher.')
+              : Tt('bd.cls_not_accepted', 'Not accepted. Check with your teacher.');
           okBtn.disabled = false;
-          okBtn.textContent = 'Start';
+          okBtn.textContent = Tt('bd.cls_start', 'Start');
           return;
         }
         close(code);
       } catch {
-        errEl.textContent = 'Network error — try again.';
+        errEl.textContent = Tt('bd.cls_net_error', 'Network error — try again.');
         okBtn.disabled = false;
-        okBtn.textContent = 'Start';
+        okBtn.textContent = Tt('bd.cls_start', 'Start');
       }
     };
 

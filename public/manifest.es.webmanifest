@@ -1,7 +1,7 @@
 {
-  "name": "MemoryDuel - Juego de Entrenamiento de Memoria",
+  "name": "MemoryDuel - Duelo de Conocimiento",
   "short_name": "MemoryDuel",
-  "description": "Emparejar cartas y memoria de números para entrenar tu memoria. Sin registro, sin anuncios, registros locales.",
+  "description": "Duelos de conocimiento 1v1 gratis: diez preguntas, 15 segundos cada una, puntos según la velocidad. Entrena contra la IA, reto diario y quizzes por tema. Sin registro ni anuncios.",
   "lang": "es",
   "dir": "ltr",
   "start_url": "/?lang=es",
@@ -11,9 +11,24 @@
   "background_color": "#F4F5F9",
   "theme_color": "#F4F5F9",
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
     {
       "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ea580c'/%3E%3Ctext x='50' y='50' font-size='58' text-anchor='middle' dominant-baseline='central'%3E%F0%9F%A7%A0%3C/text%3E%3C/svg%3E",
       "sizes": "any",
