@@ -38,7 +38,9 @@ test('search: 覆盖磁盘上的每个 quiz 页，且不指向不存在的页面
     .readdirSync(QUIZ, { withFileTypes: true })
     .filter((e) => e.isDirectory() && e.name !== 'assets' && !e.name.startsWith('.'))
     .map((e) => e.name)
-    .filter((s) => fs.existsSync(pageOf(s)))
+    // Q1 回归修复（2026-12-17）：与 gen-search-index.mjs 同规则——
+    // 无 #qz-data 的分类聚合页是导航页，不进题干索引，也不计入覆盖集合。
+    .filter((s) => fs.existsSync(pageOf(s)) && fs.readFileSync(pageOf(s), 'utf8').includes('id="qz-data"'))
     .sort();
 
   const inIndex = docs.map((d) => d.s).sort();

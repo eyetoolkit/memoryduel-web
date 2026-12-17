@@ -1,7 +1,7 @@
 /**
  * N4: 16 个 featured quiz 的 de/es/fr 本地化页 + hreflang 互链 + sitemap 互链。
  * 纯静态断言：页面存在、lang/canonical 正确、hreflang 成环（en/de/es/fr/x-default）、
- * #qz-data 结构完整且选项下标合法、与英文页题量一致、sitemap-quiz.xml 收录 221 条。
+ * #qz-data 结构完整且选项下标合法、与英文页题量一致、sitemap-quiz.xml 收录题干页+本地化页+分类页（动态基线）。
  */
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -91,7 +91,14 @@ assert.equal(pageCount, SLUGS.length * LANGS.length, '本地化页数量应为 4
 const sm = read('public/sitemap-quiz.xml');
 assert.ok(sm.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"'), 'sitemap 缺 xhtml 命名空间');
 const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-assert.equal(locs.length, 221, `sitemap-quiz 应有 221 条 URL，实际 ${locs.length}`);
+// Q1 回归修复（2026-12-17）：分类聚合页（gen-category-pages.mjs 生成，包在
+// CATEGORY-PAGES 标记块内）会让总数从 221 增长。用动态基线：题干页/本地化页/hub
+// 的稳定部分 221 + 标记块内实际的分类页 URL 数，避免新增/删除分类页时再打破断言。
+const categoryBlock = sm.match(/<!-- CATEGORY-PAGES:START -->[\s\S]*?<!-- CATEGORY-PAGES:END -->/);
+const categoryUrlCount = categoryBlock
+  ? [...categoryBlock[0].matchAll(/<loc>([^<]+)<\/loc>/g)].length
+  : 0;
+assert.equal(locs.length, 221 + categoryUrlCount, `sitemap-quiz 应有 ${221 + categoryUrlCount} 条 URL（221 基线 + ${categoryUrlCount} 分类页），实际 ${locs.length}`);
 assert.equal(new Set(locs).size, locs.length, 'sitemap-quiz 存在重复 URL');
 for (const slug of SLUGS) {
   for (const l of ALL) assert.ok(locs.includes(urlOf(l, slug)), `sitemap 缺 ${urlOf(l, slug)}`);

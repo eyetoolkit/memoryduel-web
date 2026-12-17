@@ -143,6 +143,14 @@ function main() {
     }
     const html = fs.readFileSync(file, 'utf8');
 
+    // Q1 回归修复（2026-12-17）：分类聚合页（/quiz/<cat>/，由 gen-category-pages.mjs
+    // 生成）是导航页，没有 #qz-data、不含题干，本就不该进「按题干反查」的搜索索引。
+    // 用 qz-data 的有无作为语义边界——有题干才是题干页，没有则是分类/导航页。
+    if (!html.includes('id="qz-data"')) {
+      skipped.push(slug + ' (分类聚合页，无 qz-data)');
+      continue;
+    }
+
     const h1m = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
     const descM = html.match(/<meta name="description" content="([\s\S]*?)">/);
     const title = h1m ? clip(h1m[1]) : '';
