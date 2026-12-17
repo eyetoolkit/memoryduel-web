@@ -1361,7 +1361,8 @@
     "daily_t": "Reto diario",
     "daily_d": "Diez preguntas, un intento, el mismo set para todos. No pierdas tu racha.",
     "daily_cta": "Juega hoy →",
-    "nav_teachers": "Para docentes"
+    "nav_teachers": "Para docentes",
+    "qz_more": "Más temas"
   },
   "mm_privacy_40": "<strong>Recuento anónimo de visitas</strong>: además del análisis opcional basado en el consentimiento descrito arriba, ejecutamos en <code>/__uv</code> un contador propio sin cookies para medir cuántos navegadores distintos visitan el sitio cada día. Nuestro servidor de borde deriva un hash diario efímero a partir de la dirección IP de la solicitud, el agente de usuario y la fecha UTC, y solo conserva el recuento agregado. No establece cookies, no lee datos de formularios, no usa servicios de terceros y no crea perfiles entre sitios. Al tratarse de estadísticas agregadas estrictamente anónimas, no depende de la elección de consentimiento analítico.",
   "mm_privacy_41": "7a. Actualización COPPA 2025 (usuarios de EE. UU.)",
@@ -1419,5 +1420,15 @@
     "cls_not_accepted": "No aceptado. Consulta a tu docente.",
     "cls_net_error": "Error de red — inténtalo de nuevo.",
     "cls_skip": "Omitir por ahora"
+  }
+  ,"kd_battle": {
+    "title": "MemoryDuel · Duelo de Conocimientos",
+    "complete": "Duelo de conocimiento completado",
+    "meta_desc": "Duelo de Conocimientos — diez preguntas, 15 segundos cada una, responde primero para sumar. Gratis, sin registro, sin anuncios.",
+    "og_title": "🧠 MemoryDuel · Duelo de Conocimientos",
+    "og_desc": "Duelo de Conocimientos — diez preguntas, 15 segundos cada una, responde primero para sumar. Gratis, sin registro, sin anuncios.",
+    "og_image_alt": "MemoryDuel Duelo de Conocimientos",
+    "twitter_title": "🧠 MemoryDuel · Duelo de Conocimientos",
+    "twitter_desc": "Diez preguntas, 15 segundos cada una, responde primero para sumar · Gratis, sin registro, sin anuncios"
   }
 }

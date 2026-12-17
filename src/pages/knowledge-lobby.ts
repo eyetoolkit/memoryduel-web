@@ -181,7 +181,7 @@ let selectedDiff: string = 'normal';
 
 function aiHref(): string {
   return `/train.html?mode=ai&cat=${encodeURIComponent(selectedCat || 'general')}` +
-    `&difficulty=${encodeURIComponent(selectedDiff)}&lang=${curLang()}`;
+    `&difficulty=${encodeURIComponent(selectedDiff)}&lang=${curLang()}&from=kd`;
 }
 
 function syncAiHref(): void {
@@ -424,7 +424,7 @@ function pollMatch(matchId: string, s: Sess, startedAt: number, attempt: number)
    此前 pollMatch() 只判 j.data.code，把 AI 兜底当成真人配对报「Matched!」，
    首页还写「水平相近的真人玩家」。现在必须明示，并给 1.4s 让玩家看到。 */
 function goToRoom(code: string, isAi: boolean, aiName: string): void {
-  const url = `/train.html?room=${encodeURIComponent(code)}&lang=${curLang()}` + (isAi ? '&ai=1' : '');
+  const url = `/train.html?room=${encodeURIComponent(code)}&lang=${curLang()}&from=kd` + (isAi ? '&ai=1' : '');
   if (isAi) {
     setStatus('🤖 ' + tr('dl.match_ai_fallback', 'No players online — an AI rival has been arranged.')
       + (aiName ? ' (' + aiName + ')' : ''), true);
@@ -524,7 +524,7 @@ function warWait(msg: string, show: boolean): void {
 function enterRoom(code: string): void {
   warClosed = true;
   stopWarWatch();
-  location.href = `/train.html?room=${encodeURIComponent(code)}&lang=${curLang()}`;
+  location.href = `/train.html?room=${encodeURIComponent(code)}&lang=${curLang()}&from=kd`;
 }
 
 /**

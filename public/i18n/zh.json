@@ -1361,7 +1361,8 @@
     "daily_t": "每日挑战",
     "daily_d": "十道题，一次机会，全球同题。别断了你的连胜。",
     "daily_cta": "开始今天 →",
-    "nav_teachers": "教师入口"
+    "nav_teachers": "教师入口",
+    "qz_more": "更多主题"
   },
   "mm_privacy_40": "<strong>匿名访问计数</strong>：除上文所述基于同意的可选分析外，我们还在 <code>/__uv</code> 运行一个第一方、无 Cookie 的计数器，用于统计每天有多少个不同浏览器访问。边缘服务器根据请求的 IP 地址、User-Agent 与 UTC 日期生成一个短期每日哈希，仅保留聚合计数。它不设置 Cookie、不读取表单输入、不使用第三方服务，也不构建跨站画像。由于它只做严格匿名的聚合统计，因此不受分析同意选项的影响。",
   "mm_privacy_41": "7a. COPPA 2025 补充（美国用户）",
@@ -1419,5 +1420,15 @@
     "cls_not_accepted": "未被接受，请与老师确认。",
     "cls_net_error": "网络错误——请重试。",
     "cls_skip": "暂时跳过"
+  }
+  ,"kd_battle": {
+    "title": "MemoryDuel · 知识对决",
+    "complete": "知识对决完成",
+    "meta_desc": "知识对决 — 10 道题、每题 15 秒，抢先答对得分。免费游玩，免登录，无广告。",
+    "og_title": "🧠 MemoryDuel · 知识对决",
+    "og_desc": "知识对决 — 10 道题、每题 15 秒，抢先答对得分。免费游玩，免登录，无广告。",
+    "og_image_alt": "MemoryDuel 知识对决",
+    "twitter_title": "🧠 MemoryDuel · 知识对决",
+    "twitter_desc": "10 道题、每题 15 秒，抢先答对得分 · 免费，免登录，无广告"
   }
 }

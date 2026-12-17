@@ -1361,7 +1361,8 @@
     "daily_t": "Défi du jour",
     "daily_d": "Dix questions, une tentative, le même tirage pour tous. Gardez votre série.",
     "daily_cta": "Jouer aujourd'hui →",
-    "nav_teachers": "Pour les enseignants"
+    "nav_teachers": "Pour les enseignants",
+    "qz_more": "Plus de sujets"
   },
   "mm_privacy_40": "<strong>Comptage anonyme des visites</strong> : en plus de l'analyse facultative fondée sur le consentement décrite ci-dessus, nous exploitons sous <code>/__uv</code> un compteur first-party sans cookie pour mesurer le nombre de navigateurs distincts qui visitent le site chaque jour. Notre serveur edge dérive un hachage journalier éphémère à partir de l'adresse IP de la requête, de l'agent utilisateur et de la date UTC, puis ne conserve que le nombre agrégé. Il ne dépose aucun cookie, ne lit aucune saisie de formulaire, n'utilise aucun service tiers et ne construit aucun profil inter-sites. Comme il s'agit de statistiques agrégées strictement anonymes, il ne dépend pas du choix de consentement à l'analyse.",
   "mm_privacy_41": "7a. Mise à jour COPPA 2025 (utilisateurs aux États-Unis)",
@@ -1419,5 +1420,15 @@
     "cls_not_accepted": "Non accepté. Vérifiez avec votre enseignant.",
     "cls_net_error": "Erreur réseau — réessayez.",
     "cls_skip": "Passer pour l'instant"
+  }
+  ,"kd_battle": {
+    "title": "MemoryDuel · Duel de Connaissances",
+    "complete": "Duel de connaissances terminé",
+    "meta_desc": "Duel de Connaissances — dix questions, 15 secondes chacune, répondez le premier pour marquer. Gratuit, sans inscription, sans pub.",
+    "og_title": "🧠 MemoryDuel · Duel de Connaissances",
+    "og_desc": "Duel de Connaissances — dix questions, 15 secondes chacune, répondez le premier pour marquer. Gratuit, sans inscription, sans pub.",
+    "og_image_alt": "MemoryDuel Duel de Connaissances",
+    "twitter_title": "🧠 MemoryDuel · Duel de Connaissances",
+    "twitter_desc": "Dix questions, 15 secondes chacune, répondez le premier pour marquer · Gratuit, sans inscription, sans pub"
   }
 }

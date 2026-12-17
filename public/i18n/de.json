@@ -1361,7 +1361,8 @@
     "daily_t": "Tagesherausforderung",
     "daily_d": "Zehn Fragen, ein Versuch, derselbe Satz für alle. Halte deine Serie am Leben.",
     "daily_cta": "Heute spielen →",
-    "nav_teachers": "Für Lehrkräfte"
+    "nav_teachers": "Für Lehrkräfte",
+    "qz_more": "Weitere Themen"
   },
   "mm_privacy_40": "<strong>Anonyme Besuchszählung</strong>: Zusätzlich zur oben beschriebenen optionalen, einwilligungsbasierten Analyse betreiben wir unter <code>/__uv</code> einen First-Party-Zähler ohne Cookies, um zu messen, wie viele verschiedene Browser täglich zu Besuch kommen. Unser Edge-Server leitet aus der IP-Adresse der Anfrage, dem User-Agent und dem UTC-Datum einen kurzlebigen Tages-Hash ab und speichert nur die aggregierte Anzahl. Er setzt keine Cookies, liest keine Formulareingaben, nutzt keinen Drittanbieterdienst und erstellt kein standortübergreifendes Profil. Da es sich um streng anonyme aggregierte Statistiken handelt, ist er von der Analyse-Einwilligung unabhängig.",
   "mm_privacy_41": "7a. COPPA-Update 2025 (Nutzer in den USA)",
@@ -1419,5 +1420,15 @@
     "cls_not_accepted": "Nicht akzeptiert. Frag deine Lehrkraft.",
     "cls_net_error": "Netzwerkfehler — bitte erneut versuchen.",
     "cls_skip": "Vorerst überspringen"
+  }
+  ,"kd_battle": {
+    "title": "MemoryDuel · Wissensduell",
+    "complete": "Wissensduell abgeschlossen",
+    "meta_desc": "Wissensduell — zehn Fragen, je 15 Sekunden, zuerst antworten und punkten. Kostenlos, keine Anmeldung, keine Werbung.",
+    "og_title": "🧠 MemoryDuel · Wissensduell",
+    "og_desc": "Wissensduell — zehn Fragen, je 15 Sekunden, zuerst antworten und punkten. Kostenlos, keine Anmeldung, keine Werbung.",
+    "og_image_alt": "MemoryDuel Wissensduell",
+    "twitter_title": "🧠 MemoryDuel · Wissensduell",
+    "twitter_desc": "Zehn Fragen, je 15 Sekunden, zuerst antworten und punkten · Kostenlos, keine Anmeldung, keine Werbung"
   }
 }

@@ -1361,7 +1361,8 @@
     "daily_t": "Daily Challenge",
     "daily_d": "Ten questions, one attempt, same set for everyone. Keep your streak alive.",
     "daily_cta": "Play today →",
-    "nav_teachers": "For teachers"
+    "nav_teachers": "For teachers",
+    "qz_more": "More topics"
   },
   "mm_privacy_40": "<strong>Anonymous visit counting</strong>: in addition to the optional, consent-based analytics described above, we run a first-party, cookieless counter at <code>/__uv</code> to measure how many distinct browsers visit each day. Our edge server derives a short-lived daily hash from the request's IP address, user agent and the UTC date, then keeps only the aggregate count. It sets no cookies, reads no form input, uses no third-party service and does not build a cross-site profile. Because it is strictly anonymous aggregate statistics, it does not depend on the analytics consent choice.",
   "mm_privacy_41": "7a. COPPA 2025 Update (US users)",
@@ -1419,5 +1420,15 @@
     "cls_not_accepted": "Not accepted. Check with your teacher.",
     "cls_net_error": "Network error — try again.",
     "cls_skip": "Skip for now"
+  }
+  ,"kd_battle": {
+    "title": "MemoryDuel · Knowledge Duel",
+    "complete": "Knowledge Duel complete",
+    "meta_desc": "Knowledge Duel — ten questions, 15 seconds each, answer first to score. Free to play, no login, no ads.",
+    "og_title": "🧠 MemoryDuel · Knowledge Duel",
+    "og_desc": "Knowledge Duel — ten questions, 15 seconds each, answer first to score. Free to play, no login, no ads.",
+    "og_image_alt": "MemoryDuel Knowledge Duel",
+    "twitter_title": "🧠 MemoryDuel · Knowledge Duel",
+    "twitter_desc": "Ten questions, 15 seconds each, answer first to score · Free, no login, no ads"
   }
 }

@@ -2,7 +2,7 @@
 <html lang="en" data-site="memory" data-build="%VITE_SHOW_BETA%">
 <head>
 <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:82,fallback:"en"};</script>
-<script src="/i18n/i18n.js?v=59"></script>
+<script src="/i18n/i18n.js?v=82"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#F4F5F9">
@@ -127,7 +127,7 @@
              scripts/filter-sitemap.mjs 靠这个标记判定「哪些游戏已上线」，
              标记丢了会把 knowledge-duel 从**生产 sitemap**里删掉
              （2026-11-24 构建门禁抓到：已移除未上线游戏: knowledge-duel）。 -->
-        <a class="btn ar-btn-outline" href="/games/knowledge-duel/lobby/" data-stage="live" data-i18n="home_v3.cta_friend">Play a friend with a room code</a>
+        <a class="ar-friend-link" href="/games/knowledge-duel/lobby/" data-stage="live" data-i18n="home_v3.cta_friend">Play a friend with a room code</a>
       </div>
       <p class="ar-micro" data-i18n="home_v3.cta_micro">No login · No install · No ads</p>
       <div class="ar-stats">
@@ -212,6 +212,13 @@
   .qz-entry-all{display:inline-block;font-size:13.5px;font-weight:700;
     color:var(--md-brand,var(--brand,#4F46E5))}
   @media (max-width:560px){ .qz-entry{grid-template-columns:1fr 1fr} .qz-entry-card{font-size:13.5px;padding:11px 12px} }
+  .ar-friend-link{display:inline-block;font-size:13.5px;font-weight:600;color:var(--md-brand-strong,var(--brand,#4F46E5));text-decoration:underline;text-underline-offset:3px;padding:2px 0;min-height:0}
+  .qz-more{margin-top:10px}
+  .qz-more summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--md-brand-strong,var(--brand,#4F46E5));list-style:none;display:inline-flex;align-items:center;gap:6px;padding:4px 0}
+  .qz-more summary::-webkit-details-marker{display:none}
+  .qz-more summary::after{content:"\25BE";transition:transform .15s ease;display:inline-block}
+  .qz-more[open] summary::after{transform:rotate(180deg)}
+  .qz-more[open] .qz-entry{margin-top:10px}
 </style>
 <section class="ar-daily" id="daily" aria-label="Daily challenge">
   <a class="ar-daily-in" href="/daily/" id="arDaily">
@@ -274,13 +281,18 @@
     <a class="qz-entry-card" href="/quiz/flags/">Flags</a>
     <a class="qz-entry-card" href="/quiz/marvel/">Marvel</a>
     <a class="qz-entry-card" href="/quiz/disney/">Disney</a>
-    <a class="qz-entry-card" href="/quiz/capitals/">World capitals</a>
-    <a class="qz-entry-card" href="/quiz/harry-potter/">Harry Potter</a>
-    <a class="qz-entry-card" href="/quiz/us-states/">US states</a>
-    <a class="qz-entry-card" href="/quiz/sports/">Sports</a>
-    <a class="qz-entry-card" href="/quiz/music/">Music</a>
-    <a class="qz-entry-card" href="/quiz/food/">Food</a>
   </div>
+  <details class="qz-more">
+    <summary data-i18n="home_v3.qz_more">More topics</summary>
+    <div class="qz-entry">
+      <a class="qz-entry-card" href="/quiz/capitals/">World capitals</a>
+      <a class="qz-entry-card" href="/quiz/harry-potter/">Harry Potter</a>
+      <a class="qz-entry-card" href="/quiz/us-states/">US states</a>
+      <a class="qz-entry-card" href="/quiz/sports/">Sports</a>
+      <a class="qz-entry-card" href="/quiz/music/">Music</a>
+      <a class="qz-entry-card" href="/quiz/food/">Food</a>
+    </div>
+  </details>
   <a class="qz-entry-all" href="/quiz/">Browse all 172 quizzes &rarr;</a>
 </section>
 
@@ -311,7 +323,7 @@
         <span class="ar-challenge-mark" aria-hidden="true">#1</span>
         <h3 data-i18n="home_v3.rank_challenge_title">Be the first on the board</h3>
         <p data-i18n="home_v3.rank_challenge_sub">The board is quiet for now. Win one duel and the top spot is yours.</p>
-        <a class="btn ar-btn-gold" href="/games/knowledge-duel/lobby/" data-i18n="home_v3.cta_main">Start a duel — it's free</a>
+        <a class="btn ar-btn-gold" href="/train.html?cat=general&amp;mode=ai" data-i18n="home_v3.cta_main">Start a duel — it's free</a>
       </div>
       <div class="ar-eco" id="ecoCard" aria-live="polite">
         <div class="ar-eco-row">

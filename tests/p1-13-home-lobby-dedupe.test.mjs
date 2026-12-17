@@ -116,6 +116,39 @@ test('sitemap 仍收录大厅（首页删区块不改变页面索引）', () => 
     'sitemap 里大厅 URL 丢了 —— 首页的入口少了，再不收录就真的找不到了');
 });
 
+
+/* ═══════════ 5 · QW-2 首页 CTA 收敛 / quiz 折叠（防回退） ═══════════ */
+
+test('QW-2: 首屏仅一个主按钮（ar-btn-gold），大厅入口降级为文字链但保留 live 标记', () => {
+  const hero = HOME.slice(HOME.indexOf('ar-hero-grid'), HOME.indexOf('ar-stats'));
+  const goldInHero = (hero.match(/class="btn ar-btn-gold"/g) || []).length;
+  assert.equal(goldInHero, 1, '首屏主按钮应恰好 1 个，实际 ' + goldInHero);
+  assert.ok(HOME.includes('class="ar-friend-link" href="/games/knowledge-duel/lobby/" data-stage="live"'),
+    '大厅入口应降级为 ar-friend-link 文字链，但必须保留 href 与 data-stage="live"（sitemap 真相源）');
+  assert.ok(!HOME.includes('class="btn ar-btn-outline" href="/games/knowledge-duel/lobby/"'),
+    '大厅入口不应再是按钮样式（首屏双主 CTA 回退）');
+});
+
+test('QW-2: 榜单挑战卡 CTA 与终局 CTA 统一指向 train 主流程', () => {
+  const trainCta = '/train.html?cat=general&amp;mode=ai';
+  const occurrences = (HOME.split(trainCta).length - 1);
+  assert.ok(occurrences >= 2, '终局/榜单 CTA 应统一指向 train 主流程（至少 2 处），实际 ' + occurrences);
+  assert.ok(!HOME.includes('<a class="btn ar-btn-gold" href="/games/knowledge-duel/lobby/"'),
+    '仍有指向大厅的金色主按钮，目标未收敛');
+});
+
+test('QW-2: quiz 默认 6 张 + details 折叠其余，总数仍 12', () => {
+  const idx = HOME.indexOf('<div class="qz-entry">');
+  const seg = HOME.slice(idx, HOME.indexOf('</section>', idx));
+  const firstBlockEnd = seg.indexOf('</div>');
+  const firstCards = (seg.slice(0, firstBlockEnd).match(/qz-entry-card/g) || []).length;
+  assert.equal(firstCards, 6, '默认展示的 quiz 卡应为 6 张，实际 ' + firstCards);
+  assert.ok(HOME.includes('<details class="qz-more">'), '缺少 details 折叠容器');
+  assert.ok(HOME.includes('data-i18n="home_v3.qz_more"'), '折叠摘要缺少 i18n 键');
+  const allCards = (seg.match(/qz-entry-card/g) || []).length;
+  assert.equal(allCards, 12, 'quiz 卡总数应为 12（6 默认 + 6 折叠），实际 ' + allCards);
+});
+
 test('首页仍标记 knowledge-duel 为 live（sitemap 脚本靠它判定上线游戏）', () => {
   /* 🔴 2026-11-24 构建门禁抓到的真事故：删掉三模式区块后，首页再没有
      data-stage="live"，scripts/filter-sitemap.mjs 的 live 集合变空，
