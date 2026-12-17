@@ -526,19 +526,19 @@
   "mm_privacy_7": "MemoryDuel 遵循隐私优先原则，尽可能少地收集数据：",
   "mm_privacy_8": "<strong>本地存储</strong>：游戏记录、最高分、训练记录保存在您浏览器的 localStorage 中，数据永不离开您的设备。",
   "mm_privacy_9": "<strong>匿名对战数据</strong>：如果您参与在线对战，我们会生成一个随机 UUID 标识您的账号，用于排行榜和战绩统计。此 UUID 不关联任何个人身份信息。",
-  "mm_privacy_10": "<strong>匿名统计</strong>：可能使用隐私友好的统计工具（如 Plausible）收集聚合访问量，不含 IP 地址或个人身份信息。",
+  "mm_privacy_10": "<strong>匿名统计</strong>：我们使用第一方、无 Cookie 的计数器（见 <code>/__uv</code>），只收集聚合访问量，不存储 IP 地址、不含个人身份信息、不使用任何第三方分析服务。",
   "mm_privacy_11": "2. 我们不收集的数据",
   "mm_privacy_12": "不收集姓名、邮箱、手机号等个人身份信息（除非您主动通过邮件联系我们）。",
   "mm_privacy_13": "不读取联系人或通讯录。",
   "mm_privacy_14": "不使用第三方广告或行为追踪。",
-  "mm_privacy_15": "不使用 Google Analytics 或其他追踪型分析工具。",
+  "mm_privacy_15": "我们不使用 Google Analytics、Plausible 或任何第三方追踪型分析工具。",
   "mm_privacy_16": "3. Cookie 使用",
   "mm_privacy_17": "我们可能使用一个 Cookie（<code>pid</code>）保存匿名账号标识，用于识别同一用户在排行榜上的身份。您可以随时清除浏览器 Cookie。",
   "mm_privacy_18": "4. 数据存储与保留",
   "mm_privacy_19": "本地训练记录保存在您的浏览器中，清除浏览器数据即删除。对战排行榜数据由 Cloudflare 边缘存储提供，聚合统计数据定期清理。",
   "mm_privacy_20": "5. 第三方服务",
   "mm_privacy_21": "我们可能使用以下第三方服务：",
-  "mm_privacy_22": "<strong>Plausible Analytics</strong>：隐私友好的网站统计工具（无 cookies，GDPR 合规）。详情见 <a href=\"https://plausible.io/data-policy\">Plausible 数据政策</a>。",
+  "mm_privacy_22": "<strong>我们的访问统计方式</strong>：我们使用部署在 Cloudflare 边缘的第一方计数器 <code>/__uv</code>，不使用 Cookie、不存储个人数据，符合 GDPR 要求，不涉及任何外部分析服务商。",
   "mm_privacy_23": "<strong>Cloudflare</strong>：网站托管与 CDN，详情见 <a href=\"https://www.cloudflare.com/privacypolicy/\">Cloudflare 隐私政策</a>。",
   "mm_privacy_24": "6. 儿童隐私",
   "mm_privacy_25": "本站面向全年龄用户。由于我们不收集个人身份信息，因此不涉及 COPPA 或 GDPR-K 儿童数据收集问题。",
@@ -546,7 +546,7 @@
   "mm_privacy_27": "我们收集的数据极少且大多存储在您本地设备。您可以：",
   "mm_privacy_28": "随时清除浏览器 localStorage 删除本地记录",
   "mm_privacy_29": "使用隐身/无痕模式访问（无本地记录）",
-  "mm_privacy_30": "阻止 Plausible Analytics（安装浏览器插件，如 uBlock Origin）",
+  "mm_privacy_30": "没有第三方分析需要屏蔽——我们不加载任何外部追踪脚本。",
   "mm_privacy_31": "8. 数据披露",
   "mm_privacy_32": "我们不会出售、出租或向第三方提供用户数据，法律强制要求除外。",
   "mm_privacy_33": "9. 政策变更",
@@ -1364,7 +1364,7 @@
     "nav_teachers": "教师入口",
     "qz_more": "更多主题"
   },
-  "mm_privacy_40": "<strong>匿名访问计数</strong>：除上文所述基于同意的可选分析外，我们还在 <code>/__uv</code> 运行一个第一方、无 Cookie 的计数器，用于统计每天有多少个不同浏览器访问。边缘服务器根据请求的 IP 地址、User-Agent 与 UTC 日期生成一个短期每日哈希，仅保留聚合计数。它不设置 Cookie、不读取表单输入、不使用第三方服务，也不构建跨站画像。由于它只做严格匿名的聚合统计，因此不受分析同意选项的影响。",
+  "mm_privacy_40": "<strong>匿名访问计数</strong>：我们在 <code>/__uv</code> 运行一个第一方、无 Cookie 的计数器，用于统计每天有多少个不同浏览器访问。边缘服务器根据请求的 IP 地址、User-Agent 与 UTC 日期生成一个短期每日哈希，仅保留聚合计数。它不设置 Cookie、不读取表单输入、不使用第三方服务，也不构建跨站画像。这是严格匿名的聚合统计，不依赖任何同意选项。",
   "mm_privacy_41": "7a. COPPA 2025 补充（美国用户）",
   "mm_privacy_42": "<strong>自 2026 年 9 月 30 日起生效。</strong>本节是对上述政策的补充，用以满足美国《儿童在线隐私保护法》（COPPA）于 2025-01-16 发布的最终修正案（合规截止日 2026-04-22）。",
   "mm_privacy_43": "<strong>持久标识符披露</strong> —— 启用云端 ELO 同步时，浏览器会通过 <code>crypto.randomUUID()</code> 自动生成一个 UUID。该 UUID 存储在 Cloudflare KV 中，TTL 为 90 天，仅用于跨课程、跨对局的 ELO 追踪。我们不收集 IP 地址、设备指纹或广告 ID。",
@@ -1377,7 +1377,7 @@
   "mm_privacy_50": "我们遵守美国《儿童在线隐私保护法》（COPPA）2025 年 1 月 16 日最终修正案（含 2026-04-22 合规截止日）。由于我们不收集儿童个人身份信息（仅收集浏览器自动生成的匿名 UUID 与游戏结果数据），COPPA 大部分要求不适用。例外要求（书面留存政策、书面信息安全计划、持久标识符披露）已通过本文档及上方链接的 compliance/ 文档满足。如需删除数据或行使权利，请联系 support@memoryduel.com。",
   "consent": {
     "aria": "Cookie 同意",
-    "text": "我们使用 Cookie 进行匿名分析以改进网站。未经您的同意，我们不会追踪任何内容。",
+    "text": "我们使用隐私友好、无 Cookie 的计数器，不进行第三方追踪。",
     "reject": "拒绝",
     "accept": "接受"
   },
@@ -1420,8 +1420,8 @@
     "cls_not_accepted": "未被接受，请与老师确认。",
     "cls_net_error": "网络错误——请重试。",
     "cls_skip": "暂时跳过"
-  }
-  ,"kd_battle": {
+  },
+  "kd_battle": {
     "title": "MemoryDuel · 知识对决",
     "complete": "知识对决完成",
     "meta_desc": "知识对决 — 10 道题、每题 15 秒，抢先答对得分。免费游玩，免登录，无广告。",

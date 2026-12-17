@@ -526,19 +526,19 @@
   "mm_privacy_7": "MemoryDuel follows a privacy-first principle and collects as little data as possible:",
   "mm_privacy_8": "<strong>Local storage</strong>: game records, high scores, and training records are saved in your browser's localStorage and never leave your device.",
   "mm_privacy_9": "<strong>Anonymous battle data</strong>: if you play online battles, we generate a random UUID to identify your account for leaderboards and stats. This UUID is not linked to any personal identity.",
-  "mm_privacy_10": "<strong>Anonymous stats</strong>: we may use privacy-friendly analytics (e.g. Plausible) to collect aggregate visits, with no IP addresses or personal identity.",
+  "mm_privacy_10": "<strong>Anonymous stats</strong>: we run a first-party, cookieless counter (see <code>/__uv</code>) to collect aggregate visits only — no IP addresses are stored, no personal identity, no third-party analytics.",
   "mm_privacy_11": "2. What we do NOT collect",
   "mm_privacy_12": "We don't collect names, emails, phone numbers, or other personal identity (unless you contact us by email).",
   "mm_privacy_13": "We don't read your contacts or address book.",
   "mm_privacy_14": "We don't use third-party ads or behavioral tracking.",
-  "mm_privacy_15": "We don't use Google Analytics or other tracking analytics.",
+  "mm_privacy_15": "We don't use Google Analytics, Plausible, or any third-party tracking analytics.",
   "mm_privacy_16": "3. Cookie usage",
   "mm_privacy_17": "We may use one cookie (<code>pid</code>) to store an anonymous account ID for recognizing the same user on the leaderboard. You can clear browser cookies anytime.",
   "mm_privacy_18": "4. Data storage & retention",
   "mm_privacy_19": "Local training records stay in your browser and are deleted when you clear browser data. Battle leaderboard data is served by Cloudflare edge storage; aggregate stats are periodically purged.",
   "mm_privacy_20": "5. Third-party services",
   "mm_privacy_21": "We may use these third-party services:",
-  "mm_privacy_22": "<strong>Plausible Analytics</strong>: a privacy-friendly analytics tool (no cookies, GDPR-compliant). See <a href=\"https://plausible.io/data-policy\">Plausible's data policy</a>.",
+  "mm_privacy_22": "<strong>How we measure visits</strong>: we use our own first-party counter at <code>/__uv</code>, running on Cloudflare's edge. It uses no cookies, stores no personal data, and is GDPR-friendly. No external analytics provider is involved.",
   "mm_privacy_23": "<strong>Cloudflare</strong>: web hosting and CDN. See <a href=\"https://www.cloudflare.com/privacypolicy/\">Cloudflare's privacy policy</a>.",
   "mm_privacy_24": "6. Children's privacy",
   "mm_privacy_25": "This site is for all ages. Since we collect no personal identity, COPPA or GDPR-K children's data issues don't apply.",
@@ -546,7 +546,7 @@
   "mm_privacy_27": "We collect very little data, mostly on your local device. You can:",
   "mm_privacy_28": "Clear browser localStorage anytime to delete local records",
   "mm_privacy_29": "Use incognito/private mode (no local records)",
-  "mm_privacy_30": "Block Plausible Analytics (install an extension like uBlock Origin)",
+  "mm_privacy_30": "No third-party analytics to block — we don't load any external tracking script.",
   "mm_privacy_31": "8. Data disclosure",
   "mm_privacy_32": "We won't sell, rent, or share user data with third parties except where legally required.",
   "mm_privacy_33": "9. Policy changes",
@@ -1364,7 +1364,7 @@
     "nav_teachers": "For teachers",
     "qz_more": "More topics"
   },
-  "mm_privacy_40": "<strong>Anonymous visit counting</strong>: in addition to the optional, consent-based analytics described above, we run a first-party, cookieless counter at <code>/__uv</code> to measure how many distinct browsers visit each day. Our edge server derives a short-lived daily hash from the request's IP address, user agent and the UTC date, then keeps only the aggregate count. It sets no cookies, reads no form input, uses no third-party service and does not build a cross-site profile. Because it is strictly anonymous aggregate statistics, it does not depend on the analytics consent choice.",
+  "mm_privacy_40": "<strong>Anonymous visit counting</strong>: we run a first-party, cookieless counter at <code>/__uv</code> to measure how many distinct browsers visit each day. Our edge server derives a short-lived daily hash from the request's IP address, user agent and the UTC date, then keeps only the aggregate count. It sets no cookies, reads no form input, uses no third-party service and does not build a cross-site profile. This is strictly anonymous aggregate statistics and does not depend on any consent choice.",
   "mm_privacy_41": "7a. COPPA 2025 Update (US users)",
   "mm_privacy_42": "<strong>Effective September 30, 2026.</strong> This section supplements the policy above to satisfy the U.S. Children's Online Privacy Protection Act (COPPA) Final Amendments published 2025-01-16, with compliance deadline 2026-04-22.",
   "mm_privacy_43": "<strong>Persistent identifier disclosure</strong> — when cloud ELO sync is enabled, the browser auto-generates a UUID via <code>crypto.randomUUID()</code>. This UUID is stored in Cloudflare KV with a 90-day TTL and is used solely for cross-lesson ELO tracking. No IP address, device fingerprint, or Advertising ID is collected.",
@@ -1377,7 +1377,7 @@
   "mm_privacy_50": "We comply with the U.S. Children's Online Privacy Protection Act (COPPA) Final Amendments of 16 January 2025 (compliance deadline 2026-04-22). Because we do not collect children's personal identity information — only a browser-generated anonymous UUID and game result data — most COPPA requirements do not apply. The remaining requirements (written retention policy, written information security program, persistent identifier disclosure) are met through this document and the compliance/ documents linked above. To delete data or exercise your rights, contact support@memoryduel.com.",
   "consent": {
     "aria": "Cookie consent",
-    "text": "We use cookies for anonymous analytics to improve the site. Nothing is tracked without your consent.",
+    "text": "We use a privacy-friendly, cookieless counter. No third-party tracking.",
     "reject": "Reject",
     "accept": "Accept"
   },
@@ -1420,8 +1420,8 @@
     "cls_not_accepted": "Not accepted. Check with your teacher.",
     "cls_net_error": "Network error — try again.",
     "cls_skip": "Skip for now"
-  }
-  ,"kd_battle": {
+  },
+  "kd_battle": {
     "title": "MemoryDuel · Knowledge Duel",
     "complete": "Knowledge Duel complete",
     "meta_desc": "Knowledge Duel — ten questions, 15 seconds each, answer first to score. Free to play, no login, no ads.",

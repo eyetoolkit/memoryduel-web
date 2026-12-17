@@ -1,25 +1,24 @@
 /* ============================================================
-   DUEL-DS v2 · analytics-bootstrap.js (Phase 0)
+   DUEL-DS v2 · analytics-bootstrap.js (Phase 1 — privacy-friendly)
    ---------------------------------------------------------------
-   自包含：Cookie 同意横幅 + GA4 注入 + 事件 API。
-   读取 window.__GA4_ID__（由各站 inject-analytics 写入 <head>）。
-   合规：默认 Google Consent Mode v2 = denied；用户 Accept 后更新 granted。
-   安全：__GA4_ID__ 为占位符/非法时禁用追踪（仅 console.warn），可安全上线。
-   用法：<head> 内由 inject-analytics.mjs 注入：
+   自包含：Cookie 同意横幅 + 第一方匿名访问计数。
+   2026-12-17：移除第三方统计注入与广告同意模式。
+     - 统计改用 Worker 第一方 /__uv（cookieless，边缘聚合，不依赖同意）。
+     - 保留同意横幅与 duel_consent 偏好记录，供未来接入其它可选分析。
+     - 不再向任何第三方（Google 等）发送事件或页面浏览。
+   用法：<head> 内注入：
      <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
-     <script>window.__GA4_ID__='G-XXX';</script>
      <script src="/shared/analytics.js?v=ph0-1" defer></script>
-   事件上报：window.__duelAnalytics.track('event_name', {foo:'bar'})
    ============================================================ */
 (function () {
   "use strict";
 
   /* First-party anonymous visit count (edge endpoint /__uv, 2026-11-08).
-     Cookieless and consent-free: the edge Worker derives a daily hash from
+     Cookieless: the edge Worker derives a short-lived daily hash from
      host + UTC date + IP + UA, stores only an aggregate counter in KV, and
      returns a 1x1 GIF. No cookie, no third party, no client-side PII read.
      Only real browsers execute this, so uptime probes / curl / scanners are
-     excluded. Lives in fe-shared so all three sites stay drift-clean. */
+     excluded. */
   try {
     if (!window.__duelUV) {
       window.__duelUV = 1;
@@ -30,51 +29,16 @@
   } catch (e) { /* counting must never break the page */ }
 
   var KEY = "duel_consent";
-  var ID = (window.__GA4_ID__ || "").trim();
-  var ID_OK = /^G-[A-Z0-9]{6,}$/.test(ID) && ID.indexOf("PLACEHOLDER") === -1;
-
   function lsGet() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function lsSet(v) { try { if (v === null) localStorage.removeItem(KEY); else localStorage.setItem(KEY, v); } catch (e) {} }
 
-  // ---- GA4 + Consent Mode v2 ----
-  function loadGtag() {
-    if (!ID_OK) { console.warn("[analytics] GA4 ID 未配置（占位符/非法），追踪已禁用"); return; }
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    window.gtag = gtag;
-    gtag("js", new Date());
-    gtag("consent", "default", {
-      ad_storage: "denied",
-      analytics_storage: "denied",
-      ad_user_data: "denied",
-      ad_personalization: "denied",
-      wait_for_update: 500
-    });
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(ID);
-    document.head.appendChild(s);
-    gtag("config", ID, { send_page_view: true });
-  }
-
-  function grant() {
-    lsSet("granted");
-    loadGtag();
-    if (window.gtag) {
-      window.gtag("consent", "update", {
-        ad_storage: "granted",
-        analytics_storage: "granted",
-        ad_user_data: "granted",
-        ad_personalization: "granted"
-      });
-    }
-    removeBanner();
-  }
+  function grant() { lsSet("granted"); removeBanner(); }
   function deny() { lsSet("denied"); removeBanner(); }
 
-  // ---- 事件 API ----
+  /* 事件 API：保留调用点兼容，不再向第三方上报。
+     未来若接入可选分析，可在此按 consent 状态分发。 */
   window.__duelAnalytics = {
-    track: function (name, params) { if (window.gtag) window.gtag("event", name, params || {}); },
+    track: function (name, params) { /* no-op: no third-party analytics */ },
     grant: grant,
     deny: deny,
     revoke: function () { lsSet(null); },
@@ -86,7 +50,7 @@
     return '' +
       '<div id="duel-consent" class="duel-consent" role="dialog" aria-live="polite" aria-label="Cookie consent" data-i18n-aria-label="consent.aria">' +
         '<div class="dc-inner">' +
-          '<p class="dc-text" data-i18n="consent.text">We use cookies for anonymous analytics to improve the site. Nothing is tracked without your consent.</p>' +
+          '<p class="dc-text" data-i18n="consent.text">We use a privacy-friendly, cookieless visit counter. No third-party tracking.</p>' +
           '<div class="dc-actions">' +
             '<button type="button" class="dc-reject" data-dc="reject" data-i18n="consent.reject">Reject</button>' +
             '<button type="button" class="dc-accept" data-dc="accept" data-i18n="consent.accept">Accept</button>' +
@@ -118,8 +82,8 @@
 
   ready(function () {
     var c = lsGet();
-    if (c === "granted") { grant(); }
-    else if (c === "denied") { /* 不追踪 */ }
+    if (c === "granted") { removeBanner(); }
+    else if (c === "denied") { removeBanner(); }
     else { showBanner(); }
   });
 })();

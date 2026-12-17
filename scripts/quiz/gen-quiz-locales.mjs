@@ -243,8 +243,7 @@ ${alternates}
   <link rel="stylesheet" href="/css/shared/tokens.css?v=md-p3">
   <link rel="stylesheet" href="/quiz/quiz.css?v=qz2">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ldGraph })}</script>
-  <script>window.__GA4_ID__="G-2YY4FC8G44";</script>
-  <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
+<link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">
   <script src="/shared/analytics.js?v=ph0-1" defer></script>
 </head>

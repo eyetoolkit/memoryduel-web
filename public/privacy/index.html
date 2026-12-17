@@ -3,7 +3,7 @@
 <head>
 <!-- md-theme:early -->
 <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
-  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:82,fallback:"en"};</script>
+  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:83,fallback:"en"};</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <!-- standalone 下 iOS 状态栏取 theme-color，缺失会落回成系统默认色。与 manifest 的 background_color 一致：#F4F5F9 -->
@@ -70,7 +70,6 @@
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
 <link rel="stylesheet" href="/css/consent-md.css?v=md1">
 <link rel="stylesheet" href="/shared/tri-ui.css?v=1">
-<script>window.__GA4_ID__="G-2YY4FC8G44";</script>
 <script src="/shared/analytics.js?v=ph0-1" defer></script>
 </head>
 <body>
@@ -102,7 +101,7 @@
       <ul>
         <li data-i18n-html="mm_privacy_8"><strong>Local storage</strong>: game records, high scores, and training records are saved in your browser's localStorage and never leave your device.</li>
         <li data-i18n-html="mm_privacy_9"><strong>Anonymous battle data</strong>: if you play online battles, we generate a random UUID to identify your account for leaderboards and stats. This UUID is not linked to any personal identity.</li>
-        <li data-i18n-html="mm_privacy_10"><strong>Anonymous stats</strong>: we may use privacy-friendly analytics (e.g. Plausible) to collect aggregate visits, with no IP addresses or personal identity.</li>
+        <li data-i18n-html="mm_privacy_10"><strong>Anonymous stats</strong>: we run a first-party, cookieless counter (see <code>/__uv</code>) to collect aggregate visits only — no stored IP addresses, no personal identity, no third-party analytics.</li>
       </ul>
 
       <h2 data-i18n="mm_privacy_11">2. What we do NOT collect</h2>
@@ -110,7 +109,7 @@
         <li data-i18n="mm_privacy_12">We don't collect names, emails, phone numbers, or other personal identity (unless you contact us by email).</li>
         <li data-i18n="mm_privacy_13">We don't read your contacts or address book.</li>
         <li data-i18n="mm_privacy_14">We don't use third-party ads or behavioral tracking.</li>
-        <li data-i18n="mm_privacy_15">We don't use Google Analytics or other tracking analytics.</li>
+        <li data-i18n="mm_privacy_15">We don't use Google Analytics, Plausible, or any third-party tracking analytics.</li>
       </ul>
 
       <h2 data-i18n="mm_privacy_16">3. Cookie usage</h2>
@@ -123,7 +122,7 @@
       <h2 data-i18n="mm_privacy_20">5. Third-party services</h2>
       <p data-i18n="mm_privacy_21">We may use these third-party services:</p>
       <ul>
-        <li data-i18n-html="mm_privacy_22"><strong>Plausible Analytics</strong>: a privacy-friendly analytics tool (no cookies, GDPR-compliant). See <a href="https://plausible.io/data-policy">Plausible's data policy</a>.</li>
+        <li data-i18n-html="mm_privacy_22"><strong>How we measure visits</strong>: we use our own first-party counter at <code>/__uv</code>, running on Cloudflare's edge. It uses no cookies, stores no personal data, is GDPR-friendly, and involves no external analytics provider.</li>
         <li data-i18n-html="mm_privacy_23"><strong>Cloudflare</strong>: web hosting and CDN. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</li>
       </ul>
 
@@ -135,7 +134,7 @@
       <ul>
         <li data-i18n="mm_privacy_28">Clear browser localStorage anytime to delete local records</li>
         <li data-i18n="mm_privacy_29">Use incognito/private mode (no local records)</li>
-        <li data-i18n="mm_privacy_30">Block Plausible Analytics (install an extension like uBlock Origin)</li>
+        <li data-i18n="mm_privacy_30">No third-party analytics to block — we don't load any external tracking script.</li>
       </ul>
 
       <h2 data-i18n="mm_privacy_41">7a. COPPA 2025 Update (US users)</h2>

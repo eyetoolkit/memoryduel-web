@@ -526,19 +526,19 @@
   "mm_privacy_7": "MemoryDuel folgt dem Prinzip Datenschutz zuerst und erhebt so wenige Daten wie möglich:",
   "mm_privacy_8": "<strong>Lokaler Speicher</strong>: Spieldaten, Bestwerte und Trainingsdaten werden im localStorage deines Browsers gespeichert und verlassen dein Gerät nie.",
   "mm_privacy_9": "<strong>Anonyme Kampfdaten</strong>: Wenn du Online-Duelle spielst, erzeugen wir eine zufällige UUID, um dein Konto für Ranglisten und Statistiken zu erkennen. Diese UUID ist mit keiner persönlichen Identität verknüpft.",
-  "mm_privacy_10": "<strong>Anonyme Statistiken</strong>: Wir verwenden möglicherweise datenschutzfreundliche Analysen (z. B. Plausible), um aggregierte Besuche zu erfassen – ohne IP-Adressen oder persönliche Identität.",
+  "mm_privacy_10": "<strong>Anonyme Statistiken</strong>: Wir betreiben einen First-Party-Zähler ohne Cookies (siehe <code>/__uv</code>) und erfassen ausschließlich aggregierte Besuche — ohne IP-Adressen zu speichern, ohne personenbezogene Daten und ohne Drittanbieter-Analyse.",
   "mm_privacy_11": "2. Was wir NICHT erheben",
   "mm_privacy_12": "Wir erheben keine Namen, E-Mail-Adressen, Telefonnummern oder andere persönliche Identitätsdaten (außer du kontaktierst uns per E-Mail).",
   "mm_privacy_13": "Wir lesen weder Ihre Kontakte noch Ihr Adressbuch.",
   "mm_privacy_14": "Wir verwenden keine Werbung Dritter und kein Verhaltens-Tracking.",
-  "mm_privacy_15": "Wir verwenden weder Google Analytics noch andere Tracking-Analysen.",
+  "mm_privacy_15": "Wir verwenden weder Google Analytics noch Plausible oder andere Tracking-Analysen von Drittanbietern.",
   "mm_privacy_16": "3. Verwendung von Cookies",
   "mm_privacy_17": "Wir verwenden möglicherweise ein Cookie (<code>pid</code>), um eine anonyme Konto-ID zu speichern, damit derselbe Nutzer in der Rangliste wiedererkannt wird. Du kannst die Browser-Cookies jederzeit löschen.",
   "mm_privacy_18": "4. Datenspeicherung und Aufbewahrung",
   "mm_privacy_19": "Lokale Trainingsdaten bleiben in deinem Browser und werden gelöscht, wenn du die Browserdaten löschst. Die Daten der Duell-Rangliste werden über den Edge-Speicher von Cloudflare bereitgestellt; aggregierte Statistiken werden regelmäßig gelöscht.",
   "mm_privacy_20": "5. Drittanbieter-Dienste",
   "mm_privacy_21": "Wir können folgende Drittanbieter-Dienste verwenden:",
-  "mm_privacy_22": "<strong>Plausible Analytics</strong>: ein datenschutzfreundliches Analysewerkzeug (keine Cookies, DSGVO-konform). Siehe <a href=\"https://plausible.io/data-policy\">Plausibles Datenrichtlinie</a>.",
+  "mm_privacy_22": "<strong>Wie wir Besuche messen</strong>: Wir nutzen unseren eigenen First-Party-Zähler <code>/__uv</code> am Cloudflare-Edge. Er verwendet keine Cookies, speichert keine personenbezogenen Daten und ist DSGVO-freundlich. Es ist kein externer Analyseanbieter beteiligt.",
   "mm_privacy_23": "<strong>Cloudflare</strong>: Webhosting und CDN. Siehe <a href=\"https://www.cloudflare.com/privacypolicy/\">Cloudflares Datenschutzerklärung</a>.",
   "mm_privacy_24": "6. Datenschutz für Kinder",
   "mm_privacy_25": "Diese Website ist für alle Altersgruppen. Da wir keine persönlichen Identitätsdaten erheben, sind die Regelungen zu Kinderdaten nach COPPA oder DSGVO (Art. 8) nicht anwendbar.",
@@ -546,7 +546,7 @@
   "mm_privacy_27": "Wir erheben sehr wenige Daten, überwiegend auf Ihrem lokalen Gerät. Sie können:",
   "mm_privacy_28": "Lösche jederzeit den localStorage deines Browsers, um lokale Daten zu entfernen",
   "mm_privacy_29": "Den Inkognito-/Privatmodus verwenden (keine lokalen Aufzeichnungen)",
-  "mm_privacy_30": "Plausible Analytics blockieren (eine Erweiterung wie uBlock Origin installieren)",
+  "mm_privacy_30": "Es gibt keine Drittanbieter-Analyse zu blockieren — wir laden keine externen Tracking-Skripte.",
   "mm_privacy_31": "8. Datenweitergabe",
   "mm_privacy_32": "Wir verkaufen, vermieten oder teilen keine Nutzerdaten mit Dritten, außer wenn dies gesetzlich vorgeschrieben ist.",
   "mm_privacy_33": "9. Änderungen der Richtlinie",
@@ -1364,7 +1364,7 @@
     "nav_teachers": "Für Lehrkräfte",
     "qz_more": "Weitere Themen"
   },
-  "mm_privacy_40": "<strong>Anonyme Besuchszählung</strong>: Zusätzlich zur oben beschriebenen optionalen, einwilligungsbasierten Analyse betreiben wir unter <code>/__uv</code> einen First-Party-Zähler ohne Cookies, um zu messen, wie viele verschiedene Browser täglich zu Besuch kommen. Unser Edge-Server leitet aus der IP-Adresse der Anfrage, dem User-Agent und dem UTC-Datum einen kurzlebigen Tages-Hash ab und speichert nur die aggregierte Anzahl. Er setzt keine Cookies, liest keine Formulareingaben, nutzt keinen Drittanbieterdienst und erstellt kein standortübergreifendes Profil. Da es sich um streng anonyme aggregierte Statistiken handelt, ist er von der Analyse-Einwilligung unabhängig.",
+  "mm_privacy_40": "<strong>Anonyme Besuchszählung</strong>: Unter <code>/__uv</code> betreiben wir einen First-Party-Zähler ohne Cookies, um zu messen, wie viele verschiedene Browser täglich zu Besuch kommen. Unser Edge-Server leitet aus der IP-Adresse der Anfrage, dem User-Agent und dem UTC-Datum einen kurzlebigen Tages-Hash ab und speichert nur die aggregierte Anzahl. Er setzt keine Cookies, liest keine Formulareingaben, nutzt keinen Drittanbieterdienst und erstellt kein standortübergreifendes Profil. Dies sind streng anonyme aggregierte Statistiken, die von keiner Einwilligung abhängen.",
   "mm_privacy_41": "7a. COPPA-Update 2025 (Nutzer in den USA)",
   "mm_privacy_42": "<strong>Gültig ab 30. September 2026.</strong> Dieser Abschnitt ergänzt die obige Richtlinie, um die am 16.01.2025 veröffentlichten Final Amendments des U.S. Children's Online Privacy Protection Act (COPPA) zu erfüllen (Compliance-Frist 22.04.2026).",
   "mm_privacy_43": "<strong>Offenlegung persistenter Identifikatoren</strong> — ist die Cloud-ELO-Synchronisierung aktiviert, erzeugt der Browser automatisch eine UUID über <code>crypto.randomUUID()</code>. Diese UUID wird mit einer TTL von 90 Tagen in Cloudflare KV gespeichert und ausschließlich für lektionsübergreifendes ELO-Tracking verwendet. Es werden keine IP-Adresse, kein Geräte-Fingerprint und keine Werbe-ID erhoben.",
@@ -1377,7 +1377,7 @@
   "mm_privacy_50": "Wir erfüllen die Final Amendments des U.S. Children's Online Privacy Protection Act (COPPA) vom 16. Januar 2025 (Compliance-Frist 22.04.2026). Da wir keine personenidentifizierenden Daten von Kindern erheben — nur eine vom Browser erzeugte anonyme UUID und Spieldaten —, sind die meisten COPPA-Anforderungen nicht anwendbar. Die verbleibenden Anforderungen (schriftliche Aufbewahrungsrichtlinie, schriftliches Informationssicherheitsprogramm, Offenlegung persistenter Identifikatoren) werden durch dieses Dokument und die oben verlinkten compliance/-Dokumente erfüllt. Für Datenlöschung oder die Ausübung Ihrer Rechte kontaktieren Sie support@memoryduel.com.",
   "consent": {
     "aria": "Cookie-Einwilligung",
-    "text": "Wir verwenden Cookies für anonyme Analysen zur Verbesserung der Website. Ohne Ihre Einwilligung wird nichts erfasst.",
+    "text": "Wir nutzen einen datenschutzfreundlichen Zähler ohne Cookies. Kein Tracking durch Dritte.",
     "reject": "Ablehnen",
     "accept": "Akzeptieren"
   },
@@ -1420,8 +1420,8 @@
     "cls_not_accepted": "Nicht akzeptiert. Frag deine Lehrkraft.",
     "cls_net_error": "Netzwerkfehler — bitte erneut versuchen.",
     "cls_skip": "Vorerst überspringen"
-  }
-  ,"kd_battle": {
+  },
+  "kd_battle": {
     "title": "MemoryDuel · Wissensduell",
     "complete": "Wissensduell abgeschlossen",
     "meta_desc": "Wissensduell — zehn Fragen, je 15 Sekunden, zuerst antworten und punkten. Kostenlos, keine Anmeldung, keine Werbung.",
