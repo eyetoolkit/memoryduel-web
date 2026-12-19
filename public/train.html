@@ -315,18 +315,9 @@
   /* P0 SEO/a11y：页面唯一 H1 仅供读屏与爬虫，不干扰全屏对战舞台 */
   .md-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   </style>
-  <link rel="stylesheet" href="/css/shared/tokens.css?v=v2">
+  <link rel="stylesheet" href="/shared/tokens.css?v=v3">
   <link rel="stylesheet" href="/css/shared/brand-ds2.css?v=ds2-23">
-  <!-- 2026-11-04：tokens.css 里 html[data-site="memory"] body 把 --bg 设成暖纸 #FAF6F1
-       并注入橙色网格，brand-ds2.css 把 body 字体设为 Inter。两者都是三站共享文件，
-       不能改；本页用后置同特异性规则覆盖，只影响 train.html。 -->
   <style>
-  html[data-site="memory"] body{
-    background-color:#F4F5F9;
-    background-image:none;
-    font-family:'Sora',system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
-  }
-  html[data-theme="dark"][data-site="memory"] body{background-color:#12131F}
   /* 2026-11-04 P1-4：390px 视口实测 scrollWidth=399（9px 横向滚动）。
      越界元素是 identity.js 注入到 .sh-me 的 .idt-bar（宽 167px，left 419），
      把整条 .sh-in 撑破。窄屏隐藏身份条并收紧间距，身份功能仍可在桌面使用。 */
@@ -338,29 +329,7 @@
     html[data-site="memory"] body:has(.duel-consent){padding-bottom:68px}
   }
   </style>
-  <!-- 2026-11-05 方案 A：三站对齐层（--md-* 别名，不冲突） -->
   <link rel="stylesheet" href="/shared/align.css?v=1">
-  <style>
-  /* 旧 DUEL-DS 的 --brand-* 在 html[data-site="memory"] 是暖橙琥珀
-     (#FFF7ED…#7C2D12)，brand-ds2.css 的顶栏/按钮会跟着发黄。
-     三站共享的 /css/shared/tokens.css?v=v2 不能改（sync:shared:check 会拦），
-     这里用后置同特异性覆盖：品牌槽位对齐 fe-shared 靛蓝，同时保留旧
-     tokens.css 提供的 --bg/--surface/--text 中性色与暗色翻面。 */
-  html[data-site="memory"]{
-    --brand-50:#EEF1FB; --brand-100:#E0E5FA; --brand-200:#C2CBF2;
-    --brand-400:#7B82E0; --brand-500:#5B63D6;
-    --brand-600:#4F46E5; --brand-700:#4338CA; --brand-800:#3730A3; --brand-900:#2E2588;
-    --brand:var(--brand-600); --brand-hover:var(--brand-700);
-    --brand-active:var(--brand-800); --brand-subtle:var(--brand-100);
-    --brand-ring:rgba(79,70,229,.22); --on-brand:#FFFFFF;
-    --font-sans:var(--md-ui);
-  }
-  html[data-theme="dark"][data-site="memory"]{
-    --brand-600:#6366F1; --brand-700:#818CF8; --brand:#818CF8;
-    --brand-hover:#A5B4FC; --brand-subtle:#20224A;
-    --brand-ring:rgba(129,140,248,.30); --on-brand:#0E1026;
-  }
-  </style>
   <link rel="manifest" href="/manifest.en.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -374,9 +343,9 @@
 <!-- analytics-bootstrap (Phase0) -->
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
 <link rel="stylesheet" href="/css/consent-md.css?v=md1">
-<link rel="stylesheet" href="/shared/tri-ui.css?v=1">
 <script src="/shared/analytics.js?v=ph0-1" defer></script>
-  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v2">
+  <link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
 </head>
 <body>
 

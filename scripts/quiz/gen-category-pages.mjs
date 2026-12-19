@@ -119,10 +119,11 @@ function renderCategory(cat, topics) {
   <meta property="og:description" content="${cat.desc}">
   <link rel="alternate" hreflang="en" href="${SITE}/quiz/${cat.id}/">
   <link rel="alternate" hreflang="x-default" href="${SITE}/quiz/${cat.id}/">
-  <link rel="stylesheet" href="/css/shared/tokens.css?v=v2">
+  <link rel="stylesheet" href="/shared/tokens.css?v=v3">
   <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
   <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
-  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v2">
+<link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
 </head>
 <body>
 <nav class="qz-nav">

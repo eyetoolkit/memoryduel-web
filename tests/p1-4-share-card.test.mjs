@@ -305,11 +305,14 @@ test('memory 分享卡主色是靛蓝，与站点 --orange 变量一致', () => 
   assert.equal(SC.SITES.memory.primary, '#4F46E5');
   assert.equal(SC.SITES.memory.primaryDark, '#4338CA');
   assert.equal(SC.SITES.memory.primaryLight, '#6366F1');
-  // 与站点主色令牌对齐（home.css 的 --orange 变量名保留、值已换靛蓝）
+  // 与站点主色令牌对齐（v3 起 hero --orange 只是 /shared/tokens.css 的别名）
   const home = fs.readFileSync(path.join(ROOT, 'src/styles/home.css'), 'utf8');
-  const om = home.match(/--orange:\s*(#[0-9A-Fa-f]{6})/);
-  assert.ok(om, 'home.css 必须定义 --orange 主色');
-  assert.equal(SC.SITES.memory.primary, om[1],
+  const om = home.match(/--orange:\s*var\((--brand-\d+)\)/);
+  assert.ok(om, 'home.css 必须把 --orange 别名指向共享品牌阶');
+  const tokens = fs.readFileSync(path.join(ROOT, 'public/shared/tokens.css'), 'utf8');
+  const tm = tokens.match(new RegExp(`${om[1]}:\\s*(#[0-9A-Fa-f]{6})`));
+  assert.ok(tm, `tokens.css 必须定义 ${om[1]}`);
+  assert.equal(SC.SITES.memory.primary, tm[1],
     '分享卡主色必须与站点主色令牌一致');
 });
 

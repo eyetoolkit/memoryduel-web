@@ -1,11 +1,8 @@
 /**
- * 三站对齐层守卫（2026-11-05 · 方案 A）
+ * 三站对齐层守卫（2026-11-05 · 2026-12-20 升级 v3）
  * ------------------------------------------------------------
- * 背景：三仓 public/shared/tokens.css 哈希一致，只能证明「文件同步了」，
- * 不能证明「设计落地了」。首页/大厅曾完全不引用共享 token，对战页引用的是
- * 另一份旧 DUEL-DS（琥珀品牌槽位）。本测试把对齐层与真相源逐项机器比对，
- * 并守卫三页确实消费了对齐层，避免下次改版又漂回去。
- *
+ * align.css 现在只做别名桥接：--md-* 必须指向 fe-shared v3 真相源，
+ * 不得再复制任何色值；MemoryDuel 专属常量（对手色 / 高度 / 阴影）保留。
  * 纯 fs + node:assert，不联网、不启浏览器，可进 CI。
  */
 import test from 'node:test';
@@ -17,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 
-/** 取出某选择器块内的自定义属性（跳过 var() 引用，只留字面值） */
+/** 取出某选择器块内的自定义属性原始声明文本 */
 function vars(src, selector) {
   const start = src.indexOf(selector);
   if (start < 0) return {};
@@ -32,24 +29,27 @@ function vars(src, selector) {
   const block = src.slice(open + 1, end);
   const out = {};
   for (const m of block.matchAll(/--([\w-]+)\s*:\s*([^;]+);/g)) {
-    const v = m[2].trim();
-    if (!v.startsWith('var(')) out[m[1]] = v;
+    out[m[1]] = m[2].trim();
   }
   return out;
 }
 
 const norm = (v) => String(v).replace(/\s+/g, '').toLowerCase();
 
-/** 对齐别名 → fe-shared 真相源变量名（亮色 / 暗色各一份） */
+const align = read('public/shared/align.css');
+const truth = read('public/shared/tokens.css');
+const aLight = vars(align, ':root');
+const aDark = vars(align, 'html[data-theme="dark"]');
+
+/** 亮色别名 → v3 令牌名 */
 const LIGHT_MAP = {
-  'md-page-bg': 'ink',
-  'md-surface': 'ink2',
-  'md-surface-2': 'ink3',
-  'md-line': 'line',
-  'md-line-strong': 'line2',
-  'md-text': 'paper',
-  'md-text-mute': 'mute',
-  'md-text-mute-2': 'mute2',
+  'md-page-bg': 'bg',
+  'md-surface': 'surface',
+  'md-surface-2': 'bg-subtle',
+  'md-line': 'border',
+  'md-line-strong': 'border-strong',
+  'md-text': 'text',
+  'md-text-mute': 'text-muted',
   'md-brand': 'brand-600',
   'md-brand-strong': 'brand-700',
   'md-brand-soft': 'brand-50',
@@ -60,49 +60,34 @@ const LIGHT_MAP = {
   'md-success': 'success',
   'md-danger': 'danger',
   'md-r-card': 'r-card',
-};
-const DARK_MAP = {
-  'md-page-bg': 'ink',
-  'md-surface': 'ink2',
-  'md-surface-2': 'ink3',
-  'md-line': 'line',
-  'md-line-strong': 'line2',
-  'md-text': 'paper',
-  'md-text-mute': 'mute',
-  'md-text-mute-2': 'mute2',
-  'md-brand': 'brand',
-  'md-brand-strong': 'brand-hover',
-  'md-brand-soft': 'brand-subtle',
-  'md-brand-ring': 'brand-ring',
-  'md-on-brand': 'on-brand',
+  'md-r-btn': 'r-btn',
+  'md-disp': 'font-display',
+  'md-ui': 'font-sans',
 };
 
-const align = read('public/shared/align.css');
-const truth = read('public/shared/tokens.css');
-const aLight = vars(align, ':root');
-const aDark = vars(align, 'html[data-theme="dark"]');
-const tLight = vars(truth, ':root');
-const tDark = vars(truth, 'html[data-theme="dark"]');
-
-function checkMap(label, a, t, map) {
-  for (const [alias, source] of Object.entries(map)) {
-    assert.ok(a[alias], `align.css ${label} 缺少 --${alias}`);
-    assert.ok(t[source], `tokens.css ${label} 缺少 --${source}`);
-    assert.equal(
-      norm(a[alias]), norm(t[source]),
-      `${label} --${alias} 必须等于真相源 --${source}（实得 ${a[alias]} vs ${t[source]}）`
-    );
+test('对齐层亮色别名逐项指向 fe-shared v3 真相源', () => {
+  for (const [alias, source] of Object.entries(LIGHT_MAP)) {
+    assert.ok(truth.includes(`--${source}:`), `tokens.css 缺少 --${source}`);
+    assert.equal(norm(aLight[alias] || ''), `var(--${source})`, `--${alias} 应指向 --${source}`);
   }
-}
+});
 
-test('对齐层亮色别名逐项等于 fe-shared 真相源', () => checkMap('亮色', aLight, tLight, LIGHT_MAP));
-test('对齐层暗色别名逐项等于 fe-shared 真相源', () => checkMap('暗色', aDark, tDark, DARK_MAP));
+test('对齐层暗色只覆写 brand 提亮档与阴影，其余自动跟随真相源', () => {
+  assert.equal(norm(aDark['md-brand'] || ''), 'var(--brand-text)');
+  assert.equal(norm(aDark['md-brand-strong'] || ''), 'var(--brand-text)');
+  assert.equal(norm(aDark['md-brand-soft'] || ''), 'var(--brand-100)');
+  // 除 on-brand 外，暗色块不得写死颜色字面量
+  for (const [k, v] of Object.entries(aDark)) {
+    if (k === 'md-on-brand' || k.startsWith('md-shadow')) continue;
+    assert.ok(v.startsWith('var('), `暗色 --${k} 不应写死值：${v}`);
+  }
+});
 
 test('主 CTA 亮暗两态都有成对的 on-brand 文字色，且不是琥珀配白字', () => {
-  assert.equal(norm(aLight['md-on-brand']), '#ffffff');
-  assert.notEqual(norm(aLight['md-brand']), norm(aLight['md-ember']));
+  assert.equal(norm(aLight['md-on-brand']), 'var(--on-brand)');
   assert.equal(norm(aDark['md-on-brand']), '#0e1026');
-  assert.notEqual(norm(aDark['md-on-brand']), '#ffffff', '暗色亮靛蓝底配白字不合规');
+  const nc = align.replace(/\/\*[\s\S]*?\*\//g, '');
+  assert.ok(!/#(?:4f46e5|4338ca|3730a3|2e2588)/i.test(nc), 'align.css 不得写死品牌色');
 });
 
 test('深色舞台带占比硬上限 ≤40% 视口', () => {

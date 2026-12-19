@@ -46,8 +46,9 @@
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
   }
 </script>
-<!-- 基础品牌 token（--orange / --disp / --ui / --mono / 暗色层）仍由 home.css 提供：
-     knowledge-lobby.css 等页面依赖它，且 p1-4-share-card.test.mjs 守卫 --orange 定义。 -->
+<!-- 三站共享令牌：/shared/tokens.css (v3) 为真相源；home.css 只保留 --orange* 历史别名。 -->
+  <link rel="stylesheet" href="/shared/tokens.css?v=v3">
+  <link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
 <link rel="stylesheet" href="/src/styles/home.css">
 <!-- 竞技场首页皮肤（body.home-arena 作用域，不影响其它页面） -->
 <link rel="stylesheet" href="/src/styles/home-arena.css">
@@ -65,7 +66,6 @@
 <script src="/js/sw-register.js" defer></script>
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
 <link rel="stylesheet" href="/css/consent-md.css?v=md1">
-<link rel="stylesheet" href="/shared/tri-ui.css?v=1">
 <script src="/shared/analytics.js?v=ph0-1" defer></script>
 </head>
 
