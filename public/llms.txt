@@ -43,7 +43,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - `/daily/` — 每日挑战
 - `/quiz/` — 172 个专题测验索引
 - `/quiz/<slug>/` — 专题测验（例：`/quiz/flags/`、`/quiz/geography/`、`/quiz/harry-potter/`）
-- `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/` — 本地化专题测验
+- `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/` — 本地化专题测验
 - `/search/` — 专题与题干搜索
 - `/teacher/` — 教师课堂控制台
 - `/membership/` — 金币、任务、邀请与排行榜中心（免费）
