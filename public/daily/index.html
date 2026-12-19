@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" data-site="memory">
 <head>
-  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:84,fallback:"en"};</script>
-  <script src="/i18n/i18n.js?v=82"></script>
+  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:87,fallback:"en"};</script>
+  <script src="/i18n/i18n.js?v=83"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#F4F5F9">
@@ -12,6 +12,13 @@
   <title>Daily Challenge — MemoryDuel</title>
   <meta name="description" content="One knowledge challenge a day. Ten questions, 15 seconds each, the same set for everyone. Build a streak, climb today's board, share your result as a grid.">
   <link rel="canonical" href="https://www.memoryduel.com/daily/">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/daily/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/daily/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/daily/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/daily/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/daily/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/daily/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/daily/">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MemoryDuel">
@@ -23,13 +30,6 @@
   <meta name="twitter:title" content="Daily Challenge — MemoryDuel">
   <meta name="twitter:description" content="Ten questions, one attempt. Everyone gets the same set.">
   <meta name="twitter:image" content="https://www.memoryduel.com/og-default.jpg">
-  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/daily/">
-  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/daily/?lang=en">
-  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/daily/?lang=ja">
-  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/daily/?lang=es">
-  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/daily/?lang=fr">
-  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/daily/?lang=de">
-  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/daily/">
   <link rel="manifest" href="/manifest.en.webmanifest">
   <link rel="stylesheet" href="/css/shared/tokens.css?v=p4fix2">
   <link rel="stylesheet" href="/shared/align.css?v=1">
@@ -249,13 +249,13 @@
   <nav class="kd-nav">
     <a class="kd-logo" href="/"><span class="mk"></span>MemoryDuel</a>
     <span class="sp"></span>
-    <a class="kd-navlink" href="/games/knowledge-duel/lobby/">Duel &rarr;</a>
+    <a class="kd-navlink" href="/games/knowledge-duel/lobby/" data-i18n="daily.nav_duel">Duel &rarr;</a>
   </nav>
 
   <header class="kd-hero">
-    <p class="kd-eyebrow"><span id="kdDate">TODAY</span> &middot; <b id="kdNo">#1</b></p>
-    <h1>Daily <em>Challenge</em></h1>
-    <p class="kd-sub" id="kdSub">Ten questions. One attempt. Everyone in the world gets the same set today.</p>
+    <p class="kd-eyebrow"><span id="kdDate" data-i18n-static="daily.today">TODAY</span> &middot; <b id="kdNo">#1</b></p>
+    <h1 data-i18n-html="daily.h1">Daily <em>Challenge</em></h1>
+    <p class="kd-sub" id="kdSub" data-i18n-static="daily.sub">Ten questions. One attempt. Everyone in the world gets the same set today.</p>
   </header>
 
   <div class="kd-chips" id="kdChips" hidden>
@@ -263,29 +263,29 @@
       <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M12 2s5 4.5 5 9a5 5 0 0 1-10 0c0-1.6.6-3 1.4-4.2C9.2 8.6 10 10 10 10s-.4-4.4 2-8z" fill="currentColor"/></svg>
       <span id="kdStreakTxt">0</span>
     </span>
-    <span class="kd-chip" id="kdRankChip" hidden>Rank <b id="kdRankTxt">—</b></span>
-    <span class="kd-chip" id="kdPlayersChip">Players <b id="kdPlayersTxt">0</b></span>
+    <span class="kd-chip" id="kdRankChip" hidden><span data-i18n="daily.rank">Rank</span> <b id="kdRankTxt">—</b></span>
+    <span class="kd-chip" id="kdPlayersChip"><span data-i18n="daily.players">Players</span> <b id="kdPlayersTxt">0</b></span>
   </div>
 
   <!-- ═══════ Intro ═══════ -->
   <section class="kd-card" id="viewIntro">
     <div id="kdResumeBox" class="kd-resume" hidden>
-      <span id="kdResumeTxt">You have an unfinished run.</span>
+      <span id="kdResumeTxt" data-i18n-static="daily.resume">You have an unfinished run.</span>
       <span class="sp"></span>
-      <button class="kd-btn sm ghost" type="button" id="kdResumeBtn">Resume</button>
-      <button class="kd-btn sm ghost" type="button" id="kdRestartBtn">Start over</button>
+      <button class="kd-btn sm ghost" type="button" id="kdResumeBtn" data-i18n="daily.resume_btn">Resume</button>
+      <button class="kd-btn sm ghost" type="button" id="kdRestartBtn" data-i18n="daily.restart_btn">Start over</button>
     </div>
     <ul class="kd-rules">
-      <li><span class="n">1</span><span><b>10 questions, 15 seconds each.</b> Answer fast &mdash; a correct answer is worth 5 to 15 points by speed.</span></li>
-      <li><span class="n">2</span><span><b>One attempt a day.</b> Your score is settled by the server, not your browser. Refreshing does not give you a reroll.</span></li>
-      <li><span class="n">3</span><span><b>Same set for everyone.</b> The board resets at 00:00 UTC, so come back tomorrow to keep your streak.</span></li>
-      <li><span class="n">4</span><span><b>Earn coins.</b> Signed in, a run pays 15&ndash;60 coins &mdash; 15 for showing up, +2 per correct answer, +25 for a perfect run. Board and streak work without an account.</span></li>
+      <li><span class="n">1</span><span data-i18n-html="daily.rule1"><b>10 questions, 15 seconds each.</b> Answer fast &mdash; a correct answer is worth 5 to 15 points by speed.</span></li>
+      <li><span class="n">2</span><span data-i18n-html="daily.rule2"><b>One attempt a day.</b> Your score is settled by the server, not your browser. Refreshing does not give you a reroll.</span></li>
+      <li><span class="n">3</span><span data-i18n-html="daily.rule3"><b>Same set for everyone.</b> The board resets at 00:00 UTC, so come back tomorrow to keep your streak.</span></li>
+      <li><span class="n">4</span><span data-i18n-html="daily.rule4"><b>Earn coins.</b> Signed in, a run pays 15&ndash;60 coins &mdash; 15 for showing up, +2 per correct answer, +25 for a perfect run. Board and streak work without an account.</span></li>
     </ul>
     <button class="kd-btn" type="button" id="kdStart">
       <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M7 4l13 8-13 8V4z" fill="currentColor"/></svg>
-      Start today's challenge
+      <span data-i18n="daily.start">Start today's challenge</span>
     </button>
-    <p class="kd-note" id="kdIntroNote">No login. Your run is tied to this browser.</p>
+    <p class="kd-note" id="kdIntroNote" data-i18n="daily.intro_note">No login. Your run is tied to this browser.</p>
     <div class="kd-err" id="kdIntroErr" hidden></div>
   </section>
 
@@ -310,10 +310,10 @@
                   stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7"
                   style="transition:stroke-dashoffset .6s cubic-bezier(.2,.8,.2,1)"/>
         </svg>
-        <span class="in"><b id="kdScore">0</b><small id="kdPts">pts</small></span>
+        <span class="in"><b id="kdScore">0</b><small id="kdPts" data-i18n-static="daily.pts">pts</small></span>
       </div>
       <div class="kd-res-txt">
-        <h2 id="kdVerdict">Nice run</h2>
+        <h2 id="kdVerdict" data-i18n-static="daily.verdict_init">Nice run</h2>
         <p id="kdSummary">—</p>
         <p class="kd-coin" id="kdCoins" hidden></p>
       </div>
@@ -324,15 +324,15 @@
     <div class="kd-actions">
       <button class="kd-btn" type="button" id="kdShare">
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span id="kdShareTxt">Share result</span>
+        <span id="kdShareTxt" data-i18n-static="daily.share">Share result</span>
       </button>
-      <button class="kd-btn ghost" type="button" id="kdRetry" hidden>Retry submit</button>
-      <a class="kd-btn ghost" href="/games/knowledge-duel/lobby/" id="kdDuelBtn">Play a duel</a>
+      <button class="kd-btn ghost" type="button" id="kdRetry" hidden data-i18n="daily.retry_submit">Retry submit</button>
+      <a class="kd-btn ghost" href="/games/knowledge-duel/lobby/" id="kdDuelBtn" data-i18n="daily.duel">Play a duel</a>
     </div>
     <p class="kd-note" id="kdNextNote"></p>
 
     <div class="kd-review" id="kdReviewWrap" hidden>
-      <h3>Review</h3>
+      <h3 data-i18n="daily.review">Review</h3>
       <div id="kdReview"></div>
     </div>
   </section>
@@ -340,73 +340,46 @@
   <!-- ═══════ Board ═══════ -->
   <section class="kd-card">
     <div class="kd-board-h">
-      <h2>Today's board</h2>
-      <small id="kdBoardNote">same set, one attempt</small>
+      <h2 data-i18n="daily.board">Today's board</h2>
+      <small id="kdBoardNote" data-i18n="daily.board_note">same set, one attempt</small>
     </div>
-    <div id="kdBoard"><div class="kd-empty">Loading…</div></div>
+    <div id="kdBoard"><div class="kd-empty" data-i18n-static="daily.loading">Loading…</div></div>
   </section>
 
 </div>
 
 <footer class="kd-foot">
-  <span>MemoryDuel · <a href="/">home</a> · <a href="/games/knowledge-duel/lobby/">duel</a> · <a href="/membership/">scoring</a> · <a href="/quiz/">quizzes</a></span>
+  <span>MemoryDuel · <a href="/" data-i18n="nav.home">home</a> · <a href="/games/knowledge-duel/lobby/" data-i18n="daily.foot_duel">duel</a> · <a href="/membership/" data-i18n="daily.foot_scoring">scoring</a> · <a href="/quiz/" data-i18n="daily.foot_quizzes">quizzes</a></span>
 </footer>
 
 <script>
 (function () {
   'use strict';
 
-  /* ─── 文案：英文直接内联在 HTML/JS 里（SEO 与缺字典两项都稳），
-         zh 走本地表，其余语言回落英文 —— 与对决揭晓页同一策略。 ─── */
-  var ZH = {
-    'sub': '十道题，一次机会。今天全球玩家做同一套题。',
-    'start': '开始今天的挑战',
-    'intro_note': '无需登录，成绩绑定在当前浏览器。',
-    'pts': '分',
-    'players': '参与',
-    'rank': '名次',
-    'streak': '连胜',
-    'day': '天',
-    'today': '今天',
-    'board': '今日榜',
-    'board_note': '同题同卷 · 一人一次',
-    'review': '复盘',
-    'share': '分享成绩',
-    'share_done': '已复制',
-    'duel': '去打一局对决',
-    'resume': '你有一局还没交卷。',
-    'resume_btn': '继续',
-    'restart_btn': '重新开始',
-    'next': '明天 00:00 UTC 换新题，连胜别断。',
-    'done_today': '今天已经交过卷了。明天再来。',
-    'v_perfect': '满分，无懈可击',
-    'v_great': '很强',
-    'v_good': '不错',
-    'v_meh': '还行',
-    'v_low': '明天再来',
-    'correct_n': '答对',
-    'of': '/',
-    'your_answer': '你的选择',
-    'right_answer': '正确答案',
-    'no_answer': '未作答',
-    'loading': '加载中…',
-    'submitting': '交卷中…',
-    'net_err': '网络异常，请稍后重试。',
-    'retry': '重试',
-    'coins': '金币',
-    'signin': '登录',
-    'coins_hint': '登录后本局可领金币。',
-    'coins_cap': '今日金币已达上限（250），本局不发金币。'
-  };
-  var lang = (function () {
+  /* ─── 文案：六语统一走 i18n 词典 daily.*（2026-12-19 Step 2）
+       本页此前只有 zh 内联表、其余语言回落英文；现在六语都由词典提供，
+       静态标签由生成器按语言预渲染，动态文案用 K(key, en) 走 window.t()。
+       K 仍保留 en 兜底，词典未就绪时绝不显示裸 key。 ─── */
+  function curLang() {
     try {
-      if (window.i18n && window.i18n.getLang) return window.i18n.getLang();
+      if (window.i18n && window.i18n.getLang && window.i18n.getLang()) return window.i18n.getLang();
     } catch (e) {}
+    var pm = (location.pathname || '').match(/^\/(zh|ja|de|es|fr)(\/|$)/);
+    if (pm) return pm[1];
     var m = /[?&]lang=([a-z]{2})/.exec(location.search);
     if (m) return m[1];
-    try { return (localStorage.getItem('md-lang') || localStorage.getItem('md_lang') || 'en').slice(0, 2); } catch (e) { return 'en'; }
-  })();
-  function K(key, en) { return (lang === 'zh' && ZH[key]) ? ZH[key] : en; }
+    try { return (localStorage.getItem('memoryduel_lang') || localStorage.getItem('lang') || document.documentElement.lang || 'en').slice(0, 2); } catch (e) { return 'en'; }
+  }
+  var lang = curLang();
+  function K(key, en) {
+    try {
+      if (window.t) {
+        var v = window.t('daily.' + key, null, lang, en);
+        if (v && v !== 'daily.' + key) return v;
+      }
+    } catch (e) {}
+    return en;
+  }
 
   /* ─── API + 会话（沿用 train.html 的 md_session 契约，绝不另起身份键）─── */
   var sessionPromise = null;
@@ -529,7 +502,7 @@
       show('intro');
       $('kdIntroErr').hidden = false;
       $('kdIntroErr').textContent = (e && e.code === 'RATE_LIMITED')
-        ? 'Too many requests — wait a few seconds and reload.'
+        ? K('rate_limited', 'Too many requests — wait a few seconds and reload.')
         : K('net_err', 'Network hiccup. Please reload and try again.');
       paintBoard([]);
       $('kdStart').disabled = true;
@@ -539,7 +512,7 @@
   function paintChips() {
     $('kdChips').hidden = false;
     $('kdStreakChip').hidden = !(S.streak > 0);
-    $('kdStreakTxt').textContent = S.streak + ' ' + K('day', 'day') + (S.streak > 1 ? (lang === 'zh' ? '' : 's') : '');
+    $('kdStreakTxt').textContent = S.streak + ' ' + (S.streak > 1 ? K('days', 'days') : K('day', 'day'));
     if (S.rank) {
       $('kdRankChip').hidden = false;
       $('kdRankTxt').textContent = '#' + S.rank;
@@ -550,7 +523,7 @@
   function paintBoard(rows) {
     var box = $('kdBoard');
     if (!rows || !rows.length) {
-      box.innerHTML = '<div class="kd-empty">' + esc(K('board_note', 'Nobody on the board yet today — be the first.')) + '</div>';
+      box.innerHTML = '<div class="kd-empty">' + esc(K('board_empty', 'Nobody on the board yet today — be the first.')) + '</div>';
       return;
     }
     box.innerHTML = rows.map(function (r) {
@@ -669,10 +642,10 @@
     }).catch(function (e) {
       show('result');
       $('kdScore').textContent = '!';
-      $('kdVerdict').textContent = 'Could not submit';
+      $('kdVerdict').textContent = K('submit_failed', 'Could not submit');
       $('kdSummary').textContent = (e && e.code === 'UNAUTHORIZED')
-        ? 'Your session expired. Reload the page and try again.'
-        : K('net_err', 'Network hiccup. Your answers are still saved in this browser — reload and submit again.');
+        ? K('session_expired', 'Your session expired. Reload the page and try again.')
+        : K('net_err_saved', 'Network hiccup. Your answers are still saved in this browser — reload and submit again.');
       $('kdGrid').innerHTML = '';
       $('kdCoins').hidden = true;
       $('kdReviewWrap').hidden = true;
@@ -785,7 +758,7 @@
     var rows = [];
     for (var i = 0; i < cells.length; i += 5) rows.push(cells.slice(i, i + 5).join(''));
     return 'MemoryDuel Daily #' + S.no + ' · ' + (r.correct || 0) + '/' + (S.questions.length || 10)
-      + ' · ' + (r.score || 0) + ' pts'
+      + ' · ' + (r.score || 0) + ' ' + K('pts', 'pts')
       + (S.streak ? ' · 🔥' + S.streak : '') + '\n'
       + rows.join('\n') + '\n'
       + 'https://www.memoryduel.com/daily/';
@@ -819,7 +792,7 @@
     ta.style.opacity = '0';
     document.body.appendChild(ta);
     ta.select();
-    try { document.execCommand('copy'); done(); } catch (e) { window.prompt('Copy your result:', text); }
+    try { document.execCommand('copy'); done(); } catch (e) { window.prompt(K('share_copy_prompt', 'Copy your result:'), text); }
     document.body.removeChild(ta);
   }
 
@@ -873,7 +846,22 @@
     }, 80);
   }
 
-  boot();
+  /* i18n 词典异步加载：等 i18n:ready 再 boot，避免首屏动态文案落到英文兜底；
+     最多等 1.5s，词典挂了也照常开局（K 有英文兜底）。 */
+  var _booted = false;
+  function startBoot() {
+    if (_booted) return;
+    _booted = true;
+    lang = curLang();
+    boot();
+  }
+  if (document.documentElement.getAttribute('data-i18n-ready') === 'true' || !window.i18n) {
+    startBoot();
+  } else {
+    var _bootEvt = false;
+    window.addEventListener('i18n:ready', function () { if (_bootEvt) return; _bootEvt = true; startBoot(); }, { once: true });
+    setTimeout(function () { if (!_bootEvt) { _bootEvt = true; startBoot(); } }, 1500);
+  }
 })();
 </script>
 <script src="/i18n/lang-switcher.js?v=40" defer></script>

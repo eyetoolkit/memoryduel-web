@@ -3,7 +3,7 @@
 <head>
 <!-- md-theme:early -->
 <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
-  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:84,fallback:"en"};</script>
+  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:87,fallback:"en"};</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <!-- standalone 下 iOS 状态栏取 theme-color，缺失会落回成系统默认色。与 manifest 的 background_color 一致：#F4F5F9 -->
@@ -11,15 +11,15 @@
   <title>Best Brain Training Games for All Ages · MemoryDuel</title>
   <meta name="description" content="The best brain training games for kids, adults, and seniors. Science-backed memory games, puzzle games, and cognitive exercises for every age group.">
   <link rel="canonical" href="https://www.memoryduel.com/blog/memory-training-games/">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/blog/memory-training-games/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/blog/memory-training-games/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/blog/memory-training-games/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/blog/memory-training-games/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/blog/memory-training-games/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/blog/memory-training-games/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/blog/memory-training-games/">
   
   
-  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/blog/memory-training-games/" />
-  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/blog/memory-training-games/?lang=en" />
-  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/blog/memory-training-games/?lang=ja" />
-  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/blog/memory-training-games/?lang=es" />
-  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/blog/memory-training-games/?lang=fr" />
-  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/blog/memory-training-games/?lang=de" />
-  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/blog/memory-training-games/" />
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <style>
     :root { --p:#4f46e5; --p-d:#4338ca; --p-l:#eef2ff; --g:#22b573; --g-l:#e7f9f0; --bg:#faf9ff; --card:#fff; --t:#1e1b4b; --m:#6b7280; --line:rgba(23,24,40,0.08); }
@@ -65,7 +65,7 @@
   </style>
   <link rel="stylesheet" href="/css/shared/tokens.css?v=p4fix2">
   <link rel="stylesheet" href="/css/shared/brand-ds2.css?v=ds2-23">
-<script src="/i18n/i18n.js?v=82"></script>
+<script src="/i18n/i18n.js?v=83"></script>
   <link rel="manifest" href="/manifest.en.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -93,9 +93,9 @@
     <div class="nav-in">
       <div class="logo">🧠 Memory<span>Duel</span></div>
       <div class="nav-links">
-        <a href="/">Home</a>
-        <a href="/train/">Train</a>
-        <a href="/blog/memory-training-games/" class="active">Blog</a>
+        <a href="/" data-i18n="nav.home">Home</a>
+        <a href="/train/" data-i18n="howto.nav_train">Train</a>
+        <a href="/blog/memory-training-games/" class="active" data-i18n="nav.blog">Blog</a>
       </div>
     </div>
   </nav>
@@ -103,12 +103,12 @@
   <div class="container">
     <div class="wrap prose">
       <div class="breadcrumb">
-        <a href="/">Home</a> / <a href="/blog/">Blog</a> / Brain Training Games
+        <a href="/" data-i18n="nav.home">Home</a> / <span data-i18n="blog.crumb_blog">Blog</span> / <span data-i18n="blog.crumb_here">Brain Training Games</span>
       </div>
       <div class="meta">
-        <span class="tag">Brain Training</span>
-        <span class="tag">Cognitive Health</span>
-        <span class="tag">For All Ages</span>
+        <span class="tag" data-i18n="blog.tag_brain">Brain Training</span>
+        <span class="tag" data-i18n="blog.tag_cognitive">Cognitive Health</span>
+        <span class="tag" data-i18n="blog.tag_ages">For All Ages</span>
       </div>
 
       <h1 data-i18n="mm_bv.mm_bv_p1">Best Brain Training Games for All Ages</h1>
@@ -188,8 +188,8 @@
       </div>
 
       <div class="quote">
-        "The key finding from decades of research is that cognitive training works best when it's consistent, moderately challenging, and maintained over time. A game played every day for 10 minutes for six months will outperform a game played intensively for one week."
-        <cite>— Dr. Michael Valenzuela, Brain and Mind Research Institute</cite>
+        <span data-i18n="blog.quote">"The key finding from decades of research is that cognitive training works best when it's consistent, moderately challenging, and maintained over time. A game played every day for 10 minutes for six months will outperform a game played intensively for one week."</span>
+        <cite data-i18n="blog.quote_cite">— Dr. Michael Valenzuela, Brain and Mind Research Institute</cite>
       </div>
 
       <h2 data-i18n="mm_bv.mm_bv_p31">🎮 What MemoryDuel Offers</h2>
@@ -211,7 +211,7 @@
       </ul>
 
       <div class="cta-row">
-        <a href="/train/" class="cta">▶ Start Your Brain Training</a>
+        <a href="/train/" class="cta" data-i18n="blog.cta">▶ Start Your Brain Training</a>
       </div>
 
     </div>
@@ -242,7 +242,7 @@
     </div>
     <div class="sf-copy" data-i18n="home.footer">© 2026 MemoryDuel · Free to play · Anonymous analytics only after consent</div>
   </div>
-<div class="sf-note">© 2026 MemoryDuel · Free to play · Anonymous analytics only after consent</div>
+<div class="sf-note" data-i18n="home.footer">© 2026 MemoryDuel · Free to play · Anonymous analytics only after consent</div>
     </footer>
 <script src="/shared/site-header.js?v=ds2-13"></script>
   <script src="/shared/sso-bridge.js?v=1" defer></script>

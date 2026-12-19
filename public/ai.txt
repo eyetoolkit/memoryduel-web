@@ -19,7 +19,7 @@ MemoryDuel（记忆对决）· https://www.memoryduel.com
 - /membership/ 金币、任务与邀请中心（免费）
 - /about/ 关于；/contact/ 联系；/privacy/ 隐私；/terms/ 条款
 
-语言说明：界面通过 ?lang=en|zh|ja|de|es|fr 切换；专题内容页使用 /de/quiz/、/es/quiz/、/fr/quiz/ 路径。
+语言说明：核心页与专题页在 /zh/、/ja/、/de/、/es/、/fr/ 路径下有真实本地化版本（如 /zh/、/zh/daily/、/de/quiz/capitals/）；英文默认无前缀，/en/… 301 到无前缀英文 URL；旧链接 ?lang=xx 仍兼容。
 旧记忆小游戏（翻牌配对等）已下线并 301 到知识对决大厅；当前产品是知识问答对决。
 
 技术：Cloudflare Pages 静态托管 + Cloudflare Workers API（/api/md/*、/api/auth/*、/api/coins/*）；PWA 可安装、离线仅缓存静态壳。

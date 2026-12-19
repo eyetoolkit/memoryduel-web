@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-site="memory">
 <head>
-  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:84,fallback:"en"};</script>
+  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:87,fallback:"en"};</script>
   <script>
   /* QW-1: knowledge-duel entry (from=kd) switches branding keys; canonical unchanged */
   (function(){
@@ -58,17 +58,16 @@
 
   <!-- SEO: Canonical -->
   <link rel="canonical" href="https://www.memoryduel.com/train" />
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/train">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/train">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/train">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/train">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/train">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/train">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/train">
 
   
   
-  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/train.html" />
-  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/train.html?lang=en" />
-  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/train.html?lang=ja" />
-  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/train.html?lang=es" />
-  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/train.html?lang=fr" />
-  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/train.html?lang=de" />
-  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/train.html" />
-<!-- SEO: hreflang -->
 
     <style>
   /* ═══════════════════════════════════════════════════════════════
@@ -390,12 +389,12 @@
   <!-- Battle Stage (AI / Online duel) -->
   <div class="battle-stage" id="battleStage">
     <div class="battle-top">
-      <a class="battle-back" href="/" aria-label="Back to lobby">‹</a>
+      <a class="battle-back" href="/" aria-label="Back to lobby" data-i18n-aria-label="train.back_aria">‹</a>
       <span class="battle-pill" id="classroomPill" style="display:none" data-i18n="md_teacher.classroom_pill">Classroom</span>
-      <span class="battle-pill" id="battleTitle">⚔️ AI Battle</span>
+      <span class="battle-pill" id="battleTitle"><span data-i18n="train.ai_battle">⚔️ AI Battle</span></span>
       <span class="battle-spacer"></span>
-      <span class="battle-final" id="battleFinalBadge">FINAL · 2×</span>
-      <span class="battle-round">Round <b id="battleCur">1</b> / <span id="battleTotal">10</span></span>
+      <span class="battle-final" id="battleFinalBadge" data-i18n="train.final_badge">FINAL · 2×</span>
+      <span class="battle-round"><span data-i18n="train.round">Round</span> <b id="battleCur">1</b> / <span id="battleTotal">10</span></span>
       <span class="battle-timer">
         <span class="timer-val" id="battleTimerVal">15</span>
         <span class="timer-bar"><i class="timer-fill" id="battleTimerFill"></i></span>
@@ -419,10 +418,10 @@
           <span class="av ai">🤖</span>
         </div>
       </div>
-      <div class="battle-question" id="battleQuestion">Loading…</div>
+      <div class="battle-question" id="battleQuestion"><span data-i18n="train.loading">Loading…</span></div>
       <div class="battle-options" id="battleOptions"></div>
       <div class="battle-explain" id="battleExplain"></div>
-      <div class="battle-bot-thinking" id="battleBotThinking" style="display:none">🤖 Bot is thinking…</div>
+      <div class="battle-bot-thinking" id="battleBotThinking" style="display:none" data-i18n="train.bot_thinking">🤖 Bot is thinking…</div>
       <div class="battle-actions" id="battleActions"></div>
     </div>
   </div>
@@ -430,7 +429,7 @@
 <!-- Shared JS (load order: i18n -> quiz-data -> battle engine) -->
 <script defer src="/js/toast.js?v=p3"></script>
 <script defer src="/js/sidebar.js?v=sb34"></script>
-<script src="/i18n/i18n.js?v=82" defer></script>
+<script src="/i18n/i18n.js?v=83" defer></script>
 <script src="/assets/quiz-data.v9.js" defer></script>
 <!-- P1-9 分品类段位：与大厅页 / /battle/ 共用同一份实现（/js/category-tiers.mjs）。
      module 天然 defer，本页内联引擎只在结算时才读 window.CategoryTiers，
@@ -571,12 +570,23 @@
         }
       } catch (e0) {}
       try {
+        var pm = (location.pathname || '').match(/^\/(zh|ja|de|es|fr)(\/|$)/);
+        if (pm) return pm[1];
+      } catch (e0b) {}
+      try {
         if (window.i18n && window.i18n.getLang) {
           var il = window.i18n.getLang();
           if (il) return String(il).split('-')[0].toLowerCase();
         }
       } catch (e1) {}
       return 'en';
+    }
+    function homeUrl() {
+      try {
+        var pm = (location.pathname || '').match(/^\/(zh|ja|de|es|fr)(\/|$)/);
+        if (pm) return '/' + pm[1] + '/';
+      } catch (e) {}
+      return '/';
     }
     function pickBotName() {
       var list = BOT_NAMES_BY_LANG[getLang()] || BOT_NAMES_BY_LANG.en;
@@ -623,7 +633,7 @@
         '<div style="text-align:center;padding:40px 20px">' +
           '<h2 style="color:#dc2626;margin-bottom:12px">⚠️ Error</h2>' +
           '<p style="color:#6b7280;margin-bottom:20px">' + escHtml(msg) + '</p>' +
-          '<button class="btn" onclick="location.href=\'/\'">Back to Lobby</button>' +
+          '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">Back to Lobby</button>' +
         '</div>';
     }
 
@@ -1095,7 +1105,7 @@
           review +
           '<div class="battle-actions">' +
             '<button class="btn" onclick="location.reload()">🔁 ' + T('train.battle_retry','Play again') + '</button>' +
-            '<button class="btn ghost" onclick="location.href=\'/\'">← ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
+            '<button class="btn ghost" onclick="location.href=\'' + homeUrl() + '\'">← ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
           '</div>' +
         '</div>';
     }
@@ -1340,7 +1350,7 @@
           '<div id="olWaitBox" style="margin-top:18px">' + startBox + '</div>' +
           '<div class="battle-actions" style="margin-top:16px">' +
             (OL.isHost ? '<button class="btn ghost" id="olInvite">✉ ' + T('md.share_invite_title','Invite a friend') + '</button>' : '') +
-            '<button class="btn ghost" onclick="location.href=\'/\'">← ' + T('battle.back_lobby','Back to Lobby') + '</button></div>' +
+            '<button class="btn ghost" onclick="location.href=\'' + homeUrl() + '\'">← ' + T('battle.back_lobby','Back to Lobby') + '</button></div>' +
         '</div>';
       var sb = document.getElementById('olStart');
       if (sb) sb.addEventListener('click', hostStart);
@@ -1655,7 +1665,7 @@
             : '') +
           '<p style="color:#6b7280;margin-top:8px">' + T('train.summary_p1','Total ') + total + T('train.summary_p2',' questions · You scored <b style="color:#4f46e5">') + youVal + '</b></p>' +
           '<div class="battle-actions">' +
-            '<button class="btn" onclick="location.href=\'/\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
+            '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
           '</div>' +
         '</div>';
     }

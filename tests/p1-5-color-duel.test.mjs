@@ -250,7 +250,9 @@ test('sitemap 只保留知识对决且全部使用 www 规范域', () => {
   assert.ok(!sm.includes('https://memoryduel.com/'), 'sitemap 仍有 301 的 apex 域');
   assert.ok(sm.includes('https://www.memoryduel.com/games/knowledge-duel/lobby/'),
     'knowledge-duel 大厅应保留在 sitemap');
-  assert.ok(sm.includes('<lastmod>2026-11-04</lastmod>'), '改版后 lastmod 应更新');
+  // 2026-12-19：sitemap 扩为「核心 13 页 × 6 语言」后 lastmod 为构建日；只要求不早于 2026-11-04
+  const lm = /<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/.exec(sm);
+  assert.ok(lm && lm[1] >= '2026-11-04', '改版后 lastmod 应更新');
 });
 
 test('color 页面 SEO 头与另两款对齐（title/canonical/OG/hreflang）', () => {

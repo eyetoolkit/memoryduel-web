@@ -87,7 +87,20 @@ function curLang(): string {
     const l = W.i18n && W.i18n.getLang ? W.i18n.getLang() : '';
     if (l) return String(l).split('-')[0].toLowerCase();
   } catch (_) { /* ignore */ }
+  try {
+    const pm = (location.pathname || '').match(/^\/(zh|ja|de|es|fr)(\/|$)/);
+    if (pm) return pm[1];
+  } catch (_) { /* ignore */ }
   return 'en';
+}
+
+/** 路径语言前缀（本地化页 /zh/… 下的站内跳转要带上它） */
+function langPrefix(): string {
+  try {
+    const pm = (location.pathname || '').match(/^\/(zh|ja|de|es|fr)(\/|$)/);
+    if (pm) return '/' + pm[1];
+  } catch (_) { /* ignore */ }
+  return '';
 }
 
 function el<T extends HTMLElement>(id: string): T | null {
@@ -316,7 +329,7 @@ function renderCategories(): void {
     const count = countFor(c);
     const raw = c[lang];
     const name = typeof raw === 'string' && raw ? raw : (c.en || c.id);
-    const countText = count > 0 ? fmtCount(count) : (resolved ? 'No questions yet' : '');
+    const countText = count > 0 ? fmtCount(count) : (resolved ? tr('lobby_ui.no_questions', 'No questions yet') : '');
     const noQ = resolved && count === 0;
     return `<button class="cat cat-card${noQ ? ' locked' : ''}" data-cat="${esc(c.id)}"${
       noQ ? ' disabled' : ''} role="radio" aria-checked="false">
@@ -351,7 +364,7 @@ function selectCat(card: HTMLElement): void {
   if (note && nm) {
     const tier = tierNote(selectedCat, curLang());
     note.textContent = `${nm.textContent || selectedCat}${tier ? ' · ' + tier : ''}` +
-      ' · 10 questions · 15s each';
+      tr('lobby_ui.note_suffix', ' · 10 questions · 15s each');
   }
 }
 
@@ -364,7 +377,7 @@ function startMatch(): void {
   if (!btn || btn.dataset.busy) return;
   btn.dataset.busy = '1';
   matchCancelled = false;
-  setStatus('⏳ Matching…', true);
+  setStatus(tr('lobby_ui.status_matching', '⏳ Matching…'), true);
 
   getSession().then((s) =>
     fetch((W.API_BASE || '') + '/api/md/match/join', {
@@ -384,11 +397,11 @@ function startMatch(): void {
         throw new Error('failed');
       })
       .catch((e: Error) => {
-        setStatus('❌ ' + (e.message || 'Match failed'), true);
+        setStatus('❌ ' + (e.message || tr('lobby_ui.status_match_failed', 'Match failed')), true);
         delete btn.dataset.busy;
       })
   ).catch((e: Error) => {
-    setStatus('❌ ' + (e.message || 'Session failed'), true);
+    setStatus('❌ ' + (e.message || tr('lobby_ui.status_session_failed', 'Session failed')), true);
     delete btn.dataset.busy;
   });
 }
@@ -397,7 +410,7 @@ function pollMatch(matchId: string, s: Sess, startedAt: number, attempt: number)
   const btn = el<HTMLButtonElement>('kbMatchBtn');
   if (matchCancelled) return;
   if (Date.now() - startedAt > POLL_MAX_MS) {
-    setStatus('⏰ No opponent right now — try vs AI or a private room.', true);
+    setStatus(tr('lobby_ui.status_no_opponent', '⏰ No opponent right now — try vs AI or a private room.'), true);
     if (btn) delete btn.dataset.busy;
     return;
   }
@@ -410,12 +423,12 @@ function pollMatch(matchId: string, s: Sess, startedAt: number, attempt: number)
         goToRoom(j.data.code, !!j.data.ai, j.data.aiName || '');
         return;
       }
-      setStatus('⏳ Waiting for opponent…', true);
+      setStatus(tr('lobby_ui.status_waiting', '⏳ Waiting for opponent…'), true);
       const delay = attempt < 3 ? 2000 : (attempt < 6 ? 3000 : 5000); // 退避 2s→3s→5s
       setTimeout(() => pollMatch(matchId, s, startedAt, attempt + 1), delay);
     })
     .catch(() => {
-      setStatus('❌ Connection error', true);
+      setStatus(tr('lobby_ui.status_conn_err', '❌ Connection error'), true);
       if (btn) delete btn.dataset.busy;
     });
 }
@@ -424,7 +437,7 @@ function pollMatch(matchId: string, s: Sess, startedAt: number, attempt: number)
    此前 pollMatch() 只判 j.data.code，把 AI 兜底当成真人配对报「Matched!」，
    首页还写「水平相近的真人玩家」。现在必须明示，并给 1.4s 让玩家看到。 */
 function goToRoom(code: string, isAi: boolean, aiName: string): void {
-  const url = `/train.html?room=${encodeURIComponent(code)}&lang=${curLang()}&from=kd` + (isAi ? '&ai=1' : '');
+  const url = `${langPrefix()}/train?room=${encodeURIComponent(code)}&lang=${curLang()}&from=kd` + (isAi ? '&ai=1' : '');
   if (isAi) {
     setStatus('🤖 ' + tr('dl.match_ai_fallback', 'No players online — an AI rival has been arranged.')
       + (aiName ? ' (' + aiName + ')' : ''), true);
@@ -524,7 +537,7 @@ function warWait(msg: string, show: boolean): void {
 function enterRoom(code: string): void {
   warClosed = true;
   stopWarWatch();
-  location.href = `/train.html?room=${encodeURIComponent(code)}&lang=${curLang()}&from=kd`;
+  location.href = `${langPrefix()}/train?room=${encodeURIComponent(code)}&lang=${curLang()}&from=kd`;
 }
 
 /**
@@ -666,7 +679,7 @@ function createRoom(): void {
   const btn = el<HTMLButtonElement>('kbCreateBtn');
   if (!btn || btn.dataset.busy) return;
   btn.dataset.busy = '1';
-  setStatus('⏳ Creating room…', true);
+  setStatus(tr('lobby_ui.status_create', '⏳ Creating room…'), true);
 
   getSession().then((s) =>
     fetch((W.API_BASE || '') + '/api/md/room/create', {
@@ -689,11 +702,11 @@ function createRoom(): void {
         throw new Error('failed');
       })
       .catch((e: Error) => {
-        setStatus('❌ Create room failed: ' + (e.message || 'network error') + '. Please retry.', true);
+        setStatus('❌ ' + tr('lobby_ui.status_create_failed', 'Create room failed: ') + (e.message || tr('lobby_ui.network_error', 'network error')) + tr('lobby_ui.retry_hint', '. Please retry.'), true);
         delete btn.dataset.busy;
       })
   ).catch((e: Error) => {
-    setStatus('❌ ' + (e.message || 'Session failed'), true);
+    setStatus('❌ ' + (e.message || tr('lobby_ui.status_session_failed', 'Session failed')), true);
     delete btn.dataset.busy;
   });
 }
@@ -710,7 +723,7 @@ function joinRoom(): void {
     return;
   }
   if (err) err.hidden = true;
-  location.href = `/train.html?room=${encodeURIComponent(code)}&lang=${curLang()}`;
+  location.href = `${langPrefix()}/train?room=${encodeURIComponent(code)}&lang=${curLang()}`;
 }
 
 /* ─── 侧栏规则：只讲本游戏真实的规则 ─── */

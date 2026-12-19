@@ -56,7 +56,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 
 合计约 39.7 万道（同一题库的多语言版本）。题目以四选一为主，带正确答案索引与解析文本。
 
-- 界面语言：6 种。核心页面 `/`、`/train`、`/battle`、`/daily/`、`/about/` 等通过查询参数 `?lang=en|zh|ja|de|es|fr` 切换（客户端 i18n 词典），根路径默认英文。
+- 界面与页面语言：6 种。核心 13 页（`/`、`/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/membership/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/teacher/`、`/blog/memory-training-games/`）在 `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 下有真实本地化静态页（同路径后缀），英文默认无前缀；页面 `<head>` hreflang 环与 sitemap 的 `xhtml:link` 均为 en/de/es/fr/zh-CN/ja + x-default。旧链接 `?lang=xx` 仍由客户端 i18n 兼容。
 - 内容语言：英文 172 篇专题 + de/es/fr/zh/ja 各 16 篇本地化专题页。
 
 ## 4. 账号、金币、段位与隐私
@@ -80,6 +80,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 | `/quiz/` | 全部专题测验索引 |
 | `/quiz/<slug>/` | 英文专题测验（例 `/quiz/flags/`） |
 | `/de/quiz/<slug>/` 等 | 德语/西语/法语本地化专题 |
+| `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 及其同后缀路径 | 核心页本地化版本（13 页 × 5 语言，构建期生成） |
 | `/search/` | 站内搜索（noindex） |
 | `/teacher/` | 教师课堂控制台 |
 | `/membership/` | 金币/任务/邀请/排行榜中心（免费） |
@@ -89,7 +90,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 | `/llms.txt`、`/llms-full.txt`、`/ai.txt` | 供 AI 系统读取的站点说明 |
 
 已被 301 重定向的旧游戏路径：`/games/chimp-test*`、`/games/color-recall*`、`/games/daily-challenge*`、`/games/emoji-ghost*`、`/games/number-recall*`、`/games/sequence-memory*`、`/games/word-recall*` → `/games/knowledge-duel/lobby/`。
-语言根前缀 `/zh/`、`/en/`、`/ja/`、`/de/`、`/es/`、`/fr/` → `/?lang=<lang>`（301）；但 `/zh/quiz/<slug>/`、`/ja/quiz/<slug>/`、`/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/` 是真实的本地化专题页，不发生跳转。
+语言路径（2026-12-19 起）：`/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 下是真实的本地化核心页与本地化专题页（`/zh/quiz/<slug>/` 等），不再跳转；英文为默认语言、无前缀；`/en/` 与 `/en/*` 301 到去掉前缀的英文 URL（`/` 与 `/*`）。`?lang=xx` 仅作为旧链接的客户端兼容参数保留。
 
 ## 6. 技术栈
 
@@ -97,7 +98,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - 托管：Cloudflare Pages；全球边缘缓存、HTTP/3、HSTS、CSP（`public/_headers`）
 - API：Cloudflare Workers，前缀 `/api/md/*`（会话、对局、房间、匹配、每日挑战、排行榜、题库、搜索索引、埋点）、`/api/auth/*`（账号与 SSO）、`/api/coins/*`（金币与任务）
 - 静态资源：自托管字体（Sora / Space Grotesk 等）
-- 站点地图：`/sitemap.xml`（核心 13 页）、`/sitemap-quiz.xml`（229 个专题页）
+- 站点地图：`/sitemap.xml`（核心 13 页 × 6 语言 = 78 条，每条带 7 行 `xhtml:link` 语言互链）、`/sitemap-quiz.xml`（专题页，含本地化版本）
 
 ## 7. AI 与爬虫说明
 

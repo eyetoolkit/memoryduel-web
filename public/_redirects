@@ -11,13 +11,11 @@
 /games/chimp-test*         /games/knowledge-duel/lobby/ 301
 /games/word-recall*        /games/knowledge-duel/lobby/ 301
 
-# 6 个语言落地页：从 meta-refresh 空壳改为真 301（HTML 保留 canonical/noindex 兜底）。
-/de/  /?lang=de 301
-/zh/  /?lang=zh 301
-/ja/  /?lang=ja 301
-/es/  /?lang=es 301
-/fr/  /?lang=fr 301
-/en/  /?lang=en 301
+# 语言落地页（2026-12-19 第二步）：/de/ /zh/ /ja/ /es/ /fr/ 现在是真实本地化核心页
+# （构建期由 scripts/gen-core-locales.mjs 生成到 dist/<lang>/…），不再 301 到 ?lang=。
+# 英文仍是默认语言、无前缀；/en/… 一律 301 掉前缀，避免同一页两套 URL。
+/en/  / 301
+/en/*  /:splat 301
 
 # ── P1-12 知识对决「战书」邀请短链（2026-11-24）─────────────────────
 # 建房成功后分享出去的是 memoryduel.com/j/ABC123，不是那种

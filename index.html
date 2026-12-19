@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" data-site="memory" data-build="%VITE_SHOW_BETA%">
 <head>
-<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:84,fallback:"en"};</script>
-<script src="/i18n/i18n.js?v=82"></script>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:87,fallback:"en"};</script>
+<script src="/i18n/i18n.js?v=83"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#F4F5F9">
@@ -26,13 +26,13 @@
 <meta name="twitter:description" content="Ten questions, 15 seconds each. Answer first to score. No login, no install.">
 <meta name="twitter:image" content="https://www.memoryduel.com/og-default.jpg">
 <link rel="canonical" href="https://www.memoryduel.com/">
-<link rel="alternate" hreflang="en" href="https://www.memoryduel.com/">
-<link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/?lang=zh">
-<link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/?lang=ja">
-<link rel="alternate" hreflang="es" href="https://www.memoryduel.com/?lang=es">
-<link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/?lang=fr">
-<link rel="alternate" hreflang="de" href="https://www.memoryduel.com/?lang=de">
-<link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/">
 <link rel="manifest" href="/manifest.en.webmanifest">
 <script type="application/ld+json">
   {
@@ -71,7 +71,7 @@
 
 <body class="home-arena">
 <!-- A2：skip-link 必须是 body 下第一个可聚焦元素 -->
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main" data-i18n="home_v4.skip">Skip to main content</a>
 
 <!-- ═══════ 顶栏（保留 .nav / #navBurger / #navDrawer / .nav-drawer-in 契约） ═══════ -->
 <nav class="nav ar-nav" aria-label="Main"><div class="nav-in ar-nav-in">
@@ -161,10 +161,10 @@
         </div>
         <p class="ar-duel-q" data-i18n="home_v2.preview_q">Which planet is known as the Red Planet?</p>
         <div class="ar-opts">
-          <button class="ar-opt" type="button"><i>A</i> Venus</button>
-          <button class="ar-opt correct" type="button"><i>B</i> Mars <span class="ar-tick">✓</span></button>
-          <button class="ar-opt" type="button"><i>C</i> Jupiter</button>
-          <button class="ar-opt" type="button"><i>D</i> Saturn</button>
+          <button class="ar-opt" type="button"><i>A</i> <span data-i18n="home_v4.demo_venus">Venus</span></button>
+          <button class="ar-opt correct" type="button"><i>B</i> <span data-i18n="home_v4.demo_mars">Mars</span> <span class="ar-tick">✓</span></button>
+          <button class="ar-opt" type="button"><i>C</i> <span data-i18n="home_v4.demo_jupiter">Jupiter</span></button>
+          <button class="ar-opt" type="button"><i>D</i> <span data-i18n="home_v4.demo_saturn">Saturn</span></button>
         </div>
         <div class="ar-duel-foot"><span data-i18n="home_v3.duel_meta">Science · 15s each</span><span data-i18n="home_v3.duel_first">First correct answer scores</span></div>
       </div>
@@ -260,39 +260,40 @@
   </div>
 </section>
 
-<!-- ═══════ 主题题库入口（2026-11-28）═══════════════════════════
+<!-- ═══════ 主题题库入口（2026-11-28；2026-12-19 接入六语 i18n）═══════════
      为什么加在首页：162 个 /quiz/ 页面此前只有 sitemap 一条发现路径，
      站内一个入口都没有。首页是全站被抓取最勤的页面，这里给一条真实
      内链，比在 sitemap 里多写 162 行有效得多。
-     🔴 这一块刻意不加 data-i18n：题库页本身只有英文，六语种共用这块
-        会误导用户点进去看到纯英文。等题库做多语言再来接 i18n。
+     🔴 2026-12-19：16 个精选专题已有 de/es/fr/zh/ja 本地化页，本区 12 个
+        入口全部在 16 个之内，因此补上 data-i18n，本地化页生成器会把
+        链接改写到 /<lang>/quiz/<slug>/。
      🔴 八个主题是固定的：不要在构建时读 CSV 动态生成 —— 首页是 Vite
         入口，构建期读外部文件会让 CI 与本地产物不一致。 -->
 <section class="ar-section wrap" id="quizzes" aria-label="Topic quizzes">
   <div class="ar-sec-head">
-    <h2>Practice by topic.</h2>
-    <p class="ar-sec-sub">Quizzes with the answers written out — 20 to 24 questions each, drawn from the same 66,000+ question bank and checked by hand. Play one, read the answer key, then take it back into a duel. Featured quizzes are also available in German, Spanish and French.</p>
+    <h2 data-i18n="home_v4.quiz_title">Practice by topic.</h2>
+    <p class="ar-sec-sub" data-i18n="home_v4.quiz_sub">Quizzes with the answers written out — 20 to 24 questions each, drawn from the same 66,000+ question bank and checked by hand. Play one, read the answer key, then take it back into a duel. Featured quizzes are also available in German, Spanish, French, Chinese and Japanese.</p>
   </div>
   <div class="qz-entry">
-    <a class="qz-entry-card" href="/quiz/christmas/">Christmas</a>
-    <a class="qz-entry-card" href="/quiz/movies/">Movies</a>
-    <a class="qz-entry-card" href="/quiz/countries/">Countries</a>
-    <a class="qz-entry-card" href="/quiz/flags/">Flags</a>
-    <a class="qz-entry-card" href="/quiz/marvel/">Marvel</a>
-    <a class="qz-entry-card" href="/quiz/disney/">Disney</a>
+    <a class="qz-entry-card" href="/quiz/christmas/" data-i18n="home_v4.q_christmas">Christmas</a>
+    <a class="qz-entry-card" href="/quiz/movies/" data-i18n="home_v4.q_movies">Movies</a>
+    <a class="qz-entry-card" href="/quiz/countries/" data-i18n="home_v4.q_countries">Countries</a>
+    <a class="qz-entry-card" href="/quiz/flags/" data-i18n="home_v4.q_flags">Flags</a>
+    <a class="qz-entry-card" href="/quiz/marvel/" data-i18n="home_v4.q_marvel">Marvel</a>
+    <a class="qz-entry-card" href="/quiz/disney/" data-i18n="home_v4.q_disney">Disney</a>
   </div>
   <details class="qz-more">
     <summary data-i18n="home_v3.qz_more">More topics</summary>
     <div class="qz-entry">
-      <a class="qz-entry-card" href="/quiz/capitals/">World capitals</a>
-      <a class="qz-entry-card" href="/quiz/harry-potter/">Harry Potter</a>
-      <a class="qz-entry-card" href="/quiz/us-states/">US states</a>
-      <a class="qz-entry-card" href="/quiz/sports/">Sports</a>
-      <a class="qz-entry-card" href="/quiz/music/">Music</a>
-      <a class="qz-entry-card" href="/quiz/food/">Food</a>
+      <a class="qz-entry-card" href="/quiz/capitals/" data-i18n="home_v4.q_capitals">World capitals</a>
+      <a class="qz-entry-card" href="/quiz/harry-potter/" data-i18n="home_v4.q_harry_potter">Harry Potter</a>
+      <a class="qz-entry-card" href="/quiz/us-states/" data-i18n="home_v4.q_us_states">US states</a>
+      <a class="qz-entry-card" href="/quiz/sports/" data-i18n="home_v4.q_sports">Sports</a>
+      <a class="qz-entry-card" href="/quiz/music/" data-i18n="home_v4.q_music">Music</a>
+      <a class="qz-entry-card" href="/quiz/food/" data-i18n="home_v4.q_food">Food</a>
     </div>
   </details>
-  <a class="qz-entry-all" href="/quiz/">Browse all 172 quizzes &rarr;</a>
+  <a class="qz-entry-all" href="/quiz/" data-i18n="home_v4.quiz_all">Browse all 172 quizzes &rarr;</a>
 </section>
 
 <!-- P1-13 · 三模式区块已移除（2026-11-24）

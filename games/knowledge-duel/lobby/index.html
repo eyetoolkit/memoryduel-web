@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" data-site="memory">
 <head>
-<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:84,fallback:"en"};</script>
-<script src="/i18n/i18n.js?v=82"></script>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:87,fallback:"en"};</script>
+<script src="/i18n/i18n.js?v=83"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#F4F5F9">
@@ -11,6 +11,13 @@
 <title>Knowledge Battle — MemoryDuel</title>
 <meta name="description" content="1v1 knowledge duel across 12 categories — science, history, geography and more. Ten questions, 15 seconds each. Face the AI, match a real player, or share a room code with a friend. No login required.">
 <link rel="canonical" href="https://www.memoryduel.com/games/knowledge-duel/lobby/" />
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/games/knowledge-duel/lobby/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/games/knowledge-duel/lobby/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/games/knowledge-duel/lobby/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/games/knowledge-duel/lobby/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/games/knowledge-duel/lobby/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/games/knowledge-duel/lobby/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/games/knowledge-duel/lobby/">
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MemoryDuel">
@@ -22,14 +29,6 @@
 <meta name="twitter:title" content="Knowledge Battle — MemoryDuel" />
 <meta name="twitter:description" content="Ten questions, 15 seconds each. Face the AI, match a real player, or duel a friend with a room code." />
 <meta name="twitter:image" content="https://www.memoryduel.com/og-default.jpg" />
-<!-- hreflang（与其余大厅页同构：?lang= 为本页唯一语言入参来源） -->
-<link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/games/knowledge-duel/lobby/" />
-<link rel="alternate" hreflang="en" href="https://www.memoryduel.com/games/knowledge-duel/lobby/?lang=en" />
-<link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/games/knowledge-duel/lobby/?lang=ja" />
-<link rel="alternate" hreflang="es" href="https://www.memoryduel.com/games/knowledge-duel/lobby/?lang=es" />
-<link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/games/knowledge-duel/lobby/?lang=fr" />
-<link rel="alternate" hreflang="de" href="https://www.memoryduel.com/games/knowledge-duel/lobby/?lang=de" />
-<link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/games/knowledge-duel/lobby/" />
 <link rel="manifest" href="/manifest.en.webmanifest">
 <link rel="stylesheet" href="/src/styles/home.css">
 <link rel="stylesheet" href="/src/styles/knowledge-lobby.css">
@@ -71,7 +70,7 @@
           display:flex，作者样式会盖掉浏览器对 [hidden] 的默认 display:none，
           所以 CSS 里必须显式再写一条 .kb-war[hidden]{display:none}。 -->
   <section class="kb-war" id="kbWar" hidden tabindex="-1" aria-labelledby="kbWarTitle">
-    <div class="kb-war-kicker">Challenge</div>
+    <div class="kb-war-kicker" data-i18n="lobby_ui.kicker">Challenge</div>
     <h2 class="kb-war-title" id="kbWarTitle" data-i18n="dl.war_title">Your challenge is ready</h2>
     <p class="kb-war-sub" data-i18n="dl.war_sub">Send the code to a friend. You can start now — they join the same duel whenever they like.</p>
 
@@ -97,23 +96,23 @@
 
   <!-- ═══════════ 英雄区：VS 对半分割 + 一键快速匹配 ═══════════ -->
   <section class="kb-hero">
-    <h1 id="kbH1">Knowledge Battle <em data-i18n="dl.h1_em">Play your way.</em></h1>
-    <p class="sub" id="kbBlurb">Ten questions, 15 seconds each. Answer first to take the point — against the AI, a matched player, or a friend on a room code.</p>
+    <h1 id="kbH1"><span data-i18n="lobby_ui.h1_main">Knowledge Battle</span> <em data-i18n="dl.h1_em">Play your way.</em></h1>
+    <p class="sub" id="kbBlurb" data-i18n="lobby_ui.blurb">Ten questions, 15 seconds each. Answer first to take the point — against the AI, a matched player, or a friend on a room code.</p>
 
-    <div class="kb-versus" aria-label="You versus a rival">
+    <div class="kb-versus" aria-label="You versus a rival" data-i18n-aria-label="lobby_ui.versus_aria">
       <div class="kb-pane you">
-        <span class="who">You</span>
-        <span class="av">你</span>
-        <span class="st">Ready to play</span>
+        <span class="who" data-i18n="lobby_ui.you">You</span>
+        <span class="av">Y</span>
+        <span class="st" data-i18n="lobby_ui.ready">Ready to play</span>
       </div>
       <div class="kb-seam">
         <span class="vs">VS</span>
         <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><i class="spark s4"></i>
       </div>
       <div class="kb-pane rival">
-        <span class="who">Rival</span>
+        <span class="who" data-i18n="lobby_ui.rival">Rival</span>
         <span class="av">?</span>
-        <span class="st">Matching…</span>
+        <span class="st" data-i18n="lobby_ui.matching">Matching…</span>
       </div>
     </div>
 
@@ -127,8 +126,8 @@
 
   <!-- ═══════════ 分类选择（knowledge-lobby.ts 渲染 .cat 契约不变） ═══════════ -->
   <section class="kb-panel" aria-labelledby="catTitle">
-    <h2 class="kb-sec-h" id="catTitle"><span data-i18n="home_v2.step1_t">Pick a category</span><small id="kbSelNote">Pick a category to start</small></h2>
-    <div class="kb-catgrid" id="catGrid" role="radiogroup" aria-label="Category"></div>
+    <h2 class="kb-sec-h" id="catTitle"><span data-i18n="home_v2.step1_t">Pick a category</span><small id="kbSelNote" data-i18n="lobby_ui.pick_cat">Pick a category to start</small></h2>
+    <div class="kb-catgrid" id="catGrid" role="radiogroup" aria-label="Category" data-i18n-aria-label="lobby_ui.cat_aria"></div>
   </section>
 
   <!-- ═══════════ 难度选择（2026-11-04：三档数值早在代码里，但一直没 UI 入口） ═══════════ -->
@@ -218,7 +217,7 @@
 </main>
 
 <footer class="kb-foot">
-  <span>Same questions for both sides. Sharper knowledge wins.</span>
+  <span data-i18n="lobby_ui.foot">Same questions for both sides. Sharper knowledge wins.</span>
 </footer>
 
 <!-- 题库（分类名 + 题量）；qd8 与 train.html 同源。置 MD_QUIZ_LAZY 关闭全量预取 -->

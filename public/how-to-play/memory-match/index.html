@@ -3,7 +3,7 @@
 <head>
 <!-- md-theme:early -->
 <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
-  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:84,fallback:"en"};</script>
+  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:87,fallback:"en"};</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <!-- standalone 下 iOS 状态栏取 theme-color，缺失会落回成系统默认色。与 manifest 的 background_color 一致：#F4F5F9 -->
@@ -11,6 +11,13 @@
   <title>How Knowledge Duels Work · MemoryDuel</title>
   <meta name="description" content="How a MemoryDuel knowledge duel works: ten questions, 15 seconds each, answer first to score. Covers vs AI, quick match, the Daily Challenge, friend room codes, and how scoring is settled.">
   <link rel="canonical" href="https://www.memoryduel.com/how-to-play/memory-match/">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/how-to-play/memory-match/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/how-to-play/memory-match/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/how-to-play/memory-match/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/how-to-play/memory-match/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/how-to-play/memory-match/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/how-to-play/memory-match/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/how-to-play/memory-match/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MemoryDuel">
   <meta property="og:url" content="https://www.memoryduel.com/how-to-play/memory-match/">
@@ -21,13 +28,6 @@
   <meta property="og:image:height" content="632">
   
   
-  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/how-to-play/memory-match/" />
-  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/how-to-play/memory-match/?lang=en" />
-  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/how-to-play/memory-match/?lang=ja" />
-  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/how-to-play/memory-match/?lang=es" />
-  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/how-to-play/memory-match/?lang=fr" />
-  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/how-to-play/memory-match/?lang=de" />
-  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/how-to-play/memory-match/" />
 <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <style>
     :root { --p:#4f46e5; --p-d:#4338ca; --p-l:#eef2ff; --g:#22b573; --g-l:#e7f9f0; --bg:#faf9ff; --card:#fff; --t:#1e1b4b; --m:#6b7280; --line:rgba(23,24,40,0.08); }
@@ -77,7 +77,7 @@
   </style>
   <link rel="stylesheet" href="/css/shared/tokens.css?v=p4fix2">
   <link rel="stylesheet" href="/css/shared/brand-ds2.css?v=ds2-23">
-<script src="/i18n/i18n.js?v=82"></script>
+<script src="/i18n/i18n.js?v=83"></script>
   <link rel="manifest" href="/manifest.en.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -105,121 +105,121 @@
     <div class="nav-in">
       <div class="logo">🧠 Memory<span>Duel</span></div>
       <div class="nav-links">
-        <a href="/">Home</a>
-        <a href="/train/">Train</a>
-        <a href="/how-to-play/memory-match/" class="active">How to Play</a>
+        <a href="/" data-i18n="howto.nav_home">Home</a>
+        <a href="/train/" data-i18n="howto.nav_train">Train</a>
+        <a href="/how-to-play/memory-match/" class="active" data-i18n="howto.nav_howto">How to Play</a>
       </div>
     </div>
   </nav>
 
   <div class="container">
     <div class="wrap prose">
-      <div class="breadcrumb"><a href="/">← Back to Home</a></div>
+      <div class="breadcrumb"><a href="/" data-i18n="howto.back">← Back to Home</a></div>
 
-      <h1>How Knowledge Duels Work</h1>
-      <p>MemoryDuel is a 1v1 knowledge duel. Ten questions, fifteen seconds each, and whoever answers first takes the point. Here is exactly how a duel runs, how it is scored, and how to get better at it.</p>
+      <h1 data-i18n="howto.h1">How Knowledge Duels Work</h1>
+      <p data-i18n="howto.intro">MemoryDuel is a 1v1 knowledge duel. Ten questions, fifteen seconds each, and whoever answers first takes the point. Here is exactly how a duel runs, how it is scored, and how to get better at it.</p>
 
       <div class="intro-box">
-        <p><strong>The Core Principle:</strong> A duel forces active retrieval under time pressure — you have to pull the answer out of memory and commit to it before the clock runs out. That combination of recall plus speed is what makes a duel feel different from a quiz you can take at your own pace.</p>
+        <p><strong data-i18n="howto.core_title">The Core Principle:</strong> <span data-i18n="howto.core_body">A duel forces active retrieval under time pressure — you have to pull the answer out of memory and commit to it before the clock runs out. That combination of recall plus speed is what makes a duel feel different from a quiz you can take at your own pace.</span></p>
       </div>
 
-      <h2>🎮 Ways to Play</h2>
+      <h2 data-i18n="howto.h2_ways">🎮 Ways to Play</h2>
 
       <div class="mode-grid">
         <a class="mode-card" href="/games/knowledge-duel/lobby/">
           <div class="icon">🤖</div>
-          <h3>vs AI</h3>
-          <p>Ten questions, 15 seconds each, against a bot. Pick Easy, Normal or Hard — harder rivals earn more rating on a win.</p>
+          <h3 data-i18n="howto.mode_ai_t">vs AI</h3>
+          <p data-i18n="howto.mode_ai_d">Ten questions, 15 seconds each, against a bot. Pick Easy, Normal or Hard — harder rivals earn more rating on a win.</p>
         </a>
         <a class="mode-card" href="/games/knowledge-duel/lobby/">
           <div class="icon">⚡</div>
-          <h3>Match a Player</h3>
-          <p>Hit quick match and the server looks for another player in your category. Nobody around within a few seconds? It says so plainly and sets you up with an AI rival instead.</p>
+          <h3 data-i18n="howto.mode_match_t">Match a Player</h3>
+          <p data-i18n="howto.mode_match_d">Hit quick match and the server looks for another player in your category. Nobody around within a few seconds? It says so plainly and sets you up with an AI rival instead.</p>
         </a>
         <a class="mode-card" href="/daily/">
           <div class="icon">📅</div>
-          <h3>Daily Challenge</h3>
-          <p>One set of ten questions a day, the same for everyone in the world. One attempt, a streak, and a daily board.</p>
+          <h3 data-i18n="howto.mode_daily_t">Daily Challenge</h3>
+          <p data-i18n="howto.mode_daily_d">One set of ten questions a day, the same for everyone in the world. One attempt, a streak, and a daily board.</p>
         </a>
         <a class="mode-card" href="/games/knowledge-duel/lobby/">
           <div class="icon">🔑</div>
-          <h3>Challenge a Friend</h3>
-          <p>Create a room, get a 6-character code, and send it over. You can play straight away — they join the same duel whenever they like.</p>
+          <h3 data-i18n="howto.mode_friend_t">Challenge a Friend</h3>
+          <p data-i18n="howto.mode_friend_d">Create a room, get a 6-character code, and send it over. You can play straight away — they join the same duel whenever they like.</p>
         </a>
       </div>
 
-      <h2>📖 How a Duel Works</h2>
+      <h2 data-i18n="howto.h2_duel">📖 How a Duel Works</h2>
 
       <div class="strategy-card">
-        <h3>Step 1: Pick a category</h3>
-        <p>Choose a topic — science, history, geography, sports, movies, flags, capitals and more. There are 172 topic quizzes to practise on, so you can lean into your strengths or shore up the gaps.</p>
+        <h3 data-i18n="howto.step1_t">Step 1: Pick a category</h3>
+        <p data-i18n="howto.step1_d">Choose a topic — science, history, geography, sports, movies, flags, capitals and more. There are 172 topic quizzes to practise on, so you can lean into your strengths or shore up the gaps.</p>
       </div>
 
       <div class="strategy-card">
-        <h3>Step 2: Answer fast</h3>
-        <p>Each question gives you 15 seconds and four options. A correct answer is worth 5 to 15 points depending on how quickly you answer — and the final question scores double, so a duel is often decided on the last one.</p>
+        <h3 data-i18n="howto.step2_t">Step 2: Answer fast</h3>
+        <p data-i18n="howto.step2_d">Each question gives you 15 seconds and four options. A correct answer is worth 5 to 15 points depending on how quickly you answer — and the final question scores double, so a duel is often decided on the last one.</p>
       </div>
 
       <div class="strategy-card">
-        <h3>Step 3: The server settles it</h3>
-        <p>Questions, answers, scoring and results are all settled by the server, not your browser. Both sides get the same questions, so the duel comes down to who actually knows the material. Refreshing the page does not give you a reroll.</p>
+        <h3 data-i18n="howto.step3_t">Step 3: The server settles it</h3>
+        <p data-i18n="howto.step3_d">Questions, answers, scoring and results are all settled by the server, not your browser. Both sides get the same questions, so the duel comes down to who actually knows the material. Refreshing the page does not give you a reroll.</p>
       </div>
 
       <div class="strategy-card">
-        <h3>Step 4: Come back tomorrow</h3>
-        <p>The Daily Challenge resets at 00:00 UTC with a fresh set for everyone. Short daily sessions beat the occasional long one — and the streak counter is there to keep you honest.</p>
+        <h3 data-i18n="howto.step4_t">Step 4: Come back tomorrow</h3>
+        <p data-i18n="howto.step4_d">The Daily Challenge resets at 00:00 UTC with a fresh set for everyone. Short daily sessions beat the occasional long one — and the streak counter is there to keep you honest.</p>
       </div>
 
-      <h2>🧠 Why It Works</h2>
+      <h2 data-i18n="howto.h2_why">🧠 Why It Works</h2>
 
       <div class="strategy-card">
-        <h3>1. Active Recall</h3>
-        <p>Unlike passive reading, a duel requires you to actively retrieve the answer from memory. Active recall is one of the most effective study techniques known to cognitive science, and a timer makes sure you actually do the retrieving instead of recognising it.</p>
-      </div>
-
-      <div class="strategy-card">
-        <h3>2. Retrieval Under Pressure</h3>
-        <p>Knowing a fact and being able to produce it in 15 seconds are different skills. Playing duels trains the second one — the version that matters when you are put on the spot.</p>
+        <h3 data-i18n="howto.why1_t">1. Active Recall</h3>
+        <p data-i18n="howto.why1_d">Unlike passive reading, a duel requires you to actively retrieve the answer from memory. Active recall is one of the most effective study techniques known to cognitive science, and a timer makes sure you actually do the retrieving instead of recognising it.</p>
       </div>
 
       <div class="strategy-card">
-        <h3>3. The Spacing Effect</h3>
-        <p>Revisiting material across spaced sessions produces better long-term retention than cramming. The Daily Challenge format nudges you into exactly that rhythm.</p>
+        <h3 data-i18n="howto.why2_t">2. Retrieval Under Pressure</h3>
+        <p data-i18n="howto.why2_d">Knowing a fact and being able to produce it in 15 seconds are different skills. Playing duels trains the second one — the version that matters when you are put on the spot.</p>
+      </div>
+
+      <div class="strategy-card">
+        <h3 data-i18n="howto.why3_t">3. The Spacing Effect</h3>
+        <p data-i18n="howto.why3_d">Revisiting material across spaced sessions produces better long-term retention than cramming. The Daily Challenge format nudges you into exactly that rhythm.</p>
       </div>
 
       <div class="tip-box">
-        <strong>💡 Pro tip:</strong> Do not burn your whole clock reading. A correct answer is worth 5–15 points by speed, so the points you lose by hesitating are worth more than the safety you gain. Commit to an answer, then move on.
+        <strong data-i18n="howto.tip_t">💡 Pro tip:</strong> <span data-i18n="howto.tip_d">Do not burn your whole clock reading. A correct answer is worth 5–15 points by speed, so the points you lose by hesitating are worth more than the safety you gain. Commit to an answer, then move on.</span>
       </div>
 
-      <h2>❓ Frequently Asked Questions</h2>
+      <h2 data-i18n="howto.h2_faq">❓ Frequently Asked Questions</h2>
 
       <details class="faq-item">
-        <summary>Do I need an account to play?</summary>
-        <p>No. You can play a duel or the Daily Challenge without signing in. Your daily run is tied to that browser, so signing in is only needed if you want your coins, quests and leaderboard entry to follow you across devices.</p>
+        <summary data-i18n="howto.faq1_q">Do I need an account to play?</summary>
+        <p data-i18n="howto.faq1_a">No. You can play a duel or the Daily Challenge without signing in. Your daily run is tied to that browser, so signing in is only needed if you want your coins, quests and leaderboard entry to follow you across devices.</p>
       </details>
 
       <details class="faq-item">
-        <summary>How is a duel scored?</summary>
-        <p>A correct answer earns 5 to 15 points depending on how fast you answer, and the tenth question counts double. Wrong answers score nothing. Everything is calculated by the server, and both players get the same ten questions.</p>
+        <summary data-i18n="howto.faq2_q">How is a duel scored?</summary>
+        <p data-i18n="howto.faq2_a">A correct answer earns 5 to 15 points depending on how fast you answer, and the tenth question counts double. Wrong answers score nothing. Everything is calculated by the server, and both players get the same ten questions.</p>
       </details>
 
       <details class="faq-item">
-        <summary>What does the AI difficulty change?</summary>
-        <p>It changes how sharp the bot is. A win against Easy is worth +8 rating, Normal +15 and Hard +25. Online rooms always use the normal rival.</p>
+        <summary data-i18n="howto.faq3_q">What does the AI difficulty change?</summary>
+        <p data-i18n="howto.faq3_a">It changes how sharp the bot is. A win against Easy is worth +8 rating, Normal +15 and Hard +25. Online rooms always use the normal rival.</p>
       </details>
 
       <details class="faq-item">
-        <summary>Do I have to be online at the same time as my friend?</summary>
-        <p>No. Create a room and you get a 6-character code — send it over and play your side immediately. They join the same duel whenever they are free, and the scores are compared once both have finished.</p>
+        <summary data-i18n="howto.faq4_q">Do I have to be online at the same time as my friend?</summary>
+        <p data-i18n="howto.faq4_a">No. Create a room and you get a 6-character code — send it over and play your side immediately. They join the same duel whenever they are free, and the scores are compared once both have finished.</p>
       </details>
 
       <details class="faq-item">
-        <summary>Can I practise a topic before a duel?</summary>
-        <p>Yes. There are 172 topic quizzes covering science, history, geography, sport, film, music and more. Work through a topic first, then take it into a duel.</p>
+        <summary data-i18n="howto.faq5_q">Can I practise a topic before a duel?</summary>
+        <p data-i18n="howto.faq5_a">Yes. There are 172 topic quizzes covering science, history, geography, sport, film, music and more. Work through a topic first, then take it into a duel.</p>
       </details>
 
       <div class="cta-row">
-        <a href="/games/knowledge-duel/lobby/" class="cta">▶ Start a Duel</a>
+        <a href="/games/knowledge-duel/lobby/" class="cta" data-i18n="howto.cta">▶ Start a Duel</a>
       </div>
 
     </div>
@@ -250,7 +250,7 @@
     </div>
     <div class="sf-copy" data-i18n="home.footer">© 2026 MemoryDuel · Free to play · Anonymous analytics only after consent</div>
   </div>
-<div class="sf-note">© 2026 MemoryDuel · Free to play · Anonymous analytics only after consent</div>
+<div class="sf-note" data-i18n="home.footer">© 2026 MemoryDuel · Free to play · Anonymous analytics only after consent</div>
     </footer>
 <script src="/shared/site-header.js?v=ds2-13"></script>
   <script src="/shared/sso-bridge.js?v=1" defer></script>

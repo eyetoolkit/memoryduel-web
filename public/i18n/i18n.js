@@ -314,6 +314,71 @@
     }
   }
 
+  /* ─── 路径式本地化路由（2026-12-19 第二步）────────────────────────────
+     核心页在 /zh/ /ja/ /de/ /es/ /fr/ 下有真实本地化静态页；quiz 仅 16 个
+     精选题有本地化版本。切语言时优先整页跳到对应语言路径（静态 HTML 即
+     目标语言，SEO 友好）；其它页面退回旧 ?lang= 热切换。 */
+  var HTML_LANG_ATTR = { zh: 'zh-CN', ja: 'ja', de: 'de', es: 'es', fr: 'fr', en: 'en' };
+  var LOCALIZED_QUIZ = ['capitals','christmas','countries','disney','flags','food','harry-potter','human-body','marvel','movies','music','periodic-table','sports','us-presidents','us-states','world-war'];
+  var LOCALIZED_PATHS = {
+    '/': '/', '/battle': '/battle', '/train': '/train',
+    '/daily/': '/daily/', '/games/knowledge-duel/lobby/': '/games/knowledge-duel/lobby/',
+    '/membership/': '/membership/', '/about/': '/about/', '/contact/': '/contact/',
+    '/privacy/': '/privacy/', '/terms/': '/terms/',
+    '/how-to-play/memory-match/': '/how-to-play/memory-match/',
+    '/teacher/': '/teacher/', '/blog/memory-training-games/': '/blog/memory-training-games/'
+  };
+
+  /** 去掉 URL 路径上的语言前缀，返回规范英文路径 */
+  function stripLangPrefix(pathname) {
+    var p = pathname || '/';
+    var m = p.match(/^\/(zh|ja|de|es|fr|en)(\/.*)?$/);
+    if (!m) return p;
+    return m[2] || '/';
+  }
+
+  function isLocalizablePath(rest) {
+    if (rest === '/' || rest === '/train' || rest === '/battle') return true;
+    if (Object.prototype.hasOwnProperty.call(LOCALIZED_PATHS, rest)) return true;
+    var qm = rest.match(/^\/quiz\/([a-z0-9-]+)\/$/);
+    return !!(qm && LOCALIZED_QUIZ.indexOf(qm[1]) >= 0);
+  }
+
+  /** 站内绝对路径 href → 目标语言路径（en 不加前缀）；不可本地化返回 null */
+  function localizedHref(href, lang) {
+    if (!href || href.charAt(0) !== '/' || href.indexOf('//') === 0) return null;
+    // 已带语言前缀：不动
+    if (/^\/(zh|ja|de|es|fr|en)(\/|$)/.test(href.split(/[?#]/)[0])) return null;
+    var u;
+    try { u = new URL(href, location.origin); } catch (e) { return null; }
+    var p = u.pathname || '/';
+    var canon = p;
+    if (p === '/train' || p === '/train.html' || p === '/train/') canon = '/train';
+    else if (p === '/battle' || p === '/battle.html') canon = '/battle';
+    else if (Object.prototype.hasOwnProperty.call(LOCALIZED_PATHS, p)) canon = LOCALIZED_PATHS[p];
+    if (!isLocalizablePath(canon)) return null;
+    u.searchParams.delete('lang');
+    var out = (lang === DEFAULT_LANG ? '' : '/' + lang) + (canon === '/' ? '/' : canon);
+    return out + u.search + u.hash;
+  }
+
+  /** 本地化页（/zh/…）上把页面里未加前缀的站内链接补成 /zh/…（兜住 JS 后注入的导航/卡片） */
+  function localizeLinks(root) {
+    var pl = null;
+    try {
+      var m = (location.pathname || '').match(/^\/(zh|ja|de|es|fr)(\/|$)/);
+      pl = m ? m[1] : null;
+    } catch (e) { pl = null; }
+    if (!pl) return;
+    var els = (root || document).querySelectorAll('a[href]');
+    for (var i = 0; i < els.length; i++) {
+      var a = els[i];
+      var href = a.getAttribute('href');
+      var np = localizedHref(href, pl);
+      if (np && np !== href) a.setAttribute('href', np);
+    }
+  }
+
   /**
    * 切换语言
    */
@@ -324,6 +389,26 @@
       return Promise.reject(new Error('unsupported lang'));
     }
     var prevLang = currentLang;
+    // 本地化页面：整页跳到目标语言路径（避免「URL 是英文、内容却是中文」）
+    if (!options.skipUrl && !options.noNavigate && lang !== prevLang) {
+      var navTarget = null;
+      try {
+        var navRest = stripLangPrefix(location.pathname);
+        if (isLocalizablePath(navRest)) {
+          var nu = new URL(location.href);
+          nu.pathname = (lang === DEFAULT_LANG ? '' : '/' + lang) + navRest;
+          if (nu.searchParams.has('lang')) nu.searchParams.delete('lang');
+          var tgt = nu.pathname + nu.search + nu.hash;
+          var cur = location.pathname + location.search + location.hash;
+          if (tgt !== cur) navTarget = tgt;
+        }
+      } catch (e) { navTarget = null; }
+      if (navTarget) {
+        try { localStorage.setItem(STORAGE_KEY, lang); localStorage.setItem(GENERIC_KEY, lang); } catch (e2) {}
+        window.location.assign(navTarget);
+        return Promise.resolve(lang);
+      }
+    }
     return loadDict(lang, true).then(function () {
       currentLang = lang;
       // P5-1: 追踪语言切换
@@ -332,8 +417,8 @@
       }
       // 持久化
       try { localStorage.setItem(STORAGE_KEY, lang); localStorage.setItem(GENERIC_KEY, lang); } catch (e) {}
-      // 更新 <html lang="...">
-      document.documentElement.setAttribute('lang', lang);
+      // 更新 <html lang="...">（zh → zh-CN，与静态页一致）
+      document.documentElement.setAttribute('lang', HTML_LANG_ATTR[lang] || lang);
       // 更新 PWA manifest 链接（按语言）
       try {
         var manifestLink = document.querySelector('link[rel="manifest"]');
@@ -361,12 +446,14 @@
   function syncUrl(lang) {
     try {
       var url = new URL(window.location.href);
-      // 优先用路径前缀风格
-      var pathParts = url.pathname.split('/').filter(Boolean);
-      var firstPart = pathParts[0];
-      if (SUPPORTED.indexOf(firstPart) >= 0) {
-        pathParts[0] = lang;
-        url.pathname = '/' + pathParts.join('/') + (url.pathname.endsWith('/') ? '/' : '');
+      var rest = stripLangPrefix(url.pathname);
+      var hadPrefix = rest !== url.pathname;
+      if (hadPrefix) {
+        // 已是路径风格：换前缀（en 去掉前缀），并清掉旧 ?lang=
+        url.pathname = (lang === DEFAULT_LANG ? '' : '/' + lang) + rest;
+        url.searchParams.delete('lang');
+      } else if (lang === DEFAULT_LANG) {
+        url.searchParams.delete('lang');
       } else {
         url.searchParams.set('lang', lang);
       }
@@ -381,11 +468,9 @@
   function navigateWithLang(lang, targetPath) {
     if (SUPPORTED.indexOf(lang) < 0) lang = DEFAULT_LANG;
     var path = targetPath || window.location.pathname;
-    // 移除已有的语言前缀
-    var parts = path.split('/').filter(Boolean);
-    if (SUPPORTED.indexOf(parts[0]) >= 0) parts.shift();
-    var newPath = '/' + lang + '/' + parts.join('/');
-    window.location.href = newPath;
+    var rest = stripLangPrefix(path);
+    if (rest.charAt(0) !== '/') rest = '/' + rest;
+    window.location.href = (lang === DEFAULT_LANG ? '' : '/' + lang) + rest;
   }
 
   /**
@@ -495,6 +580,7 @@
     getLang: function () { return currentLang; },
     getSupported: function () { return SUPPORTED.slice(); },
     applyToDOM: applyToDOM,
+    localizeLinks: localizeLinks,
     navigateWithLang: navigateWithLang,
     decorateCrossSiteLinks: decorateCrossSiteLinks,
     loadDict: loadDict,
@@ -521,6 +607,7 @@
       if (_t) clearTimeout(_t);
       _t = setTimeout(function () {
         applyI18nSafe(document); applyLiterals(document);
+        try { localizeLinks(document); } catch (e) {}
         try { decorateCrossSiteLinks(currentLang); } catch (e) {}
       }, 60);
     });
@@ -571,7 +658,7 @@ var LITERALS = {"玩家": "account.default_player", "昵称必须是字符串": 
   var initLang = detectInitialLang();
   loadDict(initLang, true).then(function () {
     currentLang = initLang;
-    document.documentElement.setAttribute('lang', initLang);
+    document.documentElement.setAttribute('lang', HTML_LANG_ATTR[initLang] || initLang);
     // URL 显性指定语言（?lang=xx 或 /xx/ 路径前缀，典型场景：兄弟站 / 分享链接接力）时
     // 也要持久化 —— 否则用户点进下一个不带 ?lang 的页面会掉回默认语言。
     try {
@@ -590,6 +677,8 @@ var LITERALS = {"玩家": "account.default_player", "昵称必须是字符串": 
       applyToDOM();
     }
     applyLiterals();
+    // 本地化页：补齐站内链接前缀（JS 后注入的导航也靠它兜底）
+    localizeLinks(document);
     // 首屏就绪后也装饰一次（未切换过语言也要带上当前语言）
     decorateCrossSiteLinks(initLang);
     // 标记就绪

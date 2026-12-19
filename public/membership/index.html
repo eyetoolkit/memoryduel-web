@@ -3,7 +3,7 @@
 <head>
 <!-- md-theme:early -->
 <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
-  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:84,fallback:"en"};</script>
+  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:87,fallback:"en"};</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <!-- standalone 下 iOS 状态栏取 theme-color，缺失会落回成系统默认色。与 manifest 的 background_color 一致：#F4F5F9 -->
@@ -11,20 +11,20 @@
 <title data-i18n-title="membership.title">Membership Center · MemoryDuel</title>
 <meta name="description" data-i18n="membership.meta_desc" content="View your coin balance, daily quests and invite progress. Coins buy hints during a duel. Invite friends for bonus rewards.">
 <link rel="canonical" href="https://www.memoryduel.com/membership/">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/membership/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/membership/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/membership/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/membership/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/membership/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/membership/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/membership/">
 
   
-  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/membership/" />
-  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/membership/?lang=en" />
-  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/membership/?lang=ja" />
-  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/membership/?lang=es" />
-  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/membership/?lang=fr" />
-  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/membership/?lang=de" />
-  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/membership/" />
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <meta property="og:title" data-i18n="membership.title" content="Membership Center · MemoryDuel">
 <meta property="og:description" data-i18n="membership.subtitle" content="Coins, quests and invites in one place. Spend coins on hints during a duel.">
 <meta property="og:type" content="website">
-<script src="/i18n/i18n.js?v=82" defer></script>
+<script src="/i18n/i18n.js?v=83" defer></script>
 <style>
   :root { --p:#4f46e5; --p-d:#4338ca; --p-l:#eef2ff; --g:#22b573; --bg:#faf9ff; --card:#fff; --t:#1e1b4b; --m:#6b7280; --line:rgba(23,24,40,0.08); --warn:#f59e0b; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -188,8 +188,8 @@
 
       <!-- Booster 卡片（A3：2026-10-22 接线，倍率作用于对局金币结算，日闸兜底不变） -->
       <div class="card" id="m-booster-card" style="margin-bottom:16px">
-        <div class="card-title">⚡ Boosters</div>
-        <div class="card-meta" style="margin-bottom:10px">Activate to multiply your duel coin rewards for 30 minutes.</div>
+        <div class="card-title" data-i18n="membership.boosters_title">⚡ Boosters</div>
+        <div class="card-meta" style="margin-bottom:10px" data-i18n="membership.boosters_desc">Activate to multiply your duel coin rewards for 30 minutes.</div>
         <div id="m-booster-list" style="display:flex;flex-wrap:wrap;gap:10px"></div>
         <div id="m-booster-timer" style="display:none;margin-top:10px;font-weight:800;color:#b45309;font-size:.95rem;font-variant-numeric:tabular-nums"></div>
       </div>
@@ -240,6 +240,17 @@
   <script>
   (function(){
     'use strict';
+
+    /* 翻译助手：i18n 未就绪/字典缺键时回退 fallback（此前 tr 全局未定义，loadMe 会 ReferenceError） */
+    function tr(key, vars, fallback){
+      try {
+        if (typeof window.t === 'function') {
+          var v = window.t(key, vars || undefined, undefined, fallback);
+          if (typeof v === 'string' && v && v !== key) return v;
+        }
+      } catch (e) {}
+      return fallback || key;
+    }
 
     var tabs = document.querySelectorAll('.tab');
     var panels = document.querySelectorAll('.tab-panel');
@@ -439,10 +450,10 @@
         claimQuests([t.dataset.claim]);
       }
       if (t.dataset.boosterBuy) {
-        boosterAction('/api/md/boosters/purchase', t.dataset.boosterBuy, 'Booster purchased!');
+        boosterAction('/api/md/boosters/purchase', t.dataset.boosterBuy, tr('membership.booster_purchased', null, 'Booster purchased!'));
       }
       if (t.dataset.boosterActivate) {
-        boosterAction('/api/md/boosters/activate', t.dataset.boosterActivate, 'Booster activated!');
+        boosterAction('/api/md/boosters/activate', t.dataset.boosterActivate, tr('membership.booster_activated', null, 'Booster activated!'));
       }
       if (t.id === 'claim-all-btn') {
         try {
@@ -517,21 +528,21 @@
         var isActive = d.active && d.active.id === b.id;
         html += '<div style="display:flex;align-items:center;gap:8px;background:var(--bg2,#f7f8fc);border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:10px 12px">'
           + '<span style="font-size:1.4rem">' + b.icon + '</span>'
-          + '<div><div style="font-weight:700;font-size:.85rem">' + b.mult + '× Coins</div>'
-          + '<div style="font-size:.75rem;opacity:.75">' + b.cost + ' coins · 30 min</div></div>'
+          + '<div><div style="font-weight:700;font-size:.85rem">' + tr('membership.booster_mult', {mult:b.mult}, b.mult + '× Coins') + '</div>'
+          + '<div style="font-size:.75rem;opacity:.75">' + tr('membership.booster_cost', {cost:b.cost}, b.cost + ' coins · 30 min') + '</div></div>'
           + (isActive ? '' : (owned
-              ? '<button class="btn btn-secondary btn-sm" data-booster-activate="' + b.id + '">Activate</button>'
-              : '<button class="btn btn-sm" data-booster-buy="' + b.id + '">Buy</button>'))
+              ? '<button class="btn btn-secondary btn-sm" data-booster-activate="' + b.id + '">' + tr('membership.activate_btn', null, 'Activate') + '</button>'
+              : '<button class="btn btn-sm" data-booster-buy="' + b.id + '">' + tr('membership.buy_btn', null, 'Buy') + '</button>'))
           + '</div>';
       });
       if (d.active) {
-        html += '<div style="align-self:center;font-weight:800;color:#b45309">' + d.active.mult + '× active</div>';
+        html += '<div style="align-self:center;font-weight:800;color:#b45309">' + tr('membership.booster_active', {mult:d.active.mult}, d.active.mult + '× active') + '</div>';
         timerEl.style.display = 'block';
         var tick = function(){
           var left = Math.max(0, Math.floor((d.active.expiresAt - Date.now()) / 1000));
           if (left <= 0){ timerEl.style.display = 'none'; clearInterval(boosterTimerHandle); boosterTimerHandle = null; loadBoosters(); return; }
           var mm = ('0' + Math.floor(left / 60)).slice(-2), ss = ('0' + (left % 60)).slice(-2);
-          timerEl.textContent = d.active.mult + '× active · ' + mm + ':' + ss;
+          timerEl.textContent = tr('membership.booster_timer', {mult:d.active.mult, mm:mm, ss:ss}, d.active.mult + '× active · ' + mm + ':' + ss);
         };
         tick();
         boosterTimerHandle = setInterval(tick, 1000);
@@ -553,7 +564,7 @@
             loadMe();
             if (typeof Toast !== 'undefined') Toast.show(okMsg, 'success');
           } else {
-            var msg = (d && d.msg === 'insufficient_coins') ? 'Not enough coins' : (d && d.msg) || 'Failed';
+            var msg = (d && d.msg === 'insufficient_coins') ? tr('membership.insufficient_coins', null, 'Not enough coins') : (d && d.msg) || tr('membership.action_failed', null, 'Failed');
             if (typeof Toast !== 'undefined') Toast.show(String(msg), 'error');
           }
         })
