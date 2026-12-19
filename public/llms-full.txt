@@ -37,7 +37,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - 172 个英文主题页，每页通常 15–24 题（商业类主题为 20–24 题），带难度分布、答案键、逐题解析、覆盖范围、FAQ 与相关测验推荐
 - 支持交互作答（点击选项看解析，支持键盘数字键 / A–D），无 JavaScript 时可直接阅读答案键
 - 结构化数据：`Quiz`、`BreadcrumbList`、`FAQPage`
-- 本地化专题页：德语、西班牙语、法语各 16 篇（路径 `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`），带互链 hreflang；中文、日文专题页尚未生成
+- 本地化专题页：德语、西班牙语、法语、简体中文、日本語各 16 篇（路径 `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/`），同一主题 6 个语言版本（en、de、es、fr、zh-CN、ja）通过 hreflang 与 x-default 互链
 - 站内搜索：`/search/`，可搜索专题与题干（当前索引覆盖已发布的专题页题干，不是完整题库）
 
 ## 3. 题库与语言覆盖
@@ -57,7 +57,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 合计约 39.7 万道（同一题库的多语言版本）。题目以四选一为主，带正确答案索引与解析文本。
 
 - 界面语言：6 种。核心页面 `/`、`/train`、`/battle`、`/daily/`、`/about/` 等通过查询参数 `?lang=en|zh|ja|de|es|fr` 切换（客户端 i18n 词典），根路径默认英文。
-- 内容语言：英文 172 篇专题 + de/es/fr 各 16 篇专题；中文、日文用户目前可使用 6 万余道中文/日文对局题与本地化界面，但暂无本地化专题页。
+- 内容语言：英文 172 篇专题 + de/es/fr/zh/ja 各 16 篇本地化专题页。
 
 ## 4. 账号、金币、段位与隐私
 
@@ -89,7 +89,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 | `/llms.txt`、`/llms-full.txt`、`/ai.txt` | 供 AI 系统读取的站点说明 |
 
 已被 301 重定向的旧游戏路径：`/games/chimp-test*`、`/games/color-recall*`、`/games/daily-challenge*`、`/games/emoji-ghost*`、`/games/number-recall*`、`/games/sequence-memory*`、`/games/word-recall*` → `/games/knowledge-duel/lobby/`。
-旧语言前缀 `/zh/`、`/en/`、`/ja/`、`/de/`、`/es/`、`/fr/` → `/?lang=<lang>`（301）。
+语言根前缀 `/zh/`、`/en/`、`/ja/`、`/de/`、`/es/`、`/fr/` → `/?lang=<lang>`（301）；但 `/zh/quiz/<slug>/`、`/ja/quiz/<slug>/`、`/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/` 是真实的本地化专题页，不发生跳转。
 
 ## 6. 技术栈
 
