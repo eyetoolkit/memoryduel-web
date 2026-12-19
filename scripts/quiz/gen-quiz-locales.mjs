@@ -4,7 +4,7 @@
  * ────────────────────────────────────────────────────────────────
  * 输入：data/quiz-l10n/<lang>/<slug>.json（由英文精选页抽取后翻译得到，见文件内字段）
  * 输出：public/<lang>/quiz/<slug>/index.html
- *       + 给英文页补 hreflang 互链（en/de/es/fr + x-default）
+ *       + 给英文页补 hreflang 互链（en/de/es/fr/zh-CN/ja + x-default）
  *       + sitemap-quiz.xml 补本地化 URL 与 xhtml:link 互链
  *
  * 设计约束：
@@ -14,7 +14,7 @@
  *    （gen-money-pages 重跑会把英文页 hreflang 重置为 en+x-default，需再跑一次本脚本）
  *
  * 用法：
- *   node scripts/quiz/gen-quiz-locales.mjs [--langs de,es,fr] [--date YYYY-MM-DD]
+ *   node scripts/quiz/gen-quiz-locales.mjs [--langs de,es,fr,zh,ja] [--date YYYY-MM-DD]
  */
 
 import fs from 'node:fs';
@@ -31,10 +31,13 @@ const L10N = path.resolve(ROOT, arg('src', 'data/quiz-l10n'));
 const PUBLIC = path.resolve(ROOT, arg('out', 'public'));
 const SITE = 'https://www.memoryduel.com';
 const TODAY = arg('date', new Date().toISOString().slice(0, 10));
-const LANGS = arg('langs', 'de,es,fr').split(',').map((s) => s.trim()).filter(Boolean);
+const LANGS = arg('langs', 'de,es,fr,zh,ja').split(',').map((s) => s.trim()).filter(Boolean);
 const ALL_LANGS = ['en', ...LANGS];
+/* hreflang / 路径语言码映射：zh 的路径前缀是 /zh/，hreflang 用 zh-CN（与全站核心页一致） */
+const HL = { en: 'en', de: 'de', es: 'es', fr: 'fr', zh: 'zh-CN', ja: 'ja' };
+const hlOf = (lang) => HL[lang] || lang;
 
-/* ────────────────── UI 文案（6 个语言槽只用到 de/es/fr/en） ────────────────── */
+/* ────────────────── UI 文案（6 个语言槽：en/de/es/fr/zh/ja） ────────────────── */
 
 const UI = {
   en: {
@@ -101,6 +104,38 @@ const UI = {
     statsQuestions: (n) => `${n} questions`,
     selfAssessment: 'auto-évaluation',
   },
+  zh: {
+    htmlLang: 'zh-CN', ogLocale: 'zh_CN',
+    crumbHome: '首页', crumbQuizzes: '专题测验', navAll: '全部测验',
+    jumpPlay: '开始作答', jumpAnswers: '答案与解析', jumpCovers: '考查范围', jumpFaq: '常见问题',
+    statsExplained: '每题附解析',
+    diff: { easy: '简单', medium: '中等', hard: '困难' },
+    playNote: '点击选项即可查看解析；也可以按数字键或 A–D 作答。',
+    jsFallback: '交互版需要启用 JavaScript；完整答案与解析就在下方。',
+    answerKeyTitle: '答案与解析', answerLabel: '答案：',
+    keepGoing: '继续挑战', liveDuel: '来一局实时知识对决', browseAll: '浏览全部测验',
+    footerDaily: '每日挑战', footerAbout: '关于我们',
+    metaUpdated: (d, n) => `最后更新：${d} · 共 ${n} 题，全部附解析。`,
+    answerKeyNote: (n) => `全部 ${n} 道题的正确选项与解析。`,
+    statsQuestions: (n) => `${n} 道题`,
+    selfAssessment: '自我测评',
+  },
+  ja: {
+    htmlLang: 'ja', ogLocale: 'ja_JP',
+    crumbHome: 'ホーム', crumbQuizzes: 'クイズ', navAll: 'すべてのクイズ',
+    jumpPlay: 'クイズを始める', jumpAnswers: '解答と解説', jumpCovers: '出題範囲', jumpFaq: 'よくある質問',
+    statsExplained: '全問解説つき',
+    diff: { easy: 'やさしい', medium: 'ふつう', hard: 'むずかしい' },
+    playNote: '選択肢をタップすると解説が表示されます。数字キーまたは A–D でも回答できます。',
+    jsFallback: 'インタラクティブ版には JavaScript が必要です。解答と解説はこの下にすべて掲載しています。',
+    answerKeyTitle: '解答と解説', answerLabel: '答え：',
+    keepGoing: 'もっと挑戦する', liveDuel: 'ライブ知識バトルを始める', browseAll: 'クイズ一覧を見る',
+    footerDaily: 'デイリーチャレンジ', footerAbout: 'このサイトについて',
+    metaUpdated: (d, n) => `最終更新：${d}・全 ${n} 問、すべて解説つき。`,
+    answerKeyNote: (n) => `全 ${n} 問の正解と解説。`,
+    statsQuestions: (n) => `${n} 問`,
+    selfAssessment: 'セルフチェック',
+  },
 };
 
 /* ────────────────── 小工具 ────────────────── */
@@ -163,7 +198,7 @@ function render(src, lang, available) {
   const diffChips = ['easy', 'medium', 'hard'].filter((k) => dc[k]).map((k) => `${dc[k]} ${ui.diff[k]}`).join(' · ');
 
   const alternates = ALL_LANGS.filter((l) => l === 'en' || available.includes(l))
-    .map((l) => `  <link rel="alternate" hreflang="${l}" href="${urlOf(l, slug)}">`)
+    .map((l) => `  <link rel="alternate" hreflang="${hlOf(l)}" href="${urlOf(l, slug)}">`)
     .concat([`  <link rel="alternate" hreflang="x-default" href="${urlOf('en', slug)}">`])
     .join('\n');
 
@@ -351,7 +386,7 @@ function patchEnglish(langData) {
     const idx = lines.findIndex((l) => l.includes(`<link rel="canonical" href="${existing}">`));
     if (idx < 0) continue;
     const block = ALL_LANGS.filter((l) => l === 'en' || available.includes(l))
-      .map((l) => `  <link rel="alternate" hreflang="${l}" href="${urlOf(l, slug)}">`)
+      .map((l) => `  <link rel="alternate" hreflang="${hlOf(l)}" href="${urlOf(l, slug)}">`)
       .concat([`  <link rel="alternate" hreflang="x-default" href="${urlOf('en', slug)}">`]);
     const out = lines.slice(0, idx + 1).concat(block, lines.slice(idx + 1)).join('\n');
     if (out !== html) {
@@ -383,7 +418,7 @@ function patchSitemap(langData) {
   for (const slug of slugs) {
     const available = LANGS.filter((l) => langData[l] && langData[l][slug]);
     const all = ['en', ...available];
-    const alternates = all.map((l) => [l, urlOf(l, slug)]).concat([['x-default', urlOf('en', slug)]]);
+    const alternates = all.map((l) => [hlOf(l), urlOf(l, slug)]).concat([['x-default', urlOf('en', slug)]]);
     for (const lang of all) {
       const loc = urlOf(lang, slug);
       const entry = buildEntry(loc, alternates, '0.8');

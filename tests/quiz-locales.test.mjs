@@ -1,6 +1,6 @@
 /**
- * N4: 16 个 featured quiz 的 de/es/fr 本地化页 + hreflang 互链 + sitemap 互链。
- * 纯静态断言：页面存在、lang/canonical 正确、hreflang 成环（en/de/es/fr/x-default）、
+ * 16 个 featured quiz 的 de/es/fr/zh/ja 本地化页 + hreflang 互链 + sitemap 互链。
+ * 纯静态断言：页面存在、lang/canonical 正确、hreflang 成环（en/de/es/fr/zh-CN/ja/x-default）、
  * #qz-data 结构完整且选项下标合法、与英文页题量一致、sitemap-quiz.xml 收录题干页+本地化页+分类页（动态基线）。
  */
 import assert from 'node:assert/strict';
@@ -14,8 +14,11 @@ const SLUGS = [
   'capitals', 'christmas', 'countries', 'disney', 'flags', 'food', 'harry-potter', 'human-body',
   'marvel', 'movies', 'music', 'periodic-table', 'sports', 'us-presidents', 'us-states', 'world-war',
 ];
-const LANGS = ['de', 'es', 'fr'];
+const LANGS = ['de', 'es', 'fr', 'zh', 'ja'];
 const ALL = ['en', ...LANGS];
+/* 路径语言码 → hreflang/html lang 码（zh 路径前缀 /zh/，hreflang 用 zh-CN，与核心页一致） */
+const HL = { en: 'en', de: 'de', es: 'es', fr: 'fr', zh: 'zh-CN', ja: 'ja' };
+const OG_LOCALE = { de: 'de_DE', es: 'es_ES', fr: 'fr_FR', zh: 'zh_CN', ja: 'ja_JP' };
 const p = (...s) => path.join(root, ...s);
 const read = (f) => fs.readFileSync(p(f), 'utf8');
 
@@ -40,9 +43,9 @@ function alternates(html) {
 function checkAlternates(html, slug, selfLang) {
   const { map, count } = alternates(html);
   assert.equal(count, ALL.length + 1, `${selfLang}/${slug}: alternate 行数应为 ${ALL.length + 1}，实际 ${count}`);
-  for (const l of ALL) assert.equal(map[l], urlOf(l, slug), `${selfLang}/${slug}: hreflang=${l} 指向错误`);
+  for (const l of ALL) assert.equal(map[HL[l]], urlOf(l, slug), `${selfLang}/${slug}: hreflang=${HL[l]} 指向错误`);
   assert.equal(map['x-default'], urlOf('en', slug), `${selfLang}/${slug}: x-default 应指向英文页`);
-  assert.equal(map[selfLang], urlOf(selfLang, slug), `${selfLang}/${slug}: 自身 hreflang 未指向自身`);
+  assert.equal(map[HL[selfLang]], urlOf(selfLang, slug), `${selfLang}/${slug}: 自身 hreflang 未指向自身`);
 }
 
 function checkQz(data, label, expectCount) {
@@ -72,9 +75,9 @@ for (const slug of SLUGS) {
     assert.ok(fs.existsSync(p(rel)), `${rel} 不存在`);
     const html = read(rel);
     const label = `${lang}/${slug}`;
-    assert.ok(html.includes(`<html lang="${lang}"`), `${label}: html lang 应为 ${lang}`);
+    assert.ok(html.includes(`<html lang="${HL[lang]}"`), `${label}: html lang 应为 ${HL[lang]}`);
     assert.ok(html.includes(`<link rel="canonical" href="${urlOf(lang, slug)}">`), `${label}: canonical 未指向自身`);
-    assert.ok(html.includes(`<meta property="og:locale" content="${lang === 'de' ? 'de_DE' : lang === 'es' ? 'es_ES' : 'fr_FR'}">`), `${label}: og:locale 缺失`);
+    assert.ok(html.includes(`<meta property="og:locale" content="${OG_LOCALE[lang]}">`), `${label}: og:locale 缺失`);
     checkAlternates(html, slug, lang);
     assert.ok(html.includes('id="qz-data"'), `${label}: 无 qz-data`);
     assert.ok(html.includes('/quiz/quiz.js?v=qz2'), `${label}: 未引用 quiz.js`);
@@ -85,27 +88,27 @@ for (const slug of SLUGS) {
     pageCount++;
   }
 }
-assert.equal(pageCount, SLUGS.length * LANGS.length, '本地化页数量应为 48');
+assert.equal(pageCount, SLUGS.length * LANGS.length, `本地化页数量应为 ${SLUGS.length * LANGS.length}`);
 
-// sitemap-quiz.xml：221 条、含 xhtml 命名空间、本地化 URL 全部收录、featured 页互链
+// sitemap-quiz.xml：253 条、含 xhtml 命名空间、本地化 URL 全部收录、featured 页互链
 const sm = read('public/sitemap-quiz.xml');
 assert.ok(sm.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"'), 'sitemap 缺 xhtml 命名空间');
 const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 // Q1 回归修复（2026-12-17）：分类聚合页（gen-category-pages.mjs 生成，包在
 // CATEGORY-PAGES 标记块内）会让总数从 221 增长。用动态基线：题干页/本地化页/hub
-// 的稳定部分 221 + 标记块内实际的分类页 URL 数，避免新增/删除分类页时再打破断言。
+// 的稳定部分 253 + 标记块内实际的分类页 URL 数，避免新增/删除分类页时再打破断言。
 const categoryBlock = sm.match(/<!-- CATEGORY-PAGES:START -->[\s\S]*?<!-- CATEGORY-PAGES:END -->/);
 const categoryUrlCount = categoryBlock
   ? [...categoryBlock[0].matchAll(/<loc>([^<]+)<\/loc>/g)].length
   : 0;
-assert.equal(locs.length, 221 + categoryUrlCount, `sitemap-quiz 应有 ${221 + categoryUrlCount} 条 URL（221 基线 + ${categoryUrlCount} 分类页），实际 ${locs.length}`);
+assert.equal(locs.length, 253 + categoryUrlCount, `sitemap-quiz 应有 ${253 + categoryUrlCount} 条 URL（253 基线 + ${categoryUrlCount} 分类页），实际 ${locs.length}`);
 assert.equal(new Set(locs).size, locs.length, 'sitemap-quiz 存在重复 URL');
 for (const slug of SLUGS) {
   for (const l of ALL) assert.ok(locs.includes(urlOf(l, slug)), `sitemap 缺 ${urlOf(l, slug)}`);
   const block = sm.split('\n').find((ln) => ln.includes(`<loc>${urlOf('en', slug)}</loc>`));
   assert.ok(block, `sitemap 缺 ${urlOf('en', slug)} 行`);
   for (const l of ALL) {
-    assert.ok(block.includes(`hreflang="${l}" href="${urlOf(l, slug)}"`), `sitemap ${slug} 缺 hreflang=${l}`);
+    assert.ok(block.includes(`hreflang="${HL[l]}" href="${urlOf(l, slug)}"`), `sitemap ${slug} 缺 hreflang=${HL[l]}`);
   }
   assert.ok(block.includes(`hreflang="x-default" href="${urlOf('en', slug)}"`), `sitemap ${slug} 缺 x-default`);
 }
