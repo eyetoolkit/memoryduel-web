@@ -21,7 +21,8 @@
     "sync:shared:check": "node scripts/sync-shared.mjs memoryduel --check",
     "audit:bank:snapshot": "node scripts/quiz/snapshot-qbank.mjs",
     "audit:accuracy": "node scripts/quiz/audit-accuracy.mjs",
-    "audit:live": "node scripts/quiz/audit-qbank.mjs"
+    "audit:live": "node scripts/quiz/audit-qbank.mjs",
+    "audit:weekly": "node scripts/quiz/weekly-audit.mjs"
   },
   "devDependencies": {
     "typescript": "^5.6.3",
