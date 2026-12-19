@@ -1,21 +1,27 @@
-MemoryDuel
-记忆对决 · https://www.memoryduel.com
+MemoryDuel（记忆对决）· https://www.memoryduel.com
 
-在线记忆力训练平台：翻牌配对与数字闪记，通过短时训练锻炼视觉短时记忆与工作记忆。
-无需注册即可开始，成绩默认只存浏览器本地，不上传、无广告、无第三方追踪。
-提供训练模式与 1v1 对战模式。
+在线知识对决平台：1v1 知识问答对战（10 题、每题 15 秒、先答对得分更高）、每日挑战、172 个带答案与解析的专题测验。
+六种语言（English / 简体中文 / 日本語 / Deutsch / Español / Français），各语言题库约 5.9 万–6.8 万道题（合计约 39.7 万道）。
+免费、无需登录即可玩、无广告；可选邮箱/Google/GitHub 账号同步金币与排行榜；金币用于对局提示，无付费订阅。
+
+主要模式：
+- 知识对决：AI 三档难度 / 真人随机匹配 / 6 位房间码好友对战 / 教师课堂多人房间（最多 8 人）
+- 每日挑战：全球同一套 10 题、每天一次、UTC 00:00 重置、服务端判分
+- 专题测验：172 个英文主题页（15–24 题，含解析与 FAQ）；de/es/fr 各 16 个本地化专题页
 
 主要页面：
 - / 首页
-- /train 训练模式
-- /how-to-play/memory-match/ 玩法说明：记忆游戏如何运作
-- /blog/memory-training-games/ 文章：记忆力训练游戏
-- /membership/ 会员
-- /about/ 关于
+- /games/knowledge-duel/lobby/ 知识对决大厅
+- /train 对局页
+- /daily/ 每日挑战
+- /quiz/ 专题测验索引
+- /teacher/ 教师控制台
+- /membership/ 金币、任务与邀请中心（免费）
+- /about/ 关于；/contact/ 联系；/privacy/ 隐私；/terms/ 条款
 
-多语言：/zh/ /en/ /ja/ /de/ /es/ /fr/
-技术栈：HTML/CSS/原生 JS（无框架）+ PWA；Cloudflare Pages 托管静态资源，
-Cloudflare Workers 提供 API（账号 / 会员 / 对战）。
+语言说明：界面通过 ?lang=en|zh|ja|de|es|fr 切换；专题内容页使用 /de/quiz/、/es/quiz/、/fr/quiz/ 路径。
+旧记忆小游戏（翻牌配对等）已下线并 301 到知识对决大厅；当前产品是知识问答对决。
 
-AI 索引说明：欢迎搜索引擎与 AI 爬虫（GPTBot / ClaudeBot / PerplexityBot / Google-Extended）。
-详见 /llms.txt（精简）与 /llms-full.txt（完整）。
+技术：Cloudflare Pages 静态托管 + Cloudflare Workers API（/api/md/*、/api/auth/*、/api/coins/*）；PWA 可安装、离线仅缓存静态壳。
+AI 爬虫：欢迎索引（GPTBot / ClaudeBot / PerplexityBot / Google-Extended 等）；/api/、/ws/、/data/ 禁止抓取。
+详见 /llms.txt（精简）与 /llms-full.txt（完整）。最后更新：2026-12-19

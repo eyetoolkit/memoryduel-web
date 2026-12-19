@@ -1,51 +1,71 @@
-# MemoryDuel
+# MemoryDuel (记忆对决)
 
-> 记忆力训练游戏 · 免费、无需登录、成绩只存本地
+> 在线知识对决与专题测验站：1v1 知识问答对战、每日挑战、172 个带解析的专题测验；六种语言各 5.9 万–6.8 万道题；免费、无需登录即可玩、无广告。
 
 ## 项目概述
 
-MemoryDuel（memoryduel.com）是一个在线记忆力训练平台，通过翻牌配对与数字闪记等游戏测试并锻炼短时记忆与工作记忆。所有成绩默认只保存在用户浏览器本地，不上传服务器，无需注册即可开始训练。
+MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一个以「先答先得分」为核心的知识问答对战平台。主玩法是 10 道题、每题 15 秒的 1v1 知识对决（Knowledge Battle）：答对速度越快得分越高，最后一题双倍计分，结果由服务端判定。站点同时提供每日挑战（全球同一套题、每天一次、UTC 重置）与 172 个可独立阅读、可交互作答的专题测验页。
 
-## 游戏与模式
+> 说明：站点早期曾提供翻牌配对等记忆力小游戏，现已下线并 301 重定向到知识对决大厅；当前产品以知识问答对战与专题测验为主。部分旧页面（如 `/how-to-play/memory-match/`、`/blog/memory-training-games/`）为历史 URL 保留，内容已转向知识对决。
 
-- **翻牌配对** (`/train/`) — 记忆并配对成对的图案/数字卡片，用最少步数完成
-- **数字闪记** — 短暂显示一串数字后复现，逐级加长
-- **训练模式** — 自由练习，无对局压力
-- **对战模式** — 与对手进行记忆力对决（1v1）
+## 玩法与模式
 
-## 核心功能
+- **知识对决（Knowledge Battle）** (`/games/knowledge-duel/lobby/`, 对战页 `/train`、`/battle`) — 10 题 × 15 秒；题型为四选一；按答对速度得 5–15 分，末题双倍；支持：
+  - 对战 AI：可选 Easy / Normal / Hard 难度，影响评分变化；
+  - 随机匹配：系统为真人玩家配对（`/api/md/match/join` → 轮询配对结果）；
+  - 房间码：创建 6 位房间码，好友或课堂成员加入，支持多人（教师端最多 8 人）；
+- **每日挑战** (`/daily/`) — 全球同一套 10 题，每天一次机会，服务端判分并记录连胜；UTC 00:00 重置；登录用户可获得 15–60 金币；
+- **专题测验** (`/quiz/` 与 `/quiz/<slug>/`) — 172 个英文主题页，每页 15–24 道题，含答案键、逐题解析、覆盖范围、FAQ 与相关测验推荐；德语/西班牙语/法语另有 48 个本地化专题页（各 16 篇）；支持站内题干搜索 (`/search/`)；
+- **教师课堂** (`/teacher/`) — 教师创建课堂房间、生成加入链接或二维码，组织 1v1/多人知识对决。
 
-- **无需登录** — 打开即可训练，成绩存于本地
-- **隐私优先** — 成绩只存本地，不上传、不追踪
-- **多语言支持** — 简体中文、English、日本語、Deutsch、Español、Français
-- **PWA 支持** — 可安装到桌面/主屏幕，支持离线访问
+## 题库与语言
 
-## 多语言
+- 12 个分类：science、history、geography、sports、movies、tech、culture、general、games、music、nature、arts。
+- 题量（2026-12-19 实测 `/api/md/quiz/counts`）：English 68,271；简体中文 67,127；日本語 59,192；Deutsch 67,610；Español 67,127；Français 67,458（合计约 39.7 万道）。
+- 界面支持 6 种语言：English、简体中文、日本語、Deutsch、Español、Français。核心页面通过 `?lang=en|zh|ja|de|es|fr` 切换界面语言（根路径为默认英文）。
+- 专题测验内容页：英文 172 篇；德语、西班牙语、法语各 16 篇（`/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`）；中文、日文专题页尚未生成。
 
-站点支持 6 种语言，路径前缀为 `/zh/`、`/en/`、`/ja/`、`/de/`、`/es/`、`/fr/`。
+## 账号、金币与隐私
+
+- **免登录可玩**：匿名会话在浏览器本地创建，无需注册即可开始对局、每日挑战与专题测验。
+- **可选账号**：支持邮箱密码、Google、GitHub 登录；登录后同步金币、任务、排行榜与进度，并可在 NumeriDuel、BoardDuel 等姐妹站之间单点登录。
+- **金币与任务**：对局、每日挑战、邀请好友可获得金币；金币用于对局中的提示（hint）；会员中心 (`/membership/`) 目前免费提供金币余额、每日任务、邀请奖励、加成卡与金币流水，**没有付费订阅**。
+- **段位**：Bronze → Silver → Gold → Platinum → Diamond；排行榜为全站累计榜。
+- **隐私**：默认无广告；分析统计需用户同意后启用；不向第三方出售数据。详见 `/privacy/`。
+- **PWA**：提供 manifest 与 Service Worker，可安装到主屏幕并缓存静态资源；题库依赖在线 API，未提供完整离线对局。
 
 ## 主要页面
 
 - `/` — 首页
-- `/train` — 训练模式
-- `/how-to-play/memory-match/` — 玩法说明：记忆游戏如何运作
-- `/blog/memory-training-games/` — 文章：记忆力训练游戏
-- `/membership/` — 会员
-- `/about/` — 关于
-- `/contact/` — 联系我们
-- `/privacy/` — 隐私政策
-- `/terms/` — 使用条款
+- `/games/knowledge-duel/lobby/` — 知识对决大厅（选分类、难度、匹配/建房/加入）
+- `/train` — 对局页（AI 对战 / 房间对局引擎）
+- `/battle` — 知识对决落地页与结果页
+- `/daily/` — 每日挑战
+- `/quiz/` — 172 个专题测验索引
+- `/quiz/<slug>/` — 专题测验（例：`/quiz/flags/`、`/quiz/geography/`、`/quiz/harry-potter/`）
+- `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/` — 本地化专题测验
+- `/search/` — 专题与题干搜索
+- `/teacher/` — 教师课堂控制台
+- `/membership/` — 金币、任务、邀请与排行榜中心（免费）
+- `/about/`、`/contact/`、`/privacy/`、`/terms/`
+- 历史页面：`/how-to-play/memory-match/`（现内容为知识对决玩法说明）、`/blog/memory-training-games/`
 
-## 技术栈
+## 技术栈与索引
 
-- 前端：HTML / CSS / 原生 JavaScript（无框架）
-- 托管：Cloudflare Pages
-- 后端：Cloudflare Workers（账号 / 会员 / 对战相关 API）
-- 离线：Service Worker + PWA manifest
+- 前端：静态 HTML + CSS + 原生 JavaScript（Vite 构建部分入口），无重型框架
+- 托管：Cloudflare Pages；API：Cloudflare Workers（`/api/md/*`、`/api/auth/*`、`/api/coins/*` 等）
+- 站点地图：`https://www.memoryduel.com/sitemap.xml`（核心页）与 `/sitemap-quiz.xml`（专题页）
+- 搜索/AI 爬虫：欢迎索引；`/api/`、`/ws`、`/data/` 禁止抓取；详见 `/robots.txt` 与 `/llms-full.txt`
 
 ## 链接
 
 - 主页：https://www.memoryduel.com/
-- 训练模式：https://www.memoryduel.com/train
-- 玩法说明：https://www.memoryduel.com/how-to-play/memory-match/
-- Sitemap：https://www.memoryduel.com/sitemap.xml
+- 知识对决大厅：https://www.memoryduel.com/games/knowledge-duel/lobby/
+- 对局页：https://www.memoryduel.com/train
+- 每日挑战：https://www.memoryduel.com/daily/
+- 专题测验索引：https://www.memoryduel.com/quiz/
+- 关于：https://www.memoryduel.com/about/
+- Sitemap：https://www.memoryduel.com/sitemap.xml ；https://www.memoryduel.com/sitemap-quiz.xml
+- 完整版说明：https://www.memoryduel.com/llms-full.txt
+
+最后更新：2026-12-19
