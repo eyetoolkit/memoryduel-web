@@ -463,7 +463,7 @@ ${items.map((t) => `      <li><a href="/quiz/${t.slug}/"><span data-quiz-label="
   return `<!DOCTYPE html>
 <html lang="en" data-site="memory">
 <head>
-<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:88,fallback:"en"};</script>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:89,fallback:"en"};</script>
 <script src="/i18n/i18n.js?v=84"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">

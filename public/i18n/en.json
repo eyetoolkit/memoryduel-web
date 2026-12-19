@@ -38,8 +38,7 @@
     "lobby": "Lobby",
     "blog": "Blog",
     "contact": "Contact",
-    "register": "Register",
-    "teacher": "Teachers"
+    "register": "Register"
   },
   "auth": {
     "welcome_title": "Welcome",
@@ -975,38 +974,7 @@
     "mm_bv_p42": "<strong>Variety matters</strong> — Training different types of memory (visual, verbal, spatial) provides more comprehensive cognitive benefits than focusing on one type alone."
   },
   "md_teacher": {
-    "h1": "🧑‍🏫 MemoryDuel Teacher Console",
-    "subtitle": "Open a knowledge-duel room for your class. Share the code or QR — students scan and play. Free, no signup, anonymous.",
-    "meta_desc": "MemoryDuel teacher console — open a classroom room, get a join link or QR code, and run a 1v1 knowledge duel with your class. Free, no signup, anonymous UUIDs.",
-    "nav_home": "MemoryDuel Home",
-    "nav_privacy": "Privacy",
-    "nav_contact": "Contact",
-    "footer_copy": "© 2026 MemoryDuel · Privacy-first · Free to play",
-    "setup_title": "1. Pick a category & open room",
-    "setup_hint": "Choose a category and a round count. Students can join as soon as the room is open. The room auto-starts when 8 players join or when you press Start.",
-    "cat_label": "Category",
-    "rounds_label": "Rounds",
-    "open_btn": "Open classroom room",
-    "share_title": "2. Share with your class",
-    "code_hint": "Write this 6-character code on the board, or share the link on the right.",
-    "link_label": "Direct join link",
-    "copy_btn": "Copy",
-    "lang_label": "Student language (saved per session)",
-    "live_title": "3. Live progress",
-    "live_idle": "Waiting for students…",
-    "start_btn": "Start this round",
-    "end_btn": "End session",
-    "new_btn": "Open new room",
-    "compliance": "No student data is stored. UUIDs expire in 90 days. See our Privacy Policy.",
-    "classroom_pill": "Classroom",
-    "title": "MemoryDuel Teacher Console · Free 1v1 knowledge battles for classrooms",
-    "export_btn": "📊 Export CSV",
-    "err_no_status": "No session data available to export yet.",
-    "cross_ttl": "Try the other Duel family sites",
-    "cross_math": "24-point · Sudoku 4×4-9×9 · Equation pyramid · Number pyramid",
-    "cross_board": "Chess · Gomoku · Connect 4 · Othello · Tic-Tac-Toe",
-    "cross_math_title": "NumeriDuel · 7 math puzzles",
-    "cross_board_title": "BoardDuel · 5 board games"
+    "classroom_pill": "Classroom"
   },
   "dc": {
     "badge_perfect": "PERFECT",
@@ -1381,7 +1349,6 @@
     "daily_t": "Daily Challenge",
     "daily_d": "Ten questions, one attempt, same set for everyone. Keep your streak alive.",
     "daily_cta": "Play today →",
-    "nav_teachers": "For teachers",
     "qz_more": "More topics"
   },
   "mm_privacy_40": "<strong>Anonymous visit counting</strong>: we run a first-party, cookieless counter at <code>/__uv</code> to measure how many distinct browsers visit each day. Our edge server derives a short-lived daily hash from the request's IP address, user agent and the UTC date, then keeps only the aggregate count. It sets no cookies, reads no form input, uses no third-party service and does not build a cross-site profile. This is strictly anonymous aggregate statistics and does not depend on any consent choice.",

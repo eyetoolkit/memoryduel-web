@@ -10,7 +10,7 @@
  *   dist/index.html, dist/battle.html, dist/games/knowledge-duel/lobby/index.html
  *     —— Vite 产物，asset 路径已带 hash，绝不能在 public/ 里手抄
  *   dist/{train.html, daily/, membership/, about/, contact/, privacy/, terms/,
- *         how-to-play/memory-match/, teacher/, blog/memory-training-games/, quiz/index.html}
+ *         how-to-play/memory-match/, blog/memory-training-games/, quiz/index.html}
  *     —— public/ 原样复制产物
  *   public/i18n/<lang>.json（6 语言字典，含 seo.* / daily.* / howto.* / quizidx.* 等新键）
  *   data/quiz-topic-l10n.json（172 个题库主题的六语短标题，供 data-quiz-label 节点用）
@@ -139,10 +139,6 @@ const PAGES = [
     head: { title: 'seo.howto.title', desc: 'seo.howto.desc', ogTitle: 'seo.howto.title', ogDesc: 'seo.howto.desc', twTitle: 'seo.howto.title', twDesc: 'seo.howto.desc' },
   },
   {
-    out: 'teacher/index.html', path: '/teacher/',
-    head: { title: 'md_teacher.title', desc: 'md_teacher.meta_desc', ogTitle: 'md_teacher.title', ogDesc: 'md_teacher.meta_desc', twTitle: 'md_teacher.title', twDesc: 'md_teacher.meta_desc' },
-  },
-  {
     out: 'blog/memory-training-games/index.html', path: '/blog/memory-training-games/',
     head: { title: 'seo.blog.title', desc: 'seo.blog.desc', ogTitle: 'seo.blog.title', ogDesc: 'seo.blog.desc', twTitle: 'seo.blog.title', twDesc: 'seo.blog.desc' },
   },
@@ -176,8 +172,6 @@ const LINK_MAP = {
   '/terms/': '/terms/',
   '/how-to-play/memory-match': '/how-to-play/memory-match/',
   '/how-to-play/memory-match/': '/how-to-play/memory-match/',
-  '/teacher': '/teacher/',
-  '/teacher/': '/teacher/',
   '/blog/memory-training-games': '/blog/memory-training-games/',
   '/blog/memory-training-games/': '/blog/memory-training-games/',
   '/quiz': '/quiz/',

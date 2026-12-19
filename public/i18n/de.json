@@ -38,8 +38,7 @@
     "lobby": "Lobby",
     "blog": "Blog",
     "contact": "Kontakt",
-    "register": "Registrieren",
-    "teacher": "Lehrkräfte"
+    "register": "Registrieren"
   },
   "auth": {
     "welcome_title": "Willkommen",
@@ -975,38 +974,7 @@
     "mm_bv_p42": "<strong>Vielfalt zählt</strong> — Das Training verschiedener Gedächtnisarten (visuell, verbal, räumlich) bringt umfassendere kognitive Vorteile als die Konzentration auf nur eine Art."
   },
   "md_teacher": {
-    "h1": "🧑‍🏫 MemoryDuel Lehrkraft-Konsole",
-    "subtitle": "Eröffnen Sie einen Wissen-Duellraum für Ihre Klasse. Teilen Sie den Code oder Link — Schüler scannen und spielen. Kostenlos, ohne Anmeldung, anonym.",
-    "meta_desc": "MemoryDuel Lehrkraft-Konsole — Klassenraum eröffnen, Join-Link oder QR-Code erhalten, 1v1-Wissensduell durchführen.",
-    "nav_home": "MemoryDuel Start",
-    "nav_privacy": "Datenschutz",
-    "nav_contact": "Kontakt",
-    "footer_copy": "© 2026 MemoryDuel · Datenschutz zuerst · Kostenlos",
-    "setup_title": "1. Kategorie wählen & Raum eröffnen",
-    "setup_hint": "Wählen Sie Kategorie und Rundenzahl. Schüler können nach Eröffnung beitreten. Auto-Start bei 8 oder per Start-Knopf.",
-    "cat_label": "Kategorie",
-    "rounds_label": "Runden",
-    "open_btn": "Klassenraum eröffnen",
-    "share_title": "2. Mit Klasse teilen",
-    "code_hint": "Schreiben Sie diesen 6-Zeichen-Code an die Tafel oder teilen Sie den Link rechts.",
-    "link_label": "Direkter Beitritts-Link",
-    "copy_btn": "Kopieren",
-    "lang_label": "Schülersprache (pro Sitzung gespeichert)",
-    "live_title": "3. Live-Fortschritt",
-    "live_idle": "Warte auf Schüler…",
-    "start_btn": "Diese Runde starten",
-    "end_btn": "Sitzung beenden",
-    "new_btn": "Neuen Raum",
-    "compliance": "Keine Schülerdaten gespeichert. UUIDs verfallen in 90 Tagen.",
-    "classroom_pill": "Klasse",
-    "title": "MemoryDuel Lehrkraft-Konsole · Kostenlose 1v1-Wissensduelle für Klassenzimmer",
-    "export_btn": "📊 CSV exportieren",
-    "err_no_status": "Noch keine Sitzungsdaten zum Exportieren.",
-    "cross_ttl": "Probiere weitere Duel-Seiten",
-    "cross_math": "24-Punkt · Sudoku 4×4-9×9 · Gleichungs-Pyramide · Zahlen-Pyramide",
-    "cross_board": "Schach · Gomoku · Vier gewinnt · Othello · Tic-Tac-Toe",
-    "cross_math_title": "NumeriDuel · 7 Mathe-Rätsel",
-    "cross_board_title": "BoardDuel · 5 Brettspiele"
+    "classroom_pill": "Klasse"
   },
   "dc": {
     "badge_perfect": "PERFEKT",
@@ -1381,7 +1349,6 @@
     "daily_t": "Tagesherausforderung",
     "daily_d": "Zehn Fragen, ein Versuch, derselbe Satz für alle. Halte deine Serie am Leben.",
     "daily_cta": "Heute spielen →",
-    "nav_teachers": "Für Lehrkräfte",
     "qz_more": "Weitere Themen"
   },
   "mm_privacy_40": "<strong>Anonyme Besuchszählung</strong>: Unter <code>/__uv</code> betreiben wir einen First-Party-Zähler ohne Cookies, um zu messen, wie viele verschiedene Browser täglich zu Besuch kommen. Unser Edge-Server leitet aus der IP-Adresse der Anfrage, dem User-Agent und dem UTC-Datum einen kurzlebigen Tages-Hash ab und speichert nur die aggregierte Anzahl. Er setzt keine Cookies, liest keine Formulareingaben, nutzt keinen Drittanbieterdienst und erstellt kein standortübergreifendes Profil. Dies sind streng anonyme aggregierte Statistiken, die von keiner Einwilligung abhängen.",

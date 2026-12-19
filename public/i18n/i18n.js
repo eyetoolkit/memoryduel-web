@@ -326,7 +326,7 @@
     '/membership/': '/membership/', '/about/': '/about/', '/contact/': '/contact/',
     '/privacy/': '/privacy/', '/terms/': '/terms/',
     '/how-to-play/memory-match/': '/how-to-play/memory-match/',
-    '/teacher/': '/teacher/', '/blog/memory-training-games/': '/blog/memory-training-games/',
+    '/blog/memory-training-games/': '/blog/memory-training-games/',
     '/quiz/': '/quiz/'
   };
 

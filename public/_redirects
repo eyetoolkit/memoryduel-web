@@ -11,6 +11,17 @@
 /games/chimp-test*         /games/knowledge-duel/lobby/ 301
 /games/word-recall*        /games/knowledge-duel/lobby/ 301
 
+# ── 教师端下线（2026-12-19）─────────────────────────────────────────
+# 三站教师控制台同步下线：/teacher/ 页面与 5 个本地化版本已移出构建（gen-core-locales
+# 的 PAGES 已删除 teacher），旧链接 / 搜索引擎收录一律 301 回各自语言首页。
+# 规则放在 /en/* 之前，避免 /en/teacher/ 被先去前缀再二次跳转。
+/teacher*                 / 301
+/zh/teacher*              /zh/ 301
+/ja/teacher*              /ja/ 301
+/de/teacher*              /de/ 301
+/es/teacher*              /es/ 301
+/fr/teacher*              /fr/ 301
+
 # 语言落地页（2026-12-19 第二步）：/de/ /zh/ /ja/ /es/ /fr/ 现在是真实本地化核心页
 # （构建期由 scripts/gen-core-locales.mjs 生成到 dist/<lang>/…），不再 301 到 ?lang=。
 # 英文仍是默认语言、无前缀；/en/… 一律 301 掉前缀，避免同一页两套 URL。

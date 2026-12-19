@@ -18,7 +18,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://www.memoryduel.com';
 const LANGS = ['en', 'zh', 'ja', 'de', 'es', 'fr'];
 
-/** 14 个核心页：源码路径 + 英文 URL 路径 + dist 内相对路径（2026-12-19 补入题库索引 /quiz/） */
+/** 13 个核心页：源码路径 + 英文 URL 路径 + dist 内相对路径（2026-12-19 补入题库索引 /quiz/；教师端已下线移除 /teacher/） */
 const PAGES = [
   { src: 'index.html', out: 'index.html', url: '/' },
   { src: 'battle.html', out: 'battle.html', url: '/battle' },
@@ -31,7 +31,6 @@ const PAGES = [
   { src: 'public/privacy/index.html', out: 'privacy/index.html', url: '/privacy/' },
   { src: 'public/terms/index.html', out: 'terms/index.html', url: '/terms/' },
   { src: 'public/how-to-play/memory-match/index.html', out: 'how-to-play/memory-match/index.html', url: '/how-to-play/memory-match/' },
-  { src: 'public/teacher/index.html', out: 'teacher/index.html', url: '/teacher/' },
   { src: 'public/blog/memory-training-games/index.html', out: 'blog/memory-training-games/index.html', url: '/blog/memory-training-games/' },
   { src: 'public/quiz/index.html', out: 'quiz/index.html', url: '/quiz/' },
 ];
@@ -46,7 +45,7 @@ const RING = [
   ['x-default', ''],
 ];
 
-test('14 个核心页都有完整的 7 行路径式 hreflang 环（不再用 ?lang=）', () => {
+test('13 个核心页都有完整的 7 行路径式 hreflang 环（不再用 ?lang=）', () => {
   for (const p of PAGES) {
     const html = fs.readFileSync(path.join(ROOT, p.src), 'utf8');
     assert.ok(!/hreflang="[^"]*"[^>]*\?lang=/.test(html), `${p.src} 仍有 ?lang= 形式的 hreflang`);
@@ -78,7 +77,7 @@ test('语言跳转壳已删除，/zh/ 等不再 301 到 ?lang=', () => {
   assert.ok(/^\/games\/color-recall\*\s+\/games\/knowledge-duel\/lobby\/\s+301\s*$/m.test(redirects), '旧游戏 301 应保留');
 });
 
-test('构建链已接入 gen-core-locales.mjs，且覆盖 14 个核心页 × 5 语言', () => {
+test('构建链已接入 gen-core-locales.mjs，且覆盖 13 个核心页 × 5 语言', () => {
   const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
   for (const key of ['build', 'build:beta']) {
     const script = pkg.scripts[key];
@@ -96,12 +95,12 @@ test('构建链已接入 gen-core-locales.mjs，且覆盖 14 个核心页 × 5 �
   }
 });
 
-test('sitemap.xml：14 页 × 6 语言 = 84 条，每条带 7 行 xhtml:link 互链', () => {
+test('sitemap.xml：13 页 × 6 语言 = 78 条，每条带 7 行 xhtml:link 互链', () => {
   const sm = fs.readFileSync(path.join(ROOT, 'public/sitemap.xml'), 'utf8');
   assert.ok(sm.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"'), 'sitemap 缺 xhtml 命名空间');
   const clean = sm.replace(/<!--[\s\S]*?-->/g, '');
   const blocks = [...clean.matchAll(/<url>[\s\S]*?<\/url>/g)].map((m) => m[0]);
-  assert.equal(blocks.length, PAGES.length * 6, `应有 84 个 <url>，实际 ${blocks.length}`);
+  assert.equal(blocks.length, PAGES.length * 6, `应有 78 个 <url>，实际 ${blocks.length}`);
   for (const p of PAGES) {
     for (const [, prefix] of RING.slice(0, 6)) {
       const loc = ORIGIN + prefix + p.url;
@@ -151,6 +150,26 @@ test('i18n 运行时：路径式切语言 + 本地化页内链补齐', () => {
   for (const l of ['zh', 'ja', 'de', 'es', 'fr']) {
     assert.ok(!fs.existsSync(path.join(ROOT, 'public', l, 'train.html')), `不应手抄 public/${l}/train.html（由 gen-core-locales 生成到 dist）`);
   }
+});
+
+test('教师端已下线：无 /teacher/ 页面源文件、sitemap 无 teacher、_redirects 301 回首页', () => {
+  assert.ok(!fs.existsSync(path.join(ROOT, 'public/teacher/index.html')), 'public/teacher/index.html 应已删除');
+  assert.ok(!fs.existsSync(path.join(ROOT, 'public/js/teacher.js')), 'public/js/teacher.js 应已删除');
+  const gen = fs.readFileSync(path.join(ROOT, 'scripts/gen-core-locales.mjs'), 'utf8');
+  assert.ok(!gen.includes("out: 'teacher/index.html'"), 'gen-core-locales 不应再生成 teacher 页');
+  const sm = fs.readFileSync(path.join(ROOT, 'public/sitemap.xml'), 'utf8');
+  assert.ok(!sm.includes('/teacher/'), 'sitemap 不应含 /teacher/');
+  const redirects = fs.readFileSync(path.join(ROOT, 'public/_redirects'), 'utf8');
+  assert.ok(/^\/teacher\*\s+\/\s+301\s*$/m.test(redirects), '_redirects 应有 /teacher* → / 301');
+  for (const l of ['zh', 'ja', 'de', 'es', 'fr']) {
+    assert.ok(new RegExp(`^/${l}/teacher\\*\\s+/${l}/\\s+301\\s*$`, 'm').test(redirects), `_redirects 应有 /${l}/teacher* 301`);
+  }
+  // 首页（含导航/页脚）与 i18n LOCALIZED_PATHS 不再出现 teacher 入口
+  const home = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  assert.ok(!/href="\/teacher\/?"/.test(home), 'index.html 不应再有 /teacher/ 链接');
+  assert.ok(!/nav_teachers|nav\.teacher"/.test(home), 'index.html 不应再引用 teacher i18n 键');
+  const js = fs.readFileSync(path.join(ROOT, 'public/i18n/i18n.js'), 'utf8');
+  assert.ok(!js.includes("'/teacher/'"), 'i18n.js LOCALIZED_PATHS 不应再有 /teacher/');
 });
 
 test('daily 动态文案节点用 data-i18n-static，避免被运行时 applyToDOM 覆盖', () => {
