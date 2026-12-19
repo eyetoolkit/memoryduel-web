@@ -185,10 +185,18 @@ if (!sampleCodes.length) {
 }
 lines.push('## 5. 处置建议');
 lines.push('');
-if (summary.sure > 0) {
-  lines.push(`- 本周存在 **${summary.sure}** 条结构硬错（未下线）：按既有流程先备份受影响行，再下线 \`status='rejected'\` 或修正答案位/解析。`);
+const NON_BLOCKING = ['EXPLAIN_EMPTY', 'DUP_Q_DIFF_ANS', 'ALLNONE_NOT_LAST'];
+const byCodeNow = acc.counts?.byCode || {};
+// 需下线处置的：选项重复 / 下标越界 / 难度非法 / 题干过短等不可用题
+const mustReject = Object.entries(byCodeNow).filter(([c, n]) => n > 0 && !NON_BLOCKING.includes(c));
+const contentGaps = Object.entries(byCodeNow).filter(([c, n]) => n > 0 && NON_BLOCKING.includes(c));
+if (mustReject.length) {
+  lines.push(`- 本周发现需下线的不可用题：${mustReject.map(([c, n]) => `\`${c}\` ${n}`).join('，')}。按既有流程先备份受影响行，再 \`status='rejected'\` 或修正答案位/解析。`);
 } else {
-  lines.push('- 本周无新增结构硬错，无需处置。');
+  lines.push('- 本周无新增不可用题（选项重复 / 下标越界 / 题干异常等），无需下线操作。');
+}
+if (contentGaps.length) {
+  lines.push(`- 非阻塞项（不影响到库可用性）：${contentGaps.map(([c, n]) => `\`${c}\` ${n}`).join('，')}；其中空解析属内容缺口可排期补写，\`DUP_Q_DIFF_ANS\` 需人工判对错。`);
 }
 lines.push('- 巡检为只读；库内任何变更须先备份受影响行到 WorkBuddy `outputs/`，再执行。');
 lines.push('- 跨语言 `posDiff` / `DUP_Q_DIFF_ANS` 属候选清单，需人工判断哪一版是正确答案。');
