@@ -443,10 +443,12 @@ function renderHub(topics, extra = 0) {
     return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
   });
 
+  const CAT_KEYS = new Set(['general', 'science', 'tech', 'history', 'arts', 'games', 'nature', 'culture', 'movies', 'music', 'sports']);
   const groups = cats.map((cat) => {
     const items = byCat.get(cat).sort((a, b) => b.actual - a.actual);
+    const i18nAttr = CAT_KEYS.has(cat) ? ` data-i18n="quizidx.cat_${cat}"` : '';
     return `  <section class="qz-group">
-    <h2>${esc(cat.replace(/\b\w/g, (m) => m.toUpperCase()))}</h2>
+    <h2${i18nAttr}>${esc(cat.replace(/\b\w/g, (m) => m.toUpperCase()))}</h2>
     <ul class="qz-tags">
 ${items.map((t) => `      <li><a href="/quiz/${t.slug}/">${esc(t.tag)}<span class="n">${t.actual.toLocaleString('en-US')}</span></a></li>`).join('\n')}
     </ul>
@@ -460,6 +462,8 @@ ${items.map((t) => `      <li><a href="/quiz/${t.slug}/">${esc(t.tag)}<span clas
   return `<!DOCTYPE html>
 <html lang="en" data-site="memory">
 <head>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:88,fallback:"en"};</script>
+<script src="/i18n/i18n.js?v=84"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#F4F5F9">
@@ -467,6 +471,13 @@ ${items.map((t) => `      <li><a href="/quiz/${t.slug}/">${esc(t.tag)}<span clas
   <title>Topic Quizzes — ${totalPages} Subjects with Answers | MemoryDuel</title>
   <meta name="description" content="${esc(desc)}">
   <link rel="canonical" href="${url}">
+  <link rel="alternate" hreflang="en" href="${SITE}/quiz/">
+  <link rel="alternate" hreflang="de" href="${SITE}/de/quiz/">
+  <link rel="alternate" hreflang="es" href="${SITE}/es/quiz/">
+  <link rel="alternate" hreflang="fr" href="${SITE}/fr/quiz/">
+  <link rel="alternate" hreflang="zh-CN" href="${SITE}/zh/quiz/">
+  <link rel="alternate" hreflang="ja" href="${SITE}/ja/quiz/">
+  <link rel="alternate" hreflang="x-default" href="${SITE}/quiz/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MemoryDuel">
   <meta property="og:url" content="${url}">
@@ -486,48 +497,50 @@ ${items.map((t) => `      <li><a href="/quiz/${t.slug}/">${esc(t.tag)}<span clas
 <nav class="qz-nav">
   <a class="qz-logo" href="/"><span class="mk"></span>MemoryDuel</a>
   <span class="sp"></span>
-  <a class="qz-navlink" href="/daily/">Daily challenge</a>
+  <a class="qz-navlink" href="/daily/" data-i18n="quizidx.nav_daily">Daily challenge</a>
+  <div id="lang-switcher"></div>
 </nav>
 
 <main class="qz-wrap">
-  <p class="qz-crumb"><a href="/">Home</a> / Quizzes</p>
+  <p class="qz-crumb"><a href="/" data-i18n="nav.home">Home</a> / <span data-i18n="quizidx.crumb">Quizzes</span></p>
 
   <header class="qz-hero">
-    <p class="qz-eyebrow">question bank</p>
-    <h1>Topic Quizzes</h1>
-    <p class="qz-lead">${totalPages} quizzes, ${totalQ.toLocaleString('en-US')} questions, every answer explained. Pick a shelf and start — no account, no timer unless you want one.</p>
-    <p class="qz-lead">Each quiz pulls ${word(PER_PAGE)} questions out of the full bank for that topic, so you can retake one and get a different set. The ones you miss tell you which neighbour topic to try next.</p>
+    <p class="qz-eyebrow" data-i18n="quizidx.eyebrow">question bank</p>
+    <h1 data-i18n="quizidx.h1">Topic Quizzes</h1>
+    <p class="qz-lead" data-i18n="quizidx.lead1" data-i18n-vars='{"n":${totalPages},"q":"${totalQ.toLocaleString('en-US')}+"}'>${totalPages} quizzes, ${totalQ.toLocaleString('en-US')}+ questions, every answer explained. Pick a shelf and start — no account, no timer unless you want one.</p>
+    <p class="qz-lead" data-i18n="quizidx.lead2">Each quiz pulls ${word(PER_PAGE)} questions out of the full bank for that topic, so you can retake one and get a different set. The ones you miss tell you which neighbour topic to try next.</p>
     <ul class="qz-stats">
-      <li>${totalPages} quizzes</li>
-      <li>${totalQ.toLocaleString('en-US')} questions</li>
-      <li>answers included</li>
+      <li data-i18n="quizidx.stat_quizzes" data-i18n-vars='{"n":${totalPages}}'>${totalPages} quizzes</li>
+      <li data-i18n="quizidx.stat_questions" data-i18n-vars='{"q":"${totalQ.toLocaleString('en-US')}+"}'>${totalQ.toLocaleString('en-US')}+ questions</li>
+      <li data-i18n="quizidx.stat_answers">answers included</li>
     </ul>
   </header>
 
   <!-- 站内搜索入口：无 JS 也能用（GET 提交到 /search/，页面自己读 ?q=） -->
   <form class="sq-form" action="/search/" method="get" role="search">
-    <label class="sq-label" for="sq-q">Search quizzes</label>
-    <input id="sq-q" class="sq-input" type="search" name="q" placeholder="Search ${totalPages} quizzes — by topic or by exact question…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
-    <button class="sq-btn" type="submit">Search</button>
+    <label class="sq-label" for="sq-q" data-i18n="quizidx.search_label">Search quizzes</label>
+    <input id="sq-q" class="sq-input" type="search" name="q" data-i18n-placeholder="quizidx.search_placeholder" data-i18n-vars='{"n":${totalPages}}' placeholder="Search ${totalPages} quizzes — by topic or by exact question…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+    <button class="sq-btn" type="submit" data-i18n="quizidx.search_btn">Search</button>
   </form>
 
 ${groups}
 
   <section class="qz-card" style="margin-top:26px">
-    <h2>How to use these</h2>
-    <p class="qz-note">Read the answer key before you play and you'll learn faster; play first and you'll find out where you actually stand. Both are on every page, in that order.</p>
+    <h2 data-i18n="quizidx.howto_title">How to use these</h2>
+    <p class="qz-note" data-i18n="quizidx.howto_note">Read the answer key before you play and you'll learn faster; play first and you'll find out where you actually stand. Both are on every page, in that order.</p>
     <div class="qz-actions">
-      <a class="qz-btn" href="/games/knowledge-duel/lobby/">Play a live duel</a>
-      <a class="qz-btn ghost" href="/daily/">Today's challenge</a>
+      <a class="qz-btn" href="/games/knowledge-duel/lobby/" data-i18n="quizidx.btn_duel">Play a live duel</a>
+      <a class="qz-btn ghost" href="/daily/" data-i18n="quizidx.btn_daily">Today's challenge</a>
     </div>
   </section>
 </main>
 
 <footer class="qz-foot">
-  MemoryDuel · <a href="/">home</a> · <a href="/daily/">daily challenge</a> · <a href="/about/">about</a> · <a href="/contact/">contact</a>
+  MemoryDuel · <a href="/" data-i18n="nav.home">home</a> · <a href="/daily/" data-i18n="quizidx.foot_daily">daily challenge</a> · <a href="/about/" data-i18n="nav.about">about</a> · <a href="/contact/" data-i18n="nav.contact">contact</a>
 </footer>
 
 <script src="/quiz/quiz.js?v=qz1" defer></script>
+<script src="/i18n/lang-switcher.js?v=40" defer></script>
 </body>
 </html>
 `;
@@ -666,7 +679,6 @@ function main() {
 
   // 独立 sitemap：不动主 sitemap（那里有 /games/ 过滤逻辑，别去碰）
   const urls = [
-    `  <url><loc>${SITE}/quiz/</loc><changefreq>weekly</changefreq><priority>0.9</priority><lastmod>${TODAY}</lastmod></url>`,
     ...topics.map((t) =>
       `  <url><loc>${SITE}/quiz/${t.slug}/</loc><changefreq>monthly</changefreq><priority>0.7</priority><lastmod>${TODAY}</lastmod></url>`
     ),

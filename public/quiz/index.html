@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" data-site="memory">
 <head>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:88,fallback:"en"};</script>
+<script src="/i18n/i18n.js?v=84"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#F4F5F9">
@@ -8,6 +10,13 @@
   <title>Topic Quizzes — 172 Subjects with Answers | MemoryDuel</title>
   <meta name="description" content="Browse 172 topic and featured quizzes built from the MemoryDuel question bank — 66,000+ questions in total, each with answers and explanations.">
   <link rel="canonical" href="https://www.memoryduel.com/quiz/">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MemoryDuel">
   <meta property="og:url" content="https://www.memoryduel.com/quiz/">
@@ -27,35 +36,36 @@
 <nav class="qz-nav">
   <a class="qz-logo" href="/"><span class="mk"></span>MemoryDuel</a>
   <span class="sp"></span>
-  <a class="qz-navlink" href="/daily/">Daily challenge</a>
+  <a class="qz-navlink" href="/daily/" data-i18n="quizidx.nav_daily">Daily challenge</a>
+  <div id="lang-switcher"></div>
 </nav>
 
 <main class="qz-wrap">
-  <p class="qz-crumb"><a href="/">Home</a> / Quizzes</p>
+  <p class="qz-crumb"><a href="/" data-i18n="nav.home">Home</a> / <span data-i18n="quizidx.crumb">Quizzes</span></p>
 
   <header class="qz-hero">
-    <p class="qz-eyebrow">question bank</p>
-    <h1>Topic Quizzes</h1>
-    <p class="qz-lead">172 quizzes, 66,000+ questions, every answer explained. Pick a shelf and start — no account, no timer unless you want one.</p>
-    <p class="qz-lead">Each quiz pulls fifteen questions out of the full bank for that topic, so you can retake one and get a different set. The ones you miss tell you which neighbour topic to try next.</p>
+    <p class="qz-eyebrow" data-i18n="quizidx.eyebrow">question bank</p>
+    <h1 data-i18n="quizidx.h1">Topic Quizzes</h1>
+    <p class="qz-lead" data-i18n="quizidx.lead1" data-i18n-vars='{"n":172,"q":"66,000+"}'>172 quizzes, 66,000+ questions, every answer explained. Pick a shelf and start — no account, no timer unless you want one.</p>
+    <p class="qz-lead" data-i18n="quizidx.lead2">Each quiz pulls fifteen questions out of the full bank for that topic, so you can retake one and get a different set. The ones you miss tell you which neighbour topic to try next.</p>
     <ul class="qz-stats">
-      <li>172 quizzes</li>
-      <li>66,000+ questions</li>
-      <li>answers included</li>
+      <li data-i18n="quizidx.stat_quizzes" data-i18n-vars='{"n":172}'>172 quizzes</li>
+      <li data-i18n="quizidx.stat_questions" data-i18n-vars='{"q":"66,000+"}'>66,000+ questions</li>
+      <li data-i18n="quizidx.stat_answers">answers included</li>
     </ul>
   </header>
 
   <!-- 站内搜索入口：无 JS 也能用（GET 提交到 /search/，页面自己读 ?q=） -->
   <form class="sq-form" action="/search/" method="get" role="search">
-    <label class="sq-label" for="sq-q">Search quizzes</label>
-    <input id="sq-q" class="sq-input" type="search" name="q" placeholder="Search 172 quizzes — by topic or by exact question…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
-    <button class="sq-btn" type="submit">Search</button>
+    <label class="sq-label" for="sq-q" data-i18n="quizidx.search_label">Search quizzes</label>
+    <input id="sq-q" class="sq-input" type="search" name="q" data-i18n-placeholder="quizidx.search_placeholder" data-i18n-vars='{"n":172}' placeholder="Search 172 quizzes — by topic or by exact question…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+    <button class="sq-btn" type="submit" data-i18n="quizidx.search_btn">Search</button>
   </form>
 
   <!-- MONEY:START -->
   <section class="qz-group">
-    <h2>Featured quizzes</h2>
-    <p class="qz-note">The 16 that people search for by name. Longer than the topic pages — 20 to 24 questions each, hand-checked, with a full answer key and FAQ.</p>
+    <h2 data-i18n="quizidx.featured_title">Featured quizzes</h2>
+    <p class="qz-note" data-i18n="quizidx.featured_note">The 16 that people search for by name. Longer than the topic pages — 20 to 24 questions each, hand-checked, with a full answer key and FAQ.</p>
     <ul class="qz-tags">
       <li><a href="/quiz/movies/">Movies<span class="n">20</span></a></li>
       <li><a href="/quiz/christmas/">Christmas<span class="n">20</span></a></li>
@@ -78,7 +88,7 @@
 <!-- MONEY:END -->
 
   <section class="qz-group">
-    <h2>General</h2>
+    <h2 data-i18n="quizidx.cat_general">General</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/internet/">internet<span class="n">1,939</span></a></li>
       <li><a href="/quiz/biology/">biology<span class="n">1,612</span></a></li>
@@ -116,14 +126,14 @@
     </ul>
   </section>
   <section class="qz-group">
-    <h2>Science</h2>
+    <h2 data-i18n="quizidx.cat_science">Science</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/particle-physics/">particle physics<span class="n">78</span></a></li>
       <li><a href="/quiz/quantum-mechanics/">quantum mechanics<span class="n">55</span></a></li>
     </ul>
   </section>
   <section class="qz-group">
-    <h2>Tech</h2>
+    <h2 data-i18n="quizidx.cat_tech">Tech</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/software/">software<span class="n">637</span></a></li>
       <li><a href="/quiz/security/">security<span class="n">444</span></a></li>
@@ -134,7 +144,7 @@
     </ul>
   </section>
   <section class="qz-group">
-    <h2>History</h2>
+    <h2 data-i18n="quizidx.cat_history">History</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/modern-history/">modern history<span class="n">549</span></a></li>
       <li><a href="/quiz/medieval-history/">medieval history<span class="n">179</span></a></li>
@@ -144,7 +154,7 @@
     </ul>
   </section>
   <section class="qz-group">
-    <h2>Arts</h2>
+    <h2 data-i18n="quizidx.cat_arts">Arts</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/painters/">painters<span class="n">1,282</span></a></li>
       <li><a href="/quiz/geography/">geography<span class="n">1,223</span></a></li>
@@ -187,7 +197,7 @@
     </ul>
   </section>
   <section class="qz-group">
-    <h2>Games</h2>
+    <h2 data-i18n="quizidx.cat_games">Games</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/video-games/">video games<span class="n">1,780</span></a></li>
       <li><a href="/quiz/board-games/">board games<span class="n">1,654</span></a></li>
@@ -220,7 +230,7 @@
     </ul>
   </section>
   <section class="qz-group">
-    <h2>Nature</h2>
+    <h2 data-i18n="quizidx.cat_nature">Nature</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/environmental-science/">environmental science<span class="n">979</span></a></li>
       <li><a href="/quiz/innovations/">innovations<span class="n">453</span></a></li>
@@ -232,7 +242,7 @@
     </ul>
   </section>
   <section class="qz-group">
-    <h2>Culture</h2>
+    <h2 data-i18n="quizidx.cat_culture">Culture</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/religion/">religion<span class="n">1,545</span></a></li>
       <li><a href="/quiz/animals/">animals<span class="n">1,203</span></a></li>
@@ -252,7 +262,7 @@
     </ul>
   </section>
   <section class="qz-group">
-    <h2>Movies</h2>
+    <h2 data-i18n="quizidx.cat_movies">Movies</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/actors/">actors<span class="n">1,223</span></a></li>
       <li><a href="/quiz/directors/">directors<span class="n">1,071</span></a></li>
@@ -263,7 +273,7 @@
     </ul>
   </section>
   <section class="qz-group">
-    <h2>Music</h2>
+    <h2 data-i18n="quizidx.cat_music">Music</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/rock/">rock<span class="n">674</span></a></li>
       <li><a href="/quiz/opera/">opera<span class="n">485</span></a></li>
@@ -275,7 +285,7 @@
     </ul>
   </section>
   <section class="qz-group">
-    <h2>Sports</h2>
+    <h2 data-i18n="quizidx.cat_sports">Sports</h2>
     <ul class="qz-tags">
       <li><a href="/quiz/tennis/">tennis<span class="n">410</span></a></li>
       <li><a href="/quiz/swimming/">swimming<span class="n">274</span></a></li>
@@ -290,19 +300,20 @@
   </section>
 
   <section class="qz-card" style="margin-top:26px">
-    <h2>How to use these</h2>
-    <p class="qz-note">Read the answer key before you play and you'll learn faster; play first and you'll find out where you actually stand. Both are on every page, in that order.</p>
+    <h2 data-i18n="quizidx.howto_title">How to use these</h2>
+    <p class="qz-note" data-i18n="quizidx.howto_note">Read the answer key before you play and you'll learn faster; play first and you'll find out where you actually stand. Both are on every page, in that order.</p>
     <div class="qz-actions">
-      <a class="qz-btn" href="/games/knowledge-duel/lobby/">Play a live duel</a>
-      <a class="qz-btn ghost" href="/daily/">Today's challenge</a>
+      <a class="qz-btn" href="/games/knowledge-duel/lobby/" data-i18n="quizidx.btn_duel">Play a live duel</a>
+      <a class="qz-btn ghost" href="/daily/" data-i18n="quizidx.btn_daily">Today's challenge</a>
     </div>
   </section>
 </main>
 
 <footer class="qz-foot">
-  MemoryDuel · <a href="/">home</a> · <a href="/daily/">daily challenge</a> · <a href="/about/">about</a> · <a href="/contact/">contact</a>
+  MemoryDuel · <a href="/" data-i18n="nav.home">home</a> · <a href="/daily/" data-i18n="quizidx.foot_daily">daily challenge</a> · <a href="/about/" data-i18n="nav.about">about</a> · <a href="/contact/" data-i18n="nav.contact">contact</a>
 </footer>
 
 <script src="/quiz/quiz.js?v=qz1" defer></script>
+<script src="/i18n/lang-switcher.js?v=40" defer></script>
 </body>
 </html>

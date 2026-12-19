@@ -367,8 +367,8 @@ function patchHub(specs) {
 
   const block = `${START}
   <section class="qz-group">
-    <h2>Featured quizzes</h2>
-    <p class="qz-note">The ${specs.length} that people search for by name. Longer than the topic pages — 20 to 24 questions each, hand-checked, with a full answer key and FAQ.</p>
+    <h2 data-i18n="quizidx.featured_title">Featured quizzes</h2>
+    <p class="qz-note" data-i18n="quizidx.featured_note">The ${specs.length} that people search for by name. Longer than the topic pages — 20 to 24 questions each, hand-checked, with a full answer key and FAQ.</p>
     <ul class="qz-tags">
 ${items}
     </ul>

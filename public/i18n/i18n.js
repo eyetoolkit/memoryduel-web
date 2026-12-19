@@ -326,7 +326,8 @@
     '/membership/': '/membership/', '/about/': '/about/', '/contact/': '/contact/',
     '/privacy/': '/privacy/', '/terms/': '/terms/',
     '/how-to-play/memory-match/': '/how-to-play/memory-match/',
-    '/teacher/': '/teacher/', '/blog/memory-training-games/': '/blog/memory-training-games/'
+    '/teacher/': '/teacher/', '/blog/memory-training-games/': '/blog/memory-training-games/',
+    '/quiz/': '/quiz/'
   };
 
   /** 去掉 URL 路径上的语言前缀，返回规范英文路径 */

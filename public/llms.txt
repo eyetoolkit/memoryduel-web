@@ -15,7 +15,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
   - 随机匹配：系统为真人玩家配对（`/api/md/match/join` → 轮询配对结果）；
   - 房间码：创建 6 位房间码，好友或课堂成员加入，支持多人（教师端最多 8 人）；
 - **每日挑战** (`/daily/`) — 全球同一套 10 题，每天一次机会，服务端判分并记录连胜；UTC 00:00 重置；登录用户可获得 15–60 金币；
-- **专题测验** (`/quiz/` 与 `/quiz/<slug>/`) — 172 个英文主题页，每页 15–24 道题，含答案键、逐题解析、覆盖范围、FAQ 与相关测验推荐；德语/西班牙语/法语/中文/日文另有 80 个本地化专题页（各 16 篇）；支持站内题干搜索 (`/search/`)；
+- **专题测验** (`/quiz/` 与 `/quiz/<slug>/`) — 172 个英文主题页，每页 15–24 道题，含答案键、逐题解析、覆盖范围、FAQ 与相关测验推荐；德语/西班牙语/法语/中文/日文另有 80 个本地化专题页（各 16 篇）与 5 个本地化题库索引（`/de/quiz/`、`/es/quiz/`、`/fr/quiz/`、`/zh/quiz/`、`/ja/quiz/`）；支持站内题干搜索 (`/search/`)；
 - **教师课堂** (`/teacher/`) — 教师创建课堂房间、生成加入链接或二维码，组织 1v1/多人知识对决。
 
 ## 题库与语言
@@ -41,7 +41,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - `/train` — 对局页（AI 对战 / 房间对局引擎）
 - `/battle` — 知识对决落地页与结果页
 - `/daily/` — 每日挑战
-- `/quiz/` — 172 个专题测验索引
+- `/quiz/` — 172 个专题测验索引（`/zh/quiz/`、`/ja/quiz/`、`/de/quiz/`、`/es/quiz/`、`/fr/quiz/` 为本地化索引页）
 - `/quiz/<slug>/` — 专题测验（例：`/quiz/flags/`、`/quiz/geography/`、`/quiz/harry-potter/`）
 - `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/` — 本地化专题测验
 - `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/`（及其 `/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/membership/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/teacher/`、`/blog/memory-training-games/`）— 核心页的本地化版本

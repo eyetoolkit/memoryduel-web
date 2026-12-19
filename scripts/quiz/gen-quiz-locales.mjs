@@ -189,10 +189,17 @@ function diffCounts(src) {
 
 /* ────────────────── 渲染一页 ────────────────── */
 
-function render(src, lang, available) {
+function render(src, lang, available, localizedSet) {
   const ui = UI[lang];
   const slug = src.slug;
   const url = urlOf(lang, slug);
+  /* 2026-12-19 第二步：本地化页内链统一走路径前缀（不再用 ?lang=xx） */
+  const pref = lang === 'en' ? '' : '/' + lang;
+  const homeUrl = pref ? pref + '/' : '/';
+  const quizIndexUrl = pref + '/quiz/';
+  const dailyUrl = pref + '/daily/';
+  const aboutUrl = pref + '/about/';
+  const lobbyUrl = pref + '/games/knowledge-duel/lobby/';
   const n = src.items.length;
   const dc = diffCounts(src);
   const diffChips = ['easy', 'medium', 'hard'].filter((k) => dc[k]).map((k) => `${dc[k]} ${ui.diff[k]}`).join(' · ');
@@ -218,7 +225,10 @@ function render(src, lang, available) {
   const coverItems = (src.covers || []).map((c) => `      <li>${esc(c)}</li>`).join('\n');
   const faqItems = (src.faq || []).map(([q, a]) => `      <dt>${esc(q)}</dt>\n      <dd>${esc(a)}</dd>`).join('\n');
   const relItems = (src.related || [])
-    .map((r) => `        <li><a href="/quiz/${esc(r[0])}/">${esc(r[1])}<span class="n">${esc(r[2] || '')}</span></a></li>`)
+    .map((r) => {
+      const relHref = localizedSet && localizedSet.has(r[0]) ? `${pref}/quiz/${esc(r[0])}/` : `/quiz/${esc(r[0])}/`;
+      return `        <li><a href="${relHref}">${esc(r[1])}<span class="n">${esc(r[2] || '')}</span></a></li>`;
+    })
     .join('\n');
 
   const ldGraph = [
@@ -236,8 +246,8 @@ function render(src, lang, available) {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: ui.crumbHome, item: SITE + '/' },
-        { '@type': 'ListItem', position: 2, name: ui.crumbQuizzes, item: SITE + '/quiz/' },
+        { '@type': 'ListItem', position: 1, name: ui.crumbHome, item: SITE + homeUrl },
+        { '@type': 'ListItem', position: 2, name: ui.crumbQuizzes, item: SITE + quizIndexUrl },
         { '@type': 'ListItem', position: 3, name: src.h1, item: url },
       ],
     },
@@ -285,13 +295,13 @@ ${alternates}
 <body>
 
 <nav class="qz-nav">
-  <a class="qz-logo" href="/?lang=${lang}"><span class="mk"></span>MemoryDuel</a>
+  <a class="qz-logo" href="${homeUrl}"><span class="mk"></span>MemoryDuel</a>
   <span class="sp"></span>
-  <a class="qz-navlink" href="/quiz/">${esc(ui.navAll)}</a>
+  <a class="qz-navlink" href="${quizIndexUrl}">${esc(ui.navAll)}</a>
 </nav>
 
 <main class="qz-wrap">
-  <p class="qz-crumb"><a href="/?lang=${lang}">${esc(ui.crumbHome)}</a> / <a href="/quiz/">${esc(ui.crumbQuizzes)}</a> / ${esc(src.crumb)}</p>
+  <p class="qz-crumb"><a href="${homeUrl}">${esc(ui.crumbHome)}</a> / <a href="${quizIndexUrl}">${esc(ui.crumbQuizzes)}</a> / ${esc(src.crumb)}</p>
 
   <header class="qz-hero">
     <p class="qz-eyebrow">${esc(src.eyebrow)}</p>
@@ -347,8 +357,8 @@ ${faqItems}
 ${relItems}
     </ul>
     <div class="qz-actions">
-      <a class="qz-btn" href="/games/knowledge-duel/lobby/">${esc(ui.liveDuel)}</a>
-      <a class="qz-btn ghost" href="/quiz/">${esc(ui.browseAll)}</a>
+      <a class="qz-btn" href="${lobbyUrl}">${esc(ui.liveDuel)}</a>
+      <a class="qz-btn ghost" href="${quizIndexUrl}">${esc(ui.browseAll)}</a>
     </div>
   </section>
 
@@ -356,7 +366,7 @@ ${relItems}
 </main>
 
 <footer class="qz-foot">
-  MemoryDuel · <a href="/?lang=${lang}">${esc(ui.crumbHome)}</a> · <a href="/quiz/">${esc(ui.crumbQuizzes)}</a> · <a href="/daily/">${esc(ui.footerDaily)}</a> · <a href="/about/">${esc(ui.footerAbout)}</a>
+  MemoryDuel · <a href="${homeUrl}">${esc(ui.crumbHome)}</a> · <a href="${quizIndexUrl}">${esc(ui.crumbQuizzes)}</a> · <a href="${dailyUrl}">${esc(ui.footerDaily)}</a> · <a href="${aboutUrl}">${esc(ui.footerAbout)}</a>
 </footer>
 
 <script type="application/json" id="qz-data">${dataJson}</script>
@@ -445,7 +455,7 @@ for (const lang of LANGS) {
     const available = LANGS.filter((l) => langData[l] && langData[l][slug]);
     const dir = path.join(PUBLIC, lang, 'quiz', slug);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, 'index.html'), render(src, lang, available));
+    fs.writeFileSync(path.join(dir, 'index.html'), render(src, lang, available, new Set(Object.keys(langData[lang] || {}))));
     written++;
   }
 }

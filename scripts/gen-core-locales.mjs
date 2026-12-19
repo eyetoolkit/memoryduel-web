@@ -2,7 +2,7 @@
 /**
  * gen-core-locales.mjs — 核心页多语言化生成器（2026-12-19，第二步）
  * ════════════════════════════════════════════════════════════════════════
- * 目标：把 13 个核心页从「?lang=xx + 英文 canonical」升级为真正的
+ * 目标：把 14 个核心页从「?lang=xx + 英文 canonical」升级为真正的
  *       /<lang>/… 路径本地化页（zh / ja / de / es / fr），并把英文源页的
  *       hreflang 环统一改成路径互链。
  *
@@ -10,12 +10,12 @@
  *   dist/index.html, dist/battle.html, dist/games/knowledge-duel/lobby/index.html
  *     —— Vite 产物，asset 路径已带 hash，绝不能在 public/ 里手抄
  *   dist/{train.html, daily/, membership/, about/, contact/, privacy/, terms/,
- *         how-to-play/memory-match/, teacher/, blog/memory-training-games/}
+ *         how-to-play/memory-match/, teacher/, blog/memory-training-games/, quiz/index.html}
  *     —— public/ 原样复制产物
  *   public/i18n/<lang>.json（6 语言字典，含 seo.* / daily.* / howto.* 等新键）
  *
  * 输出：
- *   dist/<lang>/<同名路径>（5 语言 × 13 页 = 65 个本地化页面）
+ *   dist/<lang>/<同名路径>（5 语言 × 14 页 = 70 个本地化页面）
  *
  * 每个本地化页做这些事：
  *   1. <html lang> 换成本地语言（zh → zh-CN）
@@ -29,8 +29,9 @@
  *      [data-i18n-alt] / [data-i18n-content] / meta[data-i18n] 用字典预渲染
  *      （运行时 i18n.js 仍会再套一遍同样的字典，结果一致；静态 HTML 直出
  *       让搜索引擎不执行 JS 也能看到本地语言内容）
- *   8. 站内链接改写成 /<lang>/…（只改已有本地化产物的路径；quiz 仅改 16 个
- *      精选题存在本地化版本的 slug；/quiz/ 索引、/search/ 等保持英文）
+ *   8. 站内链接改写成 /<lang>/…（只改已有本地化产物的路径；quiz 索引 /quiz/
+ *      也已本地化，16 个精选题 slug 指向 /<lang>/quiz/<slug>/，其余题目页、
+ *      /search/ 等保持英文）
  *
  * 幂等：每次构建重算覆盖 dist/<lang>/…；源码页只读不改。
  * 英文源页自己的 hreflang 环由 scripts 外部一次性维护（已在本仓库改好）。
@@ -67,7 +68,7 @@ const HL_RING = [
 ];
 
 /**
- * 13 个核心页配置。
+ * 14 个核心页配置（2026-12-19 增补 quiz 索引页 /quiz/）。
  * out   = dist 内相对路径（英文源）
  * path  = 英文 URL 路径（canonical / hreflang 用）
  * head  = 各 head 文案对应的字典键（必须 6 语言都存在）
@@ -141,6 +142,10 @@ const PAGES = [
     out: 'blog/memory-training-games/index.html', path: '/blog/memory-training-games/',
     head: { title: 'seo.blog.title', desc: 'seo.blog.desc', ogTitle: 'seo.blog.title', ogDesc: 'seo.blog.desc', twTitle: 'seo.blog.title', twDesc: 'seo.blog.desc' },
   },
+  {
+    out: 'quiz/index.html', path: '/quiz/',
+    head: { title: 'quizidx.title', desc: 'quizidx.desc', ogTitle: 'quizidx.og_title', ogDesc: 'quizidx.desc', twTitle: 'quizidx.og_title', twDesc: 'quizidx.desc' },
+  },
 ];
 
 /** 站内路径 → 本地化后的路径（不含语言前缀） */
@@ -171,6 +176,8 @@ const LINK_MAP = {
   '/teacher/': '/teacher/',
   '/blog/memory-training-games': '/blog/memory-training-games/',
   '/blog/memory-training-games/': '/blog/memory-training-games/',
+  '/quiz': '/quiz/',
+  '/quiz/': '/quiz/',
 };
 
 /* ────────────────────────── 通用工具 ────────────────────────── */

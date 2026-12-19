@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <!-- 核心页 13 张 × 6 语言（en 默认无前缀；de/es/fr/zh/ja 由 scripts/gen-core-locales.mjs 在构建期生成）
+  <!-- 核心页 14 张 × 6 语言（含 /quiz/ 题库索引）（en 默认无前缀；de/es/fr/zh/ja 由 scripts/gen-core-locales.mjs 在构建期生成）
        每个条目都带完整 7 行 xhtml 互链，与页面 head 里的 hreflang 环一一对应。 -->
   <url>
     <loc>https://www.memoryduel.com/</loc>
@@ -859,5 +859,71 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/blog/memory-training-games/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/blog/memory-training-games/"/>
     <changefreq>monthly</changefreq><priority>0.6</priority><lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.memoryduel.com/quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/"/>
+    <changefreq>weekly</changefreq><priority>0.9</priority><lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.memoryduel.com/de/quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/"/>
+    <changefreq>weekly</changefreq><priority>0.9</priority><lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.memoryduel.com/es/quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/"/>
+    <changefreq>weekly</changefreq><priority>0.9</priority><lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.memoryduel.com/fr/quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/"/>
+    <changefreq>weekly</changefreq><priority>0.9</priority><lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.memoryduel.com/zh/quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/"/>
+    <changefreq>weekly</changefreq><priority>0.9</priority><lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.memoryduel.com/ja/quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/"/>
+    <changefreq>weekly</changefreq><priority>0.9</priority><lastmod>2026-12-19</lastmod>
   </url>
 </urlset>
