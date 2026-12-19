@@ -357,12 +357,13 @@ function renderPage(t, qs, rel, copy) {
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <link rel="alternate" hreflang="en" href="${url}">
   <link rel="alternate" hreflang="x-default" href="${url}">
-  <link rel="stylesheet" href="/css/shared/tokens.css?v=md-p3">
-  <link rel="stylesheet" href="/quiz/quiz.css?v=qz1">
+  <link rel="stylesheet" href="/css/shared/tokens.css?v=v2">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
   <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">
   <script src="/shared/analytics.js?v=ph0-1" defer></script>
+  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v2">
 </head>
 <body>
 
@@ -485,12 +486,13 @@ ${items.map((t) => `      <li><a href="/quiz/${t.slug}/"><span data-quiz-label="
   <meta property="og:description" content="${esc(desc)}">
   <meta property="og:image" content="${SITE}/og-default.jpg">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
-  <link rel="stylesheet" href="/css/shared/tokens.css?v=md-p3">
-  <link rel="stylesheet" href="/quiz/quiz.css?v=qz2">
+  <link rel="stylesheet" href="/css/shared/tokens.css?v=v2">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
   <link rel="stylesheet" href="/css/search.css?v=se1">
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">
   <script src="/shared/analytics.js?v=ph0-1" defer></script>
+  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v2">
 </head>
 <body>
 

@@ -91,7 +91,7 @@
     --line:var(--border);
     /* VS 语言：你方靛蓝 / 对手珊瑚 / 点睛金 —— 与知识对决大厅一致 */
     --indigo:#4F46E5; --indigo-deep:#4338CA; --indigo-soft:rgba(79,70,229,.10);
-    --rival:#FF6B5C; --rival-deep:#E2493B; --rival-ink:#C2410C; --rival-soft:rgba(255,107,92,.10);
+    --rival:#FF6B5C; --rival-deep:#E2493B; --rival-ink:#4338ca; --rival-soft:rgba(255,107,92,.10);
     --gold:var(--md-ember); --gold-soft:var(--md-ember-soft);
     --green:#22C55E; --red:#DC2626;
     --disp:'Space Grotesk',system-ui,sans-serif;
@@ -229,12 +229,12 @@
     color:#fff; background:var(--red); padding:1px 6px; border-radius:999px; margin-left:4px; vertical-align:1px}
   /* P1-10：连击倍率用橙色，和末题的红色 ×2 区分开 */
   .battle-explain .ex-streak, .res-review .ex-streak{font-style:normal; font-weight:800; font-size:11px;
-    letter-spacing:.04em; color:#fff; background:#EA580C; padding:1px 6px;
+    letter-spacing:.04em; color:#fff; background:#4f46e5; padding:1px 6px;
     border-radius:999px; margin-left:4px; vertical-align:1px; white-space:nowrap}
   /* 连对 3 题起的飘火提示：固定在中上部，不挡答题区，pointer-events:none */
   .streak-toast{position:fixed; left:50%; top:22%; transform:translateX(-50%);
     z-index:60; pointer-events:none; padding:10px 18px; border-radius:999px;
-    background:linear-gradient(135deg,#EA580C,#DC2626); color:#fff;
+    background:linear-gradient(135deg,#4f46e5,#DC2626); color:#fff;
     font-size:15px; font-weight:800; letter-spacing:.02em;
     box-shadow:0 8px 24px rgba(220,38,38,.32);
     animation:streak-pop 1.4s ease-out forwards}
@@ -315,7 +315,7 @@
   /* P0 SEO/a11y：页面唯一 H1 仅供读屏与爬虫，不干扰全屏对战舞台 */
   .md-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   </style>
-  <link rel="stylesheet" href="/css/shared/tokens.css?v=p4fix2">
+  <link rel="stylesheet" href="/css/shared/tokens.css?v=v2">
   <link rel="stylesheet" href="/css/shared/brand-ds2.css?v=ds2-23">
   <!-- 2026-11-04：tokens.css 里 html[data-site="memory"] body 把 --bg 设成暖纸 #FAF6F1
        并注入橙色网格，brand-ds2.css 把 body 字体设为 Inter。两者都是三站共享文件，
@@ -343,7 +343,7 @@
   <style>
   /* 旧 DUEL-DS 的 --brand-* 在 html[data-site="memory"] 是暖橙琥珀
      (#FFF7ED…#7C2D12)，brand-ds2.css 的顶栏/按钮会跟着发黄。
-     三站共享的 /css/shared/tokens.css 不能改（sync:shared:check 会拦），
+     三站共享的 /css/shared/tokens.css?v=v2 不能改（sync:shared:check 会拦），
      这里用后置同特异性覆盖：品牌槽位对齐 fe-shared 靛蓝，同时保留旧
      tokens.css 提供的 --bg/--surface/--text 中性色与暗色翻面。 */
   html[data-site="memory"]{
@@ -376,6 +376,7 @@
 <link rel="stylesheet" href="/css/consent-md.css?v=md1">
 <link rel="stylesheet" href="/shared/tri-ui.css?v=1">
 <script src="/shared/analytics.js?v=ph0-1" defer></script>
+  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v2">
 </head>
 <body>
 
@@ -632,7 +633,7 @@
       card.innerHTML =
         '<div style="text-align:center;padding:40px 20px">' +
           '<h2 style="color:#dc2626;margin-bottom:12px">⚠️ Error</h2>' +
-          '<p style="color:#6b7280;margin-bottom:20px">' + escHtml(msg) + '</p>' +
+          '<p style="color:#5b6079;margin-bottom:20px">' + escHtml(msg) + '</p>' +
           '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">Back to Lobby</button>' +
         '</div>';
     }
@@ -1341,7 +1342,7 @@
       }).join('<div class="vs-badge">VS</div>');
       var startBox = OL.isHost
         ? '<button class="btn" id="olStart">▶ ' + T('room.start_battle','Start Battle') + '</button>'
-        : '<p style="color:#6b7280">' + T('room.waiting_host','Waiting for host to start…') + '</p>';
+        : '<p style="color:#5b6079">' + T('room.waiting_host','Waiting for host to start…') + '</p>';
       waitEl.innerHTML =
         '<div style="text-align:center;padding:30px 16px">' +
           '<h2 style="margin-bottom:8px">🌐 Room ' + escHtml(OL.code) + '</h2>' +
@@ -1604,7 +1605,7 @@
       card.innerHTML =
         '<div class="battle-result draw">' +
           '<h2>' + (zh ? '⏳ 等待对手完成' : '⏳ Waiting for your opponent') + '</h2>' +
-          '<p style="color:#6b7280;margin-top:10px;font-size:13px">' +
+          '<p style="color:#5b6079;margin-top:10px;font-size:13px">' +
             (zh ? '你的作答已全部提交，等对方答完后会自动结算并显示最终比分。'
                 : 'All your answers are in. The result will be settled automatically once your opponent finishes.') +
           '</p>' +
@@ -1663,7 +1664,7 @@
             ? '<p style="color:#dc2626;margin-top:12px;font-size:13px">⚠️ ' +
               escHtml(T('train.finish_failed', 'Settlement failed: ') + finishErr) + '</p>'
             : '') +
-          '<p style="color:#6b7280;margin-top:8px">' + T('train.summary_p1','Total ') + total + T('train.summary_p2',' questions · You scored <b style="color:#4f46e5">') + youVal + '</b></p>' +
+          '<p style="color:#5b6079;margin-top:8px">' + T('train.summary_p1','Total ') + total + T('train.summary_p2',' questions · You scored <b style="color:#4f46e5">') + youVal + '</b></p>' +
           '<div class="battle-actions">' +
             '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
           '</div>' +

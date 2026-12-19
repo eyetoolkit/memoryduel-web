@@ -19,6 +19,10 @@
    CSP font-src 'self' 兼容 (同源 /fonts/); Google Fonts 域名本就被 CSP 拦截
    中文回退系统字 (PingFang/HarmonyOS/微软雅黑), 页面级子集化留 B4 */
 @font-face {
+  font-family: 'Sora'; font-style: normal; font-weight: 400 800;
+  font-display: swap; src: url('/fonts/sora-latin.woff2') format('woff2');
+}
+@font-face {
   font-family: 'Space Grotesk'; font-style: normal; font-weight: 400;
   font-display: swap; src: url('/fonts/space-grotesk-latin-400.woff2') format('woff2');
 }
@@ -51,11 +55,12 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
-  font-family: 'Inter', system-ui, -apple-system, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
+  font-family: 'Sora', 'Space Grotesk', system-ui, -apple-system, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 a { color: inherit; text-decoration: none; }
 button { font-family: inherit; cursor: pointer; }
@@ -82,16 +87,16 @@ img { max-width: 100%; display: block; }
   --brand-ring:   rgba(79, 70, 229, 0.35);
   --on-brand:     #FFFFFF;
 
-  /* 中性色 · Light（冷调石板灰，DUEL-DS） */
-  --bg:              #F7F8FA;
-  --bg-subtle:       #F1F4F8;
+  /* 中性色 · Light（2026-12-19 UI v2：对齐 fe-shared 靛蓝冷纸 #F4F5F9） */
+  --bg:              #F4F5F9;
+  --bg-subtle:       #F1F2FA;
   --surface:         #FFFFFF;
   --surface-raised:  #FFFFFF;
-  --border:          #E4E8EE;
-  --border-strong:   #CBD3DE;
-  --text-strong:     #020617;
-  --text:            #0F172A;
-  --text-muted:      #5B6B7F;   /* v3 修复: 原 #94A3B8 对比度 2.56:1 → 4.6:1 */
+  --border:          #E3E6F0;
+  --border-strong:   #C7CBEE;
+  --text-strong:     #15132E;
+  --text:            #1E1B39;
+  --text-muted:      #5B6079;   /* 4.5:1+ on --bg / --surface */
   --text-inverse:    #FFFFFF;
 
   /* 语义色（图形 / 白字安全 / 浅底） */
@@ -119,21 +124,25 @@ img { max-width: 100%; display: block; }
   --hero-text:    #FFFFFF;
   --hero-g:       linear-gradient(135deg, var(--brand-700) 0%, var(--brand-600) 100%);
 
-  /* ── 圆角 ── */
-  --r-xs: 6px;  --r-sm: 10px;  --r-md: 12px;  --r: 14px;
+  /* ── 圆角（UI v2：与 tri-shared --r-card 18 / --r-btn 11 同节奏） ── */
+  --r-xs: 8px;  --r-sm: 10px;  --r-md: 12px;  --r: 14px;
   --r-lg: 18px; --r-xl: 24px;  --r-2xl: 32px; --r-full: 9999px;
   --radius: var(--r);
+  --r-btn: 11px; --r-card: 18px;
 
-  /* ── 阴影（双层柔和） ── */
+  /* ── 阴影（UI v2：靛蓝调冷灰，26px 软扩散；替代旧蓝灰 15,23,42） ── */
   --e-0: none;
-  --e-1: 0 1px 2px rgba(15, 23, 42, 0.06);
-  --e-2: 0 2px 4px rgba(15, 23, 42, 0.06), 0 4px 12px rgba(15, 23, 42, 0.08);
-  --e-3: 0 4px 8px rgba(15, 23, 42, 0.08), 0 12px 28px rgba(15, 23, 42, 0.12);
-  --e-4: 0 8px 16px rgba(15, 23, 42, 0.10), 0 24px 56px rgba(15, 23, 42, 0.18);
+  --e-1: 0 1px 2px rgba(30, 27, 57, 0.05);
+  --e-2: 0 2px 6px rgba(30, 27, 57, 0.06), 0 8px 24px rgba(30, 27, 57, 0.07);
+  --e-3: 0 8px 20px rgba(30, 27, 57, 0.10), 0 24px 56px rgba(30, 27, 57, 0.13);
+  --e-4: 0 12px 28px rgba(30, 27, 57, 0.12), 0 32px 72px rgba(30, 27, 57, 0.16);
   --shadow-sm: var(--e-1);
   --shadow:    var(--e-2);
   --shadow-lg: var(--e-3);
   --shadow-xl: var(--e-4);
+  /* 焦点环 / 按压位移，供皮肤层统一取用 */
+  --focus-ring: 0 0 0 2px var(--surface), 0 0 0 4px var(--brand-ring);
+  --press-y: 1px;
 
   /* ── 间距（4px 基准） ── */
   --s-0: 0; --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px;
@@ -143,15 +152,15 @@ img { max-width: 100%; display: block; }
   /* ── 层级（6 档，替代离散 13 值） ── */
   --z-raised: 10; --z-sticky: 100; --z-drawer: 200; --z-overlay: 300; --z-modal: 400; --z-toast: 500;
 
-  /* ── 动效 ── */
-  --dur-fast: 120ms; --dur-base: 200ms; --dur-slow: 320ms; --dur-slower: 480ms;
+  /* ── 动效（UI v2：ease-out-quart 收尾，120/140 起步） ── */
+  --dur-fast: 140ms; --dur-base: 240ms; --dur-slow: 360ms; --dur-slower: 520ms;
   --ease-out: cubic-bezier(.16, 1, .3, 1);
   --ease-in-out: cubic-bezier(.65, 0, .35, 1);
   --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
 
-  /* ── 字体（woff2 自托管见下方 @font-face；中文回退系统字） ── */
-  --font-sans: 'Inter', system-ui, -apple-system, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
-  --font-display: 'Space Grotesk', var(--font-sans);
+  /* ── 字体（UI v2：正文 Sora / 标题 Space Grotesk，全站统一，含 cjk 回退） ── */
+  --font-sans: 'Sora', 'Space Grotesk', system-ui, -apple-system, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
+  --font-display: 'Space Grotesk', 'Sora', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* ── 棋盘（暗色下 --board-light/--board-dark 交换深浅） ── */
@@ -210,41 +219,44 @@ html[data-site="board"] {
   --hero-g:       linear-gradient(135deg, #4338CA 0%, #4F46E5 100%);
 }
 
-/* ============ 品牌阶梯 · MemoryDuel Amber ============ */
+/* ============ 品牌阶梯 · MemoryDuel Indigo（2026-12-19 UI v2 统一） ============
+   历史：2026-10 前为琥珀橙 #EA580C + 暖纸 #FAF6F1（DUEL-DS 暖纸世代）。
+   2026-10-23 三站拍板「靛蓝·冷·Sora」，首页/大厅/对战页先行落地；
+   2026-12-19 UI v2 把最后这批贴着旧令牌的内容页（题库/每日挑战/会员/说明页）
+   一并收回靛蓝冷纸，消除「首页靛蓝、内页橙色」的品牌分裂。
+   值逐项镜像 fe-shared --brand-* / --ink / --line / --paper。 */
 html[data-site="memory"] {
-  --brand-50:  #FFF7ED;
-  --brand-100: #FFEDD5;
-  --brand-200: #FED7AA;
-  --brand-400: #FB923C;
-  --brand-500: #F97316;
-  --brand-600: #EA580C;
-  --brand-700: #C2410C;   /* 白字安全值 4.9:1 */
-  --brand-800: #9A3412;
-  --brand-900: #7C2D12;
+  --brand-50:  #EEF1FB;
+  --brand-100: #E0E5FA;
+  --brand-200: #C2CBF2;
+  --brand-400: #7B82E0;
+  --brand-500: #5B63D6;
+  --brand-600: #4F46E5;
+  --brand-700: #4338CA;   /* 白字安全值 6.29:1 */
+  --brand-800: #3730A3;
+  --brand-900: #2E2588;
   --brand:        var(--brand-600);
   --brand-hover:  var(--brand-700);
   --brand-active: var(--brand-800);
   --brand-subtle: var(--brand-100);
-  --brand-ring:   rgba(234, 88, 12, 0.35);
-  --brand-text:   #C2410C;
-  --hero-g:       linear-gradient(135deg, #C2410C 0%, #EA580C 100%);
+  --brand-ring:   rgba(79, 70, 229, 0.32);
+  --brand-text:   #4338CA;
+  --hero-g:       linear-gradient(135deg, #4338CA 0%, #4F46E5 100%);
 
-  /* ── 暖纸底（redesign family，与首页 home.css --paper 同源） ──
-     内容页（about/how-to-play/privacy/terms 等）统一到暖纸家族，
-     冷调石板灰 #F7F8FA 退役；暗色由下方 html[data-theme="dark"] 覆盖，不受影响 */
-  --bg:        #FAF6F1;
-  --bg-subtle: #F4EEE5;
+  /* 冷纸底（与首页 .ar-band 外区域 #F4F5F9 同源） */
+  --bg:        #F4F5F9;
+  --bg-subtle: #F1F2FA;
 }
 
-/* MemoryDuel 全站纸感纹理：32px 网格 + 橙色氤氲（与首页/对战页同源，纯 CSS 零图片）。
+/* MemoryDuel 全站纸感纹理：32px 靛蓝细格 + 两团极淡靛蓝氤氲（与首页 body.home-arena 同参）。
    特异性 (0,1,2) 高于 brand-ds2.css 20.0 的 body{background:var(--bg)} 简写，
    故 background-image 生效而底色仍走 --bg。 */
 html[data-site="memory"] body{
   background-image:
-    radial-gradient(circle at 18% 12%, rgba(234,88,12,.05) 0, transparent 42%),
-    radial-gradient(circle at 84% 78%, rgba(245,158,11,.045) 0, transparent 40%),
-    linear-gradient(rgba(180,120,60,.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(180,120,60,.045) 1px, transparent 1px);
+    radial-gradient(circle at 18% 12%, rgba(79,70,229,.045) 0, transparent 42%),
+    radial-gradient(circle at 84% 78%, rgba(99,102,241,.035) 0, transparent 40%),
+    linear-gradient(rgba(79,70,229,.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(79,70,229,.04) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
   background-attachment: fixed;
 }
@@ -263,19 +275,27 @@ html[data-site="memory"] body{
 /* B4: 暗色适配层 (2026-09-09, Agent B) — 默认不启用,需 html[data-theme="dark"] 触发 */
 /* 仅覆盖中性色 / 语义浅底 / 边框(已修至 WCAG 3:1+),保留各站 data-site 品牌色;线上默认浅色不受影响 */
 html[data-theme="dark"] {
-  --bg: #0B1120;
-  --bg-subtle: #131C2E;
-  --surface: #1E293B;
-  --surface-raised: #243044;
-  --border: #64748B;        /* 修: vs --surface #1E293B = 3.07:1 (原 #334155 仅 1.41) */
-  --border-strong: #94A3B8; /* 修: vs --bg #0B1120 = 7.39:1 (原 #475569 仅 2.48) */
-  --text-strong: #F8FAFC;
-  --text: #E2E8F0;
-  --text-muted: #94A3B8;
-  --text-inverse: #0B1120;
+  /* 2026-12-19 UI v2：暗色面与 fe-shared 暗色令牌对齐（#12131F / #1A1B2E / #2D2E48） */
+  --bg: #12131F;
+  --bg-subtle: #1A1B2E;
+  --surface: #1A1B2E;
+  --surface-raised: #222336;
+  --border: #2D2E48;
+  --border-strong: #3A3C5A;
+  --text-strong: #F2F3FA;
+  --text: #E8EAF4;
+  --text-muted: #9AA0BC;
+  --text-inverse: #12131F;
   --success-l: #052E16; --warning-l: #422006; --danger-l: #450A0A; --info-l: #082F49;
   --brand-ring: rgba(129, 140, 248, 0.40);
   --on-brand: #FFFFFF;
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--brand-ring);
+  /* 暗色品牌浅底/文字档：page 上白字压深靛蓝不变（按钮），浅底换暗靛（hover 面） */
+  --brand-50:  #1D1F45;
+  --brand-100: #262A5E;
+  --brand-200: #343A7C;
+  --brand-text: #A5B4FC;
+  --hero-g: linear-gradient(135deg, #312E81 0%, #4338CA 100%);
   /* 存量页面 alias 兼容 */
   --bg-soft: var(--bg-subtle);
   --bg-alt: var(--surface);
@@ -354,5 +374,5 @@ body { touch-action: manipulation; }
   color:var(--text, #0F172A);
   cursor:pointer;touch-action:manipulation;
 }
-.md-theme:hover{border-color:var(--brand, #EA580C)}
-.md-theme:focus-visible{outline:2px solid var(--brand, #EA580C);outline-offset:2px}
+.md-theme:hover{border-color:var(--brand, #4F46E5)}
+.md-theme:focus-visible{outline:2px solid var(--brand, #4F46E5);outline-offset:2px}

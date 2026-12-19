@@ -717,7 +717,7 @@
 
 .dc-emoji-opt.picked {
   border-color: var(--dc-primary);
-  background: #FFF7ED;
+  background: var(--brand-50, #EEF1FB);
   transform: scale(1.06);
 }
 
@@ -788,7 +788,7 @@
   background: var(--dc-surface);
 }
 
-.dc-word-row.answered { border-color: var(--dc-primary-light); background: #FFF7ED; }
+.dc-word-row.answered { border-color: var(--dc-primary-light); background: var(--brand-50, #EEF1FB); }
 .dc-word-row .w { font-size: 17px; font-weight: 600; }
 
 .dc-word-btn {

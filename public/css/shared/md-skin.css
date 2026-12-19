@@ -1,0 +1,303 @@
+/* ============================================================
+ * MemoryDuel · UI v2 全站统一皮肤层（2026-12-19）
+ * ------------------------------------------------------------
+ * 为什么有这一层：
+ *   站内历史上有三套皮肤血统 —— 首页/大厅「竞技场」、题库页「qz-*」、
+ *   内容页「DUEL-DS v2」。2026-12-19 UI v2 把设计令牌收回靛蓝冷纸
+ *   （public/css/shared/tokens.css）后，本层负责把「材质、几何、动效、
+ *   焦点态」在存量页面上拉齐，避免只换颜色不换手感。
+ *
+ * 设计语言（与首页 home-arena.css 同源）：
+ *   · 纸底 #F4F5F9 + 32px 靛蓝细格；卡片纯白 + 18px 圆角 + 冷靛阴影
+ *   · 主按钮 = 品牌靛蓝 700 + 立体底边（0 4px 0 brand-strong），按下下沉 1px
+ *   · 次按钮 = 白底 + 靛字 + 1.5px 描边；幽灵按钮 = 品牌浅底 + 靛字
+ *   · 时间与得分用琥珀 --brand? 不 —— 计时/胜利才用 --ember，正文一律靛墨
+ *   · 交互过渡统一 ease-out-quart（--ease-out），只动颜色/阴影/位移
+ *
+ * 约束：
+ *   · 不改任何 HTML 结构 / id / data-i18n 契约，纯 CSS 叠加层
+ *   · 只覆盖通用组件类（.btn/.card/.chip…）与基础元素，页面私有皮肤
+ *     （.ar-* / .qz-* / .kd-*）仍由各自文件负责
+ *   · 特异性保持低位（:where() 兜底），页面私有规则可随手覆盖
+ * ============================================================ */
+
+/* ── 1. 基础质感 ─────────────────────────────────────────── */
+::selection {
+  background: rgba(79, 70, 229, .18);
+  color: inherit;
+}
+html[data-theme="dark"] ::selection {
+  background: rgba(129, 140, 248, .32);
+  color: #fff;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-sans, 'Sora', 'Space Grotesk', system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* 细滚动条（Firefox + WebKit 双写，暗色自动跟随令牌） */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong, #C7CBEE) transparent;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong, #C7CBEE);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--brand-400, #7B82E0); background-clip: padding-box; }
+
+/* 全站统一焦点环：键盘可见、不与鼠标点击抢戏 */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--brand-600, #4F46E5);
+  outline-offset: 2px;
+}
+html[data-theme="dark"] :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline-color: var(--brand-400, #7B82E0);
+}
+
+/* ── 2. 排版节奏 ─────────────────────────────────────────── */
+:where(h1, h2, h3) {
+  font-family: var(--font-display, 'Space Grotesk', 'Sora', system-ui, sans-serif);
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+:where(p, li) { text-wrap: pretty; }
+
+/* ── 3. 按钮家族 ─────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: var(--r-btn, 11px);
+  font-family: var(--font-sans, 'Sora', system-ui, sans-serif);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.01em;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* 主按钮：靛蓝实底 + 立体底边（对比度白字压 #4338CA = 6.29:1） */
+.btn-primary {
+  background: var(--brand-700, #4338CA);
+  color: var(--on-brand, #FFFFFF);
+  border-color: transparent;
+  box-shadow: 0 3px 0 var(--brand-800, #3730A3), 0 8px 20px rgba(79, 70, 229, .20);
+}
+.btn-primary:hover {
+  background: var(--brand-800, #3730A3);
+  color: var(--on-brand, #FFFFFF);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 var(--brand-900, #2E2588), 0 12px 26px rgba(79, 70, 229, .26);
+}
+.btn-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--brand-800, #3730A3);
+}
+.btn-primary:disabled,
+.btn-primary[aria-disabled="true"] {
+  opacity: .55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* 次按钮：白底靛字描边 */
+.btn-outline {
+  background: var(--surface, #FFFFFF);
+  border-color: var(--border-strong, #C7CBEE);
+  color: var(--brand-700, #4338CA);
+}
+.btn-outline:hover {
+  border-color: var(--brand-600, #4F46E5);
+  background: var(--brand-50, #EEF1FB);
+  color: var(--brand-700, #4338CA);
+}
+
+/* 幽灵按钮：品牌浅底靛字 */
+.btn-ghost {
+  background: var(--brand-50, #EEF1FB);
+  color: var(--brand-700, #4338CA);
+  border-color: transparent;
+}
+.btn-ghost:hover {
+  background: var(--brand-100, #E0E5FA);
+  color: var(--brand-800, #3730A3);
+}
+
+/* 三站组件层按钮（.tb-btn）几何对齐到同一半径 */
+.tb-btn { border-radius: var(--r-btn, 11px); }
+.tb-btn--primary {
+  background: var(--brand-700, #4338CA);
+  color: var(--on-brand, #FFFFFF);
+  box-shadow: 0 3px 0 var(--brand-800, #3730A3), 0 8px 20px rgba(79, 70, 229, .20);
+}
+.tb-btn--primary:hover:not(:disabled) {
+  background: var(--brand-800, #3730A3);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 var(--brand-900, #2E2588), 0 12px 26px rgba(79, 70, 229, .26);
+}
+.tb-btn--primary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--brand-800, #3730A3);
+}
+
+/* ── 4. 卡片家族 ─────────────────────────────────────────── */
+.card,
+.game-card {
+  border-radius: var(--r-card, 18px);
+  border-color: var(--border, #E3E6F0);
+  box-shadow: var(--e-1, 0 1px 2px rgba(30, 27, 57, .05));
+}
+.card:hover,
+.game-card:hover {
+  border-color: var(--border-strong, #C7CBEE);
+  box-shadow: var(--e-3, 0 8px 20px rgba(30, 27, 57, .10), 0 24px 56px rgba(30, 27, 57, .13));
+  transform: translateY(-2px);
+}
+.duel-card {
+  border-radius: var(--r-card, 18px);
+  border: 1px solid var(--border, #E3E6F0);
+  box-shadow: var(--e-2, 0 2px 6px rgba(30, 27, 57, .06), 0 8px 24px rgba(30, 27, 57, .07));
+}
+.duel-card:hover {
+  border-color: var(--border-strong, #C7CBEE);
+  box-shadow: var(--e-3, 0 8px 20px rgba(30, 27, 57, .10), 0 24px 56px rgba(30, 27, 57, .13));
+  transform: translateY(-2px);
+}
+.tb-card {
+  border-radius: var(--r-card, 18px);
+  border-color: var(--border, #E3E6F0);
+  box-shadow: var(--e-2, 0 2px 6px rgba(30, 27, 57, .06), 0 8px 24px rgba(30, 27, 57, .07));
+}
+.tb-card--interactive:hover {
+  border-color: var(--border-strong, #C7CBEE);
+  box-shadow: var(--e-3, 0 8px 20px rgba(30, 27, 57, .10), 0 24px 56px rgba(30, 27, 57, .13));
+}
+
+/* ── 5. 徽章 / 胶囊 ──────────────────────────────────────── */
+.chip {
+  border-radius: 999px;
+  border: 1px solid var(--border, #E3E6F0);
+  background: var(--surface, #FFFFFF);
+  color: var(--text, #1E1B39);
+  font-weight: 600;
+}
+.stat-pill {
+  border-radius: var(--r-card, 18px);
+  border: 1px solid var(--border, #E3E6F0);
+  background: var(--surface, #FFFFFF);
+  box-shadow: var(--e-1, 0 1px 2px rgba(30, 27, 57, .05));
+}
+.stat-pill .v { font-family: var(--font-display, 'Space Grotesk', sans-serif); letter-spacing: -.03em; }
+
+/* ── 6. 表单控件 ─────────────────────────────────────────── */
+.tb-input {
+  border-radius: var(--r-btn, 11px);
+  border-color: var(--border, #E3E6F0);
+  background: var(--surface, #FFFFFF);
+}
+.tb-input:focus {
+  border-color: var(--brand-600, #4F46E5);
+  box-shadow: 0 0 0 3px var(--brand-ring, rgba(79, 70, 229, .22));
+}
+
+/* ── 7. 页脚（内容页共用） ───────────────────────────────── */
+.site-footer {
+  margin-top: 56px;
+  padding: 40px 20px 24px;
+  background: var(--surface, #FFFFFF);
+  border-top: 1px solid var(--border, #E3E6F0);
+}
+.footer-title {
+  font-family: var(--font-display, 'Space Grotesk', sans-serif);
+  font-size: .74rem;
+  letter-spacing: .12em;
+  color: var(--text-muted, #5B6079);
+}
+.footer-col a:hover { color: var(--brand-700, #4338CA); text-decoration: underline; text-underline-offset: 3px; }
+.footer-bottom { border-top-color: var(--border, #E3E6F0); }
+
+/* ── 8. 暗色层细节修正 ───────────────────────────────────── */
+html[data-theme="dark"] .btn-primary {
+  background: var(--brand-600, #4F46E5);
+  box-shadow: 0 3px 0 #312E81, 0 8px 20px rgba(0, 0, 0, .35);
+}
+html[data-theme="dark"] .btn-primary:hover {
+  background: var(--brand-700, #4338CA);
+  box-shadow: 0 4px 0 #26236B, 0 12px 26px rgba(0, 0, 0, .45);
+}
+html[data-theme="dark"] .btn-outline {
+  background: var(--surface-raised, #222336);
+  color: var(--brand-400, #7B82E0);
+}
+html[data-theme="dark"] .btn-outline:hover {
+  background: var(--brand-900, #2E2588);
+  color: #FFFFFF;
+}
+html[data-theme="dark"] .btn-ghost {
+  background: rgba(129, 140, 248, .14);
+  color: var(--brand-400, #7B82E0);
+}
+html[data-theme="dark"] .btn-ghost:hover {
+  background: rgba(129, 140, 248, .22);
+  color: #FFFFFF;
+}
+html[data-theme="dark"] .tb-btn--primary {
+  background: var(--brand-600, #4F46E5);
+  box-shadow: 0 3px 0 #312E81, 0 8px 20px rgba(0, 0, 0, .35);
+}
+html[data-theme="dark"] .tb-btn--primary:hover:not(:disabled) {
+  background: var(--brand-700, #4338CA);
+  box-shadow: 0 4px 0 #26236B, 0 12px 26px rgba(0, 0, 0, .45);
+}
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .game-card,
+html[data-theme="dark"] .duel-card,
+html[data-theme="dark"] .tb-card {
+  border-color: var(--border, #2D2E48);
+  box-shadow: var(--e-1, 0 1px 2px rgba(0, 0, 0, .4));
+}
+html[data-theme="dark"] .card:hover,
+html[data-theme="dark"] .game-card:hover,
+html[data-theme="dark"] .duel-card:hover,
+html[data-theme="dark"] .tb-card--interactive:hover {
+  border-color: var(--border-strong, #3A3C5A);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 12px 32px rgba(0, 0, 0, .55);
+}
+html[data-theme="dark"] .site-footer {
+  background: var(--surface, #1A1B2E);
+  border-top-color: var(--border, #2D2E48);
+}
+
+/* ── 9. 过渡动效（仅非降级用户；只动颜色/阴影/位移） ───────── */
+@media (prefers-reduced-motion: no-preference) {
+  :where(a, button, .btn, .tb-btn, .card, .game-card, .duel-card, .tb-card, .chip, .stat-pill) {
+    transition:
+      color var(--dur-fast, 140ms) var(--ease-out, cubic-bezier(.16, 1, .3, 1)),
+      background-color var(--dur-fast, 140ms) var(--ease-out, cubic-bezier(.16, 1, .3, 1)),
+      border-color var(--dur-fast, 140ms) var(--ease-out, cubic-bezier(.16, 1, .3, 1)),
+      box-shadow var(--dur-base, 240ms) var(--ease-out, cubic-bezier(.16, 1, .3, 1)),
+      transform var(--dur-fast, 140ms) var(--ease-out, cubic-bezier(.16, 1, .3, 1));
+  }
+}
+
+/* ── 10. 触摸目标兜底（WCAG 2.5.5 / Apple HIG ≥44px） ──────── */
+@media (pointer: coarse) {
+  .btn, .tb-btn { min-height: 44px; }
+}
