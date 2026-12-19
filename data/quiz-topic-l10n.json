@@ -1,0 +1,1378 @@
+{
+  "movies": {
+    "en": "Movies",
+    "zh": "电影",
+    "ja": "映画",
+    "de": "Filme",
+    "es": "Películas",
+    "fr": "Cinéma"
+  },
+  "christmas": {
+    "en": "Christmas",
+    "zh": "圣诞节",
+    "ja": "クリスマス",
+    "de": "Weihnachten",
+    "es": "Navidad",
+    "fr": "Noël"
+  },
+  "countries": {
+    "en": "Countries",
+    "zh": "世界各国",
+    "ja": "国々",
+    "de": "Länder",
+    "es": "Países",
+    "fr": "Pays"
+  },
+  "flags": {
+    "en": "Flags",
+    "zh": "世界国旗",
+    "ja": "世界の国旗",
+    "de": "Flaggen der Welt",
+    "es": "Banderas del mundo",
+    "fr": "Drapeaux du monde"
+  },
+  "capitals": {
+    "en": "World capitals",
+    "zh": "世界各国首都",
+    "ja": "世界の首都",
+    "de": "Hauptstädte der Welt",
+    "es": "Capitales del mundo",
+    "fr": "Capitales du monde"
+  },
+  "marvel": {
+    "en": "Marvel",
+    "zh": "漫威",
+    "ja": "マーベル",
+    "de": "Marvel",
+    "es": "Marvel",
+    "fr": "Marvel"
+  },
+  "disney": {
+    "en": "Disney",
+    "zh": "迪士尼",
+    "ja": "ディズニー",
+    "de": "Disney",
+    "es": "Disney",
+    "fr": "Disney"
+  },
+  "harry-potter": {
+    "en": "Harry Potter",
+    "zh": "哈利·波特",
+    "ja": "ハリー・ポッター",
+    "de": "Harry Potter",
+    "es": "Harry Potter",
+    "fr": "Harry Potter"
+  },
+  "us-states": {
+    "en": "US states",
+    "zh": "美国各州",
+    "ja": "アメリカの州",
+    "de": "US-Bundesstaaten",
+    "es": "Estados de EE. UU.",
+    "fr": "États américains"
+  },
+  "us-presidents": {
+    "en": "US presidents",
+    "zh": "美国总统",
+    "ja": "アメリカ大統領",
+    "de": "US-Präsidenten",
+    "es": "presidentes de EE. UU.",
+    "fr": "présidents américains"
+  },
+  "sports": {
+    "en": "Sports",
+    "zh": "体育",
+    "ja": "スポーツ",
+    "de": "Sport",
+    "es": "Deportes",
+    "fr": "Sports"
+  },
+  "music": {
+    "en": "Music",
+    "zh": "音乐",
+    "ja": "音楽",
+    "de": "Musik",
+    "es": "Música",
+    "fr": "Musique"
+  },
+  "periodic-table": {
+    "en": "Periodic table",
+    "zh": "元素周期表",
+    "ja": "周期表",
+    "de": "Periodensystem",
+    "es": "Tabla periódica",
+    "fr": "Tableau périodique"
+  },
+  "human-body": {
+    "en": "Human body",
+    "zh": "人体",
+    "ja": "人体",
+    "de": "Menschlicher Körper",
+    "es": "Cuerpo humano",
+    "fr": "Corps humain"
+  },
+  "world-war": {
+    "en": "World War II",
+    "zh": "第二次世界大战",
+    "ja": "第二次世界大戦",
+    "de": "Zweiter Weltkrieg",
+    "es": "Segunda Guerra Mundial",
+    "fr": "Seconde Guerre mondiale"
+  },
+  "food": {
+    "en": "Food",
+    "zh": "食物",
+    "ja": "食べ物",
+    "de": "Essen",
+    "es": "Comida",
+    "fr": "Nourriture"
+  },
+  "internet": {
+    "en": "internet",
+    "zh": "互联网",
+    "ja": "インターネット",
+    "de": "Internet",
+    "es": "internet",
+    "fr": "internet"
+  },
+  "biology": {
+    "en": "biology",
+    "zh": "生物学",
+    "ja": "生物学",
+    "de": "Biologie",
+    "es": "biología",
+    "fr": "biologie"
+  },
+  "ecology": {
+    "en": "ecology",
+    "zh": "生态学",
+    "ja": "生態学",
+    "de": "Ökologie",
+    "es": "ecología",
+    "fr": "écologie"
+  },
+  "physics": {
+    "en": "physics",
+    "zh": "物理",
+    "ja": "物理学",
+    "de": "Physik",
+    "es": "física",
+    "fr": "physique"
+  },
+  "rivers": {
+    "en": "rivers",
+    "zh": "河流",
+    "ja": "河川",
+    "de": "Flüsse",
+    "es": "ríos",
+    "fr": "fleuves"
+  },
+  "composers": {
+    "en": "composers",
+    "zh": "作曲家",
+    "ja": "作曲家",
+    "de": "Komponisten",
+    "es": "compositores",
+    "fr": "compositeurs"
+  },
+  "chemistry": {
+    "en": "chemistry",
+    "zh": "化学",
+    "ja": "化学",
+    "de": "Chemie",
+    "es": "química",
+    "fr": "chimie"
+  },
+  "mountains": {
+    "en": "mountains",
+    "zh": "山脉",
+    "ja": "山脈",
+    "de": "Berge",
+    "es": "montañas",
+    "fr": "montagnes"
+  },
+  "environment": {
+    "en": "environment",
+    "zh": "环境",
+    "ja": "環境",
+    "de": "Umwelt",
+    "es": "medio ambiente",
+    "fr": "environnement"
+  },
+  "plants": {
+    "en": "plants",
+    "zh": "植物",
+    "ja": "植物",
+    "de": "Pflanzen",
+    "es": "plantas",
+    "fr": "plantes"
+  },
+  "instruments": {
+    "en": "instruments",
+    "zh": "乐器",
+    "ja": "楽器",
+    "de": "Instrumente",
+    "es": "instrumentos",
+    "fr": "instruments"
+  },
+  "film": {
+    "en": "film",
+    "zh": "影片",
+    "ja": "映画作品",
+    "de": "Film",
+    "es": "cine",
+    "fr": "film"
+  },
+  "everyday-facts": {
+    "en": "everyday facts",
+    "zh": "生活常识",
+    "ja": "日常の知識",
+    "de": "Alltagswissen",
+    "es": "datos cotidianos",
+    "fr": "faits du quotidien"
+  },
+  "athletics": {
+    "en": "athletics",
+    "zh": "田径",
+    "ja": "陸上競技",
+    "de": "Leichtathletik",
+    "es": "atletismo",
+    "fr": "athlétisme"
+  },
+  "atmosphere": {
+    "en": "atmosphere",
+    "zh": "大气",
+    "ja": "大気",
+    "de": "Atmosphäre",
+    "es": "atmósfera",
+    "fr": "atmosphère"
+  },
+  "climate": {
+    "en": "climate",
+    "zh": "气候",
+    "ja": "気候",
+    "de": "Klima",
+    "es": "clima",
+    "fr": "climat"
+  },
+  "politics": {
+    "en": "politics",
+    "zh": "政治",
+    "ja": "政治",
+    "de": "Politik",
+    "es": "política",
+    "fr": "politique"
+  },
+  "botany": {
+    "en": "botany",
+    "zh": "植物学",
+    "ja": "植物学",
+    "de": "Botanik",
+    "es": "botánica",
+    "fr": "botanique"
+  },
+  "planets": {
+    "en": "planets",
+    "zh": "行星",
+    "ja": "惑星",
+    "de": "Planeten",
+    "es": "planetas",
+    "fr": "planètes"
+  },
+  "mammals": {
+    "en": "mammals",
+    "zh": "哺乳动物",
+    "ja": "哺乳類",
+    "de": "Säugetiere",
+    "es": "mamíferos",
+    "fr": "mammifères"
+  },
+  "basketball": {
+    "en": "basketball",
+    "zh": "篮球",
+    "ja": "バスケットボール",
+    "de": "Basketball",
+    "es": "baloncesto",
+    "fr": "basket-ball"
+  },
+  "oceans": {
+    "en": "oceans",
+    "zh": "海洋",
+    "ja": "海洋",
+    "de": "Ozeane",
+    "es": "océanos",
+    "fr": "océans"
+  },
+  "golf": {
+    "en": "golf",
+    "zh": "高尔夫",
+    "ja": "ゴルフ",
+    "de": "Golf",
+    "es": "golf",
+    "fr": "golf"
+  },
+  "marine-biology": {
+    "en": "marine biology",
+    "zh": "海洋生物学",
+    "ja": "海洋生物学",
+    "de": "Meeresbiologie",
+    "es": "biología marina",
+    "fr": "biologie marine"
+  },
+  "anatomy": {
+    "en": "anatomy",
+    "zh": "解剖学",
+    "ja": "解剖学",
+    "de": "Anatomie",
+    "es": "anatomía",
+    "fr": "anatomie"
+  },
+  "elements": {
+    "en": "elements",
+    "zh": "化学元素",
+    "ja": "元素",
+    "de": "Elemente",
+    "es": "elementos",
+    "fr": "éléments"
+  },
+  "earth-science": {
+    "en": "earth science",
+    "zh": "地球科学",
+    "ja": "地球科学",
+    "de": "Geowissenschaften",
+    "es": "ciencias de la Tierra",
+    "fr": "sciences de la Terre"
+  },
+  "geology": {
+    "en": "geology",
+    "zh": "地质学",
+    "ja": "地質学",
+    "de": "Geologie",
+    "es": "geología",
+    "fr": "géologie"
+  },
+  "insects": {
+    "en": "insects",
+    "zh": "昆虫",
+    "ja": "昆虫",
+    "de": "Insekten",
+    "es": "insectos",
+    "fr": "insectes"
+  },
+  "deserts": {
+    "en": "deserts",
+    "zh": "沙漠",
+    "ja": "砂漠",
+    "de": "Wüsten",
+    "es": "desiertos",
+    "fr": "déserts"
+  },
+  "solar-system": {
+    "en": "solar system",
+    "zh": "太阳系",
+    "ja": "太陽系",
+    "de": "Sonnensystem",
+    "es": "sistema solar",
+    "fr": "système solaire"
+  },
+  "birds": {
+    "en": "birds",
+    "zh": "鸟类",
+    "ja": "鳥類",
+    "de": "Vögel",
+    "es": "aves",
+    "fr": "oiseaux"
+  },
+  "trees": {
+    "en": "trees",
+    "zh": "树木",
+    "ja": "樹木",
+    "de": "Bäume",
+    "es": "árboles",
+    "fr": "arbres"
+  },
+  "particle-physics": {
+    "en": "particle physics",
+    "zh": "粒子物理",
+    "ja": "素粒子物理学",
+    "de": "Teilchenphysik",
+    "es": "física de partículas",
+    "fr": "physique des particules"
+  },
+  "quantum-mechanics": {
+    "en": "quantum mechanics",
+    "zh": "量子力学",
+    "ja": "量子力学",
+    "de": "Quantenmechanik",
+    "es": "mecánica cuántica",
+    "fr": "mécanique quantique"
+  },
+  "software": {
+    "en": "software",
+    "zh": "软件",
+    "ja": "ソフトウェア",
+    "de": "Software",
+    "es": "software",
+    "fr": "logiciel"
+  },
+  "security": {
+    "en": "security",
+    "zh": "安全",
+    "ja": "セキュリティ",
+    "de": "Sicherheit",
+    "es": "seguridad",
+    "fr": "sécurité"
+  },
+  "programming": {
+    "en": "programming",
+    "zh": "编程",
+    "ja": "プログラミング",
+    "de": "Programmierung",
+    "es": "programación",
+    "fr": "programmation"
+  },
+  "protocols": {
+    "en": "protocols",
+    "zh": "网络协议",
+    "ja": "プロトコル",
+    "de": "Protokolle",
+    "es": "protocolos",
+    "fr": "protocoles"
+  },
+  "storage": {
+    "en": "storage",
+    "zh": "存储",
+    "ja": "ストレージ",
+    "de": "Speicher",
+    "es": "almacenamiento",
+    "fr": "stockage"
+  },
+  "cybersecurity": {
+    "en": "cybersecurity",
+    "zh": "网络安全",
+    "ja": "サイバーセキュリティ",
+    "de": "Cybersicherheit",
+    "es": "ciberseguridad",
+    "fr": "cybersécurité"
+  },
+  "modern-history": {
+    "en": "modern history",
+    "zh": "现代史",
+    "ja": "現代史",
+    "de": "Neuere Geschichte",
+    "es": "historia moderna",
+    "fr": "histoire moderne"
+  },
+  "medieval-history": {
+    "en": "medieval history",
+    "zh": "中世纪史",
+    "ja": "中世史",
+    "de": "Mittelalter-Geschichte",
+    "es": "historia medieval",
+    "fr": "histoire médiévale"
+  },
+  "empire": {
+    "en": "empire",
+    "zh": "帝国",
+    "ja": "帝国",
+    "de": "Imperien",
+    "es": "imperios",
+    "fr": "empires"
+  },
+  "revolution": {
+    "en": "revolution",
+    "zh": "革命",
+    "ja": "革命",
+    "de": "Revolution",
+    "es": "revolución",
+    "fr": "révolution"
+  },
+  "world-war-i": {
+    "en": "world war i",
+    "zh": "第一次世界大战",
+    "ja": "第一次世界大戦",
+    "de": "Erster Weltkrieg",
+    "es": "Primera Guerra Mundial",
+    "fr": "Première Guerre mondiale"
+  },
+  "painters": {
+    "en": "painters",
+    "zh": "画家",
+    "ja": "画家",
+    "de": "Maler",
+    "es": "pintores",
+    "fr": "peintres"
+  },
+  "geography": {
+    "en": "geography",
+    "zh": "地理",
+    "ja": "地理",
+    "de": "Geografie",
+    "es": "geografía",
+    "fr": "géographie"
+  },
+  "artists": {
+    "en": "artists",
+    "zh": "艺术家",
+    "ja": "芸術家",
+    "de": "Künstler",
+    "es": "artistas",
+    "fr": "artistes"
+  },
+  "europe": {
+    "en": "europe",
+    "zh": "欧洲",
+    "ja": "ヨーロッパ",
+    "de": "Europa",
+    "es": "Europa",
+    "fr": "Europe"
+  },
+  "painting": {
+    "en": "painting",
+    "zh": "绘画",
+    "ja": "絵画",
+    "de": "Malerei",
+    "es": "pintura",
+    "fr": "peinture"
+  },
+  "writers": {
+    "en": "writers",
+    "zh": "作家",
+    "ja": "作家",
+    "de": "Autoren",
+    "es": "escritores",
+    "fr": "écrivains"
+  },
+  "literature": {
+    "en": "literature",
+    "zh": "文学",
+    "ja": "文学",
+    "de": "Literatur",
+    "es": "literatura",
+    "fr": "littérature"
+  },
+  "africa": {
+    "en": "africa",
+    "zh": "非洲",
+    "ja": "アフリカ",
+    "de": "Afrika",
+    "es": "África",
+    "fr": "Afrique"
+  },
+  "drama": {
+    "en": "drama",
+    "zh": "戏剧",
+    "ja": "演劇",
+    "de": "Drama",
+    "es": "teatro",
+    "fr": "théâtre"
+  },
+  "fantasy": {
+    "en": "fantasy",
+    "zh": "奇幻",
+    "ja": "ファンタジー",
+    "de": "Fantasy",
+    "es": "fantasía",
+    "fr": "fantasy"
+  },
+  "awards": {
+    "en": "awards",
+    "zh": "奖项",
+    "ja": "賞",
+    "de": "Auszeichnungen",
+    "es": "premios",
+    "fr": "récompenses"
+  },
+  "japan": {
+    "en": "japan",
+    "zh": "日本",
+    "ja": "日本",
+    "de": "Japan",
+    "es": "Japón",
+    "fr": "Japon"
+  },
+  "books": {
+    "en": "books",
+    "zh": "书籍",
+    "ja": "本",
+    "de": "Bücher",
+    "es": "libros",
+    "fr": "livres"
+  },
+  "medieval": {
+    "en": "medieval",
+    "zh": "中世纪",
+    "ja": "中世",
+    "de": "Mittelalter",
+    "es": "medieval",
+    "fr": "moyen âge"
+  },
+  "architecture": {
+    "en": "architecture",
+    "zh": "建筑",
+    "ja": "建築",
+    "de": "Architektur",
+    "es": "arquitectura",
+    "fr": "architecture"
+  },
+  "famous-artists": {
+    "en": "famous artists",
+    "zh": "著名艺术家",
+    "ja": "有名な芸術家",
+    "de": "Berühmte Künstler",
+    "es": "artistas famosos",
+    "fr": "artistes célèbres"
+  },
+  "famous-works": {
+    "en": "famous works",
+    "zh": "著名作品",
+    "ja": "名作",
+    "de": "Berühmte Werke",
+    "es": "obras famosas",
+    "fr": "œuvres célèbres"
+  },
+  "novel": {
+    "en": "novel",
+    "zh": "小说",
+    "ja": "小説",
+    "de": "Roman",
+    "es": "novela",
+    "fr": "roman"
+  },
+  "famous-painters": {
+    "en": "famous painters",
+    "zh": "著名画家",
+    "ja": "有名な画家",
+    "de": "Berühmte Maler",
+    "es": "pintores famosos",
+    "fr": "peintres célèbres"
+  },
+  "post-impressionism": {
+    "en": "post-impressionism",
+    "zh": "后印象派",
+    "ja": "ポスト印象派",
+    "de": "Postimpressionismus",
+    "es": "postimpresionismo",
+    "fr": "postimpressionnisme"
+  },
+  "surrealism": {
+    "en": "surrealism",
+    "zh": "超现实主义",
+    "ja": "シュルレアリスム",
+    "de": "Surrealismus",
+    "es": "surrealismo",
+    "fr": "surréalisme"
+  },
+  "cubism": {
+    "en": "cubism",
+    "zh": "立体主义",
+    "ja": "キュビスム",
+    "de": "Kubismus",
+    "es": "cubismo",
+    "fr": "cubisme"
+  },
+  "mexico": {
+    "en": "mexico",
+    "zh": "墨西哥",
+    "ja": "メキシコ",
+    "de": "Mexiko",
+    "es": "México",
+    "fr": "Mexique"
+  },
+  "modern-art": {
+    "en": "modern art",
+    "zh": "现代艺术",
+    "ja": "現代美術",
+    "de": "Moderne Kunst",
+    "es": "arte moderno",
+    "fr": "art moderne"
+  },
+  "poetry": {
+    "en": "poetry",
+    "zh": "诗歌",
+    "ja": "詩",
+    "de": "Lyrik",
+    "es": "poesía",
+    "fr": "poésie"
+  },
+  "philosophy": {
+    "en": "philosophy",
+    "zh": "哲学",
+    "ja": "哲学",
+    "de": "Philosophie",
+    "es": "filosofía",
+    "fr": "philosophie"
+  },
+  "renaissance": {
+    "en": "renaissance",
+    "zh": "文艺复兴",
+    "ja": "ルネサンス",
+    "de": "Renaissance",
+    "es": "Renacimiento",
+    "fr": "Renaissance"
+  },
+  "art-history": {
+    "en": "art history",
+    "zh": "艺术史",
+    "ja": "美術史",
+    "de": "Kunstgeschichte",
+    "es": "historia del arte",
+    "fr": "histoire de l'art"
+  },
+  "famous-artwork": {
+    "en": "famous artwork",
+    "zh": "著名艺术品",
+    "ja": "有名な芸術作品",
+    "de": "Berühmte Kunstwerke",
+    "es": "obras de arte famosas",
+    "fr": "œuvres d'art célèbres"
+  },
+  "art-movements": {
+    "en": "art movements",
+    "zh": "艺术流派",
+    "ja": "芸術運動",
+    "de": "Kunstbewegungen",
+    "es": "movimientos artísticos",
+    "fr": "mouvements artistiques"
+  },
+  "classic-literature": {
+    "en": "classic literature",
+    "zh": "古典文学",
+    "ja": "古典文学",
+    "de": "Klassische Literatur",
+    "es": "literatura clásica",
+    "fr": "littérature classique"
+  },
+  "famous-paintings": {
+    "en": "famous paintings",
+    "zh": "著名画作",
+    "ja": "有名な絵画",
+    "de": "Berühmte Gemälde",
+    "es": "pinturas famosas",
+    "fr": "tableaux célèbres"
+  },
+  "famous-art": {
+    "en": "famous art",
+    "zh": "著名艺术",
+    "ja": "有名な美術",
+    "de": "Berühmte Kunst",
+    "es": "arte famoso",
+    "fr": "art célèbre"
+  },
+  "20th-century": {
+    "en": "20th century",
+    "zh": "20 世纪",
+    "ja": "20世紀",
+    "de": "20. Jahrhundert",
+    "es": "siglo XX",
+    "fr": "XXe siècle"
+  },
+  "famous-writers": {
+    "en": "famous writers",
+    "zh": "著名作家",
+    "ja": "有名な作家",
+    "de": "Berühmte Autoren",
+    "es": "escritores famosos",
+    "fr": "écrivains célèbres"
+  },
+  "sculpture": {
+    "en": "sculpture",
+    "zh": "雕塑",
+    "ja": "彫刻",
+    "de": "Skulptur",
+    "es": "escultura",
+    "fr": "sculpture"
+  },
+  "american-literature": {
+    "en": "american literature",
+    "zh": "美国文学",
+    "ja": "アメリカ文学",
+    "de": "Amerikanische Literatur",
+    "es": "literatura estadounidense",
+    "fr": "littérature américaine"
+  },
+  "latin-america": {
+    "en": "latin america",
+    "zh": "拉丁美洲",
+    "ja": "ラテンアメリカ",
+    "de": "Lateinamerika",
+    "es": "Latinoamérica",
+    "fr": "Amérique latine"
+  },
+  "video-games": {
+    "en": "video games",
+    "zh": "电子游戏",
+    "ja": "ビデオゲーム",
+    "de": "Videospiele",
+    "es": "videojuegos",
+    "fr": "jeux vidéo"
+  },
+  "board-games": {
+    "en": "board games",
+    "zh": "桌游",
+    "ja": "ボードゲーム",
+    "de": "Brettspiele",
+    "es": "juegos de mesa",
+    "fr": "jeux de société"
+  },
+  "hardware": {
+    "en": "hardware",
+    "zh": "硬件",
+    "ja": "ハードウェア",
+    "de": "Hardware",
+    "es": "hardware",
+    "fr": "matériel"
+  },
+  "esports": {
+    "en": "esports",
+    "zh": "电子竞技",
+    "ja": "eスポーツ",
+    "de": "E-Sport",
+    "es": "esports",
+    "fr": "esport"
+  },
+  "networking": {
+    "en": "networking",
+    "zh": "网络",
+    "ja": "ネットワーク",
+    "de": "Netzwerke",
+    "es": "redes",
+    "fr": "réseaux"
+  },
+  "terminology": {
+    "en": "terminology",
+    "zh": "游戏术语",
+    "ja": "ゲーム用語",
+    "de": "Gaming-Begriffe",
+    "es": "terminología",
+    "fr": "terminologie"
+  },
+  "olympics": {
+    "en": "olympics",
+    "zh": "奥运会",
+    "ja": "オリンピック",
+    "de": "Olympische Spiele",
+    "es": "Juegos Olímpicos",
+    "fr": "Jeux olympiques"
+  },
+  "records": {
+    "en": "records",
+    "zh": "纪录",
+    "ja": "記録",
+    "de": "Rekorde",
+    "es": "récords",
+    "fr": "records"
+  },
+  "sci-fi": {
+    "en": "sci-fi",
+    "zh": "科幻",
+    "ja": "SF",
+    "de": "Science-Fiction",
+    "es": "ciencia ficción",
+    "fr": "science-fiction"
+  },
+  "soccer": {
+    "en": "soccer",
+    "zh": "足球",
+    "ja": "サッカー",
+    "de": "Fußball",
+    "es": "fútbol",
+    "fr": "football"
+  },
+  "chess": {
+    "en": "chess",
+    "zh": "国际象棋",
+    "ja": "チェス",
+    "de": "Schach",
+    "es": "ajedrez",
+    "fr": "échecs"
+  },
+  "football": {
+    "en": "football",
+    "zh": "美式橄榄球",
+    "ja": "アメリカンフットボール",
+    "de": "American Football",
+    "es": "fútbol americano",
+    "fr": "football américain"
+  },
+  "components": {
+    "en": "components",
+    "zh": "电脑配件",
+    "ja": "PCパーツ",
+    "de": "PC-Komponenten",
+    "es": "componentes de PC",
+    "fr": "composants PC"
+  },
+  "mobile": {
+    "en": "mobile",
+    "zh": "手游",
+    "ja": "モバイルゲーム",
+    "de": "Mobile Games",
+    "es": "juegos móviles",
+    "fr": "jeux mobiles"
+  },
+  "international": {
+    "en": "international",
+    "zh": "国际",
+    "ja": "国際",
+    "de": "International",
+    "es": "internacional",
+    "fr": "international"
+  },
+  "league-of-legends": {
+    "en": "league of legends",
+    "zh": "英雄联盟",
+    "ja": "リーグ・オブ・レジェンド",
+    "de": "League of Legends",
+    "es": "League of Legends",
+    "fr": "League of Legends"
+  },
+  "strategy": {
+    "en": "strategy",
+    "zh": "策略",
+    "ja": "ストラテジー",
+    "de": "Strategie",
+    "es": "estrategia",
+    "fr": "stratégie"
+  },
+  "general-knowledge": {
+    "en": "general knowledge",
+    "zh": "常识",
+    "ja": "一般常識",
+    "de": "Allgemeinwissen",
+    "es": "cultura general",
+    "fr": "culture générale"
+  },
+  "card-games": {
+    "en": "card games",
+    "zh": "卡牌游戏",
+    "ja": "カードゲーム",
+    "de": "Kartenspiele",
+    "es": "juegos de cartas",
+    "fr": "jeux de cartes"
+  },
+  "nintendo": {
+    "en": "nintendo",
+    "zh": "任天堂",
+    "ja": "任天堂",
+    "de": "Nintendo",
+    "es": "Nintendo",
+    "fr": "Nintendo"
+  },
+  "battle-royale": {
+    "en": "battle royale",
+    "zh": "大逃杀",
+    "ja": "バトルロイヤル",
+    "de": "Battle Royale",
+    "es": "battle royale",
+    "fr": "battle royale"
+  },
+  "catan": {
+    "en": "catan",
+    "zh": "卡坦岛",
+    "ja": "カタン",
+    "de": "Catan",
+    "es": "Catán",
+    "fr": "Catan"
+  },
+  "monopoly": {
+    "en": "monopoly",
+    "zh": "大富翁",
+    "ja": "モノポリー",
+    "de": "Monopoly",
+    "es": "Monopoly",
+    "fr": "Monopoly"
+  },
+  "dota-2": {
+    "en": "dota 2",
+    "zh": "Dota 2",
+    "ja": "Dota 2",
+    "de": "Dota 2",
+    "es": "Dota 2",
+    "fr": "Dota 2"
+  },
+  "space": {
+    "en": "space",
+    "zh": "太空",
+    "ja": "宇宙",
+    "de": "Weltraum",
+    "es": "espacio",
+    "fr": "espace"
+  },
+  "cold-war": {
+    "en": "cold war",
+    "zh": "冷战",
+    "ja": "冷戦",
+    "de": "Kalter Krieg",
+    "es": "Guerra Fría",
+    "fr": "Guerre froide"
+  },
+  "fighting-games": {
+    "en": "fighting games",
+    "zh": "格斗游戏",
+    "ja": "対戦格闘ゲーム",
+    "de": "Kampfspiele",
+    "es": "juegos de lucha",
+    "fr": "jeux de combat"
+  },
+  "poker": {
+    "en": "poker",
+    "zh": "扑克",
+    "ja": "ポーカー",
+    "de": "Poker",
+    "es": "póker",
+    "fr": "poker"
+  },
+  "environmental-science": {
+    "en": "environmental science",
+    "zh": "环境科学",
+    "ja": "環境科学",
+    "de": "Umweltwissenschaften",
+    "es": "ciencias ambientales",
+    "fr": "sciences de l'environnement"
+  },
+  "innovations": {
+    "en": "innovations",
+    "zh": "创新",
+    "ja": "イノベーション",
+    "de": "Innovationen",
+    "es": "innovaciones",
+    "fr": "innovations"
+  },
+  "climate-change": {
+    "en": "climate change",
+    "zh": "气候变化",
+    "ja": "気候変動",
+    "de": "Klimawandel",
+    "es": "cambio climático",
+    "fr": "changement climatique"
+  },
+  "conservation": {
+    "en": "conservation",
+    "zh": "自然保护",
+    "ja": "自然保全",
+    "de": "Naturschutz",
+    "es": "conservación",
+    "fr": "conservation"
+  },
+  "water-cycle": {
+    "en": "water cycle",
+    "zh": "水循环",
+    "ja": "水循環",
+    "de": "Wasserkreislauf",
+    "es": "ciclo del agua",
+    "fr": "cycle de l'eau"
+  },
+  "cell-biology": {
+    "en": "cell biology",
+    "zh": "细胞生物学",
+    "ja": "細胞生物学",
+    "de": "Zellbiologie",
+    "es": "biología celular",
+    "fr": "biologie cellulaire"
+  },
+  "genetics": {
+    "en": "genetics",
+    "zh": "遗传学",
+    "ja": "遺伝学",
+    "de": "Genetik",
+    "es": "genética",
+    "fr": "génétique"
+  },
+  "religion": {
+    "en": "religion",
+    "zh": "宗教",
+    "ja": "宗教",
+    "de": "Religion",
+    "es": "religión",
+    "fr": "religion"
+  },
+  "animals": {
+    "en": "animals",
+    "zh": "动物",
+    "ja": "動物",
+    "de": "Tiere",
+    "es": "animales",
+    "fr": "animaux"
+  },
+  "festival": {
+    "en": "festival",
+    "zh": "节日",
+    "ja": "祭り",
+    "de": "Feste",
+    "es": "festivales",
+    "fr": "festivals"
+  },
+  "astronomy": {
+    "en": "astronomy",
+    "zh": "天文学",
+    "ja": "天文学",
+    "de": "Astronomie",
+    "es": "astronomía",
+    "fr": "astronomie"
+  },
+  "asia": {
+    "en": "asia",
+    "zh": "亚洲",
+    "ja": "アジア",
+    "de": "Asien",
+    "es": "Asia",
+    "fr": "Asie"
+  },
+  "ancient-history": {
+    "en": "ancient history",
+    "zh": "古代史",
+    "ja": "古代史",
+    "de": "Antike",
+    "es": "historia antigua",
+    "fr": "Antiquité"
+  },
+  "hinduism": {
+    "en": "hinduism",
+    "zh": "印度教",
+    "ja": "ヒンドゥー教",
+    "de": "Hinduismus",
+    "es": "hinduismo",
+    "fr": "hindouisme"
+  },
+  "india": {
+    "en": "india",
+    "zh": "印度",
+    "ja": "インド",
+    "de": "Indien",
+    "es": "India",
+    "fr": "Inde"
+  },
+  "islam": {
+    "en": "islam",
+    "zh": "伊斯兰教",
+    "ja": "イスラム教",
+    "de": "Islam",
+    "es": "islam",
+    "fr": "islam"
+  },
+  "china": {
+    "en": "china",
+    "zh": "中国",
+    "ja": "中国",
+    "de": "China",
+    "es": "China",
+    "fr": "Chine"
+  },
+  "egypt": {
+    "en": "egypt",
+    "zh": "埃及",
+    "ja": "エジプト",
+    "de": "Ägypten",
+    "es": "Egipto",
+    "fr": "Égypte"
+  },
+  "south-america": {
+    "en": "south america",
+    "zh": "南美洲",
+    "ja": "南アメリカ",
+    "de": "Südamerika",
+    "es": "Sudamérica",
+    "fr": "Amérique du Sud"
+  },
+  "judaism": {
+    "en": "judaism",
+    "zh": "犹太教",
+    "ja": "ユダヤ教",
+    "de": "Judentum",
+    "es": "judaísmo",
+    "fr": "judaïsme"
+  },
+  "middle-east": {
+    "en": "middle east",
+    "zh": "中东",
+    "ja": "中東",
+    "de": "Nahost",
+    "es": "Oriente Medio",
+    "fr": "Moyen-Orient"
+  },
+  "new-year": {
+    "en": "new year",
+    "zh": "新年",
+    "ja": "お正月",
+    "de": "Neujahr",
+    "es": "Año Nuevo",
+    "fr": "Nouvel An"
+  },
+  "actors": {
+    "en": "actors",
+    "zh": "演员",
+    "ja": "俳優",
+    "de": "Schauspieler",
+    "es": "actores",
+    "fr": "acteurs"
+  },
+  "directors": {
+    "en": "directors",
+    "zh": "导演",
+    "ja": "監督",
+    "de": "Regisseure",
+    "es": "directores",
+    "fr": "réalisateurs"
+  },
+  "classic-films": {
+    "en": "classic films",
+    "zh": "经典电影",
+    "ja": "名作映画",
+    "de": "Filmklassiker",
+    "es": "películas clásicas",
+    "fr": "films classiques"
+  },
+  "tv-series": {
+    "en": "tv series",
+    "zh": "电视剧",
+    "ja": "TVシリーズ",
+    "de": "TV-Serien",
+    "es": "series de TV",
+    "fr": "séries TV"
+  },
+  "academy-awards": {
+    "en": "academy awards",
+    "zh": "奥斯卡金像奖",
+    "ja": "アカデミー賞",
+    "de": "Oscars",
+    "es": "Premios Óscar",
+    "fr": "Oscars"
+  },
+  "tv-shows": {
+    "en": "tv shows",
+    "zh": "电视节目",
+    "ja": "テレビ番組",
+    "de": "TV-Shows",
+    "es": "programas de TV",
+    "fr": "émissions TV"
+  },
+  "rock": {
+    "en": "rock",
+    "zh": "摇滚",
+    "ja": "ロック",
+    "de": "Rock",
+    "es": "rock",
+    "fr": "rock"
+  },
+  "opera": {
+    "en": "opera",
+    "zh": "歌剧",
+    "ja": "オペラ",
+    "de": "Oper",
+    "es": "ópera",
+    "fr": "opéra"
+  },
+  "works": {
+    "en": "works",
+    "zh": "音乐作品",
+    "ja": "楽曲",
+    "de": "Werke",
+    "es": "obras",
+    "fr": "œuvres"
+  },
+  "albums": {
+    "en": "albums",
+    "zh": "专辑",
+    "ja": "アルバム",
+    "de": "Alben",
+    "es": "álbumes",
+    "fr": "albums"
+  },
+  "jazz": {
+    "en": "jazz",
+    "zh": "爵士",
+    "ja": "ジャズ",
+    "de": "Jazz",
+    "es": "jazz",
+    "fr": "jazz"
+  },
+  "bands": {
+    "en": "bands",
+    "zh": "乐队",
+    "ja": "バンド",
+    "de": "Bands",
+    "es": "bandas",
+    "fr": "groupes"
+  },
+  "popular-music": {
+    "en": "popular music",
+    "zh": "流行音乐",
+    "ja": "ポピュラー音楽",
+    "de": "Popmusik",
+    "es": "música popular",
+    "fr": "musique populaire"
+  },
+  "tennis": {
+    "en": "tennis",
+    "zh": "网球",
+    "ja": "テニス",
+    "de": "Tennis",
+    "es": "tenis",
+    "fr": "tennis"
+  },
+  "swimming": {
+    "en": "swimming",
+    "zh": "游泳",
+    "ja": "水泳",
+    "de": "Schwimmen",
+    "es": "natación",
+    "fr": "natation"
+  },
+  "cricket": {
+    "en": "cricket",
+    "zh": "板球",
+    "ja": "クリケット",
+    "de": "Cricket",
+    "es": "críquet",
+    "fr": "cricket"
+  },
+  "world-cup": {
+    "en": "world cup",
+    "zh": "世界杯",
+    "ja": "ワールドカップ",
+    "de": "Weltmeisterschaft",
+    "es": "Copa del Mundo",
+    "fr": "Coupe du monde"
+  },
+  "ice-hockey": {
+    "en": "ice hockey",
+    "zh": "冰球",
+    "ja": "アイスホッケー",
+    "de": "Eishockey",
+    "es": "hockey sobre hielo",
+    "fr": "hockey sur glace"
+  },
+  "grand-slam": {
+    "en": "grand slam",
+    "zh": "大满贯",
+    "ja": "グランドスラム",
+    "de": "Grand Slam",
+    "es": "Grand Slam",
+    "fr": "Grand Chelem"
+  },
+  "baseball": {
+    "en": "baseball",
+    "zh": "棒球",
+    "ja": "野球",
+    "de": "Baseball",
+    "es": "béisbol",
+    "fr": "baseball"
+  },
+  "formula-1": {
+    "en": "formula 1",
+    "zh": "一级方程式",
+    "ja": "フォーミュラ1",
+    "de": "Formel 1",
+    "es": "Fórmula 1",
+    "fr": "Formule 1"
+  },
+  "boxing": {
+    "en": "boxing",
+    "zh": "拳击",
+    "ja": "ボクシング",
+    "de": "Boxen",
+    "es": "boxeo",
+    "fr": "boxe"
+  }
+}

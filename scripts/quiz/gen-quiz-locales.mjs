@@ -37,6 +37,11 @@ const ALL_LANGS = ['en', ...LANGS];
 const HL = { en: 'en', de: 'de', es: 'es', fr: 'fr', zh: 'zh-CN', ja: 'ja' };
 const hlOf = (lang) => HL[lang] || lang;
 
+/* 题库主题短标题多语言映射（172 个 slug，含 16 个精选题；由 gen-core-locales 共用） */
+const TOPIC_L10N_PATH = path.resolve(ROOT, 'data/quiz-topic-l10n.json');
+const TOPIC_L10N = fs.existsSync(TOPIC_L10N_PATH) ? JSON.parse(fs.readFileSync(TOPIC_L10N_PATH, 'utf8')) : {};
+const topicLabel = (slug, lang, fallback) => (TOPIC_L10N[slug] && TOPIC_L10N[slug][lang]) || fallback;
+
 /* ────────────────── UI 文案（6 个语言槽：en/de/es/fr/zh/ja） ────────────────── */
 
 const UI = {
@@ -227,7 +232,7 @@ function render(src, lang, available, localizedSet) {
   const relItems = (src.related || [])
     .map((r) => {
       const relHref = localizedSet && localizedSet.has(r[0]) ? `${pref}/quiz/${esc(r[0])}/` : `/quiz/${esc(r[0])}/`;
-      return `        <li><a href="${relHref}">${esc(r[1])}<span class="n">${esc(r[2] || '')}</span></a></li>`;
+      return `        <li><a href="${relHref}">${esc(topicLabel(r[0], lang, r[1]))}<span class="n">${esc(r[2] || '')}</span></a></li>`;
     })
     .join('\n');
 

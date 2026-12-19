@@ -361,7 +361,7 @@ function patchHub(specs) {
   const items = specs
     .map(
       (s) =>
-        `      <li><a href="/quiz/${s.slug}/">${esc(s.hubLabel || s.keyword)}<span class="n">${s.count}</span></a></li>`
+        `      <li><a href="/quiz/${s.slug}/"><span data-quiz-label="${s.slug}">${esc(s.hubLabel || s.keyword)}</span><span class="n">${s.count}</span></a></li>`
     )
     .join('\n');
 

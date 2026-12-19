@@ -12,7 +12,8 @@
  *   dist/{train.html, daily/, membership/, about/, contact/, privacy/, terms/,
  *         how-to-play/memory-match/, teacher/, blog/memory-training-games/, quiz/index.html}
  *     —— public/ 原样复制产物
- *   public/i18n/<lang>.json（6 语言字典，含 seo.* / daily.* / howto.* 等新键）
+ *   public/i18n/<lang>.json（6 语言字典，含 seo.* / daily.* / howto.* / quizidx.* 等新键）
+ *   data/quiz-topic-l10n.json（172 个题库主题的六语短标题，供 data-quiz-label 节点用）
  *
  * 输出：
  *   dist/<lang>/<同名路径>（5 语言 × 14 页 = 70 个本地化页面）
@@ -32,6 +33,8 @@
  *   8. 站内链接改写成 /<lang>/…（只改已有本地化产物的路径；quiz 索引 /quiz/
  *      也已本地化，16 个精选题 slug 指向 /<lang>/quiz/<slug>/，其余题目页、
  *      /search/ 等保持英文）
+ *   9. [data-quiz-label="slug"] 的题库 chip 文案用 quiz-topic-l10n.json 预渲染
+ *      （quiz 索引 172 个主题名 + 16 个精选短标题）；缺翻译直接报错。
  *
  * 幂等：每次构建重算覆盖 dist/<lang>/…；源码页只读不改。
  * 英文源页自己的 hreflang 环由 scripts 外部一次性维护（已在本仓库改好）。
@@ -45,6 +48,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, '..');
 const distDir = join(root, 'dist');
 const i18nDir = join(root, 'public', 'i18n');
+const topicL10nPath = join(root, 'data', 'quiz-topic-l10n.json');
 
 const ORIGIN = 'https://www.memoryduel.com';
 
@@ -502,7 +506,7 @@ function transformHead(html, page, locale, dict, missing) {
 
 /* ────────────────────────── 正文/属性 i18n 预渲染 ────────────────────────── */
 
-function transformBody(html, page, locale, dict, quizSlugs, missing) {
+function transformBody(html, page, locale, dict, quizSlugs, missing, topicL10n) {
   const toks = tokenize(html);
   const matchMap = buildMatchMap(toks);
 
@@ -568,6 +572,7 @@ function transformBody(html, page, locale, dict, quizSlugs, missing) {
     const kI18n = attrOf(p, 'data-i18n');
     const kStatic = attrOf(p, 'data-i18n-static');
     const kHtml = attrOf(p, 'data-i18n-html');
+    const kQuiz = attrOf(p, 'data-quiz-label');
 
     if (kStatic) {
       const v = getVal(kStatic, vars);
@@ -578,6 +583,14 @@ function transformBody(html, page, locale, dict, quizSlugs, missing) {
     } else if (kHtml) {
       const v = getVal(kHtml, vars);
       if (v != null) innerHtml = v;
+    } else if (kQuiz) {
+      const rec = topicL10n && topicL10n[kQuiz];
+      const v = rec && rec[locale.code];
+      if (v == null || typeof v !== 'string') {
+        missing.add('quiz-topic-l10n :: ' + kQuiz);
+      } else {
+        innerText = escText(v);
+      }
     }
 
     // 站内链接本地化
@@ -655,6 +668,13 @@ async function main() {
     const f = join(i18nDir, loc.code + '.json');
     dicts[loc.code] = JSON.parse(await readFile(f, 'utf8'));
   }
+  let topicL10n = {};
+  if (existsSync(topicL10nPath)) {
+    topicL10n = JSON.parse(await readFile(topicL10nPath, 'utf8'));
+  } else {
+    console.error('[core-locales] 缺少 data/quiz-topic-l10n.json');
+    process.exit(1);
+  }
 
   const missing = new Set();
   let written = 0;
@@ -679,7 +699,7 @@ async function main() {
       }
       let html = await readFile(srcPath, 'utf8');
       html = transformHead(html, page, loc, dict, missing);
-      html = transformBody(html, page, loc, dict, quizSlugs, missing);
+      html = transformBody(html, page, loc, dict, quizSlugs, missing, topicL10n);
       const outPath = join(distDir, loc.code, page.out);
       await mkdir(dirname(outPath), { recursive: true });
       await writeFile(outPath, html, 'utf8');

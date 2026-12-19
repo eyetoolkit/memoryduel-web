@@ -133,4 +133,53 @@ for (const lang of LANGS) {
   }
 }
 
+// 2026-12-19：题库索引 172 个主题名 + 16 个精选短标题本地化（data/quiz-topic-l10n.json + data-quiz-label）
+const topicL10n = JSON.parse(read('data/quiz-topic-l10n.json'));
+const topicKeys = Object.keys(topicL10n);
+assert.equal(topicKeys.length, 172, `data/quiz-topic-l10n.json 应有 172 个主题，实际 ${topicKeys.length}`);
+for (const [slug, rec] of Object.entries(topicL10n)) {
+  for (const l of ALL) {
+    const v = rec[l];
+    assert.ok(typeof v === 'string' && v.trim().length > 0, `quiz-topic-l10n 缺 ${slug}.${l}`);
+  }
+}
+// 抽样：确认非英文语言确实翻译了（不是英文复制）
+for (const [slug, lang, expectText] of [
+  ['movies', 'zh', '电影'],
+  ['movies', 'ja', '映画'],
+  ['capitals', 'zh', '世界各国首都'],
+  ['periodic-table', 'zh', '元素周期表'],
+  ['human-body', 'de', 'Menschlicher Körper'],
+  ['world-war', 'es', 'Segunda Guerra Mundial'],
+  ['food', 'fr', 'Nourriture'],
+]) {
+  assert.equal(topicL10n[slug][lang], expectText, `${slug}.${lang} 应为 ${expectText}`);
+}
+// 16 个 featured 的本地化短标题必须与 quiz 详情页 crumb 一致
+for (const lang of ['zh', 'ja', 'de', 'es', 'fr']) {
+  for (const slug of SLUGS) {
+    const l10n = JSON.parse(read(`data/quiz-l10n/${lang}/${slug}.json`));
+    assert.equal(topicL10n[slug][lang], l10n.crumb, `${lang}/${slug} 短标题与 topicL10n 不一致`);
+  }
+}
+// 英文 hub 的 172 个 chip 全部带 data-quiz-label，且 slug 与字典一一对应
+const hub = read('public/quiz/index.html');
+const labels = [...hub.matchAll(/<span data-quiz-label="([a-z0-9-]+)">([^<]*)<\/span>/g)];
+assert.equal(labels.length, 172, `public/quiz/index.html 应有 172 个 data-quiz-label，实际 ${labels.length}`);
+const labelMap = new Map(labels.map((m) => [m[1], m[2]]));
+assert.equal(labelMap.size, 172, 'public/quiz/index.html 存在重复的 data-quiz-label slug');
+for (const slug of topicKeys) {
+  assert.ok(labelMap.has(slug), `public/quiz/index.html 缺 data-quiz-label=${slug}`);
+  assert.equal(topicL10n[slug].en, labelMap.get(slug), `quiz-topic-l10n.${slug}.en 应与英文 hub 标签一致`);
+}
+// 生成器模板必须保留 data-quiz-label（否则重建 hub 会丢失翻译锚点）
+for (const genFile of ['scripts/quiz/gen-quiz-pages.mjs', 'scripts/quiz/gen-money-pages.mjs']) {
+  const gen = read(genFile);
+  assert.ok(gen.includes('data-quiz-label='), `${genFile} 应输出 data-quiz-label`);
+}
+// 本地化专题页相关列表标题已用本地化短标题
+const zhCapitals = read('public/zh/quiz/capitals/index.html');
+assert.ok(zhCapitals.includes('>美国各州<span'), 'zh/capitals 相关列表应显示本地化短标题（美国各州）');
+assert.ok(!zhCapitals.includes('>US states<'), 'zh/capitals 相关列表不应再出现英文主题名');
+
 console.log(`quiz-locales: ${pageCount} 本地化页 + ${SLUGS.length} 英文页 hreflang + sitemap ${locs.length} 条 OK`);

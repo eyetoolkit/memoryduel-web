@@ -450,7 +450,7 @@ function renderHub(topics, extra = 0) {
     return `  <section class="qz-group">
     <h2${i18nAttr}>${esc(cat.replace(/\b\w/g, (m) => m.toUpperCase()))}</h2>
     <ul class="qz-tags">
-${items.map((t) => `      <li><a href="/quiz/${t.slug}/">${esc(t.tag)}<span class="n">${t.actual.toLocaleString('en-US')}</span></a></li>`).join('\n')}
+${items.map((t) => `      <li><a href="/quiz/${t.slug}/"><span data-quiz-label="${t.slug}">${esc(t.tag)}</span><span class="n">${t.actual.toLocaleString('en-US')}</span></a></li>`).join('\n')}
     </ul>
   </section>`;
   }).join('\n');
