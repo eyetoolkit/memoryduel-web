@@ -59,3 +59,10 @@
 /sw.js
   Cache-Control: no-cache, must-revalidate
   Service-Worker-Allowed: /
+
+# 共享主题 / UI 层（2026-12-20 接入）
+# 272 个页面均以 /shared/tokens.css?v=v3、ui-kit.css?v=v1、md-skin.css?v=v3、
+# theme.js?v=1 引用，改文件必须同步 bump 版本串；给 1 天缓存 + 7 天 SWR，
+# 替代 CF Pages 默认 7200s。
+/shared/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
