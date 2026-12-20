@@ -96,7 +96,7 @@ a{color:inherit;text-decoration:none}
 .btn{border:0;font-family:var(--ui);font-weight:700;cursor:pointer;border-radius:11px;font-size:14px;padding:10px 16px;transition:transform .12s,background .12s;display:inline-flex;align-items:center;gap:8px;justify-content:center;min-height:44px}
 .btn-primary{background:var(--orange-ink);color:#fff}
 /* 🔴 hover 必须走专用令牌，不能吃 --orange-deep：
-   暗色下 --orange-deep 是亮橙 #F97316，白字压上去只有 2.80:1。 */
+   暗色下 --orange-deep 提亮为 --brand-text(#A5B4FC)，白字压上去对比度不足。 */
 .btn-primary:hover{background:var(--orange-ink-hover);transform:translateY(-1px)}
 .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .btn-ghost:hover{border-color:var(--orange);color:var(--orange-deep)}
@@ -358,9 +358,16 @@ body { touch-action: manipulation; }
      --orange-deep → #F97316  压 #151C2B = 6.08:1，压 #0B1120 = 6.72:1 ✅
      --orange-ink  → #7C2D12  （实心底 + 白字 = 9.37:1，比亮色下的 #C2410C 更稳）
    ⚠️ 一处改动全局生效：所有 var(--orange-deep) 的消费者自动跟着走。
+
+   🔴 2026-12-20 回归修复：fe-shared v3 迁移后 :root 映射改回 var(--brand-600/700)，
+   暗色块漏写文字别名 → --orange-deep 变 #4338CA（压暗底 2.14–2.33:1）。
+   现于下方暗色块用 --brand-text 覆写 --orange-deep / --indigo-sig（实测 8.5–9.3:1）。
    ═════════════════════════════════════════════════════════════ */
 html[data-theme="dark"]{
-  /* 中性 / 品牌文字色已由 /shared/tokens.css 暗色块统一覆写，别名自动跟随 */
+  /* 中性 / 品牌文字色已由 /shared/tokens.css 暗色块统一覆写，别名自动跟随；
+     但 home.css 的 --orange-deep / --indigo-sig 直接映射 brand-600/700，需在暗色提亮 */
+  --orange-deep: var(--brand-text);
+  --indigo-sig: var(--brand-text);
   /* 图标 sprite 内部色（暗色） */
   --i-ink:#E8EAF4; --i-card:#1A1B2E; --i-mut:#6B7188; --i-line:#3A3D58;
   --chip-bg:rgba(129,140,248,.12); --chip-line:rgba(129,140,248,.28);

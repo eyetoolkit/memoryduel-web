@@ -52,7 +52,9 @@ function readCategories() {
   const map = new Map();
   if (!fs.existsSync(HUB)) return map;
   const html = fs.readFileSync(HUB, 'utf8');
-  const secRe = /<section class="qz-group">\s*<h2>([\s\S]*?)<\/h2>([\s\S]*?)<\/section>/g;
+  // 分类标题带 data-i18n 属性（如 <h2 data-i18n="quizidx.featured_title">），
+  // 正则必须允许属性，否则整个题库中心匹配到 0 节 → 分类全空、Featured 标记全 0
+  const secRe = /<section class="qz-group">\s*<h2(?:\s[^>]*)?>([\s\S]*?)<\/h2>([\s\S]*?)<\/section>/g;
   let m;
   while ((m = secRe.exec(html))) {
     const cat = strip(m[1]);
