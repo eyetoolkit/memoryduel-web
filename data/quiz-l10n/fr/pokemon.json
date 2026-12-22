@@ -1,0 +1,323 @@
+{
+  "slug": "pokemon",
+  "title": "Quiz Pokémon — 22 questions sur les jeux, les types et les créatures",
+  "desc": "Quiz Pokémon de 22 questions sur les jeux, l'anime et les créatures : starters, types, évolutions, légendaires et records du Pokédex. Chaque réponse est expliquée.",
+  "eyebrow": "quiz jeux vidéo",
+  "crumb": "Pokémon",
+  "h1": "Quiz Pokémon",
+  "intro": [
+    "Pokémon est une franchise où presque tout le monde connaît Pikachu, et où bien moins de gens savent de quel type est Ectoplasma ou dans quelle région se déroulent Or et Argent. Les lacunes sont souvent précises : le développeur, le premier Pokémon du Pokédex, la pierre qui fait évoluer Évoli.",
+    "Ce quiz puise dans les jeux de la série principale et dans l'anime au long cours, avec quelques questions sur l'ère mobile. Vingt-deux questions sur les starters, les types, les évolutions, les légendaires et les créatures qui accompagnent la série depuis 1996.",
+    "Le corrigé ci-dessous explique chaque réponse, suivi de ce que couvrent les vingt-deux questions et de réponses courtes aux questions Pokémon les plus fréquentes."
+  ],
+  "stats": [
+    "22 questions",
+    "chaque réponse expliquée",
+    "tous niveaux"
+  ],
+  "playHeading": "Faites le quiz Pokémon",
+  "coversTitle": "Ce que couvre ce quiz",
+  "coversProse": [
+    "Les questions restent fidèles à ce que disent vraiment les jeux : les numéros du Pokédex, la table des types et les méthodes d'évolution. Là où l'anime diffère des jeux — le Pikachu de Sacha étant l'exemple évident — la question le précise clairement.",
+    "Les mauvaises réponses sont de vrais Pokémon, de vrais types ou de vrais objets : le quiz récompense donc la connaissance de distinctions comme Feu/Vol contre Feu/Dragon, ou Pierre Eau contre Pierre Foudre. Deviner parmi quatre options qui existent toutes dans la série fonctionne rarement."
+  ],
+  "covers": [
+    "Starters et mascottes : le trio de Kanto, Pikachu et le premier partenaire de Sacha.",
+    "Types et faiblesses : Électrik contre Eau, le double type de Dracaufeu et la combinaison Spectre/Poison.",
+    "Évolutions : Pierre Eau, Pierre Foudre, Pichu et Raichu.",
+    "Jeux et régions : Game Freak, Rouge et Bleu, Johto et Pokémon GO.",
+    "Légendaires et raretés : Mewtwo, Arceus et les Pokémon chromatiques."
+  ],
+  "faqTitle": "Foire aux questions",
+  "faq": [
+    [
+      "Qui a créé Pokémon ?",
+      "Game Freak a développé les jeux, avec Satoshi Tajiri comme créateur et directeur des titres originaux. Nintendo publie la série et détient la marque avec Creatures et Game Freak."
+    ],
+    [
+      "Quel était le premier Pokémon du Pokédex ?",
+      "Bulbizarre, numéro 001 du Pokédex national. Il fait aussi partie des trois starters de Kanto, avec Salamèche et Carapuce."
+    ],
+    [
+      "De quel type est Dracaufeu ?",
+      "Feu/Vol. Malgré son allure de dragon, Dracaufeu n'est pas de type Dragon sous sa forme standard ; seul Méga-Dracaufeu X gagne le type Dragon."
+    ],
+    [
+      "Combien de Pokémon y avait-il dans les premiers jeux ?",
+      "151 à la première génération, de Bulbizarre à Mew. Le total a dépassé les 1 000 avec Écarlate et Violet."
+    ],
+    [
+      "À quoi ressemble un Pokémon chromatique ?",
+      "Il a une couleur différente de la normale. Les Pokémon chromatiques sont des variantes rares sans avantage de statistiques : la différence est esthétique et surtout une question de fierté."
+    ]
+  ],
+  "related": [
+    [
+      "nintendo",
+      "Nintendo",
+      ""
+    ],
+    [
+      "video-games",
+      "Jeux vidéo",
+      ""
+    ],
+    [
+      "animals",
+      "Animaux",
+      ""
+    ],
+    [
+      "fantasy",
+      "Fantasy",
+      ""
+    ]
+  ],
+  "qz_t": "Quiz Pokémon",
+  "items": [
+    {
+      "q": "Quelle entreprise a développé les premiers jeux Pokémon ?",
+      "o": [
+        "Game Freak",
+        "Nintendo",
+        "Square Enix",
+        "Bandai Namco"
+      ],
+      "c": 0,
+      "e": "Game Freak a développé Rouge et Vert en 1996. Nintendo publie la série, et Creatures la copossède avec Game Freak."
+    },
+    {
+      "q": "Quels sont les trois starters de Kanto ?",
+      "o": [
+        "Tortipouss, Ouisticram et Tiplouf",
+        "Arcko, Poussifeu et Gobou",
+        "Germignon, Héricendre et Kaiminus",
+        "Bulbizarre, Salamèche et Carapuce"
+      ],
+      "c": 3,
+      "e": "Les starters de Kanto sont de type Plante, Feu et Eau : Bulbizarre, Salamèche et Carapuce. Les autres trios viennent de Johto, Hoenn et Sinnoh."
+    },
+    {
+      "q": "De quel type est Pikachu ?",
+      "o": [
+        "Normal",
+        "Feu",
+        "Électrik",
+        "Fée"
+      ],
+      "c": 2,
+      "e": "Pikachu est de type Électrik. Il est resté purement Électrik dans tous les jeux, y compris sous sa forme Gigamax."
+    },
+    {
+      "q": "Quel Pokémon porte le numéro 001 dans le Pokédex national ?",
+      "o": [
+        "Mew",
+        "Salamèche",
+        "Bulbizarre",
+        "Pikachu"
+      ],
+      "c": 2,
+      "e": "Bulbizarre ouvre le Pokédex national, suivi d'Herbizarre et de Florizarre. Mew clôt la liste originale de la première génération au numéro 151."
+    },
+    {
+      "q": "Combien de Pokémon ont été introduits à la première génération ?",
+      "o": [
+        "151",
+        "251",
+        "100",
+        "386"
+      ],
+      "c": 0,
+      "e": "151, de Bulbizarre à Mew. La deuxième génération en a ajouté 100, pour un total de 251, et la troisième a porté le total à 386."
+    },
+    {
+      "q": "Quel objet sert à attraper un Pokémon sauvage ?",
+      "o": [
+        "Potion",
+        "Super Bonbon",
+        "Rappel",
+        "Poké Ball"
+      ],
+      "c": 3,
+      "e": "Une Poké Ball. Les Potions restaurent des PV, les Rappels raniment un Pokémon K.O. et les Super Bonbons le font monter d'un niveau."
+    },
+    {
+      "q": "En quel Pokémon évolue Pikachu ?",
+      "o": [
+        "Pichu",
+        "Raichu",
+        "Élektek",
+        "Voltali"
+      ],
+      "c": 1,
+      "e": "Pikachu évolue en Raichu avec une Pierre Foudre. Pichu est la pré-évolution plus petite introduite à la deuxième génération."
+    },
+    {
+      "q": "Quel est le premier Pokémon de Sacha dans l'anime ?",
+      "o": [
+        "Pikachu",
+        "Carapuce",
+        "Bulbizarre",
+        "Salamèche"
+      ],
+      "c": 0,
+      "e": "Pikachu, après que Sacha arrive en retard au laboratoire du professeur Chen alors que les autres starters sont déjà pris. Pikachu refuse d'abord de rester dans sa Poké Ball."
+    },
+    {
+      "q": "Quel type est fort contre les Pokémon de type Eau ?",
+      "o": [
+        "Roche",
+        "Électrik",
+        "Acier",
+        "Feu"
+      ],
+      "c": 1,
+      "e": "Les attaques Électrik sont super efficaces contre l'Eau. Le Feu et la Roche sont faibles face à l'Eau, et l'Acier subit des dégâts neutres."
+    },
+    {
+      "q": "De quel type est Ectoplasma ?",
+      "o": [
+        "Ténèbres/Spectre",
+        "Psy",
+        "Spectre/Fée",
+        "Spectre/Poison"
+      ],
+      "c": 3,
+      "e": "Ectoplasma est de type Spectre/Poison, l'évolution finale de Fantominus et de Spectrum. Il n'a pas le type Fée sous aucune forme officielle."
+    },
+    {
+      "q": "Quel Pokémon est la mascotte de la franchise Pokémon ?",
+      "o": [
+        "Rondoudou",
+        "Pikachu",
+        "Bulbizarre",
+        "Dracaufeu"
+      ],
+      "c": 1,
+      "e": "Pikachu. Il figure sur la couverture de Pokémon Jaune et incarne la série depuis les débuts de l'anime."
+    },
+    {
+      "q": "Quelle région sert de cadre à Pokémon Or, Argent et Cristal ?",
+      "o": [
+        "Johto",
+        "Sinnoh",
+        "Kanto",
+        "Hoenn"
+      ],
+      "c": 0,
+      "e": "Johto, la région reliée à Kanto. Hoenn est le cadre de Rubis, Saphir et Émeraude, et Sinnoh celui de Diamant, Perle et Platine."
+    },
+    {
+      "q": "Quel Pokémon est la pré-évolution de Pikachu ?",
+      "o": [
+        "Raichu",
+        "Pichu",
+        "Posipi",
+        "Élekid"
+      ],
+      "c": 1,
+      "e": "Pichu, introduit à la deuxième génération. Il évolue en Pikachu quand son amitié est suffisamment élevée."
+    },
+    {
+      "q": "Quel Pokémon est appelé l'Originel et est censé avoir créé le monde Pokémon ?",
+      "o": [
+        "Arceus",
+        "Mew",
+        "Dialga",
+        "Jirachi"
+      ],
+      "c": 0,
+      "e": "Arceus, introduit à la quatrième génération, est surnommé l'Originel dans le Pokédex. On dit que Mew contient l'ADN de tous les Pokémon."
+    },
+    {
+      "q": "Quelle pierre fait évoluer Évoli en Aquali ?",
+      "o": [
+        "Pierre Plante",
+        "Pierre Eau",
+        "Pierre Foudre",
+        "Pierre Feu"
+      ],
+      "c": 1,
+      "e": "Une Pierre Eau transforme Évoli en Aquali. Une Pierre Foudre donne Voltali et une Pierre Feu donne Pyroli."
+    },
+    {
+      "q": "De quel type est Dracaufeu ?",
+      "o": [
+        "Feu/Vol",
+        "Feu/Dragon",
+        "Feu",
+        "Dragon/Vol"
+      ],
+      "c": 0,
+      "e": "Dracaufeu est de type Feu/Vol. Son apparence évoque un dragon, mais le type Dragon n'apparaît que sur Méga-Dracaufeu X."
+    },
+    {
+      "q": "Quelle équipe est le principal antagoniste des premiers jeux de Kanto ?",
+      "o": [
+        "Team Galaxie",
+        "Team Magma",
+        "Team Aqua",
+        "Team Rocket"
+      ],
+      "c": 3,
+      "e": "La Team Rocket, dirigée par Giovanni. Les Teams Aqua et Magma apparaissent à Hoenn, et la Team Galaxie à Sinnoh."
+    },
+    {
+      "q": "En quelle année Pokémon GO est-il sorti ?",
+      "o": [
+        "2018",
+        "2014",
+        "2013",
+        "2016"
+      ],
+      "c": 3,
+      "e": "Pokémon GO est sorti en juillet 2016, développé par Niantic. Ce fut l'un des premiers grands jeux mobiles construits autour de la géolocalisation."
+    },
+    {
+      "q": "Quel objet augmente l'expérience gagnée par le Pokémon qui le tient ?",
+      "o": [
+        "Œuf Chance",
+        "Super Bonbon",
+        "Multi Exp",
+        "Grelot Zen"
+      ],
+      "c": 0,
+      "e": "L'Œuf Chance augmente de 50 % l'expérience gagnée dans la plupart des générations. Le Multi Exp, lui, partage l'expérience entre toute l'équipe."
+    },
+    {
+      "q": "Lequel de ces Pokémon est un légendaire de la première génération ?",
+      "o": [
+        "Léviator",
+        "Ronflex",
+        "Mewtwo",
+        "Dracolosse"
+      ],
+      "c": 2,
+      "e": "Mewtwo, numéro 150, créé à partir de l'ADN de Mew. Ronflex et Dracolosse sont puissants mais pas légendaires, et Léviator évolue à partir de Magicarpe."
+    },
+    {
+      "q": "Quel Pokémon suit le joueur partout dans Pokémon Jaune ?",
+      "o": [
+        "Pikachu",
+        "Évoli",
+        "Salamèche",
+        "Bulbizarre"
+      ],
+      "c": 0,
+      "e": "Pikachu, le starter de Jaune, marche derrière le joueur. Dans Let's Go, Pikachu ou Évoli peut faire de même selon la version."
+    },
+    {
+      "q": "En quoi un Pokémon chromatique diffère-t-il d'un Pokémon normal ?",
+      "o": [
+        "Il ne peut pas évoluer",
+        "Ses statistiques sont plus élevées",
+        "Sa couleur est différente",
+        "Il possède un type supplémentaire"
+      ],
+      "c": 2,
+      "e": "Les Pokémon chromatiques sont des variantes de couleur rares aux statistiques identiques. Les chances étaient à l'origine de 1 sur 8 192 et ont été réduites dans les jeux ultérieurs."
+    }
+  ],
+  "about": "Les jeux, les créatures et la mythologie Pokémon",
+  "lang": "fr"
+}

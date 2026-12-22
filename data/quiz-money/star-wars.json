@@ -1,0 +1,81 @@
+{
+  "slug": "star-wars",
+  "keyword": "star wars quiz",
+  "hubLabel": "Star Wars",
+  "crumb": "Star Wars",
+  "eyebrow": "movie quiz",
+  "title": "Star Wars Quiz — 22 Questions on Films, Characters and Lore",
+  "h1": "Star Wars Quiz",
+  "desc": "22-question Star Wars quiz covering the original trilogy, the prequels and the Disney+ series: characters, planets, ships and the lines everyone quotes. Every answer explained.",
+  "about": "Star Wars films and lore",
+  "playHeading": "Take the Star Wars quiz",
+  "intro": [
+    "Star Wars trivia has a way of catching people on names they have heard a hundred times: the ship, the desert planet, the bounty hunter, the moon. Being able to picture a scene is not the same as picking the right answer from four options.",
+    "This quiz covers the original trilogy, the prequels and the Disney+ series, with the 1977 film that started it all at the centre. Twenty-two questions on characters, planets, ships, weapons and a few lines that have entered the language.",
+    "The full answer key is below the quiz, followed by what the twenty-two questions cover and short answers to the Star Wars questions people ask most."
+  ],
+  "covers": [
+    "The films: A New Hope, The Empire Strikes Back, Return of the Jedi, the prequels and the sequels.",
+    "Characters: Luke, Leia, Han, Chewbacca, Obi-Wan, Yoda, Darth Vader and the bounty hunters.",
+    "Planets and places: Tatooine, Endor, Dagobah, Hoth, Jakku and the Death Star.",
+    "Ships and weapons: the Millennium Falcon, lightsabers and the films that made them famous.",
+    "Franchise facts: who directed the 1977 film, who leads the Mandalorians and the actors behind the iconic roles."
+  ],
+  "coversProse": [
+    "Almost everything here can be answered from the films themselves. One or two questions reach into production history — who directed the 1977 film, the actor who asked for a particular lightsaber colour, the bounty hunter's backstory — because those stories are part of how the series is remembered.",
+    "Each wrong option is a real answer from somewhere else in the galaxy, so elimination only works if you know which planet is which. The answer key explains why the right option is right rather than just naming it."
+  ],
+  "faq": [
+    [
+      "Which Star Wars film came out first?",
+      "Star Wars, released in 1977 and later retitled Episode IV – A New Hope. It was the first film made even though it sits in the middle of the story's chronology."
+    ],
+    [
+      "Who directed the original Star Wars?",
+      "George Lucas wrote and directed it in 1977. He also directed the prequels, while The Empire Strikes Back and Return of the Jedi were directed by Irvin Kershner and Richard Marquand."
+    ],
+    [
+      "What is the name of Han Solo's ship?",
+      "The Millennium Falcon, a YT-1300 light freighter. Han won it from Lando Calrissian in a card game, a detail the films reference more than they show."
+    ],
+    [
+      "Who is Luke Skywalker's father?",
+      "Anakin Skywalker, who becomes Darth Vader. The revelation comes in The Empire Strikes Back, two films after Anakin is first mentioned."
+    ],
+    [
+      "What species is Chewbacca?",
+      "A Wookiee, from the planet Kashyyyk. Wookiees are tall and strong, and Chewie carries a bowcaster built from Wookiee technology."
+    ]
+  ],
+  "manual": [
+    ["Which Star Wars film was released first?", ["Star Wars (A New Hope)", "The Empire Strikes Back", "Return of the Jedi", "The Phantom Menace"], 0, "Star Wars came out in 1977 and was later retitled Episode IV – A New Hope. It was the first film made, even though it sits in the middle of the story's chronology."],
+    ["What is the name of Han Solo's ship?", ["The Millennium Falcon", "Slave I", "Red Five", "The Twilight"], 0, "The Millennium Falcon is a YT-1300 light freighter. Slave I belongs to Boba Fett, and Red Five is the callsign Luke uses in the Death Star trench run."],
+    ["What weapon does a Jedi use?", ["Lightsaber", "Blaster pistol", "Bowcaster", "Electrostaff"], 0, "A lightsaber is a plasma blade powered by a kyber crystal. Blasters are common, but the lightsaber is the weapon of the Jedi and the Sith."],
+    ["Who is Luke Skywalker's father?", ["Anakin Skywalker", "Obi-Wan Kenobi", "Han Solo", "Emperor Palpatine"], 0, "Anakin Skywalker is Luke's father, and he becomes Darth Vader. The claim is revealed in The Empire Strikes Back."],
+    ["What species is Chewbacca?", ["Wookiee", "Ewok", "Gungan", "Toydarian"], 0, "Chewbacca is a Wookiee from Kashyyyk. Ewoks live on Endor, Gungans are from Naboo, and Toydarians such as Watto can fly."],
+    ["On which desert planet does Luke Skywalker grow up?", ["Tatooine", "Jakku", "Hoth", "Dagobah"], 0, "Luke grows up on Tatooine with his aunt and uncle, Beru and Owen Lars. Jakku is Rey's desert planet in The Force Awakens."],
+    ["Who trains Luke on the swamp planet Dagobah?", ["Yoda", "Obi-Wan Kenobi", "Qui-Gon Jinn", "Mace Windu"], 0, "Yoda, the ancient Jedi Master. Obi-Wan trains Luke briefly during the journey from Tatooine but dies before they reach Dagobah."],
+    ["Which organization do the stormtroopers belong to?", ["The Galactic Empire", "The Rebel Alliance", "The Trade Federation", "The Mandalorians"], 0, "The stormtroopers are the white-armoured soldiers of the Galactic Empire. The Trade Federation is the prequel-era blockade force."],
+    ["What does Darth Vader reveal to Luke during their duel in The Empire Strikes Back?", ["That he is Luke's father", "That Leia is Luke's twin sister", "That Luke is a clone", "That Obi-Wan is still alive"], 0, "\"No, I am your father\" is one of the most quoted lines in cinema. The twin-sister reveal about Leia comes later, in Return of the Jedi."],
+    ["Which forest moon is home to the Ewoks?", ["Endor", "Yavin 4", "Hoth", "Naboo"], 0, "Endor. The battle on and around the moon fills the third act of Return of the Jedi, while Yavin 4 is the Rebel base in A New Hope."],
+    ["Who is the main villain pulling the strings of the prequel trilogy?", ["Palpatine", "Darth Maul", "Count Dooku", "General Grievous"], 0, "Sheev Palpatine, also known as Darth Sidious, is the Sith Lord behind the Clone Wars and later becomes Emperor."],
+    ["What is Darth Vader's birth name?", ["Anakin Skywalker", "Ben Kenobi", "Galen Erso", "Jacen Syndulla"], 0, "Anakin Skywalker, born on Tatooine. Darth Vader is the Sith name he takes after turning to the dark side."],
+    ["Which princess does Luke rescue in A New Hope?", ["Princess Leia", "Padmé Amidala", "Rey", "Ahsoka Tano"], 0, "Princess Leia Organa, held prisoner on the Death Star. Padmé Amidala is Luke's mother in the prequel trilogy."],
+    ["Which two droids accompany Luke on his journey?", ["C-3PO and R2-D2", "BB-8 and R5-D4", "K-2SO and Chopper", "R4-P17 and R5-D4"], 0, "C-3PO, a protocol droid, and R2-D2, an astromech droid. BB-8 belongs to the sequel trilogy and K-2SO to Rogue One."],
+    ["What does Obi-Wan Kenobi give Luke in A New Hope?", ["His father's lightsaber", "A map to Yavin 4", "The Death Star plans", "A blaster rifle"], 0, "Anakin's lightsaber, kept safe by Obi-Wan for years. Luke later loses it in The Empire Strikes Back and it reappears in the sequel trilogy."],
+    ["What is the name of the Empire's planet-destroying space station?", ["The Death Star", "Starkiller Base", "The Executor", "The Malevolence"], 0, "The Death Star. Starkiller Base is the First Order's later weapon in The Force Awakens, and the Executor is Darth Vader's flagship."],
+    ["What is the name of the rebellion against the Empire?", ["The Rebel Alliance", "The Trade Federation", "The First Order", "The Galactic Senate"], 0, "The Alliance to Restore the Republic, usually called the Rebel Alliance. The Trade Federation is the prequel-era blockade force and the First Order rises after the Empire falls."],
+    ["Who directed the original 1977 Star Wars film?", ["George Lucas", "Steven Spielberg", "Ridley Scott", "Irvin Kershner"], 0, "George Lucas. Irvin Kershner directed The Empire Strikes Back and Richard Marquand directed Return of the Jedi."],
+    ["In The Mandalorian, what is the Mandalorian's real name?", ["Din Djarin", "Boba Fett", "Cobb Vanth", "Paz Vizsla"], 0, "Din Djarin. The child he protects is Grogu, whom viewers quickly nicknamed Baby Yoda."],
+    ["Who is the scavenger who becomes the central Jedi of the sequel trilogy?", ["Rey", "Jyn Erso", "Ahsoka Tano", "Maz Kanata"], 0, "Rey, played by Daisy Ridley, first appears in The Force Awakens. Jyn Erso is the lead of Rogue One."],
+    ["Which Jedi wields a purple lightsaber in the prequel films?", ["Mace Windu", "Obi-Wan Kenobi", "Qui-Gon Jinn", "Anakin Skywalker"], 0, "Mace Windu, played by Samuel L. Jackson. He asked for a purple blade so he could spot himself in group battles; Anakin's is blue and later Sith red."],
+    ["Which bounty hunter delivers Han Solo to Jabba the Hutt in The Empire Strikes Back?", ["Boba Fett", "Dengar", "Bossk", "IG-88"], 0, "Boba Fett, flying the ship Slave I. Attack of the Clones reveals him as an unaltered clone of Jango Fett."]
+  ],
+  "picks": [],
+  "related": [
+    { "slug": "sci-fi", "label": "Sci-fi", "note": "" },
+    { "slug": "movies", "label": "Movies", "note": "20 questions" },
+    { "slug": "film", "label": "Film", "note": "" },
+    { "slug": "space", "label": "Space", "note": "" }
+  ]
+}

@@ -142,8 +142,8 @@ test('i18n 运行时：路径式切语言 + 本地化页内链补齐', () => {
   for (const needle of ['function stripLangPrefix', 'function localizedHref', 'function localizeLinks', 'LOCALIZED_QUIZ', 'window.location.assign(navTarget)', 'window.__I18N_CONFIG__']) {
     assert.ok(js.includes(needle), `i18n.js 缺 ${needle}`);
   }
-  // 16 个本地化 quiz slug 必须一个不少
-  for (const slug of ['capitals', 'christmas', 'countries', 'disney', 'flags', 'food', 'harry-potter', 'human-body', 'marvel', 'movies', 'music', 'periodic-table', 'sports', 'us-presidents', 'us-states', 'world-war']) {
+  // 18 个本地化 quiz slug 必须一个不少（P1-2 新增 star-wars / pokemon）
+  for (const slug of ['capitals', 'christmas', 'countries', 'disney', 'flags', 'food', 'harry-potter', 'human-body', 'marvel', 'movies', 'music', 'periodic-table', 'pokemon', 'sports', 'star-wars', 'us-presidents', 'us-states', 'world-war']) {
     assert.ok(js.includes(`'${slug}'`), `i18n.js LOCALIZED_QUIZ 缺 ${slug}`);
   }
   // 核心页本地化产物只在构建期生成，源码树里不应有手抄的 public/<lang>/train.html

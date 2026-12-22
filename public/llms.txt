@@ -1,10 +1,10 @@
 # MemoryDuel (记忆对决)
 
-> 在线知识对决与专题测验站：1v1 知识问答对战、每日挑战、172 个带解析的专题测验；六种语言各 5.9 万–6.8 万道题；免费、无需登录即可玩、无广告。
+> 在线知识对决与专题测验站：1v1 知识问答对战、每日挑战、174 个带解析的专题测验；六种语言各 5.9 万–6.8 万道题；免费、无需登录即可玩、无广告。
 
 ## 项目概述
 
-MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一个以「先答先得分」为核心的知识问答对战平台。主玩法是 10 道题、每题 15 秒的 1v1 知识对决（Knowledge Battle）：答对速度越快得分越高，最后一题双倍计分，结果由服务端判定。站点同时提供每日挑战（全球同一套题、每天一次、UTC 重置）与 172 个可独立阅读、可交互作答的专题测验页。
+MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一个以「先答先得分」为核心的知识问答对战平台。主玩法是 10 道题、每题 15 秒的 1v1 知识对决（Knowledge Battle）：答对速度越快得分越高，最后一题双倍计分，结果由服务端判定。站点同时提供每日挑战（全球同一套题、每天一次、UTC 重置）与 174 个可独立阅读、可交互作答的专题测验页。
 
 > 说明：站点早期曾提供翻牌配对等记忆力小游戏，现已下线并 301 重定向到知识对决大厅；当前产品以知识问答对战与专题测验为主。部分旧页面（如 `/how-to-play/memory-match/`、`/blog/memory-training-games/`）为历史 URL 保留，内容已转向知识对决。
 
@@ -15,7 +15,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
   - 随机匹配：系统为真人玩家配对（`/api/md/match/join` → 轮询配对结果）；
   - 房间码：创建 6 位房间码，好友或课堂成员加入，支持多人（教师端最多 8 人）；
 - **每日挑战** (`/daily/`) — 全球同一套 10 题，每天一次机会，服务端判分并记录连胜；UTC 00:00 重置；登录用户可获得 15–60 金币；
-- **专题测验** (`/quiz/` 与 `/quiz/<slug>/`) — 172 个英文主题页，每页 15–24 道题，含答案键、逐题解析、覆盖范围、FAQ 与相关测验推荐；德语/西班牙语/法语/中文/日文另有 80 个本地化专题页（各 16 篇）与 5 个本地化题库索引（`/de/quiz/`、`/es/quiz/`、`/fr/quiz/`、`/zh/quiz/`、`/ja/quiz/`）；支持站内题干搜索 (`/search/`)；
+- **专题测验** (`/quiz/` 与 `/quiz/<slug>/`) — 174 个英文主题页，每页 15–24 道题，含答案键、逐题解析、覆盖范围、FAQ 与相关测验推荐；德语/西班牙语/法语/中文/日文另有 80 个本地化专题页（各 16 篇）与 5 个本地化题库索引（`/de/quiz/`、`/es/quiz/`、`/fr/quiz/`、`/zh/quiz/`、`/ja/quiz/`）；支持站内题干搜索 (`/search/`)；
 - **教师课堂** (`/teacher/`) — 教师创建课堂房间、生成加入链接或二维码，组织 1v1/多人知识对决。
 
 ## 题库与语言
@@ -23,7 +23,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - 12 个分类：science、history、geography、sports、movies、tech、culture、general、games、music、nature、arts。
 - 题量（2026-12-19 实测 `/api/md/quiz/counts`）：English 68,271；简体中文 67,127；日本語 59,192；Deutsch 67,610；Español 67,127；Français 67,458（合计约 39.7 万道）。
 - 界面支持 6 种语言：English、简体中文、日本語、Deutsch、Español、Français。核心页面在 `zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 路径下有真实本地化版本（同路径后缀，如 `/zh/`、`/zh/daily/`、`/de/battle`），英文为默认语言、无前缀；6 个语言版本通过 hreflang + x-default 互链，`?lang=xx` 仍作为旧链接的客户端兼容参数保留。
-- 专题测验内容页：英文 172 篇；德语、西班牙语、法语、简体中文、日本語各 16 篇（`/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/`），同一主题的 6 个语言版本通过 hreflang 互相关联。
+- 专题测验内容页：英文 174 篇；德语、西班牙语、法语、简体中文、日本語各 16 篇（`/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/`），同一主题的 6 个语言版本通过 hreflang 互相关联。
 
 ## 账号、金币与隐私
 
@@ -41,7 +41,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - `/train` — 对局页（AI 对战 / 房间对局引擎）
 - `/battle` — 知识对决落地页与结果页
 - `/daily/` — 每日挑战
-- `/quiz/` — 172 个专题测验索引（`/zh/quiz/`、`/ja/quiz/`、`/de/quiz/`、`/es/quiz/`、`/fr/quiz/` 为本地化索引页）
+- `/quiz/` — 174 个专题测验索引（`/zh/quiz/`、`/ja/quiz/`、`/de/quiz/`、`/es/quiz/`、`/fr/quiz/` 为本地化索引页）
 - `/quiz/<slug>/` — 专题测验（例：`/quiz/flags/`、`/quiz/geography/`、`/quiz/harry-potter/`）
 - `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/` — 本地化专题测验
 - `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/`（及其 `/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/membership/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/teacher/`、`/blog/memory-training-games/`）— 核心页的本地化版本

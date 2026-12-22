@@ -315,11 +315,11 @@
   }
 
   /* ─── 路径式本地化路由（2026-12-19 第二步）────────────────────────────
-     核心页在 /zh/ /ja/ /de/ /es/ /fr/ 下有真实本地化静态页；quiz 仅 16 个
+     核心页在 /zh/ /ja/ /de/ /es/ /fr/ 下有真实本地化静态页；quiz 仅 18 个
      精选题有本地化版本。切语言时优先整页跳到对应语言路径（静态 HTML 即
      目标语言，SEO 友好）；其它页面退回旧 ?lang= 热切换。 */
   var HTML_LANG_ATTR = { zh: 'zh-CN', ja: 'ja', de: 'de', es: 'es', fr: 'fr', en: 'en' };
-  var LOCALIZED_QUIZ = ['capitals','christmas','countries','disney','flags','food','harry-potter','human-body','marvel','movies','music','periodic-table','sports','us-presidents','us-states','world-war'];
+  var LOCALIZED_QUIZ = ['capitals','christmas','countries','disney','flags','food','harry-potter','human-body','marvel','movies','music','periodic-table','pokemon','sports','star-wars','us-presidents','us-states','world-war'];
   var LOCALIZED_PATHS = {
     '/': '/', '/battle': '/battle', '/train': '/train',
     '/daily/': '/daily/', '/games/knowledge-duel/lobby/': '/games/knowledge-duel/lobby/',

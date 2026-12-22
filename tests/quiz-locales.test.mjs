@@ -12,7 +12,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.memoryduel.com';
 const SLUGS = [
   'capitals', 'christmas', 'countries', 'disney', 'flags', 'food', 'harry-potter', 'human-body',
-  'marvel', 'movies', 'music', 'periodic-table', 'sports', 'us-presidents', 'us-states', 'world-war',
+  'marvel', 'movies', 'music', 'periodic-table', 'pokemon', 'sports', 'star-wars', 'us-presidents', 'us-states', 'world-war',
 ];
 const LANGS = ['de', 'es', 'fr', 'zh', 'ja'];
 const ALL = ['en', ...LANGS];
@@ -104,7 +104,7 @@ const categoryUrlCount = categoryBlock
   ? [...categoryBlock[0].matchAll(/<loc>([^<]+)<\/loc>/g)].length
   : 0;
 // P1-1（2026-12-22）：普通 topic 页多语版本由 gen-topic-locales.mjs 生成，数量随试点范围变化。
-// 用磁盘上实际存在的 <lang>/quiz/<slug>/ 页面（排除 16 个 featured SLUGS）动态计基线，避免硬编码 URL 数。
+// 用磁盘上实际存在的 <lang>/quiz/<slug>/ 页面（排除 featured SLUGS）动态计基线，避免硬编码 URL 数。
 const featuredSet = new Set(SLUGS);
 let topicLocaleUrlCount = 0;
 for (const l of LANGS) {
@@ -114,7 +114,8 @@ for (const l of LANGS) {
     if (!featuredSet.has(name) && fs.existsSync(p('public', l, 'quiz', name, 'index.html'))) topicLocaleUrlCount++;
   }
 }
-const expectedLocs = 252 + categoryUrlCount + topicLocaleUrlCount;
+const FEATURED_CORE = 252 - 16 * (LANGS.length + 1); // 252 基线 = 核心页 + 16 个 featured topic 的 96 页
+const expectedLocs = FEATURED_CORE + SLUGS.length * (LANGS.length + 1) + categoryUrlCount + topicLocaleUrlCount;
 assert.equal(locs.length, expectedLocs, `sitemap-quiz 应有 ${expectedLocs} 条 URL（252 基线 + ${categoryUrlCount} 分类页 + ${topicLocaleUrlCount} topic 多语页），实际 ${locs.length}`);
 assert.ok(!locs.includes(`${SITE}/quiz/`), 'sitemap-quiz 不应再收录 /quiz/ hub（已由 sitemap.xml 收录 6 语言版本）');
 assert.equal(new Set(locs).size, locs.length, 'sitemap-quiz 存在重复 URL');
@@ -153,7 +154,7 @@ for (const lang of LANGS) {
 // 2026-12-19：题库索引 172 个主题名 + 16 个精选短标题本地化（data/quiz-topic-l10n.json + data-quiz-label）
 const topicL10n = JSON.parse(read('data/quiz-topic-l10n.json'));
 const topicKeys = Object.keys(topicL10n);
-assert.equal(topicKeys.length, 172, `data/quiz-topic-l10n.json 应有 172 个主题，实际 ${topicKeys.length}`);
+assert.equal(topicKeys.length, 174, `data/quiz-topic-l10n.json 应有 174 个主题，实际 ${topicKeys.length}`);
 for (const [slug, rec] of Object.entries(topicL10n)) {
   for (const l of ALL) {
     const v = rec[l];
@@ -182,9 +183,9 @@ for (const lang of ['zh', 'ja', 'de', 'es', 'fr']) {
 // 英文 hub 的 172 个 chip 全部带 data-quiz-label，且 slug 与字典一一对应
 const hub = read('public/quiz/index.html');
 const labels = [...hub.matchAll(/<span data-quiz-label="([a-z0-9-]+)">([^<]*)<\/span>/g)];
-assert.equal(labels.length, 172, `public/quiz/index.html 应有 172 个 data-quiz-label，实际 ${labels.length}`);
+assert.equal(labels.length, 174, `public/quiz/index.html 应有 174 个 data-quiz-label，实际 ${labels.length}`);
 const labelMap = new Map(labels.map((m) => [m[1], m[2]]));
-assert.equal(labelMap.size, 172, 'public/quiz/index.html 存在重复的 data-quiz-label slug');
+assert.equal(labelMap.size, 174, 'public/quiz/index.html 存在重复的 data-quiz-label slug');
 for (const slug of topicKeys) {
   assert.ok(labelMap.has(slug), `public/quiz/index.html 缺 data-quiz-label=${slug}`);
   assert.equal(topicL10n[slug].en, labelMap.get(slug), `quiz-topic-l10n.${slug}.en 应与英文 hub 标签一致`);

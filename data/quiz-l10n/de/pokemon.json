@@ -1,0 +1,322 @@
+{
+ "slug": "pokemon",
+ "title": "Pokémon-Quiz — 22 Fragen über Spiele, Typen und Kreaturen",
+ "desc": "22-Fragen-Pokémon-Quiz über die Spiele, den Anime und die Kreaturen: Starter, Typen, Entwicklungen, Legendäre und Pokédex-Premieren. Jede Antwort mit Erklärung.",
+ "eyebrow": "Videospielquiz",
+ "crumb": "Pokémon",
+ "h1": "Pokémon-Quiz",
+ "intro": [
+  "Pokémon ist eine Reihe, in der fast jeder Pikachu kennt, aber weit weniger sagen können, welchen Typ Gengar hat oder in welcher Region Gold und Silber spielen. Die Lücken sind meist sehr konkret: der Entwickler, das erste Pokémon im Pokédex, der Stein, mit dem sich Evoli entwickelt.",
+  "Dieses Quiz schöpft aus den Hauptspielen und dem seit Langem laufenden Anime, mit ein paar Fragen zur Mobile-Ära. Zweiundzwanzig Fragen über Starter, Typen, Entwicklungen, Legendäre und die Kreaturen, die seit 1996 dabei sind.",
+  "Der Antwortschlüssel unten erklärt jede Antwort, gefolgt von einer Übersicht über die zweiundzwanzig Fragen und kurzen Antworten auf die am häufigsten gestellten Pokémon-Fragen."
+ ],
+ "stats": [
+  "22 Fragen",
+  "jede Antwort erklärt",
+  "8 leicht · 7 mittel · 7 schwer"
+ ],
+ "playHeading": "Mach das Pokémon-Quiz",
+ "coversTitle": "Was dieses Quiz abdeckt",
+ "coversProse": [
+  "Die Fragen bleiben nah an dem, was die Spiele tatsächlich sagen: die Pokédex-Nummern, die Typentabelle und die Entwicklungsmethoden. Wo der Anime von den Spielen abweicht — Ashs Pikachu ist das offensichtlichste Beispiel —, sagt die Frage das ausdrücklich.",
+  "Die falschen Antworten sind echte Pokémon, echte Typen oder echte Items, deshalb belohnt das Quiz Unterscheidungen wie Feuer/Flug gegenüber Feuer/Drache oder Wasserstein gegenüber Donnerstein. Vier Optionen, die alle irgendwo in der Reihe existieren, per Raten zu treffen, gelingt selten."
+ ],
+ "covers": [
+  "Starter und Maskottchen: das Kanto-Trio, Pikachu und Ashs erster Partner.",
+  "Typen und Wechselwirkungen: Elektro gegen Wasser, Gluraks Typ und die Kombination Geist/Gift.",
+  "Entwicklung: Wassersteine, Donnersteine, Pichu und Raichu.",
+  "Spiele und Regionen: Game Freak, Rot und Blau, Johto und Pokémon GO.",
+  "Legendäre und Seltenheiten: Mewtu, Arceus und schillernde Pokémon."
+ ],
+ "faqTitle": "Häufig gestellte Fragen",
+ "faq": [
+  [
+   "Wer hat Pokémon erschaffen?",
+   "Game Freak entwickelte die Spiele, mit Satoshi Tajiri als Erfinder und Regisseur der ursprünglichen Titel. Nintendo verlegt die Reihe und hält die Marke zusammen mit Creatures und Game Freak."
+  ],
+  [
+   "Welches war das erste Pokémon im Pokédex?",
+   "Bisasam, Nummer 001 im Nationalen Pokédex. Es ist außerdem einer der drei Kanto-Starter, neben Glumanda und Schiggy."
+  ],
+  [
+   "Welchen Typ hat Glurak?",
+   "Feuer/Flug. Trotz seines drachenartigen Designs ist Glurak in seiner Standardform kein Drache-Pokémon; nur Mega-Glurak X erhält den Typ Drache."
+  ],
+  [
+   "Wie viele Pokémon gab es in den ursprünglichen Spielen?",
+   "151 in Generation I, von Bisasam bis Mew. Die Zahl überschritt 1.000 mit dem Erscheinen von Karmesin und Purpur."
+  ],
+  [
+   "Wie sieht ein schillerndes Pokémon aus?",
+   "Es hat eine andere Farbe als üblich. Schillernde Pokémon sind seltene Varianten ohne Werteausgleich — der Unterschied ist kosmetisch und vor allem eine Sache des Angebens."
+  ]
+ ],
+ "related": [
+  [
+   "nintendo",
+   "Nintendo",
+   ""
+  ],
+  [
+   "video-games",
+   "Videospiele",
+   ""
+  ],
+  [
+   "animals",
+   "Tiere",
+   ""
+  ],
+  [
+   "fantasy",
+   "Fantasy",
+   ""
+  ]
+ ],
+ "qz_t": "Pokémon-Quiz",
+ "items": [
+  {
+   "q": "Welche Firma entwickelte die ursprünglichen Pokémon-Spiele?",
+   "o": [
+    "Game Freak",
+    "Nintendo",
+    "Square Enix",
+    "Bandai Namco"
+   ],
+   "c": 0,
+   "e": "Game Freak entwickelte 1996 Rot und Grün. Nintendo verlegt die Reihe, und Creatures ist zusammen mit Game Freak Mitinhaber."
+  },
+  {
+   "q": "Welche drei Pokémon sind die Starter in Kanto?",
+   "o": [
+    "Chelast, Panflam und Plinfa",
+    "Geckarbor, Flemmli und Hydropi",
+    "Endivie, Feurigel und Karnimani",
+    "Bisasam, Glumanda und Schiggy"
+   ],
+   "c": 3,
+   "e": "Die Kanto-Starter sind Pflanze, Feuer und Wasser: Bisasam, Glumanda und Schiggy. Die anderen Trios stammen aus Johto, Hoenn und Sinnoh."
+  },
+  {
+   "q": "Welchen Typ hat Pikachu?",
+   "o": [
+    "Normal",
+    "Feuer",
+    "Elektro",
+    "Fee"
+   ],
+   "c": 2,
+   "e": "Pikachu ist vom Typ Elektro. In jedem Spiel war es rein Elektro, auch in seiner Gigadynamax-Form."
+  },
+  {
+   "q": "Welches Pokémon ist Nummer 001 im Nationalen Pokédex?",
+   "o": [
+    "Mew",
+    "Glumanda",
+    "Bisasam",
+    "Pikachu"
+   ],
+   "c": 2,
+   "e": "Bisasam eröffnet den Nationalen Pokédex, gefolgt von Bisaknosp und Bisaflor. Mew schließt die ursprüngliche Generation-I-Liste bei 151 ab."
+  },
+  {
+   "q": "Wie viele Pokémon wurden in Generation I eingeführt?",
+   "o": [
+    "151",
+    "251",
+    "100",
+    "386"
+   ],
+   "c": 0,
+   "e": "151, von Bisasam bis Mew. Generation II fügte 100 weitere hinzu, sodass es 251 wurden, und Generation III brachte die Zahl auf 386."
+  },
+  {
+   "q": "Mit welchem Item fängt man ein wildes Pokémon?",
+   "o": [
+    "Trank",
+    "Sonderbonbon",
+    "Beleber",
+    "Pokéball"
+   ],
+   "c": 3,
+   "e": "Mit einem Pokéball. Tränke stellen KP wieder her, Beleber beleben ein besiegtes Pokémon wieder, und Sonderbonbons erhöhen sein Level um eins."
+  },
+  {
+   "q": "Zu welchem Pokémon entwickelt sich Pikachu?",
+   "o": [
+    "Pichu",
+    "Raichu",
+    "Elektek",
+    "Blitza"
+   ],
+   "c": 1,
+   "e": "Pikachu entwickelt sich mit einem Donnerstein zu Raichu. Pichu ist die kleinere Vorentwicklung, die in Generation II eingeführt wurde."
+  },
+  {
+   "q": "Was ist Ashs erstes Pokémon im Anime?",
+   "o": [
+    "Pikachu",
+    "Schiggy",
+    "Bisasam",
+    "Glumanda"
+   ],
+   "c": 0,
+   "e": "Pikachu, nachdem Ash zu spät in Professor Eichs Labor kommt und die anderen Starter schon vergeben sind. Pikachu weigert sich zunächst, in seinem Pokéball zu bleiben."
+  },
+  {
+   "q": "Welcher Typ ist stark gegen Wasser-Pokémon?",
+   "o": [
+    "Gestein",
+    "Elektro",
+    "Stahl",
+    "Feuer"
+   ],
+   "c": 1,
+   "e": "Elektro-Attacken sind sehr effektiv gegen Wasser. Feuer und Gestein sind schwach gegen Wasser, und Stahl nimmt neutralen Schaden."
+  },
+  {
+   "q": "Welchen Typ hat Gengar?",
+   "o": [
+    "Unlicht/Geist",
+    "Psycho",
+    "Geist/Fee",
+    "Geist/Gift"
+   ],
+   "c": 3,
+   "e": "Gengar ist Geist/Gift, die letzte Entwicklung von Nebulak und Alpollo. In keiner offiziellen Form hat es den Typ Fee."
+  },
+  {
+   "q": "Welches Pokémon ist das Maskottchen der Pokémon-Reihe?",
+   "o": [
+    "Pummeluff",
+    "Pikachu",
+    "Bisasam",
+    "Glurak"
+   ],
+   "c": 1,
+   "e": "Pikachu. Es ziert das Cover von Pokémon Gelb und ist seit dem frühen Anime das Gesicht der Reihe."
+  },
+  {
+   "q": "Welche Region ist der Schauplatz von Pokémon Gold, Silber und Kristall?",
+   "o": [
+    "Johto",
+    "Sinnoh",
+    "Kanto",
+    "Hoenn"
+   ],
+   "c": 0,
+   "e": "Johto, die mit Kanto verbundene Region. Hoenn ist der Schauplatz von Rubin, Saphir und Smaragd, Sinnoh von Diamant, Perl und Platin."
+  },
+  {
+   "q": "Welches Pokémon ist die Vorentwicklung von Pikachu?",
+   "o": [
+    "Raichu",
+    "Pichu",
+    "Plusle",
+    "Elekid"
+   ],
+   "c": 1,
+   "e": "Pichu, eingeführt in Generation II. Es entwickelt sich zu Pikachu, wenn seine Freundschaft hoch genug ist."
+  },
+  {
+   "q": "Welches Pokémon wird der Ursprung genannt und soll die Pokémon-Welt erschaffen haben?",
+   "o": [
+    "Arceus",
+    "Mew",
+    "Dialga",
+    "Jirachi"
+   ],
+   "c": 0,
+   "e": "Arceus, eingeführt in Generation IV, ist im Pokédex als der Ursprung bekannt. Mew soll die DNA aller Pokémon enthalten."
+  },
+  {
+   "q": "Welcher Stein entwickelt Evoli zu Aquana?",
+   "o": [
+    "Blattstein",
+    "Wasserstein",
+    "Donnerstein",
+    "Feuerstein"
+   ],
+   "c": 1,
+   "e": "Ein Wasserstein macht Evoli zu Aquana. Ein Donnerstein ergibt Blitza, ein Feuerstein Flamara."
+  },
+  {
+   "q": "Welchen Typ hat Glurak?",
+   "o": [
+    "Feuer/Flug",
+    "Feuer/Drache",
+    "Feuer",
+    "Drache/Flug"
+   ],
+   "c": 0,
+   "e": "Glurak ist Feuer/Flug. Sein Design ähnelt einem Drachen, aber den Typ Drache hat nur Mega-Glurak X."
+  },
+  {
+   "q": "Welches Team ist der Hauptantagonist der ursprünglichen Kanto-Spiele?",
+   "o": [
+    "Team Galaktik",
+    "Team Magma",
+    "Team Aqua",
+    "Team Rocket"
+   ],
+   "c": 3,
+   "e": "Team Rocket unter Giovanni. Team Aqua und Team Magma treten in Hoenn auf, Team Galaktik in Sinnoh."
+  },
+  {
+   "q": "In welchem Jahr kam Pokémon GO heraus?",
+   "o": [
+    "2018",
+    "2014",
+    "2013",
+    "2016"
+   ],
+   "c": 3,
+   "e": "Pokémon GO startete im Juli 2016, entwickelt von Niantic. Es war eines der ersten großen Mobile-Spiele, die auf Standortverfolgung setzten."
+  },
+  {
+   "q": "Welches Item erhöht die Erfahrung, die das Pokémon erhält, das es trägt?",
+   "o": [
+    "Glücks-Ei",
+    "Sonderbonbon",
+    "EP-Teiler",
+    "Sanftglocke"
+   ],
+   "c": 0,
+   "e": "Das Glücks-Ei erhöht den Erfahrungsgewinn in den meisten Generationen um 50 %. Der EP-Teiler verteilt die Erfahrung stattdessen auf das ganze Team."
+  },
+  {
+   "q": "Welches dieser Pokémon ist ein Legendäres Pokémon aus Generation I?",
+   "o": [
+    "Garados",
+    "Relaxo",
+    "Mewtu",
+    "Dragoran"
+   ],
+   "c": 2,
+   "e": "Mewtu, Nummer 150, aus Mews DNA erschaffen. Relaxo und Dragoran sind stark, aber nicht legendär, und Garados entwickelt sich aus Karpador."
+  },
+  {
+   "q": "Welches Pokémon folgt dem Spieler in Pokémon Gelb überall hin?",
+   "o": [
+    "Pikachu",
+    "Evoli",
+    "Glumanda",
+    "Bisasam"
+   ],
+   "c": 0,
+   "e": "Pikachu, der Starter von Gelb, läuft hinter dem Spieler her. In Let's Go können je nach Edition Pikachu oder Evoli dasselbe tun."
+  },
+  {
+   "q": "Wie unterscheidet sich ein schillerndes Pokémon von einem normalen?",
+   "o": [
+    "Es kann sich nicht entwickeln",
+    "Es hat höhere Werte",
+    "Seine Farbe ist anders",
+    "Es hat einen zusätzlichen Typ"
+   ],
+   "c": 2,
+   "e": "Schillernde Pokémon sind seltene Farbvarianten mit identischen Werten. Die Chance lag ursprünglich bei 1 zu 8192 und wurde in späteren Spielen erhöht."
+  }
+ ],
+ "lang": "de"
+}

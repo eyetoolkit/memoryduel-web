@@ -1,0 +1,323 @@
+{
+  "slug": "star-wars",
+  "title": "Cuestionario de Star Wars — 22 preguntas sobre películas, personajes y lore",
+  "desc": "Cuestionario de Star Wars de 22 preguntas sobre la trilogía original, las precuelas y las series de Disney+: personajes, planetas, naves y las frases que todos citan. Todas las respuestas, explicadas.",
+  "eyebrow": "quiz de cine",
+  "crumb": "Star Wars",
+  "h1": "Quiz de Star Wars",
+  "intro": [
+    "La trivia de Star Wars tiene un don especial para pillar a la gente con nombres que ha oído cien veces: la nave, el planeta desértico, el cazarrecompensas, la luna. Imaginarse una escena no es lo mismo que acertar la respuesta entre cuatro opciones.",
+    "Este cuestionario abarca la trilogía original, las precuelas y las series de Disney+, con la película de 1977 que lo empezó todo en el centro. Veintidós preguntas sobre personajes, planetas, naves, armas y algunas frases que se han instalado en el idioma.",
+    "La clave de respuestas completa está debajo del cuestionario, seguida de lo que cubren las veintidós preguntas y respuestas breves a las preguntas sobre Star Wars que la gente hace más a menudo."
+  ],
+  "stats": [
+    "22 preguntas",
+    "todas las respuestas explicadas",
+    "cine y ciencia ficción"
+  ],
+  "playHeading": "Haz el cuestionario de Star Wars",
+  "coversTitle": "Qué cubre este cuestionario",
+  "coversProse": [
+    "Casi todo lo que hay aquí se puede responder viendo las propias películas. Una o dos preguntas se adentran en la historia de la producción —quién dirigió la película de 1977, el actor que pidió un color concreto de sable de luz, los orígenes del cazarrecompensas—, porque esas historias forman parte de cómo se recuerda la saga.",
+    "Cada opción incorrecta es una respuesta real de otro rincón de la galaxia, así que la eliminación solo funciona si sabes qué planeta es cuál. La clave de respuestas explica por qué la opción correcta lo es, en vez de limitarse a nombrarla."
+  ],
+  "covers": [
+    "Las películas: Una nueva esperanza, El Imperio contraataca, El retorno del Jedi, las precuelas y las secuelas.",
+    "Personajes: Luke, Leia, Han, Chewbacca, Obi-Wan, Yoda, Darth Vader y los cazarrecompensas.",
+    "Planetas y lugares: Tatooine, Endor, Dagobah, Hoth, Jakku y la Estrella de la Muerte.",
+    "Naves y armas: el Halcón Milenario, los sables de luz y las películas que los hicieron famosos.",
+    "Datos de la franquicia: quién dirigió la película de 1977, quién lidera a los mandalorianos y los actores detrás de los papeles icónicos."
+  ],
+  "faqTitle": "Preguntas frecuentes",
+  "faq": [
+    [
+      "¿Qué película de Star Wars se estrenó primero?",
+      "Star Wars, estrenada en 1977 y retitulada más tarde Episodio IV – Una nueva esperanza. Fue la primera película rodada aunque ocupe el centro de la cronología de la historia."
+    ],
+    [
+      "¿Quién dirigió la Star Wars original?",
+      "George Lucas la escribió y dirigió en 1977. También dirigió las precuelas, mientras que El Imperio contraataca y El retorno del Jedi fueron dirigidas por Irvin Kershner y Richard Marquand."
+    ],
+    [
+      "¿Cómo se llama la nave de Han Solo?",
+      "El Halcón Milenario, un carguero ligero YT-1300. Han lo ganó a Lando Calrissian en una partida de cartas, un detalle que las películas mencionan más de lo que muestran."
+    ],
+    [
+      "¿Quién es el padre de Luke Skywalker?",
+      "Anakin Skywalker, que se convierte en Darth Vader. La revelación llega en El Imperio contraataca, dos películas después de que se mencione por primera vez a Anakin."
+    ],
+    [
+      "¿De qué especie es Chewbacca?",
+      "Un wookiee, del planeta Kashyyyk. Los wookiees son altos y fuertes, y Chewie lleva un lanzarrayos construido con tecnología wookiee."
+    ]
+  ],
+  "related": [
+    [
+      "sci-fi",
+      "Ciencia ficción",
+      ""
+    ],
+    [
+      "movies",
+      "Películas",
+      "20 preguntas"
+    ],
+    [
+      "film",
+      "Cine",
+      ""
+    ],
+    [
+      "space",
+      "Espacio",
+      ""
+    ]
+  ],
+  "qz_t": "Quiz de Star Wars",
+  "items": [
+    {
+      "q": "¿Qué película de Star Wars se estrenó primero?",
+      "o": [
+        "La amenaza fantasma",
+        "Star Wars (Una nueva esperanza)",
+        "El Imperio contraataca",
+        "El retorno del Jedi"
+      ],
+      "c": 1,
+      "e": "Star Wars se estrenó en 1977 y más tarde se retituló Episodio IV – Una nueva esperanza. Fue la primera película rodada, aunque ocupa el centro de la cronología de la historia."
+    },
+    {
+      "q": "¿Cómo se llama la nave de Han Solo?",
+      "o": [
+        "Slave I",
+        "El Crepúsculo",
+        "El Halcón Milenario",
+        "Rojo Cinco"
+      ],
+      "c": 2,
+      "e": "El Halcón Milenario es un carguero ligero YT-1300. Slave I pertenece a Boba Fett, y Rojo Cinco es el indicativo que usa Luke en la carrera por la trinchera de la Estrella de la Muerte."
+    },
+    {
+      "q": "¿Qué arma usa un jedi?",
+      "o": [
+        "Bastón eléctrico",
+        "Sable de luz",
+        "Lanzarrayos wookiee",
+        "Pistola bláster"
+      ],
+      "c": 1,
+      "e": "Un sable de luz es una hoja de plasma impulsada por un cristal kyber. Los blásters son comunes, pero el sable de luz es el arma de los jedi y los sith."
+    },
+    {
+      "q": "¿Quién es el padre de Luke Skywalker?",
+      "o": [
+        "Obi-Wan Kenobi",
+        "Han Solo",
+        "Anakin Skywalker",
+        "El emperador Palpatine"
+      ],
+      "c": 2,
+      "e": "Anakin Skywalker es el padre de Luke y se convierte en Darth Vader. La revelación llega en El Imperio contraataca."
+    },
+    {
+      "q": "¿De qué especie es Chewbacca?",
+      "o": [
+        "Ewok",
+        "Toydariano",
+        "Gungan",
+        "Wookiee"
+      ],
+      "c": 3,
+      "e": "Chewbacca es un wookiee de Kashyyyk. Los ewoks viven en Endor, los gungan son de Naboo y los toydarianos como Watto pueden volar."
+    },
+    {
+      "q": "¿En qué planeta desértico crece Luke Skywalker?",
+      "o": [
+        "Hoth",
+        "Jakku",
+        "Tatooine",
+        "Dagobah"
+      ],
+      "c": 2,
+      "e": "Luke crece en Tatooine con sus tíos, Beru y Owen Lars. Jakku es el planeta desértico de Rey en El despertar de la Fuerza."
+    },
+    {
+      "q": "¿Quién entrena a Luke en el planeta pantanoso de Dagobah?",
+      "o": [
+        "Qui-Gon Jinn",
+        "Obi-Wan Kenobi",
+        "Yoda",
+        "Mace Windu"
+      ],
+      "c": 2,
+      "e": "Yoda, el anciano maestro jedi. Obi-Wan entrena brevemente a Luke durante el viaje desde Tatooine, pero muere antes de que lleguen a Dagobah."
+    },
+    {
+      "q": "¿A qué organización pertenecen los soldados de asalto?",
+      "o": [
+        "Los mandalorianos",
+        "La Alianza Rebelde",
+        "El Imperio Galáctico",
+        "La Federación de Comercio"
+      ],
+      "c": 2,
+      "e": "Los soldados de asalto son los militares de armadura blanca del Imperio Galáctico. La Federación de Comercio es la fuerza de bloqueo de la era de las precuelas."
+    },
+    {
+      "q": "¿Qué le revela Darth Vader a Luke durante su duelo en El Imperio contraataca?",
+      "o": [
+        "Que Obi-Wan sigue vivo",
+        "Que él es el padre de Luke",
+        "Que Leia es la hermana gemela de Luke",
+        "Que Luke es un clon"
+      ],
+      "c": 1,
+      "e": "«No, yo soy tu padre» es una de las frases más citadas del cine. La revelación de que Leia es su hermana gemela llega después, en El retorno del Jedi."
+    },
+    {
+      "q": "¿Qué luna boscosa es el hogar de los ewoks?",
+      "o": [
+        "Yavin 4",
+        "Hoth",
+        "Naboo",
+        "Endor"
+      ],
+      "c": 3,
+      "e": "Endor. La batalla en la luna y a su alrededor ocupa el tercer acto de El retorno del Jedi, mientras que Yavin 4 es la base rebelde en Una nueva esperanza."
+    },
+    {
+      "q": "¿Quién es el villano principal que maneja los hilos de la trilogía de las precuelas?",
+      "o": [
+        "Palpatine",
+        "El conde Dooku",
+        "Darth Maul",
+        "El general Grievous"
+      ],
+      "c": 0,
+      "e": "Sheev Palpatine, también conocido como Darth Sidious, es el señor sith detrás de las Guerras Clon y más tarde se convierte en emperador."
+    },
+    {
+      "q": "¿Cuál es el nombre de nacimiento de Darth Vader?",
+      "o": [
+        "Jacen Syndulla",
+        "Anakin Skywalker",
+        "Ben Kenobi",
+        "Galen Erso"
+      ],
+      "c": 1,
+      "e": "Anakin Skywalker, nacido en Tatooine. Darth Vader es el nombre sith que adopta tras pasarse al lado oscuro."
+    },
+    {
+      "q": "¿A qué princesa rescata Luke en Una nueva esperanza?",
+      "o": [
+        "Ahsoka Tano",
+        "Rey",
+        "Padmé Amidala",
+        "La princesa Leia"
+      ],
+      "c": 3,
+      "e": "La princesa Leia Organa, prisionera en la Estrella de la Muerte. Padmé Amidala es la madre de Luke en la trilogía de las precuelas."
+    },
+    {
+      "q": "¿Qué dos droides acompañan a Luke en su viaje?",
+      "o": [
+        "R4-P17 y R5-D4",
+        "K-2SO y Chopper",
+        "C-3PO y R2-D2",
+        "BB-8 y R5-D4"
+      ],
+      "c": 2,
+      "e": "C-3PO, un droide de protocolo, y R2-D2, un droide astromecánico. BB-8 pertenece a la trilogía de las secuelas y K-2SO a Rogue One."
+    },
+    {
+      "q": "¿Qué le da Obi-Wan Kenobi a Luke en Una nueva esperanza?",
+      "o": [
+        "Un rifle bláster",
+        "Los planos de la Estrella de la Muerte",
+        "El sable de luz de su padre",
+        "Un mapa a Yavin 4"
+      ],
+      "c": 2,
+      "e": "El sable de luz de Anakin, que Obi-Wan guardó a salvo durante años. Luke lo pierde más tarde en El Imperio contraataca y reaparece en la trilogía de las secuelas."
+    },
+    {
+      "q": "¿Cómo se llama la estación espacial del Imperio capaz de destruir planetas?",
+      "o": [
+        "El Ejecutor",
+        "La Base Starkiller",
+        "La Estrella de la Muerte",
+        "La Malevolencia"
+      ],
+      "c": 2,
+      "e": "La Estrella de la Muerte. La Base Starkiller es el arma posterior de la Primera Orden en El despertar de la Fuerza, y el Ejecutor es el buque insignia de Darth Vader."
+    },
+    {
+      "q": "¿Cómo se llama la rebelión contra el Imperio?",
+      "o": [
+        "La Federación de Comercio",
+        "La Primera Orden",
+        "El Senado Galáctico",
+        "La Alianza Rebelde"
+      ],
+      "c": 3,
+      "e": "La Alianza para Restaurar la República, llamada normalmente Alianza Rebelde. La Federación de Comercio es la fuerza de bloqueo de la era de las precuelas y la Primera Orden surge tras la caída del Imperio."
+    },
+    {
+      "q": "¿Quién dirigió la película original de Star Wars de 1977?",
+      "o": [
+        "Steven Spielberg",
+        "Irvin Kershner",
+        "George Lucas",
+        "Ridley Scott"
+      ],
+      "c": 2,
+      "e": "George Lucas. Irvin Kershner dirigió El Imperio contraataca y Richard Marquand dirigió El retorno del Jedi."
+    },
+    {
+      "q": "En The Mandalorian, ¿cómo se llama realmente el mandaloriano?",
+      "o": [
+        "Paz Vizsla",
+        "Din Djarin",
+        "Cobb Vanth",
+        "Boba Fett"
+      ],
+      "c": 1,
+      "e": "Din Djarin. El niño al que protege es Grogu, al que los espectadores pronto apodaron Baby Yoda."
+    },
+    {
+      "q": "¿Quién es la chatarrera que se convierte en la jedi central de la trilogía de las secuelas?",
+      "o": [
+        "Rey",
+        "Maz Kanata",
+        "Ahsoka Tano",
+        "Jyn Erso"
+      ],
+      "c": 0,
+      "e": "Rey, interpretada por Daisy Ridley, aparece por primera vez en El despertar de la Fuerza. Jyn Erso es la protagonista de Rogue One."
+    },
+    {
+      "q": "¿Qué jedi empuña un sable de luz morado en las películas de las precuelas?",
+      "o": [
+        "Anakin Skywalker",
+        "Qui-Gon Jinn",
+        "Mace Windu",
+        "Obi-Wan Kenobi"
+      ],
+      "c": 2,
+      "e": "Mace Windu, interpretado por Samuel L. Jackson. Pidió una hoja morada para poder distinguirse en las batallas en grupo; la de Anakin es azul y luego roja de sith."
+    },
+    {
+      "q": "¿Qué cazarrecompensas entrega a Han Solo a Jabba el Hutt en El Imperio contraataca?",
+      "o": [
+        "Dengar",
+        "IG-88",
+        "Bossk",
+        "Boba Fett"
+      ],
+      "c": 3,
+      "e": "Boba Fett, a los mandos de la nave Slave I. El ataque de los clones revela que es un clon sin modificar de Jango Fett."
+    }
+  ],
+  "about": "Películas y lore de Star Wars",
+  "lang": "es"
+}

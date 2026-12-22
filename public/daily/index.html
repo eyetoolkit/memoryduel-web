@@ -242,6 +242,9 @@
   }
   </style>
   <link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+  <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
+  <link rel="stylesheet" href="/css/consent-md.css?v=md1">
+  <script src="/shared/analytics.js?v=ph0-1" defer></script>
   <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
 </head>
 <body>
@@ -327,9 +330,14 @@
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span id="kdShareTxt" data-i18n-static="daily.share">Share result</span>
       </button>
+      <button class="kd-btn ghost" type="button" id="kdCard" disabled>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span id="kdCardTxt">Share card</span>
+      </button>
       <button class="kd-btn ghost" type="button" id="kdRetry" hidden data-i18n="daily.retry_submit">Retry submit</button>
       <a class="kd-btn ghost" href="/games/knowledge-duel/lobby/" id="kdDuelBtn" data-i18n="daily.duel">Play a duel</a>
     </div>
+    <canvas id="kdCardCanvas" width="1200" height="630" hidden aria-hidden="true"></canvas>
     <p class="kd-note" id="kdNextNote"></p>
 
     <div class="kd-review" id="kdReviewWrap" hidden>
@@ -353,6 +361,7 @@
   <span>MemoryDuel · <a href="/" data-i18n="nav.home">home</a> · <a href="/games/knowledge-duel/lobby/" data-i18n="daily.foot_duel">duel</a> · <a href="/membership/" data-i18n="daily.foot_scoring">scoring</a> · <a href="/quiz/" data-i18n="daily.foot_quizzes">quizzes</a></span>
 </footer>
 
+<script src="/shared/share-card.js?v=1"></script>
 <script>
 (function () {
   'use strict';
@@ -651,6 +660,7 @@
       $('kdCoins').hidden = true;
       $('kdReviewWrap').hidden = true;
       $('kdShare').disabled = true;
+      $('kdCard').disabled = true;
       // 答案还在 localStorage 草稿里，重试不需要重做整局
       $('kdRetry').hidden = false;
     });
@@ -708,6 +718,8 @@
 
     $('kdShare').disabled = false;
     $('kdShareTxt').textContent = K('share', 'Share result');
+    $('kdCard').disabled = false;
+    $('kdCardTxt').textContent = K('card', 'Share card');
     paintCoins(r);
     $('kdNextNote').textContent = r.replayed ? K('done_today', 'Already submitted today. See you tomorrow.')
       : K('next', 'New set at 00:00 UTC — come back to keep the streak.');
@@ -762,7 +774,40 @@
       + ' · ' + (r.score || 0) + ' ' + K('pts', 'pts')
       + (S.streak ? ' · 🔥' + S.streak : '') + '\n'
       + rows.join('\n') + '\n'
-      + 'https://www.memoryduel.com/daily/';
+      + 'https://www.memoryduel.com/daily/?ref=share';
+  }
+
+  /* 分享卡（PNG 1200x630，复用 /shared/share-card.js 引擎） */
+  function buildShareCard() {
+    var r = S.result || {};
+    var total = S.questions.length || 10;
+    var correct = r.correct || 0;
+    var score = r.score || 0;
+    var lines = [];
+    if (S.streak > 0) lines.push('🔥 ' + S.streak + ' ' + K('streak_days', 'day streak'));
+    lines.push('⭐ ' + score + ' ' + K('pts', 'pts'));
+    if (S.no) lines.push('#' + S.no + (S.date ? ' · ' + S.date : ''));
+    return {
+      game: 'daily-challenge',
+      icon: '🧠',
+      gameName: K('card_game', 'Daily Challenge'),
+      title: correct + ' / ' + total,
+      subtitle: K('card_sub', 'MemoryDuel Daily'),
+      badge: S.streak > 0 ? { icon: '🔥', text: S.streak + ' ' + K('badge_streak', 'DAY STREAK') } : null,
+      cta: K('card_cta', 'Same ten questions for everyone — can you beat your streak?'),
+      metaLines: lines,
+      url: 'www.memoryduel.com/daily/'
+    };
+  }
+  function doCard() {
+    if (!window.ShareCard) { doShare(); return; }
+    try {
+      var cv = $('kdCardCanvas');
+      window.ShareCard.renderCard(cv, buildShareCard(), 'memory');
+      window.ShareCard.downloadCard(cv, 'memoryduel-daily-' + (S.no || 'today') + '.png', 'memory');
+      $('kdCardTxt').textContent = K('card_done', 'Saved');
+      setTimeout(function () { $('kdCardTxt').textContent = K('card', 'Share card'); }, 1800);
+    } catch (e) { doShare(); }
   }
 
   function doShare() {
@@ -772,7 +817,7 @@
       setTimeout(function () { $('kdShareTxt').textContent = K('share', 'Share result'); }, 1800);
     };
     if (navigator.share) {
-      navigator.share({ text: text, url: 'https://www.memoryduel.com/daily/' }).then(done).catch(function () {
+      navigator.share({ text: text, url: 'https://www.memoryduel.com/daily/?ref=share' }).then(done).catch(function () {
         copyFallback(text, done);
       });
       return;
@@ -809,6 +854,7 @@
     startRun(null);
   });
   $('kdShare').addEventListener('click', doShare);
+  $('kdCard').addEventListener('click', doCard);
   $('kdRetry').addEventListener('click', function () {
     $('kdRetry').hidden = true;
     finish();

@@ -406,7 +406,7 @@ const byQid = new Map(corpus.items.map((it) => [it.qid, it]));
 const files = fs.readdirSync(SPEC_DIR).filter((f) => f.endsWith('.json')).sort();
 // 展示顺序按搜索量排，不按字母排（字母序会把食物排在元素周期表前面）
 const ORDER = [
-  'movies', 'christmas', 'countries', 'flags', 'capitals', 'marvel', 'disney', 'harry-potter',
+  'movies', 'christmas', 'countries', 'flags', 'capitals', 'marvel', 'disney', 'harry-potter', 'star-wars', 'pokemon',
   'us-states', 'us-presidents', 'sports', 'music', 'periodic-table', 'human-body', 'world-war', 'food',
 ];
 const specs = files

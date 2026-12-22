@@ -1,0 +1,323 @@
+{
+  "slug": "pokemon",
+  "title": "Cuestionario de Pokémon — 22 preguntas sobre juegos, tipos y criaturas",
+  "desc": "Cuestionario de Pokémon de 22 preguntas sobre los juegos, el anime y las criaturas: iniciales, tipos, evoluciones, legendarios y los primeros de la Pokédex. Todas las respuestas, explicadas.",
+  "eyebrow": "quiz de videojuegos",
+  "crumb": "Pokémon",
+  "h1": "Quiz de Pokémon",
+  "intro": [
+    "Pokémon es una franquicia en la que casi todo el mundo conoce a Pikachu y muchos menos saben de qué tipo es Gengar o en qué región transcurren Oro y Plata. Los huecos suelen ser concretos: la desarrolladora, el primer Pokémon de la Pokédex, la piedra que hace evolucionar a Eevee.",
+    "Este cuestionario se basa en los juegos de la serie principal y en el anime de larga trayectoria, con un par de preguntas sobre la era móvil. Veintidós preguntas sobre iniciales, tipos, evoluciones, legendarios y las criaturas que acompañan a la serie desde 1996.",
+    "La clave de respuestas de abajo explica cada respuesta, seguida de lo que cubren las veintidós preguntas y respuestas breves a las preguntas sobre Pokémon que la gente hace más a menudo."
+  ],
+  "stats": [
+    "22 preguntas",
+    "todas las respuestas explicadas",
+    "videojuegos y anime"
+  ],
+  "playHeading": "Haz el cuestionario de Pokémon",
+  "coversTitle": "Qué cubre este cuestionario",
+  "coversProse": [
+    "Las preguntas se mantienen cerca de lo que dicen los juegos: los números de la Pokédex, la tabla de tipos y los métodos de evolución. Cuando el anime difiere de los juegos —el caso obvio es el Pikachu de Ash—, la pregunta lo dice explícitamente.",
+    "Las respuestas incorrectas son Pokémon, tipos u objetos reales, así que el cuestionario premia conocer distinciones como Fuego/Volador frente a Fuego/Dragón, o una Piedra Agua frente a una Piedra Trueno. Adivinar entre cuatro opciones que existen todas en la serie rara vez funciona."
+  ],
+  "covers": [
+    "Iniciales y mascotas: el trío de Kanto, Pikachu y el primer compañero de Ash.",
+    "Tipos y enfrentamientos: Eléctrico contra Agua, el tipo de Charizard y la combinación Fantasma/Veneno.",
+    "Evolución: Piedras Agua, Piedras Trueno, Pichu y Raichu.",
+    "Juegos y regiones: Game Freak, Rojo y Azul, Johto y Pokémon GO.",
+    "Legendarios y rarezas: Mewtwo, Arceus y los Pokémon variocolor."
+  ],
+  "faqTitle": "Preguntas frecuentes",
+  "faq": [
+    [
+      "¿Quién creó Pokémon?",
+      "Game Freak desarrolló los juegos, con Satoshi Tajiri como creador y director de los títulos originales. Nintendo publica la serie y comparte la marca con Creatures y Game Freak."
+    ],
+    [
+      "¿Cuál fue el primer Pokémon de la Pokédex?",
+      "Bulbasaur, el número 001 de la Pokédex Nacional. También es uno de los tres Pokémon iniciales de Kanto, junto a Charmander y Squirtle."
+    ],
+    [
+      "¿De qué tipo es Charizard?",
+      "Fuego/Volador. A pesar de su diseño de dragón, Charizard no es de tipo Dragón en su forma estándar; solo Mega Charizard X gana el tipo Dragón."
+    ],
+    [
+      "¿Cuántos Pokémon había en los juegos originales?",
+      "151 en la Generación I, de Bulbasaur a Mew. La cifra superó los 1000 con el lanzamiento de Escarlata y Púrpura."
+    ],
+    [
+      "¿Cómo es un Pokémon variocolor?",
+      "Tiene un color distinto del habitual. Los Pokémon variocolor son variantes poco frecuentes sin ventaja en las estadísticas: la diferencia es estética y sobre todo un motivo de orgullo."
+    ]
+  ],
+  "related": [
+    [
+      "nintendo",
+      "Nintendo",
+      ""
+    ],
+    [
+      "video-games",
+      "Videojuegos",
+      ""
+    ],
+    [
+      "animals",
+      "Animales",
+      ""
+    ],
+    [
+      "fantasy",
+      "Fantasía",
+      ""
+    ]
+  ],
+  "qz_t": "Quiz de Pokémon",
+  "items": [
+    {
+      "q": "¿Qué compañía desarrolló los primeros videojuegos de Pokémon?",
+      "o": [
+        "Game Freak",
+        "Nintendo",
+        "Square Enix",
+        "Bandai Namco"
+      ],
+      "c": 0,
+      "e": "Game Freak desarrolló Rojo y Verde en 1996. Nintendo publica la serie y Creatures la comparte con Game Freak."
+    },
+    {
+      "q": "¿Cuáles son los tres Pokémon iniciales de Kanto?",
+      "o": [
+        "Turtwig, Chimchar y Piplup",
+        "Treecko, Torchic y Mudkip",
+        "Chikorita, Cyndaquil y Totodile",
+        "Bulbasaur, Charmander y Squirtle"
+      ],
+      "c": 3,
+      "e": "Los iniciales de Kanto son Planta, Fuego y Agua: Bulbasaur, Charmander y Squirtle. Los otros tríos proceden de Johto, Hoenn y Sinnoh."
+    },
+    {
+      "q": "¿De qué tipo es Pikachu?",
+      "o": [
+        "Normal",
+        "Fuego",
+        "Eléctrico",
+        "Hada"
+      ],
+      "c": 2,
+      "e": "Pikachu es de tipo Eléctrico. Ha sido de tipo Eléctrico puro en todos los juegos, incluida su forma Gigamax."
+    },
+    {
+      "q": "¿Qué Pokémon es el número 001 de la Pokédex Nacional?",
+      "o": [
+        "Mew",
+        "Charmander",
+        "Bulbasaur",
+        "Pikachu"
+      ],
+      "c": 2,
+      "e": "Bulbasaur abre la Pokédex Nacional, seguido de Ivysaur y Venusaur. Mew cierra la lista original de la Generación I en el 151."
+    },
+    {
+      "q": "¿Cuántos Pokémon se introdujeron en la Generación I?",
+      "o": [
+        "151",
+        "251",
+        "100",
+        "386"
+      ],
+      "c": 0,
+      "e": "151, de Bulbasaur a Mew. La Generación II añadió 100 más hasta 251, y la Generación III elevó el total a 386."
+    },
+    {
+      "q": "¿Qué objeto se usa para atrapar a un Pokémon salvaje?",
+      "o": [
+        "Poción",
+        "Caramelo Raro",
+        "Revivir",
+        "Poké Ball"
+      ],
+      "c": 3,
+      "e": "Una Poké Ball. Las Pociones restauran PS, los Revivir devuelven a la vida a un Pokémon debilitado y los Caramelos Raros le suben un nivel."
+    },
+    {
+      "q": "¿En qué Pokémon evoluciona Pikachu?",
+      "o": [
+        "Pichu",
+        "Raichu",
+        "Electabuzz",
+        "Jolteon"
+      ],
+      "c": 1,
+      "e": "Pikachu evoluciona a Raichu con una Piedra Trueno. Pichu es la preevolución más pequeña introducida en la Generación II."
+    },
+    {
+      "q": "¿Cuál es el primer Pokémon de Ash Ketchum en el anime?",
+      "o": [
+        "Pikachu",
+        "Squirtle",
+        "Bulbasaur",
+        "Charmander"
+      ],
+      "c": 0,
+      "e": "Pikachu, después de que Ash llegue tarde al laboratorio del profesor Oak y los otros iniciales ya estén escogidos. Al principio Pikachu se niega a quedarse dentro de su Poké Ball."
+    },
+    {
+      "q": "¿Qué tipo es fuerte contra los Pokémon de tipo Agua?",
+      "o": [
+        "Roca",
+        "Eléctrico",
+        "Acero",
+        "Fuego"
+      ],
+      "c": 1,
+      "e": "Los ataques de tipo Eléctrico son muy eficaces contra Agua. Fuego y Roca son débiles contra Agua, y Acero recibe daño neutro."
+    },
+    {
+      "q": "¿De qué tipo es Gengar?",
+      "o": [
+        "Siniestro/Fantasma",
+        "Psíquico",
+        "Fantasma/Hada",
+        "Fantasma/Veneno"
+      ],
+      "c": 3,
+      "e": "Gengar es Fantasma/Veneno, la evolución final de Gastly y Haunter. No tiene el tipo Hada en ninguna forma oficial."
+    },
+    {
+      "q": "¿Qué Pokémon es la mascota de la franquicia Pokémon?",
+      "o": [
+        "Jigglypuff",
+        "Pikachu",
+        "Bulbasaur",
+        "Charizard"
+      ],
+      "c": 1,
+      "e": "Pikachu. Aparece en la portada de Pokémon Amarillo y es la cara de la serie desde los primeros episodios del anime."
+    },
+    {
+      "q": "¿En qué región transcurren Pokémon Oro, Plata y Cristal?",
+      "o": [
+        "Johto",
+        "Sinnoh",
+        "Kanto",
+        "Hoenn"
+      ],
+      "c": 0,
+      "e": "Johto, la región conectada con Kanto. Hoenn es el escenario de Rubí, Zafiro y Esmeralda, y Sinnoh el de Diamante, Perla y Platino."
+    },
+    {
+      "q": "¿Qué Pokémon es la preevolución de Pikachu?",
+      "o": [
+        "Raichu",
+        "Pichu",
+        "Plusle",
+        "Elekid"
+      ],
+      "c": 1,
+      "e": "Pichu, introducido en la Generación II. Evoluciona a Pikachu cuando su amistad es lo bastante alta."
+    },
+    {
+      "q": "¿Qué Pokémon es llamado el Uno Original y se dice que creó el mundo Pokémon?",
+      "o": [
+        "Arceus",
+        "Mew",
+        "Dialga",
+        "Jirachi"
+      ],
+      "c": 0,
+      "e": "Arceus, introducido en la Generación IV, es conocido como el Uno Original en la Pokédex. Se dice que Mew contiene el ADN de todos los Pokémon."
+    },
+    {
+      "q": "¿Qué piedra hace evolucionar a Eevee en Vaporeon?",
+      "o": [
+        "Piedra Hoja",
+        "Piedra Agua",
+        "Piedra Trueno",
+        "Piedra Fuego"
+      ],
+      "c": 1,
+      "e": "Una Piedra Agua convierte a Eevee en Vaporeon. Una Piedra Trueno da lugar a Jolteon y una Piedra Fuego, a Flareon."
+    },
+    {
+      "q": "¿De qué tipo es Charizard?",
+      "o": [
+        "Fuego/Volador",
+        "Fuego/Dragón",
+        "Fuego",
+        "Dragón/Volador"
+      ],
+      "c": 0,
+      "e": "Charizard es Fuego/Volador. Su diseño recuerda a un dragón, pero el tipo Dragón solo aparece en Mega Charizard X."
+    },
+    {
+      "q": "¿Qué equipo es el principal antagonista de los juegos originales de Kanto?",
+      "o": [
+        "Team Galactic",
+        "Team Magma",
+        "Team Aqua",
+        "Team Rocket"
+      ],
+      "c": 3,
+      "e": "Team Rocket, liderado por Giovanni. Team Aqua y Team Magma aparecen en Hoenn, y Team Galactic en Sinnoh."
+    },
+    {
+      "q": "¿En qué año se lanzó Pokémon GO?",
+      "o": [
+        "2018",
+        "2014",
+        "2013",
+        "2016"
+      ],
+      "c": 3,
+      "e": "Pokémon GO se lanzó en julio de 2016, desarrollado por Niantic. Fue uno de los primeros grandes juegos móviles basados en el seguimiento de la ubicación."
+    },
+    {
+      "q": "¿Qué objeto aumenta la experiencia que gana el Pokémon que lo lleva?",
+      "o": [
+        "Huevo Suerte",
+        "Caramelo Raro",
+        "Repartir Exp",
+        "Campana Alivio"
+      ],
+      "c": 0,
+      "e": "El Huevo Suerte aumenta la experiencia ganada un 50% en la mayoría de las generaciones. El Repartir Exp reparte la experiencia entre todo el equipo."
+    },
+    {
+      "q": "¿Cuál de estos es un Pokémon legendario de la Generación I?",
+      "o": [
+        "Gyarados",
+        "Snorlax",
+        "Mewtwo",
+        "Dragonite"
+      ],
+      "c": 2,
+      "e": "Mewtwo, el número 150, creado a partir del ADN de Mew. Snorlax y Dragonite son fuertes pero no legendarios, y Gyarados evoluciona de Magikarp."
+    },
+    {
+      "q": "¿Qué Pokémon sigue al jugador en Pokémon Amarillo?",
+      "o": [
+        "Pikachu",
+        "Eevee",
+        "Charmander",
+        "Bulbasaur"
+      ],
+      "c": 0,
+      "e": "Pikachu, el inicial de Amarillo, camina detrás del jugador. En Let's Go, Pikachu o Eevee pueden hacer lo mismo según la versión."
+    },
+    {
+      "q": "¿En qué se diferencia un Pokémon variocolor de uno normal?",
+      "o": [
+        "No puede evolucionar",
+        "Tiene mejores estadísticas",
+        "Su color es distinto",
+        "Tiene un tipo extra"
+      ],
+      "c": 2,
+      "e": "Los Pokémon variocolor son variantes de color poco frecuentes con estadísticas idénticas. La probabilidad era originalmente de 1 entre 8192 y se ha reducido en juegos posteriores."
+    }
+  ],
+  "about": "Juegos, criaturas y lore de Pokémon",
+  "lang": "es"
+}

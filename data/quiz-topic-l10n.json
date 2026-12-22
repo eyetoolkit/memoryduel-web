@@ -1374,5 +1374,21 @@
     "de": "Boxen",
     "es": "boxeo",
     "fr": "boxe"
+  },
+  "star-wars": {
+    "en": "Star Wars",
+    "zh": "星球大战",
+    "ja": "スター・ウォーズ",
+    "de": "Star Wars",
+    "es": "Star Wars",
+    "fr": "Star Wars"
+  },
+  "pokemon": {
+    "en": "Pokémon",
+    "zh": "宝可梦",
+    "ja": "ポケモン",
+    "de": "Pokémon",
+    "es": "Pokémon",
+    "fr": "Pokémon"
   }
 }

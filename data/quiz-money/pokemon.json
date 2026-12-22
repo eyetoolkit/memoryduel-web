@@ -1,0 +1,81 @@
+{
+  "slug": "pokemon",
+  "keyword": "pokemon quiz",
+  "hubLabel": "Pokémon",
+  "crumb": "Pokémon",
+  "eyebrow": "video game quiz",
+  "title": "Pokémon Quiz — 22 Questions on Games, Types and Creatures",
+  "h1": "Pokémon Quiz",
+  "desc": "22-question Pokémon quiz on the games, the anime and the creatures: starters, types, evolutions, legendaries and Pokédex firsts. Every answer explained.",
+  "about": "Pokémon games, creatures and lore",
+  "playHeading": "Take the Pokémon quiz",
+  "intro": [
+    "Pokémon is a franchise where almost everyone knows Pikachu and far fewer can say what type Gengar is or which region Gold and Silver take place in. The gaps tend to be specific: the developer, the first Pokémon in the Pokédex, the stone that evolves Eevee.",
+    "This quiz draws on the main-series games and the long-running anime, with a couple of questions on the mobile era. Twenty-two questions on starters, types, evolutions, legendaries and the creatures that have been with the series since 1996.",
+    "The answer key below explains every answer, followed by what the twenty-two questions cover and short answers to the Pokémon questions people ask most."
+  ],
+  "covers": [
+    "Starters and mascots: the Kanto trio, Pikachu and Ash's first partner.",
+    "Types and match-ups: Electric against Water, Charizard's typing and the Ghost/Poison combination.",
+    "Evolution: Water Stones, Thunder Stones, Pichu and Raichu.",
+    "Games and regions: Game Freak, Red and Blue, Johto and Pokémon GO.",
+    "Legendaries and rarities: Mewtwo, Arceus and shiny Pokémon."
+  ],
+  "coversProse": [
+    "The questions stay close to what the games actually say: the Pokédex numbers, the type chart and the evolution methods. Where the anime differs from the games — Ash's Pikachu being the obvious example — the question says so explicitly.",
+    "Wrong answers are real Pokémon, real types or real items, so the quiz rewards knowing distinctions like Fire/Flying against Fire/Dragon, or a Water Stone against a Thunder Stone. Guessing among four options that all exist somewhere in the series rarely works."
+  ],
+  "faq": [
+    [
+      "Who created Pokémon?",
+      "Game Freak developed the games, with Satoshi Tajiri as the creator and director of the original titles. Nintendo publishes the series and owns the trademark together with Creatures and Game Freak."
+    ],
+    [
+      "What was the first Pokémon in the Pokédex?",
+      "Bulbasaur, number 001 in the National Pokédex. It is also one of the three Kanto starter Pokémon, alongside Charmander and Squirtle."
+    ],
+    [
+      "What type is Charizard?",
+      "Fire/Flying. Despite its dragon-like design, Charizard is not a Dragon type in its standard form; only Mega Charizard X gains the Dragon type."
+    ],
+    [
+      "How many Pokémon were in the original games?",
+      "151 in Generation I, from Bulbasaur to Mew. The count passed 1,000 with the release of Scarlet and Violet."
+    ],
+    [
+      "What does a shiny Pokémon look like?",
+      "It has a different colour from the usual one. Shiny Pokémon are rare variants with no stat advantage — the difference is cosmetic and mostly a bragging right."
+    ]
+  ],
+  "manual": [
+    ["Which company developed the original Pokémon games?", ["Game Freak", "Nintendo", "Square Enix", "Bandai Namco"], 0, "Game Freak developed Red and Green in 1996. Nintendo publishes the series, and Creatures co-owns it with Game Freak."],
+    ["Which three Pokémon are the starters in Kanto?", ["Bulbasaur, Charmander and Squirtle", "Chikorita, Cyndaquil and Totodile", "Treecko, Torchic and Mudkip", "Turtwig, Chimchar and Piplup"], 0, "The Kanto starters are Grass, Fire and Water: Bulbasaur, Charmander and Squirtle. The other trios come from Johto, Hoenn and Sinnoh."],
+    ["What type is Pikachu?", ["Electric", "Normal", "Fire", "Fairy"], 0, "Pikachu is an Electric type. It has been pure Electric in every game, including its Gigantamax form."],
+    ["Which Pokémon is number 001 in the National Pokédex?", ["Bulbasaur", "Pikachu", "Mew", "Charmander"], 0, "Bulbasaur opens the National Pokédex, followed by Ivysaur and Venusaur. Mew closes the original Generation I list at 151."],
+    ["How many Pokémon were introduced in Generation I?", ["151", "100", "251", "386"], 0, "151, from Bulbasaur to Mew. Generation II added 100 more for 251, and Generation III brought the total to 386."],
+    ["Which item is used to catch a wild Pokémon?", ["Poké Ball", "Potion", "Revive", "Rare Candy"], 0, "A Poké Ball. Potions restore HP, Revives bring back a fainted Pokémon, and Rare Candies raise its level by one."],
+    ["Which Pokémon does Pikachu evolve into?", ["Raichu", "Pichu", "Jolteon", "Electabuzz"], 0, "Pikachu evolves into Raichu with a Thunder Stone. Pichu is the smaller pre-evolution introduced in Generation II."],
+    ["What is Ash Ketchum's first Pokémon in the anime?", ["Pikachu", "Charmander", "Bulbasaur", "Squirtle"], 0, "Pikachu, after Ash arrives late at Professor Oak's lab and the other starters are already taken. Pikachu initially refuses to stay inside its Poké Ball."],
+    ["Which type is strong against Water-type Pokémon?", ["Electric", "Fire", "Rock", "Steel"], 0, "Electric attacks are super effective against Water. Fire and Rock are weak against Water, and Steel takes neutral damage from it."],
+    ["What is Gengar's type?", ["Ghost/Poison", "Psychic", "Dark/Ghost", "Ghost/Fairy"], 0, "Gengar is Ghost/Poison, the final evolution of Gastly and Haunter. It has no Fairy typing in any official form."],
+    ["Which Pokémon is the mascot of the Pokémon franchise?", ["Pikachu", "Bulbasaur", "Charizard", "Jigglypuff"], 0, "Pikachu. It appears on the cover of Pokémon Yellow and has been the face of the series since the early anime."],
+    ["Which region is the setting of Pokémon Gold, Silver and Crystal?", ["Johto", "Kanto", "Hoenn", "Sinnoh"], 0, "Johto, the region connected to Kanto. Hoenn is the setting of Ruby, Sapphire and Emerald, and Sinnoh of Diamond, Pearl and Platinum."],
+    ["Which Pokémon is the pre-evolution of Pikachu?", ["Pichu", "Raichu", "Plusle", "Elekid"], 0, "Pichu, introduced in Generation II. It evolves into Pikachu when its friendship is high enough."],
+    ["Which Pokémon is called the Original One and is said to have created the Pokémon world?", ["Arceus", "Mew", "Dialga", "Jirachi"], 0, "Arceus, introduced in Generation IV, is known as the Original One in the Pokédex. Mew is said to contain the DNA of every Pokémon."],
+    ["Which stone evolves Eevee into Vaporeon?", ["Water Stone", "Fire Stone", "Thunder Stone", "Leaf Stone"], 0, "A Water Stone turns Eevee into Vaporeon. A Thunder Stone gives Jolteon and a Fire Stone gives Flareon."],
+    ["What type is Charizard?", ["Fire/Flying", "Fire/Dragon", "Dragon/Flying", "Fire"], 0, "Charizard is Fire/Flying. Its design resembles a dragon, but the Dragon type only appears on Mega Charizard X."],
+    ["Which team is the main antagonist of the original Kanto games?", ["Team Rocket", "Team Aqua", "Team Magma", "Team Galactic"], 0, "Team Rocket, led by Giovanni. Team Aqua and Team Magma appear in Hoenn, and Team Galactic in Sinnoh."],
+    ["In which year was Pokémon GO released?", ["2016", "2013", "2018", "2014"], 0, "Pokémon GO launched in July 2016, developed by Niantic. It was one of the first major mobile games built around location tracking."],
+    ["Which item increases the experience gained by the Pokémon holding it?", ["Lucky Egg", "Exp. Share", "Rare Candy", "Soothe Bell"], 0, "The Lucky Egg boosts experience gain by 50% in most generations. The Exp. Share splits experience between the whole team instead."],
+    ["Which of these is a legendary Pokémon from Generation I?", ["Mewtwo", "Snorlax", "Dragonite", "Gyarados"], 0, "Mewtwo, number 150, created from Mew's DNA. Snorlax and Dragonite are strong but not legendary, and Gyarados evolves from Magikarp."],
+    ["Which Pokémon follows the player around in Pokémon Yellow?", ["Pikachu", "Eevee", "Charmander", "Bulbasaur"], 0, "Pikachu, the starter of Yellow, walks behind the player. In Let's Go, Pikachu or Eevee can do the same depending on the version."],
+    ["How does a shiny Pokémon differ from a normal one?", ["Its colour is different", "It has higher stats", "It cannot evolve", "It has an extra type"], 0, "Shiny Pokémon are rare colour variants with identical stats. The odds were originally 1 in 8,192 and have been lowered in later games."]
+  ],
+  "picks": [],
+  "related": [
+    { "slug": "nintendo", "label": "Nintendo", "note": "" },
+    { "slug": "video-games", "label": "Video games", "note": "" },
+    { "slug": "animals", "label": "Animals", "note": "" },
+    { "slug": "fantasy", "label": "Fantasy", "note": "" }
+  ]
+}

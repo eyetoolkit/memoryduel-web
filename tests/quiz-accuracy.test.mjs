@@ -20,7 +20,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const p = (...s) => path.join(root, ...s);
 const read = (f) => fs.readFileSync(p(f), 'utf8');
 
-const SLUGS = ['capitals', 'christmas', 'countries', 'disney', 'flags', 'food', 'harry-potter', 'human-body', 'marvel', 'movies', 'music', 'periodic-table', 'sports', 'us-presidents', 'us-states', 'world-war'];
+const SLUGS = ['capitals', 'christmas', 'countries', 'disney', 'flags', 'food', 'harry-potter', 'human-body', 'marvel', 'movies', 'music', 'periodic-table', 'pokemon', 'sports', 'star-wars', 'us-presidents', 'us-states', 'world-war'];
 const LANGS = ['de', 'es', 'fr', 'zh', 'ja'];
 const norm = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 const okey = (s) => norm(s).toLowerCase().replace(/[.!?。！？]+$/g, '');

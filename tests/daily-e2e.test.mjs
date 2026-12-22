@@ -169,3 +169,23 @@ test('P0-3 已提交重放（today.played）直接进成绩页，不重做题', 
                  $('kdNextNote').textContent.includes('tomorrow'), true, '应显示今日已提交提示');
   } finally { window.close(); }
 });
+
+test('P2-1 daily 分享回流闭环：首方 UV 像素 + 分享卡 PNG + 回流参数', () => {
+  // 1) 接入第一方 /__uv 计数链路（此前 daily 页漏挂 analytics.js，日 UV 不可追踪）
+  assert.match(HTML, /<script src="\/shared\/analytics\.js\?v=[^"]+" defer><\/script>/, 'daily 应加载 /shared/analytics.js（/__uv 计数）');
+  assert.ok(HTML.includes('/shared/consent.css'), 'daily 应配 consent.css 样式');
+  // 2) 分享卡：加载共用引擎、按钮、隐藏 canvas、memory 站点品牌
+  assert.match(HTML, /<script src="\/shared\/share-card\.js\?v=[^"]+"><\/script>/, 'daily 应加载 /shared/share-card.js');
+  assert.ok(HTML.includes('id="kdCard"') && HTML.includes('id="kdCardCanvas"'), '应存在分享卡按钮与 canvas');
+  assert.ok(HTML.indexOf('/shared/share-card.js') < HTML.indexOf('function shareText()'), 'share-card 引擎需在主脚本前加载');
+  assert.ok(HTML.includes("window.ShareCard.renderCard(cv, buildShareCard(), 'memory')"), '分享卡应使用 memory 站点品牌渲染');
+  assert.ok(HTML.includes("window.ShareCard.downloadCard(cv, 'memoryduel-daily-'"), '分享卡应导出 PNG 文件');
+  // 3) 回流路径带 ref=share，便于区分分享带来的访问
+  assert.ok(HTML.includes('https://www.memoryduel.com/daily/?ref=share'), '分享链接应带 ref=share 回流参数');
+  assert.ok(HTML.includes("$('kdCard').addEventListener('click', doCard)"), '分享卡按钮需绑定点击');
+  // 4) 构建分享卡数据的关键字段存在（标题比分、连胜/fire、日期）
+  for (const needle of ['buildShareCard', 'metaLines', 'DAY STREAK', 'card_cta']) {
+    assert.ok(HTML.includes(needle), 'buildShareCard 应包含 ' + needle);
+  }
+});
+
