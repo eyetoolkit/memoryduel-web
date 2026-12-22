@@ -1,0 +1,263 @@
+{
+  "slug": "asia",
+  "copy": {
+    "en": {
+      "eyebrow": "Asia quiz",
+      "crumb": "Asia",
+      "h1": "Asia Quiz",
+      "intro": [
+        "Asia is less one place than a stack of worlds pressed against each other: steppe empires and river valleys, island nations and peninsulas split by a single border, greetings and calendars older than written history. This quiz takes fifteen questions from that spread — the Year of the Dragon, the art of folding paper, the Meiji Restoration, the Mandate of Heaven — and asks where each belongs, what it means and which country it comes from.",
+        "Some questions are about names on a map, and a few are about names a place used to have: Thailand was Siam until 1939, and Kazakhstan sits on two continents with Astana as its capital. Others are about people and conflicts — Genghis Khan and the Mongol Empire, the Opium Wars fought against Britain, the Korean War of 1950 to 1953, and the Harappan civilization that grew along the Indus.",
+        "Each answer is explained in a line or two, and the full answer key is below the quiz. You do not need an account, and there is no timer or attempt limit — play once to get a score, and again to make the details stick. Whether you are testing school history, planning a trip or simply curious about the palm-together greeting called Namaste in India and Wai in Thailand, the format stays the same."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions are not confined to one region. They range from the Indus Valley and Zhou-dynasty China to Japan, the Korean Peninsula and the Central Asian steppe, so the quiz doubles as a rough map of the continent.",
+        "Three kinds of knowledge keep returning — geography, language and history — and the same country can be tested through a mountain, an art form or a political turning point. Each question hangs on a specific fact rather than a general impression."
+      ],
+      "covers": [
+        "Calendar and greeting: the Year of the Dragon for 2024, Lunar New Year as Spring Festival, and the palms-together greeting — Namaste in India, Wai in Thailand",
+        "Japan: origami, Mount Fuji and the Meiji Restoration of 1868",
+        "Land and rivers: Kazakhstan, on two continents with Astana as its capital, and the Indus, river of the Harappan civilization",
+        "Empires and ideas: Genghis Khan's Mongol Empire and the Mandate of Heaven in ancient China",
+        "Names and conflicts: Siam becoming Thailand, the Opium Wars against Britain and the Korean War of 1950–1953"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about East Asia?",
+          "No. India, Thailand, the Korean Peninsula, Kazakhstan and the Indus Valley all appear alongside China, Japan and Mongolia, so the quiz stretches from Central Asia to South Asia."
+        ],
+        [
+          "Do I need to know Asian languages to play?",
+          "No. Every question is written in plain language and each term is given with context — Namaste and Wai are described as palm-pressed greetings, origami as paper folding — so the idea is clear before the options."
+        ],
+        [
+          "Does the order of questions change each time?",
+          "No. The order is fixed so the quiz stays reproducible, but you can replay it as often as you like. The answer key below shows the correct option and a short explanation for each question."
+        ],
+        [
+          "Does the quiz mix ancient history with modern events?",
+          "Yes. The Harappan civilization on the Indus and the Mandate of Heaven from the Zhou dynasty sit beside the Opium Wars, the Meiji Restoration of 1868, the Korean War of 1950 to 1953 and the zodiac animal for 2024."
+        ]
+      ],
+      "title": "Asia Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on Asia: Genghis Khan's Mongol Empire, Mount Fuji, the Meiji Restoration, Namaste and the Year of the Dragon. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Asien-Quiz",
+      "crumb": "Asien",
+      "h1": "Asien-Quiz",
+      "intro": [
+        "Asien ist weniger ein Ort als eine Sammlung von Welten, die eng aneinanderliegen: Steppenreiche und Flusstäler, Inselstaaten und Halbinseln, die eine einzige Grenze teilt, Begrüßungen und Kalender, die älter sind als die Schrift. Dieses Quiz stellt fünfzehn Fragen aus dieser Bandbreite — das Jahr des Drachen, die Kunst des Papierfaltens, die Meiji-Restauration, das Mandat des Himmels — und fragt, wohin jedes gehört, was es bedeutet und aus welchem Land es stammt.",
+        "Manche Fragen handeln von Namen auf der Landkarte, einige von Namen, die ein Ort einmal trug: Thailand hieß bis 1939 Siam, und Kasachstan liegt auf zwei Kontinenten mit Astana als Hauptstadt. Andere kreisen um Menschen und Konflikte — Dschingis Khan und das Mongolenreich, die Opiumkriege gegen Großbritannien, der Koreakrieg von 1950 bis 1953 und die Harappa-Kultur, die am Indus wuchs.",
+        "Jede Antwort wird in ein bis zwei Zeilen erklärt, und der vollständige Lösungsschlüssel steht unter dem Quiz. Sie brauchen kein Konto, und es gibt weder Uhr noch Versuchslimit — spielen Sie einmal für den Punktestand und noch einmal, damit die Details sitzen. Ob Sie Schulwissen prüfen, eine Reise planen oder einfach wissen wollen, was hinter der Begrüßung mit zusammengelegten Handflächen steckt — Namaste in Indien, Wai in Thailand —, das Format bleibt gleich."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen bleiben nicht in einer Region. Sie reichen vom Industal und dem China der Zhou-Dynastie bis nach Japan, auf die koreanische Halbinsel und in die zentralasiatische Steppe; damit ist das Quiz zugleich eine grobe Landkarte des Kontinents.",
+        "Drei Arten von Wissen kehren immer wieder — Geografie, Sprache und Geschichte —, und dasselbe Land kann über einen Berg, eine Kunstform oder einen politischen Wendepunkt geprüft werden. So hängt jede Frage an einer konkreten Tatsache statt an einem allgemeinen Eindruck."
+      ],
+      "covers": [
+        "Kalender und Begrüßung: das Jahr des Drachen 2024, das Neujahrsfest als Frühlingsfest und die Begrüßung mit zusammengelegten Handflächen — Namaste in Indien, Wai in Thailand",
+        "Japan: Origami, der Fuji und die Meiji-Restauration von 1868",
+        "Land und Flüsse: Kasachstan auf zwei Kontinenten mit der Hauptstadt Astana und der Indus, Fluss der Harappa-Kultur",
+        "Reiche und Ideen: Dschingis Khans Mongolenreich und das Mandat des Himmels im alten China",
+        "Namen und Konflikte: aus Siam wird Thailand, die Opiumkriege gegen Großbritannien und der Koreakrieg 1950–1953"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es in diesem Quiz nur um Ostasien?",
+          "Nein. Indien, Thailand, die koreanische Halbinsel, Kasachstan und das Industal erscheinen ebenso wie China, Japan und die Mongolei. Das Quiz reicht damit von Zentralasien bis nach Südasien."
+        ],
+        [
+          "Muss ich asiatische Sprachen kennen, um mitzuspielen?",
+          "Nein. Jede Frage ist in klarer Sprache formuliert, und jeder Begriff wird mit Kontext gegeben — Namaste und Wai als Begrüßung mit zusammengelegten Handflächen, Origami als Papierfalten —, sodass die Idee klar ist, bevor die Optionen kommen."
+        ],
+        [
+          "Ändert sich die Reihenfolge der Fragen bei jedem Spiel?",
+          "Nein. Die Reihenfolge ist fest, damit das Quiz reproduzierbar bleibt, aber Sie können es so oft wiederholen, wie Sie möchten. Der Lösungsschlüssel unten zeigt bei jeder Frage die richtige Option und eine kurze Erklärung."
+        ],
+        [
+          "Mischt das Quiz alte Geschichte mit modernen Ereignissen?",
+          "Ja. Die Harappa-Kultur am Indus und das Mandat des Himmels aus der Zhou-Dynastie stehen neben den Opiumkriegen, der Meiji-Restauration von 1868, dem Koreakrieg von 1950 bis 1953 und dem Sternzeichen des Jahres 2024."
+        ]
+      ],
+      "title": "Asien-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu Asien: Dschingis Khans Mongolenreich, der Fuji, die Meiji-Restauration, Namaste und das Jahr des Drachen. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de Asia",
+      "crumb": "Asia",
+      "h1": "Quiz sobre Asia",
+      "intro": [
+        "Asia es menos un lugar que un conjunto de mundos apiñados: imperios de la estepa y valles fluviales, naciones insulares y penínsulas divididas por una sola frontera, saludos y calendarios anteriores a la escritura. Este quiz reúne quince preguntas de ese abanico —el Año del Dragón, el arte de doblar papel, la Restauración Meiji, el Mandato del Cielo— y pregunta a qué pertenece cada cosa, qué significa y de qué país viene.",
+        "Algunas preguntas tratan de nombres en el mapa y unas cuantas de nombres que un lugar tuvo antes: Tailandia fue Siam hasta 1939, y Kazajistán se extiende por dos continentes con Astaná como capital. Otras giran en torno a personas y conflictos: Gengis Kan y el Imperio mongol, las Guerras del Opio contra Gran Bretaña, la Guerra de Corea de 1950 a 1953 y la civilización harappa, que creció junto al Indo.",
+        "Cada respuesta se explica en una o dos líneas y el solucionario completo está debajo del quiz. No hace falta cuenta y no hay cronómetro ni límite de intentos: juega una vez por la puntuación y otra para que los detalles se queden. Ya sea que estés repasando historia escolar, planeando un viaje o simplemente tengas curiosidad por el saludo con las palmas juntas —Namaste en India, Wai en Tailandia—, el formato es el mismo."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas no se limitan a una región. Van del valle del Indo y la China de la dinastía Zhou a Japón, la península de Corea y la estepa de Asia central, así que el quiz funciona también como un mapa aproximado del continente.",
+        "Tres tipos de conocimiento reaparecen —geografía, lengua e historia—, y un mismo país puede examinarse a través de una montaña, una forma de arte o un giro político. Así, cada pregunta se apoya en un dato concreto y no en una impresión general."
+      ],
+      "covers": [
+        "Calendario y saludo: el Año del Dragón en 2024, el Año Nuevo lunar como Fiesta de la Primavera y el saludo con las palmas juntas —Namaste en India, Wai en Tailandia",
+        "Japón: el origami, el monte Fuji y la Restauración Meiji de 1868",
+        "Tierra y ríos: Kazajistán, en dos continentes y con Astaná como capital, y el Indo, río de la civilización harappa",
+        "Imperios e ideas: el Imperio mongol de Gengis Kan y el Mandato del Cielo en la antigua China",
+        "Nombres y conflictos: Siam convertida en Tailandia, las Guerras del Opio contra Gran Bretaña y la Guerra de Corea de 1950–1953"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Este quiz trata solo de Asia oriental?",
+          "No. India, Tailandia, la península de Corea, Kazajistán y el valle del Indo aparecen junto a China, Japón y Mongolia, así que el quiz va de Asia central a Asia meridional."
+        ],
+        [
+          "¿Necesito saber idiomas asiáticos para jugar?",
+          "No. Cada pregunta está escrita en lenguaje claro y cada término lleva contexto —Namaste y Wai se describen como saludos con las palmas juntas, el origami como el arte de doblar papel—, así que la idea queda clara antes de las opciones."
+        ],
+        [
+          "¿Cambia el orden de las preguntas en cada partida?",
+          "No. El orden es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo muestra la opción correcta y una explicación breve para cada pregunta."
+        ],
+        [
+          "¿Mezcla el quiz historia antigua con hechos modernos?",
+          "Sí. La civilización harappa del Indo y el Mandato del Cielo de la dinastía Zhou conviven con las Guerras del Opio, la Restauración Meiji de 1868, la Guerra de Corea de 1950 a 1953 y el animal del zodiaco para 2024."
+        ]
+      ],
+      "title": "Quiz sobre Asia — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre Asia: el Imperio mongol de Gengis Kan, el monte Fuji, la Restauración Meiji, Namaste y el Año del Dragón. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz Asie",
+      "crumb": "Asie",
+      "h1": "Quiz sur l'Asie",
+      "intro": [
+        "L'Asie est moins un lieu qu'un empilement de mondes : empires des steppes et vallées fluviales, nations insulaires et péninsules que sépare une seule frontière, salutations et calendriers antérieurs à l'écriture. Ce quiz réunit quinze questions issues de cet éventail — l'année du Dragon, l'art de plier le papier, la restauration Meiji, le Mandat du Ciel — et demande à quoi chaque chose se rattache, ce qu'elle signifie et de quel pays elle vient.",
+        "Certaines questions portent sur des noms de la carte, d'autres sur des noms qu'un lieu a portés : la Thaïlande s'est appelée le Siam jusqu'en 1939, et le Kazakhstan s'étend sur deux continents avec Astana pour capitale. D'autres tournent autour de personnes et de conflits : Gengis Khan et l'Empire mongol, les guerres de l'Opium contre la Grande-Bretagne, la guerre de Corée de 1950 à 1953, et la civilisation harappéenne, née le long de l'Indus.",
+        "Chaque réponse est expliquée en une ou deux lignes, et le corrigé complet se trouve sous le quiz. Pas besoin de compte, et ni chronomètre ni limite d'essais : jouez une fois pour le score, puis une autre pour ancrer les détails. Que vous révisiez l'histoire scolaire, prépariez un voyage ou soyez simplement curieux de la salutation paumes jointes — Namaste en Inde, Wai en Thaïlande —, le format reste le même."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions ne se limitent pas à une région. Elles vont de la vallée de l'Indus à la Chine des Zhou, jusqu'au Japon, à la péninsule coréenne et à la steppe d'Asie centrale : le quiz sert aussi de carte approximative du continent.",
+        "Trois formes de savoir reviennent sans cesse — géographie, langue et histoire —, et un même pays peut être interrogé à travers une montagne, un art ou un tournant politique. Chaque question s'appuie donc sur un fait précis plutôt que sur une impression générale."
+      ],
+      "covers": [
+        "Calendrier et salutation : l'année du Dragon en 2024, le Nouvel An lunaire comme fête du Printemps et la salutation paumes jointes — Namaste en Inde, Wai en Thaïlande",
+        "Japon : l'origami, le mont Fuji et la restauration Meiji de 1868",
+        "Terres et fleuves : le Kazakhstan, sur deux continents avec Astana pour capitale, et l'Indus, fleuve de la civilisation harappéenne",
+        "Empires et idées : l'Empire mongol de Gengis Khan et le Mandat du Ciel dans la Chine ancienne",
+        "Noms et conflits : le Siam devenu Thaïlande, les guerres de l'Opium contre la Grande-Bretagne et la guerre de Corée de 1950–1953"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz ne porte-t-il que sur l'Asie de l'Est ?",
+          "Non. L'Inde, la Thaïlande, la péninsule coréenne, le Kazakhstan et la vallée de l'Indus voisinent avec la Chine, le Japon et la Mongolie : le quiz va de l'Asie centrale à l'Asie du Sud."
+        ],
+        [
+          "Faut-il connaître des langues asiatiques pour jouer ?",
+          "Non. Chaque question est rédigée clairement et chaque terme est accompagné de son contexte — Namaste et Wai sont décrits comme des salutations paumes jointes, l'origami comme l'art de plier le papier —, si bien que l'idée est claire avant les options."
+        ],
+        [
+          "L'ordre des questions change-t-il à chaque partie ?",
+          "Non. L'ordre est fixe pour que le quiz reste reproductible, mais vous pouvez le rejouer autant que vous le souhaitez. Le corrigé ci-dessous montre la bonne option et une courte explication pour chaque question."
+        ],
+        [
+          "Le quiz mélange-t-il histoire ancienne et faits modernes ?",
+          "Oui. La civilisation harappéenne de l'Indus et le Mandat du Ciel des Zhou côtoient les guerres de l'Opium, la restauration Meiji de 1868, la guerre de Corée de 1950 à 1953 et l'animal du zodiaque pour 2024."
+        ]
+      ],
+      "title": "Quiz sur l'Asie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur l'Asie : l'Empire mongol de Gengis Khan, le mont Fuji, la restauration Meiji, Namaste et l'année du Dragon. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "亚洲测验",
+      "crumb": "亚洲",
+      "h1": "亚洲测验",
+      "intro": [
+        "亚洲与其说是一个地方，不如说是层层叠放的世界：草原帝国与大河流域，岛国与被一条边界分开的半岛，比文字更古老的问候与历法。这份测验从这片宽广里取出十五个问题——龙年、折纸、明治维新、天命观——问的是每一样各自属于哪里、意味着什么、来自哪个国家。",
+        "有些题问的是地图上的名字，还有几道问的是某地曾经的名字：泰国在1939年之前叫暹罗，哈萨克斯坦横跨两个大洲，首都是阿斯塔纳。另一些题围绕人物与冲突：成吉思汗与蒙古帝国、中国与英国之间的鸦片战争、1950至1953年的朝鲜战争，以及在印度河畔兴起的哈拉帕文明。",
+        "每题都有一两句解析，完整答案就在测验下方。不需要账号，没有计时，也不限重试：先玩一遍看得分，再玩一遍把细节记牢。不管你是复习历史课、规划旅行，还是单纯好奇那双手掌相合的问候——印度叫 Namaste，泰国叫 Wai——形式始终一样。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目并不局限于一个地区。它们从印度河流域和周代中国，一直伸到日本、朝鲜半岛与中亚草原，所以这份测验同时也是一张粗略的亚洲地图。",
+        "有三类知识反复出现——地理、语言与历史——同一个国家可以通过一座山、一门手艺或一次政治转折来考。每道题都落在一个具体事实上，而不是一种笼统的印象。"
+      ],
+      "covers": [
+        "历法与问候：2024年的龙年、作为春节的农历新年，以及双手合十的问候——印度的 Namaste、泰国的 Wai",
+        "日本：折纸、富士山与1868年的明治维新",
+        "土地与河流：横跨两洲、首都为阿斯塔纳的哈萨克斯坦，以及哈拉帕文明所依的印度河",
+        "帝国与观念：成吉思汗的蒙古帝国，以及中国古代的天命观",
+        "名称与冲突：暹罗改名泰国、对英国的鸦片战争，以及1950至1953年的朝鲜战争"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只讲东亚吗？",
+          "不是。印度、泰国、朝鲜半岛、哈萨克斯坦与印度河流域，和中国、日本、蒙古一同出现，所以测验从中亚一直延伸到南亚。"
+        ],
+        [
+          "玩之前需要懂亚洲语言吗？",
+          "不需要。每道题都用平实的语言写成，每个词都带着上下文——Namaste 和 Wai 被说明为双手合十的问候，折纸被说明为纸张折叠的手艺——所以在看选项之前，意思已经清楚。"
+        ],
+        [
+          "每次玩的题目顺序会变吗？",
+          "不会。顺序固定，以保证测验可复现；但你想玩多少次都行。下方答案会给出每题的正确选项和简短解析。"
+        ],
+        [
+          "测验会把古代史和现代事件混在一起吗？",
+          "会。印度河流域的哈拉帕文明与周代的天命观，和鸦片战争、1868年的明治维新、1950至1953年的朝鲜战争，以及2024年的生肖动物并列出现。"
+        ]
+      ],
+      "title": "亚洲测验 — {n} 道题附答案",
+      "desc": "{n} 道亚洲题：成吉思汗的蒙古帝国、富士山、明治维新、合十礼与龙年等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "アジアクイズ",
+      "crumb": "アジア",
+      "h1": "アジアクイズ",
+      "intro": [
+        "アジアは一つの場所というより、積み重なった世界の集まりです。草原の帝国と大河の流域、島国と一本の国境で分かれた半島、文字より古い挨拶や暦。このクイズはその幅から十五の問いを取り出します。辰年、折り紙、明治維新、天命の思想。それぞれがどこに属し、何を意味し、どの国から来たのかを尋ねます。",
+        "地図上の名を問う問題もあれば、ある場所がかつて持っていた名を問う問題もあります。タイは1939年までシャムと呼ばれ、カザフスタンは二つの大陸にまたがり、首都はアスタナです。人や争いをめぐる問題もあります。チンギス・ハーンとモンゴル帝国、イギリスとのアヘン戦争、1950年から1953年の朝鮮戦争、そしてインダス川のほとりで栄えたハラッパー文明です。",
+        "どの解答にも一、二行の解説がつき、完全な解答一覧はクイズの下にあります。アカウントは不要で、タイマーも回数制限もありません。一度目は得点のために、二度目は細部を覚えるために。学校の歴史の復習でも、旅の計画でも、あるいは手のひらを合わせる挨拶——インドのナマステ、タイのワイ——が気になるだけでも、形式は同じです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は一つの地域に限られません。インダス流域と周代の中国から、日本、朝鮮半島、中央アジアの草原まで及ぶので、このクイズはアジアの大まかな地図も兼ねています。",
+        "地理、言語、歴史という三種類の知識が繰り返し登場し、同じ国でも山や芸術、政治の転換点を通して問われます。だからどの問題も、漠然とした印象ではなく具体的な事実に結びついています。"
+      ],
+      "covers": [
+        "暦と挨拶：2024年の辰年、春節としての旧正月、そして手のひらを合わせる挨拶——インドのナマステ、タイのワイ",
+        "日本：折り紙、富士山、1868年の明治維新",
+        "土地と川：二つの大陸にまたがり首都をアスタナに置くカザフスタン、そしてハラッパー文明が育ったインダス川",
+        "帝国と思想：チンギス・ハーンのモンゴル帝国、中国古代の天命",
+        "名前と争い：シャムからタイへ、イギリスとのアヘン戦争、1950年から1953年の朝鮮戦争"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "このクイズは東アジアだけを扱っていますか？",
+          "いいえ。インド、タイ、朝鮮半島、カザフスタン、インダス流域が、中国、日本、モンゴルと一緒に登場します。中央アジアから南アジアまで及ぶクイズです。"
+        ],
+        [
+          "アジアの言語を知らないと遊べませんか？",
+          "いいえ。どの問題も平易な言葉で書かれ、用語には必ず文脈が添えられています。ナマステとワイは手のひらを合わせる挨拶、折り紙は紙を折る技として説明されるので、選択肢を見る前に意味が分かります。"
+        ],
+        [
+          "遊ぶたびに問題の順番は変わりますか？",
+          "いいえ。再現性のため順番は固定ですが、何度でも繰り返せます。下の解答一覧に、各問題の正しい選択肢と短い解説があります。"
+        ],
+        [
+          "古代史と現代の出来事が混ざっていますか？",
+          "はい。インダス川のハラッパー文明や周代の天命の思想が、アヘン戦争、1868年の明治維新、1950年から1953年の朝鮮戦争、2024年の干支と同じクイズに並んでいます。"
+        ]
+      ],
+      "title": "アジアクイズ — {n}問・解答付き",
+      "desc": "チンギス・ハーンのモンゴル帝国、富士山、明治維新、ナマステ、辰年など、アジアに関する{n}問。すべて解説つき。"
+    }
+  }
+}

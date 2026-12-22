@@ -1,0 +1,263 @@
+{
+  "slug": "artists",
+  "copy": {
+    "en": {
+      "eyebrow": "Arts quiz",
+      "crumb": "Famous artists",
+      "h1": "Famous Artists Quiz",
+      "intro": [
+        "Artists leave behind a strange kind of evidence: a song someone else made famous, a painting of sunflowers that outlived its season, a symphony written by a man who could no longer hear it. This quiz moves between those worlds — pop, rock, jazz, classical music and painting — and asks the questions that separate a familiar name from a real piece of knowledge: who wrote it first, where a band began, what a nickname actually referred to.",
+        "Some questions are about the songs we think we know. 'I Will Always Love You' belongs to Dolly Parton before it belonged to Whitney Houston, and 'Rolling in the Deep' belongs to Adele. Others are about places and moments: the Beatles formed in Liverpool, Jimi Hendrix played 'The Star-Spangled Banner' at Woodstock in 1969, and David Bowie introduced Ziggy Stardust in 1972. A few reach further back — to Beethoven's Ninth Symphony and Liszt's La Campanella.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. There is no account to create, no timer running and no limit on retries — play once to see your score, then again to remember what you missed. Painters appear beside saxophonists here on purpose: recognising a name and knowing what that person actually made are two different skills, and this quiz tests the second one."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The fifteen questions are spread across four worlds — pop and rock, jazz, classical composition and painting — rather than settling in one. You will be asked who wrote a song, which city a band came from, where a nickname was earned, and what a painter turned to late in life.",
+        "Several items test the same name from different directions, so knowing a band's country does not automatically give you its city. The quiz rewards the specific detail behind the famous label."
+      ],
+      "covers": [
+        "Songwriting and covers: Dolly Parton wrote 'I Will Always Love You' before Whitney Houston's 1992 version, and Adele sang 'Rolling in the Deep'",
+        "The Beatles: formed in Liverpool in the United Kingdom, with 'A Day in the Life' closing Sgt. Pepper's Lonely Hearts Club Band",
+        "Painting: van Gogh's sunflowers, Picasso's Guernica and Matisse's paper cut-outs such as Icarus",
+        "Stage and studio legends: Michael Jackson, Jimi Hendrix at Woodstock in 1969 and David Bowie's Ziggy Stardust",
+        "Classical and jazz: Beethoven's Ninth Symphony, Liszt's La Campanella, Dave Brubeck's 'Take Five' and Charlie Parker's bebop"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about painters?",
+          "No. It covers musicians as well as painters — van Gogh and Picasso sit alongside the Beatles, Michael Jackson, Adele, David Bowie, Beethoven and jazz players such as Dave Brubeck and Charlie Parker."
+        ],
+        [
+          "Do I need to know art history to play?",
+          "No. Every question is written in plain language and the options are short. A nickname such as the 'King of Pop' or a single detail like Arles or Woodstock is usually enough to reason your way to the answer."
+        ],
+        [
+          "Does the question order change each time?",
+          "No. The order is fixed so the quiz stays reproducible, but you can replay it as often as you like. The answer key below gives the correct option and a one-line explanation for every question."
+        ],
+        [
+          "Why do the Beatles appear more than once?",
+          "Because the two questions ask for different levels of detail: one wants the country where the band formed (the United Kingdom) and one wants the city (Liverpool). Knowing the first does not automatically give you the second."
+        ]
+      ],
+      "title": "Famous Artists Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on famous artists: van Gogh's sunflowers, the Beatles in Liverpool, Beethoven, Picasso and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Kunst-Quiz",
+      "crumb": "Berühmte Künstler",
+      "h1": "Quiz über berühmte Künstler",
+      "intro": [
+        "Künstler hinterlassen eine merkwürdige Art von Spuren: ein Lied, das erst jemand anderes berühmt gemacht hat, ein Bild von Sonnenblumen, das seinen Sommer überdauert, eine Sinfonie von einem Mann, der sie nicht mehr hören konnte. Dieses Quiz wechselt zwischen diesen Welten — Pop, Rock, Jazz, klassische Musik und Malerei — und stellt die Fragen, die einen vertrauten Namen von echtem Wissen trennen: Wer hat es zuerst geschrieben, wo hat eine Band angefangen, worauf bezog sich ein Spitzname tatsächlich.",
+        "Manche Fragen handeln von Liedern, die wir zu kennen glauben. 'I Will Always Love You' gehört Dolly Parton, bevor es Whitney Houston gehörte, und 'Rolling in the Deep' gehört Adele. Andere drehen sich um Orte und Momente: Die Beatles gründeten sich in Liverpool, Jimi Hendrix spielte 1969 in Woodstock 'The Star-Spangled Banner', und David Bowie brachte 1972 Ziggy Stardust auf die Bühne. Ein paar reichen weiter zurück — zu Beethovens Neunter Sinfonie und Liszts La Campanella.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Es gibt kein Konto, keine laufende Uhr und keine Begrenzung der Versuche — spielen Sie einmal für den Punktestand und noch einmal, um sich zu merken, was Sie verpasst haben. Maler stehen hier absichtlich neben Saxofonisten: Einen Namen zu erkennen und zu wissen, was diese Person geschaffen hat, sind zwei verschiedene Fähigkeiten, und dieses Quiz prüft die zweite."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die fünfzehn Fragen verteilen sich auf vier Welten — Pop und Rock, Jazz, klassische Komposition und Malerei —, statt sich auf eine zu beschränken. Gefragt wird, wer ein Lied geschrieben hat, aus welcher Stadt eine Band kam, womit ein Spitzname verdient wurde und wozu ein Maler im Alter griff.",
+        "Mehrere Fragen prüfen denselben Namen aus verschiedenen Richtungen, sodass das Land einer Band nicht automatisch ihre Stadt verrät. Das Quiz belohnt das genaue Detail hinter dem bekannten Etikett."
+      ],
+      "covers": [
+        "Lieder und Coverversionen: Dolly Parton schrieb 'I Will Always Love You' vor Whitney Houstons Version von 1992, und Adele sang 'Rolling in the Deep'",
+        "Die Beatles: 1960 in Liverpool im Vereinigten Königreich gegründet, mit 'A Day in the Life' als Schlussstück von Sgt. Pepper's Lonely Hearts Club Band",
+        "Malerei: van Goghs Sonnenblumen, Picassos Guernica und Matisses Papierschnitte wie Icarus",
+        "Bühnen- und Studiolegenden: Michael Jackson, Jimi Hendrix 1969 in Woodstock und David Bowies Ziggy Stardust",
+        "Klassik und Jazz: Beethovens Neunte, Liszts La Campanella, Dave Brubecks 'Take Five' und Charlie Parkers Bebop"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es in diesem Quiz nur um Maler?",
+          "Nein. Es behandelt Musiker ebenso wie Maler — van Gogh und Picasso stehen neben den Beatles, Michael Jackson, Adele, David Bowie, Beethoven und Jazzmusikern wie Dave Brubeck und Charlie Parker."
+        ],
+        [
+          "Muss ich Kunstgeschichte kennen, um mitzuspielen?",
+          "Nein. Jede Frage ist in klarer Sprache formuliert und die Optionen sind kurz. Ein Spitzname wie der 'King of Pop' oder ein einzelnes Detail wie Arles oder Woodstock reicht meist, um auf die Antwort zu kommen."
+        ],
+        [
+          "Ändert sich die Reihenfolge der Fragen bei jedem Spiel?",
+          "Nein. Die Reihenfolge ist fest, damit das Quiz reproduzierbar bleibt, aber Sie können es so oft wiederholen, wie Sie möchten. Der Lösungsschlüssel unten nennt bei jeder Frage die richtige Option und eine einzeilige Erklärung."
+        ],
+        [
+          "Warum kommen die Beatles mehr als einmal vor?",
+          "Weil die beiden Fragen unterschiedlich genaue Angaben verlangen: Die eine will das Land, in dem die Band entstand (das Vereinigte Königreich), die andere die Stadt (Liverpool). Wer das eine weiß, hat das andere noch nicht automatisch parat."
+        ]
+      ],
+      "title": "Quiz über berühmte Künstler — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu berühmten Künstlern: van Goghs Sonnenblumen, die Beatles in Liverpool, Beethoven, Picasso und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de arte",
+      "crumb": "Artistas famosos",
+      "h1": "Quiz sobre artistas famosos",
+      "intro": [
+        "Los artistas dejan una huella extraña: una canción que otra persona hizo famosa, un cuadro de girasoles que sobrevive a su verano, una sinfonía escrita por un hombre que ya no podía oírla. Este quiz se mueve entre esos mundos —pop, rock, jazz, música clásica y pintura— y plantea las preguntas que separan un nombre conocido de un conocimiento real: quién la escribió primero, dónde nació una banda, a qué se refería en verdad un apodo.",
+        "Algunas preguntas tratan de canciones que creemos conocer. 'I Will Always Love You' le pertenece a Dolly Parton antes que a Whitney Houston, y 'Rolling in the Deep' le pertenece a Adele. Otras van de lugares y momentos: los Beatles se formaron en Liverpool, Jimi Hendrix tocó 'The Star-Spangled Banner' en Woodstock en 1969 y David Bowie presentó a Ziggy Stardust en 1972. Unas pocas se remontan más atrás, a la Novena Sinfonía de Beethoven y a La Campanella de Liszt.",
+        "Cada respuesta va acompañada de una breve explicación y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez por la puntuación y otra para fijar lo que se te escapó. Aquí pintores y saxofonistas aparecen juntos a propósito: reconocer un nombre y saber qué hizo esa persona son dos habilidades distintas, y este quiz pone a prueba la segunda."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las quince preguntas se reparten entre cuatro mundos —pop y rock, jazz, composición clásica y pintura— en vez de quedarse en uno. Te preguntarán quién escribió una canción, de qué ciudad salió una banda, por qué se ganó un apodo y a qué recurrió un pintor en sus últimos años.",
+        "Varias preguntas examinan el mismo nombre desde direcciones distintas, de modo que saber el país de una banda no te da automáticamente su ciudad. El quiz premia el detalle concreto que hay detrás de la etiqueta famosa."
+      ],
+      "covers": [
+        "Composición y versiones: Dolly Parton escribió 'I Will Always Love You' antes de la versión de Whitney Houston de 1992, y Adele cantó 'Rolling in the Deep'",
+        "Los Beatles: formados en Liverpool, Reino Unido, con 'A Day in the Life' cerrando Sgt. Pepper's Lonely Hearts Club Band",
+        "Pintura: los girasoles de van Gogh, el Guernica de Picasso y los recortes de papel de Matisse como Icarus",
+        "Leyendas del escenario y del estudio: Michael Jackson, Jimi Hendrix en Woodstock en 1969 y el Ziggy Stardust de David Bowie",
+        "Clásica y jazz: la Novena Sinfonía de Beethoven, La Campanella de Liszt, 'Take Five' de Dave Brubeck y el bebop de Charlie Parker"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Este quiz trata solo de pintores?",
+          "No. Cubre músicos además de pintores: van Gogh y Picasso aparecen junto a los Beatles, Michael Jackson, Adele, David Bowie, Beethoven y jazistas como Dave Brubeck y Charlie Parker."
+        ],
+        [
+          "¿Hace falta saber historia del arte para jugar?",
+          "No. Todas las preguntas están redactadas en lenguaje claro y las opciones son cortas. Un apodo como el 'King of Pop' o un solo dato como Arles o Woodstock suelen bastar para llegar a la respuesta."
+        ],
+        [
+          "¿Cambia el orden de las preguntas en cada partida?",
+          "No. El orden es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo indica la opción correcta y una explicación de una línea para cada pregunta."
+        ],
+        [
+          "¿Por qué los Beatles aparecen más de una vez?",
+          "Porque las dos preguntas piden un nivel de detalle distinto: una quiere el país donde se formó la banda (Reino Unido) y otra, la ciudad (Liverpool). Saber lo primero no te da automáticamente lo segundo."
+        ]
+      ],
+      "title": "Quiz sobre artistas famosos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre artistas famosos: los girasoles de van Gogh, los Beatles en Liverpool, Beethoven, Picasso y más. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz art",
+      "crumb": "Artistes célèbres",
+      "h1": "Quiz sur les artistes célèbres",
+      "intro": [
+        "Les artistes laissent une trace étrange : une chanson que quelqu'un d'autre a rendue célèbre, un tableau de tournesols qui survit à sa saison, une symphonie écrite par un homme qui ne pouvait plus l'entendre. Ce quiz circule entre ces mondes — pop, rock, jazz, musique classique et peinture — et pose les questions qui séparent un nom familier d'un vrai savoir : qui l'a écrit en premier, d'où vient un groupe, à quoi renvoyait réellement un surnom.",
+        "Certaines questions portent sur des chansons que l'on croit connaître. 'I Will Always Love You' appartient à Dolly Parton avant d'appartenir à Whitney Houston, et 'Rolling in the Deep' appartient à Adele. D'autres parlent de lieux et d'instants : les Beatles se sont formés à Liverpool, Jimi Hendrix a joué 'The Star-Spangled Banner' à Woodstock en 1969 et David Bowie a présenté Ziggy Stardust en 1972. Quelques-unes remontent plus loin, jusqu'à la Neuvième Symphonie de Beethoven et à La Campanella de Liszt.",
+        "Chaque réponse s'accompagne d'une courte explication, et le corrigé complet figure sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis une autre pour retenir ce qui vous a échappé. Peintres et saxophonistes se côtoient ici à dessein : reconnaître un nom et savoir ce que cette personne a créé sont deux compétences différentes, et ce quiz évalue la seconde."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les quinze questions se répartissent entre quatre univers — pop et rock, jazz, composition classique et peinture — plutôt que de se concentrer sur un seul. On vous demandera qui a écrit une chanson, de quelle ville venait un groupe, ce qui a valu un surnom et vers quoi un peintre s'est tourné sur la fin de sa vie.",
+        "Plusieurs questions examinent le même nom sous des angles différents : connaître le pays d'un groupe ne donne pas automatiquement sa ville. Le quiz récompense le détail précis caché derrière l'étiquette célèbre."
+      ],
+      "covers": [
+        "Écriture et reprises : Dolly Parton a écrit 'I Will Always Love You' avant la version de Whitney Houston en 1992, et Adele a chanté 'Rolling in the Deep'",
+        "Les Beatles : formés à Liverpool, au Royaume-Uni, avec 'A Day in the Life' en clôture de Sgt. Pepper's Lonely Hearts Club Band",
+        "Peinture : les tournesols de van Gogh, Guernica de Picasso et les découpages de Matisse comme Icarus",
+        "Légendes de la scène et du studio : Michael Jackson, Jimi Hendrix à Woodstock en 1969 et le Ziggy Stardust de David Bowie",
+        "Classique et jazz : la Neuvième Symphonie de Beethoven, La Campanella de Liszt, 'Take Five' de Dave Brubeck et le bebop de Charlie Parker"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz porte-t-il uniquement sur des peintres ?",
+          "Non. Il couvre les musiciens autant que les peintres : van Gogh et Picasso voisinent avec les Beatles, Michael Jackson, Adele, David Bowie, Beethoven et des jazzmen comme Dave Brubeck et Charlie Parker."
+        ],
+        [
+          "Faut-il connaître l'histoire de l'art pour jouer ?",
+          "Non. Chaque question est rédigée en langage clair et les options sont courtes. Un surnom comme le 'King of Pop' ou un seul détail comme Arles ou Woodstock suffisent souvent à trouver la réponse."
+        ],
+        [
+          "L'ordre des questions change-t-il à chaque partie ?",
+          "Non. L'ordre est fixe pour que le quiz reste reproductible, mais vous pouvez le rejouer autant de fois que vous le souhaitez. Le corrigé ci-dessous donne la bonne option et une explication d'une ligne pour chaque question."
+        ],
+        [
+          "Pourquoi les Beatles reviennent-ils plusieurs fois ?",
+          "Parce que les deux questions demandent un degré de précision différent : l'une veut le pays où le groupe s'est formé (le Royaume-Uni), l'autre la ville (Liverpool). Savoir la première ne donne pas automatiquement la seconde."
+        ]
+      ],
+      "title": "Quiz sur les artistes célèbres — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les artistes célèbres : les tournesols de van Gogh, les Beatles à Liverpool, Beethoven, Picasso et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "艺术测验",
+      "crumb": "著名艺术家",
+      "h1": "著名艺术家测验",
+      "intro": [
+        "艺术家留下的痕迹总有点特别：一首歌，先有别人写下，再被另一个人唱红；一幅向日葵，比那个夏天活得更久；一部交响曲，出自一位再也听不见声音的人。这份测验穿行于这些世界——流行、摇滚、爵士、古典音乐与绘画——问的都是把熟悉的名字和真正的知识区分开来的问题：谁先写下它，一支乐队起于哪座城，一个绰号究竟指什么。",
+        "有些题讲我们自以为熟悉的歌。《I Will Always Love You》先属于多莉·帕顿，然后才属于惠特妮·休斯顿；《Rolling in the Deep》属于阿黛尔。另一些题讲地点与时刻：披头士在利物浦组建，吉米·亨德里克斯1969年在伍德斯托克演奏《星条旗》，大卫·鲍伊在1972年推出了齐格·星尘。还有几道题走得更远——贝多芬的第九交响曲、李斯特的《钟》。",
+        "每题都附简短解析，完整答案就在游戏下方。无需注册账号，没有计时，也不限重试——玩一遍看得分，再玩一遍把漏掉的记住。画家和萨克斯手在这里并排出现是故意的：认出一个名字，和知道这个人到底创作了什么，是两种不同的本事，这份测验考的是后一种。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "十五道题分布在四个领域——流行与摇滚、爵士、古典作曲与绘画——而不是只盯着一个。你会被问到谁写了某首歌、一支乐队出自哪座城市、一个绰号因何而来，以及一位画家晚年转向了什么手法。",
+        "有几道题从不同方向考同一个名字，所以知道乐队来自哪个国家，并不等于知道它起于哪座城。这份测验看重的，是名气标签背后那个具体的细节。"
+      ],
+      "covers": [
+        "创作与翻唱：多莉·帕顿先写下《I Will Always Love You》，惠特妮·休斯顿1992年翻唱；阿黛尔唱红《Rolling in the Deep》",
+        "披头士：1960年组建于英国利物浦，《A Day in the Life》收在《Sgt. Pepper's Lonely Hearts Club Band》结尾",
+        "绘画：梵高的向日葵、毕加索的《格尔尼卡》，以及马蒂斯像《Icarus》这样的剪纸作品",
+        "舞台与录音室传奇：迈克尔·杰克逊、1969年在伍德斯托克的吉米·亨德里克斯、大卫·鲍伊的齐格·星尘",
+        "古典与爵士：贝多芬第九交响曲、李斯特《钟》、戴夫·布鲁贝克的《Take Five》与查理·帕克的比博普"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只考画家吗？",
+          "不是。音乐家和画家都在其中——梵高、毕加索与披头士、迈克尔·杰克逊、阿黛尔、大卫·鲍伊、贝多芬，以及戴夫·布鲁贝克、查理·帕克这样的爵士乐手同场出现。"
+        ],
+        [
+          "玩之前需要懂艺术史吗？",
+          "不需要。每道题都用平实的语言写成，选项也很短。像“流行之王”这样的绰号，或者阿尔勒、伍德斯托克这样的单个细节，通常就足以推出答案。"
+        ],
+        [
+          "每次玩的题目顺序会变吗？",
+          "不会。顺序固定，以保证测验可复现；但你想玩多少次都行。下方答案会给出每题的正确选项和一行解析。"
+        ],
+        [
+          "为什么披头士出现不止一次？",
+          "因为两道题要求的精细程度不同：一道问乐队组建于哪个国家（英国），另一道问是哪座城市（利物浦）。知道前者，并不自动等于知道后者。"
+        ]
+      ],
+      "title": "著名艺术家测验 — {n} 道题附答案",
+      "desc": "{n} 道艺术家题：梵高的向日葵、利物浦的披头士、贝多芬、毕加索等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "アートクイズ",
+      "crumb": "有名な芸術家",
+      "h1": "有名な芸術家クイズ",
+      "intro": [
+        "芸術家が残す痕跡はどこか奇妙です。別の誰かが歌って有名にした曲、その夏より長く生きるひまわりの絵、もう音を聞けなくなった人が書いた交響曲。このクイズはポップス、ロック、ジャズ、クラシック、そして絵画という世界を行き来しながら、親しんだ名前と本当の知識を分ける問いを立てます。誰が最初に書いたのか、バンドはどこで始まったのか、あだ名は何を指していたのか。",
+        "知っているつもりの歌に関する問題もあります。「I Will Always Love You」はホイットニー・ヒューストンより前にドリー・パートンのものだったし、「Rolling in the Deep」はアデルのものです。場所や瞬間を尋ねる問題もあります。ビートルズはリバプールで結成され、ジミ・ヘンドリックスは1969年のウッドストックで「星条旗」を演奏し、デヴィッド・ボウイは1972年にジギー・スターダストを登場させました。さらに古い時代へ遡る問題もあります。ベートーヴェンの第九交響曲とリストの「ラ・カンパネラ」です。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の回数制限もありません。一度目は得点のために、二度目は取りこぼしを覚えるために。ここで画家とサックス奏者が並んでいるのは意図的です。名前を見分けることと、その人が何を作ったかを知っていることは別の力であり、このクイズが試すのは後者です。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "十五問は、ポップスとロック、ジャズ、クラシック作曲、絵画という四つの領域に分かれています。一つの分野に偏らず、誰が曲を書いたか、バンドはどの街から生まれたか、どんな手柄であだ名がついたか、画家が晩年に何へ向かったかを尋ねます。",
+        "同じ名前を違う方向から問う問題もいくつかあります。バンドの国を知っていても、そのまま街の名前は出てきません。このクイズが評価するのは、有名なラベルの裏にある具体的な細部です。"
+      ],
+      "covers": [
+        "作詞とカバー：ドリー・パートンが「I Will Always Love You」を書き、1992年にホイットニー・ヒューストンが歌った。アデルは「Rolling in the Deep」を歌った",
+        "ビートルズ：イギリスのリバプールで1960年に結成。「A Day in the Life」は『Sgt. Pepper's Lonely Hearts Club Band』の最後を飾る",
+        "絵画：ゴッホのひまわり、ピカソの『ゲルニカ』、マティスの切り紙作品「イカロス」",
+        "ステージとスタジオの伝説：マイケル・ジャクソン、1969年のウッドストックのジミ・ヘンドリックス、デヴィッド・ボウイのジギー・スターダスト",
+        "クラシックとジャズ：ベートーヴェンの第九、リストの「ラ・カンパネラ」、デイヴ・ブルーベックの「Take Five」、チャーリー・パーカーのビバップ"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "このクイズは画家だけを扱っていますか？",
+          "いいえ。音楽家も画家と同じように扱っています。ゴッホやピカソと並んで、ビートルズ、マイケル・ジャクソン、アデル、デヴィッド・ボウイ、ベートーヴェン、デイヴ・ブルーベックやチャーリー・パーカーといったジャズ奏者が登場します。"
+        ],
+        [
+          "芸術史を知らないと遊べませんか？",
+          "いいえ。どの問題も平易な言葉で書かれ、選択肢も短いです。「キング・オブ・ポップ」のようなあだ名、あるいはアルルやウッドストックといった一つの手がかりだけで答えにたどり着けることが多いです。"
+        ],
+        [
+          "遊ぶたびに問題の順番は変わりますか？",
+          "いいえ。再現性のため順番は固定ですが、何度でも繰り返せます。下の解答一覧に、各問題の正しい選択肢と一行の解説があります。"
+        ],
+        [
+          "なぜビートルズが二回も出てくるのですか？",
+          "二つの問題が求める細かさが違うからです。一つは結成された国（イギリス）を、もう一つは街（リバプール）を尋ねます。前者を知っていても後者がすぐ出てくるとは限りません。"
+        ]
+      ],
+      "title": "有名な芸術家クイズ — {n}問・解答付き",
+      "desc": "ゴッホのひまわり、リバプールのビートルズ、ベートーヴェン、ピカソなど、芸術家に関する{n}問。すべて解説つき。"
+    }
+  }
+}

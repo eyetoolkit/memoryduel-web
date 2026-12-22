@@ -1,0 +1,263 @@
+{
+  "slug": "terminology",
+  "copy": {
+    "en": {
+      "eyebrow": "Vocabulary quiz",
+      "crumb": "Terms and jargon",
+      "h1": "Terminology Quiz",
+      "intro": [
+        "Every field keeps its own short words, and those words work like keys: learn what a birdie, a volley or a sforzando is and you suddenly understand how the game or the score operates. This quiz asks fifteen questions about such terms, drawn from tennis, golf, cricket, swimming, cycling, music, video games and everyday technology, and each answer explains the term in plain words.",
+        "Some are acronyms with a double life: FPS means frames per second and also first person shooter, while IM in a swimming event stands for Individual Medley. Others are small pieces of jargon — a cricket six, a Fortnite elimination, a CS:GO ace, a snowball lead in competitive gaming, and the maillot jaune worn by the Tour de France leader on the road.",
+        "Every answer comes with a short explanation and the full key sits below the game. No account, no timer and no limit on retries — play once for the score, then again for the fine print. The order of options is fixed so results stay comparable, and the explanations pair each term with the sport, game or art where it belongs."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between arenas, courts, pools, orchestras and servers. Rather than asking for definitions in the abstract, they place each term in a concrete situation: a score of one under par, three wickets in three balls, winning all four tennis majors in one season.",
+        "A few questions test the difference between near-neighbours — forte and sforzando in music, six and four in cricket, an ace and a clutch in Counter-Strike — because precision is the whole point of technical vocabulary."
+      ],
+      "covers": [
+        "Gaming and esports: FPS as frames per second, a Fortnite elimination, a CS:GO ace and a snowball lead",
+        "Tennis: a grand slam as all four major titles, plus aces and volleys",
+        "Golf and cricket: birdie, eagle and bogey; a six, a four and a hat-trick",
+        "Music: solo, forte and piano, sforzando, legato, staccato and leggiero",
+        "Sport and tech oddities: swimming's Individual Medley, the Tour de France maillot jaune and Wi-Fi's 'Wireless Fidelity'"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to follow esports to play?",
+          "No. The gaming questions concern widely used terms — FPS, a Fortnite elimination, a CS:GO ace, a snowball lead — and each answer explains the term in plain words. The point is to recognise jargon, not to know match results."
+        ],
+        [
+          "Why does 'ace' appear in two different sports?",
+          "In tennis an ace is a serve that wins the point outright; in Counter-Strike: Global Offensive an ace is one player eliminating all five opponents in a round. Same word, different arena — and the quiz keeps the two apart."
+        ],
+        [
+          "Is the Wi-Fi answer official?",
+          "Not exactly. The question notes that the Wi-Fi Alliance says the name has no specific meaning; 'Wireless Fidelity' is a popular backronym. The quiz tests the everyday association rather than an official definition."
+        ],
+        [
+          "Can I replay the quiz and does the order change?",
+          "The order of answer options is fixed so the quiz stays reproducible, but you can retake it as often as you like. The answer key below lists the correct option and a one-line explanation for every question."
+        ]
+      ],
+      "title": "Terminology Quiz — {n} Questions on Words from Sport, Music and Tech",
+      "desc": "A {n}-question quiz on terms from sport, music, gaming and tech: grand slam, birdie, forte, FPS, hat-trick and more, with every answer explained."
+    },
+    "de": {
+      "eyebrow": "Begriffe-Quiz",
+      "crumb": "Fachbegriffe",
+      "h1": "Fachbegriffe-Quiz",
+      "intro": [
+        "Jedes Feld hat seine eigenen kurzen Wörter, und diese Wörter sind Schlüssel: Wer weiß, was ein Birdie, ein Volley oder ein Sforzando ist, versteht plötzlich, wie das Spiel oder die Partitur funktioniert. Dieses Quiz stellt fünfzehn Fragen zu solchen Begriffen aus Tennis, Golf, Cricket, Schwimmen, Radsport, Musik, Videospielen und Alltagstechnik, und jede Antwort erklärt den Ausdruck in klaren Worten.",
+        "Manche Kürzel führen ein Doppelleben: FPS steht für „Frames Per Second“, also die Bilder pro Sekunde, und ebenso für die Bezeichnung „First Person Shooter“; IM steht bei einer Schwimmprüfung für Individual Medley. Andere sind kleine Fachwörter — ein Six im Cricket, eine Elimination in Fortnite, ein Ace in CS:GO, ein Snowball-Vorsprung im Wettkampfspiel und das Maillot Jaune des Tour-de-France-Spitzenreiters auf der Straße.",
+        "Jede Antwort kommt mit einer kurzen Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal für das Kleingedruckte. Die Reihenfolge der Optionen ist fest, damit Ergebnisse vergleichbar bleiben, und die Erklärungen ordnen jedem Begriff den richtigen Sport, das richtige Spiel oder die richtige Kunst zu."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wechseln zwischen Stadion, Platz, Becken, Orchestergraben und Server. Statt nach abstrakten Definitionen zu fragen, stellen sie jeden Begriff in eine konkrete Lage: ein Schlag unter Par, drei Wickets in drei Bällen, alle vier Tennisturniere der Saison gewinnen.",
+        "Einige Fragen prüfen den Unterschied zwischen engen Nachbarn — Forte und Sforzando in der Musik, Six und Four im Cricket, Ace und Clutch in Counter-Strike —, denn Genauigkeit ist der ganze Sinn technischer Fachsprache."
+      ],
+      "covers": [
+        "Spiele und E-Sport: FPS als Bilder pro Sekunde, eine Elimination in Fortnite, ein Ace in CS:GO und ein Snowball-Vorsprung",
+        "Tennis: der Grand Slam als alle vier großen Titel, dazu Ass und Volley",
+        "Golf und Cricket: Birdie, Eagle und Bogey; Six, Four und Hattrick",
+        "Musik: Solo, Forte und Piano, Sforzando, Legato, Staccato und Leggiero",
+        "Kurioses aus Sport und Technik: Individual Medley beim Schwimmen, das Maillot Jaune der Tour de France und Wi-Fi als „Wireless Fidelity“"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich E-Sport verfolgen, um mitzuspielen?",
+          "Nein. Die Spielfragen betreffen geläufige Begriffe — FPS, eine Elimination in Fortnite, ein Ace in CS:GO, ein Snowball-Vorsprung —, und jede Antwort erklärt den Ausdruck in klaren Worten. Es geht um das Erkennen von Jargon, nicht um Spielergebnisse."
+        ],
+        [
+          "Warum kommt „Ace“ in zwei Sportarten vor?",
+          "Im Tennis ist ein Ass ein Aufschlag, der den Punkt direkt gewinnt; in Counter-Strike: Global Offensive ist ein Ace, wenn ein Spieler in einer Runde alle fünf Gegner ausschaltet. Dasselbe Wort, andere Arena — und das Quiz hält beide auseinander."
+        ],
+        [
+          "Ist die Wi-Fi-Antwort offiziell?",
+          "Nicht ganz. Die Frage weist darauf hin, dass die Wi-Fi Alliance dem Namen keine bestimmte Bedeutung zuschreibt; „Wireless Fidelity“ ist ein beliebter Backronym. Das Quiz prüft die Alltagsverbindung, keine amtliche Definition."
+        ],
+        [
+          "Kann ich das Quiz wiederholen, und ändert sich die Reihenfolge?",
+          "Die Reihenfolge der Antwortoptionen bleibt fest, damit das Quiz reproduzierbar ist; wiederholen können Sie es so oft Sie möchten. Der Lösungsschlüssel unten nennt bei jeder Frage die richtige Option und eine einzeilige Erklärung."
+        ]
+      ],
+      "title": "Fachbegriffe-Quiz — {n} Fragen zu Wörtern aus Sport, Musik und Technik",
+      "desc": "Ein {n}-Fragen-Quiz zu Fachbegriffen: Grand Slam, Birdie, Forte, FPS, Hattrick und mehr. Jede Antwort mit Erklärung."
+    },
+    "es": {
+      "eyebrow": "Quiz de vocabulario",
+      "crumb": "Términos y jerga",
+      "h1": "Quiz de terminología",
+      "intro": [
+        "Cada campo guarda sus propias palabras cortas, y esas palabras son llaves: cuando sabes qué es un birdie, una volea o un sforzando, de pronto entiendes cómo funciona el juego o la partitura. Este quiz plantea quince preguntas sobre términos así, tomados del tenis, el golf, el críquet, la natación, el ciclismo, la música, los videojuegos y la tecnología cotidiana, y cada respuesta explica el término con palabras llanas.",
+        "Algunas siglas llevan doble vida: FPS significa fotogramas por segundo y también se usa para los juegos de disparos en primera persona, mientras que IM en una prueba de natación corresponde a Individual Medley. Otras son pequeñas piezas de jerga: un six en críquet, una eliminación en Fortnite, un ace en CS:GO, la ventaja conocida como «bola de nieve» en los deportes electrónicos y el maillot jaune del líder del Tour de Francia.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para los detalles. El orden de las opciones es fijo para que los resultados sean comparables, y las explicaciones colocan cada término en el deporte, el juego o el arte al que pertenece."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas saltan del estadio a la piscina, del escenario al servidor. En lugar de pedir definiciones abstractas, sitúan cada término en una situación concreta: un golpe bajo par, tres wickets en tres bolas, ganar los cuatro grandes torneos en una misma temporada.",
+        "Varias preguntas examinan la diferencia entre vecinos cercanos — forte y sforzando en música, six y four en críquet, ace y clutch en Counter-Strike —, porque la precisión es justo el sentido del vocabulario técnico."
+      ],
+      "covers": [
+        "Videojuegos y competición: FPS como fotogramas por segundo, una eliminación en Fortnite, un ace en CS:GO y la ventaja de bola de nieve",
+        "Tenis: el grand slam como los cuatro grandes títulos, además de aces y voleas",
+        "Golf y críquet: birdie, eagle y bogey; six, four y hat-trick",
+        "Música: solo, forte y piano, sforzando, legato, staccato y leggiero",
+        "Rarezas de deporte y tecnología: Individual Medley en natación, el maillot jaune del Tour de Francia y Wi-Fi como «Wireless Fidelity»"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta seguir los deportes electrónicos?",
+          "No. Las preguntas de videojuegos usan términos muy conocidos — FPS, una eliminación en Fortnite, un ace en CS:GO, la ventaja de bola de nieve — y cada respuesta los explica con palabras llanas. Se trata de reconocer jerga, no de saber resultados."
+        ],
+        [
+          "¿Por qué aparece «ace» en dos deportes distintos?",
+          "En tenis, un ace es un saque que gana el punto directamente; en Counter-Strike: Global Offensive, un ace es que un solo jugador elimine a los cinco rivales en una ronda. Misma palabra, arena distinta, y el quiz las mantiene separadas."
+        ],
+        [
+          "¿Es oficial la respuesta de Wi-Fi?",
+          "No del todo. La pregunta señala que la Wi-Fi Alliance afirma que el nombre no tiene un significado concreto; «Wireless Fidelity» es un retroacrónimo popular. El quiz evalúa la asociación cotidiana, no una definición oficial."
+        ],
+        [
+          "¿Puedo repetir el quiz y cambia el orden?",
+          "El orden de las opciones es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo indica la opción correcta y una explicación de una línea para cada pregunta."
+        ]
+      ],
+      "title": "Quiz de terminología — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre términos de deporte, música, videojuegos y tecnología: grand slam, birdie, forte, FPS y más. Con explicaciones."
+    },
+    "fr": {
+      "eyebrow": "Quiz de vocabulaire",
+      "crumb": "Termes et jargon",
+      "h1": "Quiz de terminologie",
+      "intro": [
+        "Chaque domaine garde ses petits mots, et ces mots sont des clés : savoir ce qu'est un birdie, une volée ou un sforzando, c'est comprendre d'un coup comment marche le jeu ou la partition. Ce quiz pose quinze questions sur ces termes, pris au tennis, au golf, au cricket, à la natation, au cyclisme, à la musique, aux jeux vidéo et à la technologie quotidienne, et chaque réponse explique le terme simplement.",
+        "Certains sigles mènent une double vie : FPS désigne les images par seconde et sert aussi à parler des jeux de tir à la première personne, tandis que IM dans une épreuve de natation signifie Individual Medley. D'autres sont de petites pièces de jargon : un six au cricket, une élimination dans Fortnite, un ace dans CS:GO, l'avantage de boule de neige en compétition et le maillot jaune du leader du Tour de France.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour les détails. L'ordre des options est fixe pour que les résultats restent comparables, et les explications rattachent chaque terme au sport, au jeu ou à l'art qui est le sien."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions passent du stade au bassin, de la scène au serveur. Plutôt que de demander des définitions abstraites, elles placent chaque terme dans une situation concrète : un coup sous le par, trois wickets en trois balles, les quatre grands tournois gagnés dans la même saison.",
+        "Plusieurs questions examinent l'écart entre voisins proches — forte et sforzando en musique, six et four au cricket, ace et clutch dans Counter-Strike —, car la précision est tout l'intérêt du vocabulaire technique."
+      ],
+      "covers": [
+        "Jeux vidéo et compétition : FPS pour images par seconde, une élimination dans Fortnite, un ace dans CS:GO et l'avantage de boule de neige",
+        "Tennis : le grand slam comme les quatre grands titres, plus les aces et les volées",
+        "Golf et cricket : birdie, eagle et bogey ; six, four et hat-trick",
+        "Musique : solo, forte et piano, sforzando, legato, staccato et leggiero",
+        "Curiosités du sport et de la tech : Individual Medley en natation, le maillot jaune du Tour de France et Wi-Fi pour « Wireless Fidelity »"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il suivre l'esport pour jouer ?",
+          "Non. Les questions de jeux vidéo portent sur des termes très courants — FPS, une élimination dans Fortnite, un ace dans CS:GO, l'avantage de boule de neige — et chaque réponse les explique simplement. Il s'agit de reconnaître un jargon, pas de connaître des résultats."
+        ],
+        [
+          "Pourquoi « ace » apparaît-il dans deux sports ?",
+          "Au tennis, un ace est un service qui gagne le point directement ; dans Counter-Strike: Global Offensive, un ace est un joueur qui élimine à lui seul les cinq adversaires en une manche. Même mot, autre arène, et le quiz ne les confond pas."
+        ],
+        [
+          "La réponse sur Wi-Fi est-elle officielle ?",
+          "Pas tout à fait. La question rappelle que la Wi-Fi Alliance affirme que le nom n'a pas de signification précise ; « Wireless Fidelity » est un rétroacronyme populaire. Le quiz teste l'association courante, pas une définition officielle."
+        ],
+        [
+          "Puis-je rejouer le quiz et l'ordre change-t-il ?",
+          "L'ordre des options est fixe pour que le quiz reste reproductible, mais vous pouvez le refaire autant de fois que vous le souhaitez. Le corrigé ci-dessous indique la bonne option et une explication d'une ligne pour chaque question."
+        ]
+      ],
+      "title": "Quiz de terminologie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les termes du sport, de la musique, du jeu vidéo et de la tech : grand slam, birdie, forte, FPS et plus, avec explications."
+    },
+    "zh": {
+      "eyebrow": "术语测验",
+      "crumb": "行话与术语",
+      "h1": "术语知识测验",
+      "intro": [
+        "每个行当都守着一批短词，而这些词就是钥匙：弄懂小鸟球、截击或突强，你便忽然明白那项运动或那份乐谱是怎么运转的。这份测验用十五道题考这类术语，取材于网球、高尔夫、板球、游泳、自行车、音乐、电子游戏与日常科技，每题都会用平实的话把术语讲清楚。",
+        "有些缩写在两个世界里通吃：FPS既指每秒帧数，也常用来指第一人称射击游戏；游泳项目里的IM则代表个人混合泳。另一些是细小的行业用语：板球里的六分球、《堡垒之夜》里的淘汰、CS:GO里的ACE、竞技游戏里的雪球优势，以及环法领骑者身上的黄衫。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——答一遍看分数，再答一遍看门道。选项顺序固定，方便对照成绩；解析会把每个术语放回它所属的运动、游戏或艺术里。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在球场、球道、泳池、乐池与服务器之间来回切换。它们不考抽象定义，而是把每个术语放进具体情境：低于标准杆一杆、连续三个球拿下三个三柱门、同一赛季包揽四大满贯。",
+        "有几道题专挑近邻词的分寸——音乐里的强音与突强、板球里的六分与四分、《反恐精英》里的ACE与残局——因为技术词汇的全部意义就在于精确。"
+      ],
+      "covers": [
+        "游戏与电竞：FPS既指每秒帧数，《堡垒之夜》里的淘汰、CS:GO里的ACE与雪球优势",
+        "网球：大满贯指包揽四项大赛，另有ACE球与截击",
+        "高尔夫与板球：小鸟球、老鹰球、柏忌；六分球、四分球与帽子戏法",
+        "音乐：独奏、强与弱、突强、连奏、断奏与轻巧地",
+        "体育与科技趣闻：游泳的个人混合泳、环法的黄衫，以及 Wi-Fi 的“无线保真”说法"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "不关注电竞也能玩吗？",
+          "可以。游戏类题目用的都是常见说法——FPS、《堡垒之夜》里的淘汰、CS:GO里的ACE、雪球优势——每题都会用平实的话解释。考的是认行话，不是记比赛结果。"
+        ],
+        [
+          "为什么“ACE”会出现在两种运动里？",
+          "网球里的ACE是直接得分的发球；在《反恐精英：全球攻势》里，ACE指一名玩家在一回合内淘汰对方全部五人。同一个词，不同的赛场，测验把两者分得很清楚。"
+        ],
+        [
+          "Wi-Fi 的答案算官方说法吗？",
+          "不完全是。题目指出，Wi-Fi 联盟表示这个名字没有特定含义，“无线保真”只是一个流行的民间拆解。测验考的是日常联想，而非官方定义。"
+        ],
+        [
+          "可以重玩吗？题目顺序会变吗？",
+          "选项顺序固定，以保证测验可复现；但你可以想玩几次就玩几次。下方答案会列出每题的正确选项和一行解析。"
+        ]
+      ],
+      "title": "术语测验 — {n} 道题附答案",
+      "desc": "{n} 道术语题：网球大满贯、高尔夫小鸟球、强音、帧率、板球帽子戏法等，覆盖体育、音乐、游戏与科技，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "用語クイズ",
+      "crumb": "専門用語",
+      "h1": "用語クイズ",
+      "intro": [
+        "どの分野にも短い専門語があり、その言葉は扉の鍵です。バーディーやボレー、スフォルツァンドが何かを知れば、その競技や楽譜の仕組みが一気に見えてきます。このクイズでは、テニス、ゴルフ、クリケット、水泳、自転車競技、音楽、テレビゲーム、身近な技術から十五の用語を問い、どの解答も平易な言葉で説明します。",
+        "略語には二つの顔を持つものがあります。FPSは一秒あたりのフレーム数を指すと同時に、一人称視点のシューティングゲームも意味します。水泳の種目名にあるIMは個人メドレーの略です。ほかにも小さな業界用語が並びます。クリケットのシックス、『フォートナイト』のエリミネーション、『カウンターストライク：グローバル・オフェンシブ』のエース、対戦ゲームのスノーボール、そしてツール・ド・フランスの総合首位が着るマイヨ・ジョーヌです。",
+        "どの問題にも短い解説が付き、完全な解答はゲームの下にあります。アカウント不要、タイマーなし、再挑戦も無制限。一度目は得点のために、二度目は細かい言葉の使い分けのために。選択肢の順は固定なので結果を比べやすく、解説はそれぞれの用語を正しい競技や芸術に結びつけます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はスタジアム、コース、プール、オーケストラの演奏席、そしてサーバーの間を行き来します。抽象的な定義を尋ねるのではなく、パーの一打下、三球連続で三ウィケット、一年で四大大会を制覇、といった具体的な場面に用語を置きます。",
+        "いくつかの問題は近い言葉の違いを突きます。音楽のフォルテとスフォルツァンド、クリケットのシックスとフォー、『カウンターストライク』のエースとクラッチ。技術用語では、精度こそがすべてだからです。"
+      ],
+      "covers": [
+        "ゲームと競技シーン：FPSは一秒あたりのフレーム数、『フォートナイト』のエリミネーション、CS:GOのエース、スノーボールの優位",
+        "テニス：四大大会をすべて制するグランドスラム、そしてエースとボレー",
+        "ゴルフとクリケット：バーディー、イーグル、ボギー。シックス、フォー、ハットトリック",
+        "音楽：ソロ、フォルテとピアノ、スフォルツァンド、レガート、スタッカート、レッジェーロ",
+        "スポーツと技術の珍談：水泳の個人メドレー、ツール・ド・フランスのマイヨ・ジョーヌ、Wi-Fiの「ワイヤレス・フィデリティー」"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "競技シーンを見ていないと遊べませんか？",
+          "いいえ。ゲームの問題はよく使われる言葉だけを扱います。FPS、『フォートナイト』のエリミネーション、CS:GOのエース、スノーボールの優位。各解答が平易な言葉で説明するので、試合結果を知る必要はありません。"
+        ],
+        [
+          "なぜ「エース」が二つの競技に出てくるのですか？",
+          "テニスのエースは直接得点を奪うサーブです。『カウンターストライク：グローバル・オフェンシブ』のエースは、一人の選手が一ラウンドで相手五人全員を倒すことを指します。同じ言葉でも競技場が違い、クイズでは区別しています。"
+        ],
+        [
+          "Wi-Fiの答えは公式なものですか？",
+          "完全に公式というわけではありません。問題では、Wi-Fi連合が名称に特定の意味はないとしていることに触れ、「ワイヤレス・フィデリティー」は人気のある後付けの解釈だとしています。日常的な連想を問うもので、公式定義ではありません。"
+        ],
+        [
+          "何度でも遊べますか？順番は変わりますか？",
+          "選択肢の順番は再現性のために固定ですが、何度でも繰り返し遊べます。下の解答一覧に、各問題の正しい選択肢と一行の解説が載っています。"
+        ]
+      ],
+      "title": "用語クイズ — {n}問・解答付き",
+      "desc": "スポーツ、音楽、ゲーム、技術の用語を問う{n}問。グランドスラム、バーディー、フォルテ、FPS、ハットトリックなどを解説付きで。"
+    }
+  }
+}

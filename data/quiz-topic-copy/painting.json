@@ -1,0 +1,263 @@
+{
+  "slug": "painting",
+  "copy": {
+    "en": {
+      "eyebrow": "Art quiz",
+      "crumb": "Famous paintings",
+      "h1": "Famous Paintings Quiz",
+      "intro": [
+        "A painting can outlive its century through a single face: a girl turning with a pearl at her ear, a woman with a smile nobody quite settles, a Basque town flattened in 1937. This quiz moves through fifteen such images, matching each one to a painter, a movement or a detail that gives it away — Vermeer's light, Velázquez's Las Meninas, Dalí's melting clocks, Picasso's Guernica.",
+        "It ranges from the Northern Renaissance to Pop art. You will place Hieronymus Bosch's crowded triptych and Hokusai's woodblock wave, recognise Monet's Impressionism in the Water Lilies, locate the Mona Lisa in the Louvre, and sort Millet's gleaners, Grant Wood's farmer and daughter, Warhol's soup cans and Manet's scandalous picnic into the movements and moments they belong to, from Realism to Cubism.",
+        "Every answer arrives with a short explanation, and the complete key below the game names the correct option. No account, no timer and no limit on retries — play once for the score and again for the details. You do not need to have stood in front of any of these works: the clues are in the titles, the dates and the subjects, and the pleasure is in noticing how often a single artist recurs."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions are arranged by painter and by movement rather than by museum. Dutch interiors, Spanish court and dreamscapes, French light, American Gothic, Japanese woodblock and a 1962 shelf of soup cans all sit in the same set.",
+        "Two painters appear twice — Vermeer and Picasso — once through a single famous face and once through a work that changed the direction of painting. One question asks which canvas caused a scandal at the 1863 Salon des Refusés, testing a date that separates Manet's picnic from his later Olympia."
+      ],
+      "covers": [
+        "Vermeer and the Dutch interior: Girl with a Pearl Earring from around 1665 and The Milkmaid of about 1658 to 1661",
+        "Spanish painters: Velázquez's Las Meninas, Dalí's melting clocks in The Persistence of Memory and Picasso's Guernica",
+        "Leonardo and the Louvre: the Mona Lisa and the smile that has puzzled viewers for centuries",
+        "Movements and turning points: Impressionism with Monet, Realism with Millet's The Gleaners, and Les Demoiselles d'Avignon as a founding Cubist work",
+        "Across borders: Grant Wood's American Gothic, Manet at the 1863 Salon des Refusés, Bosch's triptych, Warhol's soup cans and Hokusai's Thirty-Six Views of Mount Fuji"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this a quiz only about European art?",
+          "No. It includes Grant Wood's American Gothic from the United States, Hokusai's ukiyo-e woodblock series from Japan and Warhol's Campbell's Soup Cans, alongside Italian, Spanish, Dutch and French painters."
+        ],
+        [
+          "Why do two questions deal with Vermeer?",
+          "Because both works turn on the same quiet subject: a woman in a domestic interior. Girl with a Pearl Earring is a portrait from around 1665, while The Milkmaid, painted around 1658 to 1661, is admired for its light and its handling of interior space."
+        ],
+        [
+          "Which painting shocked the 1863 Salon des Refusés?",
+          "Manet's Le Déjeuner sur l'herbe. A nude woman picnicking with clothed men was too blunt for the period; his Olympia caused a separate scandal later, in 1865."
+        ],
+        [
+          "Do I need to know dates and museums?",
+          "No, but a few help. The Mona Lisa hangs in the Louvre, Guernica was painted in 1937 in response to the bombing of a Basque town, and Les Demoiselles d'Avignon dates from 1907 and is treated as a foundation of Cubism."
+        ]
+      ],
+      "title": "Famous Paintings Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question art quiz: Vermeer's Girl with a Pearl Earring, Picasso's Guernica, the Mona Lisa, Hokusai and more — every answer explained."
+    },
+    "de": {
+      "eyebrow": "Kunst-Quiz",
+      "crumb": "Berühmte Gemälde",
+      "h1": "Quiz zu berühmten Gemälden",
+      "intro": [
+        "Ein Gemälde kann sein Jahrhundert durch ein einziges Gesicht überdauern: ein Mädchen mit einer Perle am Ohr, eine Frau mit einem Lächeln, das niemand ganz festlegt, eine baskische Stadt, die 1937 in Schutt und Asche gelegt wurde. Dieses Quiz geht durch fünfzehn solcher Bilder und ordnet jedes einem Maler, einer Strömung oder einem verräterischen Detail zu — Vermeers Licht, Velázquez' Las Meninas, Dalís schmelzende Uhren, Picassos Guernica.",
+        "Der Bogen reicht von der Nordrenaissance bis zur Pop-Art. Sie ordnen Hieronymus Boschs gedrängtes Triptychon und Hokusais Holzschnittwelle ein, erkennen Monets Impressionismus in den Seerosen, verorten die Mona Lisa im Louvre und stecken Millets Ährenleserinnen, Grant Woods Farmer mit Tochter, Warhols Suppendosen und Manets skandalöses Picknick in die Strömungen und Momente, zu denen sie gehören — vom Realismus bis zum Kubismus.",
+        "Jede Antwort kommt mit einer kurzen Erklärung, und der vollständige Schlüssel unter dem Spiel nennt die richtige Option. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal für die Einzelheiten. Sie müssen vor keinem dieser Werke gestanden haben: Die Hinweise liegen in Titeln, Daten und Motiven, und der Reiz liegt darin zu bemerken, wie oft derselbe Künstler wiederkehrt."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen sind nach Maler und Strömung geordnet, nicht nach Museum. Niederländische Interieurs, spanischer Hof und Traumlandschaften, französisches Licht, amerikanische Gotik, japanischer Holzschnitt und ein Regal mit Suppendosen von 1962 stehen im selben Satz.",
+        "Zwei Maler kommen zweimal vor — Vermeer und Picasso —, einmal mit einem berühmten Gesicht und einmal mit einem Werk, das die Richtung der Malerei änderte. Eine Frage will wissen, welche Leinwand 1863 im Salon des Refusés einen Skandal auslöste; sie prüft ein Datum, das Manets Picknick von seiner späteren Olympia trennt."
+      ],
+      "covers": [
+        "Vermeer und das niederländische Interieur: Mädchen mit dem Perlenohrring von um 1665 und Die Milchmagd von etwa 1658 bis 1661",
+        "Spanische Maler: Velázquez' Las Meninas, Dalís schmelzende Uhren in Die Beständigkeit der Erinnerung und Picassos Guernica",
+        "Leonardo und der Louvre: die Mona Lisa und ihr Lächeln, das die Betrachter seit Jahrhunderten beschäftigt",
+        "Strömungen und Wendepunkte: Impressionismus bei Monet, Realismus mit Millets Ährenleserinnen und Les Demoiselles d'Avignon als Gründungswerk des Kubismus",
+        "Über Grenzen hinweg: Grant Woods American Gothic, Manet im Salon des Refusés 1863, Boschs Triptychon, Warhols Suppendosen und Hokusais 36 Ansichten des Berges Fuji"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es hier nur um europäische Kunst?",
+          "Nein. Grant Woods American Gothic aus den USA, Hokusais Ukiyo-e-Holzschnittserie aus Japan und Warhols Suppendosen stehen neben italienischen, spanischen, niederländischen und französischen Malern."
+        ],
+        [
+          "Warum behandeln zwei Fragen Vermeer?",
+          "Weil beide Werke vom selben stillen Thema leben: einer Frau im häuslichen Interieur. Das Mädchen mit dem Perlenohrring ist ein Porträt von um 1665, Die Milchmagd von etwa 1658 bis 1661 wird für ihr Licht und die Behandlung des Innenraums geschätzt."
+        ],
+        [
+          "Welches Gemälde schockierte 1863 den Salon des Refusés?",
+          "Manets Le Déjeuner sur l'herbe. Eine nackte Frau beim Picknick mit bekleideten Männern war der Zeit zu direkt; seine Olympia löste später, 1865, einen eigenen Skandal aus."
+        ],
+        [
+          "Muss ich Daten und Museen kennen?",
+          "Nein, aber einige helfen. Die Mona Lisa hängt im Louvre, Guernica entstand 1937 als Reaktion auf die Bombardierung einer baskischen Stadt, und Les Demoiselles d'Avignon stammt von 1907 und gilt als Grundstein des Kubismus."
+        ]
+      ],
+      "title": "Quiz zu berühmten Gemälden — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Kunstquiz: Vermeers Mädchen mit dem Perlenohrring, Picassos Guernica, die Mona Lisa, Hokusai und mehr — jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de arte",
+      "crumb": "Grandes obras",
+      "h1": "Quiz sobre pinturas famosas",
+      "intro": [
+        "Un cuadro puede sobrevivir a su siglo gracias a un solo rostro: una joven que gira con una perla en la oreja, una mujer con una sonrisa que nadie termina de fijar, una villa vasca arrasada en 1937. Este quiz recorre quince imágenes así y empareja cada una con un pintor, un movimiento o un detalle que la delata: la luz de Vermeer, Las Meninas de Velázquez, los relojes derretidos de Dalí, el Guernica de Picasso.",
+        "El recorrido va del Renacimiento del norte al arte pop. Situarás el tríptico abarrotado de El Bosco y la ola en xilografía de Hokusai, reconocerás el impresionismo de Monet en los nenúfares, ubicarás la Mona Lisa en el Louvre y colocarás a las espigadoras de Millet, al granjero con su hija de Grant Wood, a las latas de sopa de Warhol y al escandaloso pícnic de Manet en los movimientos y momentos que les corresponden, del realismo al cubismo.",
+        "Cada respuesta llega con una explicación breve y el solucionario completo bajo el juego indica la opción correcta. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para los detalles. No hace falta haber estado frente a ninguna de estas obras: las pistas están en los títulos, las fechas y los temas, y el gusto está en notar cuántas veces vuelve un mismo artista."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se ordenan por pintor y por movimiento, no por museo. Interiores neerlandeses, corte y sueños españoles, luz francesa, gótico americano, xilografía japonesa y un estante de latas de sopa de 1962 conviven en el mismo conjunto.",
+        "Dos pintores aparecen dos veces —Vermeer y Picasso—, una por un rostro célebre y otra por una obra que cambió el rumbo de la pintura. Una pregunta pide qué lienzo provocó un escándalo en el Salón de los Rechazados de 1863, y examina una fecha que separa el pícnic de Manet de su Olympia posterior."
+      ],
+      "covers": [
+        "Vermeer y el interior neerlandés: La joven del pendiente de perla, de hacia 1665, y La lechera, de entre 1658 y 1661",
+        "Pintores españoles: Las Meninas de Velázquez, los relojes derretidos de La persistencia de la memoria de Dalí y el Guernica de Picasso",
+        "Leonardo y el Louvre: la Mona Lisa y la sonrisa que intriga a los espectadores desde hace siglos",
+        "Movimientos y giros: el impresionismo de Monet, el realismo de Las espigadoras de Millet y Las señoritas de Aviñón como obra fundacional del cubismo",
+        "Sin fronteras: el Gótico americano de Grant Wood, Manet en el Salón de los Rechazados de 1863, el tríptico de El Bosco, las latas de sopa de Warhol y las Treinta y seis vistas del monte Fuji de Hokusai"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Es un quiz solo de arte europeo?",
+          "No. Incluye el Gótico americano de Grant Wood, la serie ukiyo-e de Hokusai y las latas de sopa de Warhol junto a pintores italianos, españoles, neerlandeses y franceses."
+        ],
+        [
+          "¿Por qué hay dos preguntas sobre Vermeer?",
+          "Porque ambas obras giran en torno al mismo tema tranquilo: una mujer en un interior doméstico. La joven del pendiente de perla es un retrato de hacia 1665, y La lechera, pintada entre 1658 y 1661, es admirada por su luz y su tratamiento del espacio interior."
+        ],
+        [
+          "¿Qué cuadro escandalizó el Salón de los Rechazados de 1863?",
+          "El almuerzo campestre (Le Déjeuner sur l'herbe) de Manet. Una mujer desnuda de pícnic con hombres vestidos era demasiado directa para la época; su Olympia provocó más tarde otro escándalo, en 1865."
+        ],
+        [
+          "¿Hace falta saber fechas y museos?",
+          "No, aunque algunas ayudan. La Mona Lisa está en el Louvre, el Guernica se pintó en 1937 como respuesta al bombardeo de una villa vasca, y Las señoritas de Aviñón es de 1907 y se considera base del cubismo."
+        ]
+      ],
+      "title": "Quiz sobre pinturas famosas — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de arte: la joven del pendiente de perla de Vermeer, el Guernica de Picasso, la Mona Lisa, Hokusai y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz art",
+      "crumb": "Grands tableaux",
+      "h1": "Quiz sur les grands tableaux",
+      "intro": [
+        "Un tableau peut survivre à son siècle grâce à un seul visage : une jeune fille tournée avec une perle à l'oreille, une femme au sourire que personne ne fixe tout à fait, une ville basque nivelée en 1937. Ce quiz traverse quinze images de ce genre et associe chacune à un peintre, à un mouvement ou à un détail qui la trahit : la lumière de Vermeer, Les Ménines de Vélasquez, les montres molles de Dalí, Guernica de Picasso.",
+        "Le parcours va de la Renaissance du Nord au pop art. Vous situerez le triptyque surchargé de Jérôme Bosch et la vague en estampe de Hokusai, reconnaîtrez l'impressionnisme de Monet dans les Nymphéas, placerez la Joconde au Louvre et rangerez Les Glaneuses de Millet, le fermier et sa fille de Grant Wood, les boîtes de soupe de Warhol et le pique-nique scandaleux de Manet dans les mouvements et les moments qui leur reviennent, du réalisme au cubisme.",
+        "Chaque réponse arrive avec une courte explication, et le corrigé complet sous le jeu indique la bonne option. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour les détails. Inutile d'avoir vu ces œuvres de près : les indices tiennent aux titres, aux dates et aux sujets, et le plaisir est de remarquer combien souvent un même artiste revient."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions sont classées par peintre et par mouvement, non par musée. Intérieurs hollandais, cour et rêves espagnols, lumière française, gothique américain, estampe japonaise et une étagère de boîtes de soupe de 1962 cohabitent dans le même ensemble.",
+        "Deux peintres apparaissent deux fois — Vermeer et Picasso —, une fois par un visage célèbre et une fois par une œuvre qui a changé le cours de la peinture. Une question demande quelle toile a fait scandale au Salon des refusés de 1863 : elle teste une date qui sépare le pique-nique de Manet de son Olympia ultérieur."
+      ],
+      "covers": [
+        "Vermeer et l'intérieur hollandais : La Jeune Fille à la perle, vers 1665, et La Laitière, vers 1658 à 1661",
+        "Peintres espagnols : Les Ménines de Vélasquez, les montres molles de La Persistance de la mémoire de Dalí et Guernica de Picasso",
+        "Léonard et le Louvre : la Joconde et son sourire qui intrigue les visiteurs depuis des siècles",
+        "Mouvements et tournants : l'impressionnisme de Monet, le réalisme des Glaneuses de Millet et Les Demoiselles d'Avignon comme œuvre fondatrice du cubisme",
+        "Sans frontières : American Gothic de Grant Wood, Manet au Salon des refusés de 1863, le triptyque de Bosch, les boîtes de soupe de Warhol et les Trente-six Vues du mont Fuji de Hokusai"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz ne parle-t-il que d'art européen ?",
+          "Non. Il inclut American Gothic de Grant Wood, la série ukiyo-e de Hokusai et les boîtes de soupe de Warhol aux côtés de peintres italiens, espagnols, hollandais et français."
+        ],
+        [
+          "Pourquoi deux questions sur Vermeer ?",
+          "Parce que les deux œuvres reposent sur le même sujet tranquille : une femme dans un intérieur domestique. La Jeune Fille à la perle est un portrait vers 1665, et La Laitière, peinte vers 1658 à 1661, est admirée pour sa lumière et son traitement de l'espace intérieur."
+        ],
+        [
+          "Quel tableau a choqué au Salon des refusés de 1863 ?",
+          "Le Déjeuner sur l'herbe de Manet. Une femme nue pique-niquant avec des hommes habillés était trop direct pour l'époque ; son Olympia a provoqué un autre scandale plus tard, en 1865."
+        ],
+        [
+          "Faut-il connaître les dates et les musées ?",
+          "Non, mais quelques-unes aident. La Joconde est au Louvre, Guernica a été peint en 1937 en réponse au bombardement d'une ville basque, et Les Demoiselles d'Avignon datent de 1907 et passent pour une base du cubisme."
+        ]
+      ],
+      "title": "Quiz sur les grands tableaux — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions d'art : la Jeune Fille à la perle de Vermeer, Guernica de Picasso, la Joconde, Hokusai et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "艺术测验",
+      "crumb": "世界名画",
+      "h1": "名画测验",
+      "intro": [
+        "一幅画可以凭一张面孔活过它的世纪：回眸时耳畔挂着珍珠的少女，带着谁也说不清的笑容的女人，1937年被夷为平地的巴斯克小镇。这份测验走过十五幅这样的画，把每一幅对上它的画家、流派或某个一望即知的细节：维米尔的光、《宫娥》、达利融化的钟、毕加索的《格尔尼卡》。",
+        "时间跨度从北方文艺复兴到波普艺术。你会安放博斯拥挤的三联画与北斋的木版巨浪，认出莫奈《睡莲》中的印象派，把《蒙娜丽莎》定位到卢浮宫，再把米勒的拾穗者、格兰特·伍德的农夫与女儿、沃霍尔的汤罐头和马奈那幅惊世骇俗的野餐，各自归入所属的流派与时刻——从现实主义到立体主义。",
+        "每道题都附简短解析，完整答案就在游戏下方，标明正确选项。无需账号、没有计时、不限重试——先玩一遍看分数，再玩一遍看细节。你不必站到这些画前：线索藏在标题、年代与题材里，乐趣在于发现同一位画家竟屡屡出现。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目按画家与流派编排，而不是按博物馆。荷兰的室内、西班牙的宫廷与梦境、法国的光、美国的哥特、日本的木版画，以及1962年的一排汤罐头，同处一册。",
+        "有两位画家出现了两次——维米尔与毕加索——一次凭一张闻名遐迩的面孔，一次凭一幅改变了绘画方向的作品。还有一道题问哪幅画在1863年的落选者沙龙掀起风波，考的是一个把马奈的野餐与他后来的《奥林匹亚》分开的年份。"
+      ],
+      "covers": [
+        "维米尔与荷兰室内：约1665年的《戴珍珠耳环的少女》与约1658至1661年的《倒牛奶的女仆》",
+        "西班牙画家：委拉斯开兹的《宫娥》、达利《记忆的永恒》中融化的钟，以及毕加索的《格尔尼卡》",
+        "列奥纳多与卢浮宫：《蒙娜丽莎》与令观者着迷数百年的微笑",
+        "流派与转折：莫奈的印象派、米勒《拾穗者》的现实主义，以及作为立体主义奠基之作的《亚维农少女》",
+        "跨越国界：格兰特·伍德的《美国哥特式》、1863年落选者沙龙上的马奈、博斯的三联画、沃霍尔的汤罐头与北斋的《富岳三十六景》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这个测验只讲欧洲艺术吗？",
+          "不是。除了意大利、西班牙、荷兰和法国画家，还包括格兰特·伍德的《美国哥特式》、日本浮世绘大师北斋的版画系列，以及沃霍尔的汤罐头。"
+        ],
+        [
+          "为什么有两道题考维米尔？",
+          "因为两件作品都围绕同一个安静的主题：室内的一位女子。《戴珍珠耳环的少女》是约1665年的肖像，《倒牛奶的女仆》作于约1658至1661年，因光线与室内空间的处理而备受推崇。"
+        ],
+        [
+          "1863年落选者沙龙上引起哗然的是哪幅画？",
+          "马奈的《草地上的午餐》。赤身女子与衣冠整齐的男子同席野餐，对当时来说过于直白；他的《奥林匹亚》后来在1865年另掀一场风波。"
+        ],
+        [
+          "需要记年代和博物馆吗？",
+          "不必，但记住几个有帮助：《蒙娜丽莎》在卢浮宫；《格尔尼卡》作于1937年，回应一座巴斯克小镇遭到的轰炸；《亚维农少女》作于1907年，被视为立体主义的基石。"
+        ]
+      ],
+      "title": "名画测验 — {n} 道题附答案",
+      "desc": "{n} 道艺术题：维米尔的《戴珍珠耳环的少女》、毕加索的《格尔尼卡》、《蒙娜丽莎》、北斋等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "アートクイズ",
+      "crumb": "世界の名画",
+      "h1": "名画クイズ",
+      "intro": [
+        "絵画は一つの顔によって、その世紀を越えて生き残ることがあります。耳元に真珠を揺らして振り返る少女、誰にも定めきれない微笑をたたえる女、1937年に更地にされたバスクの町。このクイズはそうした十五点を巡り、それぞれを画家、流派、あるいは見分けのつく細部に結びつけます。フェルメールの光、ベラスケスの『ラス・メニーナス』、ダリの溶ける時計、ピカソの『ゲルニカ』。",
+        "範囲は北方ルネサンスからポップアートまで。ボスのぎっしり詰まった三連祭壇画と北斎の木版の波を位置づけ、モネの『睡蓮』に印象派を見、『モナ・リザ』をルーヴルに置き、ミレーの落ち穂拾い、グラント・ウッドの農夫と娘、ウォーホルのスープ缶、マネの物議を醸したピクニックを、それぞれの流派と時間へ——写実主義からキュビスムまで——振り分けます。",
+        "すべての解答に短い解説がつき、正しい選択肢を示す完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦も無制限。一度目は得点のために、二度目は細部のために。どれかの作品の前に立った経験は要りません。手がかりは題名、年代、主題にあり、同じ画家が何度も現れることに気づくのが楽しみです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "設問は美術館ではなく、画家と流派で並んでいます。オランダの室内、スペインの宮廷と夢、フランスの光、アメリカのゴシック、日本の木版、そして1962年のスープ缶の棚が、同じ一組に収まります。",
+        "二人の画家が二度ずつ登場します。フェルメールとピカソです。一度は名高い顔によって、もう一度は絵画の進路を変えた作品によって。1863年の落選展で騒ぎを起こした絵はどれかという設問もあり、マネのピクニックと後の『オランピア』を分ける年を確かめます。"
+      ],
+      "covers": [
+        "フェルメールとオランダの室内：1665年ごろの『真珠の耳飾りの少女』と1658〜1661年ごろの『牛乳を注ぐ女』",
+        "スペインの画家：ベラスケスの『ラス・メニーナス』、ダリ『記憶の固執』の溶ける時計、ピカソの『ゲルニカ』",
+        "レオナルドとルーヴル：『モナ・リザ』と、何世紀も見る者を惹きつける微笑",
+        "流派と転換：モネの印象派、ミレー『落ち穂拾い』の写実主義、キュビスムの出発点とされる『アビニヨンの娘たち』",
+        "国境を越えて：グラント・ウッド『アメリカン・ゴシック』、1863年の落選展のマネ、ボスの三連祭壇画、ウォーホルのスープ缶、北斎『富嶽三十六景』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ヨーロッパ美術だけのクイズですか？",
+          "いいえ。イタリア、スペイン、オランダ、フランスの画家に加え、グラント・ウッドの『アメリカン・ゴシック』、日本浮世絵の北斎の版画シリーズ、ウォーホルのスープ缶も含みます。"
+        ],
+        [
+          "なぜフェルメールの問題が二つあるのですか？",
+          "二作とも、室内にいる女という同じ静かな主題によるからです。『真珠の耳飾りの少女』は1665年ごろの肖像、『牛乳を注ぐ女』は1658〜1661年ごろで、光と室内空間の扱いで高く評価されています。"
+        ],
+        [
+          "1863年の落選展で物議を醸した絵は？",
+          "マネの『草上の昼食』です。裸の女が着衣の男たちとピクニックをする姿は当時あまりに直接的でした。彼の『オランピア』はのちの1865年に別の騒ぎを起こします。"
+        ],
+        [
+          "年代や美術館を覚える必要はありますか？",
+          "いいえ。ただし幾つかは役立ちます。『モナ・リザ』はルーヴルにあり、『ゲルニカ』はバスクの町への爆撃への応答として1937年に描かれ、『アビニヨンの娘たち』は1907年作でキュビスムの土台とされます。"
+        ]
+      ],
+      "title": "名画クイズ — {n}問・解答付き",
+      "desc": "フェルメールの『真珠の耳飾りの少女』、ピカソの『ゲルニカ』、『モナ・リザ』、北斎など{n}問。すべて解説つき。"
+    }
+  }
+}

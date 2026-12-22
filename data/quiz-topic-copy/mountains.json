@@ -1,0 +1,263 @@
+{
+  "slug": "mountains",
+  "copy": {
+    "en": {
+      "title": "Mountains Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on mountains and ranges: Everest, Kilimanjaro, the Alps, the Andes, the Urals and more. Every answer explained.",
+      "eyebrow": "Geography quiz",
+      "crumb": "Mountains",
+      "h1": "Mountains Quiz",
+      "intro": [
+        "Mountains are where geography turns into a set of simple, memorable facts: a height, a border, a range. But the same summit can answer several questions. Everest is the tallest point on Earth, sits in the Himalayas and marks the line between Nepal and China — and a quiz that only asks once is leaving something out. This one asks fifteen, from the Andes to the Hindu Kush.",
+        "Some questions are about countries and borders: Kilimanjaro in Tanzania, the Pyrenees between France and Spain, the Urals that divide Europe from Asia. Others are about height and scale: Mont Blanc at 4,810 metres, the Tibetan Plateau averaging more than 4,500 metres, and the Karakoram, home to K2. One question leaves the mountains entirely and asks for the largest desert.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. No account, no timer, no limit on retries — play once to score, then again to sort the Urals from the Alps. If you have walked in any of these ranges, the questions still count: knowing a place from a map and from the ground are different kinds of knowledge."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between three kinds of knowledge: naming a peak, placing it on a map and knowing what a range is. Everest, Kilimanjaro and Mont Blanc cover the first; the Pyrenees, Urals and Andes the second.",
+        "A few questions deliberately repeat a summit or a range from a new angle, so that guessing one answer does not carry you through the whole set. Two leave the usual frame: one asks for the largest desert, another separates the Karakoram from the Himalayas."
+      ],
+      "covers": [
+        "The highest ground: Everest at 8,849 metres on the Nepal–China border and the Himalayas",
+        "Borders between countries: the Pyrenees between France and Spain, the Urals between Europe and Asia",
+        "Great ranges: the Andes along western South America, the Alps and Mont Blanc at 4,810 metres",
+        "High country: the Tibetan Plateau, the Roof of the World, and the Karakoram with K2",
+        "Range geography: the Hindu Kush in Afghanistan and Pakistan, and the Antarctic Desert as the largest desert"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why does Everest appear more than once?",
+          "Because the same mountain answers several questions: it is the highest point on Earth, it lies in the Himalayas, and it stands on the border between Nepal and China. Each question tests a different aspect."
+        ],
+        [
+          "Is K2 part of the Himalayas?",
+          "No. The Karakoram spans northern India, in Ladakh, and northern Pakistan; K2 sits on the Pakistan–China border. It is treated as a separate range from the Himalayas."
+        ],
+        [
+          "Where is Kilimanjaro?",
+          "In Tanzania, in the northeast of the country near the border with Kenya. At 5,895 metres it is Africa's highest peak, a dormant stratovolcano and one of the Seven Summits."
+        ],
+        [
+          "Why is there a desert question in a mountains quiz?",
+          "Because Antarctica, with about 14 million square kilometres and extremely low precipitation, is the largest desert on Earth. The question is a reminder that a desert is defined by rainfall rather than by sand."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Berge-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Bergen und Gebirgen: Everest, Kilimandscharo, Alpen, Anden, Ural und mehr. Jede Antwort erklärt.",
+      "eyebrow": "Geografie-Quiz",
+      "crumb": "Berge",
+      "h1": "Berge-Quiz",
+      "intro": [
+        "Berge sind der Ort, an dem Geografie zu einer Handvoll einprägsamer Tatsachen wird: eine Höhe, eine Grenze, ein Gebirge. Doch derselbe Gipfel beantwortet oft mehrere Fragen. Der Everest ist der höchste Punkt der Erde, liegt im Himalaya und markiert die Grenze zwischen Nepal und China — ein Quiz, das nur einmal fragt, lässt etwas aus. Dieses stellt fünfzehn Fragen, von den Anden bis zum Hindukusch.",
+        "Manche Fragen handeln von Ländern und Grenzen: der Kilimandscharo in Tansania, die Pyrenäen zwischen Frankreich und Spanien, der Ural, der Europa von Asien trennt. Andere von Höhe und Maßstab: der Mont Blanc mit 4.810 Metern, das Tibetische Plateau mit durchschnittlich über 4.500 Metern und der Karakorum, Heimat des K2. Eine Frage verlässt die Berge ganz und fragt nach der größten Wüste.",
+        "Jede Antwort kommt mit einer kurzen Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal, um Ural und Alpen auseinanderzuhalten. Wer in einem dieser Gebirge gewandert ist, beantwortet die Fragen trotzdem neu: Einen Ort auf der Karte zu kennen und ihn zu Fuß zu kennen sind zwei verschiedene Dinge."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen bewegen sich zwischen drei Arten von Wissen: einen Gipfel benennen, ihn auf der Karte verorten und wissen, was ein Gebirge ist. Everest, Kilimandscharo und Mont Blanc decken das erste ab, Pyrenäen, Ural und Anden das zweite.",
+        "Einige Fragen wiederholen bewusst einen Gipfel oder ein Gebirge aus neuem Blickwinkel, damit eine geratene Antwort nicht durch den ganzen Satz trägt. Zwei Fragen verlassen den gewohnten Rahmen: eine fragt nach der größten Wüste, eine andere trennt den Karakorum vom Himalaya."
+      ],
+      "covers": [
+        "Der höchste Boden: der Everest mit 8.849 Metern an der Grenze zwischen Nepal und China und der Himalaya",
+        "Grenzen zwischen Ländern: die Pyrenäen zwischen Frankreich und Spanien, der Ural zwischen Europa und Asien",
+        "Große Gebirge: die Anden an der Westküste Südamerikas, die Alpen und der Mont Blanc mit 4.810 Metern",
+        "Hochland: das Tibetische Plateau, Dach der Welt, und der Karakorum mit dem K2",
+        "Gebirgsgeografie: der Hindukusch in Afghanistan und Pakistan und die Antarktis als größte Wüste"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum kommt der Everest mehrfach vor?",
+          "Weil derselbe Berg mehrere Fragen beantwortet: Er ist der höchste Punkt der Erde, liegt im Himalaya und steht an der Grenze zwischen Nepal und China. Die Fragen prüfen jeweils einen anderen Aspekt."
+        ],
+        [
+          "Gehört der K2 zum Himalaya?",
+          "Nein. Der Karakorum liegt im Norden Indiens, in Ladakh, und im Norden Pakistans; der K2 steht an der Grenze zwischen Pakistan und China. Er wird vom Himalaya unterschieden."
+        ],
+        [
+          "Wo steht der Kilimandscharo?",
+          "In Tansania, im Nordosten des Landes nahe der Grenze zu Kenia. Mit 5.895 Metern ist er der höchste Berg Afrikas, ein ruhender Schichtvulkan und einer der Seven Summits."
+        ],
+        [
+          "Warum geht es in einem Berge-Quiz um eine Wüste?",
+          "Weil die Antarktis mit rund 14 Millionen Quadratkilometern und sehr geringem Niederschlag die größte Wüste der Erde ist. Die Frage erinnert daran, dass eine Wüste über den Niederschlag definiert wird und nicht über Sand."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de montañas — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre montañas y cordilleras: Everest, Kilimanjaro, Alpes, Andes, Urales y más. Cada respuesta explicada.",
+      "eyebrow": "Quiz de geografía",
+      "crumb": "Montañas",
+      "h1": "Quiz de montañas",
+      "intro": [
+        "Las montañas son el lugar donde la geografía se vuelve un puñado de datos fáciles de recordar: una altura, una frontera, una cordillera. Pero la misma cima responde a varias preguntas. El Everest es el punto más alto de la Tierra, está en el Himalaya y marca la línea entre Nepal y China; un quiz que solo pregunta una vez se deja algo fuera. Este plantea quince, desde los Andes hasta el Hindu Kush.",
+        "Algunas preguntas tratan de países y fronteras: el Kilimanjaro en Tanzania, los Pirineos entre Francia y España, los Urales que separan Europa de Asia. Otras de altura y escala: el Mont Blanc con 4.810 metros, la meseta tibetana con una media superior a 4.500 metros y el Karakórum, donde está el K2. Una pregunta sale de las montañas por completo y pide el mayor desierto.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para no confundir los Urales con los Alpes. Si has caminado por alguna de estas cordilleras, las preguntas siguen valiendo: conocer un lugar en el mapa y conocerlo a pie son dos saberes distintos."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se mueven entre tres clases de saber: nombrar una cima, situarla en el mapa y saber qué es una cordillera. Everest, Kilimanjaro y Mont Blanc cubren lo primero; Pirineos, Urales y Andes, lo segundo.",
+        "Algunas preguntas repiten a propósito una cima o una cordillera desde otro ángulo, para que acertar una no arrastre todo el conjunto. Dos salen del marco habitual: una pide el mayor desierto y otra separa el Karakórum del Himalaya."
+      ],
+      "covers": [
+        "La tierra más alta: el Everest con 8.849 metros en la frontera entre Nepal y China, y el Himalaya",
+        "Fronteras entre países: los Pirineos entre Francia y España, los Urales entre Europa y Asia",
+        "Grandes cordilleras: los Andes en la costa occidental de Sudamérica, los Alpes y el Mont Blanc con 4.810 metros",
+        "Tierras altas: la meseta tibetana, el techo del mundo, y el Karakórum con el K2",
+        "Geografía de cordilleras: el Hindu Kush en Afganistán y Pakistán, y la Antártida como el mayor desierto"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué aparece el Everest varias veces?",
+          "Porque la misma montaña responde a varias preguntas: es la cima más alta de la Tierra, está en el Himalaya y se alza en la frontera entre Nepal y China. Cada pregunta examina un aspecto distinto."
+        ],
+        [
+          "¿El K2 forma parte del Himalaya?",
+          "No. El Karakórum se extiende por el norte de la India, en Ladakh, y el norte de Pakistán; el K2 está en la frontera entre Pakistán y China. Se distingue del Himalaya."
+        ],
+        [
+          "¿Dónde está el Kilimanjaro?",
+          "En Tanzania, en el noreste del país, cerca de la frontera con Kenia. Con 5.895 metros es la cima más alta de África, un estratovolcán dormido y uno de los Siete Techos."
+        ],
+        [
+          "¿Por qué hay una pregunta sobre un desierto en un quiz de montañas?",
+          "Porque la Antártida, con unos 14 millones de kilómetros cuadrados y precipitaciones muy bajas, es el mayor desierto de la Tierra. La pregunta recuerda que un desierto se define por la lluvia, no por la arena."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz sur les montagnes — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les montagnes : Everest, Kilimandjaro, Alpes, Andes, Oural et plus. Chaque réponse expliquée.",
+      "eyebrow": "Quiz de géographie",
+      "crumb": "Montagnes",
+      "h1": "Quiz sur les montagnes",
+      "intro": [
+        "Les montagnes sont l'endroit où la géographie devient une poignée de faits faciles à retenir : une altitude, une frontière, une chaîne. Mais le même sommet répond à plusieurs questions. L'Everest est le point le plus haut de la Terre, se dresse dans l'Himalaya et marque la ligne entre le Népal et la Chine ; un quiz qui ne pose la question qu'une fois oublie quelque chose. Celui-ci en pose quinze, des Andes à l'Hindu Kush.",
+        "Certaines questions portent sur des pays et des frontières : le Kilimandjaro en Tanzanie, les Pyrénées entre la France et l'Espagne, l'Oural qui sépare l'Europe de l'Asie. D'autres sur l'altitude et l'échelle : le Mont-Blanc à 4 810 mètres, le plateau tibétain à plus de 4 500 mètres en moyenne et le Karakoram, où se trouve le K2. Une question quitte les montagnes tout à fait et demande le plus grand désert.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite de tentatives — jouez une fois pour marquer, puis encore pour ne plus confondre l'Oural et les Alpes. Si vous avez marché dans l'une de ces chaînes, les questions comptent toujours : connaître un lieu sur une carte et le connaître à pied sont deux savoirs différents."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions circulent entre trois formes de savoir : nommer un sommet, le situer sur une carte et savoir ce qu'est une chaîne. Everest, Kilimandjaro et Mont-Blanc couvrent la première ; Pyrénées, Oural et Andes, la deuxième.",
+        "Quelques questions reprennent volontairement un sommet ou une chaîne sous un autre angle, pour qu'une bonne réponse ne tire pas tout l'ensemble. Deux sortent du cadre habituel : l'une demande le plus grand désert, l'autre distingue le Karakoram de l'Himalaya."
+      ],
+      "covers": [
+        "Le point le plus haut : l'Everest à 8 849 mètres à la frontière entre le Népal et la Chine, et l'Himalaya",
+        "Frontières entre pays : les Pyrénées entre la France et l'Espagne, l'Oural entre l'Europe et l'Asie",
+        "Grandes chaînes : les Andes sur la côte ouest de l'Amérique du Sud, les Alpes et le Mont-Blanc à 4 810 mètres",
+        "Hauts plateaux : le plateau tibétain, toit du monde, et le Karakoram avec le K2",
+        "Géographie des chaînes : l'Hindu Kush en Afghanistan et au Pakistan, et l'Antarctique comme plus grand désert"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi l'Everest revient-il plusieurs fois ?",
+          "Parce que la même montagne répond à plusieurs questions : c'est le sommet le plus haut de la Terre, il se dresse dans l'Himalaya et il est à la frontière entre le Népal et la Chine. Chaque question examine un aspect différent."
+        ],
+        [
+          "Le K2 fait-il partie de l'Himalaya ?",
+          "Non. Le Karakoram s'étend dans le nord de l'Inde, au Ladakh, et le nord du Pakistan ; le K2 se trouve à la frontière entre le Pakistan et la Chine. On le distingue de l'Himalaya."
+        ],
+        [
+          "Où se trouve le Kilimandjaro ?",
+          "En Tanzanie, dans le nord-est du pays, près de la frontière avec le Kenya. Avec 5 895 mètres, c'est le sommet le plus haut d'Afrique, un stratovolcan endormi et l'un des sept sommets."
+        ],
+        [
+          "Pourquoi une question sur un désert dans un quiz de montagnes ?",
+          "Parce que l'Antarctique, avec environ 14 millions de kilomètres carrés et des précipitations très faibles, est le plus grand désert de la Terre. La question rappelle qu'un désert se définit par la pluie, pas par le sable."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "山脉测验 — {n} 道题附答案",
+      "desc": "{n} 道山脉与地理题：珠穆朗玛峰、乞力马扎罗山、阿尔卑斯、安第斯、乌拉尔等，每题附解析。",
+      "eyebrow": "地理测验",
+      "crumb": "山脉",
+      "h1": "山脉测验",
+      "intro": [
+        "山脉是地理变成一小把好记事实的地方：一个高度、一条国界、一道山脉。但同一座山峰能回答好几道题。珠穆朗玛峰是地球最高点，位于喜马拉雅，立在尼泊尔与中国的边界上——只问一次的测验总会漏掉些什么。这份测验问十五道，从安第斯到兴都库什。",
+        "有些题问国家和边界：坦桑尼亚的乞力马扎罗山、法国与西班牙之间的比利牛斯山、把欧洲和亚洲分开的乌拉尔山。另一些问高度与尺度：4810 米的勃朗峰、平均海拔超过 4500 米的青藏高原，以及 K2 所在的喀喇昆仑。还有一道题完全离开山脉，问的是最大的沙漠。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——答一遍求分数，再答一遍，别再弄混乌拉尔和阿尔卑斯。如果你曾在这些山脉里走过，题目照样算数：在地图上的认识和用脚走过的认识，是两种不同的知识。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在三种知识之间移动：叫出一座山峰、在地图上找到它、知道什么是山脉。珠穆朗玛峰、乞力马扎罗山和勃朗峰属于第一种，比利牛斯、乌拉尔和安第斯属于第二种。",
+        "有几道题故意从新角度重复同一座山峰或山脉，让蒙对一个答案带不过整套题。还有两题跳出常规：一题问最大的沙漠，一题把喀喇昆仑与喜马拉雅区分开。"
+      ],
+      "covers": [
+        "最高的地方：8849 米、位于尼泊尔与中国边界的珠穆朗玛峰与喜马拉雅",
+        "国家之间的边界：法国与西班牙之间的比利牛斯山，欧洲与亚洲之间的乌拉尔山",
+        "大山系：南美洲西海岸的安第斯、阿尔卑斯与 4810 米的勃朗峰",
+        "高地：被称为世界屋脊的青藏高原，以及有 K2 的喀喇昆仑",
+        "山脉地理：阿富汗与巴基斯坦的兴都库什，以及作为最大沙漠的南极"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "为什么珠穆朗玛峰出现不止一次？",
+          "因为同一座山回答的是不同问题：它是地球最高峰，位于喜马拉雅，横跨尼泊尔与中国的边界。每道题考的是其中一个方面。"
+        ],
+        [
+          "K2 属于喜马拉雅吗？",
+          "不属于。喀喇昆仑横跨印度北部（拉达克）和巴基斯坦北部，K2 位于巴基斯坦与中国的边界上。它和喜马拉雅是分开的。"
+        ],
+        [
+          "乞力马扎罗山在哪里？",
+          "在坦桑尼亚东北部，靠近肯尼亚边境。它高 5895 米，是非洲最高峰，一座休眠的层状火山，也是七大洲最高峰之一。"
+        ],
+        [
+          "为什么山脉测验里会有一道沙漠题？",
+          "因为南极洲面积约 1400 万平方公里，降水极少，是地球上最大的沙漠。这道题提醒人们：沙漠取决于降水，而不是沙子。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "山岳クイズ — {n}問・解答付き",
+      "desc": "エベレスト、キリマンジャロ、アルプス、アンデス、ウラルなど、山岳と地理に関する{n}問。すべて解説つき。",
+      "eyebrow": "地理クイズ",
+      "crumb": "山岳",
+      "h1": "山岳クイズ",
+      "intro": [
+        "山は、地理が覚えやすい事実の束になる場所です。標高、国境、山脈。しかし同じ頂がいくつもの問いに答えてくれます。エベレストは地球の最高地点で、ヒマラヤにあり、ネパールと中国の境に立っています。一度しか問わないクイズでは何かが抜け落ちます。このクイズは十五問を投げかけます。アンデスからヒンドゥークシュまで。",
+        "国と国境を問う問題もあります。タンザニアのキリマンジャロ、フランスとスペインの間のピレネー山脈、ヨーロッパとアジアを分けるウラル山脈です。高さと規模を問う問題もあります。標高4,810メートルのモンブラン、平均4,500メートルを超えるチベット高原、K2 を抱くカラコルムです。山を離れて、最大の砂漠を尋ねる問題も一つあります。",
+        "どの解答にも短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限もありません。一度目は得点を、二度目はウラルとアルプスを混同しないために。これらの山脈を歩いたことがあっても、問題はやはり有効です。地図で知る場所と、足で知る場所は別の知識だからです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は三種類の知識の間を行き来します。頂の名を言うこと、地図に置くこと、山脈とは何かを知ることです。エベレスト、キリマンジャロ、モンブランが第一を、ピレネー、ウラル、アンデスが第二を担います。",
+        "同じ頂や山脈を別の角度から繰り返し問う問題もいくつかあります。一問当てただけで全体を突破できないようにするためです。枠を外れる問題も二つあります。最大の砂漠を尋ねるものと、カラコルムをヒマラヤと区別するものです。"
+      ],
+      "covers": [
+        "いちばん高い場所：ネパールと中国の境に立つ標高8,849メートルのエベレストとヒマラヤ",
+        "国どうしの境界：フランスとスペインの間のピレネー山脈、ヨーロッパとアジアを分けるウラル山脈",
+        "大きな山脈：南アメリカ西岸のアンデス、アルプスと標高4,810メートルのモンブラン",
+        "高地：世界の屋根と呼ばれるチベット高原、そして K2 を擁するカラコルム",
+        "山脈の地理：アフガニスタンとパキスタンのヒンドゥークシュ、最大の砂漠である南極大陸"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "なぜエベレストが何度も出てくるのですか？",
+          "同じ山が別の問いに答えるからです。地球の最高地点であり、ヒマラヤにあり、ネパールと中国の境に立っています。問題ごとに異なる側面を確かめています。"
+        ],
+        [
+          "K2 はヒマラヤに属しますか？",
+          "いいえ。カラコルムはインド北部のラダックとパキスタン北部に広がり、K2 はパキスタンと中国の境にあります。ヒマラヤとは別の山脈です。"
+        ],
+        [
+          "キリマンジャロはどこにありますか？",
+          "タンザニア北東部、ケニアとの国境に近い場所です。標高5,895メートルでアフリカ最高峰、休眠中の成層火山で、七大陸最高峰の一つです。"
+        ],
+        [
+          "なぜ山岳クイズに砂漠の問題があるのですか？",
+          "南極大陸は面積およそ1,400万平方キロメートルで降水がきわめて少なく、地球最大の砂漠だからです。砂漠を決めるのは砂ではなく降水量だ、という問いかけです。"
+        ]
+      ]
+    }
+  }
+}

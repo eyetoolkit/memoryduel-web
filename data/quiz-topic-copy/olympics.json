@@ -1,0 +1,263 @@
+{
+  "slug": "olympics",
+  "copy": {
+    "en": {
+      "eyebrow": "Sports quiz",
+      "crumb": "Olympic Games",
+      "h1": "Olympic Games Quiz",
+      "intro": [
+        "The Olympics are a sports carnival with a long memory — five rings, a Latin motto and a calendar that keeps returning every four years. This quiz walks through the details that make the Games what they are: a swimming pool exactly 50 metres long, the track-and-field programme that holds the 100 metres, the pole vault with its long flexible pole, and the Winter Games that arrive in the same year as the Summer edition.",
+        "History and record books get their own share. You will date the first modern Games to Athens in 1896, recall the 1980 Moscow boycott, identify the country that did not reach the podium at Tokyo 2020, and name the swimmer with 23 career golds. Rules matter too: a free throw in basketball is worth a single point, cricket is not part of the traditional Summer programme, and sidestroke never appears as an individual Olympic event.",
+        "Every question comes with a short explanation, and the full answer key sits below the game showing the correct option for each one. No account is needed, there is no timer and no cap on attempts — play once for the score, then again for the facts. Whether you follow swimming finals or only the opening ceremony, the questions reward attention to how the Games are actually built."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between the pool, the stadium, the basketball court and the record books rather than testing one sport in depth. Expect distances and measurements, a boycott and a medal table, a motto in Latin and a set of interlocking rings.",
+        "Two questions test the same sport from different angles — quiz wording and rule book — and two more ask you to rule something out, such as the stroke that is not swum as an individual event or the sport absent from the traditional Summer programme."
+      ],
+      "covers": [
+        "A 50-metre swimming pool, the 100 metres in track and field and the pole vault",
+        "Swimming strokes: freestyle, backstroke, breaststroke and butterfly — with sidestroke left out",
+        "Olympic history: Athens 1896, the 1980 Moscow boycott, five rings and the motto Citius, Altius, Fortius",
+        "Records and hosts: Michael Phelps and his 23 golds, Italy as host of Summer Games and three World Cups, and the medallists of Tokyo 2020",
+        "Rules and programme: a one-point basketball free throw, cricket outside the traditional Summer list, Winter Games in the same year"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to memorise years and medal counts?",
+          "No. Most questions turn on structure rather than trivia: a 50-metre pool, five interlocking rings, a free throw worth one point, four competitive strokes. The dates that do appear — 1896 for the first modern Games, 1980 for the Moscow boycott — are attached to clear clues in the question."
+        ],
+        [
+          "Which swimming stroke is not an individual Olympic event?",
+          "Sidestroke. The four strokes swum as individual events at the Games are freestyle, backstroke, breaststroke and butterfly, so sidestroke is the odd one out."
+        ],
+        [
+          "How many rings are on the Olympic symbol?",
+          "Five interlocking rings, standing for the five inhabited continents. It is one of the short factual questions in the set, alongside the three-word Latin motto Citius, Altius, Fortius."
+        ],
+        [
+          "Does the quiz cover the Winter Games as well?",
+          "Yes. One question asks which Games are held every four years in the same calendar year as the Summer Olympics — the Winter Games, which alternate with the Summer edition. The rest of the set stays mostly on the Summer programme, from athletics to basketball."
+        ]
+      ],
+      "title": "Olympic Games Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question Olympics quiz: 50-metre pools, the 1980 Moscow boycott, pole vault, Michael Phelps and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Sport-Quiz",
+      "crumb": "Olympische Spiele",
+      "h1": "Quiz zu den Olympischen Spielen",
+      "intro": [
+        "Die Olympischen Spiele sind ein Sportfest mit langem Gedächtnis — fünf Ringe, ein lateinischer Wahlspruch und ein Kalender, der alle vier Jahre wiederkommt. Dieses Quiz geht den Einzelheiten nach, die die Spiele ausmachen: ein Becken von genau 50 Metern Länge, die Leichtathletik mit ihren 100 Metern, der Stabhochsprung mit seinem langen flexiblen Stab und die Winterspiele, die im selben Jahr wie die Sommerspiele stattfinden.",
+        "Auch Geschichte und Rekordbücher kommen vor. Sie datieren die ersten modernen Spiele auf Athen 1896, erinnern sich an den Boykott von Moskau 1980, erkennen das Land, das in Tokio 2020 keine Medaille holte, und nennen den Schwimmer mit 23 Goldmedaillen. Regeln zählen ebenfalls: Ein Freiwurf im Basketball bringt einen Punkt, Kricket gehört nicht zum traditionellen Sommerprogramm, und Seitenschwimmen ist keine olympische Einzeldisziplin.",
+        "Zu jeder Frage gibt es eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel und nennt die richtige Option. Kein Konto nötig, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal für die Fakten. Ob Sie Schwimmfinals verfolgen oder nur die Eröffnungsfeier sehen, die Fragen belohnen Aufmerksamkeit dafür, wie die Spiele wirklich gebaut sind."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wechseln zwischen Becken, Stadion, Basketballfeld und Rekordbüchern, statt eine Sportart in die Tiefe zu prüfen. Es geht um Längen und Maße, um einen Boykott und eine Medaillenbilanz, um einen Wahlspruch auf Latein und um einander überschneidende Ringe.",
+        "Zwei Fragen prüfen dieselbe Sportart aus verschiedenen Blickwinkeln — Formulierung und Regelwerk —, und zwei weitere verlangen, etwas auszuschließen: den Schwimmstil, der nicht als Einzelwettbewerb geschwommen wird, oder die Sportart, die im traditionellen Sommerprogramm fehlt."
+      ],
+      "covers": [
+        "Ein 50-Meter-Schwimmbecken, die 100 Meter in der Leichtathletik und der Stabhochsprung",
+        "Schwimmstile: Freistil, Rücken, Brust und Schmetterling — Seitenschwimmen bleibt außen vor",
+        "Olympische Geschichte: Athen 1896, der Boykott von Moskau 1980, fünf Ringe und der Wahlspruch Citius, Altius, Fortius",
+        "Rekorde und Gastgeber: Michael Phelps mit 23 Goldmedaillen, Italien als Gastgeber von Sommerspielen und drei Fußball-Weltmeisterschaften sowie die Medaillengewinner von Tokio 2020",
+        "Regeln und Programm: ein Freiwurf im Basketball für einen Punkt, Kricket außerhalb der traditionellen Sommerspiele, Winterspiele im selben Jahr"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich Jahre und Medaillenzahlen auswendig lernen?",
+          "Nein. Die meisten Fragen drehen sich um Aufbau statt um Detailwissen: ein 50-Meter-Becken, fünf ineinandergreifende Ringe, ein Freiwurf für einen Punkt, vier Wettkampfschwimmarten. Jahreszahlen wie 1896 für die ersten modernen Spiele oder 1980 für den Boykott von Moskau hängen an klaren Hinweisen in der Frage."
+        ],
+        [
+          "Welcher Schwimmstil ist keine olympische Einzeldisziplin?",
+          "Seitenschwimmen. Als Einzelwettbewerbe werden Freistil, Rücken, Brust und Schmetterling geschwommen, deshalb fällt das Seitenschwimmen heraus."
+        ],
+        [
+          "Wie viele Ringe hat das olympische Symbol?",
+          "Fünf ineinandergreifende Ringe, die für die fünf bewohnten Kontinente stehen. Das ist eine der kurzen Wissensfragen, zusammen mit dem lateinischen Wahlspruch Citius, Altius, Fortius."
+        ],
+        [
+          "Deckt das Quiz auch die Winterspiele ab?",
+          "Ja. Eine Frage will wissen, welche Spiele alle vier Jahre im selben Kalenderjahr wie die Sommerspiele stattfinden — die Winterspiele, die mit den Sommerspielen abwechseln. Der Rest bleibt überwiegend beim Sommerprogramm, von der Leichtathletik bis zum Basketball."
+        ]
+      ],
+      "title": "Quiz zu den Olympischen Spielen — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Olympia: 50-Meter-Becken, Boykott von Moskau 1980, Stabhochsprung, Michael Phelps und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de deporte",
+      "crumb": "Juegos Olímpicos",
+      "h1": "Quiz sobre los Juegos Olímpicos",
+      "intro": [
+        "Los Juegos Olímpicos son una fiesta deportiva con memoria larga: cinco aros, un lema en latín y un calendario que vuelve cada cuatro años. Este quiz repasa los detalles que los sostienen: una piscina de exactamente 50 metros, el atletismo que acoge los 100 metros, el salto con pértiga y su pértiga larga y flexible, y los Juegos de Invierno que llegan el mismo año que los de Verano.",
+        "La historia y los libros de récords también tienen su parte. Fecharás los primeros Juegos modernos en Atenas 1896, recordarás el boicot de Moscú 1980, identificarás el país que no subió al podio en Tokio 2020 y nombrarás al nadador con 23 oros. Las reglas cuentan igual: un tiro libre de baloncesto vale un punto, el críquet no forma parte del programa tradicional de verano y el estilo de costado no se nada como prueba individual.",
+        "Cada pregunta lleva una explicación breve y el solucionario completo está bajo el juego, con la opción correcta de cada una. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para los datos. Sigas las finales de natación o solo la ceremonia de inauguración, las preguntas premian la atención a cómo están construidos los Juegos."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas saltan de la piscina al estadio, de la cancha de baloncesto a los libros de récords, en lugar de profundizar en una sola disciplina. Hay distancias y medidas, un boicot y un medallero, un lema en latín y unos aros entrelazados.",
+        "Dos preguntas examinan el mismo deporte desde ángulos distintos —la redacción y el reglamento—, y otras dos piden descartar algo: el estilo que no se nada como prueba individual o el deporte que falta en el programa tradicional de verano."
+      ],
+      "covers": [
+        "Una piscina de 50 metros, los 100 metros del atletismo y el salto con pértiga",
+        "Estilos de natación: libre, espalda, braza y mariposa, con el estilo de costado fuera",
+        "Historia olímpica: Atenas 1896, el boicot de Moscú 1980, los cinco aros y el lema Citius, Altius, Fortius",
+        "Récords y sedes: Michael Phelps y sus 23 oros, Italia con Juegos de Verano y tres Mundiales de fútbol, y las medallas de Tokio 2020",
+        "Reglas y programa: un tiro libre de un punto en baloncesto, el críquet fuera de la lista tradicional de verano, los Juegos de Invierno en el mismo año"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Tengo que aprenderme años y medallas de memoria?",
+          "No. La mayoría de las preguntas va al funcionamiento más que al dato suelto: una piscina de 50 metros, cinco aros entrelazados, un tiro libre que vale un punto, cuatro estilos competitivos. Las fechas que aparecen, como 1896 para los primeros Juegos modernos o 1980 para el boicot de Moscú, van unidas a pistas claras en el enunciado."
+        ],
+        [
+          "¿Qué estilo no es prueba individual olímpica?",
+          "El estilo de costado. Como pruebas individuales se nadan libre, espalda, braza y mariposa, así que el de costado queda fuera."
+        ],
+        [
+          "¿Cuántos aros tiene el símbolo olímpico?",
+          "Cinco aros entrelazados, que representan los cinco continentes habitados. Es una de las preguntas cortas de datos, junto con el lema latino de tres palabras, Citius, Altius, Fortius."
+        ],
+        [
+          "¿El quiz incluye también los Juegos de Invierno?",
+          "Sí. Una pregunta pide qué Juegos se celebran cada cuatro años en el mismo año natural que los de Verano: los de Invierno, que se alternan con los estivales. El resto se queda sobre todo en el programa de verano, del atletismo al baloncesto."
+        ]
+      ],
+      "title": "Quiz sobre los Juegos Olímpicos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre los JJ. OO.: piscina de 50 metros, boicot de Moscú 1980, salto con pértiga, Michael Phelps y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz sport",
+      "crumb": "Jeux olympiques",
+      "h1": "Quiz sur les Jeux olympiques",
+      "intro": [
+        "Les Jeux olympiques sont une fête sportive à la mémoire longue : cinq anneaux, une devise en latin et un calendrier qui revient tous les quatre ans. Ce quiz passe en revue les détails qui les font tenir : un bassin de 50 mètres exactement, l'athlétisme qui abrite le 100 mètres, le saut à la perche et sa longue perche souple, et les Jeux d'hiver qui tombent la même année que les Jeux d'été.",
+        "L'histoire et les livres de records ont aussi leur part. Vous daterez les premiers Jeux modernes à Athènes en 1896, vous rappellerez le boycott de Moscou en 1980, vous nommerez le pays absent du podium à Tokyo 2020 et le nageur aux 23 médailles d'or. Les règles comptent autant : un lancer franc de basket vaut un point, le cricket ne fait pas partie du programme estival traditionnel et la nage sur le côté n'est pas une épreuve individuelle olympique.",
+        "Chaque question s'accompagne d'une courte explication, et le corrigé complet figure sous le jeu avec la bonne option. Pas de compte, pas de chronomètre, pas de limite de tentatives : jouez une fois pour le score, puis encore pour les faits. Que vous suiviez les finales de natation ou seulement la cérémonie d'ouverture, les questions récompensent l'attention portée à la façon dont les Jeux sont construits."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions passent du bassin au stade, du terrain de basket aux livres de records, plutôt que d'approfondir une seule discipline. On y trouve des distances et des mesures, un boycott et un tableau des médailles, une devise en latin et des anneaux entrelacés.",
+        "Deux questions examinent le même sport sous des angles différents — la formulation et le règlement —, et deux autres demandent d'écarter une réponse : le style qui n'est pas nagé en individuel ou le sport absent du programme estival traditionnel."
+      ],
+      "covers": [
+        "Un bassin de 50 mètres, le 100 mètres en athlétisme et le saut à la perche",
+        "Styles de nage : libre, dos, brasse et papillon, la nage sur le côté restant à part",
+        "Histoire olympique : Athènes 1896, le boycott de Moscou 1980, les cinq anneaux et la devise Citius, Altius, Fortius",
+        "Records et pays hôtes : Michael Phelps et ses 23 titres, l'Italie avec les Jeux d'été et trois Coupes du monde, et les médailles de Tokyo 2020",
+        "Règles et programme : un lancer franc d'un point au basket, le cricket hors de la liste estivale traditionnelle, les Jeux d'hiver la même année"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il connaître les années et les médailles par cœur ?",
+          "Non. La plupart des questions portent sur le fonctionnement plutôt que sur le fait isolé : un bassin de 50 mètres, cinq anneaux entrelacés, un lancer franc qui vaut un point, quatre styles de compétition. Les dates présentes, comme 1896 pour les premiers Jeux modernes ou 1980 pour le boycott de Moscou, sont rattachées à des indices clairs dans l'énoncé."
+        ],
+        [
+          "Quel style n'est pas une épreuve individuelle olympique ?",
+          "La nage sur le côté. Les épreuves individuelles se nagent en libre, dos, brasse et papillon ; la nage sur le côté reste donc hors jeu."
+        ],
+        [
+          "Combien d'anneaux compte le symbole olympique ?",
+          "Cinq anneaux entrelacés, qui représentent les cinq continents habités. C'est l'une des questions factuelles courtes, avec la devise latine en trois mots, Citius, Altius, Fortius."
+        ],
+        [
+          "Le quiz couvre-t-il aussi les Jeux d'hiver ?",
+          "Oui. Une question demande quels Jeux ont lieu tous les quatre ans la même année civile que les Jeux d'été : les Jeux d'hiver, qui alternent avec la version estivale. Le reste porte surtout sur le programme d'été, de l'athlétisme au basket."
+        ]
+      ],
+      "title": "Quiz sur les Jeux olympiques — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les JO : bassin de 50 mètres, boycott de Moscou 1980, saut à la perche, Michael Phelps et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "体育测验",
+      "crumb": "奥林匹克运动会",
+      "h1": "奥运会测验",
+      "intro": [
+        "奥运会是一场记性很长的体育盛会——五环、一句拉丁语格言，还有每四年如期而至的赛历。这份测验梳理支撑赛事的那些细节：长50米的泳池、容纳百米飞人的田径场、需要长而富有弹性的撑杆的撑杆跳高，以及与夏季奥运会同年举行的冬季奥运会。",
+        "历史与纪录簿也占一席之地。你会把首届现代奥运会定在1896年的雅典，记起1980年莫斯科奥运会遭到的抵制，指出2020年东京奥运会上颗粒无收的国家，并说出那位拿下23枚金牌的游泳选手。规则同样算数：篮球罚球得1分，板球不在传统夏季奥运项目之列，侧泳也从未作为个人项目出现在奥运赛场。",
+        "每道题都附一句简短解析，完整答案就在下方，标明每题的正确选项。无需账号、没有计时、不限重试——先玩一遍看分数，再玩一遍记知识。无论你追的是游泳决赛，还是只看开幕式，这些题目都在奖励你对奥运会究竟如何搭建起来的留心。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在泳池、田径场、篮球场与纪录簿之间来回切换，并不深挖单一项目。有距离与尺寸，有一次抵制与一张奖牌榜，有一句拉丁语格言，还有一组互相套叠的圆环。",
+        "有两道题从不同角度考同一项目——一次考措辞，一次考规则——另有两道题要你排除一项：哪个泳姿不作为个人项目比赛，或哪项运动不在传统夏季项目名单里。"
+      ],
+      "covers": [
+        "50米泳池、田径中的100米与撑杆跳高",
+        "泳姿：自由泳、仰泳、蛙泳与蝶泳——不含侧泳",
+        "奥运历史：1896年雅典、1980年莫斯科抵制、五环与格言“更快、更高、更强”",
+        "纪录与东道主：菲尔普斯与他的23枚金牌、既办过夏季奥运又三度举办世界杯的意大利，以及2020年东京的奖牌得主",
+        "规则与项目：篮球罚球1分、板球不在传统夏季名单（1900年曾出现，2028年将回归）、冬季奥运会同年举行"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要背年份和奖牌数吗？",
+          "不需要。多数题目考的是结构而非冷知识：50米泳池、五个相扣的圆环、罚球得1分、四种竞技泳姿。出现的年份——如1896年的首届现代奥运会、1980年的莫斯科抵制——都与题干里清楚的线索绑在一起。"
+        ],
+        [
+          "哪种泳姿不是奥运个人项目？",
+          "侧泳。奥运会上作为个人项目比赛的是自由泳、仰泳、蛙泳和蝶泳，所以侧泳被排除在外。"
+        ],
+        [
+          "奥运标志有几个环？",
+          "五个互相套叠的圆环，代表五个有人居住的大洲。这是本组中短小的事实题之一，和那句拉丁语格言“更快、更高、更强”同一类。"
+        ],
+        [
+          "测验也包含冬季奥运会吗？",
+          "包含。有一道题问哪项赛事每四年在同一个日历年与夏季奥运会一起举行——答案是冬季奥运会，它与夏季奥运会交替进行。其余题目大多仍围绕夏季项目，从田径到篮球。"
+        ]
+      ],
+      "title": "奥运会测验 — {n} 道题附答案",
+      "desc": "{n} 道奥运题：50米泳池、1980年莫斯科抵制、撑杆跳高、菲尔普斯等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "スポーツクイズ",
+      "crumb": "オリンピック",
+      "h1": "オリンピック クイズ",
+      "intro": [
+        "オリンピックは記憶の長いスポーツの祭典です。五つの輪、ラテン語の標語、そして四年ごとに巡ってくる暦。このクイズは、大会を成り立たせている細部をたどります。長さちょうど50メートルのプール、100メートルを擁する陸上競技、長くしなる棒で高さを競う棒高跳び、そして夏季大会と同じ年に開かれる冬季大会。",
+        "歴史と記録集にも出番があります。最初の近代大会を1896年のアテネと答え、1980年モスクワのボイコットを思い出し、2020年東京でメダルを逃した国を挙げ、通算23個の金メダルを持つ競泳選手を名指しします。ルールも同じくらい大事です。バスケットボールのフリースローは1点、クリケットは伝統的な夏季競技の枠外にあり、横泳ぎは個人種目として五輪に現れません。",
+        "すべての設問に短い解説がつき、正しい選択肢を示す完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦も無制限。一度目は得点のために、二度目は事実のために。競泳決勝を追いかける人も、開会式だけを見る人も、大会がどう組み立てられているかへの注意を、このクイズは評価します。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "設問は一つの競技を深く掘るのではなく、プール、スタジアム、バスケットコート、記録集のあいだを行き来します。距離と寸法、一つのボイコットとメダル一覧、ラテン語の標語、そして重なり合う輪。",
+        "同じ競技を別の角度から問う設問が二つあり、さらに二つは何かを除外させる問いです。個人種目として泳がれない泳法、伝統的な夏季競技にないスポーツを見きわめます。"
+      ],
+      "covers": [
+        "50メートルのプール、陸上競技の100メートル、棒高跳び",
+        "泳法：自由形、背泳ぎ、平泳ぎ、バタフライ——横泳ぎは除外",
+        "五輪の歴史：1896年アテネ、1980年モスクワのボイコット、五輪の輪と標語「より速く、より高く、より強く」",
+        "記録と開催国：23個の金メダルを持つマイケル・フェルプス、夏季大会と三度のワールドカップを抱えるイタリア、2020年東京のメダリスト",
+        "ルールと種目：バスケットボールのフリースローは1点、クリケットは伝統的な夏季の枠外（1900年に登場し、2028年に復帰）、冬季大会は同じ年"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "年号やメダル数を暗記する必要がありますか？",
+          "いいえ。ほとんどの設問は知識の詰め込みではなく仕組みを問います。50メートルのプール、重なり合う五つの輪、1点のフリースロー、四つの競泳種目。1896年の最初の近代大会や1980年のモスクワのボイコットといった年号も、設問中の明確な手がかりと結びついています。"
+        ],
+        [
+          "個人種目として泳がれない泳法は？",
+          "横泳ぎです。個人種目として泳がれるのは自由形、背泳ぎ、平泳ぎ、バタフライの四つなので、横泳ぎが外れます。"
+        ],
+        [
+          "五輪のシンボルは輪がいくつですか？",
+          "重なり合う五つの輪で、人が住む五つの大陸を表します。短い知識問題の一つで、ラテン語の三語の標語「より速く、より高く、より強く」と並びます。"
+        ],
+        [
+          "冬季大会も範囲に含まれますか？",
+          "はい。四年ごとに夏季大会と同じ暦年に開かれる大会はどれか、という設問があります。答えは冬季大会で、夏季大会と交互に行われます。そのほかは陸上からバスケットボールまで、夏季競技が中心です。"
+        ]
+      ],
+      "title": "オリンピック クイズ — {n}問・解答付き",
+      "desc": "50メートルプール、1980年モスクワのボイコット、棒高跳び、マイケル・フェルプスなど{n}問。すべて解説つき。"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "writers",
+  "copy": {
+    "en": {
+      "eyebrow": "Literature quiz",
+      "crumb": "Famous writers",
+      "h1": "Famous Writers Quiz",
+      "intro": [
+        "A writer is easiest to remember through a single line, a single title or a single city. This quiz offers fifteen ways in: Shakespeare's Romeo and Juliet and the London stage that first performed his plays, the opening 'Call me Ishmael' of Moby-Dick, Harper Lee's courtroom South, Orwell's Big Brother. Authors from Russia, Colombia, Norway, Japan and Nigeria appear beside the British and American names. No account, and each answer is explained.",
+        "Some questions test genre and form as much as authorship. Ray Bradbury's Fahrenheit 451 belongs to science fiction; John Milton's Paradise Lost is a seventeenth-century epic poem in blank verse; Henrik Ibsen's A Doll's House is a play that challenged marriage and gender norms. Elsewhere you are asked not who wrote a book but where it was first staged, or which Japanese author won the Nobel Prize in Literature in 1994.",
+        "The complete answer key is printed below the quiz with a short explanation for each item, so a guess can be checked and corrected. There is no timer and no limit on attempts: play once for the score, then again to remember which book opens with which sentence. Kenzaburō Ōe, Dostoevsky's Crime and Punishment and Achebe's Things Fall Apart are all here."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions are arranged by writer, work and literary kind rather than by chronology. You move from Elizabethan theatre to a nineteenth-century American whale hunt, from a Norwegian stage play to postwar dystopia, and from Japanese fiction to the Nigerian novel of colonialism.",
+        "Three kinds of knowledge are mixed: matching an author to a title, identifying a genre or form, and recalling a detail of setting or recognition. Several questions ask about the same author or book from another side, so the quiz rewards careful reading rather than one memorised list."
+      ],
+      "covers": [
+        "Shakespeare on stage: Romeo and Juliet, and London's Globe Theatre where his plays were performed",
+        "Famous openings: 'Call me Ishmael' from Herman Melville's Moby-Dick",
+        "Twentieth-century fiction: Harper Lee's To Kill a Mockingbird and George Orwell's 1984 with its Big Brother",
+        "Genre and form: Ray Bradbury's Fahrenheit 451 as science fiction, John Milton's Paradise Lost as an epic poem, Ibsen's A Doll's House as a play",
+        "Writers beyond the Anglosphere: Dostoevsky, García Márquez, Murakami, Achebe and Nobel laureate Kenzaburō Ōe"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Does this quiz cover only novelists?",
+          "No. It includes playwrights William Shakespeare and Henrik Ibsen, the poet John Milton, the science-fiction writer Ray Bradbury and novelists such as Herman Melville, Harper Lee, George Orwell, Fyodor Dostoevsky, García Márquez, Murakami and Achebe."
+        ],
+        [
+          "Which Japanese authors are in the quiz?",
+          "Haruki Murakami, who wrote the 1987 bestseller Norwegian Wood, and Kenzaburō Ōe, who won the Nobel Prize in Literature in 1994."
+        ],
+        [
+          "Why does One Hundred Years of Solitude come up twice?",
+          "Once as the novel Gabriel García Márquez wrote and once as his masterpiece of magical realism. Both questions point to the same Colombian author and the same 1967 book."
+        ],
+        [
+          "Are Fahrenheit 451 and 1984 connected?",
+          "Both are twentieth-century dystopias: Orwell's 1984, published in 1949, gave us Big Brother and thoughtcrime, while Bradbury's Fahrenheit 451, from 1953, is science fiction about a society where books are banned."
+        ]
+      ],
+      "title": "Famous Writers Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on famous writers and their books: Shakespeare, Orwell, Harper Lee, Murakami, Achebe and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Literatur-Quiz",
+      "crumb": "Berühmte Autoren",
+      "h1": "Quiz über berühmte Autoren",
+      "intro": [
+        "Einen Autor merkt man sich am leichtesten über eine Zeile, einen Titel oder eine Stadt. Dieses Quiz bietet fünfzehn Zugänge: Shakespeares 'Romeo and Juliet' und die Londoner Bühne, die seine Stücke zuerst spielte, die berühmten Anfangsworte von 'Moby-Dick', Harper Lees Süden vor Gericht, Orwells Big Brother. Autorinnen und Autoren aus Russland, Kolumbien, Norwegen, Japan und Nigeria stehen neben britischen und amerikanischen Namen. Kein Konto, jede Antwort wird erklärt.",
+        "Manche Fragen prüfen ebenso Gattung und Form wie Verfasserschaft. Ray Bradburys 'Fahrenheit 451' gehört zur Science-Fiction; John Miltons 'Paradise Lost' ist ein episches Gedicht des 17. Jahrhunderts in Blankvers; Henrik Ibsens 'A Doll's House' ist ein Drama, das Ehe und Geschlechterrollen infragestellte. Anderswo wird nicht gefragt, wer ein Buch schrieb, sondern wo es zuerst aufgeführt wurde oder welcher japanische Autor 1994 den Nobelpreis für Literatur erhielt.",
+        "Der vollständige Lösungsschlüssel steht unter dem Quiz, mit einer kurzen Erklärung zu jeder Aufgabe, sodass sich auch ein Tipp überprüfen und korrigieren lässt. Keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, dann noch einmal, um die Anfänge den Büchern zuzuordnen. Kenzaburō Ōe, 'Crime and Punishment' von Fyodor Dostoevsky und 'Things Fall Apart' von Chinua Achebe sind alle dabei."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen ordnen sich nach Autor, Werk und Gattung statt nach Chronologie. Sie führen vom elisabethanischen Theater zur amerikanischen Walfangfahrt des 19. Jahrhunderts, vom norwegischen Bühnenstück zur Nachkriegsdystopie und von japanischer Prosa zum nigerianischen Kolonialroman.",
+        "Drei Arten von Wissen mischen sich: Autor und Titel zuordnen, Gattung oder Form erkennen und ein Detail zu Schauplatz oder Bekanntheit erinnern. Mehrere Fragen beleuchten denselben Autor oder dasselbe Buch von einer anderen Seite, sodass genaues Lesen mehr hilft als eine einzige gelernte Liste."
+      ],
+      "covers": [
+        "Shakespeare auf der Bühne: 'Romeo and Juliet' und das Globe Theatre in London, wo seine Stücke gespielt wurden",
+        "Berühmte Anfänge: der erste Satz von Herman Melvilles 'Moby-Dick'",
+        "Romane des 20. Jahrhunderts: Harper Lees 'To Kill a Mockingbird' und George Orwells '1984' mit Big Brother",
+        "Gattung und Form: Ray Bradburys 'Fahrenheit 451' als Science-Fiction, John Miltons 'Paradise Lost' als Epos, Henrik Ibsens 'A Doll's House' als Drama",
+        "Stimmen außerhalb der englischsprachigen Welt: Dostoevsky, García Márquez, Murakami, Achebe und Nobelpreisträger Kenzaburō Ōe"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es nur um Romanautoren?",
+          "Nein. Dabei sind die Dramatiker William Shakespeare und Henrik Ibsen, der Dichter John Milton, der Science-Fiction-Autor Ray Bradbury sowie Romanautoren wie Herman Melville, Harper Lee, George Orwell, Fyodor Dostoevsky, García Márquez, Murakami und Achebe."
+        ],
+        [
+          "Welche japanischen Autoren kommen vor?",
+          "Haruki Murakami, der 1987 den Bestseller 'Norwegian Wood' schrieb, und Kenzaburō Ōe, der 1994 den Nobelpreis für Literatur erhielt."
+        ],
+        [
+          "Warum kommt 'One Hundred Years of Solitude' zweimal vor?",
+          "Einmal als Antwort auf die Frage, welchen Roman Gabriel García Márquez schrieb, und einmal als Titel seines Meisterwerks des magischen Realismus. Beide Fragen meinen denselben kolumbianischen Autor und dasselbe Buch von 1967."
+        ],
+        [
+          "Hängen 'Fahrenheit 451' und '1984' zusammen?",
+          "Beide sind Dystopien des 20. Jahrhunderts: Orwells '1984' von 1949 prägte Big Brother und den Begriff des Gedankenverbrechens, Bradburys 'Fahrenheit 451' von 1953 ist Science-Fiction über eine Gesellschaft, in der Bücher verboten sind."
+        ]
+      ],
+      "title": "Quiz über berühmte Autoren — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz über berühmte Autoren und ihre Bücher: Shakespeare, Orwell, Harper Lee, Murakami, Achebe und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de literatura",
+      "crumb": "Escritores famosos",
+      "h1": "Quiz sobre escritores famosos",
+      "intro": [
+        "A un escritor se le recuerda mejor por una línea, un título o una ciudad. Este quiz propone quince entradas: el 'Romeo and Juliet' de Shakespeare y el escenario londinense que estrenó sus obras, las primeras palabras de 'Moby-Dick', el sur judicial de Harper Lee, el Big Brother de Orwell. Autores de Rusia, Colombia, Noruega, Japón y Nigeria aparecen junto a nombres británicos y estadounidenses. Sin cuenta y con explicación en cada respuesta.",
+        "Algunas preguntas evalúan género y forma además de autoría. 'Fahrenheit 451' de Ray Bradbury pertenece a la ciencia ficción; 'Paradise Lost' de John Milton es un poema épico del siglo XVII en verso blanco; 'A Doll's House' de Henrik Ibsen es una obra de teatro que cuestionó el matrimonio y los roles de género. En otras no se pregunta quién escribió un libro, sino dónde se estrenó primero o qué autor japonés ganó el Nobel de Literatura en 1994.",
+        "El solucionario completo aparece bajo el quiz con una breve explicación por pregunta, para que un intento fallido pueda revisarse y corregirse. Sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para recordar qué libro abre con qué frase. Kenzaburō Ōe, 'Crime and Punishment' de Fyodor Dostoevsky y 'Things Fall Apart' de Achebe están todos aquí."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se ordenan por autor, obra y género literario, no por cronología. Van del teatro isabelino a la caza de ballenas estadounidense del siglo XIX, de una obra noruega a la distopía de posguerra y de la narrativa japonesa a la novela nigeriana del colonialismo.",
+        "Se mezclan tres tipos de conocimiento: relacionar autor y título, identificar género o forma y recordar un detalle de escenario o de reconocimiento. Varias preguntas miran al mismo autor o libro desde otro lado, así que premian la lectura atenta más que una lista memorizada."
+      ],
+      "covers": [
+        "Shakespeare en escena: 'Romeo and Juliet' y el Globe Theatre de Londres, donde se representaron sus obras",
+        "Comienzos famosos: la primera frase de 'Moby-Dick' de Herman Melville",
+        "Novelas del siglo XX: 'To Kill a Mockingbird' de Harper Lee y '1984' de George Orwell con Big Brother",
+        "Género y forma: 'Fahrenheit 451' de Bradbury como ciencia ficción, 'Paradise Lost' de Milton como poema épico, 'A Doll's House' de Ibsen como teatro",
+        "Voces fuera del mundo anglófono: Dostoevsky, García Márquez, Murakami, Achebe y el Nobel Kenzaburō Ōe"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El quiz trata solo de novelistas?",
+          "No. Incluye a los dramaturgos William Shakespeare y Henrik Ibsen, al poeta John Milton, al autor de ciencia ficción Ray Bradbury y a novelistas como Herman Melville, Harper Lee, George Orwell, Fyodor Dostoevsky, García Márquez, Murakami y Achebe."
+        ],
+        [
+          "¿Qué autores japoneses aparecen?",
+          "Haruki Murakami, autor del éxito de 1987 'Norwegian Wood', y Kenzaburō Ōe, premio Nobel de Literatura en 1994."
+        ],
+        [
+          "¿Por qué aparece dos veces 'One Hundred Years of Solitude'?",
+          "Una vez como respuesta a qué novela escribió Gabriel García Márquez y otra como título de su obra maestra del realismo mágico. Las dos preguntas remiten al mismo autor colombiano y al mismo libro de 1967."
+        ],
+        [
+          "¿Tienen relación 'Fahrenheit 451' y '1984'?",
+          "Ambas son distopías del siglo XX: '1984' de Orwell, de 1949, popularizó a Big Brother y el término para el delito de pensamiento, mientras 'Fahrenheit 451' de Bradbury, de 1953, es ciencia ficción sobre una sociedad donde los libros están prohibidos."
+        ]
+      ],
+      "title": "Quiz sobre escritores famosos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre escritores famosos y sus libros: Shakespeare, Orwell, Harper Lee, Murakami, Achebe y más. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz littérature",
+      "crumb": "Écrivains célèbres",
+      "h1": "Quiz sur les écrivains célèbres",
+      "intro": [
+        "On retient un écrivain par une réplique, un titre ou une ville. Ce quiz propose quinze entrées : 'Romeo and Juliet' de Shakespeare et la scène londonienne qui créa ses pièces, les premiers mots de 'Moby-Dick', le Sud judiciaire de Harper Lee, le Big Brother d'Orwell. Des auteurs de Russie, de Colombie, de Norvège, du Japon et du Nigeria voisinent avec des noms britanniques et américains. Sans compte, et chaque réponse est expliquée.",
+        "Certaines questions portent autant sur le genre et la forme que sur l'auteur. 'Fahrenheit 451' de Ray Bradbury relève de la science-fiction ; 'Paradise Lost' de John Milton est un poème épique du XVIIe siècle en vers blancs ; 'A Doll's House' d'Henrik Ibsen est une pièce qui a interrogé le mariage et les normes de genre. Ailleurs, on ne demande pas qui a écrit un livre, mais où il fut créé pour la première fois, ou quel écrivain japonais a reçu le prix Nobel de littérature en 1994.",
+        "Le corrigé complet figure sous le quiz, avec une courte explication par question, pour vérifier et corriger une supposition. Pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour retenir quel livre s'ouvre sur quelle phrase. Kenzaburō Ōe, 'Crime and Punishment' de Fyodor Dostoevsky et 'Things Fall Apart' d'Achebe sont tous au rendez-vous."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions s'organisent par auteur, œuvre et genre littéraire plutôt que par chronologie. On passe du théâtre élisabéthain à la chasse à la baleine américaine du XIXe siècle, d'une pièce norvégienne à la dystopie d'après-guerre, et de la prose japonaise au roman nigérian du colonialisme.",
+        "Trois savoirs se mêlent : associer un auteur à un titre, reconnaître un genre ou une forme, et se souvenir d'un détail de lieu ou de reconnaissance. Plusieurs questions regardent le même auteur ou le même livre autrement, ce qui récompense la lecture attentive plus qu'une liste apprise par cœur."
+      ],
+      "covers": [
+        "Shakespeare sur scène : 'Romeo and Juliet' et le Globe Theatre de Londres où ses pièces furent jouées",
+        "Débuts célèbres : la première phrase de 'Moby-Dick' de Herman Melville",
+        "Romans du XXe siècle : 'To Kill a Mockingbird' de Harper Lee et '1984' de George Orwell avec Big Brother",
+        "Genre et forme : 'Fahrenheit 451' de Bradbury en science-fiction, 'Paradise Lost' de Milton en poème épique, 'A Doll's House' d'Ibsen en pièce de théâtre",
+        "Voix hors du monde anglophone : Dostoevsky, García Márquez, Murakami, Achebe et le Nobel Kenzaburō Ōe"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Le quiz ne parle-t-il que de romanciers ?",
+          "Non. Il réunit les dramaturges William Shakespeare et Henrik Ibsen, le poète John Milton, l'auteur de science-fiction Ray Bradbury et des romanciers comme Herman Melville, Harper Lee, George Orwell, Fyodor Dostoevsky, García Márquez, Murakami et Achebe."
+        ],
+        [
+          "Quels écrivains japonais figurent dans le quiz ?",
+          "Haruki Murakami, auteur du best-seller 'Norwegian Wood' paru en 1987, et Kenzaburō Ōe, prix Nobel de littérature en 1994."
+        ],
+        [
+          "Pourquoi 'One Hundred Years of Solitude' revient-il deux fois ?",
+          "Une fois comme réponse à la question du roman écrit par Gabriel García Márquez, une fois comme titre de son chef-d'œuvre du réalisme magique. Les deux questions désignent le même auteur colombien et le même livre de 1967."
+        ],
+        [
+          "Y a-t-il un lien entre 'Fahrenheit 451' et '1984' ?",
+          "Ce sont deux dystopies du XXe siècle : '1984' d'Orwell, paru en 1949, a imposé Big Brother et la notion de crime de la pensée, tandis que 'Fahrenheit 451' de Bradbury, paru en 1953, est de la science-fiction sur une société où les livres sont interdits."
+        ]
+      ],
+      "title": "Quiz sur les écrivains célèbres — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les écrivains célèbres et leurs livres : Shakespeare, Orwell, Harper Lee, Murakami, Achebe et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "文学测验",
+      "crumb": "著名作家",
+      "h1": "著名作家测验",
+      "intro": [
+        "记住一位作家，往往只需一句台词、一个书名或一座城市。这份测验给出十五个入口：莎士比亚的《罗密欧与朱丽叶》和首演他剧作的伦敦舞台、《白鲸》著名的开篇、哈珀·李笔下法庭上的美国南方、奥威尔的老大哥。来自俄罗斯、哥伦比亚、挪威、日本和尼日利亚的作家，与英美名字并列出现。无需账号，每题都附解析。",
+        "有些题不只考作者，也考体裁与形式：雷·布拉德伯里的《华氏451度》属于科幻小说；弥尔顿的《失乐园》是十七世纪的无韵体史诗；易卜生的《玩偶之家》是一部质疑婚姻与性别规范的戏剧。还有题目不问谁写了某本书，而问它最早在哪里上演，或哪位日本作家在1994年获得诺贝尔文学奖。",
+        "完整答案就在测验下方，每题附简短说明，猜错也能核对、纠正。没有计时，不限重试：先玩一遍看分数，再玩一遍记住哪本书以哪句话开篇。大江健三郎、陀思妥耶夫斯基的《罪与罚》和阿切贝的《瓦解》都在题目里。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目按作家、作品和文学体裁编排，而非按年代。你会从伊丽莎白时代的剧场走到19世纪美国的捕鲸船，从挪威的舞台剧走到战后反乌托邦，再从日本小说走到关于殖民主义的尼日利亚小说。",
+        "三种知识交织在一起：把作者与书名配对、辨认体裁或形式、回忆地点或知名度方面的细节。有几道题从另一面看同一位作家或同一本书，因此考的是细读，而不是背一张名单。"
+      ],
+      "covers": [
+        "舞台上的莎士比亚：《罗密欧与朱丽叶》与伦敦的环球剧场",
+        "著名开篇：赫尔曼·梅尔维尔《白鲸》的第一句",
+        "二十世纪小说：哈珀·李的《杀死一只知更鸟》与奥威尔《一九八四》里的老大哥",
+        "体裁与形式：布拉德伯里的《华氏451度》是科幻小说，弥尔顿的《失乐园》是史诗，易卜生的《玩偶之家》是戏剧",
+        "英语世界之外的作家：陀思妥耶夫斯基、加西亚·马尔克斯、村上春树、阿切贝与诺奖得主大江健三郎"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只考小说家吗？",
+          "不是。它收录剧作家威廉·莎士比亚和易卜生、诗人约翰·弥尔顿、科幻作家雷·布拉德伯里，以及赫尔曼·梅尔维尔、哈珀·李、乔治·奥威尔、陀思妥耶夫斯基、加西亚·马尔克斯、村上春树和阿切贝等小说家。"
+        ],
+        [
+          "测验里有哪些日本作家？",
+          "村上春树，1987年畅销小说《挪威的森林》的作者；以及大江健三郎，1994年诺贝尔文学奖得主。"
+        ],
+        [
+          "为什么《百年孤独》会出现两次？",
+          "一次是回答加西亚·马尔克斯写了哪部小说，一次是问他的魔幻现实主义代表作是哪一部。两道题指向同一位哥伦比亚作家和同一部1967年的作品。"
+        ],
+        [
+          "《华氏451度》和《一九八四》有关系吗？",
+          "两者都是二十世纪的反乌托邦小说：《一九八四》出版于1949年，留下“老大哥”和“思想罪”等说法；布拉德伯里的《华氏451度》出版于1953年，是描写禁书社会的科幻小说。"
+        ]
+      ],
+      "title": "著名作家测验 — {n} 道题附答案",
+      "desc": "{n} 道著名作家题：莎士比亚、奥威尔、哈珀·李、村上春树、阿切贝等，每道题都附简短解析。"
+    },
+    "ja": {
+      "eyebrow": "文学クイズ",
+      "crumb": "有名作家",
+      "h1": "有名作家クイズ",
+      "intro": [
+        "作家は、ひとつの台詞、ひとつの書名、ひとつの都市から覚えるのがいちばんです。このクイズは十五の入口を用意しました。シェイクスピアの『ロミオとジュリエット』と彼の戯曲を初めて上演したロンドンの舞台、『白鯨』の有名な書き出し、ハーパー・リーが描く法廷のアメリカ南部、オーウェルのビッグ・ブラザー。ロシア、コロンビア、ノルウェー、日本、ナイジェリアの作家が、英米の名前と並びます。アカウントは不要、どの解答にも解説がつきます。",
+        "作家だけでなく、ジャンルや形式を問う問題もあります。レイ・ブラッドベリの『華氏451度』はサイエンス・フィクション、ジョン・ミルトンの『失楽園』は十七世紀の無韻詩による叙事詩、ヘンリック・イプセンの『人形の家』は結婚と性別規範を問い直した戯曲です。誰が書いたかではなく、どこで最初に上演されたか、どの日本の作家が1994年にノーベル文学賞を受けたかを尋ねる問題もあります。",
+        "完全な解答一覧はクイズの下にあり、一問ごとに短い説明がつくので、当てずっぽうでも確かめて直せます。タイマーなし、挑戦回数の制限なし。まずは点数を、次はどの本がどの一文で始まるかを覚えるためにもう一度。大江健三郎、ドストエフスキーの『罪と罰』、アチェベの『崩れゆく絆』がすべて出題されています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は年代順ではなく、作家、作品、文学の種類ごとに並びます。エリザベス朝の劇場から十九世紀アメリカの捕鯨へ、ノルウェーの戯曲から戦後のディストピアへ、日本の小説から植民地主義を描くナイジェリアの小説へと進みます。",
+        "三種類の知識が混ざっています。作家と書名を結ぶこと、ジャンルや形式を見分けること、舞台や知名度についての細部を思い出すことです。同じ作家や同じ本を別の側から見る問題もあり、暗記した一覧よりも丁寧な読解が報われます。"
+      ],
+      "covers": [
+        "舞台のシェイクスピア：『ロミオとジュリエット』と、上演の場となったロンドンのグローブ座",
+        "有名な書き出し：ハーマン・メルヴィル『白鯨』の第一文",
+        "二十世紀の小説：ハーパー・リー『アラバマ物語』と、オーウェル『一九八四年』のビッグ・ブラザー",
+        "ジャンルと形式：ブラッドベリ『華氏451度』はSF、ミルトン『失楽園』は叙事詩、イプセン『人形の家』は戯曲",
+        "英語圏の外の作家：ドストエフスキー、ガルシア＝マルケス、村上春樹、アチェベ、ノーベル賞の大江健三郎"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "小説家だけを扱うクイズですか？",
+          "いいえ。劇作家のウィリアム・シェイクスピアとヘンリック・イプセン、詩人のジョン・ミルトン、SF作家のレイ・ブラッドベリ、そしてハーマン・メルヴィル、ハーパー・リー、ジョージ・オーウェル、ドストエフスキー、ガルシア＝マルケス、村上春樹、アチェベといった小説家が含まれます。"
+        ],
+        [
+          "日本の作家は誰が出てきますか？",
+          "1987年のベストセラー『ノルウェイの森』を書いた村上春樹と、1994年にノーベル文学賞を受賞した大江健三郎です。"
+        ],
+        [
+          "なぜ『百年の孤独』が二度出るのですか？",
+          "一度はガブリエル・ガルシア＝マルケスが書いた小説として、もう一度は彼の魔術的リアリズムの代表作として問われます。どちらも同じコロンビアの作家と1967年の同じ作品を指しています。"
+        ],
+        [
+          "『華氏451度』と『一九八四年』は関係がありますか？",
+          "どちらも二十世紀のディストピア小説です。オーウェルの『一九八四年』は1949年の刊行でビッグ・ブラザーと思想犯罪という言葉を広め、ブラッドベリの『華氏451度』は1953年の刊行で、本が禁じられた社会を描くSFです。"
+        ]
+      ],
+      "title": "有名作家クイズ — {n}問・解答付き",
+      "desc": "シェイクスピア、オーウェル、ハーパー・リー、村上春樹、アチェベなど、有名作家についての{n}問。すべての解答に解説付きです。"
+    }
+  }
+}

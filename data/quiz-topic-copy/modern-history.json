@@ -1,0 +1,263 @@
+{
+  "slug": "modern-history",
+  "copy": {
+    "en": {
+      "eyebrow": "History quiz",
+      "crumb": "Modern history",
+      "h1": "Modern History Quiz",
+      "intro": [
+        "Modern history is less a list of dates than a chain of causes — an assassination in Sarajevo, a stock market crash, a wall built overnight, a treaty signed in a palace. This quiz asks fifteen questions about that chain, from Columbus reaching the Caribbean in 1492 to the leaders and conflicts of the twentieth century, and each one turns on a specific year, place or person.",
+        "Expect the two world wars in full: the 1914 assassination of Archduke Franz Ferdinand, the Treaty of Versailles in 1919, and Germany's surrender on May 8, 1945. Beyond Europe you will meet Japan's Meiji Restoration of 1868, China's Taiping Rebellion and its leader Hong Xiuquan, the Korean War of 1950–1953, Gandhi's non-violent campaign for Indian independence and the Cold War between the United States and the Soviet Union.",
+        "Every answer comes with a short explanation and the full key sits below the game. No account, no timer and no limit on retries — play once for the score, then again to sort the sequence out. The order of options is fixed so results stay comparable, and the explanations supply the context that makes a date or a name stick."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions stretch from 1492 to 1991 and cross Europe, the Americas, East Asia and South Asia. Some ask for a year, others for a country, a leader or a treaty, so the quiz tests chronology, geography and causation rather than one kind of fact.",
+        "Several threads recur: two questions on the Taiping Rebellion, two on the origins and settlement of the First World War, and a pair on the Cold War that links the Berlin Wall of 1961 to the stand-off between the United States and the Soviet Union."
+      ],
+      "covers": [
+        "Turning points: Columbus in 1492, the Battle of Trafalgar in 1805 and the 1929 crash that began the Great Depression",
+        "The First World War: the Sarajevo assassination, the 1914–1918 alliance system and the Treaty of Versailles",
+        "The Second World War and after: surrender in Europe in 1945, the Berlin Wall in 1961 and Walter Ulbricht",
+        "Asia in upheaval: Japan's Meiji Restoration, China's Taiping Rebellion under Hong Xiuquan, the Korean War and Gandhi's India",
+        "Movements and ideas: the Risorgimento in Italy, the Cold War superpowers and the road to Indian independence in 1947"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to memorise every date?",
+          "No. Most questions give the date and ask for the country, leader or event — for example, the Taiping Rebellion (1850–1864) took place in China, and the Berlin Wall was built in 1961 under Walter Ulbricht. A few do ask the year directly, such as 1492 and 1945."
+        ],
+        [
+          "Why are there two questions on the Taiping Rebellion?",
+          "Because one asks where the conflict happened (China) and the other asks who led it (Hong Xiuquan). It was one of the deadliest conflicts in history, with an estimated 20–30 million deaths, so the quiz treats it as more than a footnote."
+        ],
+        [
+          "How much European history is included?",
+          "A great deal, but not exclusively: the Battle of Trafalgar (1805), the two world wars, the Treaty of Versailles, the Risorgimento and the Cold War are set alongside Japan, China, Korea and India. The focus is global rather than purely European."
+        ],
+        [
+          "Can I replay the quiz and does the order change?",
+          "The order of answer options is fixed so the quiz stays reproducible, but you can retake it as often as you like. The answer key below lists the correct option and a one-line explanation for every question."
+        ]
+      ],
+      "title": "Modern History Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question modern history quiz: 1492, both world wars, the Cold War, the Berlin Wall and more, with every answer clearly explained."
+    },
+    "de": {
+      "eyebrow": "Geschichts-Quiz",
+      "crumb": "Zeitgeschichte",
+      "h1": "Quiz zur Zeitgeschichte",
+      "intro": [
+        "Zeitgeschichte ist weniger eine Liste von Daten als eine Kette von Ursachen: ein Attentat in Sarajevo, ein Börsenkrach, eine über Nacht gebaute Mauer, ein in einem Schloss unterzeichneter Vertrag. Dieses Quiz stellt fünfzehn Fragen zu dieser Kette, von Kolumbus' Landung in der Karibik 1492 bis zu den Führungsfiguren und Konflikten des zwanzigsten Jahrhunderts. Jede Frage hängt an einem konkreten Jahr, Ort oder Menschen.",
+        "Beide Weltkriege kommen vollständig vor: das Attentat von Sarajevo 1914, der Vertrag von Versailles 1919 und die Kapitulation Deutschlands am 8. Mai 1945. Über Europa hinaus begegnen Ihnen Japans Meiji-Restauration von 1868, der Taiping-Aufstand in China und sein Anführer Hong Xiuquan, der Koreakrieg 1950–1953, Gandhis gewaltloser Kampf für die Unabhängigkeit Indiens und der Kalte Krieg zwischen den Vereinigten Staaten und der Sowjetunion.",
+        "Zu jeder Antwort gehört eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal, um die Reihenfolge zu sortieren. Die Reihenfolge der Optionen ist fest, damit Ergebnisse vergleichbar bleiben, und die Erklärungen liefern den Zusammenhang, der ein Datum oder einen Namen einprägsam macht."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen reichen von 1492 bis 1991 und führen über Europa, Amerika, Ostasien und Südasien. Manche verlangen ein Jahr, andere ein Land, eine Person oder einen Vertrag; so prüft das Quiz Chronologie, Geografie und Ursachen statt nur einer Art von Wissen.",
+        "Mehrere Fäden kehren wieder: zwei Fragen zum Taiping-Aufstand, zwei zu Ausbruch und Folgen des Ersten Weltkriegs und ein Paar zum Kalten Krieg, das die Berliner Mauer von 1961 mit der Konfrontation zwischen den Vereinigten Staaten und der Sowjetunion verbindet."
+      ],
+      "covers": [
+        "Wendepunkte: Kolumbus 1492, die Schlacht von Trafalgar 1805 und der Börsenkrach von 1929",
+        "Der Erste Weltkrieg: das Attentat von Sarajevo, das Bündnissystem 1914–1918 und der Vertrag von Versailles",
+        "Der Zweite Weltkrieg und danach: die Kapitulation in Europa 1945, die Berliner Mauer 1961 und Walter Ulbricht",
+        "Asien im Umbruch: Japans Meiji-Restauration, Chinas Taiping-Aufstand unter Hong Xiuquan, der Koreakrieg und Gandhi",
+        "Bewegungen und Ideen: das Risorgimento in Italien, die Supermächte im Kalten Krieg und Indiens Weg in die Unabhängigkeit 1947"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich alle Daten auswendig können?",
+          "Nein. Die meisten Fragen nennen das Datum und fragen nach Land, Person oder Ereignis — der Taiping-Aufstand (1850–1864) fand in China statt, die Berliner Mauer wurde 1961 unter Walter Ulbricht gebaut. Nur wenige fragen direkt nach dem Jahr, etwa 1492 und 1945."
+        ],
+        [
+          "Warum gibt es zwei Fragen zum Taiping-Aufstand?",
+          "Die eine fragt, wo der Konflikt stattfand (China), die andere, wer ihn anführte (Hong Xiuquan). Der Aufstand war einer der blutigsten der Geschichte, mit geschätzten 20 bis 30 Millionen Toten, und wird deshalb nicht als Randnotiz behandelt."
+        ],
+        [
+          "Wie viel europäische Geschichte steckt darin?",
+          "Eine Menge, aber nicht ausschließlich: Schlacht von Trafalgar (1805), beide Weltkriege, Vertrag von Versailles, Risorgimento und Kalter Krieg stehen neben Japan, China, Korea und Indien. Der Blick ist global, nicht rein europäisch."
+        ],
+        [
+          "Kann ich das Quiz wiederholen, und ändert sich die Reihenfolge?",
+          "Die Reihenfolge der Antwortoptionen bleibt fest, damit das Quiz reproduzierbar ist; wiederholen können Sie es so oft Sie möchten. Der Lösungsschlüssel unten nennt bei jeder Frage die richtige Option und eine einzeilige Erklärung."
+        ]
+      ],
+      "title": "Quiz zur Zeitgeschichte — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Zeitgeschichte: 1492, beide Weltkriege, Kalter Krieg, Berliner Mauer und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de historia",
+      "crumb": "Historia moderna",
+      "h1": "Quiz de historia moderna",
+      "intro": [
+        "La historia moderna es menos una lista de fechas que una cadena de causas: un magnicidio en Sarajevo, un crac bursátil, un muro levantado de un día para otro, un tratado firmado en un palacio. Este quiz plantea quince preguntas sobre esa cadena, desde la llegada de Colón al Caribe en 1492 hasta los líderes y conflictos del siglo XX, y cada una depende de un año, un lugar o una persona concreta.",
+        "Las dos guerras mundiales aparecen completas: el asesinato del archiduque Francisco Fernando en 1914, el Tratado de Versalles en 1919 y la rendición de Alemania el 8 de mayo de 1945. Más allá de Europa encontrarás la Restauración Meiji de 1868 en Japón, la rebelión Taiping en China y su líder Hong Xiuquan, la Guerra de Corea (1950–1953), la resistencia no violenta de Gandhi por la independencia india y la Guerra Fría entre Estados Unidos y la Unión Soviética.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para ordenar la secuencia. El orden de las opciones es fijo para que los resultados sean comparables, y las explicaciones aportan el contexto que fija una fecha o un nombre."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van de 1492 a 1991 y cruzan Europa, América, Asia oriental y el sur de Asia. Unas piden un año, otras un país, un líder o un tratado, de modo que el quiz evalúa cronología, geografía y causalidad, no un solo tipo de dato.",
+        "Hay hilos que se repiten: dos preguntas sobre la rebelión Taiping, dos sobre el origen y el cierre de la Primera Guerra Mundial y una pareja sobre la Guerra Fría que une el Muro de Berlín de 1961 con el pulso entre Estados Unidos y la Unión Soviética."
+      ],
+      "covers": [
+        "Puntos de inflexión: Colón en 1492, la batalla de Trafalgar en 1805 y el crac de 1929 que abrió la Gran Depresión",
+        "La Primera Guerra Mundial: el atentado de Sarajevo, el sistema de alianzas de 1914–1918 y el Tratado de Versalles",
+        "La Segunda Guerra Mundial y después: la rendición en Europa en 1945, el Muro de Berlín en 1961 y Walter Ulbricht",
+        "Asia en transformación: la Restauración Meiji, la rebelión Taiping de Hong Xiuquan, la Guerra de Corea y la India de Gandhi",
+        "Movimientos e ideas: el Risorgimento italiano, las superpotencias de la Guerra Fría y la independencia india de 1947"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hay que memorizar todas las fechas?",
+          "No. La mayoría de las preguntas dan la fecha y piden el país, el líder o el acontecimiento: la rebelión Taiping (1850–1864) ocurrió en China y el Muro de Berlín se levantó en 1961 bajo Walter Ulbricht. Solo unas pocas preguntan el año directo, como 1492 y 1945."
+        ],
+        [
+          "¿Por qué hay dos preguntas sobre la rebelión Taiping?",
+          "Porque una pregunta dónde ocurrió el conflicto (China) y la otra quién lo dirigió (Hong Xiuquan). Fue uno de los conflictos más mortíferos de la historia, con entre 20 y 30 millones de muertos según las estimaciones, y el quiz no lo trata como una nota al pie."
+        ],
+        [
+          "¿Cuánta historia europea incluye?",
+          "Bastante, pero no solo europea: la batalla de Trafalgar (1805), las dos guerras mundiales, el Tratado de Versalles, el Risorgimento y la Guerra Fría conviven con Japón, China, Corea y la India. La mirada es global, no estrictamente europea."
+        ],
+        [
+          "¿Puedo repetir el quiz y cambia el orden?",
+          "El orden de las opciones es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo indica la opción correcta y una explicación de una línea para cada pregunta."
+        ]
+      ],
+      "title": "Quiz de historia moderna — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de historia moderna: 1492, las dos guerras mundiales, la Guerra Fría, el Muro de Berlín y más. Con explicaciones."
+    },
+    "fr": {
+      "eyebrow": "Quiz d'histoire",
+      "crumb": "Histoire moderne",
+      "h1": "Quiz d'histoire moderne",
+      "intro": [
+        "L'histoire moderne est moins une liste de dates qu'une chaîne de causes : un attentat à Sarajevo, un krach boursier, un mur construit en une nuit, un traité signé dans un château. Ce quiz pose quinze questions sur cette chaîne, de l'arrivée de Colomb aux Caraïbes en 1492 aux dirigeants et conflits du XXe siècle, et chacune tient à une année, un lieu ou une personne précise.",
+        "Les deux guerres mondiales sont traitées en entier : l'assassinat de l'archiduc François-Ferdinand en 1914, le traité de Versailles en 1919 et la capitulation de l'Allemagne le 8 mai 1945. Au-delà de l'Europe, vous croiserez la restauration Meiji de 1868 au Japon, la révolte des Taiping en Chine et son chef Hong Xiuquan, la guerre de Corée (1950–1953), la résistance non violente de Gandhi pour l'indépendance indienne et la guerre froide entre les États-Unis et l'Union soviétique.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour remettre la séquence en ordre. L'ordre des options est fixe pour que les résultats restent comparables, et les explications donnent le contexte qui fait tenir une date ou un nom."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont de 1492 à 1991 et traversent l'Europe, les Amériques, l'Asie de l'Est et l'Asie du Sud. Les unes demandent une année, les autres un pays, un dirigeant ou un traité : le quiz évalue donc la chronologie, la géographie et les causes, plus qu'un seul type de savoir.",
+        "Plusieurs fils reviennent : deux questions sur la révolte des Taiping, deux sur les origines et le règlement de la Première Guerre mondiale, et une paire sur la guerre froide qui relie le mur de Berlin de 1961 à l'affrontement entre les États-Unis et l'Union soviétique."
+      ],
+      "covers": [
+        "Tournants : Colomb en 1492, la bataille de Trafalgar en 1805 et le krach de 1929 qui ouvre la Grande Dépression",
+        "La Première Guerre mondiale : l'attentat de Sarajevo, le jeu des alliances de 1914–1918 et le traité de Versailles",
+        "La Seconde Guerre mondiale et l'après-guerre : la capitulation en Europe en 1945, le mur de Berlin en 1961 et Walter Ulbricht",
+        "L'Asie en mutation : la restauration Meiji, la révolte des Taiping de Hong Xiuquan, la guerre de Corée et l'Inde de Gandhi",
+        "Mouvements et idées : le Risorgimento italien, les superpuissances de la guerre froide et l'indépendance indienne de 1947"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il apprendre toutes les dates par cœur ?",
+          "Non. La plupart des questions donnent la date et demandent le pays, le dirigeant ou l'événement : la révolte des Taiping (1850–1864) s'est déroulée en Chine, et le mur de Berlin a été bâti en 1961 sous Walter Ulbricht. Seules quelques-unes demandent l'année directement, comme 1492 et 1945."
+        ],
+        [
+          "Pourquoi deux questions sur la révolte des Taiping ?",
+          "L'une demande où le conflit a eu lieu (la Chine), l'autre qui l'a dirigé (Hong Xiuquan). Ce fut l'un des conflits les plus meurtriers de l'histoire, avec 20 à 30 millions de morts estimés, et le quiz ne le traite pas comme une simple note de bas de page."
+        ],
+        [
+          "Quelle place est donnée à l'histoire européenne ?",
+          "Une grande place, mais pas exclusive : la bataille de Trafalgar (1805), les deux guerres mondiales, le traité de Versailles, le Risorgimento et la guerre froide voisinent avec le Japon, la Chine, la Corée et l'Inde. Le regard est mondial, pas seulement européen."
+        ],
+        [
+          "Puis-je rejouer le quiz et l'ordre change-t-il ?",
+          "L'ordre des options est fixe pour que le quiz reste reproductible, mais vous pouvez le refaire autant de fois que vous le souhaitez. Le corrigé ci-dessous indique la bonne option et une explication d'une ligne pour chaque question."
+        ]
+      ],
+      "title": "Quiz d'histoire moderne — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions d'histoire moderne : 1492, les deux guerres mondiales, la guerre froide, le mur de Berlin et plus, avec explications."
+    },
+    "zh": {
+      "eyebrow": "历史测验",
+      "crumb": "世界近现代史",
+      "h1": "世界近现代史测验",
+      "intro": [
+        "近现代史与其说是一串年份，不如说是一条因果链：萨拉热窝的一次刺杀、一场股市崩盘、一夜之间筑起的墙、在一座宫殿里签下的条约。这份测验用十五道题追问这条链，从1492年哥伦布抵达加勒比，到二十世纪的领袖与冲突，每一题都落在具体的年份、地点或人物上。",
+        "两次世界大战是重头：1914年斐迪南大公遇刺、1919年《凡尔赛条约》、1945年5月8日德国投降。走出欧洲，你还会遇到1868年日本的明治维新、中国的太平天国运动及其领袖洪秀全、1950至1953年的朝鲜战争、甘地领导的印度非暴力独立运动，以及美国与苏联之间的冷战。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——答一遍看分数，再答一遍把时间线理顺。选项顺序固定，方便对照成绩；解析会补上让年份或人名真正立得住的背景。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从1492年延伸到1991年，横跨欧洲、美洲、东亚与南亚。有的问年份，有的问国家、领袖或条约，所以测验考的是时间顺序、地理与因果关系，而不只是单一类事实。",
+        "有几条线索反复出现：两道关于太平天国运动的题、两道关于第一次世界大战起因与收尾的题，还有一组关于冷战的题，把1961年的柏林墙与美苏对峙连在一起。"
+      ],
+      "covers": [
+        "转折点：1492年的哥伦布、1805年的特拉法加海战，以及引发大萧条的1929年股灾",
+        "第一次世界大战：萨拉热窝刺杀、1914至1918年的同盟体系与《凡尔赛条约》",
+        "第二次世界大战及其后：1945年欧洲战场的投降、1961年的柏林墙与瓦尔特·乌布利希",
+        "亚洲的剧变：日本明治维新、洪秀全领导的太平天国运动、朝鲜战争与甘地的印度",
+        "运动与思潮：意大利的统一运动、冷战两极与1947年印度独立之路"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要背下所有年份吗？",
+          "不需要。多数题目给出年份，问的是国家、人物或事件：太平天国运动（1850至1864年）发生在中国，柏林墙于1961年在乌布利希主政时修建。只有少数题直接问年份，比如1492年和1945年。"
+        ],
+        [
+          "为什么有两道关于太平天国运动的题？",
+          "一道问这场冲突发生在哪里（中国），另一道问由谁领导（洪秀全）。它是历史上死亡人数最多的冲突之一，估计有两千万至三千万人死亡，所以测验没有把它当成脚注。"
+        ],
+        [
+          "欧洲史占多大比重？",
+          "比重不小，但并非只有欧洲：1805年的特拉法加海战、两次世界大战、《凡尔赛条约》、意大利统一运动与冷战，和日本、中国、朝鲜、印度并置。视角是全球的，而非单纯的欧洲史。"
+        ],
+        [
+          "可以重玩吗？题目顺序会变吗？",
+          "选项顺序固定，以保证测验可复现；但你可以想玩几次就玩几次。下方答案会列出每题的正确选项和一行解析。"
+        ]
+      ],
+      "title": "世界近现代史测验 — {n} 道题附答案",
+      "desc": "{n} 道历史题：1492年、两次世界大战、冷战、柏林墙与明治维新等重大事件，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "歴史クイズ",
+      "crumb": "近現代史",
+      "h1": "近現代史クイズ",
+      "intro": [
+        "近現代史は年号の一覧というより、原因の連鎖です。サラエボでの暗殺、株価の暴落、一夜のうちに築かれた壁、宮殿で交わされた条約。このクイズは十五の問いでその連鎖をたどります。1492年にコロンブスがカリブ海に到達したところから、二十世紀の指導者と紛争まで。どの問題も、特定の年、場所、人物に結びついています。",
+        "二つの世界大戦は全体を通して出題されます。1914年のフェルディナント大公暗殺、1919年のヴェルサイユ条約、1945年5月8日のドイツ降伏。ヨーロッパの外にも、1868年の日本の明治維新、中国の太平天国の乱とその指導者洪秀全、1950年から1953年の朝鮮戦争、ガンディーの非暴力によるインド独立運動、アメリカ合衆国とソビエト連邦の冷戦が並びます。",
+        "すべての解答に短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦も無制限。一度目は得点のために、二度目は流れを整理するために。選択肢の順は固定なので結果を比べやすく、解説には年号や人名を定着させる背景が添えられています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "設問は1492年から1991年まで、ヨーロッパ、アメリカ大陸、東アジア、南アジアにまたがります。年を尋ねるものもあれば、国、指導者、条約を尋ねるものもあり、年表・地理・因果関係をまとめて確かめます。",
+        "いくつかの糸が繰り返し現れます。太平天国の乱に関する二問、第一次世界大戦の勃発と決着に関する二問、そして1961年のベルリンの壁と米ソ対立を結ぶ冷戦の一対です。"
+      ],
+      "covers": [
+        "転換点：1492年のコロンブス、1805年のトラファルガーの海戦、大恐慌を招いた1929年の株価暴落",
+        "第一次世界大戦：サラエボ事件、1914年から1918年の同盟関係、ヴェルサイユ条約",
+        "第二次世界大戦とその後：1945年のヨーロッパでの降伏、1961年のベルリンの壁とヴァルター・ウルブリヒト",
+        "激動のアジア：明治維新、洪秀全が率いた太平天国の乱、朝鮮戦争、ガンディーのインド",
+        "運動と思想：イタリアのリソルジメント、冷戦の二超大国、1947年のインド独立への道"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "年号をすべて暗記する必要がありますか？",
+          "いいえ。ほとんどの問題は年を示したうえで、国や人物、出来事を尋ねます。太平天国の乱（1850年から1864年）は中国で起こり、ベルリンの壁は1961年にウルブリヒトのもとで築かれました。年そのものを問うのは、1492年や1945年などごく一部です。"
+        ],
+        [
+          "なぜ太平天国の乱の問題が二つあるのですか？",
+          "一つはどこで起きたか（中国）、もう一つは誰が率いたか（洪秀全）を尋ねています。歴史上もっとも死者の多い紛争の一つで、推計二千万から三千万人が命を失ったとされ、脚注扱いにはしていません。"
+        ],
+        [
+          "ヨーロッパ史の比重はどのくらいですか？",
+          "大きいですが、ヨーロッパだけではありません。1805年のトラファルガーの海戦、二つの世界大戦、ヴェルサイユ条約、リソルジメント、冷戦が、日本、中国、朝鮮、インドと並びます。視点は欧州中心ではなく世界全体にあります。"
+        ],
+        [
+          "何度でも遊べますか？順番は変わりますか？",
+          "選択肢の順番は再現性のために固定ですが、何度でも繰り返し遊べます。下の解答一覧に、各問題の正しい選択肢と一行の解説が載っています。"
+        ]
+      ],
+      "title": "近現代史クイズ — {n}問・解答付き",
+      "desc": "近現代史の{n}問クイズ。1492年、二つの世界大戦、冷戦、ベルリンの壁、明治維新などを解説付きで。"
+    }
+  }
+}

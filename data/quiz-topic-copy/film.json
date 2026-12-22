@@ -1,0 +1,263 @@
+{
+  "slug": "film",
+  "copy": {
+    "en": {
+      "eyebrow": "Film quiz",
+      "crumb": "Film and cinema",
+      "h1": "Film Trivia Quiz",
+      "intro": [
+        "Film trivia is really a test of memory — who said that line, who stood behind the camera, which invented place became as familiar as a real one. This quiz asks fifteen questions across a century of cinema, from Casablanca and The Godfather to Black Panther and Spirited Away, and keeps the facts precise: a title, a director, an actor, a fictional nation.",
+        "The questions mix blockbusters and art-house landmarks. You will name the actor behind Jack Sparrow, place 'I'll be back' and 'Here's looking at you, kid', identify Wakanda and Tatooine, and credit Steven Spielberg, Francis Ford Coppola and Krzysztof Kieślowski with the right films. A few ask for less obvious knowledge, such as which actor appears most often in Christopher Nolan's films.",
+        "Every answer comes with a short explanation and the full key sits below the game. No account, no timer and no limit on retries — play once for the score, then again for the details. The order of options is fixed so results stay comparable, and the explanations tell you the year, the studio or the collaborator that makes each answer click."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The fifteen questions range from 1942 to the present day and from Hollywood studio pictures to Japanese animation, Spanish-Mexican surrealism and Polish art cinema. Instead of asking for plot summaries, they test recognition: which performer, which filmmaker, which invented place.",
+        "Several questions work as pairs — two catchphrases, two directors with distinctive careers, two actors who became inseparable from a role. That pattern rewards people who remember films as scenes and voices rather than as lists of dates."
+      ],
+      "covers": [
+        "Robert Downey Jr. as Iron Man, Johnny Depp as Jack Sparrow and Wakanda in Black Panther",
+        "Catchphrases: 'I'll be back' in The Terminator and 'Here's looking at you, kid' in Casablanca",
+        "Directors: Steven Spielberg's Jurassic Park, Francis Ford Coppola's The Godfather and Apocalypse Now",
+        "Craft and loyalty: Michael Caine's six Christopher Nolan films, Anthony Hopkins as Hannibal Lecter",
+        "World cinema and awards: Studio Ghibli's Spirited Away, Luis Buñuel, Krzysztof Kieślowski and Forrest Gump"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to know exact release years?",
+          "Only a few questions use years as clues — Jurassic Park (1993), Titanic (1997), The Silence of the Lambs (1991) and the 1994 Best Picture race. The rest ask you to name a person, a film or a fictional place, and each explanation gives the context."
+        ],
+        [
+          "Are these questions only about Hollywood?",
+          "No. Alongside the Marvel films, Star Wars and Casablanca, the quiz includes Studio Ghibli's Spirited Away, the Spanish-Mexican surrealist Luis Buñuel and the Polish director Krzysztof Kieślowski, so the range runs well beyond English-language studio cinema."
+        ],
+        [
+          "What kind of knowledge do the harder questions test?",
+          "Two examples: which actor has appeared in the most Christopher Nolan films (Michael Caine, with six), and which director made both The Godfather and Apocalypse Now (Francis Ford Coppola). These reward attention to careers rather than single hits."
+        ],
+        [
+          "Can I replay the quiz and does the order change?",
+          "The order of answer options is fixed so the quiz stays reproducible, but you can retake it as often as you like. The answer key below lists the correct option and a one-line explanation for every question."
+        ]
+      ],
+      "title": "Film Quiz — {n} Questions on Movies, Actors and Directors",
+      "desc": "A {n}-question film quiz on actors, directors and movie quotes — Iron Man, Titanic, Jurassic Park, Star Wars and more, with every answer explained."
+    },
+    "de": {
+      "eyebrow": "Film-Quiz",
+      "crumb": "Film und Kino",
+      "h1": "Film-Quiz",
+      "intro": [
+        "Filmwissen ist im Kern ein Test der Erinnerung: Wer hat diesen Satz gesagt, wer stand hinter der Kamera, welcher erfundene Ort wirkt vertrauter als manche echte Stadt? Dieses Quiz stellt fünfzehn Fragen aus einem Jahrhundert Kino, von Casablanca und Der Pate bis Black Panther und Chihiros Reise ins Zauberland, und bleibt bei den Fakten: ein Titel, ein Regisseur, ein Schauspieler, eine erfundene Nation.",
+        "Die Fragen mischen Publikumshits und Autorenfilm. Sie nennen den Darsteller hinter Jack Sparrow, ordnen die Sätze „I'll be back“ und „Here's looking at you, kid“ dem richtigen Film zu, erkennen Wakanda und Tatooine und verbinden Steven Spielberg, Francis Ford Coppola und Krzysztof Kieślowski mit ihren Werken. Manche Fragen verlangen feinere Kenntnisse, etwa welcher Schauspieler am häufigsten in Christopher Nolans Filmen auftritt.",
+        "Jede Antwort kommt mit einer kurzen Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal für die Details. Die Reihenfolge der Optionen ist fest, damit Ergebnisse vergleichbar bleiben, und die Erklärungen nennen das Jahr, das Studio oder den Wegbegleiter, der die Antwort verständlich macht."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die fünfzehn Fragen reichen von 1942 bis in die Gegenwart und von Hollywood-Großproduktionen bis zu japanischer Animation, spanisch-mexikanischem Surrealismus und polnischem Autorenkino. Statt Handlungszusammenfassungen abzufragen, prüfen sie Wiedererkennen: welcher Darsteller, welcher Regisseur, welcher erfundene Ort.",
+        "Mehrere Fragen arbeiten als Paare — zwei Kultsätze, zwei Regisseure mit unverwechselbaren Laufbahnen, zwei Schauspieler, die mit einer Rolle verschmolzen sind. Dieses Muster belohnt alle, die Filme als Szenen und Stimmen erinnern und nicht als Jahreslisten."
+      ],
+      "covers": [
+        "Robert Downey Jr. als Iron Man, Johnny Depp als Jack Sparrow und Wakanda in Black Panther",
+        "Kultsätze: „I'll be back“ in Terminator und „Here's looking at you, kid“ in Casablanca",
+        "Regie: Steven Spielbergs Jurassic Park, Francis Ford Coppolas Der Pate und Apocalypse Now",
+        "Handwerk und Treue: Michael Caine in sechs Nolan-Filmen, Anthony Hopkins als Hannibal Lecter",
+        "Weltkino und Preise: Studio Ghiblis Chihiros Reise ins Zauberland, Luis Buñuel, Krzysztof Kieślowski und Forrest Gump"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich die genauen Erscheinungsjahre kennen?",
+          "Nur wenige Fragen nutzen Jahreszahlen als Hinweis — Jurassic Park (1993), Titanic (1997), Das Schweigen der Lämmer (1991) und das Oscar-Rennen von 1994. Die übrigen verlangen eine Person, einen Film oder einen erfundenen Ort; jede Erklärung liefert den Zusammenhang."
+        ],
+        [
+          "Geht es nur um Hollywood?",
+          "Nein. Neben den Marvel-Filmen, Star Wars und Casablanca enthält das Quiz Studio Ghiblis Chihiros Reise ins Zauberland, den spanisch-mexikanischen Surrealisten Luis Buñuel und den polnischen Regisseur Krzysztof Kieślowski — die Bandbreite reicht deutlich über die englischsprachige Filmproduktion hinaus."
+        ],
+        [
+          "Was prüfen die schwierigeren Fragen?",
+          "Zwei Beispiele: welcher Schauspieler in den meisten Filmen von Christopher Nolan aufgetreten ist (Michael Caine, in sechs) und welcher Regisseur sowohl Der Pate als auch Apocalypse Now gedreht hat (Francis Ford Coppola). Das belohnt Aufmerksamkeit für ganze Laufbahnen statt für einzelne Erfolge."
+        ],
+        [
+          "Kann ich das Quiz wiederholen, und ändert sich die Reihenfolge?",
+          "Die Reihenfolge der Antwortoptionen bleibt fest, damit das Quiz reproduzierbar ist; wiederholen können Sie es so oft Sie möchten. Der Lösungsschlüssel unten nennt bei jeder Frage die richtige Option und eine einzeilige Erklärung."
+        ]
+      ],
+      "title": "Film-Quiz — {n} Fragen zu Kino, Schauspiel und Regie",
+      "desc": "Ein {n}-Fragen-Quiz zum Film: Iron Man, Titanic, Casablanca, Jurassic Park und mehr. Zu jeder Antwort gibt es eine Erklärung."
+    },
+    "es": {
+      "eyebrow": "Quiz de cine",
+      "crumb": "Cine y películas",
+      "h1": "Quiz de cine",
+      "intro": [
+        "La trivia de cine es, en el fondo, un ejercicio de memoria: quién dijo esa frase, quién estaba detrás de la cámara, qué lugar inventado llegó a parecernos tan real como una ciudad. Este quiz plantea quince preguntas que recorren un siglo de películas, desde Casablanca y El padrino hasta Black Panther y El viaje de Chihiro, y se queda con lo preciso: un título, un director, un actor, una nación ficticia.",
+        "Las preguntas mezclan taquillazos y cine de autor. Tendrás que nombrar al actor que dio vida a Jack Sparrow, situar «I'll be back» y «Here's looking at you, kid», reconocer Wakanda y Tatooine y atribuir a Steven Spielberg, Francis Ford Coppola y Krzysztof Kieślowski la película correcta. Algunas piden un dato menos obvio, como qué actor aparece más veces en el cine de Christopher Nolan.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para los detalles. El orden de las opciones es fijo para que los resultados sean comparables, y las explicaciones aportan el año, el estudio o el colaborador que hacen encajar cada respuesta."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las quince preguntas van de 1942 a la actualidad y del gran cine de Hollywood a la animación japonesa, el surrealismo hispano-mexicano y el cine de autor polaco. En vez de pedir resúmenes de argumento, ponen a prueba el reconocimiento: qué intérprete, qué cineasta, qué lugar inventado.",
+        "Varias preguntas funcionan por parejas: dos frases célebres, dos directores con carreras inconfundibles, dos actores que se fundieron con un personaje. Ese patrón premia a quien recuerda las películas como escenas y voces, no como listas de fechas."
+      ],
+      "covers": [
+        "Robert Downey Jr. como Iron Man, Johnny Depp como Jack Sparrow y Wakanda en Black Panther",
+        "Frases célebres: «I'll be back» en Terminator y «Here's looking at you, kid» en Casablanca",
+        "Directores: Jurassic Park de Steven Spielberg, El padrino y Apocalypse Now de Francis Ford Coppola",
+        "Oficio y fidelidad: Michael Caine en seis películas de Nolan, Anthony Hopkins como Hannibal Lecter",
+        "Cine del mundo y premios: El viaje de Chihiro de Studio Ghibli, Luis Buñuel, Krzysztof Kieślowski y Forrest Gump"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta saberse los años exactos de estreno?",
+          "Solo unas pocas preguntas usan el año como pista: Jurassic Park (1993), Titanic (1997), El silencio de los corderos (1991) y la carrera por el Óscar de 1994. El resto pide un nombre, una película o un lugar ficticio, y cada explicación da el contexto."
+        ],
+        [
+          "¿Son preguntas solo sobre Hollywood?",
+          "No. Junto a las películas de Marvel, Star Wars y Casablanca aparecen El viaje de Chihiro de Studio Ghibli, el surrealista hispano-mexicano Luis Buñuel y el director polaco Krzysztof Kieślowski: el abanico supera con mucho el cine estadounidense."
+        ],
+        [
+          "¿Qué tipo de conocimiento exigen las preguntas difíciles?",
+          "Dos ejemplos: qué actor ha trabajado más veces con Christopher Nolan (Michael Caine, en seis películas) y qué director rodó El padrino y Apocalypse Now (Francis Ford Coppola). Premian la atención a una trayectoria completa, no a un solo éxito."
+        ],
+        [
+          "¿Puedo repetir el quiz y cambia el orden?",
+          "El orden de las opciones es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo indica la opción correcta y una explicación de una línea para cada pregunta."
+        ]
+      ],
+      "title": "Quiz de cine — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre cine: Iron Man, Titanic, Casablanca, Jurassic Park y más. Todas las respuestas, explicadas."
+    },
+    "fr": {
+      "eyebrow": "Quiz cinéma",
+      "crumb": "Cinéma",
+      "h1": "Quiz cinéma",
+      "intro": [
+        "La culture ciné, c'est d'abord une affaire de mémoire : qui a prononcé cette réplique, qui se tenait derrière la caméra, quel lieu inventé est devenu aussi familier qu'une vraie ville. Ce quiz pose quinze questions qui traversent un siècle de films, de Casablanca au Parrain jusqu'à Black Panther et Le Voyage de Chihiro, en restant précis : un titre, un réalisateur, un acteur, une nation fictive.",
+        "Les questions mêlent grandes productions et cinéma d'auteur. Il faudra nommer l'acteur derrière Jack Sparrow, rattacher « I'll be back » et « Here's looking at you, kid » au bon film, reconnaître Wakanda et Tatooine, et associer Steven Spielberg, Francis Ford Coppola et Krzysztof Kieślowski à leurs œuvres. Quelques questions demandent un savoir plus fin, comme l'acteur le plus souvent dirigé par Christopher Nolan.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour les détails. L'ordre des options est fixe pour que les résultats restent comparables, et les explications donnent l'année, le studio ou le collaborateur qui éclairent la réponse."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les quinze questions vont de 1942 à aujourd'hui, du grand cinéma hollywoodien à l'animation japonaise, au surréalisme hispano-mexicain et au cinéma d'auteur polonais. Plutôt que de résumer des intrigues, elles testent la reconnaissance : quel interprète, quel cinéaste, quel lieu inventé.",
+        "Plusieurs questions fonctionnent par paires : deux répliques cultes, deux réalisateurs aux carrières très reconnaissables, deux acteurs devenus inséparables d'un rôle. Ce dispositif récompense ceux qui se souviennent des films comme d'une suite de scènes et de voix, non comme d'une liste de dates."
+      ],
+      "covers": [
+        "Robert Downey Jr. en Iron Man, Johnny Depp en Jack Sparrow et Wakanda dans Black Panther",
+        "Répliques cultes : « I'll be back » dans Terminator et « Here's looking at you, kid » dans Casablanca",
+        "Réalisation : Jurassic Park de Steven Spielberg, Le Parrain et Apocalypse Now de Francis Ford Coppola",
+        "Métier et fidélité : Michael Caine dans six films de Nolan, Anthony Hopkins en Hannibal Lecter",
+        "Cinéma du monde et récompenses : Le Voyage de Chihiro de Studio Ghibli, Luis Buñuel, Krzysztof Kieślowski et Forrest Gump"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il connaître les années de sortie exactes ?",
+          "Seules quelques questions s'appuient sur une année : Jurassic Park (1993), Titanic (1997), Le Silence des agneaux (1991) et la course à l'Oscar de 1994. Les autres demandent un nom, un film ou un lieu fictif, et chaque explication fournit le contexte."
+        ],
+        [
+          "Ce quiz parle-t-il uniquement de Hollywood ?",
+          "Non. À côté des films Marvel, de Star Wars et de Casablanca figurent Le Voyage de Chihiro du studio Ghibli, le surréaliste hispano-mexicain Luis Buñuel et le réalisateur polonais Krzysztof Kieślowski : l'éventail dépasse largement le cinéma américain."
+        ],
+        [
+          "Quel genre de savoir les questions difficiles exigent-elles ?",
+          "Deux exemples : quel acteur a joué le plus souvent chez Christopher Nolan (Michael Caine, dans six films) et quel réalisateur a signé Le Parrain et Apocalypse Now (Francis Ford Coppola). Elles récompensent l'attention portée à une carrière entière plutôt qu'à un seul succès."
+        ],
+        [
+          "Puis-je rejouer le quiz et l'ordre change-t-il ?",
+          "L'ordre des options est fixe pour que le quiz reste reproductible, mais vous pouvez le refaire autant de fois que vous le souhaitez. Le corrigé ci-dessous indique la bonne option et une explication d'une ligne pour chaque question."
+        ]
+      ],
+      "title": "Quiz cinéma — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le cinéma : Iron Man, Titanic, Casablanca, Jurassic Park et plus. Chaque réponse est expliquée."
+    },
+    "zh": {
+      "eyebrow": "电影测验",
+      "crumb": "电影与银幕",
+      "h1": "电影知识测验",
+      "intro": [
+        "电影常识考说到底是记性：那句台词是谁说的，摄影机后面站的是谁，哪个虚构的地名熟悉得像一座真城。这份测验用十五道题横跨百年电影，从《卡萨布兰卡》《教父》到《黑豹》《千与千寻》，只问确切的东西：一个片名、一位导演、一名演员、一个虚构国度。",
+        "题目兼顾商业大片与作者电影。你要认出杰克·斯派洛背后的演员，把两句名台词分别归给《终结者》与《卡萨布兰卡》，辨认瓦坎达与塔图因，并将史蒂文·斯皮尔伯格、弗朗西斯·福特·科波拉、克日什托夫·基耶斯洛夫斯基与各自的代表作对上号。还有几题考得更细，比如哪位演员在克里斯托弗·诺兰的电影里出现次数最多。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——答一遍看分数，再答一遍看门道。选项顺序固定，方便对照成绩；解析会补上年份、制片厂或那位常被忽略的合作者，让答案真正落定。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "十五道题从1942年延伸到当下，从好莱坞大制作走到日本动画、西班牙与墨西哥的超现实主义、波兰作者电影。它们不考剧情梗概，而考辨认：哪位演员、哪位导演、哪个虚构地点。",
+        "有几道题成对出现：两句名台词、两位风格鲜明的导演、两位与某个角色融为一体的演员。这样的结构奖励那些把电影记成场景与声音的人，而不是背年份的人。"
+      ],
+      "covers": [
+        "小罗伯特·唐尼的钢铁侠、约翰尼·德普的杰克·斯派洛，以及《黑豹》里的瓦坎达",
+        "经典台词：《终结者》的“我会回来的”与《卡萨布兰卡》的“永志不忘”",
+        "导演：史蒂文·斯皮尔伯格的《侏罗纪公园》，弗朗西斯·福特·科波拉的《教父》与《现代启示录》",
+        "手艺与默契：迈克尔·凯恩出演六部诺兰电影，安东尼·霍普金斯演绎汉尼拔·莱克特",
+        "世界电影与奖项：吉卜力工作室的《千与千寻》、路易斯·布努埃尔、克日什托夫·基耶斯洛夫斯基与《阿甘正传》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要背下准确的公映年份吗？",
+          "只有少数题目把年份当线索：《侏罗纪公园》（1993）、《泰坦尼克号》（1997）、《沉默的羔羊》（1991）以及1994年的奥斯卡最佳影片之争。其余题目问的是人名、片名或虚构地点，每条解析都会给出背景。"
+        ],
+        [
+          "这些题目只讲好莱坞吗？",
+          "不是。除了漫威电影、《星球大战》和《卡萨布兰卡》，测验还收录吉卜力工作室的《千与千寻》、西班牙裔墨西哥超现实主义导演路易斯·布努埃尔，以及波兰导演克日什托夫·基耶斯洛夫斯基，范围远超美国电影。"
+        ],
+        [
+          "较难的题目考的是什么？",
+          "举两个例子：哪位演员出演克里斯托弗·诺兰的电影最多（迈克尔·凯恩，六部），以及哪位导演同时拍过《教父》和《现代启示录》（弗朗西斯·福特·科波拉）。这类题看重对一位影人完整生涯的了解，而非单部名作。"
+        ],
+        [
+          "可以重玩吗？题目顺序会变吗？",
+          "选项顺序固定，以保证测验可复现；但你可以想玩几次就玩几次。下方答案会列出每题的正确选项和一行解析。"
+        ]
+      ],
+      "title": "电影测验 — {n} 道题附答案",
+      "desc": "{n} 道电影题：钢铁侠、泰坦尼克号、卡萨布兰卡、侏罗纪公园等，涵盖演员、导演与经典台词，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "映画クイズ",
+      "crumb": "映画・シネマ",
+      "h1": "映画雑学クイズ",
+      "intro": [
+        "映画の雑学は、結局のところ記憶のテストです。あの台詞を言ったのは誰か、カメラの後ろに立っていたのは誰か、架空の地名がなぜ本物の街のように馴染むのか。このクイズでは十五の問いで映画の一世紀をたどります。『カサブランカ』から『ゴッドファーザー』『ブラックパンサー』『千と千尋の神隠し』まで、タイトル、監督、俳優、架空の国という確かな事実だけを問います。",
+        "出題は大作と作家映画を織り交ぜています。ジャック・スパロウを演じた俳優、『ターミネーター』と『カサブランカ』の名台詞、ワカンダとタトゥイーン、そしてスティーヴン・スピルバーグ、フランシス・フォード・コッポラ、クシシュトフ・キェシロフスキと各作品の結びつきを答えていきます。クリストファー・ノーランの作品に最も多く出演した俳優など、細かい知識を問う問題もあります。",
+        "どの問題にも短い解説が付き、完全な解答はゲームの下にあります。アカウント不要、タイマーなし、再挑戦も無制限。一度目は得点のために、二度目は細部を味わうために。選択肢の順は固定なので結果を比べやすく、解説には年、スタジオ、あるいは見落としがちな常連俳優の名前が添えられています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "十五の問いは1942年から現在まで、ハリウッドの大作から日本のアニメーション、スペイン・メキシコ系のシュルレアリスム、ポーランドの作家映画へと広がります。あらすじを尋ねるのではなく、誰が演じ、誰が監督し、どの架空の場所かを識別する力を問います。",
+        "いくつかの問題は対になっています。二つの名台詞、個性の際立つ二人の監督、役柄と一体化した二人の俳優。こうした構成は、映画を年表ではなく場面と声で覚えている人に報いてくれます。"
+      ],
+      "covers": [
+        "ロバート・ダウニー・ジュニアのアイアンマン、ジョニー・デップのジャック・スパロウ、『ブラックパンサー』のワカンダ",
+        "名台詞：『ターミネーター』の「アイル・ビー・バック」と『カサブランカ』の「君の瞳に乾杯」",
+        "監督：スティーヴン・スピルバーグの『ジュラシック・パーク』、フランシス・フォード・コッポラの『ゴッドファーザー』『地獄の黙示録』",
+        "職人芸と信頼：マイケル・ケインはノーランの作品に六本出演、アンソニー・ホプキンスはハンニバル・レクター役",
+        "世界の映画と賞：スタジオジブリの『千と千尋の神隠し』、ルイス・ブニュエル、クシシュトフ・キェシロフスキ、『フォレスト・ガンプ』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "公開年を正確に覚えている必要がありますか？",
+          "年が手がかりになる問題はわずかです。『ジュラシック・パーク』（1993年）、『タイタニック』（1997年）、『羊たちの沈黙』（1991年）、そして1994年のアカデミー賞作品賞の争い。ほかは人名や作品名、架空の場所を問うもので、解説に背景が添えられています。"
+        ],
+        [
+          "ハリウッド映画だけの問題ですか？",
+          "いいえ。マーベル作品や『スター・ウォーズ』『カサブランカ』に加え、スタジオジブリの『千と千尋の神隠し』、スペイン・メキシコ系のシュルレアリスト、ルイス・ブニュエル、ポーランドの監督クシシュトフ・キェシロフスキも登場し、範囲はアメリカ映画にとどまりません。"
+        ],
+        [
+          "難しい問題はどのような知識を問いますか？",
+          "例えば二つ。クリストファー・ノーランの映画に最も多く出演した俳優（マイケル・ケイン、六本）と、『ゴッドファーザー』と『地獄の黙示録』の両方を監督した人物（フランシス・フォード・コッポラ）。単発のヒット作ではなく、キャリア全体への注意を見ています。"
+        ],
+        [
+          "何度でも遊べますか？順番は変わりますか？",
+          "選択肢の順番は再現性のために固定ですが、何度でも繰り返し遊べます。下の解答一覧に、各問題の正しい選択肢と一行の解説が載っています。"
+        ]
+      ],
+      "title": "映画クイズ — {n}問・解答付き",
+      "desc": "映画の{n}問クイズ。アイアンマン、タイタニック、カサブランカ、ジュラシック・パークなど、俳優・監督・名台詞をすべて解説付きで。"
+    }
+  }
+}

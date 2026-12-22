@@ -1,0 +1,263 @@
+{
+  "slug": "environment",
+  "copy": {
+    "en": {
+      "eyebrow": "Science quiz",
+      "crumb": "Environment",
+      "h1": "Environment Quiz",
+      "intro": [
+        "The environment is a set of connections: a gas plants absorb, a gas we exhale, a current that carries heat, a predator that keeps a forest alive. This quiz asks fifteen questions across those connections — photosynthesis, the greenhouse effect, the water cycle, coral reefs, deserts, nitrogen and the idea that humans have become a geological force. No account is needed, and each answer comes with a short explanation.",
+        "Some questions stay close to the carbon atom: plants take in carbon dioxide, humans breathe it out, and burning fossil fuels releases it into the atmosphere as the main greenhouse gas behind global warming. Others move outward to the oceans, which absorb carbon dioxide, and to the Amazon rainforest, most of which lies in Brazil. A few ask for names — the Anthropocene, biodiversity, nitrogen fixation.",
+        "The full answer key sits below the game with a one-line reason for every question, so a wrong guess still teaches something. There is no timer and no limit on retries: play once for the score, then again to see how the pieces fit. From sea otters guarding kelp forests to decomposers returning nutrients to soil, the questions stay concrete."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move through ecology, climate science, atmospheric chemistry and physical geography rather than staying in one chapter. You will meet the carbon cycle several times — from a leaf to a lung to a power station — before turning to oceans, rainforests and deserts.",
+        "Some items test a definition (keystone species, biodiversity, Anthropocene), others test a mechanism (coral bleaching, nitrogen fixation, the water cycle) or a simple fact about the air we breathe. Together they sketch how living systems recycle matter and respond to heat."
+      ],
+      "covers": [
+        "Carbon dioxide in three settings: photosynthesis in plants, cellular respiration in humans, and fossil-fuel burning",
+        "Climate and atmosphere: greenhouse gas emissions as the main cause of warming, nitrogen making up about 78% of the air",
+        "Water and oceans: the water cycle of evaporation, condensation and precipitation, plus ocean absorption of carbon dioxide",
+        "Ecosystems: sea otters as a keystone species, coral bleaching from warmer water, decomposers breaking down dead matter, nitrogen fixation",
+        "Large ideas and places: the Anthropocene, biodiversity, the Amazon rainforest in Brazil, and deserts with extreme temperature swings"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz about biology, geography or climate change?",
+          "All three. It includes photosynthesis and food webs, the water cycle and deserts, and the greenhouse gases linked to global warming, with questions drawn from ecology, atmospheric science and physical geography."
+        ],
+        [
+          "Why does carbon dioxide come up so often?",
+          "Because it links several questions: plants absorb it for photosynthesis, humans exhale it, burning fossil fuels releases it, and the oceans absorb a large share of it. One gas connects the biology and the climate questions."
+        ],
+        [
+          "What makes the sea otter a keystone species?",
+          "It eats sea urchins, which would otherwise graze down kelp forests. Removing the otter changes the whole ecosystem, which is what the term keystone species describes."
+        ],
+        [
+          "Which gases are the most abundant in the atmosphere?",
+          "Nitrogen makes up about 78 percent and oxygen roughly 21 percent. Carbon dioxide is far scarcer, but it matters for photosynthesis and for trapping heat."
+        ]
+      ],
+      "title": "Environment Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on the environment: carbon dioxide, coral bleaching, sea otters, nitrogen fixation and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Wissensquiz",
+      "crumb": "Umwelt",
+      "h1": "Umwelt-Quiz",
+      "intro": [
+        "Die Umwelt ist ein Geflecht aus Zusammenhängen: ein Gas, das Pflanzen aufnehmen, ein Gas, das wir ausatmen, eine Strömung, die Wärme trägt, ein Räuber, der einen Wald am Leben hält. Dieses Quiz stellt fünfzehn Fragen zu genau diesen Verbindungen — Fotosynthese, Treibhauseffekt, Wasserkreislauf, Korallenriffe, Wüsten, Stickstoff und die Vorstellung, dass der Mensch zur geologischen Kraft geworden ist. Kein Konto nötig, jede Antwort mit kurzer Erklärung.",
+        "Einige Fragen bleiben nah am Kohlenstoff: Pflanzen nehmen Kohlenstoffdioxid auf, Menschen atmen es aus, und die Verbrennung fossiler Brennstoffe setzt es als wichtigstes Treibhausgas frei, das die Erderwärmung antreibt. Andere führen zu den Ozeanen, die Kohlenstoffdioxid aufnehmen, und zum Amazonasregenwald, der überwiegend in Brasilien liegt. Ein paar Fragen fragen nach Begriffen — Anthropozän, Biodiversität, Stickstofffixierung.",
+        "Der vollständige Lösungsschlüssel steht unter dem Spiel, mit einer kurzen Begründung für jede Frage, sodass auch ein falscher Tipp etwas lehrt. Keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, dann noch einmal, um die Zusammenhänge zu sehen. Von Seeottern, die Kelpwälder schützen, bis zu Zersetzern, die Nährstoffe in den Boden zurückbringen, bleibt alles konkret."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen bewegen sich durch Ökologie, Klimawissenschaft, Atmosphärenchemie und physische Geographie, statt in einem Kapitel zu bleiben. Der Kohlenstoffkreislauf begegnet Ihnen mehrfach — vom Blatt über die Lunge bis zum Kraftwerk —, bevor es zu Ozeanen, Regenwald und Wüsten geht.",
+        "Manche Aufgaben prüfen einen Begriff (Schlüsselart, Biodiversität, Anthropozän), andere einen Mechanismus (Korallenbleiche, Stickstofffixierung, Wasserkreislauf) oder eine einfache Tatsache über die Luft, die wir atmen. Zusammen zeigen sie, wie lebende Systeme Stoffe kreislaufen lassen und auf Wärme reagieren."
+      ],
+      "covers": [
+        "Kohlenstoffdioxid in drei Zusammenhängen: Fotosynthese der Pflanzen, Zellatmung des Menschen, Verbrennung fossiler Brennstoffe",
+        "Klima und Atmosphäre: Treibhausgasemissionen als Hauptursache der Erwärmung, Stickstoff mit rund 78 Prozent in der Luft",
+        "Wasser und Ozeane: der Wasserkreislauf aus Verdunstung, Kondensation und Niederschlag sowie die Aufnahme von Kohlenstoffdioxid durch die Meere",
+        "Ökosysteme: Seeotter als Schlüsselart, Korallenbleiche durch wärmeres Wasser, Zersetzer beim Abbau toter Materie, Stickstofffixierung",
+        "Große Begriffe und Orte: Anthropozän, Biodiversität, der Amazonasregenwald in Brasilien und Wüsten mit extremen Temperaturschwankungen"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es um Biologie, Geographie oder Klimawandel?",
+          "Um alle drei. Es enthält Fotosynthese und Nahrungsnetze, Wasserkreislauf und Wüsten sowie die Treibhausgase, die mit der Erderwärmung verbunden sind — Fragen aus Ökologie, Atmosphärenwissenschaft und physischer Geographie."
+        ],
+        [
+          "Warum kommt Kohlenstoffdioxid so oft vor?",
+          "Weil es mehrere Fragen verbindet: Pflanzen nehmen es für die Fotosynthese auf, Menschen atmen es aus, die Verbrennung fossiler Brennstoffe setzt es frei, und die Ozeane nehmen einen großen Teil davon auf. Ein Gas verknüpft die biologischen und die klimatischen Fragen."
+        ],
+        [
+          "Was macht den Seeotter zur Schlüsselart?",
+          "Er frisst Seeigel, die sonst die Kelpwälder abweiden würden. Fällt der Otter weg, verändert sich das ganze Ökosystem — genau das beschreibt der Begriff Schlüsselart."
+        ],
+        [
+          "Welche Gase kommen in der Luft am häufigsten vor?",
+          "Stickstoff macht etwa 78 Prozent aus, Sauerstoff rund 21 Prozent. Kohlenstoffdioxid ist viel seltener, aber wichtig für die Fotosynthese und für das Festhalten von Wärme."
+        ]
+      ],
+      "title": "Umwelt-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Umwelt: Kohlenstoffdioxid, Korallenbleiche, Seeotter, Stickstoffbindung und mehr. Jede Antwort wird erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de ciencia",
+      "crumb": "Medio ambiente",
+      "h1": "Quiz del medio ambiente",
+      "intro": [
+        "El medio ambiente es una red de conexiones: un gas que las plantas absorben, un gas que exhalamos, una corriente que transporta calor, un depredador que mantiene vivo un bosque. Este quiz hace quince preguntas sobre esas conexiones: fotosíntesis, efecto invernadero, ciclo del agua, arrecifes de coral, desiertos, nitrógeno y la idea de que la humanidad se ha vuelto una fuerza geológica. Sin cuenta y con una breve explicación en cada respuesta.",
+        "Algunas preguntas giran en torno al carbono: las plantas absorben dióxido de carbono, los humanos lo exhalamos y la quema de combustibles fósiles lo libera como principal gas de efecto invernadero responsable del calentamiento global. Otras miran a los océanos, que absorben dióxido de carbono, y a la selva amazónica, en su mayor parte dentro de Brasil. Unas cuantas piden nombres: Antropoceno, biodiversidad, fijación de nitrógeno.",
+        "El solucionario completo está debajo del juego, con una razón de una línea por pregunta, para que un fallo también enseñe. Sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para ver cómo encajan las piezas. Desde las nutrias marinas que protegen los bosques de kelp hasta los descomponedores que devuelven nutrientes al suelo, todo se mantiene concreto."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas recorren ecología, ciencia del clima, química atmosférica y geografía física sin quedarse en un solo capítulo. El ciclo del carbono aparece varias veces —de la hoja al pulmón y a la central eléctrica— antes de pasar a océanos, selva y desiertos.",
+        "Algunos ítems evalúan un concepto (especie clave, biodiversidad, Antropoceno), otros un mecanismo (blanqueo de corales, fijación de nitrógeno, ciclo del agua) o un dato simple sobre el aire que respiramos. Juntos esbozan cómo los sistemas vivos reciclan materia y responden al calor."
+      ],
+      "covers": [
+        "Dióxido de carbono en tres escenarios: fotosíntesis vegetal, respiración celular humana y quema de combustibles fósiles",
+        "Clima y atmósfera: emisiones de gases de efecto invernadero como causa principal del calentamiento y nitrógeno cerca del 78 % del aire",
+        "Agua y océanos: ciclo del agua de evaporación, condensación y precipitación, más la absorción de dióxido de carbono por los mares",
+        "Ecosistemas: nutrias marinas como especie clave, blanqueo de corales por aguas más cálidas, descomponedores que degradan materia muerta, fijación de nitrógeno",
+        "Grandes ideas y lugares: Antropoceno, biodiversidad, la selva amazónica en Brasil y desiertos con cambios extremos de temperatura"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El quiz es de biología, geografía o cambio climático?",
+          "De los tres. Incluye fotosíntesis y redes tróficas, ciclo del agua y desiertos, y gases de efecto invernadero ligados al calentamiento global, con preguntas de ecología, ciencia atmosférica y geografía física."
+        ],
+        [
+          "¿Por qué aparece tanto el dióxido de carbono?",
+          "Porque conecta varias preguntas: las plantas lo absorben para la fotosíntesis, los humanos lo exhalamos, quemar combustibles fósiles lo libera y los océanos absorben buena parte. Un solo gas enlaza lo biológico y lo climático."
+        ],
+        [
+          "¿Qué hace de la nutria marina una especie clave?",
+          "Come erizos de mar, que si no arrasarían los bosques de kelp. Si la nutria desaparece, cambia todo el ecosistema; eso describe el término especie clave."
+        ],
+        [
+          "¿Qué gases son los más abundantes en la atmósfera?",
+          "El nitrógeno supone alrededor del 78 % y el oxígeno cerca del 21 %. El dióxido de carbono es mucho más escaso, pero importa para la fotosíntesis y para retener calor."
+        ]
+      ],
+      "title": "Quiz del medio ambiente — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre el medio ambiente: dióxido de carbono, blanqueo de corales, nutrias marinas, fijación de nitrógeno y más. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz science",
+      "crumb": "Environnement",
+      "h1": "Quiz sur l'environnement",
+      "intro": [
+        "L'environnement est un réseau de liens : un gaz que les plantes absorbent, un gaz que nous expirons, un courant qui transporte la chaleur, un prédateur qui maintient une forêt en vie. Ce quiz pose quinze questions sur ces liens — photosynthèse, effet de serre, cycle de l'eau, récifs coralliens, déserts, azote et l'idée que l'humanité est devenue une force géologique. Sans compte, et chaque réponse s'accompagne d'une courte explication.",
+        "Certaines questions restent près du carbone : les plantes absorbent le dioxyde de carbone, les humains l'expirent, et la combustion des énergies fossiles le libère comme principal gaz à effet de serre responsable du réchauffement. D'autres s'ouvrent aux océans, qui absorbent le dioxyde de carbone, et à la forêt amazonienne, en grande partie située au Brésil. Quelques-unes demandent des noms : anthropocène, biodiversité, fixation de l'azote.",
+        "Le corrigé complet se trouve sous le jeu, avec une raison d'une ligne par question, pour qu'une erreur apprenne quand même quelque chose. Pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour voir comment les pièces s'emboîtent. Des loutres de mer qui protègent les forêts de varech aux décomposeurs qui rendent les nutriments au sol, tout reste concret."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions traversent l'écologie, les sciences du climat, la chimie de l'atmosphère et la géographie physique sans rester dans un seul chapitre. Le cycle du carbone revient plusieurs fois — de la feuille au poumon jusqu'à la centrale — avant les océans, la forêt et les déserts.",
+        "Certains items portent sur une notion (espèce clé de voûte, biodiversité, anthropocène), d'autres sur un mécanisme (blanchissement des coraux, fixation de l'azote, cycle de l'eau) ou sur un fait simple concernant l'air que nous respirons. Ensemble, ils esquissent comment les systèmes vivants recyclent la matière et réagissent à la chaleur."
+      ],
+      "covers": [
+        "Le dioxyde de carbone dans trois contextes : photosynthèse des plantes, respiration cellulaire humaine, combustion des énergies fossiles",
+        "Climat et atmosphère : les émissions de gaz à effet de serre comme cause principale du réchauffement, l'azote pour environ 78 % de l'air",
+        "Eau et océans : le cycle de l'eau (évaporation, condensation, précipitations) et l'absorption du dioxyde de carbone par les mers",
+        "Écosystèmes : la loutre de mer comme espèce clé de voûte, le blanchissement des coraux dû à des eaux plus chaudes, les décomposeurs qui dégradent la matière morte, la fixation de l'azote",
+        "Grandes notions et lieux : anthropocène, biodiversité, la forêt amazonienne au Brésil et les déserts aux écarts de température extrêmes"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz parle-t-il de biologie, de géographie ou de changement climatique ?",
+          "Des trois. Il contient la photosynthèse et les réseaux trophiques, le cycle de l'eau et les déserts, ainsi que les gaz à effet de serre liés au réchauffement, avec des questions d'écologie, de science de l'atmosphère et de géographie physique."
+        ],
+        [
+          "Pourquoi le dioxyde de carbone revient-il si souvent ?",
+          "Parce qu'il relie plusieurs questions : les plantes l'absorbent pour la photosynthèse, les humains l'expirent, la combustion des énergies fossiles le libère et les océans en absorbent une grande part. Un seul gaz joint le biologique et le climatique."
+        ],
+        [
+          "Qu'est-ce qui fait de la loutre de mer une espèce clé de voûte ?",
+          "Elle mange les oursins, qui sinon brouteraient les forêts de varech. Sans la loutre, tout l'écosystème change : c'est exactement ce que décrit la notion d'espèce clé de voûte."
+        ],
+        [
+          "Quels gaz sont les plus abondants dans l'atmosphère ?",
+          "L'azote représente environ 78 % et l'oxygène près de 21 %. Le dioxyde de carbone est bien plus rare, mais il compte pour la photosynthèse et pour retenir la chaleur."
+        ]
+      ],
+      "title": "Quiz sur l'environnement — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur l'environnement : dioxyde de carbone, blanchissement des coraux, loutres de mer, fixation de l'azote et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "科学测验",
+      "crumb": "环境知识",
+      "h1": "环境知识测验",
+      "intro": [
+        "环境是一张彼此相连的网：植物吸收的气体、我们呼出的气体、搬运热量的水流、让森林得以存续的捕食者。这份测验围绕这些联系提出十五道题——光合作用、温室效应、水循环、珊瑚礁、沙漠、氮，以及人类已成为一种地质力量的说法。无需账号，每题都附简短解析。",
+        "有些题紧扣碳元素：植物吸收二氧化碳，人类呼出二氧化碳，燃烧化石燃料则把它释放到大气中，成为推动全球变暖的主要温室气体。另一些题转向能吸收二氧化碳的海洋，以及大部分位于巴西的亚马孙雨林。还有几道题考名词：人类世、生物多样性、固氮作用。",
+        "完整答案就在游戏下方，每题附一行理由，答错也能学到东西。没有计时，不限重试：先玩一遍看分数，再玩一遍看清各部分如何拼合。从守护海藻林的海獭到把养分还给土壤的分解者，题目都落在具体的事物上。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目横跨生态学、气候科学、大气化学与自然地理，并不局限在某一章。碳循环会反复出现——从叶片到肺，再到发电厂——之后才转向海洋、雨林与沙漠。",
+        "有些题考概念（关键物种、生物多样性、人类世），有些考机制（珊瑚白化、固氮作用、水循环），还有些考我们呼吸的空气里的简单事实。合起来，它们勾勒出生命系统如何循环物质、又如何回应热量。"
+      ],
+      "covers": [
+        "二氧化碳的三种场景：植物光合作用、人体细胞呼吸、燃烧化石燃料",
+        "气候与大气：温室气体排放是变暖的主要原因，氮约占空气的 78%",
+        "水与海洋：蒸发、凝结、降水构成的水循环，以及海洋对二氧化碳的吸收",
+        "生态系统：海獭作为关键物种、海水升温引起珊瑚白化、分解者分解死亡物质、固氮作用",
+        "大概念与地点：人类世、生物多样性、巴西的亚马孙雨林，以及温差极端的沙漠"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这是生物、地理还是气候变化测验？",
+          "三者都有。题目涉及光合作用与食物网、水循环与沙漠，以及与全球变暖相关的温室气体，内容来自生态学、大气科学和自然地理。"
+        ],
+        [
+          "为什么二氧化碳出现这么多次？",
+          "因为它串联了好几道题：植物吸收它进行光合作用，人类呼出它，燃烧化石燃料释放它，海洋也吸收其中很大一部分。这一种气体把生物题和气候题连在了一起。"
+        ],
+        [
+          "海獭为什么是关键物种？",
+          "它捕食海胆，而海胆会啃光海藻林。少了海獭，整个生态系统都会改变，这正是“关键物种”一词的含义。"
+        ],
+        [
+          "大气中含量最多的气体是哪几种？",
+          "氮约占 78%，氧约占 21%。二氧化碳要少得多，但对光合作用和留住热量都很重要。"
+        ]
+      ],
+      "title": "环境知识测验 — {n} 道题附答案",
+      "desc": "{n} 道环境知识题：二氧化碳、珊瑚白化、海獭、固氮作用等，每道题都附简短解析。"
+    },
+    "ja": {
+      "eyebrow": "科学クイズ",
+      "crumb": "環境",
+      "h1": "環境クイズ",
+      "intro": [
+        "環境はつながりの網です。植物が吸収する気体、私たちが吐き出す気体、熱を運ぶ流れ、森を生かしておく捕食者。このクイズはそうした結びつきについて十五の問いを立てます。光合成、温室効果、水の循環、サンゴ礁、砂漠、窒素、そして人類が地質学的な力になったという考え方です。アカウントは不要、どの解答にも短い解説がつきます。",
+        "いくつかの問いは炭素に寄り添います。植物は二酸化炭素を吸収し、人間はそれを吐き出し、化石燃料の燃焼は地球温暖化を進める主要な温室効果ガスとしてそれを大気に放ちます。別の問いは、二酸化炭素を吸収する海や、大部分がブラジルにあるアマゾンの熱帯雨林へ向かいます。用語を尋ねる問いもあります。人新世、生物多様性、窒素固定です。",
+        "完全な解答一覧はゲームの下にあり、一問ごとに一行の理由がつくので、外してしまった答えからも学べます。タイマーなし、挑戦回数の制限なし。まずは点数を、次は部品の組み合わせを確かめるためにもう一度。海藻の森を守るラッコから、養分を土に返す分解者まで、問いはどれも具体的です。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は生態学、気候科学、大気化学、自然地理にまたがり、一章に収まりません。炭素の循環は、葉から肺、発電所へと何度も登場したあと、海や熱帯雨林、砂漠へと進みます。",
+        "ある問題は概念（キーストーン種、生物多様性、人新世）を、別の問題は仕組み（サンゴの白化、窒素固定、水の循環）や、私たちが吸う空気についての単純な事実を問います。合わせると、生き物の系が物質を循環させ、熱にどう応じるかが見えてきます。"
+      ],
+      "covers": [
+        "二酸化炭素の三つの場面：植物の光合成、人間の細胞呼吸、化石燃料の燃焼",
+        "気候と大気：温暖化の主因である温室効果ガスの排出、空気の約78パーセントを占める窒素",
+        "水と海：蒸発・凝結・降水からなる水の循環、そして海による二酸化炭素の吸収",
+        "生態系：キーストーン種のラッコ、海水温の上昇によるサンゴの白化、死んだ有機物を分解する分解者、窒素固定",
+        "大きな概念と場所：人新世、生物多様性、ブラジルのアマゾンの熱帯雨林、気温差の激しい砂漠"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "生物学、地理学、気候変動のどれについてのクイズですか？",
+          "三つすべてです。光合成と食物網、水の循環と砂漠、地球温暖化に関わる温室効果ガスを含み、生態学、大気科学、自然地理から出題しています。"
+        ],
+        [
+          "なぜ二酸化炭素が何度も出てくるのですか？",
+          "複数の問いをつなぐからです。植物は光合成のために吸収し、人間は吐き出し、化石燃料の燃焼は放出し、海はその多くを吸収します。一つの気体が生物の問題と気候の問題を結んでいます。"
+        ],
+        [
+          "ラッコがキーストーン種と呼ばれる理由は？",
+          "ウニを食べるからです。ウニは海藻の森を食べ尽くしてしまう存在です。ラッコがいなくなれば生態系全体が変わる。それがキーストーン種という言葉の意味です。"
+        ],
+        [
+          "大気中に最も多い気体は何ですか？",
+          "窒素が約78パーセント、酸素がおよそ21パーセントです。二酸化炭素はずっと少ないものの、光合成と熱をためる働きの両方で重要です。"
+        ]
+      ],
+      "title": "環境クイズ — {n}問・解答付き",
+      "desc": "二酸化炭素、サンゴの白化、ラッコ、窒素固定など、環境についての{n}問。すべての解答に解説付きです。"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "literature",
+  "copy": {
+    "en": {
+      "eyebrow": "Literature quiz",
+      "crumb": "World literature",
+      "h1": "World Literature Quiz",
+      "intro": [
+        "Some novels announce themselves in a single sentence. This quiz gathers fifteen questions about the books that shaped how we read — who wrote them, how they begin, and which names belong together. You will meet Jane Austen and Charles Dickens, J.K. Rowling and George Orwell, plus voices from Nigeria, Colombia, Japan, Russia, France and Italy. No account is needed, and every answer comes with a short explanation.",
+        "Several questions work in pairs. One asks who wrote 'Things Fall Apart' and another asks which post-colonial novel Chinua Achebe wrote; 'One Hundred Years of Solitude' appears both as the answer and as the clue. Elsewhere you will match authors to novels — Frank Herbert's 'Dune', Haruki Murakami's 'Norwegian Wood', Leo Tolstoy's 'War and Peace' — and identify opening lines from Dickens and Austen.",
+        "The full answer key sits below the quiz with a one-line explanation for each question, so you can check your reasoning even when you are unsure. There is no timer and no limit on attempts: play once for the score, then replay to fix the names in your memory. Jane Eyre, Sherlock Holmes, Dante's Hell and Proust's seven volumes are all waiting in the questions."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between British and American classics, Russian and French novels, Italian epic poetry, Japanese fiction and African and Latin American writing, so the quiz is less a single canon than a set of conversations across languages and centuries.",
+        "Two angles recur: recognising a famous opening line, and matching an author to a title or a title to its author. The pairs are deliberate — knowing that Achebe wrote 'Things Fall Apart' is tested once from each side."
+      ],
+      "covers": [
+        "Opening lines: Dickens's 'A Tale of Two Cities' and Austen's 'Pride and Prejudice'",
+        "Author and title: J.K. Rowling's 'Harry Potter', Frank Herbert's 'Dune', Orwell's '1984', Murakami's 'Norwegian Wood'",
+        "Austen and Brontë: 'Jane Eyre' belongs to Charlotte Brontë, not Jane Austen",
+        "World classics: Tolstoy's 'War and Peace', Dante's 'Divine Comedy', Proust's 'In Search of Lost Time', Conan Doyle's Sherlock Holmes",
+        "Post-colonial and magical realism: Achebe's 'Things Fall Apart' and García Márquez's 'One Hundred Years of Solitude'"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Does this quiz only cover English-language novels?",
+          "No. Alongside Rowling, Dickens, Austen, Orwell and Frank Herbert, it includes Tolstoy's 'War and Peace', Dante's 'Divine Comedy', Proust's 'In Search of Lost Time', Murakami's 'Norwegian Wood', Achebe's 'Things Fall Apart' and García Márquez's 'One Hundred Years of Solitude'."
+        ],
+        [
+          "Do I have to memorise famous first lines?",
+          "No. When a question quotes an opening line, the line itself is in the prompt, so you can reason from the quoted words to 'A Tale of Two Cities' or 'Pride and Prejudice'."
+        ],
+        [
+          "Why does 'Jane Eyre' appear in a question about Jane Austen?",
+          "As the wrong option. 'Jane Eyre' was written by Charlotte Brontë, while Austen wrote 'Pride and Prejudice', 'Sense and Sensibility' and 'Emma'."
+        ],
+        [
+          "Why do some titles appear twice?",
+          "To test both directions of recognition. 'Things Fall Apart' is asked first as a novel by Chinua Achebe and later as his title, and 'One Hundred Years of Solitude' appears as both an answer and a clue."
+        ]
+      ],
+      "title": "World Literature Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on world literature: Harry Potter, Pride and Prejudice, 1984, War and Peace and more. Every answer is explained."
+    },
+    "de": {
+      "eyebrow": "Literatur-Quiz",
+      "crumb": "Weltliteratur",
+      "h1": "Quiz zur Weltliteratur",
+      "intro": [
+        "Manche Romane kündigen sich mit einem einzigen Satz an. Dieses Quiz versammelt fünfzehn Fragen zu Büchern, die unser Lesen geprägt haben: wer sie geschrieben hat, wie sie beginnen und welche Namen zusammengehören. Sie begegnen Jane Austen und Charles Dickens, J.K. Rowling und George Orwell sowie Stimmen aus Nigeria, Kolumbien, Japan, Russland, Frankreich und Italien. Kein Konto nötig, jede Antwort wird kurz erklärt.",
+        "Mehrere Fragen arbeiten im Doppel: Die eine fragt, wer 'Things Fall Apart' geschrieben hat, die andere, welchen postkolonialen Roman Chinua Achebe verfasste. 'One Hundred Years of Solitude' erscheint einmal als Antwort und einmal als Hinweis. Dazu kommen Zuordnungen von Autor und Werk — Frank Herberts 'Dune', Haruki Murakamis 'Norwegian Wood', Leo Tolstoys 'War and Peace' — sowie berühmte Anfangssätze von Dickens und Austen.",
+        "Der vollständige Lösungsschlüssel steht unter dem Quiz, mit einer kurzen Erklärung zu jeder Frage, sodass Sie Ihren Gedankengang prüfen können, auch wenn Sie unsicher sind. Keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, dann noch einmal, um die Namen zu festigen. Jane Eyre, Sherlock Holmes, Dantes Hölle und Prousts sieben Bände warten auf Sie."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wechseln zwischen britischen und amerikanischen Klassikern, russischen und französischen Romanen, italienischer Versdichtung, japanischer Erzählkunst sowie afrikanischer und lateinamerikanischer Literatur. So ist das Quiz weniger ein einziger Kanon als ein Gespräch über Sprachen und Jahrhunderte hinweg.",
+        "Zwei Blickwinkel kehren wieder: einen berühmten Anfangssatz erkennen und Autor und Titel einander zuordnen. Die Paare sind Absicht — dass Achebe 'Things Fall Apart' schrieb, wird einmal von jeder Seite geprüft."
+      ],
+      "covers": [
+        "Anfangssätze: Dickens' 'A Tale of Two Cities' und Austens 'Pride and Prejudice'",
+        "Autor und Werk: J.K. Rowlings 'Harry Potter', Frank Herberts 'Dune', Orwells '1984', Murakamis 'Norwegian Wood'",
+        "Austen und Brontë: 'Jane Eyre' stammt von Charlotte Brontë, nicht von Jane Austen",
+        "Weltklassiker: Tolstoys 'War and Peace', Dantes 'Divine Comedy', Prousts 'In Search of Lost Time', Conan Doyles Sherlock Holmes",
+        "Postkoloniale Literatur und magischer Realismus: Achebes 'Things Fall Apart' und García Márquez' 'One Hundred Years of Solitude'"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es hier nur um englischsprachige Romane?",
+          "Nein. Neben Rowling, Dickens, Austen, Orwell und Frank Herbert enthält das Quiz Tolstoys 'War and Peace', Dantes 'Divine Comedy', Prousts 'In Search of Lost Time', Murakamis 'Norwegian Wood', Achebes 'Things Fall Apart' und García Márquez' 'One Hundred Years of Solitude'."
+        ],
+        [
+          "Muss ich berühmte Anfangssätze auswendig kennen?",
+          "Nein. Wenn eine Frage einen Anfangssatz zitiert, steht das Zitat selbst in der Aufgabe. Aus der Formulierung im Zitat lässt sich auf 'A Tale of Two Cities' oder 'Pride and Prejudice' schließen."
+        ],
+        [
+          "Warum taucht 'Jane Eyre' in einer Frage zu Jane Austen auf?",
+          "Als falsche Option. 'Jane Eyre' wurde von Charlotte Brontë geschrieben; Austen verfasste 'Pride and Prejudice', 'Sense and Sensibility' und 'Emma'."
+        ],
+        [
+          "Warum kommen manche Titel zweimal vor?",
+          "Weil in beide Richtungen gefragt wird. 'Things Fall Apart' ist einmal der gesuchte Roman von Chinua Achebe und einmal die Antwort auf die Frage nach seinem Autor; 'One Hundred Years of Solitude' erscheint ebenso als Antwort und als Hinweis."
+        ]
+      ],
+      "title": "Quiz zur Weltliteratur — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Weltliteratur: Harry Potter, Stolz und Vorurteil, 1984, Krieg und Frieden und mehr. Zu jeder Frage eine kurze Erklärung."
+    },
+    "es": {
+      "eyebrow": "Quiz de literatura",
+      "crumb": "Literatura universal",
+      "h1": "Quiz de literatura universal",
+      "intro": [
+        "Algunas novelas se anuncian con una sola frase. Este quiz reúne quince preguntas sobre libros que marcaron nuestra forma de leer: quién los escribió, cómo empiezan y qué nombres van juntos. Pasarás por Jane Austen y Charles Dickens, J.K. Rowling y George Orwell, y también por voces de Nigeria, Colombia, Japón, Rusia, Francia e Italia. No hace falta cuenta y cada respuesta trae una breve explicación.",
+        "Varias preguntas funcionan por parejas. Una pregunta quién escribió 'Things Fall Apart' y otra qué novela poscolonial escribió Chinua Achebe; 'One Hundred Years of Solitude' aparece como respuesta y como pista. También emparejarás autores y obras —'Dune' de Frank Herbert, 'Norwegian Wood' de Haruki Murakami, 'War and Peace' de Leo Tolstoy— y reconocerás frases iniciales de Dickens y Austen.",
+        "El solucionario completo está debajo del juego, con una explicación de una línea por pregunta, para que revises tu razonamiento aunque dudes. Sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para fijar los nombres. Jane Eyre, Sherlock Holmes, el infierno de Dante y los siete volúmenes de Proust te esperan entre las preguntas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van de los clásicos británicos y estadounidenses a la novela rusa y francesa, la poesía épica italiana, la narrativa japonesa y la escritura africana y latinoamericana. Más que un canon único, el quiz propone una conversación entre lenguas y siglos.",
+        "Se repiten dos enfoques: reconocer una frase inicial famosa y relacionar autor y título en ambos sentidos. Los pares son intencionados: que Achebe escribió 'Things Fall Apart' se comprueba una vez desde cada lado."
+      ],
+      "covers": [
+        "Frases iniciales: 'A Tale of Two Cities' de Dickens y 'Pride and Prejudice' de Austen",
+        "Autor y obra: 'Harry Potter' de J.K. Rowling, 'Dune' de Frank Herbert, '1984' de Orwell, 'Norwegian Wood' de Murakami",
+        "Austen y Brontë: 'Jane Eyre' es de Charlotte Brontë, no de Jane Austen",
+        "Clásicos universales: 'War and Peace' de Tolstoy, la 'Divine Comedy' de Dante, 'In Search of Lost Time' de Proust, Sherlock Holmes de Conan Doyle",
+        "Poscolonialismo y realismo mágico: 'Things Fall Apart' de Achebe y 'One Hundred Years of Solitude' de García Márquez"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El quiz trata solo de novelas en inglés?",
+          "No. Junto a Rowling, Dickens, Austen, Orwell y Frank Herbert aparecen 'War and Peace' de Tolstoy, la 'Divine Comedy' de Dante, 'In Search of Lost Time' de Proust, 'Norwegian Wood' de Murakami, 'Things Fall Apart' de Achebe y 'One Hundred Years of Solitude' de García Márquez."
+        ],
+        [
+          "¿Hay que saberse frases iniciales famosas?",
+          "No. Cuando una pregunta cita una frase inicial, la frase está en el propio enunciado, así que puedes razonar a partir del texto citado hasta 'A Tale of Two Cities' o 'Pride and Prejudice'."
+        ],
+        [
+          "¿Por qué aparece 'Jane Eyre' en una pregunta sobre Jane Austen?",
+          "Como opción incorrecta. 'Jane Eyre' la escribió Charlotte Brontë; Austen es autora de 'Pride and Prejudice', 'Sense and Sensibility' y 'Emma'."
+        ],
+        [
+          "¿Por qué aparecen algunos títulos dos veces?",
+          "Para preguntar en ambos sentidos. 'Things Fall Apart' es primero la novela de Chinua Achebe y después la respuesta sobre su autor; 'One Hundred Years of Solitude' funciona igual como respuesta y como pista."
+        ]
+      ],
+      "title": "Quiz de literatura universal — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre literatura universal: de Harry Potter a War and Peace, con Austen, Orwell y García Márquez. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz littérature",
+      "crumb": "Littérature mondiale",
+      "h1": "Quiz de littérature mondiale",
+      "intro": [
+        "Certains romans s'annoncent en une seule phrase. Ce quiz réunit quinze questions sur des livres qui ont façonné notre façon de lire : qui les a écrits, comment ils commencent et quels noms vont ensemble. Vous croiserez Jane Austen et Charles Dickens, J.K. Rowling et George Orwell, ainsi que des voix du Nigeria, de Colombie, du Japon, de Russie, de France et d'Italie. Aucun compte requis, et chaque réponse s'accompagne d'une courte explication.",
+        "Plusieurs questions vont par paires. L'une demande qui a écrit 'Things Fall Apart', l'autre quel roman postcolonial Chinua Achebe a signé ; 'One Hundred Years of Solitude' apparaît tantôt comme réponse, tantôt comme indice. Vous associerez aussi auteurs et œuvres — 'Dune' de Frank Herbert, 'Norwegian Wood' de Haruki Murakami, 'War and Peace' de Leo Tolstoy — et reconnaîtrez des incipits de Dickens et d'Austen.",
+        "Le corrigé complet se trouve sous le jeu, avec une explication d'une ligne par question, pour vérifier votre raisonnement même en cas de doute. Pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis à nouveau pour fixer les noms. Jane Eyre, Sherlock Holmes, l'enfer de Dante et les sept volumes de Proust vous attendent."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions passent des classiques britanniques et américains aux romans russes et français, à la poésie épique italienne, au récit japonais et aux écritures africaine et latino-américaine. Moins qu'un canon unique, le quiz propose une conversation entre langues et siècles.",
+        "Deux angles reviennent : reconnaître un incipit célèbre et relier auteur et titre dans les deux sens. Les paires sont volontaires — le fait que Achebe ait écrit 'Things Fall Apart' est vérifié une fois de chaque côté."
+      ],
+      "covers": [
+        "Incipits : 'A Tale of Two Cities' de Dickens et 'Pride and Prejudice' d'Austen",
+        "Auteur et œuvre : 'Harry Potter' de J.K. Rowling, 'Dune' de Frank Herbert, '1984' d'Orwell, 'Norwegian Wood' de Murakami",
+        "Austen et Brontë : 'Jane Eyre' est de Charlotte Brontë, pas de Jane Austen",
+        "Classiques mondiaux : 'War and Peace' de Tolstoy, la 'Divine Comedy' de Dante, 'In Search of Lost Time' de Proust, Sherlock Holmes de Conan Doyle",
+        "Postcolonialisme et réalisme magique : 'Things Fall Apart' d'Achebe et 'One Hundred Years of Solitude' de García Márquez"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Le quiz ne parle-t-il que de romans anglophones ?",
+          "Non. Outre Rowling, Dickens, Austen, Orwell et Frank Herbert, il comprend 'War and Peace' de Tolstoy, la 'Divine Comedy' de Dante, 'In Search of Lost Time' de Proust, 'Norwegian Wood' de Murakami, 'Things Fall Apart' d'Achebe et 'One Hundred Years of Solitude' de García Márquez."
+        ],
+        [
+          "Faut-il connaître par cœur des incipits célèbres ?",
+          "Non. Lorsqu'une question cite un incipit, la phrase figure dans l'énoncé : vous pouvez raisonner à partir du texte cité pour trouver 'A Tale of Two Cities' ou 'Pride and Prejudice'."
+        ],
+        [
+          "Pourquoi 'Jane Eyre' apparaît-il dans une question sur Jane Austen ?",
+          "Comme mauvaise réponse. 'Jane Eyre' a été écrit par Charlotte Brontë ; Austen est l'autrice de 'Pride and Prejudice', 'Sense and Sensibility' et 'Emma'."
+        ],
+        [
+          "Pourquoi certains titres reviennent-ils deux fois ?",
+          "Pour interroger dans les deux sens. 'Things Fall Apart' est d'abord le roman de Chinua Achebe puis la réponse à une question sur son auteur ; 'One Hundred Years of Solitude' sert aussi de réponse et d'indice."
+        ]
+      ],
+      "title": "Quiz de littérature mondiale — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur la littérature mondiale : Harry Potter, Austen, Orwell, Tolstoy et plus. Chaque réponse est expliquée."
+    },
+    "zh": {
+      "eyebrow": "文学测验",
+      "crumb": "世界文学",
+      "h1": "世界文学测验",
+      "intro": [
+        "有些小说只用一句话就亮明身份。这份测验收录十五道题，围绕塑造我们阅读方式的经典：作者是谁、开篇怎么起笔、哪些名字本该放在一起。你会遇到简·奥斯汀与查尔斯·狄更斯、J.K. 罗琳与乔治·奥威尔，也会读到来自尼日利亚、哥伦比亚、日本、俄罗斯、法国和意大利的声音。无需账号，每题都附简短解析。",
+        "有几道题成对出现：一道问《瓦解》的作者，另一道问阿切贝写了哪部后殖民小说；《百年孤独》既是答案，也在另一题里充当线索。你还要把作者与作品对上号——弗兰克·赫伯特的《沙丘》、村上春树的《挪威的森林》、列夫·托尔斯泰的《战争与和平》——并辨认狄更斯与奥斯汀的著名开篇。",
+        "完整答案在测验下方，每题附一行解析，即使拿不准也能核对思路。没有计时，不限重试：先玩一遍看分数，再玩一遍把名字记牢。《简·爱》、福尔摩斯、但丁的地狱和普鲁斯特的七卷长河，都在题目里等你。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目横跨英美经典、俄法小说、意大利史诗、日本小说以及非洲与拉美文学，与其说是一份单一正典，不如说是一场跨越语言与世纪的对话。",
+        "两个角度反复出现：认出著名开篇，以及在作者与书名之间双向配对。成对设计是有意的——阿切贝写了《瓦解》，会从两个方向各考一次。"
+      ],
+      "covers": [
+        "著名开篇：狄更斯的《双城记》与奥斯汀的《傲慢与偏见》",
+        "作者与作品：J.K. 罗琳的《哈利·波特》、弗兰克·赫伯特的《沙丘》、奥威尔的《一九八四》、村上春树的《挪威的森林》",
+        "奥斯汀与勃朗特：《简·爱》的作者是夏洛蒂·勃朗特，而非简·奥斯汀",
+        "世界经典：托尔斯泰的《战争与和平》、但丁的《神曲》、普鲁斯特的《追忆似水年华》、柯南·道尔的福尔摩斯",
+        "后殖民与魔幻现实主义：阿切贝的《瓦解》与加西亚·马尔克斯的《百年孤独》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只考英语小说吗？",
+          "不是。除了罗琳、狄更斯、奥斯汀、奥威尔和弗兰克·赫伯特，还收录托尔斯泰的《战争与和平》、但丁的《神曲》、普鲁斯特的《追忆似水年华》、村上春树的《挪威的森林》、阿切贝的《瓦解》和加西亚·马尔克斯的《百年孤独》。"
+        ],
+        [
+          "需要背下著名开篇吗？",
+          "不需要。题目引用开篇时，原句就写在题干里，你可以从引文本身推断出《双城记》或《傲慢与偏见》。"
+        ],
+        [
+          "为什么考简·奥斯汀的题里会出现《简·爱》？",
+          "它是错误选项。《简·爱》出自夏洛蒂·勃朗特之手；奥斯汀写的是《傲慢与偏见》《理智与情感》和《爱玛》。"
+        ],
+        [
+          "为什么有些书会出现两次？",
+          "为了双向考查。《瓦解》先作为阿切贝的小说被问作者，后来又作为“阿切贝写了哪部小说”的答案；《百年孤独》同样既当答案又当线索。"
+        ]
+      ],
+      "title": "世界文学测验 — {n} 道题附答案",
+      "desc": "{n} 道世界文学题：从《哈利·波特》《傲慢与偏见》到《一九八四》《战争与和平》，每道题都附简短解析。"
+    },
+    "ja": {
+      "eyebrow": "文学クイズ",
+      "crumb": "世界文学",
+      "h1": "世界文学クイズ",
+      "intro": [
+        "一文で自らを名乗る小説があります。このクイズは、私たちの読み方を形づくった本にまつわる十五の問いを集めました。誰が書いたのか、どう始まるのか、どの名前とどの名前が結びつくのか。ジェーン・オースティンとチャールズ・ディケンズ、J・K・ローリングとジョージ・オーウェル、さらにナイジェリア、コロンビア、日本、ロシア、フランス、イタリアの声が登場します。アカウントは不要、どの解答にも短い解説がつきます。",
+        "いくつかの問いは対になっています。ある問いは『崩れゆく絆』の作者を尋ね、別の問いはチヌア・アチェベが書いたポストコロニアル小説を尋ねます。『百年の孤独』は答えとしても手がかりとしても現れます。フランク・ハーバートの『デューン』、村上春樹の『ノルウェイの森』、レフ・トルストイの『戦争と平和』といった作者と作品の照合、ディケンズとオースティンの有名な書き出しの識別も出題されます。",
+        "完全な解答一覧はクイズの下にあり、一問ごとに一行の解説がつくので、自信がないときも自分の考えを確かめられます。タイマーなし、挑戦回数の制限なし。まずは点数を、次は名前を覚えるためにもう一度。『ジェーン・エア』、シャーロック・ホームズ、ダンテの『神曲』の地獄、プルーストの七巻が問題の中で待っています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は英米の古典からロシア・フランス小説、イタリアの叙事詩、日本の小説、アフリカとラテンアメリカの文学へと広がります。単一の正典というより、言語と世紀をまたぐ対話のようなクイズです。",
+        "繰り返される視点は二つ。有名な書き出しを認識すること、そして作者と作品を双方向に結びつけることです。対になる出題は意図的で、アチェベが『崩れゆく絆』を書いたことは両方向から一度ずつ確かめられます。"
+      ],
+      "covers": [
+        "有名な書き出し：ディケンズの『二都物語』とオースティンの『高慢と偏見』",
+        "作者と作品：J・K・ローリングの『ハリー・ポッター』、フランク・ハーバートの『デューン』、オーウェルの『一九八四年』、村上春樹の『ノルウェイの森』",
+        "オースティンとブロンテ：『ジェーン・エア』はシャーロット・ブロンテの作で、ジェーン・オースティンではない",
+        "世界の古典：トルストイの『戦争と平和』、ダンテの『神曲』、プルーストの『失われた時を求めて』、コナン・ドイルのシャーロック・ホームズ",
+        "ポストコロニアルと魔術的リアリズム：アチェベの『崩れゆく絆』とガルシア＝マルケスの『百年の孤独』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "英語圏の小説だけを扱うクイズですか？",
+          "いいえ。ローリング、ディケンズ、オースティン、オーウェル、フランク・ハーバートに加えて、トルストイの『戦争と平和』、ダンテの『神曲』、プルーストの『失われた時を求めて』、村上春樹の『ノルウェイの森』、アチェベの『崩れゆく絆』、ガルシア＝マルケスの『百年の孤独』も収録しています。"
+        ],
+        [
+          "有名な書き出しを暗記する必要がありますか？",
+          "いいえ。書き出しを引用する問題では、その一文が設問自体に示されています。引用された言い回しから『二都物語』や『高慢と偏見』を導けます。"
+        ],
+        [
+          "なぜジェーン・オースティンの問題に『ジェーン・エア』が出るのですか？",
+          "誤った選択肢としてです。『ジェーン・エア』はシャーロット・ブロンテの作品で、オースティンの作品は『高慢と偏見』『分別と多感』『エマ』です。"
+        ],
+        [
+          "同じ作品が二度出るのはなぜですか？",
+          "双方向に確かめるためです。『崩れゆく絆』はまずチヌア・アチェベの小説として作者を問われ、次にアチェベが書いたのはどの小説かという問いの答えになります。『百年の孤独』も答えと手がかりの両方で登場します。"
+        ]
+      ],
+      "title": "世界文学クイズ — {n}問・解答付き",
+      "desc": "ハリー・ポッター、オースティン、オーウェル、トルストイなど世界文学{n}問。すべての解答に解説付きです。"
+    }
+  }
+}

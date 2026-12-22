@@ -1,0 +1,263 @@
+{
+  "slug": "astronomy",
+  "copy": {
+    "en": {
+      "title": "Astronomy Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question astronomy quiz: the Sun, Mars, Venus, Saturn, black holes, the age of the universe and more. Every answer explained.",
+      "eyebrow": "Space quiz",
+      "crumb": "Astronomy",
+      "h1": "Astronomy Quiz",
+      "intro": [
+        "Astronomy questions tend to look simple and then turn out to be about scale. The Sun is the largest thing in the solar system and also the nearest star; its light takes about eight minutes to reach us. Mars is red because of iron oxide, Venus is the Morning Star, and Saturn has more confirmed moons than any other planet. Fifteen questions, and most of them are really about distance, size or composition.",
+        "Others go further out or further back: the event horizon around a black hole, Sagittarius A* at the centre of the Milky Way, a universe about 13.8 billion years old, and Proxima Centauri b, the nearest known exoplanet inside its star's habitable zone. One question returns to Earth and asks why we have seasons — the answer is the planet's axial tilt, about 23.5 degrees.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. No account, no timer, no limit on retries — play once to score, then again to see why hydrogen, atomic number 1, matters to every star. You do not need a telescope or a physics degree: the facts are ordinary, and the pleasure is in fitting them together."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The set moves from the centre of the solar system outward: the Sun, the planets and their moons, then black holes, the centre of the galaxy and the age of the universe. Only one question looks back at Earth, and it is about the seasons.",
+        "Two pairs of questions overlap on purpose. The Sun appears as both the largest star and the nearest one, and Saturn appears twice for its moons. Each second question asks about a different property rather than repeating the first."
+      ],
+      "covers": [
+        "The Sun as our star: the largest body in the solar system, the nearest star to Earth, light arriving in about eight minutes",
+        "Planet nicknames: Mars the Red Planet, Venus the Morning Star, and Saturn with the most known moons",
+        "What stars are made of: hydrogen, atomic number 1, the most abundant element in the universe",
+        "Black holes and the galactic centre: the event horizon and Sagittarius A* in the Milky Way",
+        "Scale and motion: a universe 13.8 billion years old, Earth's 23.5-degree axial tilt, and Proxima Centauri b"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why is the Sun both the largest star and the closest star?",
+          "Because the Sun is a star. It is the largest object in the solar system and the star nearest to Earth, so both questions lead to the same idea: our daytime sun is itself a star."
+        ],
+        [
+          "Why does Saturn appear twice?",
+          "Both questions are about moons. Saturn has the greatest number of confirmed moons and has passed Jupiter in recent observations. What is asked is the number of known moons, not the size of the planet."
+        ],
+        [
+          "Is the age of 13.8 billion years just a guess?",
+          "It comes from observation. The cosmic microwave background and the expansion rate both point to a universe about 13.8 billion years old, the best current figure under the Lambda-CDM model."
+        ],
+        [
+          "What is Proxima Centauri b?",
+          "The nearest known exoplanet orbiting inside its star's habitable zone. It lies about 4.2 light-years away and circles a red dwarf star."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Astronomie-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Astronomie: Sonne, Mars, Venus, Saturn, Schwarze Löcher und mehr. Jede Antwort erklärt.",
+      "eyebrow": "Weltraum-Quiz",
+      "crumb": "Astronomie",
+      "h1": "Astronomie-Quiz",
+      "intro": [
+        "Astronomiefragen wirken einfach, bis es um Maßstäbe geht. Die Sonne ist das größte Objekt im Sonnensystem und zugleich der nächste Stern; ihr Licht braucht etwa acht Minuten bis zu uns. Der Mars ist rot wegen Eisenoxid, die Venus gilt als Morgenstern, und der Saturn hat mehr bestätigte Monde als jeder andere Planet. Fünfzehn Fragen, und die meisten handeln eigentlich von Entfernung, Größe oder Zusammensetzung.",
+        "Andere führen weiter hinaus oder weiter zurück: der Ereignishorizont eines Schwarzen Lochs, Sagittarius A* im Zentrum der Milchstraße, ein Universum von etwa 13,8 Milliarden Jahren und Proxima Centauri b, der nächste bekannte Exoplanet in der habitablen Zone seines Sterns. Eine Frage kehrt zur Erde zurück und fragt nach den Jahreszeiten — die Antwort ist die Achsneigung des Planeten, rund 23,5 Grad.",
+        "Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal, um zu sehen, warum Wasserstoff mit der Ordnungszahl 1 für jeden Stern zählt. Sie brauchen kein Teleskop und kein Physikstudium: Die Fakten sind gewöhnlich, der Reiz liegt darin, sie zusammenzufügen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Der Satz bewegt sich vom Zentrum des Sonnensystems nach außen: die Sonne, die Planeten und ihre Monde, dann Schwarze Löcher, das Zentrum der Galaxis und das Alter des Universums. Nur eine Frage blickt zur Erde zurück, und es geht um die Jahreszeiten.",
+        "Zwei Paare von Fragen überschneiden sich absichtlich. Die Sonne erscheint als größter Stern und als nächster Stern, der Saturn zweimal wegen seiner Monde. Die zweite Frage prüft jeweils eine andere Eigenschaft und wiederholt nicht einfach die erste."
+      ],
+      "covers": [
+        "Die Sonne als unser Stern: größtes Objekt des Sonnensystems, nächster Stern der Erde, Licht in etwa acht Minuten",
+        "Spitznamen der Planeten: Mars als roter Planet, Venus als Morgenstern und Saturn mit den meisten bekannten Monden",
+        "Woraus Sterne bestehen: Wasserstoff, Ordnungszahl 1, häufigstes Element des Universums",
+        "Schwarze Löcher und das galaktische Zentrum: der Ereignishorizont und Sagittarius A* in der Milchstraße",
+        "Maßstab und Bewegung: 13,8 Milliarden Jahre, die Achsneigung der Erde von 23,5 Grad und Proxima Centauri b"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum ist die Sonne zugleich der größte und der nächste Stern?",
+          "Weil die Sonne ein Stern ist. Sie ist das größte Objekt im Sonnensystem und der Stern, der der Erde am nächsten liegt. Beide Fragen laufen darauf hinaus, dass unser Tagesgestirn selbst ein Stern ist."
+        ],
+        [
+          "Warum kommt der Saturn zweimal vor?",
+          "Beide Fragen handeln von Monden. Der Saturn hat die meisten bestätigten Monde und hat den Jupiter bei neueren Beobachtungen überholt. Gefragt wird nach der Zahl der bekannten Monde, nicht nach der Größe."
+        ],
+        [
+          "Ist das Alter von 13,8 Milliarden Jahren nur eine Schätzung?",
+          "Es ist das Ergebnis von Beobachtungen. Die kosmische Hintergrundstrahlung und die Ausdehnungsrate sprechen dafür, dass das Universum etwa 13,8 Milliarden Jahre alt ist — der beste derzeitige Wert im Lambda-CDM-Modell."
+        ],
+        [
+          "Was ist Proxima Centauri b?",
+          "Der nächste bekannte Exoplanet, der in der habitablen Zone seines Sterns kreist. Er liegt etwa 4,2 Lichtjahre entfernt und umrundet einen Roten Zwerg."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de astronomía — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de astronomía: el Sol, Marte, Venus, Saturno, agujeros negros y más. Cada respuesta explicada.",
+      "eyebrow": "Quiz del espacio",
+      "crumb": "Astronomía",
+      "h1": "Quiz de astronomía",
+      "intro": [
+        "Las preguntas de astronomía parecen sencillas hasta que entra la escala. El Sol es el objeto más grande del sistema solar y también la estrella más cercana; su luz tarda unos ocho minutos en llegar. Marte es rojo por el óxido de hierro, Venus es el lucero del alba y Saturno tiene más lunas confirmadas que cualquier otro planeta. Quince preguntas, y la mayoría habla en realidad de distancia, tamaño o composición.",
+        "Otras van más lejos o más atrás: el horizonte de sucesos de un agujero negro, Sagitario A* en el centro de la Vía Láctea, un universo de unos 13.800 millones de años y Próxima Centauri b, el exoplaneta más cercano en la zona habitable de su estrella. Una pregunta vuelve a la Tierra y pregunta por las estaciones: la respuesta es la inclinación axial del planeta, unos 23,5 grados.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para ver por qué el hidrógeno, número atómico 1, importa a todas las estrellas. No hace falta telescopio ni carrera de física: los datos son corrientes y el gusto está en encajarlos."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El conjunto avanza desde el centro del sistema solar hacia fuera: el Sol, los planetas y sus lunas, después los agujeros negros, el centro de la galaxia y la edad del universo. Solo una pregunta mira de vuelta a la Tierra, y trata de las estaciones.",
+        "Dos pares de preguntas se solapan a propósito. El Sol aparece como la estrella más grande y como la más cercana, y Saturno dos veces por sus lunas. La segunda pregunta examina otra propiedad en lugar de repetir la primera."
+      ],
+      "covers": [
+        "El Sol como nuestra estrella: el objeto más grande del sistema solar, la estrella más cercana, luz en unos ocho minutos",
+        "Apodos de planetas: Marte, el planeta rojo; Venus, el lucero del alba, y Saturno con más lunas conocidas",
+        "De qué están hechas las estrellas: el hidrógeno, número atómico 1, el elemento más abundante del universo",
+        "Agujeros negros y centro galáctico: el horizonte de sucesos y Sagitario A* en la Vía Láctea",
+        "Escala y movimiento: 13.800 millones de años, la inclinación de 23,5 grados de la Tierra y Próxima Centauri b"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué el Sol es a la vez la estrella más grande y la más cercana?",
+          "Porque el Sol es una estrella. Es el objeto más grande del sistema solar y la estrella más próxima a la Tierra. Las dos preguntas llevan a la misma idea: nuestro sol diurno es en sí mismo una estrella."
+        ],
+        [
+          "¿Por qué aparece Saturno dos veces?",
+          "Las dos preguntas tratan de lunas. Saturno tiene el mayor número de lunas confirmadas y ha superado a Júpiter en observaciones recientes. Se pregunta por la cantidad de lunas conocidas, no por el tamaño."
+        ],
+        [
+          "¿Los 13.800 millones de años son solo una estimación?",
+          "Son el resultado de observaciones. La radiación de fondo cósmico y la tasa de expansión indican que el universo tiene unos 13.800 millones de años, el mejor valor actual en el modelo Lambda-CDM."
+        ],
+        [
+          "¿Qué es Próxima Centauri b?",
+          "El exoplaneta más cercano que orbita en la zona habitable de su estrella. Está a unos 4,2 años luz y gira alrededor de una enana roja."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz d'astronomie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions d'astronomie : le Soleil, Mars, Vénus, Saturne, les trous noirs et plus. Chaque réponse expliquée.",
+      "eyebrow": "Quiz de l'espace",
+      "crumb": "Astronomie",
+      "h1": "Quiz d'astronomie",
+      "intro": [
+        "Les questions d'astronomie paraissent simples jusqu'à ce que l'échelle s'en mêle. Le Soleil est l'objet le plus grand du système solaire et aussi l'étoile la plus proche ; sa lumière met environ huit minutes à nous parvenir. Mars est rouge à cause de l'oxyde de fer, Vénus est l'étoile du matin et Saturne compte plus de lunes confirmées que toute autre planète. Quinze questions, et la plupart parlent en réalité de distance, de taille ou de composition.",
+        "D'autres vont plus loin ou plus loin dans le temps : l'horizon des événements d'un trou noir, Sagittarius A* au centre de la Voie lactée, un univers d'environ 13,8 milliards d'années et Proxima Centauri b, l'exoplanète la plus proche dans la zone habitable de son étoile. Une question revient à la Terre et demande pourquoi il y a des saisons : la réponse est l'inclinaison axiale de la planète, environ 23,5 degrés.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite de tentatives — jouez une fois pour marquer, puis encore pour voir pourquoi l'hydrogène, numéro atomique 1, compte pour chaque étoile. Ni télescope ni diplôme de physique ne sont nécessaires : les faits sont ordinaires, et le plaisir consiste à les assembler."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "L'ensemble part du centre du système solaire et s'éloigne : le Soleil, les planètes et leurs lunes, puis les trous noirs, le centre de la galaxie et l'âge de l'univers. Une seule question se retourne vers la Terre, et elle porte sur les saisons.",
+        "Deux paires de questions se recoupent volontairement. Le Soleil apparaît comme l'étoile la plus grande et comme la plus proche, Saturne deux fois pour ses lunes. La seconde question examine une autre propriété au lieu de répéter la première."
+      ],
+      "covers": [
+        "Le Soleil comme notre étoile : l'objet le plus grand du système solaire, l'étoile la plus proche, sa lumière en huit minutes",
+        "Les surnoms des planètes : Mars la planète rouge, Vénus l'étoile du matin et Saturne, qui a le plus de lunes connues",
+        "De quoi sont faites les étoiles : l'hydrogène, numéro atomique 1, élément le plus abondant de l'univers",
+        "Trous noirs et centre galactique : l'horizon des événements et Sagittarius A* dans la Voie lactée",
+        "Échelle et mouvement : 13,8 milliards d'années, l'inclinaison de 23,5 degrés de la Terre et Proxima Centauri b"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi le Soleil est-il à la fois la plus grande étoile et la plus proche ?",
+          "Parce que le Soleil est une étoile. C'est l'objet le plus grand du système solaire et l'étoile la plus proche de la Terre. Les deux questions mènent à la même idée : notre astre du jour est lui-même une étoile."
+        ],
+        [
+          "Pourquoi Saturne revient-il deux fois ?",
+          "Les deux questions portent sur les lunes. Saturne possède le plus grand nombre de lunes confirmées et a dépassé Jupiter lors d'observations récentes. Il est question du nombre de lunes connues, pas de la taille."
+        ],
+        [
+          "Les 13,8 milliards d'années sont-ils une simple estimation ?",
+          "C'est le résultat d'observations. Le fond diffus cosmologique et le taux d'expansion indiquent un univers âgé d'environ 13,8 milliards d'années, meilleure valeur actuelle du modèle Lambda-CDM."
+        ],
+        [
+          "Qu'est-ce que Proxima Centauri b ?",
+          "L'exoplanète la plus proche connue à orbiter dans la zone habitable de son étoile. Elle se trouve à environ 4,2 années-lumière et tourne autour d'une naine rouge."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "天文测验 — {n} 道题附答案",
+      "desc": "{n} 道天文题：太阳、火星、金星、土星、黑洞等，每题附解析。",
+      "eyebrow": "天文测验",
+      "crumb": "天文",
+      "h1": "天文测验",
+      "intro": [
+        "天文题看着简单，一涉及尺度就不一样了。太阳是太阳系中最大的天体，也是离我们最近的恒星，它的光要大约八分钟才能到达地球。火星因氧化铁而发红，金星是启明星，土星拥有的已确认卫星比任何行星都多。十五道题，大多其实在问距离、大小或成分。",
+        "另一些走得更远或更早：黑洞的事件视界、银河系中心的 Sgr A*、约 138 亿年的宇宙，以及 Proxima Centauri b——最近的一颗位于其恒星宜居带内的系外行星。有一道题回到地球，问季节是怎么来的：答案是地轴约 23.5 度的倾角。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——答一遍求分数，再答一遍弄懂为什么原子序数为 1 的氢对每一颗恒星都重要。你不需要望远镜，也不需要物理学位：这些事实都很平常，乐趣在于把它们拼在一起。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "整组题从太阳系中心向外走：太阳、行星与它们的卫星，然后是黑洞、星系中心与宇宙的年龄。只有一道题回头看地球，问的是季节。",
+        "有两对题是故意重叠的。太阳既是最大的恒星，也是最近的恒星；土星则因卫星出现两次。第二道题考的是另一个性质，而不是重复第一道。"
+      ],
+      "covers": [
+        "太阳作为我们的恒星：太阳系中最大的天体、离地球最近的恒星、光行约八分钟",
+        "行星的别称：火星是红色星球，金星是启明星，土星拥有最多已知卫星",
+        "恒星由什么构成：原子序数为 1 的氢，宇宙中最丰富的元素",
+        "黑洞与银心：事件视界，以及银河系中的 Sgr A*",
+        "尺度与运动：138 亿年、地球 23.5 度的倾角与 Proxima Centauri b"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "为什么太阳既是最大的恒星，又是最近的恒星？",
+          "因为太阳本身就是一颗恒星。它是太阳系中最大的天体，也是离地球最近的恒星。两道题指向同一个事实：我们白天的太阳本身就在发光。"
+        ],
+        [
+          "为什么土星出现两次？",
+          "两道题都问卫星。土星拥有最多已确认的卫星，在近年的观测中超过了木星。题目问的是已知卫星的数量，而不是行星的大小。"
+        ],
+        [
+          "138 亿年只是一个估计吗？",
+          "它来自观测。宇宙微波背景与膨胀速率都指向宇宙约有 138 亿年，这是目前 Lambda-CDM 模型下最吻合的数值。"
+        ],
+        [
+          "Proxima Centauri b 是什么？",
+          "已知最近的一颗位于其恒星宜居带内的系外行星。它距离约 4.2 光年，围绕一颗红矮星运行。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "天文学クイズ — {n}問・解答付き",
+      "desc": "太陽、火星、金星、土星、ブラックホールなど、天文学に関する{n}問。すべて解説つき。",
+      "eyebrow": "宇宙クイズ",
+      "crumb": "天文学",
+      "h1": "天文学クイズ",
+      "intro": [
+        "天文学の問題は簡単そうに見えて、尺度の話になると急に変わります。太陽は太陽系で最大の天体であり、地球に最も近い恒星でもあります。その光が届くまでおよそ八分。火星は酸化鉄のために赤く、金星は明けの明星と呼ばれ、土星は確認されている衛星の数がどの惑星よりも多いのです。十五問のうち多くは、実は距離や大きさ、成分を尋ねています。",
+        "さらに遠く、あるいはさらに過去へ向かう問題もあります。ブラックホールの事象の地平面、銀河系の中心にあるいて座A*、およそ138億年の宇宙、そして恒星のハビタブルゾーンを回る最も近い系外惑星プロキシマ・ケンタウリbです。地球に戻って季節の原因を尋ねる問題も一つあり、答えは地軸の約23.5度の傾きです。",
+        "どの解答にも短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限もありません。一度目は得点を、二度目は原子番号1の水素がすべての恒星にとってなぜ重要なのかを知るために。望遠鏡も物理学の学位も要りません。事実はごく普通で、それを組み合わせることに面白さがあります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は太陽系の中心から外へ進みます。太陽、惑星とその衛星、次にブラックホール、銀河の中心、宇宙の年齢です。地球に視線を戻す問題は一つだけで、季節について問います。",
+        "二組の問題は意図的に重なっています。太陽は最大の恒星としても最も近い恒星としても現れ、土星は衛星のことで二度登場します。二つ目は最初を繰り返さず、別の性質を確かめます。"
+      ],
+      "covers": [
+        "私たちの恒星としての太陽：太陽系で最大の天体、地球に最も近い恒星、光は約八分",
+        "惑星の愛称：赤い惑星の火星、明けの明星の金星、最も多くの衛星を持つ土星",
+        "恒星は何でできているか：原子番号1の水素、宇宙で最も多い元素",
+        "ブラックホールと銀河の中心：事象の地平面、そして銀河系のいて座A*",
+        "尺度と運動：138億年、地球の23.5度の傾き、プロキシマ・ケンタウリb"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "なぜ太陽は最大の恒星であり、同時に最も近い恒星なのですか？",
+          "太陽そのものが恒星だからです。太陽系で最大の天体であり、地球に最も近い恒星です。どちらの問いも、昼に見える太陽が恒星であるという同じ事実に行き着きます。"
+        ],
+        [
+          "なぜ土星が二度出てくるのですか？",
+          "どちらも衛星についての問いです。土星は確認された衛星の数が最も多く、近年の観測で木星を上回りました。問われているのは既知の衛星の数で、惑星の大きさではありません。"
+        ],
+        [
+          "138億年というのは単なる推定ですか？",
+          "観測から導かれた値です。宇宙マイクロ波背景放射と膨張率は、宇宙の年齢がおよそ138億年であることを示しています。現在の最良の値が Lambda-CDM モデルによるものです。"
+        ],
+        [
+          "プロキシマ・ケンタウリb とは何ですか？",
+          "知られている中で最も近い、恒星のハビタブルゾーンを公転する系外惑星です。約4.2光年の距離にあり、赤色矮星のまわりを回っています。"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "innovations",
+  "copy": {
+    "en": {
+      "title": "Innovations Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on innovation: the iPhone, Android, the World Wide Web, Python, blockchain and more. Every answer comes with an explanation.",
+      "eyebrow": "Technology quiz",
+      "crumb": "Innovations",
+      "h1": "Innovations Quiz",
+      "intro": [
+        "Innovation rarely arrives as one dramatic moment. It usually shows up as a chain of small decisions — a browser that finally displays pictures, a phone that puts the web in a pocket, a connector that becomes standard across a whole industry. This quiz follows fifteen of those steps, from Alan Turing's theoretical machines to the iPhone, Android and the networks that carry video to a handset.",
+        "Some questions are about names you already use — Apple, Google, Python, CSS — and some are about the ideas underneath them: cloud computing that hands you resources over the internet on demand, virtualization that lets several systems share one machine, and the blockchain ledger that records Bitcoin transactions across many computers. One question asks you to recognise a phishing email, which is less about hardware and more about judgement.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. No account, no timer, no limit on retries — play once to score, then again to understand why 4G changed what a phone could do. The dates are worth noticing too: 1989 for the World Wide Web, 1991 for Python, 1993 for Mosaic, 2007 for the iPhone. Progress is rarely as sudden as it feels."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions are not in chronological order but grouped by theme: devices and connectors, the web and its first browsers, programming languages, networks and computing infrastructure, and cryptocurrencies. You move from everyday gadgets to the concepts that made them possible.",
+        "Several questions test the same field from two directions — blockchain as the technology behind cryptocurrencies and as the distributed ledger of the Bitcoin system. Anyone who understands the term answers both, which is the point: the quiz rewards understanding rather than recall."
+      ],
+      "covers": [
+        "The smartphone era: Apple's iPhone, Google's Android and the USB Type-C charging connector",
+        "The web's beginnings: Tim Berners-Lee at CERN and Mosaic, the first graphical browser",
+        "Programming languages: Python, created by Guido van Rossum, and CSS for styling web pages",
+        "Networks and infrastructure: 4G video streaming, cloud computing and virtualization",
+        "Blockchain, Bitcoin and Proof of Work — plus Alan Turing, father of computer science"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to know how to code to play?",
+          "No. The questions ask about products, terms and their meaning — who built the iPhone, which language styles web pages, or what a phishing email looks like. No question asks you to write a line of code."
+        ],
+        [
+          "Why does blockchain appear twice?",
+          "One question is about the technology underlying cryptocurrencies, the other about the distributed ledger that records Bitcoin transactions across many computers. Both lead to the same answer and reward understanding the concept."
+        ],
+        [
+          "Who developed the iPhone, and who Android?",
+          "The iPhone came from Apple. Android was developed by Android Inc., a company founded in 2003 and acquired by Google in 2005, which is why the operating system is credited to Google."
+        ],
+        [
+          "Do the questions change each time I play?",
+          "The answer order is fixed so the quiz stays reproducible, but you can replay it as often as you like. The answer key below shows the correct option and a short explanation for every question."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Innovationen-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Innovationen: iPhone, Android, World Wide Web, Python, Blockchain und mehr. Jede Antwort erklärt.",
+      "eyebrow": "Technik-Quiz",
+      "crumb": "Innovationen",
+      "h1": "Innovationen-Quiz",
+      "intro": [
+        "Innovation kommt selten als ein großer Auftritt. Meist ist sie eine Kette kleiner Entscheidungen — ein Browser, der endlich Bilder zeigt, ein Telefon, das das Netz in die Hosentasche steckt, ein Stecker, der für eine ganze Branche zum Standard wird. Dieses Quiz folgt fünfzehn solcher Schritte, von Alan Turings theoretischen Maschinen bis zum iPhone, zu Android und den Netzen, die Videos auf ein Handy bringen.",
+        "Einige Fragen handeln von Namen, die Sie täglich benutzen — Apple, Google, Python, CSS —, andere von den Ideen darunter: Cloud-Computing, das Ressourcen auf Abruf über das Internet liefert, Virtualisierung, die mehrere Systeme auf einer Maschine teilen lässt, und das Blockchain-Register, das Bitcoin-Transaktionen über viele Computer verteilt festhält. Eine Frage verlangt, eine Phishing-Mail zu erkennen — weniger eine Frage der Hardware als des Urteils.",
+        "Jede Antwort hat eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal, um zu verstehen, warum 4G verändert hat, was ein Telefon leisten kann. Auch die Jahreszahlen lohnen einen Blick: 1989 für das World Wide Web, 1991 für Python, 1993 für Mosaic, 2007 für das iPhone."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen sind nicht chronologisch, sondern nach Themen sortiert: Geräte und Anschlüsse, das Web und seine ersten Browser, Programmiersprachen, Netze und Recheninfrastruktur sowie Kryptowährungen. So wechseln Sie zwischen Alltagsgeräten und den Konzepten, die sie möglich machen.",
+        "Mehrere Fragen prüfen denselben Bereich aus zwei Richtungen — etwa Blockchain als Technologie hinter Kryptowährungen und als verteiltes Register des Bitcoin-Systems. Wer den Begriff versteht, beantwortet beide; genau darum geht es, denn das Quiz belohnt Verständnis und nicht bloßes Erinnern."
+      ],
+      "covers": [
+        "Die Smartphone-Ära: Apples iPhone, Googles Android und der Stecker USB Type-C",
+        "Die Anfänge des Netzes: Tim Berners-Lee am CERN und Mosaic, der erste grafische Browser",
+        "Programmiersprachen: Python von Guido van Rossum und CSS für die Gestaltung von Webseiten",
+        "Netze und Infrastruktur: 4G für Video-Streaming, Cloud-Computing und Virtualisierung",
+        "Blockchain, Bitcoin und Proof of Work — dazu Alan Turing, der Vater der Informatik"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich programmieren können, um mitzuspielen?",
+          "Nein. Gefragt werden Produkte, Begriffe und ihre Bedeutung — wer das iPhone baute, welche Sprache Webseiten gestaltet oder was eine Phishing-Mail ist. An keiner Stelle müssen Sie Code schreiben."
+        ],
+        [
+          "Warum kommt Blockchain zweimal vor?",
+          "Einmal geht es um die Technologie hinter Kryptowährungen, einmal um das verteilte Register, über das Bitcoin-Transaktionen auf vielen Computern gespeichert werden. Beide Fragen laufen auf dieselbe Antwort hinaus und belohnen das Verständnis des Begriffs."
+        ],
+        [
+          "Wer entwickelte das iPhone, wer Android?",
+          "Das iPhone stammt von Apple. Android wurde von Android Inc. entwickelt, einem Unternehmen von 2003, das Google 2005 übernahm — daher gilt Google als Schöpfer des Betriebssystems."
+        ],
+        [
+          "Sind die Fragen bei jedem Durchgang andere?",
+          "Die Reihenfolge der Antworten ist festgelegt, damit das Quiz reproduzierbar bleibt; wiederholen können Sie es beliebig oft. Unter dem Spiel stehen die richtige Option und eine kurze Erklärung zu jeder Frage."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de innovaciones — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre innovaciones: iPhone, Android, la World Wide Web, Python, blockchain y más. Cada respuesta explicada.",
+      "eyebrow": "Quiz de tecnología",
+      "crumb": "Innovaciones",
+      "h1": "Quiz de innovaciones",
+      "intro": [
+        "La innovación rara vez llega como un gran estreno. Suele ser una cadena de decisiones pequeñas: un navegador que por fin muestra imágenes, un teléfono que guarda la web en el bolsillo, un conector que se vuelve estándar en toda una industria. Este quiz recorre quince de esos pasos, desde las máquinas teóricas de Alan Turing hasta el iPhone, Android y las redes que llevan vídeo a un móvil.",
+        "Algunas preguntas tratan nombres que usas a diario —Apple, Google, Python, CSS— y otras, las ideas que hay debajo: la nube, que entrega recursos por internet a demanda; la virtualización, que permite compartir una máquina entre varios sistemas, y el registro blockchain que anota las transacciones de Bitcoin en muchos ordenadores. Una pregunta pide reconocer un correo de phishing, más cuestión de criterio que de hardware.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para entender por qué el 4G cambió lo que un teléfono podía hacer. Las fechas también merecen atención: 1989 para la World Wide Web, 1991 para Python, 1993 para Mosaic, 2007 para el iPhone."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas no siguen un orden cronológico, sino temático: dispositivos y conectores, la web y sus primeros navegadores, lenguajes de programación, redes e infraestructura de cómputo, y criptomonedas. Así se pasa de los aparatos cotidianos a los conceptos que los hacen posibles.",
+        "Varias preguntas examinan el mismo campo desde dos direcciones: blockchain como tecnología detrás de las criptomonedas y como registro distribuido del sistema Bitcoin. Quien entiende el término responde ambas, que es justo la intención: el quiz premia la comprensión y no solo la memoria."
+      ],
+      "covers": [
+        "La era del smartphone: el iPhone de Apple, Android de Google y el conector USB Type-C",
+        "Los inicios de la web: Tim Berners-Lee en el CERN y Mosaic, el primer navegador gráfico",
+        "Lenguajes de programación: Python, creado por Guido van Rossum, y CSS para dar estilo a las páginas",
+        "Redes e infraestructura: 4G para vídeo en streaming, computación en la nube y virtualización",
+        "Blockchain, Bitcoin y Proof of Work — y Alan Turing, padre de la informática"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta saber programar para jugar?",
+          "No. Se preguntan productos, términos y su significado: quién hizo el iPhone, qué lenguaje da estilo a las páginas web o qué es un correo de phishing. En ninguna pregunta hay que escribir código."
+        ],
+        [
+          "¿Por qué aparece blockchain dos veces?",
+          "Una pregunta se centra en la tecnología que sustenta las criptomonedas y otra en el registro distribuido que guarda las transacciones de Bitcoin en muchos ordenadores. Las dos llevan a la misma respuesta y premian entender el concepto."
+        ],
+        [
+          "¿Quién desarrolló el iPhone y quién, Android?",
+          "El iPhone lo desarrolló Apple. Android nació en Android Inc., empresa fundada en 2003 que Google adquirió en 2005; por eso se atribuye a Google la creación del sistema operativo."
+        ],
+        [
+          "¿Cambian las preguntas en cada partida?",
+          "El orden de las respuestas es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. Bajo el juego aparecen la opción correcta y una explicación breve de cada pregunta."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz sur les innovations — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les innovations : iPhone, Android, le World Wide Web, Python, la blockchain et plus. Chaque réponse expliquée.",
+      "eyebrow": "Quiz techno",
+      "crumb": "Innovations",
+      "h1": "Quiz sur les innovations",
+      "intro": [
+        "L'innovation arrive rarement d'un seul coup. C'est souvent une chaîne de petites décisions : un navigateur qui affiche enfin des images, un téléphone qui met le web dans la poche, un connecteur qui devient la norme de toute une industrie. Ce quiz suit quinze de ces étapes, des machines théoriques d'Alan Turing à l'iPhone, à Android et aux réseaux qui amènent la vidéo jusqu'au mobile.",
+        "Certaines questions portent sur des noms que vous utilisez chaque jour — Apple, Google, Python, CSS —, d'autres sur les idées d'en dessous : le cloud, qui fournit des ressources par internet à la demande ; la virtualisation, qui fait partager une machine à plusieurs systèmes, et le registre blockchain qui inscrit les transactions de Bitcoin sur de nombreux ordinateurs. Une question demande de reconnaître un courriel d'hameçonnage : affaire de jugement plus que de matériel.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite de tentatives — jouez une fois pour marquer, puis encore pour comprendre pourquoi la 4G a changé ce qu'un téléphone pouvait faire. Les dates méritent aussi le détour : 1989 pour le World Wide Web, 1991 pour Python, 1993 pour Mosaic, 2007 pour l'iPhone."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions ne suivent pas l'ordre chronologique mais des thèmes : appareils et connecteurs, le web et ses premiers navigateurs, langages de programmation, réseaux et infrastructure de calcul, cryptomonnaies. On passe ainsi des objets du quotidien aux concepts qui les rendent possibles.",
+        "Plusieurs questions examinent le même domaine sous deux angles : la blockchain comme technologie derrière les cryptomonnaies, puis comme registre distribué du système Bitcoin. Qui comprend le terme répond aux deux, et c'est bien le but : le quiz récompense la compréhension plutôt que la mémoire."
+      ],
+      "covers": [
+        "L'ère du smartphone : l'iPhone d'Apple, Android de Google et le connecteur USB Type-C",
+        "Les débuts du web : Tim Berners-Lee au CERN et Mosaic, le premier navigateur graphique",
+        "Langages de programmation : Python, créé par Guido van Rossum, et CSS pour la mise en forme des pages",
+        "Réseaux et infrastructure : la 4G pour la vidéo en streaming, le cloud et la virtualisation",
+        "Blockchain, Bitcoin et Proof of Work — et Alan Turing, père de l'informatique"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il savoir programmer pour jouer ?",
+          "Non. On interroge des produits, des termes et leur sens : qui a fait l'iPhone, quel langage met en forme les pages web ou ce qu'est un courriel d'hameçonnage. Aucune question ne demande d'écrire du code."
+        ],
+        [
+          "Pourquoi la blockchain revient-elle deux fois ?",
+          "Une question porte sur la technologie qui sous-tend les cryptomonnaies, l'autre sur le registre distribué qui enregistre les transactions de Bitcoin sur de nombreux ordinateurs. Les deux mènent à la même réponse et récompensent la compréhension du concept."
+        ],
+        [
+          "Qui a développé l'iPhone, et qui Android ?",
+          "L'iPhone est l'œuvre d'Apple. Android est né chez Android Inc., société fondée en 2003 et rachetée par Google en 2005 ; c'est pourquoi la création du système est attribuée à Google."
+        ],
+        [
+          "Les questions changent-elles à chaque partie ?",
+          "L'ordre des réponses est fixe pour que le quiz reste reproductible, mais vous pouvez le rejouer autant que vous voulez. Sous le jeu figurent la bonne option et une explication brève pour chaque question."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "科技创新测验 — {n} 道题附答案",
+      "desc": "{n} 道科技创新题：iPhone、Android、万维网、Python、区块链等，每题附解析。",
+      "eyebrow": "科技测验",
+      "crumb": "科技创新",
+      "h1": "科技创新测验",
+      "intro": [
+        "创新很少以一场盛大亮相的方式到来。它更像一连串小决定：一个终于能把图片和文字排在一起的浏览器，一部把网络放进口袋的手机，一种成为整个行业标准的接口。这份测验沿着其中十五个节点走，从艾伦·图灵的理论机器，到 iPhone、Android，以及把视频送进手机的网络。",
+        "有些题问你每天都在用的名字——苹果、谷歌、Python、CSS；有些题问它们底下的想法：云计算按需通过互联网提供资源，虚拟化让多个系统共用一台机器，区块链则把比特币的交易记录分散保存在许多电脑上。还有一道题要你认出钓鱼邮件，那更关乎判断力，而不是硬件。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——答一遍求分数，再答一遍弄懂为什么 4G 改变了手机能做到的事。年份也值得留意：1989 年的万维网、1991 年的 Python、1993 年的 Mosaic、2007 年的 iPhone。进步很少像感觉上那样突然。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目不按年代排列，而是按主题分组：设备与接口、网络与最早的浏览器、编程语言、网络与计算基础设施、加密货币。于是你会从日常设备走到让它们成为可能的概念。",
+        "有几道题从两个方向考同一个领域——区块链既是加密货币背后的技术，也是比特币系统分散保存交易的账本。理解了概念，两道题都能答对，这正是出题的本意：考理解，而不只是记性。"
+      ],
+      "covers": [
+        "智能手机时代：苹果的 iPhone、谷歌的 Android 与 USB Type-C 接口",
+        "网络的起点：在 CERN 工作的蒂姆·伯纳斯-李与首个图形浏览器 Mosaic",
+        "编程语言：吉多·范罗苏姆创造的 Python，以及给网页定样式的 CSS",
+        "网络与基础设施：4G 视频流、云计算与虚拟化",
+        "区块链、比特币与工作量证明——以及计算机科学之父艾伦·图灵"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "玩这个测验需要会编程吗？",
+          "不需要。题目问的是产品、术语和它们的含义：iPhone 是谁做的、哪种语言给网页定样式、什么是钓鱼邮件。没有一道题要求你写代码。"
+        ],
+        [
+          "为什么区块链出现了两次？",
+          "一道题问支撑加密货币的技术，另一道问把比特币交易记录在许多电脑上的分布式账本。两题指向同一个答案，考的是对概念的理解。"
+        ],
+        [
+          "iPhone 和 Android 分别由谁开发？",
+          "iPhone 由苹果开发。Android 出自 2003 年成立的 Android Inc.，该公司 2005 年被谷歌收购，因此这个操作系统常被归到谷歌名下。"
+        ],
+        [
+          "每次玩题目会变吗？",
+          "答案顺序固定，以保证测验可复现；但你可以想玩几次就玩几次。游戏下方会给出每题的正确选项和简短解析。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "イノベーションクイズ — {n}問・解答付き",
+      "desc": "iPhone、Android、ワールド・ワイド・ウェブ、Python、ブロックチェーンなど、イノベーションに関する{n}問。すべて解説つき。",
+      "eyebrow": "テクノロジークイズ",
+      "crumb": "イノベーション",
+      "h1": "イノベーションクイズ",
+      "intro": [
+        "イノベーションは、大きな発表として一度に現れるものではありません。たいていは小さな決断の連なりです。ようやく画像を表示できたブラウザ、ウェブをポケットに入れた電話、業界全体の標準になった接続端子。このクイズはその十五の節目をたどります。アラン・チューリングの理論的な機械から、iPhone、Android、そして動画を携帯電話に届けるネットワークまで。",
+        "毎日使っている名前を問う問題もあります。Apple、Google、Python、CSS です。その下にある考え方を問う問題もあります。インターネット経由で必要なときに資源を届けるクラウド、複数のシステムが一つの機械を分け合う仮想化、そして Bitcoin の取引を多くのコンピューターに記録するブロックチェーンです。偽の銀行メールを見抜くフィッシングの問題は、ハードウェアよりも判断力を試します。",
+        "どの解答にも短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限もありません。一度目は得点を、二度目は 4G が電話に何をもたらしたかを理解するために。年号にも注目してください。1989年のワールド・ワイド・ウェブ、1991年の Python、1993年の Mosaic、2007年の iPhone です。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は年代順ではなく、テーマ別に並んでいます。機器と接続端子、ウェブと最初のブラウザ、プログラミング言語、ネットワークと計算基盤、暗号通貨です。身近な道具から、それを可能にした概念へと進みます。",
+        "同じ分野を二つの方向から問う問題もあります。暗号通貨を支える技術としてのブロックチェーンと、Bitcoin の取引を多くのコンピューターに記録する分散台帳としてのブロックチェーンです。概念を理解していれば両方に答えられます。記憶力ではなく理解を問うのが狙いです。"
+      ],
+      "covers": [
+        "スマートフォンの時代：Apple の iPhone、Google の Android、USB Type-C の端子",
+        "ウェブのはじまり：CERN で働いたティム・バーナーズ＝リーと、最初のグラフィカルブラウザ Mosaic",
+        "プログラミング言語：グイド・ヴァンロッサムが作った Python、ウェブページの見た目を整える CSS",
+        "ネットワークと基盤：4G による動画配信、クラウドコンピューティング、仮想化",
+        "ブロックチェーン、Bitcoin、プルーフ・オブ・ワーク——そして計算機科学の父アラン・チューリング"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "プログラミングができなくても遊べますか？",
+          "必要ありません。問われるのは製品や用語、その意味です。iPhone を作ったのはどこか、ウェブページの見た目を整える言語は何か、フィッシングメールとは何か。コードを書く問題は一つもありません。"
+        ],
+        [
+          "なぜブロックチェーンが二回出てくるのですか？",
+          "一つは暗号通貨を支える技術として、もう一つは Bitcoin の取引を多くのコンピューターに記録する分散台帳として問われます。どちらも同じ答えに至り、概念の理解が試されます。"
+        ],
+        [
+          "iPhone と Android はそれぞれ誰が開発しましたか？",
+          "iPhone は Apple が開発しました。Android は2003年に設立された Android Inc. が開発し、同社は2005年に Google に買収されました。そのためこの基本ソフトは Google のものとされます。"
+        ],
+        [
+          "遊ぶたびに問題は変わりますか？",
+          "再現性のため選択肢の順は固定ですが、何度でも繰り返し遊べます。ゲームの下に、各問題の正しい選択肢と短い解説が示されています。"
+        ]
+      ]
+    }
+  }
+}

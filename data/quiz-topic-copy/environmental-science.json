@@ -1,0 +1,263 @@
+{
+  "slug": "environmental-science",
+  "copy": {
+    "en": {
+      "eyebrow": "Ecology quiz",
+      "crumb": "Environmental science",
+      "h1": "Environmental Science Quiz",
+      "intro": [
+        "Environmental science is the study of how the planet's systems fit together — the air, the water, the soil and everything alive in them — and how one change ripples into the next. This quiz takes fifteen questions from that web: where Earth's oxygen actually comes from, which gas dominates the atmosphere, why the ozone layer matters, and what happens to a lake when too many nutrients wash into it.",
+        "If you expect a quiz about recycling, the answers here are more specific. Ocean phytoplankton produce roughly half of Earth's oxygen; plants pull carbon dioxide from the air to make their food; nitrogen makes up about 78% of the atmosphere. Further in, you meet tundra and desert, the Great Barrier Reef, the word eutrophication, and the reason the seasons exist at all: the tilt of Earth's axis.",
+        "Every answer is followed by a short explanation, and the complete answer key is printed below the game. No sign-up, no clock, no cap on attempts: take it once for a score and again to lock in the ideas. Some terms — eutrophication, autotroph, biodiversity — sound technical at first, but each one names something you already know once it has been described in plain words."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move through Earth's systems in a rough order: the atmosphere and photosynthesis first, then water and the oceans, then living communities and biomes, and finally the ways scientists measure human pressure on all of it.",
+        "Definitions are rarely asked as bare vocabulary. Each term arrives attached to a real process — condensation in the water cycle, carbon dioxide dissolving into seawater, nutrients feeding an algal bloom — so the answer depends on understanding a mechanism rather than reciting a glossary."
+      ],
+      "covers": [
+        "Oxygen and photosynthesis: ocean phytoplankton, the carbon dioxide plants absorb, and autotrophs that make their own food",
+        "The air around us: nitrogen at about 78% of the atmosphere, the ozone layer's shield against ultraviolet radiation, and greenhouse gases from burning fossil fuels",
+        "Water in motion: condensation in the water cycle, carbon dioxide dissolving into the sea, ocean acidification and the Great Barrier Reef",
+        "Living systems: tundra and desert biomes, biodiversity, and eutrophication from nitrogen and phosphorus with its algal blooms and oxygen loss",
+        "Measuring pressure and scale: the carbon footprint that dominates the ecological footprint in most developed nations, and the 23.5-degree axial tilt that causes the seasons"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about climate change?",
+          "No. It covers air and water, biomes, coral reefs and ecology alongside warming — from the oxygen released by ocean phytoplankton to the gases that make the atmosphere work and the reason the seasons shift."
+        ],
+        [
+          "Do I need a science background to play?",
+          "No. Every question is in plain language and the options are short. Terms such as eutrophication or autotroph are explained in the answer, so the concept arrives with its meaning attached."
+        ],
+        [
+          "Does the order of questions change on replay?",
+          "No. The order is fixed so the quiz stays reproducible, but you may replay it as often as you like. The answer key below gives the correct option and a one-line explanation for each question."
+        ],
+        [
+          "Why does carbon dioxide turn up in several questions?",
+          "Because it plays several roles: plants absorb it in photosynthesis, burning fossil fuels releases it as the main greenhouse gas, and the ocean takes it in, which lowers seawater pH and drives acidification."
+        ]
+      ],
+      "title": "Environmental Science Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question environmental science quiz: photosynthesis, the ozone layer, ocean acidification, biodiversity and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Ökologie-Quiz",
+      "crumb": "Umweltwissenschaft",
+      "h1": "Quiz zur Umweltwissenschaft",
+      "intro": [
+        "Umweltwissenschaft untersucht, wie die Systeme des Planeten ineinandergreifen — Luft, Wasser, Boden und alles, was darin lebt — und wie eine Veränderung zur nächsten führt. Dieses Quiz holt fünfzehn Fragen aus diesem Geflecht: woher der Sauerstoff der Erde tatsächlich stammt, welches Gas die Atmosphäre dominiert, warum die Ozonschicht wichtig ist und was mit einem See geschieht, wenn zu viele Nährstoffe hineingelangen.",
+        "Wer ein Quiz über Mülltrennung erwartet, wird hier konkreter fündig. Marines Phytoplankton produziert etwa die Hälfte des Sauerstoffs der Erde; Pflanzen holen Kohlenstoffdioxid aus der Luft, um daraus ihre Nahrung zu bauen; Stickstoff macht rund 78 % der Atmosphäre aus. Danach begegnen Sie Tundra und Wüste, dem Großen Barriereriff, dem Begriff Eutrophierung und dem Grund, warum es überhaupt Jahreszeiten gibt: der Neigung der Erdachse.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, noch einmal, um die Begriffe zu verankern. Manche Wörter — Eutrophierung, Autotroph, Biodiversität — klingen zunächst technisch, doch jedes benennt etwas, das man schon kennt, sobald es in einfachen Worten beschrieben ist."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wandern grob geordnet durch die Systeme der Erde: zuerst Atmosphäre und Fotosynthese, dann Wasser und Meere, danach Lebensgemeinschaften und Biome und schließlich die Methoden, mit denen Forschende den menschlichen Druck darauf messen.",
+        "Definitionen werden selten als reines Vokabelwissen abgefragt. Jeder Begriff hängt an einem echten Vorgang — Kondensation im Wasserkreislauf, Kohlenstoffdioxid, das sich in Meerwasser löst, Nährstoffe, die eine Algenblüte nähren. Die Antwort verlangt also das Verständnis eines Mechanismus, nicht das Aufsagen eines Glossars."
+      ],
+      "covers": [
+        "Sauerstoff und Fotosynthese: marines Phytoplankton, das von Pflanzen aufgenommene Kohlenstoffdioxid und Autotrophe, die ihre Nahrung selbst herstellen",
+        "Die Luft um uns: Stickstoff mit rund 78 % der Atmosphäre, die Ozonschicht als Schutz vor ultravioletter Strahlung und Treibhausgase aus der Verbrennung fossiler Brennstoffe",
+        "Wasser in Bewegung: Kondensation im Wasserkreislauf, Kohlenstoffdioxid im Meer, Versauerung der Ozeane und das Große Barriereriff",
+        "Lebendige Systeme: Tundra und Wüste als Biome, Biodiversität sowie Eutrophierung durch Stickstoff und Phosphor mit Algenblüten und Sauerstoffmangel",
+        "Messen und Maßstab: der CO₂-Fußabdruck, der in den meisten Industrieländern den ökologischen Fußabdruck dominiert, und die Achsneigung von 23,5 Grad, die die Jahreszeiten verursacht"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es in diesem Quiz nur um den Klimawandel?",
+          "Nein. Es behandelt ebenso Luft und Wasser, Biome, Korallenriffe und Ökologie — vom Sauerstoff, den marines Phytoplankton freisetzt, bis zu den Gasen, die die Atmosphäre prägen, und dem Grund für die Jahreszeiten."
+        ],
+        [
+          "Brauche ich naturwissenschaftliche Vorkenntnisse?",
+          "Nein. Jede Frage ist in klarer Sprache formuliert und die Optionen sind kurz. Begriffe wie Eutrophierung oder Autotroph werden in der Antwort erklärt, sodass das Konzept gleich seine Bedeutung mitbringt."
+        ],
+        [
+          "Ändert sich die Reihenfolge der Fragen beim Wiederholen?",
+          "Nein. Die Reihenfolge ist fest, damit das Quiz reproduzierbar bleibt; Sie können es aber so oft wiederholen, wie Sie möchten. Der Lösungsschlüssel unten nennt bei jeder Frage die richtige Option und eine einzeilige Erklärung."
+        ],
+        [
+          "Warum taucht Kohlenstoffdioxid in mehreren Fragen auf?",
+          "Weil es mehrere Rollen spielt: Pflanzen nehmen es bei der Fotosynthese auf, die Verbrennung fossiler Brennstoffe setzt es als wichtigstes Treibhausgas frei, und die Ozeane nehmen es auf, wodurch der pH-Wert des Meerwassers sinkt und die Versauerung voranschreitet."
+        ]
+      ],
+      "title": "Quiz zur Umweltwissenschaft — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zur Umweltwissenschaft: Fotosynthese, Ozonschicht, Versauerung der Meere, Biodiversität und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de ecología",
+      "crumb": "Ciencia ambiental",
+      "h1": "Quiz de ciencias ambientales",
+      "intro": [
+        "Las ciencias ambientales estudian cómo encajan los sistemas del planeta —aire, agua, suelo y todo lo que vive en ellos— y cómo un cambio se encadena con el siguiente. Este quiz toma quince preguntas de esa red: de dónde viene en realidad el oxígeno de la Tierra, qué gas domina la atmósfera, por qué importa la capa de ozono y qué le ocurre a un lago cuando le llegan demasiados nutrientes.",
+        "Si esperas un quiz sobre reciclaje, aquí las respuestas son más precisas. El fitoplancton marino produce cerca de la mitad del oxígeno de la Tierra; las plantas toman dióxido de carbono del aire para fabricar su alimento; el nitrógeno forma alrededor del 78 % de la atmósfera. Más adelante aparecen la tundra y el desierto, la Gran Barrera de Coral, la palabra eutrofización y la razón de que existan las estaciones: la inclinación del eje terrestre.",
+        "Cada respuesta va seguida de una breve explicación, y el solucionario completo está bajo el juego. Sin registro, sin reloj y sin tope de intentos: hazlo una vez por la puntuación y otra para fijar las ideas. Algunos términos —eutrofización, autótrofo, biodiversidad— suenan técnicos al principio, pero cada uno nombra algo que ya conoces cuando se explica con palabras sencillas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas recorren los sistemas de la Tierra en un orden aproximado: primero la atmósfera y la fotosíntesis, después el agua y los océanos, luego las comunidades vivas y los biomas, y por último las formas en que la ciencia mide la presión humana sobre todo ello.",
+        "Las definiciones casi nunca se preguntan como vocabulario suelto. Cada término llega unido a un proceso real —la condensación en el ciclo del agua, el dióxido de carbono que se disuelve en el mar, los nutrientes que alimentan una floración de algas—, así que la respuesta exige entender un mecanismo y no recitar un glosario."
+      ],
+      "covers": [
+        "Oxígeno y fotosíntesis: el fitoplancton marino, el dióxido de carbono que absorben las plantas y los autótrofos que fabrican su propio alimento",
+        "El aire que nos rodea: el nitrógeno, con cerca del 78 % de la atmósfera, la capa de ozono frente a la radiación ultravioleta y los gases de efecto invernadero de los combustibles fósiles",
+        "El agua en movimiento: la condensación en el ciclo del agua, el dióxido de carbono disuelto en el mar, la acidificación oceánica y la Gran Barrera de Coral",
+        "Sistemas vivos: los biomas de tundra y desierto, la biodiversidad y la eutrofización por nitrógeno y fósforo, con sus floraciones de algas y su pérdida de oxígeno",
+        "Medir y escalar: la huella de carbono que domina la huella ecológica en la mayoría de los países desarrollados y la inclinación de 23,5 grados del eje que provoca las estaciones"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Este quiz trata solo del cambio climático?",
+          "No. Cubre también el aire, el agua, los biomas, los arrecifes y la ecología: desde el oxígeno que libera el fitoplancton marino hasta los gases que hacen funcionar la atmósfera y la causa de las estaciones."
+        ],
+        [
+          "¿Necesito formación científica para jugar?",
+          "No. Cada pregunta está redactada en lenguaje claro y las opciones son breves. Términos como eutrofización o autótrofo se explican en la respuesta, así que el concepto llega con su significado incluido."
+        ],
+        [
+          "¿Cambia el orden de las preguntas al repetir?",
+          "No. El orden es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo da la opción correcta y una explicación de una línea para cada pregunta."
+        ],
+        [
+          "¿Por qué el dióxido de carbono aparece en varias preguntas?",
+          "Porque cumple varios papeles: las plantas lo absorben en la fotosíntesis, la quema de combustibles fósiles lo libera como principal gas de efecto invernadero y el océano lo capta, lo que baja el pH del agua de mar y provoca la acidificación."
+        ]
+      ],
+      "title": "Quiz de ciencias ambientales — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre ciencias ambientales: fotosíntesis, capa de ozono, acidificación del océano, biodiversidad y más. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz écologie",
+      "crumb": "Sciences de l'environnement",
+      "h1": "Quiz sur les sciences de l'environnement",
+      "intro": [
+        "Les sciences de l'environnement étudient comment les systèmes de la planète s'emboîtent — l'air, l'eau, le sol et tout ce qui y vit — et comment un changement en entraîne un autre. Ce quiz tire quinze questions de ce réseau : d'où vient réellement l'oxygène de la Terre, quel gaz domine l'atmosphère, pourquoi la couche d'ozone compte et ce qui arrive à un lac recevant trop de nutriments.",
+        "Si vous attendiez un quiz sur le tri des déchets, les réponses ici sont plus précises. Le phytoplancton marin produit près de la moitié de l'oxygène de la Terre ; les plantes prennent le dioxyde de carbone de l'air pour fabriquer leur nourriture ; l'azote représente environ 78 % de l'atmosphère. Plus loin, vous croiserez la toundra et le désert, la Grande Barrière de corail, le mot eutrophisation et la raison des saisons : l'inclinaison de l'axe terrestre.",
+        "Chaque réponse est suivie d'une courte explication, et le corrigé complet se trouve sous le jeu. Sans inscription, sans chronomètre et sans limite d'essais : jouez une fois pour le score, puis une autre pour ancrer les idées. Certains termes — eutrophisation, autotrophe, biodiversité — paraissent techniques au départ, mais chacun nomme quelque chose que l'on connaît déjà dès qu'on le décrit simplement."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions traversent les systèmes terrestres dans un ordre approximatif : d'abord l'atmosphère et la photosynthèse, puis l'eau et les océans, ensuite les communautés vivantes et les biomes, et enfin les méthodes qui mesurent la pression humaine sur tout cela.",
+        "Les définitions sont rarement interrogées comme du vocabulaire nu. Chaque terme arrive attaché à un processus réel — la condensation dans le cycle de l'eau, le dioxyde de carbone qui se dissout dans l'eau de mer, les nutriments qui nourrissent une prolifération d'algues — si bien que la réponse demande de comprendre un mécanisme plutôt que de réciter un glossaire."
+      ],
+      "covers": [
+        "Oxygène et photosynthèse : le phytoplancton marin, le dioxyde de carbone absorbé par les plantes et les autotrophes qui fabriquent leur propre nourriture",
+        "L'air autour de nous : l'azote pour environ 78 % de l'atmosphère, la couche d'ozone contre les rayons ultraviolets et les gaz à effet de serre issus des combustibles fossiles",
+        "L'eau en mouvement : la condensation dans le cycle de l'eau, le dioxyde de carbone dissous en mer, l'acidification des océans et la Grande Barrière de corail",
+        "Systèmes vivants : les biomes de la toundra et du désert, la biodiversité et l'eutrophisation due à l'azote et au phosphore, avec ses proliférations d'algues et sa perte d'oxygène",
+        "Mesurer et changer d'échelle : l'empreinte carbone qui domine l'empreinte écologique dans la plupart des pays développés et l'inclinaison de 23,5 degrés de l'axe terrestre à l'origine des saisons"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz porte-t-il uniquement sur le changement climatique ?",
+          "Non. Il couvre aussi l'air, l'eau, les biomes, les récifs et l'écologie : de l'oxygène libéré par le phytoplancton marin aux gaz qui font fonctionner l'atmosphère, et aux causes des saisons."
+        ],
+        [
+          "Faut-il des connaissances scientifiques pour jouer ?",
+          "Non. Chaque question est rédigée simplement et les options sont courtes. Des termes comme eutrophisation ou autotrophe sont expliqués dans la réponse, si bien que le concept arrive avec son sens."
+        ],
+        [
+          "L'ordre des questions change-t-il à chaque partie ?",
+          "Non. L'ordre est fixe pour que le quiz reste reproductible, mais vous pouvez le rejouer autant que vous voulez. Le corrigé ci-dessous indique la bonne option et une explication d'une ligne par question."
+        ],
+        [
+          "Pourquoi le dioxyde de carbone revient-il dans plusieurs questions ?",
+          "Parce qu'il joue plusieurs rôles : les plantes l'absorbent lors de la photosynthèse, la combustion des énergies fossiles le libère comme principal gaz à effet de serre, et l'océan l'absorbe, ce qui abaisse le pH de l'eau de mer et provoque son acidification."
+        ]
+      ],
+      "title": "Quiz sur les sciences de l'environnement — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les sciences de l'environnement : photosynthèse, couche d'ozone, acidification des océans, biodiversité et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "生态测验",
+      "crumb": "环境科学",
+      "h1": "环境科学测验",
+      "intro": [
+        "环境科学讲的是地球各大系统如何彼此咬合——空气、水、土壤，以及生活在其中的一切——以及一处变化如何牵动下一处。这份测验从这张网里取出十五个问题：地球的氧气究竟从哪来，哪种气体主宰大气，臭氧层为何重要，以及当太多养分流入一片湖泊时会发生什么。",
+        "如果你以为这是关于垃圾分类的测验，这里的答案要具体得多。海洋浮游植物制造了地球大约一半的氧气；植物从空气中吸收二氧化碳来制造养分；氮气约占大气的 78%。再往后，你会遇到苔原与沙漠、大堡礁、富营养化这个词，以及四季存在的真正原因：地轴的倾斜。",
+        "每题之后都附简短解析，完整答案印在游戏下方。不用注册，没有计时，也不限重试：先做一遍拿分数，再做一遍把没记住的补牢。有些术语——富营养化、自养生物、生物多样性——乍听很专业，可一旦用平常的话讲清楚，每个词指的都是你本来就懂的事。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目大致按地球系统的顺序推进：先是大气与光合作用，再是水与海洋，然后是生物群落与生物群系，最后是科学家衡量人类对这一切施加压力的方法。",
+        "定义很少被当作孤立的词汇来考。每个术语都挂在一个真实的过程中——水循环里的凝结、溶入海水的二氧化碳、滋养藻华的养分——所以答案靠的是理解机制，而不是背词汇表。"
+      ],
+      "covers": [
+        "氧气与光合作用：海洋浮游植物、植物吸收的二氧化碳，以及能自己制造食物的自养生物",
+        "我们周围的空气：约占大气 78% 的氮气、阻挡紫外线的臭氧层，以及燃烧化石燃料产生的温室气体",
+        "流动的水：水循环中的凝结、二氧化碳溶入海水、海洋酸化与大堡礁",
+        "生命系统：苔原与沙漠两类生物群系、生物多样性，以及由氮和磷引发、带来藻华与缺氧的富营养化",
+        "衡量与尺度：在多数发达国家中占生态足迹大头的碳足迹，以及造成四季的 23.5 度地轴倾角"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只讲气候变化吗？",
+          "不是。它还讲空气、水、生物群系、珊瑚礁与生态学：从海洋浮游植物释放的氧气，到维持大气运转的各种气体，再到四季为何更替。"
+        ],
+        [
+          "玩之前需要科学基础吗？",
+          "不需要。每道题都用平实的语言写成，选项也很短。像富营养化、自养生物这样的术语会在答案里解释，概念连同它的含义一起给出。"
+        ],
+        [
+          "重玩时题目顺序会变吗？",
+          "不会。顺序固定，以保证测验可复现；不过你想重玩多少次都行。下方答案会给出每题的正确选项和一行解析。"
+        ],
+        [
+          "为什么二氧化碳在好几道题里出现？",
+          "因为它扮演着好几个角色：植物在光合作用中吸收它，燃烧化石燃料把它作为主要温室气体释放出来，海洋也会吸收它，从而降低海水 pH 值，推动海洋酸化。"
+        ]
+      ],
+      "title": "环境科学测验 — {n} 道题附答案",
+      "desc": "{n} 道环境科学题：光合作用、臭氧层、海洋酸化、生物多样性等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "環境クイズ",
+      "crumb": "環境科学",
+      "h1": "環境科学クイズ",
+      "intro": [
+        "環境科学は、地球の仕組み——大気、水、土壌、そこに生きるすべてのもの——がどう噛み合い、一つの変化が次の変化をどう呼ぶかを調べる学問です。このクイズはその網の目から十五の問いを取り出します。地球の酸素は実際どこから来るのか、どの気体が大気の大部分を占めるのか、オゾン層はなぜ大切なのか、湖に養分が流れ込みすぎると何が起こるのか。",
+        "ゴミ分別のクイズを想像しているなら、ここでの答えはもっと具体的です。海洋の植物プランクトンは地球の酸素のおよそ半分を作ります。植物は二酸化炭素を空気から取り込んで養分を造ります。窒素は大気の約78パーセントを占めます。さらに先へ進むと、ツンドラと砂漠、グレート・バリア・リーフ、富栄養化という言葉、そして季節が存在する理由——地軸の傾き——に出会います。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、再挑戦の制限もありません。一度目は点数を求めて、二度目は覚えきれなかったところを固めるために。富栄養化、独立栄養生物、生物多様性といった言葉は最初は専門的に響きますが、やさしい言葉で説明されれば、どれもすでに知っている何かに名前を与えたものだと分かります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は地球の仕組みをおおよその順にたどります。まず大気と光合成、次に水と海、それから生き物の集まりと生物群系、最後に人がそれら全体に与える圧力を測る方法です。",
+        "定義が単なる語彙として問われることはほとんどありません。どの用語も実際の過程と結びついて現れます。水循環の凝結、海水に溶ける二酸化炭素、藻類の大発生を養う養分。だから答えは、用語集を暗唱することではなく、仕組みを理解しているかどうかにかかっています。"
+      ],
+      "covers": [
+        "酸素と光合成：海洋の植物プランクトン、植物が吸収する二酸化炭素、自ら食べ物を作る独立栄養生物",
+        "身のまわりの空気：大気の約78パーセントを占める窒素、紫外線を防ぐオゾン層、化石燃料の燃焼から出る温室効果ガス",
+        "動く水：水循環の凝結、海水に溶ける二酸化炭素、海洋酸性化、グレート・バリア・リーフ",
+        "生き物の仕組み：ツンドラと砂漠という生物群系、生物多様性、窒素とリンによる富栄養化がもたらす藻類の大発生と酸素不足",
+        "測る・見わたす：多くの先進国でエコロジカル・フットプリントの大半を占めるカーボン・フットプリント、季節を生む23.5度の地軸の傾き"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "このクイズは気候変動だけを扱っていますか？",
+          "いいえ。大気、水、生物群系、サンゴ礁、生態学も扱います。海洋の植物プランクトンが放つ酸素から、大気を成り立たせる気体、そして季節が移り変わる理由まで含みます。"
+        ],
+        [
+          "科学的な予備知識がなくても遊べますか？",
+          "はい。どの問題も平易な言葉で書かれ、選択肢も短いです。富栄養化や独立栄養生物といった用語は解答の中で説明されるので、概念は意味と一緒に届きます。"
+        ],
+        [
+          "繰り返し遊ぶと問題の順番は変わりますか？",
+          "いいえ。再現性のため順番は固定ですが、何度でも遊べます。下の解答一覧に、各問題の正しい選択肢と一行の解説があります。"
+        ],
+        [
+          "なぜ二酸化炭素がいくつもの問題に出てくるのですか？",
+          "いくつもの役割を担っているからです。植物は光合成で吸収し、化石燃料の燃焼は主要な温室効果ガスとして放出し、海も吸収します。それによって海水のpHが下がり、海洋酸性化が進みます。"
+        ]
+      ],
+      "title": "環境科学クイズ — {n}問・解答付き",
+      "desc": "光合成、オゾン層、海洋酸性化、生物多様性など、環境科学に関する{n}問。すべて解説つき。"
+    }
+  }
+}

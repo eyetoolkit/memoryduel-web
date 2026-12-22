@@ -1,0 +1,263 @@
+{
+  "slug": "chemistry",
+  "copy": {
+    "en": {
+      "eyebrow": "Science quiz",
+      "crumb": "Chemistry",
+      "h1": "Chemistry Quiz",
+      "intro": [
+        "Chemistry explains why gold is written Au, why water boils at 100 °C at sea level and why the air is mostly nitrogen. This quiz works upward from the smallest unit: the atom that still behaves like its element, the particle-level view of water as two hydrogen atoms bonded to one oxygen, and the composition of the atmosphere at roughly 78 percent nitrogen.",
+        "From there it moves to the periodic table and to rules: gold sits at atomic number 79, aluminum is the most abundant metal in the crust, a neutral solution reads pH 7, and equal sharing of electrons gives a nonpolar covalent bond. Organic chemistry appears through the carbon–carbon double bond of an alkene and the sp² hybridization of benzene; energy and speed follow with photosynthesis and the rate-determining step.",
+        "Each question shows the correct option with a short explanation, and the answer key below the game keeps the full list. No account, no timer, no limit on retries — one run for the score, another for the reasoning behind it. If you have not opened a textbook since school, the questions are still answerable by elimination: tungsten's melting point, sulfur at +6 in sulfuric acid and the pH scale are as much about careful reading as memory."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The set runs from the definition of the atom to the highest melting point on record, so it reads like a tour of a first-year course rather than a single chapter. You meet symbols and numbers, gases and metals, bonds and hybrid orbitals, and reactions that absorb or release heat.",
+        "Several items are deliberately paired. Gold appears twice, once as the symbol Au and once as atomic number 79; water appears as a formula, as a boiling point and as a product of photosynthesis, so the same substance is tested from different directions."
+      ],
+      "covers": [
+        "The atom and the periodic table: the smallest unit of an element, gold as Au with atomic number 79, and aluminum as the most abundant metal in the crust",
+        "Water and air: H₂O as hydrogen and oxygen, a boiling point of 100 °C at sea level, and nitrogen at about 78 percent of the atmosphere",
+        "Acidity, bonds and structure: pH 7 for a neutral solution, a nonpolar covalent bond, the alkene carbon–carbon double bond and sp² carbon in benzene",
+        "Energy and reaction rates: photosynthesis as an endothermic reaction, and a rate-determining step with the highest activation energy",
+        "Extremes and oxidation states: tungsten with the highest melting point, and sulfur at +6 in H₂SO₄"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need a calculator or a lab manual?",
+          "No. Every answer can be reasoned or recalled in a few steps: Au comes from the Latin aurum, H₂O is two hydrogens and one oxygen, and in H₂SO₄ the hydrogen and oxygen charges leave sulfur at +6."
+        ],
+        [
+          "Why is gold's symbol Au instead of G?",
+          "The symbol comes from the Latin name aurum. Gold also appears as atomic number 79, which places it among the transition metals in the periodic table."
+        ],
+        [
+          "What does pH 7 mean?",
+          "It marks a neutral solution. Values below 7 are acidic and values above 7 are basic, so 7 sits exactly between the two ranges."
+        ],
+        [
+          "Why is photosynthesis called endothermic?",
+          "Because it absorbs energy: sunlight drives the conversion of carbon dioxide and water into glucose. Combustion and rusting do the opposite and release heat, and freezing water also gives off heat."
+        ]
+      ],
+      "title": "Chemistry Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question chemistry quiz on atoms, the periodic table, pH, bonding and reactions — gold, water, tungsten and more, each answer explained."
+    },
+    "de": {
+      "eyebrow": "Wissenschafts-Quiz",
+      "crumb": "Chemie",
+      "h1": "Chemie-Quiz",
+      "intro": [
+        "Chemie erklärt, warum Gold als Au geschrieben wird, warum Wasser bei Normaldruck bei 100 °C siedet und warum die Luft größtenteils aus Stickstoff besteht. Dieses Quiz arbeitet sich vom kleinsten Baustein nach oben: das Atom, das sich noch wie sein Element verhält, Wasser als zwei Wasserstoffatome an einem Sauerstoffatom, und die Zusammensetzung der Atmosphäre mit rund 78 Prozent Stickstoff.",
+        "Danach geht es zum Periodensystem und zu Regeln: Gold steht bei der Atomzahl 79, Aluminium ist das häufigste Metall der Erdkruste, eine neutrale Lösung hat pH 7, und gleichmäßig geteilte Elektronen ergeben eine unpolare kovalente Bindung. Die organische Chemie kommt über die Kohlenstoff-Kohlenstoff-Doppelbindung des Alkens und die sp²-Hybridisierung des Benzols ins Spiel; Energie und Geschwindigkeit folgen mit der Photosynthese und dem geschwindigkeitsbestimmenden Schritt.",
+        "Jede Frage nennt die richtige Option mit einer kurzen Erklärung, und der Lösungsschlüssel unter dem Spiel hält die ganze Liste bereit. Kein Konto, keine Uhr, keine Begrenzung der Versuche — ein Durchgang für den Punktestand, ein zweiter für die Begründung. Wer seit der Schulzeit kein Lehrbuch mehr aufgeschlagen hat, kommt trotzdem durch Ausschluss weiter: der Schmelzpunkt von Wolfram, Schwefel bei +6 in Schwefelsäure und die pH-Skala verlangen vor allem genaues Lesen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Der Bogen reicht von der Definition des Atoms bis zum höchsten bekannten Schmelzpunkt, wirkt also wie ein Rundgang durch ein Einführungssemester statt durch ein einzelnes Kapitel. Es geht um Symbole und Zahlen, Gase und Metalle, Bindungen und Hybridorbitale sowie um Reaktionen, die Wärme aufnehmen oder abgeben.",
+        "Mehrere Punkte sind bewusst paarig angelegt. Gold kommt zweimal vor, einmal als Symbol Au und einmal als Atomzahl 79; Wasser erscheint als Formel, als Siedepunkt und als Produkt der Photosynthese, sodass derselbe Stoff aus verschiedenen Richtungen geprüft wird."
+      ],
+      "covers": [
+        "Atom und Periodensystem: das kleinste Teilchen eines Elements, Gold als Au mit Atomzahl 79 und Aluminium als häufigstes Metall der Erdkruste",
+        "Wasser und Luft: H₂O aus Wasserstoff und Sauerstoff, Siedepunkt von 100 °C auf Meereshöhe und Stickstoff mit rund 78 Prozent der Atmosphäre",
+        "Säure, Bindungen und Struktur: pH 7 für eine neutrale Lösung, eine unpolare kovalente Bindung, die Kohlenstoff-Doppelbindung im Alken und sp²-Kohlenstoff im Benzol",
+        "Energie und Reaktionsgeschwindigkeit: Photosynthese als endotherme Reaktion und ein geschwindigkeitsbestimmender Schritt mit der höchsten Aktivierungsenergie",
+        "Extreme und Oxidationsstufen: Wolfram mit dem höchsten Schmelzpunkt und Schwefel bei +6 in H₂SO₄"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Brauche ich einen Taschenrechner oder ein Laborhandbuch?",
+          "Nein. Jede Antwort lässt sich in wenigen Schritten herleiten: Au stammt vom lateinischen aurum, H₂O sind zwei Wasserstoffatome und ein Sauerstoffatom, und in H₂SO₄ lassen die Ladungen von Wasserstoff und Sauerstoff für Schwefel +6 übrig."
+        ],
+        [
+          "Warum lautet das Symbol von Gold Au und nicht G?",
+          "Das Symbol kommt vom lateinischen Namen aurum. Gold erscheint außerdem als Atomzahl 79 und steht damit bei den Übergangsmetallen im Periodensystem."
+        ],
+        [
+          "Was bedeutet pH 7?",
+          "Es kennzeichnet eine neutrale Lösung. Werte unter 7 sind sauer, Werte über 7 basisch; die 7 liegt also genau in der Mitte zwischen beiden Bereichen."
+        ],
+        [
+          "Warum gilt die Photosynthese als endotherm?",
+          "Weil sie Energie aufnimmt: Sonnenlicht treibt die Umwandlung von Kohlendioxid und Wasser zu Glucose an. Verbrennung und Rosten tun das Gegenteil und geben Wärme frei, ebenso das Gefrieren von Wasser."
+        ]
+      ],
+      "title": "Chemie-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Chemie: Atom, Periodensystem, pH-Wert, Bindungen und Reaktionen — Gold, Wasser, Wolfram und mehr, jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de ciencia",
+      "crumb": "Química",
+      "h1": "Quiz de química",
+      "intro": [
+        "La química explica por qué el oro se escribe Au, por qué el agua hierve a 100 °C a nivel del mar y por qué el aire es sobre todo nitrógeno. Este quiz sube desde la unidad más pequeña: el átomo que aún se comporta como su elemento, el agua como dos átomos de hidrógeno unidos a uno de oxígeno y la atmósfera con alrededor del 78 % de nitrógeno.",
+        "Después llegan la tabla periódica y las reglas: el oro está en el número atómico 79, el aluminio es el metal más abundante de la corteza, una disolución neutra marca pH 7 y compartir electrones por igual da un enlace covalente no polar. La química orgánica asoma con el doble enlace carbono-carbono del alqueno y la hibridación sp² del benceno; la energía y la velocidad llegan con la fotosíntesis y la etapa determinante.",
+        "Cada pregunta indica la opción correcta con una explicación breve, y el solucionario bajo el juego guarda la lista completa. Sin cuenta, sin cronómetro y sin límite de intentos: una partida para la puntuación y otra para el razonamiento. Aunque no hayas abierto un libro de texto desde el colegio, se llega por descarte: el punto de fusión del tungsteno, el azufre en +6 del ácido sulfúrico y la escala de pH piden sobre todo leer con calma."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El recorrido va de la definición del átomo al punto de fusión más alto conocido, así que se lee como un paseo por un curso introductorio más que por un solo capítulo. Hay símbolos y números, gases y metales, enlaces y orbitales híbridos, y reacciones que absorben o liberan calor.",
+        "Varios puntos están emparejados a propósito. El oro aparece dos veces, como símbolo Au y como número atómico 79; el agua aparece como fórmula, como punto de ebullición y como producto de la fotosíntesis, de modo que la misma sustancia se examina desde direcciones distintas."
+      ],
+      "covers": [
+        "El átomo y la tabla periódica: la unidad más pequeña de un elemento, el oro como Au con número atómico 79 y el aluminio como metal más abundante de la corteza",
+        "Agua y aire: H₂O como hidrógeno y oxígeno, punto de ebullición de 100 °C al nivel del mar y nitrógeno con cerca del 78 % de la atmósfera",
+        "Acidez, enlaces y estructura: pH 7 para una disolución neutra, un enlace covalente no polar, el doble enlace del alqueno y el carbono sp² del benceno",
+        "Energía y velocidad de reacción: la fotosíntesis como reacción endotérmica y una etapa determinante con la mayor energía de activación",
+        "Extremos y estados de oxidación: el tungsteno con el punto de fusión más alto y el azufre en +6 en H₂SO₄"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta calculadora o manual de laboratorio?",
+          "No. Cada respuesta se razona en pocos pasos: Au viene del latín aurum, H₂O son dos hidrógenos y un oxígeno, y en H₂SO₄ las cargas del hidrógeno y del oxígeno dejan al azufre en +6."
+        ],
+        [
+          "¿Por qué el símbolo del oro es Au y no G?",
+          "El símbolo viene del nombre latino aurum. El oro aparece además con el número atómico 79, que lo sitúa entre los metales de transición de la tabla periódica."
+        ],
+        [
+          "¿Qué significa pH 7?",
+          "Señala una disolución neutra. Por debajo de 7 son ácidas y por encima, básicas; el 7 queda justo en el punto medio entre ambos tramos."
+        ],
+        [
+          "¿Por qué se dice que la fotosíntesis es endotérmica?",
+          "Porque absorbe energía: la luz del sol impulsa la conversión de dióxido de carbono y agua en glucosa. La combustión y la formación de óxido hacen lo contrario y liberan calor, igual que congelar agua."
+        ]
+      ],
+      "title": "Quiz de química — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de química: átomo, tabla periódica, pH, enlaces y reacciones — oro, agua, tungsteno y más, cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz science",
+      "crumb": "Chimie",
+      "h1": "Quiz de chimie",
+      "intro": [
+        "La chimie explique pourquoi l'or s'écrit Au, pourquoi l'eau bout à 100 °C au niveau de la mer et pourquoi l'air est surtout de l'azote. Ce quiz remonte depuis la plus petite unité : l'atome qui se comporte encore comme son élément, l'eau vue comme deux atomes d'hydrogène liés à un atome d'oxygène, et l'atmosphère avec environ 78 % d'azote.",
+        "Viennent ensuite le tableau périodique et les règles : l'or se situe au numéro atomique 79, l'aluminium est le métal le plus abondant de la croûte, une solution neutre affiche un pH de 7, et un partage égal des électrons donne une liaison covalente non polaire. La chimie organique pointe avec la double liaison carbone-carbone de l'alcène et l'hybridation sp² du benzène ; l'énergie et la vitesse suivent avec la photosynthèse et l'étape cinétiquement déterminante.",
+        "Chaque question indique la bonne option avec une courte explication, et le corrigé sous le jeu conserve la liste complète. Pas de compte, pas de chronomètre, pas de limite d'essais : une partie pour le score, une autre pour le raisonnement. Même sans avoir ouvert un manuel depuis le lycée, on peut éliminer : le point de fusion du tungstène, le soufre à +6 de l'acide sulfurique et l'échelle de pH demandent surtout une lecture attentive."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Le parcours va de la définition de l'atome au point de fusion le plus élevé connu : on dirait une visite d'un cours d'introduction plutôt que d'un seul chapitre. On y croise des symboles et des nombres, des gaz et des métaux, des liaisons et des orbitales hybrides, et des réactions qui absorbent ou libèrent de la chaleur.",
+        "Plusieurs points sont associés volontairement. L'or apparaît deux fois, comme symbole Au et comme numéro atomique 79 ; l'eau apparaît comme formule, comme point d'ébullition et comme produit de la photosynthèse, si bien que la même substance est interrogée sous plusieurs angles."
+      ],
+      "covers": [
+        "L'atome et le tableau périodique : la plus petite unité d'un élément, l'or en Au avec le numéro atomique 79 et l'aluminium comme métal le plus abondant de la croûte",
+        "Eau et air : H₂O formée d'hydrogène et d'oxygène, ébullition à 100 °C au niveau de la mer et azote pour environ 78 % de l'atmosphère",
+        "Acidité, liaisons et structure : pH 7 pour une solution neutre, liaison covalente non polaire, double liaison de l'alcène et carbone sp² du benzène",
+        "Énergie et vitesse de réaction : la photosynthèse comme réaction endothermique et une étape cinétiquement déterminante à plus haute énergie d'activation",
+        "Extrêmes et états d'oxydation : le tungstène au point de fusion le plus élevé et le soufre à +6 dans H₂SO₄"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il une calculatrice ou un manuel de laboratoire ?",
+          "Non. Chaque réponse se déduit en quelques étapes : Au vient du latin aurum, H₂O représente deux hydrogènes et un oxygène, et dans H₂SO₄ les charges de l'hydrogène et de l'oxygène laissent le soufre à +6."
+        ],
+        [
+          "Pourquoi le symbole de l'or est-il Au et non G ?",
+          "Le symbole vient du nom latin aurum. L'or apparaît aussi au numéro atomique 79, ce qui le place parmi les métaux de transition du tableau périodique."
+        ],
+        [
+          "Que signifie un pH de 7 ?",
+          "Il marque une solution neutre. En dessous de 7, les solutions sont acides ; au-dessus, elles sont basiques : le 7 se trouve donc juste entre les deux."
+        ],
+        [
+          "Pourquoi la photosynthèse est-elle dite endothermique ?",
+          "Parce qu'elle absorbe de l'énergie : la lumière du soleil entraîne la conversion du dioxyde de carbone et de l'eau en glucose. La combustion et la rouille font l'inverse en libérant de la chaleur, tout comme la congélation de l'eau."
+        ]
+      ],
+      "title": "Quiz de chimie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions de chimie : atome, tableau périodique, pH, liaisons et réactions — or, eau, tungstène et plus, chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "科学测验",
+      "crumb": "化学",
+      "h1": "化学测验",
+      "intro": [
+        "化学解释了很多日常现象：为什么金的符号写作 Au，为什么水在海平面100°C沸腾，为什么空气里最多的是氮。这份测验从最小的单位向上走：仍能表现出该元素化学性质的原子、由两个氢原子与一个氧原子结合而成的水，以及氮约占78%的大气。",
+        "接着是元素周期表与规律：金的原子序数是79，铝是地壳中含量最多的金属，中性溶液的pH为7，电子均分形成非极性共价键。有机化学通过烯烃的碳碳双键和苯的sp²杂化登场；能量与速率则由光合作用与决速步来考。",
+        "每道题都给出正确选项和简短解析，完整答案就在游戏下方。无需账号、没有计时、不限重试——先答一遍看分数，再答一遍看推理。就算毕业后没再翻开过课本，也能靠排除找到答案：钨的熔点、硫酸中硫的+6价以及pH标度，考的更多是细心读题。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "范围从原子的定义一直到已知最高的熔点，读起来更像一门入门课的整体巡礼，而非某一章的测验。其中有符号与数字、气体与金属、化学键与杂化轨道，还有吸热或放热的反应。",
+        "有几处是特意成对设计的。金出现两次，一次考符号 Au，一次考原子序数79；水则以化学式、沸点和光合作用产物的身份出现，同一物质被从不同方向考到。"
+      ],
+      "covers": [
+        "原子与元素周期表：元素的最小单位、金的符号 Au 与原子序数79、地壳中含量最多的金属铝",
+        "水与空气：H₂O由氢和氧组成、海平面沸点100°C、氮约占大气的78%",
+        "酸碱性、化学键与结构：中性溶液的pH 7、非极性共价键、烯烃的碳碳双键与苯中sp²杂化的碳",
+        "能量与反应速率：光合作用是吸热反应，决速步具有最高活化能",
+        "极端性质与氧化态：熔点最高的钨，以及H₂SO₄中+6价的硫"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要计算器或实验手册吗？",
+          "不需要。每道题几步推理就能得到答案：Au来自拉丁语 aurum，H₂O是两个氢加一个氧，而在H₂SO₄中，氢和氧的电荷让硫只剩+6。"
+        ],
+        [
+          "为什么金的符号是 Au 而不是 G？",
+          "符号来自拉丁语名称 aurum。金还以原子序数79出现，这让它归入元素周期表里的过渡金属。"
+        ],
+        [
+          "pH为7表示什么？",
+          "它表示溶液呈中性。低于7为酸性，高于7为碱性，所以7正好处在两者之间。"
+        ],
+        [
+          "为什么说光合作用是吸热反应？",
+          "因为它吸收能量：阳光推动二氧化碳和水转化为葡萄糖。燃烧与生锈正好相反，会放出热量，水结冰同样放热。"
+        ]
+      ],
+      "title": "化学测验 — {n} 道题附答案",
+      "desc": "{n} 道化学题：原子、元素周期表、pH、化学键与反应——金、水、钨等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "科学クイズ",
+      "crumb": "化学",
+      "h1": "化学クイズ",
+      "intro": [
+        "化学は身近な疑問に答えてくれます。なぜ金の元素記号はAuなのか、なぜ水は海面で100 ℃で沸騰するのか、なぜ空気の大半が窒素なのか。このクイズは最小の単位から積み上げます。その元素の化学的性質を保つ最小の粒子である原子、水素二つと酸素一つが結びついた水、そして窒素がおよそ78パーセントを占める大気です。",
+        "次に周期表と法則へ進みます。金は原子番号79、アルミニウムは地殻に最も多い金属、中性の溶液はpH 7、電子を等しく分け合うと無極性共有結合になります。有機化学はアルケンの炭素炭素二重結合とベンゼンのsp²混成で姿を見せ、エネルギーと速さは光合成と律速段階で問われます。",
+        "すべての設問に正しい選択肢と短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦も無制限。一度目は得点のために、二度目は理由のために。学校を出てから教科書を開いていなくても消去法でたどり着けます。タングステンの融点、硫酸中の硫黄の+6、そしてpHの目盛りは、記憶よりも丁寧な読解を求めます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "範囲は原子の定義から知られている最も高い融点まで及び、一つの章というより入門講義をひと巡りする構成です。記号と数、気体と金属、化学結合と混成軌道、そして熱を吸収したり放出したりする反応が出てきます。",
+        "いくつかは意図的に対にされています。金は元素記号Auと原子番号79として二度現れ、水は化学式、沸点、光合成の産物として姿を変え、同じ物質が異なる方向から問われます。"
+      ],
+      "covers": [
+        "原子と周期表：元素の最小単位、元素記号Auと原子番号79の金、地殻に最も多い金属アルミニウム",
+        "水と空気：水素と酸素からなるH₂O、海面での沸点100 ℃、大気の約78パーセントを占める窒素",
+        "酸性・化学結合・構造：中性溶液のpH 7、無極性共有結合、アルケンの炭素炭素二重結合、ベンゼンのsp²炭素",
+        "エネルギーと反応速度：吸熱反応としての光合成、最も高い活性化エネルギーをもつ律速段階",
+        "極端な性質と酸化数：最も高い融点をもつタングステン、H₂SO₄中の+6の硫黄"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "電卓や実験書は必要ですか？",
+          "いいえ。どの答えも数手で導けます。Auはラテン語のaurumから、H₂Oは水素二つと酸素一つ、H₂SO₄では水素と酸素の電荷の分だけ硫黄が+6になります。"
+        ],
+        [
+          "金の元素記号がGではなくAuなのはなぜですか？",
+          "記号はラテン語の名前aurumに由来します。金は原子番号79としても現れ、周期表の遷移金属に位置づけられます。"
+        ],
+        [
+          "pH 7は何を意味しますか？",
+          "中性の溶液を示します。7より低ければ酸性、高ければ塩基性なので、7はそのちょうど間にある位置です。"
+        ],
+        [
+          "光合成が吸熱反応とされるのはなぜですか？",
+          "エネルギーを吸収するからです。太陽の光が二酸化炭素と水をグルコースに変える反応を進めます。燃焼やさびは逆に熱を放出し、水が凍るときも熱が出ます。"
+        ]
+      ],
+      "title": "化学クイズ — {n}問・解答付き",
+      "desc": "原子、周期表、pH、化学結合、反応など{n}問。金、水、タングステンほか、すべて解説つき。"
+    }
+  }
+}
