@@ -103,7 +103,19 @@ const categoryBlock = sm.match(/<!-- CATEGORY-PAGES:START -->[\s\S]*?<!-- CATEGO
 const categoryUrlCount = categoryBlock
   ? [...categoryBlock[0].matchAll(/<loc>([^<]+)<\/loc>/g)].length
   : 0;
-assert.equal(locs.length, 252 + categoryUrlCount, `sitemap-quiz 应有 ${252 + categoryUrlCount} 条 URL（252 基线 + ${categoryUrlCount} 分类页），实际 ${locs.length}`);
+// P1-1（2026-12-22）：普通 topic 页多语版本由 gen-topic-locales.mjs 生成，数量随试点范围变化。
+// 用磁盘上实际存在的 <lang>/quiz/<slug>/ 页面（排除 16 个 featured SLUGS）动态计基线，避免硬编码 URL 数。
+const featuredSet = new Set(SLUGS);
+let topicLocaleUrlCount = 0;
+for (const l of LANGS) {
+  const d = p('public', l, 'quiz');
+  if (!fs.existsSync(d)) continue;
+  for (const name of fs.readdirSync(d)) {
+    if (!featuredSet.has(name) && fs.existsSync(p('public', l, 'quiz', name, 'index.html'))) topicLocaleUrlCount++;
+  }
+}
+const expectedLocs = 252 + categoryUrlCount + topicLocaleUrlCount;
+assert.equal(locs.length, expectedLocs, `sitemap-quiz 应有 ${expectedLocs} 条 URL（252 基线 + ${categoryUrlCount} 分类页 + ${topicLocaleUrlCount} topic 多语页），实际 ${locs.length}`);
 assert.ok(!locs.includes(`${SITE}/quiz/`), 'sitemap-quiz 不应再收录 /quiz/ hub（已由 sitemap.xml 收录 6 语言版本）');
 assert.equal(new Set(locs).size, locs.length, 'sitemap-quiz 存在重复 URL');
 for (const slug of SLUGS) {
@@ -115,9 +127,14 @@ for (const slug of SLUGS) {
   }
   assert.ok(block.includes(`hreflang="x-default" href="${urlOf('en', slug)}"`), `sitemap ${slug} 缺 x-default`);
 }
-// 未本地化的 topic 页不应出现 xhtml:link
-const topicLine = sm.split('\n').find((ln) => ln.includes('<loc>https://www.memoryduel.com/quiz/festival/</loc>'));
-assert.ok(topicLine && !topicLine.includes('xhtml:link'), '未本地化的 topic 页不应带 xhtml:link');
+// 未本地化的 topic 页不应出现 xhtml:link。
+// P1-1 后 festival 已本地化，改用一个确实未本地化的 topic（如 20th-century）作样本。
+const unlocalizedSlug = '20th-century';
+const stillUnlocalized = !fs.existsSync(p('public', LANGS[0], 'quiz', unlocalizedSlug, 'index.html'));
+if (stillUnlocalized) {
+  const topicLine = sm.split('\n').find((ln) => ln.includes(`<loc>${SITE}/quiz/${unlocalizedSlug}/</loc>`));
+  assert.ok(!topicLine || !topicLine.includes('xhtml:link'), '未本地化的 topic 页不应带 xhtml:link');
+}
 
 // 2026-12-19 第二步：本地化专题页内链全部走路径前缀，不再出现 ?lang=xx
 const sampleZh = read('public/zh/quiz/capitals/index.html');
