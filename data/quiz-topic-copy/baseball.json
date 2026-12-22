@@ -1,0 +1,263 @@
+{
+  "slug": "baseball",
+  "copy": {
+    "en": {
+      "eyebrow": "Sports quiz",
+      "crumb": "Baseball",
+      "h1": "Baseball Quiz",
+      "intro": [
+        "Baseball looks simple from the stands: a white ball with red stitching, a bat, four bases and a diamond of grass. Then you start counting — nine fielders, three strikes, four balls, four bases and 108 double stitches on a Major League ball — and the game turns out to be a small machine of precise numbers. This quiz asks about all of them, and about the words the sport has given to everyday English.",
+        "The questions run from the very basics, such as the colour and shape of the ball, to the rules that decide an at-bat: a batter is out after three strikes, walks after four balls, and scores only by touching all four bases. One item covers Nolan Ryan's 5,714 career strikeouts, and another follows the sport's Olympic story — dropped after Beijing 2008, back for Tokyo 2020.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. No sign-up, no clock and no limit on attempts, so you can work out the difference between a home run and a walk at your own pace. The 1998 comedy 'Baseketball', which fuses two sports in its title, gets a question as well, so a little wordplay is part of the test."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The set moves from equipment to rules to records, so it suits both someone who has never watched an inning and a fan who wants to check the details. Roughly a third of the questions are about numbers: fielders, strikes, balls, bases and stitches.",
+        "The rest test vocabulary and history — what a bullpen is, where the home run belongs, which sport a film title borrowed from, and when baseball left the Olympic programme and came back."
+      ],
+      "covers": [
+        "Equipment: a white ball with red stitching, spherical in shape, with 108 double stitches on a Major League ball",
+        "Nine fielders on defence — pitcher, catcher, four infielders and three outfielders — and the bullpen where relievers warm up",
+        "The count: three strikes for a strikeout, four balls for a walk, and four bases touched to score a run",
+        "Records and titles: Nolan Ryan's 5,714 career strikeouts and a World Series decided by the first team to win four games",
+        "Beyond the diamond: the 1998 film 'Baseketball' and the sport's exit after Beijing 2008 and return at Tokyo 2020"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to follow Major League Baseball to play?",
+          "No. Almost every question is about the rules, the equipment or the vocabulary of the sport. The only item that asks for a specific record is about Nolan Ryan, and the explanation names his 5,714 strikeouts."
+        ],
+        [
+          "Why is there a question about a comedy film?",
+          "Because 'Baseketball' (1998) is a word puzzle as much as a movie: the title mashes baseball and basketball together. The question simply asks which two sports the invented game combines."
+        ],
+        [
+          "How does a batter actually score a run?",
+          "By reaching all four bases safely. The batter must touch first, second and third base and then home plate; a home run is the same trip completed on one hit, without being thrown out along the way."
+        ],
+        [
+          "Are the questions the same every time?",
+          "Yes. The order is fixed so scores stay comparable, but you can replay freely. The answer key under the game shows the correct option and a one-line reason for each of the fifteen questions."
+        ]
+      ],
+      "title": "Baseball Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question baseball quiz covering rules, positions, the World Series, Nolan Ryan's record and Olympic history. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Sport-Quiz",
+      "crumb": "Baseball",
+      "h1": "Baseball-Quiz",
+      "intro": [
+        "Von den Rängen wirkt Baseball einfach: ein weißer Ball mit roten Nähten, ein Schläger, vier Bases und ein Rasen-Diamant. Doch dann fängt man an zu zählen — neun Feldspieler, drei Strikes, vier Balls, vier Bases und 108 Doppelnähte an einem Ball der Major League —, und das Spiel entpuppt sich als kleine Maschine aus genauen Zahlen. Dieses Quiz fragt nach all dem und nach den Wörtern, die der Sport dem Alltag geschenkt hat.",
+        "Die Fragen reichen von den Grundlagen, etwa Farbe und Form des Balls, bis zu den Regeln eines Schlagdurchgangs: Der Schlagmann ist nach drei Strikes aus, läuft nach vier Balls zur ersten Base, und ein Punkt zählt nur, wenn er alle vier Bases berührt. Eine Frage gilt Nolan Ryan und seinen 5.714 Karriere-Strikeouts, eine weitere der olympischen Geschichte — nach Peking 2008 gestrichen, für Tokio 2020 zurück.",
+        "Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche — so lässt sich der Unterschied zwischen Home Run und Walk in Ruhe durchdenken. Auch die Komödie „Baseketball“ von 1998, die im Titel zwei Sportarten verschmilzt, kommt einmal dran."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Der Satz führt von der Ausrüstung über die Regeln zu den Rekorden und eignet sich damit für Leute, die noch nie ein Inning gesehen haben, ebenso wie für Fans, die Details prüfen wollen. Etwa ein Drittel der Fragen dreht sich um Zahlen: Feldspieler, Strikes, Balls, Bases und Nähte.",
+        "Der Rest prüft Wortschatz und Geschichte — was ein Bullpen ist, zu welchem Sport der Home Run gehört, welcher Film sich bei zwei Sportarten bedient und wann Baseball aus dem olympischen Programm fiel und zurückkehrte."
+      ],
+      "covers": [
+        "Ausrüstung: ein weißer Ball mit roten Nähten, kugelrund, mit 108 Doppelnähten an einem Ball der Major League",
+        "Neun Feldspieler in der Verteidigung — Pitcher, Catcher, vier Innenfeldspieler und drei Außenfeldspieler — sowie der Bullpen für die Relief-Pitcher",
+        "Der Zähler: drei Strikes für einen Strikeout, vier Balls für einen Walk, vier Bases für einen Punkt",
+        "Rekorde und Titel: Nolan Ryans 5.714 Karriere-Strikeouts und eine World Series, die das erste Team mit vier Siegen gewinnt",
+        "Jenseits des Diamanten: der Film „Baseketball“ von 1998 sowie der Abschied nach Peking 2008 und die Rückkehr in Tokio 2020"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich die Major League verfolgen, um mitzuspielen?",
+          "Nein. Fast jede Frage betrifft Regeln, Ausrüstung oder Wortschatz des Sports. Nur eine verlangt einen konkreten Rekord, nämlich den von Nolan Ryan, und die Erklärung nennt seine 5.714 Strikeouts."
+        ],
+        [
+          "Warum gibt es eine Frage zu einer Filmkomödie?",
+          "Weil „Baseketball“ (1998) ebenso ein Wortspiel wie ein Film ist: Der Titel verschmilzt Baseball und Basketball. Die Frage will nur wissen, welche zwei Sportarten die erfundene Spielart verbindet."
+        ],
+        [
+          "Wie erzielt ein Schlagmann überhaupt einen Punkt?",
+          "Indem er alle vier Bases sicher erreicht. Er muss die erste, zweite und dritte Base sowie die Home Plate berühren; ein Home Run ist derselbe Weg mit einem Schlag, ohne unterwegs ausgemacht zu werden."
+        ],
+        [
+          "Sind die Fragen jedes Mal gleich?",
+          "Ja. Die Reihenfolge ist fest, damit Ergebnisse vergleichbar bleiben, aber Sie können beliebig oft wiederholen. Der Lösungsschlüssel unter dem Spiel zeigt zu jeder der fünfzehn Fragen die richtige Option und einen Satz Begründung."
+        ]
+      ],
+      "title": "Baseball-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Baseball-Quiz mit {n} Fragen: Regeln, Positionen, World Series, Nolan Ryan und Olympiageschichte. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de deportes",
+      "crumb": "Béisbol",
+      "h1": "Quiz de béisbol",
+      "intro": [
+        "Visto desde la grada, el béisbol parece sencillo: una pelota blanca con costuras rojas, un bate, cuatro bases y un diamante de hierba. Luego empiezas a contar —nueve defensores, tres strikes, cuatro bolas, cuatro bases y 108 dobles costuras en una pelota de las Grandes Ligas— y el juego resulta ser una pequeña máquina de números exactos. Este quiz pregunta por todo eso y por las palabras que el deporte ha regalado al idioma diario.",
+        "Las preguntas van de lo más básico, como el color y la forma de la pelota, a las reglas que deciden un turno: el bateador queda fuera con tres strikes, camina a primera con cuatro bolas y solo anota si pisa las cuatro bases. Una pregunta trata de Nolan Ryan y sus 5.714 ponches de por vida, y otra de la historia olímpica: fuera tras Pekín 2008, de vuelta en Tokio 2020.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego. Sin registro, sin cronómetro y sin límite de intentos, para que pienses con calma la diferencia entre un jonrón y una base por bolas. La comedia «Baseketball» de 1998, que funde dos deportes en su título, también tiene su pregunta."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El conjunto va del equipo a las reglas y de ahí a los récords, así que sirve tanto a quien nunca ha visto una entrada como a quien quiere comprobar detalles. Cerca de un tercio de las preguntas son numéricas: defensores, strikes, bolas, bases y costuras.",
+        "El resto examina vocabulario e historia: qué es el bullpen, en qué deporte se anota un jonrón, de qué dos deportes toma el título una película y cuándo el béisbol salió del programa olímpico y regresó."
+      ],
+      "covers": [
+        "Equipo: pelota blanca con costuras rojas, esférica, con 108 dobles costuras en una pelota de las Grandes Ligas",
+        "Nueve defensores —lanzador, receptor, cuatro jugadores de cuadro y tres jardineros— y el bullpen donde calientan los relevistas",
+        "La cuenta: tres strikes para un ponche, cuatro bolas para una base por bolas y cuatro bases pisadas para anotar una carrera",
+        "Récords y títulos: los 5.714 ponches de Nolan Ryan y una Serie Mundial que gana el primero en llegar a cuatro triunfos",
+        "Más allá del diamante: la película «Baseketball» (1998) y la salida tras Pekín 2008 con regreso en Tokio 2020"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta seguir las Grandes Ligas para jugar?",
+          "No. Casi todas las preguntas tratan de reglas, equipo o vocabulario del deporte. La única que pide un récord concreto es la de Nolan Ryan, y la explicación cita sus 5.714 ponches."
+        ],
+        [
+          "¿Por qué hay una pregunta sobre una película cómica?",
+          "Porque «Baseketball» (1998) es tanto un juego de palabras como una película: el título funde béisbol y baloncesto. La pregunta solo pide qué dos deportes combina el juego inventado."
+        ],
+        [
+          "¿Cómo anota realmente una carrera el bateador?",
+          "Llegando a salvo a las cuatro bases. Debe pisar primera, segunda y tercera y luego el plato; un jonrón es ese mismo recorrido en un solo batazo, sin ser puesto out por el camino."
+        ],
+        [
+          "¿Cambian las preguntas en cada partida?",
+          "No. El orden es fijo para que las puntuaciones sigan siendo comparables, pero puedes repetir cuantas veces quieras. El solucionario de abajo muestra la opción correcta y una línea de explicación para cada una de las quince preguntas."
+        ]
+      ],
+      "title": "Quiz de béisbol — {n} preguntas con respuestas",
+      "desc": "Un quiz de béisbol con {n} preguntas: reglas, posiciones, Serie Mundial, Nolan Ryan e historia olímpica. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de sport",
+      "crumb": "Baseball",
+      "h1": "Quiz sur le baseball",
+      "intro": [
+        "Vu des tribunes, le baseball paraît simple : une balle blanche aux coutures rouges, une batte, quatre bases et un losange de gazon. Puis on se met à compter — neuf défenseurs, trois prises, quatre balles, quatre bases et 108 doubles coutures sur une balle des Ligues majeures — et le jeu se révèle une petite machine de chiffres précis. Ce quiz porte sur tout cela et sur les mots que ce sport a donnés à la langue courante.",
+        "Les questions vont des bases les plus simples, la couleur et la forme de la balle, aux règles d'un passage à la batte : le frappeur est retiré après trois prises, il marche vers la première après quatre balles et ne marque qu'en touchant les quatre bases. Une question porte sur Nolan Ryan et ses 5 714 retraits au bâton en carrière, une autre sur l'histoire olympique : rayé après Pékin 2008, de retour à Tokyo 2020.",
+        "Chaque réponse s'accompagne d'une courte explication, et le corrigé complet se trouve sous le jeu. Pas d'inscription, pas de chronomètre, pas de limite d'essais : vous pouvez réfléchir tranquillement à la différence entre un coup de circuit et un but sur balles. La comédie « Baseketball » de 1998, qui fusionne deux sports dans son titre, a droit elle aussi à sa question."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "L'ensemble va du matériel aux règles puis aux records : il convient donc à qui n'a jamais vu une manche comme à qui veut vérifier des détails. Près d'un tiers des questions portent sur des nombres : défenseurs, prises, balles, bases et coutures.",
+        "Le reste interroge le vocabulaire et l'histoire : ce qu'est le bullpen, dans quel sport on réussit un coup de circuit, à quels deux sports un film emprunte son titre, et quand le baseball a quitté le programme olympique avant d'y revenir."
+      ],
+      "covers": [
+        "Matériel : une balle blanche aux coutures rouges, sphérique, avec 108 doubles coutures sur une balle des Ligues majeures",
+        "Neuf défenseurs — lanceur, receveur, quatre joueurs de champ intérieur et trois de champ extérieur — et le bullpen où s'échauffent les releveurs",
+        "Le compte : trois prises pour un retrait au bâton, quatre balles pour un but sur balles, quatre bases touchées pour marquer un point",
+        "Records et titres : les 5 714 retraits au bâton de Nolan Ryan et une Série mondiale gagnée par la première équipe à quatre victoires",
+        "Au-delà du losange : le film « Baseketball » (1998), puis la sortie après Pékin 2008 et le retour à Tokyo 2020"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il suivre les Ligues majeures pour jouer ?",
+          "Non. Presque toutes les questions portent sur les règles, le matériel ou le vocabulaire du sport. La seule qui demande un record précis concerne Nolan Ryan, et l'explication cite ses 5 714 retraits au bâton."
+        ],
+        [
+          "Pourquoi une question sur une comédie ?",
+          "Parce que « Baseketball » (1998) est autant un jeu de mots qu'un film : le titre fond le baseball et le basket-ball. La question demande simplement quels deux sports le jeu inventé réunit."
+        ],
+        [
+          "Comment un frappeur marque-t-il vraiment un point ?",
+          "En atteignant les quatre bases sans être retiré. Il doit fouler la première, la deuxième et la troisième, puis le marbre ; un coup de circuit est ce même trajet en un seul coup, sans être éliminé en route."
+        ],
+        [
+          "Les questions sont-elles toujours les mêmes ?",
+          "Oui. L'ordre est fixe pour que les scores restent comparables, mais vous pouvez rejouer librement. Le corrigé sous le jeu donne pour chacune des quinze questions la bonne option et une ligne d'explication."
+        ]
+      ],
+      "title": "Quiz sur le baseball — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le baseball : règles, postes, Série mondiale, Nolan Ryan et histoire olympique. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "体育测验",
+      "crumb": "棒球",
+      "h1": "棒球测验",
+      "intro": [
+        "从看台望过去，棒球似乎很简单：一颗白底红缝的球、一根球棒、四个垒包，还有一片草地内野。可一旦开始数——九名守备、三振出局的第三颗好球、四坏保送、四个垒包、大联盟用球上的108道双缝线——这项运动就成了一台由数字精密咬合的小机器。这份测验既考这些数字，也考棒球送给日常语言的词。",
+        "题目从最基础的球的颜色和形状，问到决定一个打席的规则：三振出局、四坏上一垒、必须踩过四个垒包才算得分。有一道题讲诺兰·莱恩生涯5714次三振，还有一道讲棒球的奥运经历：2008年北京之后被移出，2020年东京回归。",
+        "每题附一句解析，完整答案就在游戏下方。无需注册、没有计时、不限次数，你可以慢慢想清楚全垒打与四坏保送的区别。1998年的喜剧《Baseketball》把两种运动拼进片名，这里也给它留了一道题。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "整组题从装备到规则再到纪录，既适合没看过一局球的人，也适合想核对细节的球迷。大约三分之一的问题与数字有关：守备人数、好球、坏球、垒包与缝线。",
+        "其余考词汇与历史：牛棚是做什么的、全垒打属于哪项运动、一部电影的片名借了哪两种运动、棒球何时离开奥运又何时回来。"
+      ],
+      "covers": [
+        "装备：白底红缝、球体浑圆，大联盟用球有108道双缝线",
+        "防守方九人——投手、捕手、四名内野手与三名外野手——以及让后援投手热身的牛棚",
+        "球数：三振出局需三好球，四坏保送需四坏球，踩过四个垒包才得一分",
+        "纪录与冠军：诺兰·莱恩生涯5714次三振，世界大赛先赢四场者夺冠",
+        "内野之外：1998年电影《Baseketball》，以及2008年北京后退出奥运、2020年东京回归"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "要玩这个测验，需要关注大联盟吗？",
+          "不需要。几乎所有题目都关于规则、装备或这项运动的词汇。唯一要求具体纪录的是诺兰·莱恩那题，解析里写明了他的5714次三振。"
+        ],
+        [
+          "为什么会有一道关于喜剧电影的题？",
+          "因为《Baseketball》（1998）既是电影也是文字游戏：片名把棒球和篮球揉在一起。题目只问这个虚构运动结合了哪两种运动。"
+        ],
+        [
+          "击球员究竟怎么得分？",
+          "安全踩过四个垒包。击球员必须依次踏过一垒、二垒、三垒，再回到本垒；全垒打就是一次击球走完同一段路，中途没被刺杀。"
+        ],
+        [
+          "每次玩的题目会变吗？",
+          "不会。顺序固定，方便比较分数，但可以随意重玩。下方的答案会列出十五道题各自的正确选项和一行理由。"
+        ]
+      ],
+      "title": "棒球测验 — {n} 道题附答案",
+      "desc": "{n} 道棒球题：规则、位置、世界大赛、诺兰·莱恩与奥运历程，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "スポーツクイズ",
+      "crumb": "野球",
+      "h1": "野球クイズ",
+      "intro": [
+        "スタンドから見る野球は単純に見えます。赤い縫い目の白い球、バット、四つの塁、芝のダイヤモンド。ところが数え始めると——守備は九人、三振はストライク三つ、四球はボール四つ、得点は四つの塁、そして大リーグの球には百八本の二重縫い——歩合や規則が正確な数字の機械であることが分かります。このクイズはそのすべてと、野球が日常の言葉に残した語を問います。",
+        "問題は球の色や形といった基本から、打席を決める規則まで及びます。ストライク三つで三振、ボール四つで四球、四つの塁を踏んで初めて得点です。ノーラン・ライアンの通算五千七百十四奪三振を扱う問題もあれば、五輪の歩みを問う問題もあります。北京二〇〇八後に外れ、東京二〇二〇で復帰しました。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、回数制限なしなので、本塁打と四球の違いをゆっくり考えられます。一九九八年のコメディ映画「Baseketball」も、タイトルで二つの競技を混ぜた作品として一問登場します。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "用具から規則、そして記録へと並んでいるので、一度もイニングを見たことがない人にも、細部を確かめたいファンにも向いています。問題の約三分の一は数字がらみで、守備人数、ストライク、ボール、塁、縫い目を尋ねます。",
+        "残りは語彙と歴史です。ブルペンとは何か、本塁打はどの競技のものか、ある映画の題名がどの二つの競技から来たか、野球が五輪から外れ、いつ戻ったか。"
+      ],
+      "covers": [
+        "用具：赤い縫い目の白い球、球形、大リーグの球には百八本の二重縫い",
+        "守備の九人——投手、捕手、内野手四人、外野手三人——と、救援投手が準備するブルペン",
+        "カウント：三振はストライク三つ、四球はボール四つ、得点は四つの塁を踏むこと",
+        "記録とタイトル：ノーラン・ライアンの通算五千七百十四奪三振、先に四勝したチームが制するワールドシリーズ",
+        "ダイヤモンドの外へ：一九九八年の映画「Baseketball」、北京二〇〇八後の撤退と東京二〇二〇での復帰"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "大リーグを追っていないと遊べませんか？",
+          "いいえ。ほとんどは規則、用具、競技の語彙に関する問いです。具体的な記録を求めるのはノーラン・ライアンの一問だけで、解説に通算五千七百十四奪三振とあります。"
+        ],
+        [
+          "なぜコメディ映画の問題があるのですか？",
+          "「Baseketball」（一九九八年）は映画であると同時に言葉遊びだからです。題名は野球とバスケットボールを混ぜています。問いは、その架空の競技がどの二つを組み合わせたかだけを尋ねます。"
+        ],
+        [
+          "打者はどうやって得点するのですか？",
+          "四つの塁を安全に踏むことです。一塁、二塁、三塁、そして本塁へ。本塁打は、その同じ道のりを一本の打球で、途中でアウトにならずに走り切るものです。"
+        ],
+        [
+          "問題は毎回変わりますか？",
+          "いいえ。得点を比べられるよう順番は固定ですが、何度でも遊べます。下の解答一覧に、十五問それぞれの正しい選択肢と一行の理由が示されています。"
+        ]
+      ],
+      "title": "野球クイズ — {n}問・解答付き",
+      "desc": "野球{n}問：規則、守備位置、ワールドシリーズ、ノーラン・ライアン、五輪の歴史。すべて解説つき。"
+    }
+  }
+}

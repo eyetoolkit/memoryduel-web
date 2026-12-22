@@ -1,0 +1,263 @@
+{
+  "slug": "sculpture",
+  "copy": {
+    "en": {
+      "eyebrow": "Art quiz",
+      "crumb": "Sculpture",
+      "h1": "Sculpture Quiz",
+      "intro": [
+        "Sculpture is the art of making a body out of stone, bronze or something stranger — and then deciding what that body should say. This quiz works through fifteen questions on the makers and the making: Michelangelo's marble David, Rodin's bronze thinkers, a porcelain urinal that scandalised the art world, and the little bronze mermaid who has sat in a Copenhagen harbour since 1913.",
+        "Several questions circle the same figures from different directions, so you will meet Michelangelo's David more than once — carved in marble between 1501 and 1504 and housed in Florence's Galleria dell'Accademia — and Auguste Rodin across The Thinker, The Kiss, The Burghers of Calais and the Gates of Hell. Others step outside the canon, to ancient Greek originals known only through Roman copies, or to the engineers behind a monument.",
+        "Nothing here needs a studio visit. Each question carries a short explanation, the full answer key sits below the game, and you can play as often as you like without registering or racing a clock. Whether you know the Accademia from a postcard or from a queue, the questions are about recognising how a work was made and why it still gets talked about."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions group around a handful of careers rather than spreading thinly across art history. Michelangelo's David is tested through its maker, its city and its museum; Rodin appears through several of his best-known bronzes and the Gates of Hell that produced figures such as The Thinker.",
+        "Beyond those two, the quiz reaches the Dada provocation of Duchamp's Fountain, the public monument of Eriksen's Little Mermaid, and the classical and engineering lineages behind The Dying Gaul and the Statue of Liberty's iron framework."
+      ],
+      "covers": [
+        "Michelangelo's David: marble carved 1501–1504, displayed at the Galleria dell'Accademia in Florence",
+        "Auguste Rodin: The Thinker, The Kiss, The Burghers of Calais, The Age of Bronze and the Gates of Hell",
+        "The Little Mermaid: Edvard Eriksen's bronze unveiled in Copenhagen in 1913",
+        "Duchamp's Fountain: the 1917 porcelain urinal signed 'R. Mutt' and the Dada readymade",
+        "Ancient and engineering: Epigonus's Dying Gaul and Gustave Eiffel's framework for the Statue of Liberty"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Where is Michelangelo's David kept?",
+          "The marble David is in the Galleria dell'Accademia in Florence. Michelangelo carved it between 1501 and 1504, and it became one of the defining works of Renaissance sculpture."
+        ],
+        [
+          "Which sculptures is Auguste Rodin known for?",
+          "He created The Thinker — originally part of his Gates of Hell — as well as The Kiss, The Burghers of Calais and The Age of Bronze (1876), a life-size bronze that marked his move away from academic classicism."
+        ],
+        [
+          "Why is Duchamp's Fountain famous?",
+          "Fountain is a porcelain urinal signed 'R. Mutt', submitted by Marcel Duchamp in 1917. By presenting a manufactured object as sculpture, it became a pivotal work of the Dada movement and of the readymade idea."
+        ],
+        [
+          "Who made the Little Mermaid statue, and who engineered the Statue of Liberty?",
+          "The Little Mermaid in Copenhagen was sculpted by Edvard Eriksen and unveiled in 1913. The iron framework inside the Statue of Liberty was designed by Gustave Eiffel."
+        ]
+      ],
+      "title": "Sculpture Quiz — {n} Questions on Michelangelo, Rodin and More",
+      "desc": "A {n}-question sculpture quiz: Michelangelo's David, Rodin's The Thinker, Duchamp's Fountain, the Little Mermaid and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Kunst-Quiz",
+      "crumb": "Skulptur",
+      "h1": "Skulptur-Quiz",
+      "intro": [
+        "Bildhauerei heißt, einem Körper aus Stein, Bronze oder etwas Seltsamerem Gestalt zu geben — und dann zu entscheiden, was dieser Körper sagen soll. Dieses Quiz führt durch die Macher und das Machen: Michelangelos marmornen David, Rodins bronzene Denker, ein Porzellan-Urinal, das die Kunstwelt schockierte, und die kleine Bronzemeerjungfrau, die seit 1913 im Hafen von Kopenhagen sitzt.",
+        "Mehrere Fragen kreisen dieselben Figuren aus verschiedenen Richtungen an. Michelangelos David begegnet Ihnen mehr als einmal — in Marmor zwischen 1501 und 1504 geschlagen und in der Florentiner Galleria dell'Accademia zu Hause —, und Auguste Rodin in Der Denker, Der Kuss, Die Bürger von Calais und Das Höllentor. Andere führen aus dem Kanon heraus, zu griechischen Originalen, die nur als römische Kopien überliefert sind, oder zu den Ingenieuren eines Denkmals.",
+        "Für keine Frage braucht man einen Atelierbesuch. Zu jeder Antwort gehört eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel, und Sie können so oft spielen, wie Sie wollen — ohne Anmeldung und ohne Uhr. Ob Sie die Accademia von einer Postkarte kennen oder aus der Warteschlange, es geht darum, wie ein Werk entstand und warum man noch heute darüber spricht."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen gruppieren sich um einige wenige Künstlerbiografien, statt sich dünn über die Kunstgeschichte zu verteilen. Michelangelos David wird über Schöpfer, Stadt und Museum geprüft; Rodin erscheint mit mehreren seiner bekanntesten Bronzen und dem Höllentor, aus dem Figuren wie Der Denker hervorgingen.",
+        "Darüber hinaus reicht das Quiz bis zu Duchamps dadaistischer Provokation Fountain, zum öffentlichen Denkmal von Eriksens Kleiner Meerjungfrau und zu den antiken und technischen Ahnengalerien hinter dem Sterbenden Gallier und dem Eisenrahmen der Freiheitsstatue."
+      ],
+      "covers": [
+        "Michelangelos David: Marmor von 1501–1504, ausgestellt in der Galleria dell'Accademia in Florenz",
+        "Auguste Rodin: Der Denker, Der Kuss, Die Bürger von Calais, Das Eherne Zeitalter und Das Höllentor",
+        "Die Kleine Meerjungfrau: Edvard Eriksens Bronze, 1913 in Kopenhagen enthüllt",
+        "Duchamps Fountain: das Porzellan-Urinal von 1917, signiert mit „R. Mutt“, und das Dada-Readymade",
+        "Antike und Technik: Epigonos' Sterbender Gallier und Gustave Eiffels Gerüst für die Freiheitsstatue"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Wo steht Michelangelos David?",
+          "Der marmorne David steht in der Galleria dell'Accademia in Florenz. Michelangelo schuf ihn zwischen 1501 und 1504; er gilt als Schlüsselwerk der Renaissance-Bildhauerei."
+        ],
+        [
+          "Für welche Skulpturen ist Auguste Rodin bekannt?",
+          "Er schuf Der Denker — ursprünglich Teil seines Höllentors — sowie Der Kuss, Die Bürger von Calais und Das Eherne Zeitalter (1876), eine lebensgroße Bronze, die seinen Abschied von der akademischen Klassik markiert."
+        ],
+        [
+          "Warum ist Duchamps Fountain berühmt?",
+          "Fountain ist ein Porzellan-Urinal mit der Signatur „R. Mutt“, das Marcel Duchamp 1917 einreichte. Indem er einen industriell gefertigten Gegenstand als Skulptur präsentierte, wurde es zu einem Schlüsselwerk des Dadaismus und des Readymades."
+        ],
+        [
+          "Wer schuf die Kleine Meerjungfrau, und wer konstruierte die Freiheitsstatue?",
+          "Die Kleine Meerjungfrau in Kopenhagen stammt von Edvard Eriksen und wurde 1913 enthüllt. Das eiserne Gerüst im Inneren der Freiheitsstatue entwarf Gustave Eiffel."
+        ]
+      ],
+      "title": "Skulptur-Quiz — {n} Fragen zu Michelangelo, Rodin und mehr",
+      "desc": "Ein {n}-Fragen-Quiz zur Bildhauerkunst: Michelangelos David, Rodins Denker, Duchamps Fountain und die Kleine Meerjungfrau. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de arte",
+      "crumb": "Escultura",
+      "h1": "Quiz sobre escultura",
+      "intro": [
+        "La escultura es el arte de dar cuerpo a una figura con piedra, bronce o algo más extraño, y luego decidir qué debe decir ese cuerpo. Este quiz recorre a los autores y al oficio: el David de mármol de Miguel Ángel, los pensadores de bronce de Rodin, un urinario de porcelana que escandalizó al mundo del arte y la pequeña sirena de bronce que ocupa un puerto de Copenhague desde 1913.",
+        "Varias preguntas rodean a las mismas figuras desde distintos lados. El David de Miguel Ángel aparece más de una vez —tallado en mármol entre 1501 y 1504 y conservado en la Galleria dell'Accademia de Florencia—, y Auguste Rodin también, en El pensador, El beso, Los burgueses de Calais y Las puertas del infierno. Otras salen del canon: originales griegos conocidos solo por copias romanas, o los ingenieros detrás de un monumento.",
+        "Nada de esto exige visitar un taller. Cada pregunta lleva una explicación breve, el solucionario completo está debajo del juego y puedes jugar tantas veces como quieras, sin registrarte ni correr contra el reloj. Da igual si conoces la Accademia por una postal o por una cola: las preguntas van a cómo se hizo una obra y por qué sigue dando que hablar."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se agrupan en torno a unas pocas trayectorias en lugar de repartirse por toda la historia del arte. El David de Miguel Ángel se examina por su autor, su ciudad y su museo; Rodin aparece a través de varios de sus bronces más célebres y de las Puertas del infierno, de donde surgió El pensador.",
+        "Más allá de ambos, el quiz llega a la provocación dadaísta de la Fuente de Duchamp, al monumento público de la Sirenita de Eriksen y a las raíces clásicas y técnicas del Gálata moribundo y del armazón de hierro de la Estatua de la Libertad."
+      ],
+      "covers": [
+        "El David de Miguel Ángel: mármol tallado entre 1501 y 1504, expuesto en la Galleria dell'Accademia de Florencia",
+        "Auguste Rodin: El pensador, El beso, Los burgueses de Calais, La edad de bronce y Las puertas del infierno",
+        "La Sirenita: el bronce de Edvard Eriksen inaugurado en Copenhague en 1913",
+        "La Fuente de Duchamp: el urinario de porcelana de 1917 firmado «R. Mutt» y el readymade dadaísta",
+        "Antigüedad e ingeniería: el Gálata moribundo de Epígono y el armazón de Gustave Eiffel para la Estatua de la Libertad"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Dónde se conserva el David de Miguel Ángel?",
+          "El David de mármol está en la Galleria dell'Accademia de Florencia. Miguel Ángel lo talló entre 1501 y 1504 y se convirtió en una obra clave de la escultura del Renacimiento."
+        ],
+        [
+          "¿Qué esculturas famosas creó Auguste Rodin?",
+          "Creó El pensador —originalmente parte de Las puertas del infierno—, además de El beso, Los burgueses de Calais y La edad de bronce (1876), un bronce de tamaño natural que marcó su alejamiento del clasicismo académico."
+        ],
+        [
+          "¿Por qué es famosa la Fuente de Duchamp?",
+          "La Fuente es un urinario de porcelana firmado «R. Mutt» que Marcel Duchamp presentó en 1917. Al exponer un objeto fabricado como escultura, se convirtió en una pieza clave del dadaísmo y del readymade."
+        ],
+        [
+          "¿Quién hizo la Sirenita y quién diseñó la Estatua de la Libertad?",
+          "La Sirenita de Copenhague la esculpió Edvard Eriksen y se inauguró en 1913. El armazón de hierro interior de la Estatua de la Libertad lo diseñó Gustave Eiffel."
+        ]
+      ],
+      "title": "Quiz de escultura — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre escultura: el David de Miguel Ángel, El pensador de Rodin, la Fuente de Duchamp y la Sirenita. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz art",
+      "crumb": "Sculpture",
+      "h1": "Quiz sur la sculpture",
+      "intro": [
+        "La sculpture est l'art de donner un corps à une figure de pierre, de bronze ou de matière plus étrange, puis de décider ce que ce corps doit dire. Ce quiz traverse les auteurs et le métier : le David de marbre de Michel-Ange, les penseurs de bronze de Rodin, un urinoir en porcelaine qui a scandalisé le monde de l'art et la petite sirène de bronze postée dans un port de Copenhague depuis 1913.",
+        "Plusieurs questions tournent autour des mêmes figures sous des angles différents. Le David de Michel-Ange revient plus d'une fois — taillé dans le marbre entre 1501 et 1504 et conservé à la Galleria dell'Accademia de Florence —, tout comme Auguste Rodin, avec Le Penseur, Le Baiser, Les Bourgeois de Calais et La Porte de l'Enfer. D'autres sortent du canon : des originaux grecs connus par des copies romaines, ou les ingénieurs derrière un monument.",
+        "Rien ici n'exige de visiter un atelier. Chaque question s'accompagne d'une courte explication, le corrigé complet se trouve sous le jeu et vous pouvez rejouer autant que vous voulez, sans inscription ni chronomètre. Que vous connaissiez l'Accademia par une carte postale ou par une file d'attente, les questions portent sur la fabrication d'une œuvre et sur ce qui la rend encore discutée."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions se regroupent autour de quelques parcours plutôt que de s'éparpiller dans toute l'histoire de l'art. Le David de Michel-Ange est interrogé par son auteur, sa ville et son musée ; Rodin apparaît à travers plusieurs de ses bronzes les plus célèbres et la Porte de l'Enfer d'où est sorti Le Penseur.",
+        "Au-delà, le quiz va jusqu'à la provocation dadaïste de la Fontaine de Duchamp, au monument public de la Petite Sirène d'Eriksen et aux racines antiques et techniques du Gaulois mourant et de la charpente de fer de la statue de la Liberté."
+      ],
+      "covers": [
+        "Le David de Michel-Ange : marbre taillé entre 1501 et 1504, exposé à la Galleria dell'Accademia de Florence",
+        "Auguste Rodin : Le Penseur, Le Baiser, Les Bourgeois de Calais, L'Âge d'airain et La Porte de l'Enfer",
+        "La Petite Sirène : le bronze d'Edvard Eriksen dévoilé à Copenhague en 1913",
+        "La Fontaine de Duchamp : l'urinoir en porcelaine de 1917 signé « R. Mutt » et le ready-made dadaïste",
+        "Antiquité et ingénierie : le Gaulois mourant d'Épigone et la structure de Gustave Eiffel pour la statue de la Liberté"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Où se trouve le David de Michel-Ange ?",
+          "Le David de marbre est conservé à la Galleria dell'Accademia de Florence. Michel-Ange l'a taillé entre 1501 et 1504 ; l'œuvre est devenue un jalon de la sculpture de la Renaissance."
+        ],
+        [
+          "Quelles sculptures ont rendu Auguste Rodin célèbre ?",
+          "Il a créé Le Penseur — d'abord partie de La Porte de l'Enfer —, ainsi que Le Baiser, Les Bourgeois de Calais et L'Âge d'airain (1876), un bronze grandeur nature qui marque son éloignement du classicisme académique."
+        ],
+        [
+          "Pourquoi la Fontaine de Duchamp est-elle célèbre ?",
+          "La Fontaine est un urinoir en porcelaine signé « R. Mutt », présenté par Marcel Duchamp en 1917. En exposant un objet manufacturé comme une sculpture, il en a fait une pièce clé du dadaïsme et du ready-made."
+        ],
+        [
+          "Qui a sculpté la Petite Sirène et qui a conçu la statue de la Liberté ?",
+          "La Petite Sirène de Copenhague a été sculptée par Edvard Eriksen et dévoilée en 1913. La charpente de fer intérieure de la statue de la Liberté a été conçue par Gustave Eiffel."
+        ]
+      ],
+      "title": "Quiz sur la sculpture — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur la sculpture : le David de Michel-Ange, Le Penseur de Rodin, la Fontaine de Duchamp et la Petite Sirène. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "艺术测验",
+      "crumb": "雕塑",
+      "h1": "雕塑测验",
+      "intro": [
+        "雕塑，是让石头、青铜或更奇怪的材料长出一具身体的艺术，接着再决定这具身体要说什么。这份测验走过作者与手艺：米开朗基罗的大理石《大卫》、罗丹的青铜思想者、一件曾让艺术界哗然的瓷质小便池，还有自 1913 年起就坐在哥本哈根港口的小小青铜美人鱼。",
+        "几道题从不同方向绕着同一些人物打转。米开朗基罗的《大卫》你会不止一次遇见——1501 至 1504 年间凿成大理石，如今藏于佛罗伦萨学院美术馆；罗丹也反复出现，《思想者》《吻》《加莱义民》和《地狱之门》都在题中。另一些题则走出经典：只靠罗马复制品流传下来的希腊原作，或某座纪念碑背后的工程师。",
+        "这里不需要你亲自跑一趟工作室。每题都附简短解析，完整答案在游戏下方，想玩多少次都行，不必注册，也没有倒计时。不管你是从明信片上认识学院美术馆，还是从排队的人群里认识它，这些题问的都是：一件作品如何做成，又为何至今仍被人谈论。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目围绕少数几位创作者的生涯聚拢，而不是稀薄地铺满整部艺术史。米开朗基罗的《大卫》从作者、城市、博物馆三个角度被考问；罗丹则借几件最知名的青铜与《地狱之门》登场，《思想者》正是从那里走出来的。",
+        "在此之外，测验还触及杜尚《泉》的达达挑衅、埃里克森小美人鱼那样面向公众的纪念碑，以及《垂死的高卢人》与自由女神像铁骨架背后的古典渊源和工程传统。"
+      ],
+      "covers": [
+        "米开朗基罗的《大卫》：1501–1504 年凿成的大理石像，藏于佛罗伦萨学院美术馆",
+        "奥古斯特·罗丹：《思想者》《吻》《加莱义民》《青铜时代》与《地狱之门》",
+        "《小美人鱼》：爱德华·埃里克森的青铜像，1913 年在哥本哈根揭幕",
+        "杜尚的《泉》：1917 年署名“R. Mutt”的瓷质小便池与达达现成品",
+        "古典与工程：埃庇戈诺斯的《垂死的高卢人》与居斯塔夫·埃菲尔为自由女神像设计的铁骨架"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "米开朗基罗的《大卫》收藏在哪里？",
+          "大理石《大卫》藏于佛罗伦萨学院美术馆。米开朗基罗在 1501 至 1504 年间完成这尊雕像，它后来成为文艺复兴雕塑的标志性作品。"
+        ],
+        [
+          "罗丹有哪些代表作？",
+          "他创作了《思想者》——最初是《地狱之门》的一部分——还有《吻》《加莱义民》，以及 1876 年的《青铜时代》；这件真人大小的青铜作品标志着他告别学院古典主义。"
+        ],
+        [
+          "杜尚的《泉》为什么出名？",
+          "《泉》是一件署名“R. Mutt”的瓷质小便池，由马塞尔·杜尚于 1917 年提交。把工业制成品当作雕塑展出，使它成为达达运动和“现成品”观念的关键作品。"
+        ],
+        [
+          "小美人鱼是谁雕的？自由女神像的内部结构又是谁设计的？",
+          "哥本哈根的小美人鱼由爱德华·埃里克森雕塑、1913 年揭幕；自由女神像内部的铁骨架由居斯塔夫·埃菲尔设计。"
+        ]
+      ],
+      "title": "雕塑测验 — {n} 道题附答案",
+      "desc": "{n} 道雕塑知识题：米开朗基罗的《大卫》、罗丹的《思想者》、杜尚的《泉》与哥本哈根的小美人鱼，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "アートクイズ",
+      "crumb": "彫刻",
+      "h1": "彫刻クイズ",
+      "intro": [
+        "彫刻とは、石や青銅、あるいはもっと奇妙な素材で体をつくり、その体に何を語らせるかを決める技芸です。このクイズはつくり手と技法をたどります。ミケランジェロの大理石のダヴィデ像、ロダンの青銅の考える人、美術界を騒がせた磁器の小便器、そして1913年からコペンハーゲンの港に座る小さな青銅の人魚姫。",
+        "いくつかの問題は、同じ人物をさまざまな方向から取り上げます。ミケランジェロのダヴィデ像は何度も登場します。1501年から1504年にかけて大理石から彫られ、フィレンツェのアカデミア美術館に収められています。ロダンもまた、『考える人』『接吻』『カレーの市民』『地獄の門』で現れます。古典の外へ出て、ローマの模刻でしか残らないギリシャの原作や、記念碑を支えた技術者を問う問題もあります。",
+        "アトリエを訪ねる必要はありません。どの問題にも短い解説が付き、完全な解答一覧はゲームの下にあります。登録もタイムリミットもなく、何度でも遊べます。アカデミア美術館を絵はがきで知っていても、行列で知っていても関係ありません。問われるのは、作品がどうつくられ、なぜ今も語られるのかです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は美術史全体に薄く広がるのではなく、何人かの作家の仕事に集まっています。ミケランジェロのダヴィデ像は作者・都市・美術館の三方向から問われ、ロダンは代表的な青銅作品と、『考える人』を生んだ『地獄の門』を通して登場します。",
+        "さらにクイズは、デュシャンの『泉』のダダ的な挑発、エリクセンの人魚姫という公共の記念碑、そして『瀕死のガリア人』と自由の女神像の鉄骨に連なる古典と工学の系譜へと及びます。"
+      ],
+      "covers": [
+        "ミケランジェロのダヴィデ像：1501〜1504年に彫られた大理石像、フィレンツェのアカデミア美術館所蔵",
+        "オーギュスト・ロダン：『考える人』『接吻』『カレーの市民』『青銅時代』『地獄の門』",
+        "人魚姫：エドヴァルド・エリクセンの青銅像、1913年にコペンハーゲンで除幕",
+        "デュシャンの『泉』：1917年、『R. Mutt』と署名された磁器の小便器とダダのレディメイド",
+        "古典と工学：エピゴノスの『瀕死のガリア人』と、自由の女神像の鉄骨を設計したギュスターヴ・エッフェル"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ミケランジェロのダヴィデ像はどこにありますか？",
+          "大理石のダヴィデ像はフィレンツェのアカデミア美術館にあります。ミケランジェロが1501年から1504年にかけて彫り、ルネサンス彫刻を代表する作品となりました。"
+        ],
+        [
+          "ロダンの代表作は何ですか？",
+          "『考える人』——もともとは『地獄の門』の一部でした——のほか、『接吻』『カレーの市民』、そして1876年の『青銅時代』があります。等身大のこの青銅像は、アカデミックな古典主義からの脱却を示しました。"
+        ],
+        [
+          "デュシャンの『泉』はなぜ有名ですか？",
+          "『泉』は1917年にマルセル・デュシャンが提出した、『R. Mutt』と署名された磁器の小便器です。大量生産品を彫刻として提示したことで、ダダ運動とレディメイドの重要な作品になりました。"
+        ],
+        [
+          "人魚姫を彫ったのは誰で、自由の女神像の内部構造を設計したのは誰ですか？",
+          "コペンハーゲンの人魚姫はエドヴァルド・エリクセンが彫り、1913年に除幕されました。自由の女神像の内部の鉄骨はギュスターヴ・エッフェルが設計しました。"
+        ]
+      ],
+      "title": "彫刻クイズ — {n}問・解答付き",
+      "desc": "ミケランジェロのダヴィデ像、ロダンの『考える人』、デュシャンの『泉』、コペンハーゲンの人魚姫など彫刻{n}問。すべて解説付き。"
+    }
+  }
+}

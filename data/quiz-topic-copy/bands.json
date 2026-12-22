@@ -1,0 +1,263 @@
+{
+  "slug": "bands",
+  "copy": {
+    "en": {
+      "eyebrow": "Music quiz",
+      "crumb": "Bands",
+      "h1": "Bands Quiz",
+      "intro": [
+        "A band is a handful of people who agree, for a while, to make one sound together. This quiz visits those that shaped the first decades of rock — Queen and Freddie Mercury, Pink Floyd with The Dark Side of the Moon and The Wall, the Beatles with Abbey Road, Led Zeppelin with Stairway to Heaven, Radiohead with OK Computer — and asks not only who played what, but who was in the room when it began.",
+        "Some questions test recognition: a lyric from Bohemian Rhapsody, the drum stool of Ringo Starr, the fourth name missing from a list of Beatles, a Rolling Stone slipped in among Queen's members. Others ask for detail — the year of Abbey Road or of the night in 1964 when the Beatles first played The Ed Sullivan Show, the avant-garde Trout Mask Replica and the grunge of Nirvana's Smells Like Teen Spirit.",
+        "Every question is explained and the whole answer key is printed beneath the game. No account, no clock, no penalty for a second run. Fans of a particular era will find several answers familiar; everyone else can still reason many of them out from the album, the song and the line-up named in the question. The answer key also gives a second reason to replay: the explanation stays with you longer than the letter."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The quiz is built around three kinds of knowledge: who was in a band, what a band released, and when a moment happened. Queen and the Beatles get the most angles — singers, drummers, members who were never there — while Pink Floyd is approached through albums, songs and the original line-up of Waters, Mason, Barrett and Wright.",
+        "The remaining questions reach further: Radiohead's OK Computer, Led Zeppelin's fourth album and Stairway to Heaven, Captain Beefheart's Trout Mask Replica, produced by Frank Zappa, and Nirvana's breakthrough single. The spread runs from 1960s British rock to 1990s alternative, and one question includes a deliberately wrong name to catch anyone guessing."
+      ],
+      "covers": [
+        "Queen: Freddie Mercury as frontman, the 1975 album A Night at the Opera and Bohemian Rhapsody, and the real line-up of Mercury, May, Taylor and Deacon",
+        "The Beatles: Ringo Starr on drums, the Liverpool origins, Abbey Road and the 1964 debut on The Ed Sullivan Show",
+        "Pink Floyd: The Dark Side of the Moon, The Wall and Comfortably Numb, and the founding line-up with Syd Barrett",
+        "Led Zeppelin and Radiohead: Stairway to Heaven on the 1971 fourth album, and OK Computer",
+        "Outliers and cult records: Nirvana's Smells Like Teen Spirit and Captain Beefheart's Trout Mask Replica, produced by Frank Zappa"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Who sang for Queen, and who else was in the band?",
+          "Freddie Mercury was the frontman. Queen's members were Mercury, Brian May, Roger Taylor and John Deacon; Mick Jagger, who appears as a wrong answer in the quiz, belongs to the Rolling Stones."
+        ],
+        [
+          "Who was the drummer of the Beatles?",
+          "Ringo Starr, born Richard Starkey, who played drums for the Beatles from 1962 until the band broke up. The quiz also links the band to Abbey Road and to its 1964 television debut in the United States."
+        ],
+        [
+          "Which Pink Floyd album features Comfortably Numb?",
+          "The Wall, the 1979 concept album. Pink Floyd also released The Dark Side of the Moon in 1973, and the band was formed in London in 1965 by Roger Waters, Nick Mason, Syd Barrett and Richard Wright."
+        ],
+        [
+          "Are all the bands in this quiz British?",
+          "Mostly: Queen, Pink Floyd, the Beatles, Radiohead and Led Zeppelin all come from the United Kingdom. Nirvana, who released Smells Like Teen Spirit in 1991, and Captain Beefheart's Magic Band are American."
+        ]
+      ],
+      "title": "Bands Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question bands quiz: Queen, the Beatles, Pink Floyd, Led Zeppelin, Radiohead, Nirvana and more. Every answer comes with a short explanation."
+    },
+    "de": {
+      "eyebrow": "Musik-Quiz",
+      "crumb": "Bands",
+      "h1": "Bands-Quiz",
+      "intro": [
+        "Eine Band sind ein paar Leute, die sich für eine Weile darauf einigen, gemeinsam einen Klang zu erzeugen. Dieses Quiz besucht die Bands, die die ersten Jahrzehnte des Rock geprägt haben — Queen mit Freddie Mercury, Pink Floyd mit The Dark Side of the Moon und The Wall, die Beatles mit Abbey Road, Led Zeppelin mit Stairway to Heaven, Radiohead mit OK Computer — und fragt nicht nur, wer was spielte, sondern auch, wer damals dabei war.",
+        "Manche Fragen prüfen das Wiedererkennen: eine Zeile aus Bohemian Rhapsody, den Trommelplatz von Ringo Starr, den fehlenden vierten Namen in einer Beatles-Liste, einen Lockvogel der Rolling Stones zwischen Queens Mitgliedern. Andere fragen nach Details — dem Jahr von Abbey Road oder dem Abend 1964, an dem die Beatles erstmals in der Ed Sullivan Show auftraten, dem avantgardistischen Trout Mask Replica und dem Grunge von Nirvanas Smells Like Teen Spirit.",
+        "Jede Frage wird erklärt, der komplette Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, kein Malus beim zweiten Durchgang. Fans einer bestimmten Ära erkennen mehrere Antworten sofort; alle anderen können viele aus dem Album, dem Song und der genannten Besetzung ableiten."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Das Quiz ruht auf drei Wissensarten: wer in einer Band spielte, was sie veröffentlichte und wann ein Moment stattfand. Queen und die Beatles werden aus den meisten Winkeln beleuchtet — Sänger, Schlagzeuger, Mitglieder, die nie dazugehörten —, Pink Floyd dagegen über Alben, Songs und die Gründungsbesetzung Waters, Mason, Barrett und Wright.",
+        "Die übrigen Fragen greifen weiter aus: Radioheads OK Computer, Led Zeppelins viertes Album mit Stairway to Heaven, Captain Beefhearts Trout Mask Replica unter der Produktion von Frank Zappa und Nirvanas Durchbruchssingle. Der Bogen reicht vom britischen Rock der 1960er bis zum Alternative der 1990er und enthält einen absichtlich falschen Namen als Stolperstein."
+      ],
+      "covers": [
+        "Queen: Freddie Mercury als Frontmann, das Album A Night at the Opera von 1975 mit Bohemian Rhapsody und die echte Besetzung Mercury, May, Taylor, Deacon",
+        "Die Beatles: Ringo Starr am Schlagzeug, die Herkunft aus Liverpool, Abbey Road und der Fernsehauftritt 1964 in der Ed Sullivan Show",
+        "Pink Floyd: The Dark Side of the Moon, The Wall mit Comfortably Numb und die Gründungsbesetzung mit Syd Barrett",
+        "Led Zeppelin und Radiohead: „Stairway to Heaven“ auf dem vierten Album von 1971 und OK Computer",
+        "Sonderfälle und Kultaufnahmen: Nirvanas Smells Like Teen Spirit und Captain Beefhearts Trout Mask Replica, produziert von Frank Zappa"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Wer sang bei Queen, und wer gehörte sonst zur Band?",
+          "Freddie Mercury war der Frontmann. Zu Queen gehörten Mercury, Brian May, Roger Taylor und John Deacon; Mick Jagger, der im Quiz als falsche Antwort auftaucht, gehört zu den Rolling Stones."
+        ],
+        [
+          "Wer war der Schlagzeuger der Beatles?",
+          "Ringo Starr, geboren als Richard Starkey, spielte von 1962 bis zur Auflösung bei den Beatles. Das Quiz verbindet die Band außerdem mit Abbey Road und mit dem USA-Fernsehdebüt 1964."
+        ],
+        [
+          "Auf welchem Pink-Floyd-Album steht „Comfortably Numb“?",
+          "Auf The Wall von 1979, einem Konzeptalbum. Pink Floyd veröffentlichten 1973 zudem The Dark Side of the Moon; gegründet wurde die Band 1965 in London von Roger Waters, Nick Mason, Syd Barrett und Richard Wright."
+        ],
+        [
+          "Sind alle Bands im Quiz britisch?",
+          "Überwiegend: Queen, Pink Floyd, die Beatles, Radiohead und Led Zeppelin stammen aus dem Vereinigten Königreich. Nirvana dagegen, die 1991 Smells Like Teen Spirit veröffentlichten, und Captain Beefhearts Magic Band sind amerikanisch."
+        ]
+      ],
+      "title": "Bands-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Bands: Queen, die Beatles, Pink Floyd, Led Zeppelin, Radiohead, Nirvana und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de música",
+      "crumb": "Bandas",
+      "h1": "Quiz de bandas",
+      "intro": [
+        "Una banda son unas cuantas personas que acuerdan, por un tiempo, hacer un solo sonido juntas. Este quiz visita a las que marcaron las primeras décadas del rock —Queen y Freddie Mercury, Pink Floyd con The Dark Side of the Moon y The Wall, los Beatles con Abbey Road, Led Zeppelin con Stairway to Heaven, Radiohead con OK Computer— y pregunta no solo quién tocaba qué, sino también quién estaba cuando todo empezó.",
+        "Algunas preguntas miden el reconocimiento: una frase de Bohemian Rhapsody, el taburete de batería de Ringo Starr, el cuarto nombre que falta en una lista de los Beatles, un Rolling Stones colado entre los miembros de Queen. Otras piden detalles: el año de Abbey Road o de la noche de 1964 en que los Beatles debutaron en The Ed Sullivan Show, el vanguardista Trout Mask Replica y el grunge de Smells Like Teen Spirit de Nirvana.",
+        "Cada pregunta viene explicada y el solucionario completo aparece bajo el juego. Sin cuenta, sin reloj y sin penalización por repetir. Quien conozca una época concreta reconocerá varias respuestas; los demás pueden deducir muchas a partir del álbum, la canción y la formación que nombra la pregunta."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El quiz se apoya en tres tipos de conocimiento: quién estaba en una banda, qué publicó y cuándo ocurrió un momento concreto. Queen y los Beatles se miran desde varios ángulos —cantantes, bateristas, miembros que nunca estuvieron—, mientras que a Pink Floyd se llega por los discos, las canciones y la formación original de Waters, Mason, Barrett y Wright.",
+        "Las demás preguntas amplían el mapa: OK Computer de Radiohead, el cuarto disco de Led Zeppelin con Stairway to Heaven, Trout Mask Replica de Captain Beefheart producido por Frank Zappa y el sencillo que lanzó a Nirvana. El arco va del rock británico de los sesenta hasta el alternative de los noventa e incluye un nombre deliberadamente erróneo para atrapar a quien adivine."
+      ],
+      "covers": [
+        "Queen: Freddie Mercury como vocalista, el disco A Night at the Opera de 1975 con Bohemian Rhapsody y la formación real: Mercury, May, Taylor y Deacon",
+        "Los Beatles: Ringo Starr en la batería, su origen en Liverpool, Abbey Road y el estreno televisivo de 1964 en The Ed Sullivan Show",
+        "Pink Floyd: The Dark Side of the Moon, The Wall y Comfortably Numb, y la formación fundacional con Syd Barrett",
+        "Led Zeppelin y Radiohead: «Stairway to Heaven» en el cuarto disco de 1971 y OK Computer",
+        "Casos aparte y discos de culto: Smells Like Teen Spirit de Nirvana y Trout Mask Replica de Captain Beefheart, producido por Frank Zappa"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Quién cantaba en Queen y quiénes más estaban en la banda?",
+          "Freddie Mercury era el líder. Queen lo formaban Mercury, Brian May, Roger Taylor y John Deacon; Mick Jagger, que aparece como respuesta incorrecta en el quiz, pertenece a los Rolling Stones."
+        ],
+        [
+          "¿Quién era el baterista de los Beatles?",
+          "Ringo Starr, nacido Richard Starkey, tocó la batería con los Beatles desde 1962 hasta la separación. El quiz también relaciona la banda con Abbey Road y con su debut televisivo en Estados Unidos en 1964."
+        ],
+        [
+          "¿En qué disco de Pink Floyd está «Comfortably Numb»?",
+          "En The Wall, el álbum conceptual de 1979. Pink Floyd publicaron además The Dark Side of the Moon en 1973, y la banda se formó en Londres en 1965 con Roger Waters, Nick Mason, Syd Barrett y Richard Wright."
+        ],
+        [
+          "¿Son británicas todas las bandas del quiz?",
+          "Casi todas: Queen, Pink Floyd, los Beatles, Radiohead y Led Zeppelin vienen del Reino Unido. Nirvana, en cambio, que publicó Smells Like Teen Spirit en 1991, y la Magic Band de Captain Beefheart son estadounidenses."
+        ]
+      ],
+      "title": "Quiz de bandas — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre bandas: Queen, los Beatles, Pink Floyd, Led Zeppelin, Radiohead, Nirvana y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz musique",
+      "crumb": "Groupes",
+      "h1": "Quiz groupes",
+      "intro": [
+        "Un groupe, c'est quelques personnes qui acceptent, un temps, de faire un seul son ensemble. Ce quiz rend visite à ceux qui ont façonné les premières décennies du rock — Queen et Freddie Mercury, Pink Floyd avec The Dark Side of the Moon et The Wall, les Beatles avec Abbey Road, Led Zeppelin avec Stairway to Heaven, Radiohead avec OK Computer — et demande non seulement qui jouait quoi, mais aussi qui était là au début.",
+        "Certaines questions testent la reconnaissance : une phrase de Bohemian Rhapsody, le tabouret de batteur de Ringo Starr, le quatrième nom manquant dans une liste des Beatles, un Rolling Stone glissé parmi les membres de Queen. D'autres demandent le détail : l'année d'Abbey Road ou la soirée de 1964 où les Beatles débutèrent dans The Ed Sullivan Show, l'avant-gardiste Trout Mask Replica et le grunge de Smells Like Teen Spirit de Nirvana.",
+        "Chaque question est expliquée et le corrigé complet se trouve sous le jeu. Pas de compte, pas d'horloge, pas de pénalité à la deuxième partie. Les amateurs d'une époque reconnaîtront plusieurs réponses ; les autres peuvent en déduire beaucoup à partir de l'album, de la chanson et de la formation cités."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Le quiz repose sur trois ordres de savoir : qui jouait dans un groupe, ce que le groupe a publié, et quand un moment a eu lieu. Queen et les Beatles sont pris sous le plus d'angles — chanteurs, batteurs, membres qui n'en ont jamais fait partie —, tandis que Pink Floyd passe par les albums, les chansons et la formation d'origine : Waters, Mason, Barrett et Wright.",
+        "Les autres questions élargissent la carte : OK Computer de Radiohead, le quatrième album de Led Zeppelin avec Stairway to Heaven, Trout Mask Replica de Captain Beefheart produit par Frank Zappa et le single qui a lancé Nirvana. L'arc va du rock britannique des années 1960 à l'alternative des années 1990, avec un nom volontairement faux pour piéger celui qui devine."
+      ],
+      "covers": [
+        "Queen : Freddie Mercury au chant, l'album A Night at the Opera de 1975 et Bohemian Rhapsody, la vraie formation Mercury, May, Taylor et Deacon",
+        "Les Beatles : Ringo Starr à la batterie, les origines à Liverpool, Abbey Road et les débuts télévisés de 1964 dans The Ed Sullivan Show",
+        "Pink Floyd : The Dark Side of the Moon, The Wall et Comfortably Numb, et la formation fondatrice avec Syd Barrett",
+        "Led Zeppelin et Radiohead : « Stairway to Heaven » sur le quatrième album de 1971, et OK Computer",
+        "À part et disques culte : Smells Like Teen Spirit de Nirvana et Trout Mask Replica de Captain Beefheart, produit par Frank Zappa"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Qui chantait chez Queen, et qui d'autre faisait partie du groupe ?",
+          "Freddie Mercury était le chanteur. Queen réunissait Mercury, Brian May, Roger Taylor et John Deacon ; Mick Jagger, proposé comme mauvaise réponse dans le quiz, appartient aux Rolling Stones."
+        ],
+        [
+          "Qui était le batteur des Beatles ?",
+          "Ringo Starr, né Richard Starkey, a tenu la batterie chez les Beatles de 1962 jusqu'à la séparation. Le quiz relie aussi le groupe à Abbey Road et à ses débuts télévisés américains en 1964."
+        ],
+        [
+          "Sur quel album de Pink Floyd trouve-t-on « Comfortably Numb » ?",
+          "Sur The Wall, l'album concept de 1979. Pink Floyd avaient aussi publié The Dark Side of the Moon en 1973, et le groupe s'est formé à Londres en 1965 autour de Roger Waters, Nick Mason, Syd Barrett et Richard Wright."
+        ],
+        [
+          "Tous les groupes du quiz sont-ils britanniques ?",
+          "En majorité : Queen, Pink Floyd, les Beatles, Radiohead et Led Zeppelin viennent du Royaume-Uni. En revanche, Nirvana, qui a sorti Smells Like Teen Spirit en 1991, et le Magic Band de Captain Beefheart sont américains."
+        ]
+      ],
+      "title": "Quiz groupes — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les groupes : Queen, les Beatles, Pink Floyd, Led Zeppelin, Radiohead, Nirvana et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "音乐测验",
+      "crumb": "乐队",
+      "h1": "乐队测验",
+      "intro": [
+        "乐队，就是几个人在一段时间里约定发出同一种声音。这份测验拜访了塑造摇滚最初几十年的那些人——皇后乐队（Queen）与 Freddie Mercury、平克·弗洛伊德（Pink Floyd）的《The Dark Side of the Moon》和《The Wall》、披头士的《Abbey Road》、齐柏林飞艇（Led Zeppelin）的《Stairway to Heaven》、电台司令（Radiohead）的《OK Computer》——问的不只是谁演奏了什么，还有最初谁在场。",
+        "有些题考辨认：《Bohemian Rhapsody》的一句歌词、Ringo Starr 的鼓凳、披头士名单里缺的第四个名字，以及混进皇后成员中间的滚石成员；有些题要细节：《Abbey Road》的年份、1964 年披头士首次登上 The Ed Sullivan Show 的那一晚、前卫唱片《Trout Mask Replica》，以及 Nirvana 的《Smells Like Teen Spirit》。",
+        "每题都附解析，完整答案就在游戏下方。不用账号、没有计时，也不因再玩一次而失分。熟悉某个年代的乐迷会一眼认出不少答案；其他人也能从题目里给出的专辑、歌曲和成员阵容中推出很多。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目建立在三类知识上：谁在乐队里、乐队发行过什么、某个时刻发生在何时。皇后与披头士被从最多角度提及——主唱、鼓手、根本不在队里的人；平克·弗洛伊德则经由专辑、歌曲和最初阵容 Waters、Mason、Barrett、Wright 去接近。",
+        "其余题目把范围拉得更开：Radiohead 的《OK Computer》、齐柏林飞艇带《Stairway to Heaven》的第四张专辑、由 Frank Zappa 制作的 Captain Beefheart《Trout Mask Replica》，以及 Nirvana 的成名单曲。时间跨度从 1960 年代英伦摇滚一直到 1990 年代另类摇滚，还故意放了一个错误人名来抓盲猜的人。"
+      ],
+      "covers": [
+        "皇后乐队：主唱 Freddie Mercury、1975 年的《A Night at the Opera》与《Bohemian Rhapsody》，以及真正的阵容 Mercury、May、Taylor、Deacon",
+        "披头士：鼓手 Ringo Starr、利物浦出身、《Abbey Road》，以及 1964 年在 The Ed Sullivan Show 的首次亮相",
+        "平克·弗洛伊德：《The Dark Side of the Moon》、《The Wall》与《Comfortably Numb》，以及含 Syd Barrett 的创团阵容",
+        "齐柏林飞艇与电台司令：1971 年第四张专辑里的《Stairway to Heaven》，以及《OK Computer》",
+        "异类与邪典唱片：Nirvana 的《Smells Like Teen Spirit》和由 Frank Zappa 制作的 Captain Beefheart《Trout Mask Replica》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "皇后乐队的主唱是谁？还有哪些成员？",
+          "Freddie Mercury 是主唱。皇后乐队的成员是 Mercury、Brian May、Roger Taylor 和 John Deacon；测验里作为错误选项出现的 Mick Jagger 属于滚石乐队。"
+        ],
+        [
+          "披头士的鼓手是谁？",
+          "Ringo Starr，本名 Richard Starkey，从 1962 年一直打到乐队解散。测验还把披头士与《Abbey Road》以及 1964 年在美国电视上的首次亮相联系起来。"
+        ],
+        [
+          "《Comfortably Numb》出自平克·弗洛伊德的哪张专辑？",
+          "《The Wall》，1979 年的概念专辑。平克·弗洛伊德还在 1973 年发行了《The Dark Side of the Moon》，乐队于 1965 年在伦敦由 Roger Waters、Nick Mason、Syd Barrett 和 Richard Wright 组建。"
+        ],
+        [
+          "测验里的乐队都是英国的吗？",
+          "大多是：皇后、平克·弗洛伊德、披头士、电台司令和齐柏林飞艇都来自英国。但 1991 年发行《Smells Like Teen Spirit》的 Nirvana，以及 Captain Beefheart 的 Magic Band 是美国的。"
+        ]
+      ],
+      "title": "乐队测验 — {n} 道题附答案",
+      "desc": "{n} 道乐队题：皇后、披头士、平克·弗洛伊德、齐柏林飞艇、电台司令、Nirvana 等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "音楽クイズ",
+      "crumb": "バンド",
+      "h1": "バンドクイズ",
+      "intro": [
+        "バンドとは、しばらくの間、同じ音を一緒に鳴らすと決めた数人の集まりです。このクイズはロックの最初の数十年を形づくったバンドを訪ねます。Queen と Freddie Mercury、Pink Floyd の『The Dark Side of the Moon』と『The Wall』、The Beatles の『Abbey Road』、Led Zeppelin の『Stairway to Heaven』、Radiohead の『OK Computer』。誰が何を演奏したかだけでなく、はじまりの場に誰がいたのかも問います。",
+        "見分ける力を試す問題もあります。『Bohemian Rhapsody』の一節、Ringo Starr のドラムの席、The Beatles のメンバー一覧から抜けた四人目の名前、Queen のメンバーに紛れ込んだ The Rolling Stones の Mick Jagger という引っかけです。細部を尋ねる問題では、『Abbey Road』の年、1964 年に The Beatles が『The Ed Sullivan Show』へ初出演した夜、前衛的な『Trout Mask Replica』、そして Nirvana の『Smells Like Teen Spirit』が並びます。",
+        "すべての問題に解説が付き、完全な解答はゲームの下にあります。アカウント不要、時計なし、二度目を挑んでも減点はありません。ある時代に詳しい人なら多くの答えに見覚えがあるでしょう。そうでなくても、設問に示されたアルバム、曲、メンバー構成から推し量れるものが多くあります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は三つの知識の上に成り立っています。誰がそのバンドにいたか、何を発表したか、その出来事がいつ起きたか。Queen と The Beatles は、ボーカル、ドラマー、実は在籍していない人物まで、最も多くの角度から問われます。Pink Floyd はアルバムと曲、そして Waters、Mason、Barrett、Wright という結成時の顔ぶれからたどります。",
+        "残りの問題は範囲を広げます。Radiohead の『OK Computer』、『Stairway to Heaven』を収めた Led Zeppelin の4作目、Frank Zappa がプロデュースした Captain Beefheart の『Trout Mask Replica』、Nirvana のブレイク曲。1960年代の英国ロックから1990年代のオルタナティブまで及び、当てずっぽうを試すためわざと誤った名前も一つ混ぜてあります。"
+      ],
+      "covers": [
+        "Queen：フロントマンの Freddie Mercury、1975年の『A Night at the Opera』と『Bohemian Rhapsody』、本当のメンバー Mercury、May、Taylor、Deacon",
+        "The Beatles：ドラムの Ringo Starr、リヴァプール出身、『Abbey Road』、1964年の『The Ed Sullivan Show』初出演",
+        "Pink Floyd：『The Dark Side of the Moon』、『The Wall』と『Comfortably Numb』、Syd Barrett を含む結成メンバー",
+        "Led Zeppelin と Radiohead：1971年の4作目に収まる『Stairway to Heaven』、そして『OK Computer』",
+        "異端とカルト盤：Nirvana の『Smells Like Teen Spirit』、Frank Zappa が制作した Captain Beefheart『Trout Mask Replica』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "Queen のボーカルは誰で、ほかのメンバーは？",
+          "Freddie Mercury がフロントマンでした。Queen のメンバーは Mercury、Brian May、Roger Taylor、John Deacon。クイズで誤答として出てくる Mick Jagger は The Rolling Stones の一員です。"
+        ],
+        [
+          "The Beatles のドラマーは誰？",
+          "Ringo Starr（本名 Richard Starkey）で、1962年から解散までドラムを担当しました。クイズは『Abbey Road』や1964年のアメリカのテレビ初出演にもバンドを結びつけています。"
+        ],
+        [
+          "『Comfortably Numb』は Pink Floyd のどのアルバム？",
+          "1979年のコンセプトアルバム『The Wall』です。Pink Floyd は1973年に『The Dark Side of the Moon』も出しており、バンドは1965年にロンドンで Roger Waters、Nick Mason、Syd Barrett、Richard Wright によって結成されました。"
+        ],
+        [
+          "クイズのバンドはすべて英国のバンド？",
+          "ほとんどはそうです。Queen、Pink Floyd、The Beatles、Radiohead、Led Zeppelin は英国出身です。一方、1991年に『Smells Like Teen Spirit』を出した Nirvana と Captain Beefheart の Magic Band はアメリカのバンドです。"
+        ]
+      ],
+      "title": "バンドクイズ — {n}問・解答付き",
+      "desc": "Queen、The Beatles、Pink Floyd、Led Zeppelin、Radiohead、Nirvana など{n}問。すべて解説付き。"
+    }
+  }
+}

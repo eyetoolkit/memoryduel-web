@@ -1,0 +1,263 @@
+{
+  "slug": "elements",
+  "copy": {
+    "en": {
+      "eyebrow": "Science quiz",
+      "crumb": "Chemical elements",
+      "h1": "Chemical Elements Quiz",
+      "intro": [
+        "The periodic table is a map with about 118 addresses, and every element on it behaves according to where it sits. This quiz visits fifteen of them: the only metal that is liquid at room temperature, the hardest metal, the lightest element in the table, the gas that makes up most of the universe, and the noble gases that refuse to react with almost anything.",
+        "Some questions are about symbols and their Latin past — Fe for iron from ferrum, Na for sodium from natrium, Au for gold at atomic number 79. Others test states and extremes: mercury at 20–25 °C, tungsten melting at 3,422 °C, oxygen rather than a noble gas being the odd one out. Two items go beyond the familiar: technetium, first made in 1937, and francium, the rarest element in the crust.",
+        "Every answer is followed by a short explanation, and the full answer key sits below the game. No sign-up, no timer, no limit on attempts. If you have not opened a periodic table since school, the explanations will rebuild the pattern for you; if you have, you will notice how often the same few elements — hydrogen, oxygen, neon, argon — carry the whole set."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions mix recognition with reasoning. Some ask you to pick the element from a list, others give you a property and ask which element fits, and a few turn on a negative — which of these is not a noble gas, which is not a metal.",
+        "The distribution is deliberately lopsided toward gases and symbol lore. Several questions return to noble gases from different angles, which is a fair test: the group is defined by full outer electron shells, and once you hold that idea, neon and argon become easy rather than random."
+      ],
+      "covers": [
+        "States and extremes: mercury liquid at 20–25 °C, gallium melting just above room temperature, tungsten at 3,422 °C",
+        "Symbols from Latin: Fe from ferrum for iron, Na from natrium for sodium, and Au at atomic number 79 for gold",
+        "Noble gases: helium, neon, argon, krypton, xenon and radon — inert, with full outer shells; oxygen is the reactive exception",
+        "Hydrogen: atomic number 1, the lightest element, about 75% of ordinary matter in the universe by mass, and half of H2O",
+        "Rare and artificial: technetium, element 43, first synthesised in 1937 by Perrier and Segrè; francium, 20–30 grams in the whole crust"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to memorise the periodic table?",
+          "No. The quiz only asks about a handful of elements, and the symbol questions come with a clue in the explanation: Fe is from ferrum, Na from natrium. Knowing the group a gas belongs to matters more than knowing all 118 boxes."
+        ],
+        [
+          "Why is mercury a liquid if it is a metal?",
+          "Because melting point is a physical property, not the definition of a metal. Mercury stays liquid at 20–25 °C, while gallium only melts at about 30 °C, just above normal room temperature."
+        ],
+        [
+          "Which noble gases appear in the quiz?",
+          "Neon and argon are the answers to several questions, and helium, krypton, xenon and radon are named in the explanations. Oxygen appears as the one that is not a noble gas: it is a reactive nonmetal."
+        ],
+        [
+          "What was the first artificially made element?",
+          "Technetium, element 43, first produced in 1937 by Carlo Perrier and Emilio Segrè. It is also the lightest element with no stable isotopes; francium, by contrast, occurs naturally but only in tiny traces."
+        ]
+      ],
+      "title": "Chemical Elements Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on chemical elements: hydrogen, mercury, tungsten, gold, the noble gases and technetium. Every answer is explained."
+    },
+    "de": {
+      "eyebrow": "Wissenschafts-Quiz",
+      "crumb": "Chemische Elemente",
+      "h1": "Quiz über chemische Elemente",
+      "intro": [
+        "Das Periodensystem ist eine Landkarte mit rund 118 Adressen, und jedes Element verhält sich nach seinem Platz. Dieses Quiz besucht fünfzehn davon: das einzige Metall, das bei Raumtemperatur flüssig ist, das härteste Metall, das leichteste Element der Tabelle, das Gas, aus dem der größte Teil des Universums besteht, und die Edelgase, die mit fast nichts reagieren wollen.",
+        "Manche Fragen drehen sich um Symbole und ihre lateinische Herkunft — Fe für Eisen von ferrum, Na für Natrium, Au für Gold mit der Atomzahl 79. Andere prüfen Zustände und Extreme: Quecksilber bei 20–25 °C, Wolfram mit einem Schmelzpunkt von 3.422 °C, Sauerstoff als das Element, das kein Edelgas ist. Zwei Fragen führen weiter: Technetium, 1937 erstmals hergestellt, und Francium, das seltenste Element der Erdkruste.",
+        "Auf jede Antwort folgt eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche. Wer seit der Schulzeit kein Periodensystem mehr aufgeschlagen hat, kann das Muster hier neu aufbauen; wer es kennt, merkt, wie oft dieselben wenigen Elemente — Wasserstoff, Sauerstoff, Neon, Argon — die ganze Runde tragen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen mischen Wiedererkennen und Schlussfolgern. Mal soll man ein Element aus einer Liste wählen, mal ist eine Eigenschaft gegeben und das passende Element gesucht, und ein paar setzen auf das Ausschlussverfahren: Was ist kein Edelgas, was ist kein Metall.",
+        "Die Verteilung ist bewusst auf Gase und Symbolkunde zugeschnitten. Mehrere Fragen nähern sich den Edelgasen aus verschiedenen Richtungen, und das ist ein fairer Test: Die Gruppe ist durch volle Außenschalen definiert, und wer diesen Gedanken hat, findet Neon und Argon leicht statt zufällig."
+      ],
+      "covers": [
+        "Zustände und Extreme: Quecksilber flüssig bei 20–25 °C, Gallium schmilzt knapp über Raumtemperatur, Wolfram bei 3.422 °C",
+        "Symbole aus dem Lateinischen: Fe von ferrum für Eisen, Na von Natrium, Au mit Atomzahl 79 für Gold",
+        "Edelgase: Helium, Neon, Argon, Krypton, Xenon und Radon — reaktionsträge, mit vollen Außenschalen; Sauerstoff ist die reaktive Ausnahme",
+        "Wasserstoff: Atomzahl 1, leichtestes Element, rund 75 % der gewöhnlichen Materie im Universum nach Masse, und die Hälfte von H2O",
+        "Selten und künstlich: Technetium, Element 43, 1937 erstmals von Perrier und Segrè hergestellt; Francium, 20–30 Gramm in der gesamten Erdkruste"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich das Periodensystem auswendig lernen?",
+          "Nein. Das Quiz fragt nur nach einer Handvoll Elemente, und die Symbolfragen haben einen Hinweis in der Erklärung: Fe kommt von ferrum, Na von Natrium. Zu wissen, zu welcher Gruppe ein Gas gehört, ist wichtiger, als alle 118 Felder zu kennen."
+        ],
+        [
+          "Warum ist Quecksilber flüssig, obwohl es ein Metall ist?",
+          "Weil der Schmelzpunkt eine physikalische Eigenschaft ist und nicht die Definition eines Metalls. Quecksilber bleibt bei 20–25 °C flüssig, Gallium schmilzt erst bei etwa 30 °C, also knapp über normaler Raumtemperatur."
+        ],
+        [
+          "Welche Edelgase kommen im Quiz vor?",
+          "Neon und Argon sind die Antworten auf mehrere Fragen, Helium, Krypton, Xenon und Radon werden in den Erklärungen genannt. Sauerstoff erscheint als das eine, das kein Edelgas ist: ein reaktionsfreudiges Nichtmetall."
+        ],
+        [
+          "Welches Element wurde zuerst künstlich hergestellt?",
+          "Technetium, Element 43, 1937 erstmals von Carlo Perrier und Emilio Segrè erzeugt. Es ist zugleich das leichteste Element ohne stabile Isotope; Francium dagegen kommt natürlich vor, aber nur in winzigen Spuren."
+        ]
+      ],
+      "title": "Quiz über chemische Elemente — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu chemischen Elementen: Wasserstoff, Quecksilber, Wolfram, Gold, Edelgase und Technetium. Antworten erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de ciencia",
+      "crumb": "Elementos químicos",
+      "h1": "Quiz de elementos químicos",
+      "intro": [
+        "La tabla periódica es un mapa con unas 118 direcciones, y cada elemento se comporta según el lugar que ocupa. Este quiz visita quince de ellas: el único metal líquido a temperatura ambiente, el metal más duro, el elemento más ligero de la tabla, el gas que forma la mayor parte del universo y los gases nobles que se niegan a reaccionar con casi todo.",
+        "Algunas preguntas tratan de símbolos y su pasado latino —Fe de ferrum para el hierro, Na de natrium para el sodio, Au para el oro con número atómico 79—. Otras examinan estados y extremos: el mercurio a 20–25 °C, el wolframio fundido a 3.422 °C, el oxígeno como el que no es un gas noble. Dos van más allá: el tecnecio, obtenido por primera vez en 1937, y el francio, el elemento más raro de la corteza.",
+        "Cada respuesta va seguida de una explicación breve y el solucionario completo está bajo el juego. Sin registro, sin cronómetro y sin límite de intentos. Si no has abierto una tabla periódica desde el colegio, las explicaciones te reconstruyen el patrón; si la tienes fresca, notarás cuántas veces los mismos elementos —hidrógeno, oxígeno, neón, argón— sostienen todo el conjunto."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas mezclan reconocimiento y razonamiento. Unas piden elegir el elemento de una lista; otras dan una propiedad y buscan cuál encaja; y algunas se apoyan en la exclusión: cuál no es un gas noble, cuál no es un metal.",
+        "La distribución se inclina a propósito hacia los gases y la historia de los símbolos. Varias preguntas vuelven a los gases nobles desde ángulos distintos, y es una prueba justa: el grupo se define por tener las capas externas completas, y con esa idea el neón y el argón dejan de ser azar."
+      ],
+      "covers": [
+        "Estados y extremos: mercurio líquido a 20–25 °C, galio que funde justo por encima de la temperatura ambiente, wolframio a 3.422 °C",
+        "Símbolos del latín: Fe de ferrum para el hierro, Na de natrium para el sodio y Au con número atómico 79 para el oro",
+        "Gases nobles: helio, neón, argón, criptón, xenón y radón — inertes, con capas externas completas; el oxígeno es la excepción reactiva",
+        "Hidrógeno: número atómico 1, el elemento más ligero, cerca del 75 % de la materia ordinaria del universo en masa y la mitad del H2O",
+        "Raros y artificiales: tecnecio, elemento 43, sintetizado en 1937 por Perrier y Segrè; francio, 20–30 gramos en toda la corteza"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hay que memorizar la tabla periódica?",
+          "No. El quiz solo pregunta por un puñado de elementos y las preguntas de símbolos traen una pista en la explicación: Fe viene de ferrum, Na de natrium. Saber a qué grupo pertenece un gas importa más que conocer las 118 casillas."
+        ],
+        [
+          "¿Por qué el mercurio es líquido si es un metal?",
+          "Porque el punto de fusión es una propiedad física, no la definición de metal. El mercurio sigue líquido a 20–25 °C, mientras que el galio funde hacia los 30 °C, apenas por encima de la temperatura ambiente normal."
+        ],
+        [
+          "¿Qué gases nobles aparecen en el quiz?",
+          "El neón y el argón son la respuesta a varias preguntas, y el helio, el criptón, el xenón y el radón se nombran en las explicaciones. El oxígeno aparece como el que no es gas noble: es un no metal reactivo."
+        ],
+        [
+          "¿Cuál fue el primer elemento fabricado artificialmente?",
+          "El tecnecio, elemento 43, producido por primera vez en 1937 por Carlo Perrier y Emilio Segrè. Es además el elemento más ligero sin isótopos estables; el francio, en cambio, existe en la naturaleza pero solo en trazas diminutas."
+        ]
+      ],
+      "title": "Quiz de elementos químicos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre elementos químicos: hidrógeno, mercurio, wolframio, oro, gases nobles y tecnecio. Respuestas explicadas."
+    },
+    "fr": {
+      "eyebrow": "Quiz de science",
+      "crumb": "Éléments chimiques",
+      "h1": "Quiz sur les éléments chimiques",
+      "intro": [
+        "Le tableau périodique est une carte d'environ 118 adresses, et chaque élément se comporte selon la place qu'il y occupe. Ce quiz en parcourt quinze : le seul métal liquide à température ambiante, le métal le plus dur, l'élément le plus léger du tableau, le gaz qui compose l'essentiel de l'univers et les gaz nobles qui refusent de réagir avec presque tout.",
+        "Certaines questions portent sur les symboles et leur passé latin — Fe pour le fer, de ferrum ; Na pour le sodium, de natrium ; Au pour l'or, au numéro atomique 79. D'autres interrogent les états et les extrêmes : le mercure à 20–25 °C, le tungstène qui fond à 3 422 °C, l'oxygène comme celui qui n'est pas un gaz noble. Deux vont plus loin : le technétium, obtenu pour la première fois en 1937, et le francium, l'élément le plus rare de la croûte.",
+        "Chaque réponse est suivie d'une courte explication, et le corrigé complet se trouve sous le jeu. Pas d'inscription, pas de chronomètre, pas de limite d'essais. Si vous n'avez pas ouvert de tableau périodique depuis le lycée, les explications reconstruisent le schéma ; si vous le connaissez, vous verrez combien de fois les mêmes éléments — hydrogène, oxygène, néon, argon — portent toute la série."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions mêlent reconnaissance et raisonnement. Les unes demandent de choisir un élément dans une liste, d'autres donnent une propriété et cherchent celui qui convient, quelques-unes jouent l'exclusion : lequel n'est pas un gaz noble, lequel n'est pas un métal.",
+        "La répartition penche volontairement vers les gaz et l'histoire des symboles. Plusieurs questions reviennent sur les gaz nobles sous des angles différents, et c'est une épreuve juste : le groupe se définit par des couches externes complètes, et une fois cette idée acquise, le néon et l'argon cessent d'être du hasard."
+      ],
+      "covers": [
+        "États et extrêmes : mercure liquide à 20–25 °C, gallium fondant juste au-dessus de la température ambiante, tungstène à 3 422 °C",
+        "Symboles venus du latin : Fe de ferrum pour le fer, Na de natrium pour le sodium, Au au numéro atomique 79 pour l'or",
+        "Gaz nobles : hélium, néon, argon, krypton, xénon et radon — inertes, avec des couches externes complètes ; l'oxygène est l'exception réactive",
+        "Hydrogène : numéro atomique 1, élément le plus léger, environ 75 % de la matière ordinaire de l'univers en masse et la moitié de H2O",
+        "Rares et artificiels : technétium, élément 43, synthétisé en 1937 par Perrier et Segrè ; francium, 20–30 grammes dans toute la croûte"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il apprendre le tableau périodique par cœur ?",
+          "Non. Le quiz ne porte que sur une poignée d'éléments, et les questions de symboles donnent un indice dans l'explication : Fe vient de ferrum, Na de natrium. Savoir à quel groupe appartient un gaz compte plus que connaître les 118 cases."
+        ],
+        [
+          "Pourquoi le mercure est-il liquide s'il est un métal ?",
+          "Parce que le point de fusion est une propriété physique, pas la définition d'un métal. Le mercure reste liquide à 20–25 °C, tandis que le gallium ne fond que vers 30 °C, à peine au-dessus de la température ambiante."
+        ],
+        [
+          "Quels gaz nobles apparaissent dans le quiz ?",
+          "Le néon et l'argon sont les réponses de plusieurs questions, et l'hélium, le krypton, le xénon et le radon sont nommés dans les explications. L'oxygène apparaît comme celui qui n'est pas un gaz noble : c'est un non-métal réactif."
+        ],
+        [
+          "Quel a été le premier élément fabriqué artificiellement ?",
+          "Le technétium, élément 43, produit pour la première fois en 1937 par Carlo Perrier et Emilio Segrè. C'est aussi l'élément le plus léger sans isotope stable ; le francium, lui, existe à l'état naturel mais seulement en traces infimes."
+        ]
+      ],
+      "title": "Quiz sur les éléments chimiques — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les éléments chimiques : hydrogène, mercure, tungstène, or, gaz nobles et technétium. Réponses expliquées."
+    },
+    "zh": {
+      "eyebrow": "科学测验",
+      "crumb": "化学元素",
+      "h1": "化学元素测验",
+      "intro": [
+        "元素周期表是一张约有一百一十八个地址的地图，每个元素的行为都由它所在的位置决定。这份测验走访其中十五个：常温下唯一的液态金属、熔点最高的金属、表中最轻的元素、构成宇宙大部分质量的元素，还有几乎不与任何东西反应的稀有气体。",
+        "有些题考符号与它们的拉丁文来历——Fe 来自 ferrum（铁）、Na 来自 natrium（钠）、Au 是原子序数79的金。另一些考状态与极限：20–25 °C 下的汞、3,422 °C 才熔化的钨，以及作为“不是稀有气体”的氧。还有两题走得更远：1937年首次人工制得的锝，以及地壳中最稀少的钫。",
+        "每题后面都有一句解析，完整答案就在游戏下方。无需注册、没有计时、不限次数。如果从中学起就没再翻开过周期表，解析会帮你把规律重新搭起来；如果还记得，你会发现总是那几个元素——氢、氧、氖、氩——撑起整组题。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目把识别与推理混在一起。有的让你从列表里挑出元素，有的先给性质再问哪个元素符合，还有几道靠排除：哪个不是稀有气体，哪个不是金属。",
+        "分布有意偏向气体与符号典故。好几道题从不同角度回到稀有气体，这很公平：这一族以最外层电子填满为标志，一旦抓住这一点，氖和氩就不再像碰运气。"
+      ],
+      "covers": [
+        "状态与极限：20–25 °C 下为液态的汞、刚过室温就熔化的镓、3,422 °C 的钨",
+        "源自拉丁文的符号：铁取 ferrum 作 Fe、钠取 natrium 作 Na，金是原子序数79的 Au",
+        "稀有气体：氦、氖、氩、氪、氙、氡——惰性，最外层电子已填满；氧是那个会反应的例外",
+        "氢：原子序数1，最轻的元素，约占宇宙普通物质质量的75%，也是 H2O 的一半",
+        "稀有与人工：锝，第43号元素，1937年由佩里埃与塞格雷首次合成；钫，整个地壳只有20–30克"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要背下整张周期表吗？",
+          "不需要。测验只问到少数几个元素，符号题还在解析里给了线索：Fe 来自 ferrum，Na 来自 natrium。知道一种气体属于哪一族，比认识全部118个格子更要紧。"
+        ],
+        [
+          "汞是金属，为什么会是液体？",
+          "因为熔点是物理性质，并不是金属的定义。汞在20–25 °C 仍是液体，而镓要到约30 °C 才熔化，仅比通常的室温高一点。"
+        ],
+        [
+          "测验里出现哪些稀有气体？",
+          "氖和氩是好几道题的答案，氦、氪、氙、氡则在解析里出现。氧是那个“不算稀有气体”的：它是一种活泼的非金属。"
+        ],
+        [
+          "第一个人工合成的元素是什么？",
+          "锝，第43号元素，1937年由卡洛·佩里埃与埃米利奥·塞格雷首次制得。它也是最轻的没有稳定同位素的元素；相比之下，钫天然存在，但只有极微量的痕迹。"
+        ]
+      ],
+      "title": "化学元素测验 — {n} 道题附答案",
+      "desc": "{n} 道化学元素题：氢、汞、钨、金、稀有气体与锝，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "理科クイズ",
+      "crumb": "化学元素",
+      "h1": "化学元素クイズ",
+      "intro": [
+        "周期表はおよそ百十八の住所をもつ地図であり、どの元素もその位置に応じて振る舞います。このクイズはそのうち十五を訪ねます。常温で唯一液体の金属、最も硬い金属、表で最も軽い元素、宇宙の大半を占める気体、そしてほとんど何とも反応しようとしない希ガスです。",
+        "元素記号とラテン語の由来を問う問題もあります。鉄の Fe は ferrum、ナトリウムの Na は natrium、金は原子番号七十九の Au です。状態や極端な値に注目する問題もあります。20〜25 °C の水銀、3,422 °C で溶けるタングステン、希ガスではないものとしての酸素です。さらに二問は先へ進みます。1937年に初めて作られたテクネチウムと、地殻で最もまれなフランシウムです。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、回数制限なし。学校以来周期表を開いていなくても、解説が規則を組み立て直してくれます。覚えている人なら、水素、酸素、ネオン、アルゴンという同じ数個の元素が全体を支えていることに気づくでしょう。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は見分ける力と考える力を混ぜています。一覧から元素を選ぶもの、性質を与えて合う元素を尋ねるもの、そして除外で考えるものがあります。希ガスではないのはどれか、金属ではないのはどれか、という形です。",
+        "分布的には気体と記号の由来に寄せてあります。希ガスへはいくつもの角度から何度も戻りますが、それは妥当な試し方です。この族は最外殻が満たされていることで定義され、その考えをつかめばネオンもアルゴンも当てずっぽうではなくなります。"
+      ],
+      "covers": [
+        "状態と極端な値：20〜25 °C で液体の水銀、室温よりわずかに高い温度で溶けるガリウム、3,422 °C のタングステン",
+        "ラテン語に由来する記号：鉄は ferrum から Fe、ナトリウムは natrium から Na、金は原子番号七十九の Au",
+        "希ガス：ヘリウム、ネオン、アルゴン、クリプトン、キセノン、ラドン——反応性が低く、最外殻が満ちている。酸素は反応する例外",
+        "水素：原子番号1、最も軽い元素、宇宙の通常の物質の質量の約75パーセント、そして H2O の半分",
+        "まれな元素と人工元素：テクネチウム（43番）は1937年にペリエとセグレが初めて合成。フランシウムは地殻全体に20〜30グラム"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "周期表を丸暗記する必要がありますか？",
+          "いいえ。出題されるのはごく一部の元素だけです。記号の問題は解説に手がかりがあり、Fe は ferrum、Na は natrium から来ています。気体がどの族か知っていることのほうが、百十八の枠を覚えることより大切です。"
+        ],
+        [
+          "金属なのに水銀が液体なのはなぜですか？",
+          "融点は物理的な性質であって、金属の定義ではないからです。水銀は20〜25 °C でも液体、ガリウムは約30 °C でようやく溶け、通常の室温よりわずかに高いだけです。"
+        ],
+        [
+          "クイズにはどの希ガスが出ますか？",
+          "ネオンとアルゴンが複数の問題の答えで、ヘリウム、クリプトン、キセノン、ラドンは解説に出てきます。酸素は希ガスではない側として登場し、反応しやすい非金属です。"
+        ],
+        [
+          "最初に人工的につくられた元素は何ですか？",
+          "テクネチウム（43番）で、1937年にカルロ・ペリエとエミリオ・セグレが初めてつくりました。安定同位体をもたない最も軽い元素でもあります。一方フランシウムは天然に存在しますが、ごくわずかな痕跡だけです。"
+        ]
+      ],
+      "title": "化学元素クイズ — {n}問・解答付き",
+      "desc": "水素、水銀、タングステン、金、希ガス、テクネチウムなど化学元素{n}問。すべて解説つき。"
+    }
+  }
+}

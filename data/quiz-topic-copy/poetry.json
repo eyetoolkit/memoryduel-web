@@ -1,0 +1,263 @@
+{
+  "slug": "poetry",
+  "copy": {
+    "en": {
+      "eyebrow": "Literature quiz",
+      "crumb": "Poetry",
+      "h1": "Poetry Quiz",
+      "intro": [
+        "Poetry is the oldest way of packing the most meaning into the fewest words, and this quiz follows it across languages and centuries. Fifteen questions cover the sonnet and the epic, Tang dynasty verse, Japanese haiku, English Romanticism, modernism and the Harlem Renaissance — and ask you to match the right poet to the poem that made the form famous.",
+        "You will meet Matsuo Bashō's frog and old pond, Li Bai's nature verse, Dante's journey through the afterlife, and the English sonnet as Thomas Wyatt first brought it into the language. There are American voices too — Poe's raven, Frost's two roads, Eliot's Prufrock, Langston Hughes's weary blues — and a Nobel Prize from 1913 for Tagore's Gitanjali, his celebrated song offerings.",
+        "Every answer comes with a short explanation, and the full key sits below the game. No account, no timer and no limit on retries, so you can play once for a score and again to learn who wrote what. A few questions test form rather than fame: knowing that a sonnet has fourteen lines is as useful as knowing who wrote The Odyssey."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The selection stretches from Homer's Odyssey, composed around the eighth century BCE, to Allen Ginsberg's Howl in 1956. Between them sit the Renaissance epic, the Romantic ode, the nineteenth-century narrative verse of Poe and the modernist experiment of the early twentieth century.",
+        "Questions also cross continents on purpose: a Tang poet, a haiku master, a Bengali Nobel laureate, an Italian who mapped hell and a Harlem Renaissance poet all appear alongside the English canon, so the quiz reads as a world map rather than a single tradition."
+      ],
+      "covers": [
+        "Form: the 14-line sonnet and Thomas Wyatt's first English sonnet",
+        "Epic and the afterlife: Homer's Odyssey, Milton's Paradise Lost, Dante's Divine Comedy",
+        "Nature and song: Wordsworth's daffodils, Keats's nightingale",
+        "Modern voices: Poe's The Raven, Eliot's Prufrock, Frost's The Road Not Taken, Ginsberg's Howl, Hughes's The Weary Blues",
+        "Beyond English: Matsuo Bashō's haiku, Li Bai of the Tang dynasty and Tagore's Gitanjali"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "How many lines does a sonnet have?",
+          "Fourteen. The sonnet is a fourteen-line form, and Thomas Wyatt is credited with writing the first sonnet in English."
+        ],
+        [
+          "Who wrote The Odyssey?",
+          "Homer, by tradition, in an epic composed around the eighth century BCE that follows Odysseus on his journey home after the Trojan War."
+        ],
+        [
+          "Which poet won the Nobel Prize for Gitanjali?",
+          "Rabindranath Tagore, the Indian poet, received the Nobel Prize in Literature in 1913 for Gitanjali (Song Offerings)."
+        ],
+        [
+          "What is the difference between a haiku and an epic?",
+          "A haiku is a very short Japanese poem — Bashō's is built around a frog, an old pond and a splash — while an epic such as the Odyssey or Paradise Lost tells a long narrative. The quiz tests both extremes of scale."
+        ]
+      ],
+      "title": "Poetry Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question poetry quiz: the fourteen-line sonnet, Homer, Bashō, Wordsworth, Poe, Tagore, Li Bai and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Literatur-Quiz",
+      "crumb": "Poesie",
+      "h1": "Poesie-Quiz",
+      "intro": [
+        "Dichtung ist die älteste Art, mit möglichst wenigen Worten möglichst viel zu sagen — und dieses Quiz folgt ihr durch Sprachen und Jahrhunderte. Fünfzehn Fragen behandeln Sonett und Epos, Verse der Tang-Zeit, japanische Haiku, die englische Romantik, die Moderne und die Harlem Renaissance und verlangen, dass Sie den richtigen Dichter dem Gedicht zuordnen, das seine Form berühmt machte.",
+        "Sie begegnen Matsuo Bashōs Frosch und altem Teich, Li Bais Naturlyrik, Dantes Reise durch das Jenseits und dem englischen Sonett, wie Thomas Wyatt es zuerst in die Sprache brachte. Auch amerikanische Stimmen fehlen nicht — Poes Rabe, Frosts zwei Wege, Eliots Prufrock, Langston Hughes' müde Blues — dazu ein Nobelpreis von 1913 für Tagores Gitanjali.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, die vollständige Auflösung steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — spielen Sie einmal auf Punkte und noch einmal, um zu lernen, wer was schrieb. Einige Fragen prüfen die Form statt des Ruhms: Dass ein Sonett vierzehn Verse hat, ist so nützlich zu wissen, wie wer die Odyssee schrieb."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Auswahl reicht von Homers Odyssee, entstanden um das achte Jahrhundert vor Christus, bis zu Allen Ginsbergs Howl von 1956. Dazwischen liegen das Epos der Renaissance, die romantische Ode, die erzählende Versdichtung des neunzehnten Jahrhunderts bei Poe und das modernistische Experiment des frühen zwanzigsten.",
+        "Die Fragen wechseln absichtlich die Kontinente: ein Dichter der Tang-Zeit, ein Haiku-Meister, ein bengalischer Nobelpreisträger, ein Italiener, der Hölle und Paradies kartierte, und eine Stimme der Harlem Renaissance stehen neben dem englischen Kanon — das Quiz liest sich wie eine Weltkarte statt wie eine einzelne Tradition."
+      ],
+      "covers": [
+        "Form: das vierzehnzeilige Sonett und Thomas Wyatts erstes englisches Sonett",
+        "Epos und Jenseits: Homers Odyssee, Miltons Paradise Lost, Dantes Göttliche Komödie",
+        "Natur und Gesang: Wordsworths Osterglocken, Keats' Nachtigall",
+        "Moderne Stimmen: Poes Der Rabe, Eliots Prufrock, Frosts The Road Not Taken, Ginsbergs Howl, Hughes' The Weary Blues",
+        "Jenseits des Englischen: Matsuo Bashōs Haiku, Li Bai aus der Tang-Zeit und Tagores Gitanjali"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Wie viele Verse hat ein Sonett?",
+          "Vierzehn. Das Sonett ist eine vierzehnzeilige Form; Thomas Wyatt gilt als Autor des ersten Sonetts in englischer Sprache."
+        ],
+        [
+          "Wer schrieb die Odyssee?",
+          "Traditionell Homer, in einem Epos, das um das achte Jahrhundert vor Christus entstand und Odysseus auf seinem Heimweg nach dem Trojanischen Krieg folgt."
+        ],
+        [
+          "Welcher Dichter erhielt den Nobelpreis für Gitanjali?",
+          "Rabindranath Tagore, der indische Dichter, erhielt 1913 den Nobelpreis für Literatur für Gitanjali (Opfergaben)."
+        ],
+        [
+          "Was unterscheidet ein Haiku von einem Epos?",
+          "Ein Haiku ist ein sehr kurzes japanisches Gedicht — Bashōs kreist um einen Frosch, einen alten Teich und einen Sprung —, während ein Epos wie die Odyssee oder Paradise Lost eine lange Erzählung entfaltet. Das Quiz prüft beide Enden der Skala."
+        ]
+      ],
+      "title": "Poesie-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Dichtung: das vierzehnzeilige Sonett, Homer, Bashō, Wordsworth, Poe, Tagore, Li Bai und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de literatura",
+      "crumb": "Poesía",
+      "h1": "Quiz de poesía",
+      "intro": [
+        "La poesía es la manera más antigua de meter el máximo de sentido en el mínimo de palabras, y este quiz la sigue a través de lenguas y siglos. Quince preguntas abarcan el soneto y la epopeya, los versos de la dinastía Tang, el haiku japonés, el romanticismo inglés, la modernidad y el Renacimiento de Harlem, y te piden emparejar a cada poeta con el poema que hizo famosa su forma.",
+        "Te cruzarás con la rana y el viejo estanque de Matsuo Bashō, la poesía de la naturaleza de Li Bai, el viaje de Dante por el más allá y el soneto inglés tal como Thomas Wyatt lo introdujo en la lengua. También hay voces estadounidenses —el cuervo de Poe, los dos caminos de Frost, el Prufrock de Eliot, los blues cansados de Langston Hughes— y un Nobel de 1913 para el Gitanjali de Tagore.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para aprender quién escribió qué. Algunas preguntas miden la forma más que la fama: saber que un soneto tiene catorce versos sirve tanto como saber quién escribió la Odisea."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "La selección va de la Odisea de Homero, compuesta hacia el siglo VIII a. C., al Howl de Allen Ginsberg en 1956. Entre ambos quedan la epopeya renacentista, la oda romántica, el verso narrativo del siglo XIX de Poe y el experimento modernista de principios del XX.",
+        "Las preguntas también cruzan continentes a propósito: un poeta de la dinastía Tang, un maestro del haiku, un nobel bengalí, un italiano que cartografió el infierno y una voz del Renacimiento de Harlem aparecen junto al canon inglés, así que el quiz se lee como un mapa del mundo y no como una sola tradición."
+      ],
+      "covers": [
+        "La forma: el soneto de catorce versos y el primer soneto inglés de Thomas Wyatt",
+        "Epopeya y más allá: la Odisea de Homero, el Paraíso perdido de Milton, la Divina comedia de Dante",
+        "Naturaleza y canto: los narcisos de Wordsworth, el ruiseñor de Keats",
+        "Voces modernas: El cuervo de Poe, el Prufrock de Eliot, The Road Not Taken de Frost, Howl de Ginsberg, The Weary Blues de Hughes",
+        "Más allá del inglés: el haiku de Matsuo Bashō, Li Bai de la dinastía Tang y el Gitanjali de Tagore"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Cuántos versos tiene un soneto?",
+          "Catorce. El soneto es una forma de catorce versos; a Thomas Wyatt se le atribuye el primer soneto en inglés."
+        ],
+        [
+          "¿Quién escribió la Odisea?",
+          "Homero, según la tradición, en una epopeya compuesta hacia el siglo VIII a. C. que sigue a Odiseo en su regreso a casa tras la guerra de Troya."
+        ],
+        [
+          "¿Qué poeta ganó el Nobel por el Gitanjali?",
+          "Rabindranath Tagore, poeta indio, recibió el Premio Nobel de Literatura en 1913 por el Gitanjali (Ofrenda lírica)."
+        ],
+        [
+          "¿En qué se diferencian un haiku y una epopeya?",
+          "El haiku es un poema japonés muy breve —el de Bashō gira en torno a una rana, un estanque viejo y un chapoteo—, mientras que una epopeya como la Odisea o el Paraíso perdido despliega una narración extensa. El quiz prueba ambos extremos de escala."
+        ]
+      ],
+      "title": "Quiz de poesía — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de poesía: el soneto de catorce versos, Homero, Bashō, Wordsworth, Poe, Tagore, Li Bai y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de littérature",
+      "crumb": "Poésie",
+      "h1": "Quiz de poésie",
+      "intro": [
+        "La poésie est la plus ancienne façon de mettre le plus de sens dans le moins de mots, et ce quiz la suit à travers les langues et les siècles. Quinze questions couvrent le sonnet et l'épopée, les vers de la dynastie Tang, le haïku japonais, le romantisme anglais, la modernité et la Renaissance de Harlem, et vous demandent d'associer chaque poète au poème qui a rendu sa forme célèbre.",
+        "Vous croiserez la grenouille et le vieil étang de Matsuo Bashō, la poésie de la nature de Li Bai, le voyage de Dante dans l'au-delà et le sonnet anglais tel que Thomas Wyatt l'introduisit dans la langue. Il y a aussi des voix américaines — le corbeau de Poe, les deux chemins de Frost, le Prufrock d'Eliot, les blues lassés de Langston Hughes — et un prix Nobel en 1913 pour le Gitanjali de Tagore.",
+        "Chaque réponse s'accompagne d'une brève explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour savoir qui a écrit quoi. Quelques questions portent sur la forme plutôt que sur la gloire : savoir qu'un sonnet compte quatorze vers sert autant que savoir qui a écrit l'Odyssée."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "La sélection va de l'Odyssée d'Homère, composée vers le VIIIe siècle av. J.-C., au Howl d'Allen Ginsberg en 1956. Entre les deux : l'épopée de la Renaissance, l'ode romantique, le vers narratif du XIXe siècle chez Poe et l'expérimentation moderniste du début du XXe.",
+        "Les questions traversent aussi les continents à dessein : un poète Tang, un maître du haïku, un Nobel bengali, un Italien qui a cartographié l'enfer et une voix de la Renaissance de Harlem côtoient le canon anglais ; le quiz se lit comme une carte du monde plutôt que comme une seule tradition."
+      ],
+      "covers": [
+        "La forme : le sonnet de quatorze vers et le premier sonnet anglais de Thomas Wyatt",
+        "Épopée et au-delà : l'Odyssée d'Homère, le Paradis perdu de Milton, la Divine Comédie de Dante",
+        "Nature et chant : les jonquilles de Wordsworth, le rossignol de Keats",
+        "Voix modernes : Le Corbeau de Poe, Prufrock d'Eliot, The Road Not Taken de Frost, Howl de Ginsberg, The Weary Blues de Hughes",
+        "Au-delà de l'anglais : le haïku de Matsuo Bashō, Li Bai sous les Tang et le Gitanjali de Tagore"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Combien de vers compte un sonnet ?",
+          "Quatorze. Le sonnet est une forme de quatorze vers ; Thomas Wyatt est crédité du premier sonnet en anglais."
+        ],
+        [
+          "Qui a écrit l'Odyssée ?",
+          "Homère, selon la tradition, dans une épopée composée vers le VIIIe siècle av. J.-C. qui suit Ulysse sur le chemin du retour après la guerre de Troie."
+        ],
+        [
+          "Quel poète a reçu le Nobel pour le Gitanjali ?",
+          "Rabindranath Tagore, poète indien, a reçu le prix Nobel de littérature en 1913 pour le Gitanjali (Offrande lyrique)."
+        ],
+        [
+          "Quelle différence entre un haïku et une épopée ?",
+          "Le haïku est un poème japonais très bref — celui de Bashō tourne autour d'une grenouille, d'un vieil étang et d'un plongeon —, tandis qu'une épopée comme l'Odyssée ou le Paradis perdu déploie un long récit. Le quiz éprouve les deux extrémités de l'échelle."
+        ]
+      ],
+      "title": "Quiz de poésie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions de poésie : le sonnet de quatorze vers, Homère, Bashō, Wordsworth, Poe, Tagore, Li Bai et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "文学测验",
+      "crumb": "诗歌",
+      "h1": "诗歌测验",
+      "intro": [
+        "诗歌，是把最多的意思压进最少的字里，最古老的一种方式；这份测验跟随它穿越语言与世纪。十五道题覆盖十四行诗与史诗、唐诗、日本俳句、英国浪漫主义、现代主义与哈莱姆文艺复兴，要求你把每位诗人与让那种诗体成名的作品对上号。",
+        "你会遇到松尾芭蕉的青蛙与古池、李白的山水诗、但丁的地狱与天国之旅，以及托马斯·怀亚特最早引入英语的十四行诗。也有美国的声音——爱伦·坡的乌鸦、弗罗斯特的两条路、艾略特的普鲁弗洛克、兰斯顿·休斯的疲惫蓝调——还有 1913 年颁给泰戈尔《吉檀迦利》的诺贝尔奖。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——先答一遍看分数，再答一遍弄懂谁写了什么。有几道题考的是形式而非名气：知道十四行诗有十四行，和知道谁写了《奥德赛》一样有用。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "选目从约公元前 8 世纪成篇的荷马《奥德赛》，一直延伸到 1956 年艾伦·金斯堡的《嚎叫》。其间有文艺复兴史诗、浪漫主义颂歌、坡的 19 世纪叙事诗，以及 20 世纪初的现代主义实验。",
+        "题目也有意跨越大陆：唐代诗人、俳句大师、孟加拉诺奖得主、为地狱与天堂绘图的意大利人、哈莱姆文艺复兴的诗人，与英语正典并列，因此这份测验更像一张世界地图，而非单一传统。"
+      ],
+      "covers": [
+        "形式：十四行的十四行诗与托马斯·怀亚特的首部英文十四行诗",
+        "史诗与来世：荷马《奥德赛》、弥尔顿《失乐园》、但丁《神曲》",
+        "自然与歌唱：华兹华斯的水仙、济慈的夜莺",
+        "现代之声：坡《乌鸦》、艾略特《普鲁弗洛克》、弗罗斯特《未选择的路》、金斯堡《嚎叫》、休斯《疲惫蓝调》",
+        "英语之外：松尾芭蕉的俳句、唐代李白与泰戈尔《吉檀迦利》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "十四行诗有多少行？",
+          "十四行。十四行诗是一种十四行的诗体；托马斯·怀亚特被视为首位写下英文十四行诗的人。"
+        ],
+        [
+          "《奥德赛》是谁写的？",
+          "传统上认为是荷马，约公元前 8 世纪成篇的史诗，讲述奥德修斯在特洛伊战争后归乡的旅程。"
+        ],
+        [
+          "哪位诗人凭《吉檀迦利》获诺贝尔奖？",
+          "印度诗人罗宾德拉纳特·泰戈尔，1913 年凭《吉檀迦利》获诺贝尔文学奖。"
+        ],
+        [
+          "俳句和史诗有什么区别？",
+          "俳句是非常短小的日本诗——芭蕉的那首围绕青蛙、古池与水声展开——而《奥德赛》或《失乐园》这样的史诗展开的是长篇叙事。测验考的是这两个极端。"
+        ]
+      ],
+      "title": "诗歌测验 — {n} 道题附答案",
+      "desc": "{n} 道诗歌题：十四行诗、荷马、芭蕉、华兹华斯、爱伦·坡、泰戈尔、李白等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "文学クイズ",
+      "crumb": "詩",
+      "h1": "詩のクイズ",
+      "intro": [
+        "詩は、最も少ない言葉に最も多くの意味を詰め込む、いちばん古い方法です。このクイズは言語と世紀を越えて詩をたどります。十五問が扱うのは、ソネットと叙事詩、唐の詩、日本の俳句、イギリス・ロマン主義、モダニズム、ハーレム・ルネサンス。その形式を有名にした作品と詩人を結び付けていただきます。",
+        "松尾芭蕉の蛙と古池、李白の自然詩、ダンテのあの世の旅、そしてトマス・ワイアットが初めて英語にもたらしたソネットに出会います。アメリカの声もあります。ポーの大鴉、フロストの二つの道、エリオットのプルーフロック、ラングストン・ヒューズの疲れたブルース。そして1913年、タゴールの『ギーターンジャリ』に贈られたノーベル賞です。",
+        "すべての解答に短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限なし。一度目は得点を、二度目は誰が何を書いたかを学ぶために。形式を問う問題もあります。ソネットが十四行だと知ることは、『オデュッセイア』の作者を知るのと同じくらい役に立ちます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "選ばれた作品は、紀元前八世紀ごろに成立したホメロスの『オデュッセイア』から、1956年のアレン・ギンズバーグ『ホウル』まで及びます。その間にルネサンスの叙事詩、ロマン派の頌歌、ポーによる十九世紀の物語詩、二十世紀初頭のモダニズムの試みが並びます。",
+        "問題は意図的に大陸をまたぎます。唐の詩人、俳句の大家、ベンガルのノーベル賞作家、地獄と天国を描いたイタリア人、ハーレム・ルネサンスの詩人が英語の正典と並び、このクイズは一つの伝統ではなく世界地図のように読めます。"
+      ],
+      "covers": [
+        "形式——十四行のソネットと、トマス・ワイアットの最初の英語ソネット",
+        "叙事詩とあの世——ホメロス『オデュッセイア』、ミルトン『失楽園』、ダンテ『神曲』",
+        "自然と歌——ワーズワースの水仙、キーツのナイチンゲール",
+        "近代の声——ポー『大鴉』、エリオット『プルーフロック』、フロスト『選ばれなかった道』、ギンズバーグ『ホウル』、ヒューズ『疲れたブルース』",
+        "英語の外へ——松尾芭蕉の俳句、唐の李白、タゴール『ギーターンジャリ』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ソネットは何行ですか？",
+          "十四行です。ソネットは十四行の詩形で、英語で最初のソネットを書いたのはトマス・ワイアットとされています。"
+        ],
+        [
+          "『オデュッセイア』を書いたのは誰ですか？",
+          "伝統的にはホメロスです。紀元前八世紀ごろ成立した叙事詩で、トロイア戦争のあと帰郷するオデュッセウスを描きます。"
+        ],
+        [
+          "『ギーターンジャリ』でノーベル賞を受けた詩人は？",
+          "インドの詩人ラビンドラナート・タゴールが、1913年に『ギーターンジャリ』でノーベル文学賞を受賞しました。"
+        ],
+        [
+          "俳句と叙事詩はどう違いますか？",
+          "俳句はごく短い日本の詩で、芭蕉の句は蛙、古池、水音をめぐります。一方、『オデュッセイア』や『失楽園』のような叙事詩は長い物語を展開します。クイズはその両極を問います。"
+        ]
+      ],
+      "title": "詩のクイズ — {n}問・解答付き",
+      "desc": "十四行のソネット、ホメロス、芭蕉、ワーズワース、ポー、タゴール、李白など詩{n}問。すべて解説つき。"
+    }
+  }
+}

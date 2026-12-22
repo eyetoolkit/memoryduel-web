@@ -1,0 +1,263 @@
+{
+  "slug": "philosophy",
+  "copy": {
+    "en": {
+      "eyebrow": "Philosophy quiz",
+      "crumb": "Philosophy & religion",
+      "h1": "Philosophy Quiz",
+      "intro": [
+        "Philosophy is the habit of asking why we think what we think, and the traditions that grew out of that habit are older than any single country. This quiz gathers fifteen questions from Hindu, Buddhist, Chinese, Japanese and European thought, plus a few ideas — Ubuntu, jugaad — that come from lived culture rather than a classroom. You will meet Dharma and Samsara, Yin and Yang, wabi-sabi, and Socrates, who taught by questioning.",
+        "Some questions are about religions and the words they use: Dharma in Hinduism, the Four Noble Truths and the Eightfold Path in Buddhism, Nirvana as the end of suffering, and karma as the law of cause and effect that carries across lifetimes. Others turn to practice — Zen Buddhism's emphasis on meditation and mindfulness, wabi-sabi's acceptance of imperfection and transience, and jugaad, the frugal, flexible workaround valued in India.",
+        "Every answer comes with a short explanation, and the answer key sits below the game. There is no account and no timer, so you can play once for a score and again to make the ideas stick. A few questions overlap on purpose: karma appears in both Hindu and Buddhist contexts, and Samsara returns with Moksha as its goal in Hinduism. If two traditions seem to offer different answers, that is usually the lesson."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between religions, schools of thought and everyday culture. You will sort out which idea belongs to Hinduism, which to Buddhism, and which sits in both, then turn to Greek philosophy, modern political writing and concepts such as Ubuntu from southern Africa.",
+        "Several items reward careful reading rather than recall: the Chinese Yin and Yang symbol, the Japanese idea of wabi-sabi and the Indian practice of jugaad all ask you to name a concept from the description of what it does."
+      ],
+      "covers": [
+        "Dharma, Samsara and Moksha — core ideas in Hinduism",
+        "The Four Noble Truths, the Eightfold Path, Nirvana and karma in Buddhism",
+        "Zen Buddhism and its emphasis on meditation and mindfulness",
+        "Yin and Yang, wabi-sabi and jugaad — concepts from China, Japan and India",
+        "Socrates, Karl Marx and the Communist Manifesto in Western thought"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to know Sanskrit or Chinese terms?",
+          "No. Every term — Dharma, Samsara, wabi-sabi, jugaad — is introduced with a plain description, so you can match the idea to the name even if the word is new to you."
+        ],
+        [
+          "Why does karma appear twice?",
+          "Because karma is shared ground. It originated in Hinduism and is also fundamental in Buddhism, where it describes the cause and effect of actions; one question asks where it is most emphasized, another what it means across lifetimes."
+        ],
+        [
+          "Is this only a quiz about religion?",
+          "No. It mixes religious concepts with philosophy and culture: Socrates and the Socratic method, Marx and Engels's 1848 Communist Manifesto, and modern ideas such as jugaad and Ubuntu."
+        ],
+        [
+          "What does Ubuntu mean?",
+          "Ubuntu is a Nguni Bantu term from southern Africa meaning 'humanity', often translated as 'I am because we are'; it stresses community and shared humanity."
+        ]
+      ],
+      "title": "Philosophy Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question philosophy quiz: Dharma, karma, Samsara, Yin and Yang, wabi-sabi, Socrates, Marx and the Communist Manifesto. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Philosophie-Quiz",
+      "crumb": "Philosophie & Religion",
+      "h1": "Philosophie-Quiz",
+      "intro": [
+        "Philosophie heißt, beharrlich zu fragen, warum wir denken, was wir denken — und die Traditionen, die daraus entstanden sind, sind älter als jeder einzelne Staat. Dieses Quiz versammelt fünfzehn Fragen aus hinduistischem, buddhistischem, chinesischem, japanischem und europäischem Denken, dazu Begriffe wie Ubuntu und Jugaad, die aus dem gelebten Alltag stammen. Sie begegnen Dharma und Samsara, Yin und Yang, Wabi-sabi und Sokrates, der durch Fragen lehrte.",
+        "Manche Fragen drehen sich um Religionen und ihre Begriffe: Dharma im Hinduismus, die Vier Edlen Wahrheiten und der Achtfache Pfad im Buddhismus, Nirvana als Ende des Leidens und Karma als Gesetz von Ursache und Wirkung, das über Lebensspannen hinweg wirkt. Andere wenden sich der Praxis zu — Zen und seine Betonung von Meditation und Achtsamkeit, Wabi-sabi mit seiner Akzeptanz von Unvollkommenheit und Vergänglichkeit, und Jugaad, der genügsame, flexible Behelf, der in Indien geschätzt wird.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, die vollständige Auflösung steht unter dem Spiel. Kein Konto, keine Uhr — spielen Sie einmal auf Punkte und noch einmal, damit die Begriffe sitzen. Einige Fragen überschneiden sich absichtlich: Karma taucht im hinduistischen wie im buddhistischen Zusammenhang auf, und Samsara kehrt mit Moksha als Ziel im Hinduismus zurück. Dass zwei Traditionen hier verschiedene Akzente setzen, ist oft die eigentliche Lektion."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wechseln zwischen Religionen, Denkschulen und Alltagskultur. Sie ordnen, welche Idee zum Hinduismus gehört, welche zum Buddhismus und welche in beiden beheimatet ist, und wenden sich dann der griechischen Philosophie, moderner politischer Schrift und Begriffen wie Ubuntu aus dem südlichen Afrika zu.",
+        "Mehrere Aufgaben belohnen genaues Lesen statt bloßes Erinnern: das chinesische Symbol Yin und Yang, die japanische Idee Wabi-sabi und die indische Praxis Jugaad verlangen, dass Sie einen Begriff aus der Beschreibung seiner Wirkung benennen."
+      ],
+      "covers": [
+        "Dharma, Samsara und Moksha — Kernbegriffe des Hinduismus",
+        "Die Vier Edlen Wahrheiten, der Achtfache Pfad, Nirvana und Karma im Buddhismus",
+        "Zen-Buddhismus und seine Betonung von Meditation und Achtsamkeit",
+        "Yin und Yang, Wabi-sabi und Jugaad — Begriffe aus China, Japan und Indien",
+        "Sokrates, Karl Marx und das Kommunistische Manifest im westlichen Denken"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich Sanskrit- oder chinesische Begriffe kennen?",
+          "Nein. Jeder Begriff — Dharma, Samsara, Wabi-sabi, Jugaad — wird mit einer schlichten Beschreibung eingeführt, sodass Sie die Idee dem Namen zuordnen können, auch wenn das Wort neu für Sie ist."
+        ],
+        [
+          "Warum kommt Karma zweimal vor?",
+          "Weil Karma gemeinsamer Boden ist. Der Begriff stammt aus dem Hinduismus und ist auch im Buddhismus grundlegend, wo er Ursache und Wirkung von Handlungen beschreibt — eine Frage fragt nach der Betonung, eine andere nach der Wirkung über Lebensspannen hinweg."
+        ],
+        [
+          "Ist das nur ein Religionen-Quiz?",
+          "Nein. Es mischt religiöse Konzepte mit Philosophie und Kultur: Sokrates und die sokratische Methode, Marx und Engels' Kommunistisches Manifest von 1848 sowie moderne Ideen wie Jugaad und Ubuntu."
+        ],
+        [
+          "Was bedeutet Ubuntu?",
+          "Ubuntu ist ein Nguni-Bantu-Begriff aus dem südlichen Afrika und bedeutet 'Menschlichkeit'; oft wird er mit 'Ich bin, weil wir sind' übersetzt und betont Gemeinschaft und geteilte Menschlichkeit."
+        ]
+      ],
+      "title": "Philosophie-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Philosophie: Dharma, Karma, Samsara, Yin und Yang, Wabi-sabi, Sokrates und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de filosofía",
+      "crumb": "Filosofía y religión",
+      "h1": "Quiz de filosofía",
+      "intro": [
+        "La filosofía es la costumbre de preguntar por qué pensamos lo que pensamos, y las tradiciones que nacieron de esa costumbre son más antiguas que cualquier país. Este quiz reúne quince preguntas del pensamiento hindú, budista, chino, japonés y europeo, además de ideas como Ubuntu o jugaad, que vienen de la vida cotidiana y no del aula. Aparecerán el dharma, el samsara, el yin y el yang, el wabi-sabi y Sócrates, que enseñaba preguntando.",
+        "Algunas preguntas tratan de religiones y de sus palabras: el dharma en el hinduismo, las Cuatro Nobles Verdades y el Óctuple Sendero en el budismo, el nirvana como fin del sufrimiento y el karma como ley de causa y efecto que se extiende a lo largo de varias vidas. Otras miran la práctica: el zen y su insistencia en la meditación y la atención plena, el wabi-sabi y su aceptación de lo imperfecto y pasajero, y el jugaad, el apaño ingenioso y austero que se valora en la India.",
+        "Cada respuesta trae una explicación breve y el solucionario completo está bajo el juego. Sin cuenta y sin cronómetro: juega una vez para la puntuación y otra para que las ideas se queden. Varias preguntas se solapan a propósito: el karma aparece en contexto hindú y budista, y el samsara vuelve con el moksha como meta en el hinduismo. Que dos tradiciones pongan el acento en lugares distintos suele ser la lección."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas alternan entre religiones, escuelas de pensamiento y cultura cotidiana. Ordenarás qué idea pertenece al hinduismo, cuál al budismo y cuál es común a ambos, y luego pasarás a la filosofía griega, la escritura política moderna y conceptos como Ubuntu, del sur de África.",
+        "Varias preguntas premian la lectura atenta más que la memoria: el símbolo chino del yin y el yang, la idea japonesa de wabi-sabi y la práctica india del jugaad piden nombrar un concepto a partir de la descripción de lo que hace."
+      ],
+      "covers": [
+        "Dharma, samsara y moksha — ideas centrales del hinduismo",
+        "Las Cuatro Nobles Verdades, el Óctuple Sendero, el nirvana y el karma en el budismo",
+        "El budismo zen y su énfasis en la meditación y la atención plena",
+        "Yin y yang, wabi-sabi y jugaad — conceptos de China, Japón y la India",
+        "Sócrates, Karl Marx y el Manifiesto Comunista en el pensamiento occidental"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Necesito saber términos en sánscrito o chino?",
+          "No. Cada término —dharma, samsara, wabi-sabi, jugaad— se presenta con una descripción sencilla, así que puedes asociar la idea con el nombre aunque la palabra sea nueva para ti."
+        ],
+        [
+          "¿Por qué aparece el karma dos veces?",
+          "Porque el karma es terreno compartido. El término nació en el hinduismo y también es fundamental en el budismo, donde describe la causa y el efecto de los actos: una pregunta indaga en su importancia y otra en su alcance a lo largo de las vidas."
+        ],
+        [
+          "¿Es solo un quiz de religiones?",
+          "No. Mezcla conceptos religiosos con filosofía y cultura: Sócrates y el método socrático, Marx y Engels con el Manifiesto Comunista de 1848, y ideas modernas como jugaad y Ubuntu."
+        ],
+        [
+          "¿Qué significa Ubuntu?",
+          "Ubuntu es un término nguni bantú del sur de África que significa «humanidad»; suele traducirse como «soy porque somos» y subraya la comunidad y la humanidad compartida."
+        ]
+      ],
+      "title": "Quiz de filosofía — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de filosofía: dharma, karma, samsara, yin y yang, wabi-sabi, Sócrates y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de philosophie",
+      "crumb": "Philosophie et religions",
+      "h1": "Quiz de philosophie",
+      "intro": [
+        "La philosophie est l'habitude de demander pourquoi nous pensons ce que nous pensons, et les traditions nées de cette habitude sont plus anciennes que n'importe quel pays. Ce quiz réunit quinze questions issues de la pensée hindoue, bouddhiste, chinoise, japonaise et européenne, ainsi que des idées comme Ubuntu ou le jugaad, venues du quotidien plutôt que de la salle de classe. Vous croiserez le dharma, le samsara, le yin et le yang, le wabi-sabi et Socrate, qui enseignait en questionnant.",
+        "Certaines questions portent sur les religions et leurs mots : le dharma dans l'hindouisme, les Quatre Nobles Vérités et le Noble Sentier octuple dans le bouddhisme, le nirvana comme fin de la souffrance et le karma comme loi de cause à effet qui traverse les vies. D'autres s'intéressent à la pratique : le zen et son insistance sur la méditation et la pleine conscience, le wabi-sabi et son acceptation de l'imparfait et de l'éphémère, et le jugaad, le système D ingénieux et sobre très apprécié en Inde.",
+        "Chaque réponse s'accompagne d'une brève explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre : jouez une fois pour le score, puis encore pour retenir les idées. Quelques questions se recoupent volontairement : le karma revient dans un cadre hindou et bouddhiste, et le samsara réapparaît avec le moksha pour but dans l'hindouisme. Que deux traditions insistent sur des aspects différents est souvent la vraie leçon."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions passent d'une religion à l'autre, d'une école de pensée à la culture ordinaire. Vous distinguerez ce qui relève de l'hindouisme, du bouddhisme, ou des deux, avant d'aborder la philosophie grecque, l'écriture politique moderne et des notions comme Ubuntu, venue d'Afrique australe.",
+        "Plusieurs questions récompensent la lecture attentive plutôt que la mémoire : le symbole chinois du yin et du yang, l'idée japonaise de wabi-sabi et la pratique indienne du jugaad demandent de nommer un concept à partir de la description de ce qu'il fait."
+      ],
+      "covers": [
+        "Dharma, samsara et moksha — notions centrales de l'hindouisme",
+        "Les Quatre Nobles Vérités, le Noble Sentier octuple, le nirvana et le karma dans le bouddhisme",
+        "Le bouddhisme zen et son accent sur la méditation et la pleine conscience",
+        "Yin et yang, wabi-sabi et jugaad — des concepts de Chine, du Japon et d'Inde",
+        "Socrate, Karl Marx et le Manifeste communiste dans la pensée occidentale"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il connaître des termes en sanskrit ou en chinois ?",
+          "Non. Chaque terme — dharma, samsara, wabi-sabi, jugaad — est introduit par une description simple, pour que vous puissiez associer l'idée au nom même si le mot vous est inconnu."
+        ],
+        [
+          "Pourquoi le karma apparaît-il deux fois ?",
+          "Parce que le karma est un terrain partagé. Le terme vient de l'hindouisme et est aussi fondamental dans le bouddhisme, où il décrit la cause et l'effet des actes : une question porte sur son importance, une autre sur sa portée d'une vie à l'autre."
+        ],
+        [
+          "Est-ce seulement un quiz sur les religions ?",
+          "Non. Il mêle notions religieuses, philosophie et culture : Socrate et la méthode socratique, Marx et Engels avec le Manifeste communiste de 1848, et des idées modernes comme le jugaad et Ubuntu."
+        ],
+        [
+          "Que signifie Ubuntu ?",
+          "Ubuntu est un terme nguni bantou d'Afrique australe qui signifie « humanité » ; on le traduit souvent par « je suis parce que nous sommes » et il souligne la communauté et l'humanité partagée."
+        ]
+      ],
+      "title": "Quiz de philosophie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions de philosophie : dharma, karma, samsara, yin et yang, wabi-sabi, Socrate et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "哲学测验",
+      "crumb": "哲学与宗教",
+      "h1": "哲学测验",
+      "intro": [
+        "哲学，是不断追问“我们为何这样想”的习惯；由这种习惯生长出的传统，比任何一个国家都要古老。这份测验收录十五道题，取材于印度教、佛教、中国、日本与欧洲的思想，也收入乌班图、jugaad 这类来自生活而非课堂的观念。你会遇到“法”“轮回”“阴阳”“侘寂”，还有靠提问施教的苏格拉底。",
+        "有些题考宗教及其术语：印度教中的“法”，佛教的四圣谛与八正道，作为苦难止息的“涅槃”，以及跨越生生世世的因果律“业”。另一些题转向实践——禅宗对坐禅与正念的重视，侘寂对不完美与无常的接纳，还有在印度备受看重的 jugaad：节俭、灵活、就地取材的变通办法。",
+        "每题都附简短解析，完整答案就在下方。无需账号，也不计时——先答一遍看分数，再答一遍把概念记牢。有几道题刻意彼此呼应：业既出现在印度教语境，也出现在佛教语境；轮回再度出现时，其目标是印度教中的“解脱”。两种传统各有侧重，这往往正是要学的一课。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在宗教、思想流派与日常文化之间穿梭。你要分辨哪个观念属于印度教、哪个属于佛教、哪个两者兼有，随后转向希腊哲学、现代政治著作，以及来自南部非洲的乌班图等概念。",
+        "有几道题奖励细读而非死记：中国的阴阳符号、日本的侘寂观念、印度的 jugaad 实践，都要求你根据“它起什么作用”的描述说出概念的名称。"
+      ],
+      "covers": [
+        "法、轮回与解脱——印度教的核心观念",
+        "四圣谛、八正道、涅槃与业——佛教的核心教义",
+        "禅宗及其对坐禅与正念的强调",
+        "阴阳、侘寂与 jugaad——来自中国、日本与印度的概念",
+        "苏格拉底、卡尔·马克思与《共产党宣言》等西方思想"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "我需要懂梵语或中文术语吗？",
+          "不需要。每个术语——法、轮回、侘寂、jugaad——都附有平实的说明，即便这个词你从未见过，也能把概念与名称对应起来。"
+        ],
+        [
+          "为什么“业”出现了两次？",
+          "因为“业”是共同的土壤。它源于印度教，在佛教中同样根本，指行为的因与果：一题问其受重视的程度，另一题问其跨越生生世世的作用。"
+        ],
+        [
+          "这只是宗教测验吗？",
+          "不是。它把宗教概念与哲学、文化混编：苏格拉底与诘问法，马克思与恩格斯 1848 年的《共产党宣言》，还有 jugaad、乌班图这类现代观念。"
+        ],
+        [
+          "“乌班图”是什么意思？",
+          "乌班图（Ubuntu）是南部非洲恩古尼—班图语词，意为“人性”，常译作“我因我们而在”，强调共同体与共有的人性。"
+        ]
+      ],
+      "title": "哲学测验 — {n} 道题附答案",
+      "desc": "{n} 道哲学题：法、业、轮回、阴阳、侘寂、苏格拉底等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "哲学クイズ",
+      "crumb": "哲学と宗教",
+      "h1": "哲学クイズ",
+      "intro": [
+        "哲学とは、なぜそう考えるのかと問い続ける習慣であり、そこから生まれた伝統はどの国よりも古いものです。このクイズは、ヒンドゥー教、仏教、中国、日本、ヨーロッパの思想から十五問を集め、教室ではなく暮らしの中から生まれたウブントゥやジュガードのような発想も取り上げます。ダルマ、サンサーラ、陰陽、わびさび、そして問いかけることで教えたソクラテスに出会います。",
+        "宗教とその言葉を問う問題もあります。ヒンドゥー教のダルマ、仏教の四諦と八正道、苦しみの終わりとしての涅槃、生を越えて働く因果の法としてのカルマです。実践に目を向ける問題もあります。坐禅とマインドフルネスを重んじる禅、不完全さと儚さを受け入れるわびさび、そしてインドで重んじられる、質素で柔軟なやりくりであるジュガードです。",
+        "すべての解答に短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし。一度目は得点を、二度目は考え方を身につけるために。いくつかの問題は意図的に重なっています。カルマはヒンドゥー教と仏教の両方に現れ、サンサーラは解脱を目標としてヒンドゥー教で再び登場します。二つの伝統がどこに重きを置くかの違いこそ、学びどころです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は宗教、思想の流派、そして日々の文化の間を行き来します。どの発想がヒンドゥー教に属し、どれが仏教に属し、どちらにもあるのかを見分け、そこからギリシャ哲学、近代の政治思想、南部アフリカのウブントゥといった概念へ進みます。",
+        "暗記よりも丁寧な読解が報われる問題がいくつかあります。中国の陰陽の象徴、日本のわびさび、インドのジュガードは、何をするものかという説明から概念の名を当てることを求めます。"
+      ],
+      "covers": [
+        "ダルマ、サンサーラ、解脱——ヒンドゥー教の中心概念",
+        "四諦、八正道、涅槃、カルマ——仏教の教え",
+        "禅仏教と、瞑想・マインドフルネスへの重き",
+        "陰陽、わびさび、ジュガード——中国・日本・インドの発想",
+        "ソクラテス、カール・マルクス、『共産党宣言』——西洋思想"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "サンスクリット語や中国語の用語を知っている必要がありますか？",
+          "いいえ。ダルマ、サンサーラ、わびさび、ジュガードといった語はどれも平易な説明とともに示されるので、初めて見る言葉でも概念と名前を結び付けられます。"
+        ],
+        [
+          "なぜカルマが二回出てくるのですか？",
+          "カルマは二つの伝統が共有する土台だからです。語はヒンドゥー教に由来し、仏教でも根本的な概念で、行為の原因と結果を表します。一方の問いはその重みを、もう一方は生を越えて働くことを尋ねています。"
+        ],
+        [
+          "宗教だけのクイズですか？",
+          "いいえ。宗教的な概念に哲学や文化が混ざっています。ソクラテスと問答法、マルクスとエンゲルスによる1848年の『共産党宣言』、そしてジュガードやウブントゥのような現代的な発想です。"
+        ],
+        [
+          "ウブントゥとは何ですか？",
+          "ウブントゥは南部アフリカのングニ・バントゥー語の語で「人間性」を意味し、「われはわれらがあるがゆえにわれあり」と訳されることが多く、共同体と分かち合われる人間性を強調します。"
+        ]
+      ],
+      "title": "哲学クイズ — {n}問・解答付き",
+      "desc": "ダルマ、カルマ、サンサーラ、陰陽、わびさび、ソクラテスなど哲学{n}問。すべて解説つき。"
+    }
+  }
+}

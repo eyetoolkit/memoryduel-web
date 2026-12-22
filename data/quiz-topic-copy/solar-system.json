@@ -1,0 +1,263 @@
+{
+  "slug": "solar-system",
+  "copy": {
+    "en": {
+      "eyebrow": "Space quiz",
+      "crumb": "Solar system",
+      "h1": "Solar System Quiz",
+      "intro": [
+        "Our solar system is a set of very different neighbours sharing one star, and most of what we know about them fits into a few sharp facts. This quiz asks those facts directly: which planet is red and why, which one wears the brightest rings, which one sits closest to the Sun, and which one now holds the record for moons.",
+        "The questions range from the obvious to the easily confused. Mars owes its colour to iron oxide — rust — on its surface; Venus, the brightest natural object in our night sky after the Moon, is called both the Morning Star and the Evening Star; and Mercury, the smallest planet, races around the Sun in about 88 Earth days, the shortest year of any planet.",
+        "A few questions dig into records that have shifted recently: Saturn, whose rings are mostly ice and rock, overtook Jupiter with more than 140 confirmed moons. Jupiter still owns the Great Red Spot, a storm observed since the 1600s and larger than Earth, and the shortest day at roughly ten hours. Every answer is explained, the key is below, and you can replay freely."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "Each question targets one signature feature of a planet, then asks you to identify the world from it. Rings, moons, colour, brightness, orbital speed — the quiz treats these as clues rather than trivia, so Mars, Venus, Mercury, Jupiter and Saturn each reappear through several different details.",
+        "The moon questions reflect how quickly the numbers change: Saturn passed Jupiter after small icy moons were found, reaching over 140 confirmed moons, while Uranus and Neptune sit far behind. The rotation questions put Jupiter's roughly ten-hour day beside Mercury's 88-day year."
+      ],
+      "covers": [
+        "Mars: the 'Red Planet', coloured by iron oxide on its surface",
+        "Saturn: the most prominent rings, made mostly of ice and rock, and more than 140 confirmed moons",
+        "Mercury: closest and smallest planet, with an 88-Earth-day orbit — the shortest year",
+        "Jupiter: the Great Red Spot, observed since the 1600s, and the shortest day at about ten hours",
+        "Venus: the 'Morning Star' and 'Evening Star', brightest natural object after the Moon"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why is Mars called the Red Planet?",
+          "Its surface is rich in iron oxide — essentially rust — which reflects red light and gives Mars its distinctive colour, visible even from Earth."
+        ],
+        [
+          "Which planet has the most moons?",
+          "Saturn, with more than 140 confirmed moons. It overtook Jupiter in 2023 after numerous small icy moons were discovered; Uranus has 28 and Neptune 16 by comparison."
+        ],
+        [
+          "Which planet has the shortest year, and which has the shortest day?",
+          "Mercury has the shortest year, orbiting the Sun in about 88 Earth days. Jupiter has the shortest day, completing one rotation in roughly 9 hours 56 minutes, which makes it bulge at the equator."
+        ],
+        [
+          "Why is Venus called the Morning Star or Evening Star?",
+          "Because it is the brightest natural object in the night sky after the Moon, Venus is easy to see near sunrise or sunset — but it is a planet, not a star."
+        ]
+      ],
+      "title": "Solar System Quiz — {n} Questions on Planets and Moons",
+      "desc": "A {n}-question solar system quiz: why Mars is red, Saturn's rings and moons, Mercury's 88-day year, Jupiter's Great Red Spot and Venus as the Evening Star."
+    },
+    "de": {
+      "eyebrow": "Weltraum-Quiz",
+      "crumb": "Sonnensystem",
+      "h1": "Sonnensystem-Quiz",
+      "intro": [
+        "Unser Sonnensystem ist eine Runde sehr verschiedener Nachbarn um einen einzigen Stern, und fast alles, was wir über sie wissen, passt in wenige klare Fakten. Dieses Quiz fragt genau danach: Welcher Planet ist rot und warum, welcher trägt die auffälligsten Ringe, welcher liegt der Sonne am nächsten, und welcher hält derzeit den Rekord bei den Monden?",
+        "Die Fragen reichen vom Offensichtlichen bis zum Leichtverwechselbaren. Der Mars verdankt seine Farbe dem Eisenoxid — Rost — auf seiner Oberfläche; Venus, das hellste natürliche Objekt unseres Nachthimmels nach dem Mond, heißt Morgen- und Abendstern; und Merkur, der kleinste Planet, umrundet die Sonne in rund 88 Erdentagen, das kürzeste Jahr aller Planeten.",
+        "Ein paar Fragen bohren bei Rekorden nach, die sich zuletzt verschoben haben: Saturn, dessen Ringe überwiegend aus Eis und Gestein bestehen, hat mit mehr als 140 bestätigten Monden Jupiter überholt. Jupiter besitzt weiterhin den Großen Roten Fleck, einen seit dem 17. Jahrhundert beobachteten Sturm, der größer als die Erde ist, und den kürzesten Tag mit etwa zehn Stunden. Jede Antwort wird erklärt, der Lösungsschlüssel steht unten, und Sie können frei wiederholen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Jede Frage zielt auf ein markantes Merkmal eines Planeten und verlangt dann, die Welt daran zu erkennen. Ringe, Monde, Farbe, Helligkeit, Umlaufgeschwindigkeit — das Quiz behandelt sie als Hinweise statt als Faktenwissen, sodass Mars, Venus, Merkur, Jupiter und Saturn jeweils über mehrere Details auftauchen.",
+        "Die Mondfragen zeigen, wie schnell sich Zahlen ändern: Saturn überholte Jupiter, nachdem viele kleine Eismonde entdeckt wurden, und hält nun über 140 bestätigte Monde; Uranus und Neptun liegen weit dahinter. Bei der Rotation steht Jupiters Tag von rund zehn Stunden neben Merkurs Jahr von 88 Tagen."
+      ],
+      "covers": [
+        "Mars: der „Rote Planet“, gefärbt durch Eisenoxid auf der Oberfläche",
+        "Saturn: die auffälligsten Ringe aus überwiegend Eis und Gestein und mehr als 140 bestätigte Monde",
+        "Merkur: sonnennächster und kleinster Planet mit einem Umlauf von 88 Erdentagen — das kürzeste Jahr",
+        "Jupiter: der Große Rote Fleck, beobachtet seit dem 17. Jahrhundert, und der kürzeste Tag mit etwa zehn Stunden",
+        "Venus: „Morgenstern“ und „Abendstern“, das hellste natürliche Objekt nach dem Mond"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum wird Mars der Rote Planet genannt?",
+          "Seine Oberfläche ist reich an Eisenoxid — im Grunde Rost —, das rotes Licht reflektiert und dem Mars seine auffällige Farbe gibt, die man sogar von der Erde aus sieht."
+        ],
+        [
+          "Welcher Planet hat die meisten Monde?",
+          "Saturn mit mehr als 140 bestätigten Monden. Er überholte Jupiter 2023, nachdem viele kleine Eismonde entdeckt worden waren; zum Vergleich: Uranus hat 28, Neptun 16."
+        ],
+        [
+          "Welcher Planet hat das kürzeste Jahr, und welcher den kürzesten Tag?",
+          "Merkur hat das kürzeste Jahr und umrundet die Sonne in etwa 88 Erdentagen. Jupiter hat den kürzesten Tag: Eine Drehung dauert rund 9 Stunden 56 Minuten, weshalb er am Äquator ausbaucht."
+        ],
+        [
+          "Warum heißt Venus Morgen- oder Abendstern?",
+          "Weil Venus nach dem Mond das hellste natürliche Objekt am Nachthimmel ist, sieht man sie gut bei Sonnenaufgang oder Sonnenuntergang — doch sie ist ein Planet, kein Stern."
+        ]
+      ],
+      "title": "Sonnensystem-Quiz — {n} Fragen zu Planeten und Monden",
+      "desc": "Ein {n}-Fragen-Quiz zum Sonnensystem: der rote Mars, Saturns Ringe und Monde, Merkurs 88-Tage-Jahr, Jupiters Großer Roter Fleck und Venus als Abendstern."
+    },
+    "es": {
+      "eyebrow": "Quiz del espacio",
+      "crumb": "Sistema solar",
+      "h1": "Quiz del sistema solar",
+      "intro": [
+        "Nuestro sistema solar es un grupo de vecinos muy distintos alrededor de una sola estrella, y casi todo lo que sabemos de ellos cabe en unos pocos datos nítidos. Este quiz pregunta justo eso: qué planeta es rojo y por qué, cuál lleva los anillos más llamativos, cuál está más cerca del Sol y cuál tiene hoy el récord de lunas.",
+        "Las preguntas van de lo obvio a lo fácil de confundir. Marte debe su color al óxido de hierro —herrumbre— de la superficie; Venus, el objeto natural más brillante del cielo nocturno después de la Luna, recibe el nombre de lucero del alba y lucero del atardecer; y Mercurio, el planeta más pequeño, tarda unos 88 días terrestres en dar una vuelta al Sol, el año más corto de todos.",
+        "Algunas preguntas escarban en récords que cambiaron hace poco: Saturno, cuyos anillos son sobre todo hielo y roca, superó a Júpiter con más de 140 lunas confirmadas. Júpiter conserva la Gran Mancha Roja, una tormenta observada desde el siglo XVII y más grande que la Tierra, y el día más corto, de unas diez horas. Cada respuesta se explica, el solucionario está abajo y puedes repetir sin límite."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Cada pregunta apunta a un rasgo característico de un planeta y luego pide identificarlo por esa pista. Anillos, lunas, color, brillo, velocidad orbital: el quiz los trata como indicios y no como trivia, así que Marte, Venus, Mercurio, Júpiter y Saturno aparecen varias veces con detalles distintos.",
+        "Las preguntas sobre lunas reflejan lo rápido que cambian las cifras: Saturno adelantó a Júpiter tras descubrirse muchas lunas heladas pequeñas y llegó a más de 140 confirmadas, mientras Urano y Neptuno quedan muy atrás. En la rotación, el día de unas diez horas de Júpiter se compara con el año de 88 días de Mercurio."
+      ],
+      "covers": [
+        "Marte: el «planeta rojo», teñido por el óxido de hierro de su superficie",
+        "Saturno: los anillos más visibles, de hielo y roca en su mayoría, y más de 140 lunas confirmadas",
+        "Mercurio: el planeta más cercano y más pequeño, con una órbita de 88 días terrestres, el año más corto",
+        "Júpiter: la Gran Mancha Roja, observada desde el siglo XVII, y el día más corto, de unas diez horas",
+        "Venus: «lucero del alba» y «lucero del atardecer», el objeto natural más brillante después de la Luna"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué se llama a Marte el planeta rojo?",
+          "Su superficie es rica en óxido de hierro —básicamente herrumbre—, que refleja la luz roja y le da su color característico, visible incluso desde la Tierra."
+        ],
+        [
+          "¿Qué planeta tiene más lunas?",
+          "Saturno, con más de 140 lunas confirmadas. Superó a Júpiter en 2023 tras descubrirse numerosas lunas de hielo pequeñas; en comparación, Urano tiene 28 y Neptuno 16."
+        ],
+        [
+          "¿Qué planeta tiene el año más corto y cuál el día más corto?",
+          "Mercurio tiene el año más corto: completa una órbita en unos 88 días terrestres. Júpiter tiene el día más corto, con una rotación de unas 9 horas y 56 minutos, lo que lo hace abultarse en el ecuador."
+        ],
+        [
+          "¿Por qué se llama a Venus lucero del alba o del atardecer?",
+          "Como es el objeto natural más brillante del cielo nocturno después de la Luna, Venus se ve fácilmente al amanecer o al atardecer; pero es un planeta, no una estrella."
+        ]
+      ],
+      "title": "Quiz del sistema solar — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre el sistema solar: Marte rojo, los anillos y lunas de Saturno, el año de 88 días de Mercurio, la Gran Mancha Roja y Venus."
+    },
+    "fr": {
+      "eyebrow": "Quiz espace",
+      "crumb": "Système solaire",
+      "h1": "Quiz sur le système solaire",
+      "intro": [
+        "Notre système solaire est un voisinage de planètes très différentes autour d'une seule étoile, et presque tout ce que nous savons d'elles tient en quelques faits nets. Ce quiz pose ces questions-là : quelle planète est rouge et pourquoi, laquelle porte les anneaux les plus visibles, laquelle est la plus proche du Soleil et laquelle détient aujourd'hui le record de lunes.",
+        "Les questions vont de l'évident au facile à confondre. Mars doit sa couleur à l'oxyde de fer — de la rouille — à sa surface ; Vénus, objet naturel le plus brillant du ciel nocturne après la Lune, est appelée étoile du matin et étoile du soir ; et Mercure, la plus petite planète, boucle son orbite en environ 88 jours terrestres, l'année la plus courte de toutes.",
+        "Quelques questions creusent des records qui viennent de changer : Saturne, dont les anneaux sont surtout de glace et de roche, a dépassé Jupiter avec plus de 140 lunes confirmées. Jupiter garde la Grande Tache rouge, une tempête observée depuis le XVIIe siècle et plus grande que la Terre, ainsi que le jour le plus court, d'environ dix heures. Chaque réponse est expliquée, le corrigé est en bas et vous pouvez rejouer librement."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Chaque question vise un trait caractéristique d'une planète, puis demande de la reconnaître à cet indice. Anneaux, lunes, couleur, éclat, vitesse orbitale : le quiz les traite comme des indices plutôt que comme des anecdotes, si bien que Mars, Vénus, Mercure, Jupiter et Saturne reviennent chacun avec plusieurs détails.",
+        "Les questions sur les lunes montrent à quelle vitesse les chiffres bougent : Saturne a dépassé Jupiter après la découverte de nombreuses petites lunes glacées et atteint plus de 140 lunes confirmées, tandis qu'Uranus et Neptune restent loin derrière. Pour la rotation, le jour d'environ dix heures de Jupiter côtoie l'année de 88 jours de Mercure."
+      ],
+      "covers": [
+        "Mars : la « planète rouge », colorée par l'oxyde de fer de sa surface",
+        "Saturne : les anneaux les plus visibles, faits surtout de glace et de roche, et plus de 140 lunes confirmées",
+        "Mercure : la planète la plus proche et la plus petite, avec une orbite de 88 jours terrestres, l'année la plus courte",
+        "Jupiter : la Grande Tache rouge, observée depuis le XVIIe siècle, et le jour le plus court, d'environ dix heures",
+        "Vénus : « étoile du matin » et « étoile du soir », objet naturel le plus brillant après la Lune"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi Mars est-elle appelée la planète rouge ?",
+          "Sa surface est riche en oxyde de fer — autrement dit de la rouille —, qui réfléchit la lumière rouge et donne à Mars sa couleur reconnaissable, visible même depuis la Terre."
+        ],
+        [
+          "Quelle planète a le plus de lunes ?",
+          "Saturne, avec plus de 140 lunes confirmées. Elle a dépassé Jupiter en 2023 après la découverte de nombreuses petites lunes de glace ; à titre de comparaison, Uranus en a 28 et Neptune 16."
+        ],
+        [
+          "Quelle planète a l'année la plus courte, et laquelle le jour le plus court ?",
+          "Mercure a l'année la plus courte : elle orbite autour du Soleil en environ 88 jours terrestres. Jupiter a le jour le plus court, avec une rotation d'environ 9 heures 56 minutes, ce qui la fait gonfler à l'équateur."
+        ],
+        [
+          "Pourquoi Vénus est-elle appelée étoile du matin ou du soir ?",
+          "Parce qu'elle est l'objet naturel le plus brillant du ciel nocturne après la Lune, Vénus se voit facilement au lever ou au coucher du Soleil — mais c'est une planète, pas une étoile."
+        ]
+      ],
+      "title": "Quiz sur le système solaire — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le système solaire : Mars la rouge, les anneaux et lunes de Saturne, l'année de 88 jours de Mercure, la Grande Tache rouge et Vénus."
+    },
+    "zh": {
+      "eyebrow": "太空测验",
+      "crumb": "太阳系",
+      "h1": "太阳系测验",
+      "intro": [
+        "我们的太阳系，是一群性格迥异的邻居围着一颗恒星运转；我们对它们的了解，大多可以收进几条干脆利落的事实里。这份测验直接发问：哪颗行星是红色的、为什么；哪颗戴着最显眼的环；哪颗离太阳最近；如今又是哪颗保持着卫星数量的纪录。",
+        "题目从显而易见一直问到容易混淆的地方。火星的颜色来自地表的氧化铁，也就是“铁锈”；金星是我们夜空中仅次于月亮的天然最亮天体，被称作启明星和长庚星；而最小的水星绕太阳一圈只需约 88 个地球日，是行星中最短的一年。",
+        "有几道题追问那些刚刚变化的纪录：土星的环主要由冰和岩石组成，它凭 140 多颗已确认的卫星超过了木星。木星则依旧拥有大红斑——自 17 世纪起就被观测、比地球还大的风暴——以及约十小时的最短一天。每题都有解析，答案在下方，想重玩几次都可以。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "每道题瞄准一颗行星最鲜明的特征，再让你凭它认出这颗行星。环、卫星、颜色、亮度、公转速度——测验把它们当作线索而非冷知识，所以火星、金星、水星、木星、土星都会以不同细节反复出现。",
+        "关于卫星的题目反映了数字变化之快：发现大量小冰卫星之后，土星追上并超过木星，达到 140 多颗已确认卫星，而天王星和海王星远远落在后面。自转题则把木星约十小时的一天，与水星 88 天的一年并排放着。"
+      ],
+      "covers": [
+        "火星：“红色星球”，地表氧化铁让它呈现红色",
+        "土星：最显眼的环，主要由冰和岩石构成，已确认卫星超过 140 颗",
+        "水星：离太阳最近、体积最小的行星，88 个地球日公转一圈，年最短",
+        "木星：大红斑自 17 世纪起被观测，一天最短，约十小时",
+        "金星：“启明星”与“长庚星”，夜空中仅次于月亮的天然最亮天体"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "火星为什么被称为“红色星球”？",
+          "它的地表富含氧化铁——说白了就是铁锈——会反射红光，让火星呈现出从地球上也能看见的独特色泽。"
+        ],
+        [
+          "哪颗行星的卫星最多？",
+          "土星，已确认卫星超过 140 颗。2023 年，在发现大量小型冰卫星之后，它超过了木星；相比之下，天王星有 28 颗，海王星有 16 颗。"
+        ],
+        [
+          "哪颗行星年最短，哪颗一天最短？",
+          "水星的一年最短，绕太阳一圈约 88 个地球日。木星的一天最短，自转一圈约 9 小时 56 分，这也让它在赤道处明显鼓出。"
+        ],
+        [
+          "金星为什么被叫作启明星或长庚星？",
+          "因为金星是夜空中仅次于月亮的天然最亮天体，日出前或日落后都很容易看到；不过它是一颗行星，并不是恒星。"
+        ]
+      ],
+      "title": "太阳系测验 — {n} 道题附答案",
+      "desc": "{n} 道太阳系知识题：火星为何发红、土星的环与卫星、水星 88 天的公转年、木星大红斑，以及作为晨星与昏星的金星。"
+    },
+    "ja": {
+      "eyebrow": "宇宙クイズ",
+      "crumb": "太陽系",
+      "h1": "太陽系クイズ",
+      "intro": [
+        "太陽系は、ひとつの恒星のまわりを回る個性豊かな隣人たちの集まりで、私たちが知っていることのほとんどは、いくつかの鮮明な事実に収まります。このクイズはそこを直接尋ねます。どの惑星が赤く、なぜなのか。どの惑星が最も目立つ環を持つのか。太陽に最も近いのはどれか。そして今、衛星の記録を握っているのはどれか。",
+        "問題は明白なものから紛らわしいものまで幅広く並びます。火星の色は表面の酸化鉄、いわゆる錆によるものです。金星は月に次いで夜空で最も明るい自然の天体で、明けの明星とも宵の明星とも呼ばれます。そして最小の惑星である水星は、約88地球日で太陽を一周し、惑星で最も短い一年を持ちます。",
+        "最近変わった記録を掘り下げる問題もあります。環が主に氷と岩でできた土星は、140を超える確認済みの衛星を擁して木星を追い越しました。木星は依然として、17世紀から観測され地球より大きな大赤斑を持ち、約10時間という最も短い一日も守っています。全問に解説があり、解答一覧は下にあります。何度でも自由に挑戦できます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "各問題は惑星の際立った特徴をひとつ狙い、そこからどの天体かを当てさせます。環、衛星、色、明るさ、公転速度。クイズはこれらを雑学ではなく手がかりとして扱うので、火星、金星、水星、木星、土星がそれぞれ異なる細部で何度も登場します。",
+        "衛星の問題は、数字がどれだけ速く変わるかを映します。多くの小さな氷衛星が見つかったあと、土星は木星を抜いて140超の確認済み衛星に達し、天王星と海王星は大きく後れを取っています。自転では、木星の約10時間の一日が、水星の88日という一年と並べられます。"
+      ],
+      "covers": [
+        "火星：表面の酸化鉄が赤く染める「赤い惑星」",
+        "土星：氷と岩が主成分の最も目立つ環と、140を超える確認済み衛星",
+        "水星：太陽に最も近く最小の惑星、88地球日で公転する最も短い一年",
+        "木星：17世紀から観測される大赤斑と、約10時間の最も短い一日",
+        "金星：月に次いで明るい自然天体、「明けの明星」「宵の明星」"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "火星はなぜ「赤い惑星」と呼ばれるのですか？",
+          "表面に酸化鉄、つまり鉄の錆が多く含まれ、赤い光を反射するためです。その独特の色は地球からも見ることができます。"
+        ],
+        [
+          "最も多くの衛星を持つ惑星はどれですか？",
+          "土星で、140を超える確認済みの衛星があります。2023年、多くの小さな氷衛星が発見されて木星を追い越しました。天王星は28、海王星は16です。"
+        ],
+        [
+          "最も短い一年を持つ惑星と、最も短い一日を持つ惑星は？",
+          "一年が最短なのは水星で、約88地球日で太陽を一周します。一日が最短なのは木星で、自転は約9時間56分。そのため赤道付近が膨らんでいます。"
+        ],
+        [
+          "金星はなぜ明けの明星、宵の明星と呼ばれるのですか？",
+          "月に次いで夜空で最も明るい自然の天体なので、日の出前や日の入り後に見つけやすいからです。ただし星ではなく惑星です。"
+        ]
+      ],
+      "title": "太陽系クイズ — {n}問・解答付き",
+      "desc": "火星が赤い理由、土星の環と衛星、水星の88日という公転周期、木星の大赤斑、明けの明星の金星まで{n}問。すべて解説付き。"
+    }
+  }
+}

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es" data-site="memory">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F4F5F9">
+  <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#12131F');}}catch(e){}})();</script>
+  <title>Quiz de ciberseguridad — 15 preguntas con respuestas</title>
+  <meta name="description" content="Un quiz de 15 preguntas sobre seguridad informática: cortafuegos, phishing, HTTPS, hashing, AES y la dark web. Cada respuesta explicada.">
+  <link rel="canonical" href="https://www.memoryduel.com/es/quiz/security/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MemoryDuel">
+  <meta property="og:url" content="https://www.memoryduel.com/es/quiz/security/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Quiz de ciberseguridad — 15 preguntas con respuestas">
+  <meta property="og:description" content="Un quiz de 15 preguntas sobre seguridad informática: cortafuegos, phishing, HTTPS, hashing, AES y la dark web. Cada respuesta explicada.">
+  <meta property="og:image" content="https://www.memoryduel.com/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quiz de ciberseguridad — 15 preguntas con respuestas">
+  <meta name="twitter:description" content="Un quiz de 15 preguntas sobre seguridad informática: cortafuegos, phishing, HTTPS, hashing, AES y la dark web. Cada respuesta explicada.">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/security/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/security/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/security/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/security/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/security/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/security/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/security/">
+  <link rel="stylesheet" href="/shared/tokens.css?v=v3">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Quiz","name":"Quiz de ciberseguridad","description":"Un quiz de 15 preguntas sobre seguridad informática: cortafuegos, phishing, HTTPS, hashing, AES y la dark web. Cada respuesta explicada.","url":"https://www.memoryduel.com/es/quiz/security/","inLanguage":"es","about":{"@type":"Thing","name":"seguridad"},"isPartOf":{"@type":"WebSite","name":"MemoryDuel","url":"https://www.memoryduel.com/"},"numberOfQuestions":15,"educationalUse":"autoevaluación"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.memoryduel.com/es/"},{"@type":"ListItem","position":2,"name":"Quizzes","item":"https://www.memoryduel.com/es/quiz/"},{"@type":"ListItem","position":3,"name":"Quiz de ciberseguridad","item":"https://www.memoryduel.com/es/quiz/security/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Hacen falta conocimientos técnicos?","acceptedAnswer":{"@type":"Answer","text":"No. Todas las preguntas son de opción múltiple y usan descripciones llanas: el cortafuegos se explica como filtro de tráfico, el phishing como un mensaje falso de una entidad de confianza y el hashing como una huella de tamaño fijo."}},{"@type":"Question","name":"¿Por qué algunos temas aparecen dos veces?","acceptedAnswer":{"@type":"Answer","text":"Porque el quiz comprueba tanto el reconocimiento como la definición. Los cortafuegos aparecen como función, propósito y definición; el phishing como ejemplo y como descripción; HTTPS se prueba mediante su candado, su nombre y el protocolo TLS/SSL."}},{"@type":"Question","name":"¿Trata el quiz de herramientas para atacar?","acceptedAnswer":{"@type":"Answer","text":"No. Se mantiene en conceptos defensivos: bloquear tráfico, detectar phishing, cifrar conexiones, verificar integridad y entender software de anonimato como Tor. Nada aquí enseña a atacar un sistema."}},{"@type":"Question","name":"¿Puedo repetirlo?","acceptedAnswer":{"@type":"Answer","text":"Sí. El orden de las respuestas es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo muestra la opción correcta y una explicación de una línea para cada pregunta."}}]}]}</script>
+<link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
+  <link rel="stylesheet" href="/css/consent-md.css?v=md1">
+  <script src="/shared/analytics.js?v=ph0-1" defer></script>
+<link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
+</head>
+<body>
+<nav class="qz-nav">
+  <a class="qz-logo" href="/es/"><span class="mk"></span>MemoryDuel</a>
+  <span class="sp"></span>
+  <a class="qz-navlink" href="/es/quiz/">Todos los quizzes</a>
+</nav>
+<main class="qz-wrap">
+  <p class="qz-crumb"><a href="/es/">Inicio</a> / <a href="/es/quiz/">Quizzes</a> / Ciberseguridad</p>
+  <header class="qz-hero">
+    <p class="qz-eyebrow">Quiz de tecnología</p>
+    <h1>Quiz de ciberseguridad</h1>
+    <p class="qz-lead">La seguridad informática es, sobre todo, un conjunto de ideas claras con nombres poco familiares. Un cortafuegos no es un muro sino un reglamento para el tráfico; el phishing no es un virus sino una mentira enviada por correo; HTTPS es el pequeño candado que indica que una conversación iba cifrada. Este quiz ordena esas ideas, una pregunta breve cada vez.</p>
+    <p class="qz-lead">Algunas preguntas examinan vocabulario: qué significa la H de HTTPS, qué quiere decir la O de OAuth, por qué WPA2 usa AES. Otras examinan el reconocimiento: un gusano que se copia a otros equipos, un mensaje falso de un banco que pide la contraseña, un hash que revela si los datos cambiaron y un sitio de la dark web que solo se abre con Tor. Varias vuelven al cortafuegos para verlo desde dos lados.</p>
+    <p class="qz-lead">Cada respuesta incluye una explicación sencilla y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra hasta que la diferencia entre virus y gusano, o entre HTTPS y TLS, resulte obvia. Ninguna pregunta necesita un laboratorio ni software especial: solo el hábito de leer con atención.</p>
+    <ul class="qz-stats"><li>15 preguntas</li><li>cada respuesta explicada</li></ul>
+    <ul class="qz-jump">
+    <li><a href="#play">Jugar</a></li>
+    <li><a href="#answers">Soluciones</a></li>
+    <li><a href="#covers">Temas</a></li>
+    <li><a href="#faq">Preguntas</a></li>
+    </ul>
+  </header>
+  <section class="qz-card" id="play">
+    <h2>Hacer el quiz</h2>
+    <p class="qz-note">Toca una respuesta para ver la explicación. También funcionan las teclas numéricas o A–D.</p>
+    <div id="qz-app"><p class="qz-note">La versión interactiva necesita JavaScript. Las soluciones completas están unas líneas más abajo.</p></div>
+  </section>
+  <section class="qz-card" id="answers">
+    <h2>Soluciones</h2>
+    <p class="qz-note">Las 15 preguntas, con la respuesta correcta y la explicación.</p>
+    <ol class="qz-key">
+      <li>
+        <p class="qz-kq">¿Cuál es la función principal de un cortafuegos (firewall)?</p>
+        <p class="qz-ka">Respuesta: <b>Prevenir el acceso no autorizado a una red privada o desde ella</b></p>
+        <p class="qz-ke">Un cortafuegos actúa como una barrera entre una red de confianza y una red no confiable (como internet), monitoreando y controlando el tráfico entrante y saliente.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Qué protocolo opera en la capa de aplicación y está diseñado para comunicación máquina a máquina ligera en IoT?</p>
+        <p class="qz-ka">Respuesta: <b>B) CoAP</b></p>
+        <p class="qz-ke">CoAP (Protocolo de Aplicación Restringido) es un protocolo de transferencia web ligero para dispositivos IoT.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Cuál de estos es un tipo de virus informático?</p>
+        <p class="qz-ka">Respuesta: <b>Gusano</b></p>
+        <p class="qz-ke">Un gusano es un programa de software malicioso independiente que se replica a sí mismo para propagarse a otras computadoras.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Cuál de estos es un ejemplo común de «phishing»?</p>
+        <p class="qz-ka">Respuesta: <b>Un correo electrónico que finge ser de un banco y pide tu contraseña</b></p>
+        <p class="qz-ke">El phishing es un ciberataque en el que los estafadores envían mensajes fraudulentos (a menudo correos electrónicos) que fingen ser de organizaciones de confianza para engañar a las personas y que revelen información sensible como contraseñas o números de tarjetas de crédito.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Cuál es el término común para un programa de software malicioso que daña las computadoras?</p>
+        <p class="qz-ka">Respuesta: <b>Virus</b></p>
+        <p class="qz-ke">Un virus informático es un tipo de software malicioso que, al ejecutarse, se replica modificando otros programas de la computadora e insertando su propio código.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Cuál de los siguientes es el protocolo más común utilizado para asegurar la navegación web (indicado por un icono de candado en el navegador)?</p>
+        <p class="qz-ka">Respuesta: <b>HTTPS</b></p>
+        <p class="qz-ke">HTTPS (HTTP Secure) cifra la comunicación entre un navegador web y un servidor, proporcionando seguridad y privacidad.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Cuál es el término para un programa de computadora que se replica a sí mismo y se propaga a otras computadoras, a menudo causando daño?</p>
+        <p class="qz-ka">Respuesta: <b>Virus</b></p>
+        <p class="qz-ke">Un virus informático es un programa malicioso que se propaga al adjuntarse a archivos o programas y replicarse.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Qué protocolo se utiliza principalmente para transferir datos de forma segura a través de Internet, indicado por 'https://'?</p>
+        <p class="qz-ka">Respuesta: <b>TLS/SSL</b></p>
+        <p class="qz-ke">HTTPS utiliza TLS (Transport Layer Security) o su predecesor SSL para cifrar la comunicación entre un navegador y un servidor.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Para qué se utiliza principalmente una VPN?</p>
+        <p class="qz-ka">Respuesta: <b>A) Para crear una conexión segura y cifrada a través de internet</b></p>
+        <p class="qz-ke">Una Red Privada Virtual (VPN) extiende una red privada a través de redes públicas, cifrando el tráfico.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Qué es un 'firewall' (muro de protección) en la seguridad informática?</p>
+        <p class="qz-ka">Respuesta: <b>Un sistema que monitorea y controla el tráfico de red</b></p>
+        <p class="qz-ke">Un firewall monitorea el tráfico de red entrante y saliente y bloquea el acceso no autorizado basándose en reglas de seguridad.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Qué significa la 'H' en 'HTTPS'?</p>
+        <p class="qz-ka">Respuesta: <b>HyperText</b></p>
+        <p class="qz-ke">HTTPS significa HyperText Transfer Protocol Secure (Protocolo de Transferencia de Hipertexto Seguro). La 'S' indica que la comunicación entre el navegador del usuario y el sitio web está cifrada usando SSL/TLS.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Cuál de estas opciones describe mejor el 'phishing'?</p>
+        <p class="qz-ka">Respuesta: <b>Un ataque de ingeniería social para robar credenciales</b></p>
+        <p class="qz-ke">El phishing es un ataque de ingeniería social en el que los atacantes se hacen pasar por entidades de confianza para engañar a los usuarios y obtener información sensible.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Qué significa la 'O' en 'OAuth'?</p>
+        <p class="qz-ka">Respuesta: <b>Open</b></p>
+        <p class="qz-ke">OAuth (Open Authorization) es un estándar abierto para la delegación de accesos, utilizado comúnmente como una forma para que los usuarios de internet otorguen a sitios web o aplicaciones acceso a su información en otros sitios web sin dar sus contraseñas.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Qué estándar de cifrado se utiliza comúnmente para asegurar redes Wi-Fi (WPA2)?</p>
+        <p class="qz-ka">Respuesta: <b>AES</b></p>
+        <p class="qz-ke">WPA2 utiliza AES (Estándar de Cifrado Avanzado) para asegurar el tráfico de la red inalámbrica.</p>
+      </li>
+      <li>
+        <p class="qz-kq">¿Cuál de las siguientes se considera una característica de la 'web oscura'?</p>
+        <p class="qz-ka">Respuesta: <b>Requiere software especial como Tor para acceder</b></p>
+        <p class="qz-ke">La web oscura es una parte de internet que requiere software especial, como Tor, para acceder y está diseñada para anonimizar la actividad del usuario.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="qz-card" id="covers">
+    <h2>Qué cubre este quiz</h2>
+    <p class="qz-note">Las preguntas van de la defensa de la red a la seguridad cotidiana en la web: cortafuegos y lo que filtran, malware por tipos, el candado y los protocolos tras una conexión segura, la verificación de integridad mediante hash y las herramientas de anonimato de la dark web.</p>
+    <p class="qz-note">Varios conceptos aparecen dos veces con palabras distintas. El cortafuegos se pregunta por su función, su propósito y su definición; el phishing, una vez como ejemplo y otra como descripción; y HTTPS se examina por su candado, sus letras y la capa TLS/SSL que lleva debajo.</p>
+    <ul class="qz-covers">
+      <li>Cortafuegos: filtrar el tráfico según reglas, bloquear accesos no autorizados y vigilar lo que entra y sale</li>
+      <li>Malware e ingeniería social: virus, gusanos que se replican y correos de phishing que suplantan a un banco</li>
+      <li>Navegación segura: HTTPS y su candado, el HyperText de su nombre y el cifrado TLS/SSL que hay debajo</li>
+      <li>Integridad y wifi: valores hash de tamaño fijo que detectan datos alterados y AES dentro de WPA2</li>
+      <li>Protocolos y privacidad: el «Open» de OAuth y el software Tor necesario para llegar a la dark web</li>
+    </ul>
+  </section>
+
+  <section class="qz-card" id="faq">
+    <h2>Preguntas frecuentes</h2>
+    <dl class="qz-faq">
+      <dt>¿Hacen falta conocimientos técnicos?</dt>
+      <dd>No. Todas las preguntas son de opción múltiple y usan descripciones llanas: el cortafuegos se explica como filtro de tráfico, el phishing como un mensaje falso de una entidad de confianza y el hashing como una huella de tamaño fijo.</dd>
+      <dt>¿Por qué algunos temas aparecen dos veces?</dt>
+      <dd>Porque el quiz comprueba tanto el reconocimiento como la definición. Los cortafuegos aparecen como función, propósito y definición; el phishing como ejemplo y como descripción; HTTPS se prueba mediante su candado, su nombre y el protocolo TLS/SSL.</dd>
+      <dt>¿Trata el quiz de herramientas para atacar?</dt>
+      <dd>No. Se mantiene en conceptos defensivos: bloquear tráfico, detectar phishing, cifrar conexiones, verificar integridad y entender software de anonimato como Tor. Nada aquí enseña a atacar un sistema.</dd>
+      <dt>¿Puedo repetirlo?</dt>
+      <dd>Sí. El orden de las respuestas es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo muestra la opción correcta y una explicación de una línea para cada pregunta.</dd>
+    </dl>
+  </section>
+  <section class="qz-card">
+    <h2>Sigue jugando</h2>
+    <div class="qz-actions">
+      <a class="qz-btn" href="/es/games/knowledge-duel/lobby/">Jugar un duelo en vivo</a>
+      <a class="qz-btn ghost" href="/es/quiz/">Ver todos los quizzes</a>
+    </div>
+  </section>
+  <p class="qz-meta">Última actualización: 2026-12-22 · 15 preguntas, todas con explicación.</p>
+</main>
+<footer class="qz-foot">
+  MemoryDuel · <a href="/es/">Inicio</a> · <a href="/es/quiz/">Quizzes</a> · <a href="/es/daily/">reto diario</a> · <a href="/es/about/">acerca de</a>
+</footer>
+<script type="application/json" id="qz-data">{"t":"seguridad","q":[["¿Cuál es la función principal de un cortafuegos (firewall)?",["Prevenir el acceso no autorizado a una red privada o desde ella","Aumentar la velocidad de la conexión a internet","Almacenar datos de sitios web para una carga más rápida","Cifrar contraseñas para sitios web"],0,"Un cortafuegos actúa como una barrera entre una red de confianza y una red no confiable (como internet), monitoreando y controlando el tráfico entrante y saliente."],["¿Qué protocolo opera en la capa de aplicación y está diseñado para comunicación máquina a máquina ligera en IoT?",["A) HTTP","B) CoAP","C) SMTP","D) FTP"],1,"CoAP (Protocolo de Aplicación Restringido) es un protocolo de transferencia web ligero para dispositivos IoT."],["¿Cuál de estos es un tipo de virus informático?",["Gusano","Laptop","Navegador","Cortafuegos"],0,"Un gusano es un programa de software malicioso independiente que se replica a sí mismo para propagarse a otras computadoras."],["¿Cuál de estos es un ejemplo común de «phishing»?",["Un correo electrónico que finge ser de un banco y pide tu contraseña","Un computador que se sobrecalienta por acumulación de polvo","Un videojuego que se bloquea por un error de software","Una conexión a internet lenta causada por congestión de la red"],0,"El phishing es un ciberataque en el que los estafadores envían mensajes fraudulentos (a menudo correos electrónicos) que fingen ser de organizaciones de confianza para engañar a las personas y que revelen información sensible como contraseñas o números de tarjetas de crédito."],["¿Cuál es el término común para un programa de software malicioso que daña las computadoras?",["Cookie","Virus","Firewall","Caché"],1,"Un virus informático es un tipo de software malicioso que, al ejecutarse, se replica modificando otros programas de la computadora e insertando su propio código."],["¿Cuál de los siguientes es el protocolo más común utilizado para asegurar la navegación web (indicado por un icono de candado en el navegador)?",["HTTP","FTP","HTTPS","SMTP"],2,"HTTPS (HTTP Secure) cifra la comunicación entre un navegador web y un servidor, proporcionando seguridad y privacidad."],["¿Cuál es el término para un programa de computadora que se replica a sí mismo y se propaga a otras computadoras, a menudo causando daño?",["Cookie","Virus","Caché","Firewall"],1,"Un virus informático es un programa malicioso que se propaga al adjuntarse a archivos o programas y replicarse."],["¿Qué protocolo se utiliza principalmente para transferir datos de forma segura a través de Internet, indicado por 'https://'?",["FTP","HTTP","SSH","TLS/SSL"],3,"HTTPS utiliza TLS (Transport Layer Security) o su predecesor SSL para cifrar la comunicación entre un navegador y un servidor."],["¿Para qué se utiliza principalmente una VPN?",["A) Para crear una conexión segura y cifrada a través de internet","B) Para aumentar las velocidades de descarga","C) Para comprimir datos para una transferencia más rápida","D) Para alojar sitios web"],0,"Una Red Privada Virtual (VPN) extiende una red privada a través de redes públicas, cifrando el tráfico."],["¿Qué es un 'firewall' (muro de protección) en la seguridad informática?",["Un sistema que monitorea y controla el tráfico de red","Una barrera física alrededor de los servidores","Un tipo de software antivirus","Un algoritmo de cifrado"],0,"Un firewall monitorea el tráfico de red entrante y saliente y bloquea el acceso no autorizado basándose en reglas de seguridad."],["¿Qué significa la 'H' en 'HTTPS'?",["HyperText","High-Tech","Host","Hardware"],0,"HTTPS significa HyperText Transfer Protocol Secure (Protocolo de Transferencia de Hipertexto Seguro). La 'S' indica que la comunicación entre el navegador del usuario y el sitio web está cifrada usando SSL/TLS."],["¿Cuál de estas opciones describe mejor el 'phishing'?",["Una técnica para acelerar las descargas","Un método de encriptación de datos","Un ataque de ingeniería social para robar credenciales","Una forma de comprimir imágenes"],2,"El phishing es un ataque de ingeniería social en el que los atacantes se hacen pasar por entidades de confianza para engañar a los usuarios y obtener información sensible."],["¿Qué significa la 'O' en 'OAuth'?",["Open","Online","Optimized","Open-source"],0,"OAuth (Open Authorization) es un estándar abierto para la delegación de accesos, utilizado comúnmente como una forma para que los usuarios de internet otorguen a sitios web o aplicaciones acceso a su información en otros sitios web sin dar sus contraseñas."],["¿Qué estándar de cifrado se utiliza comúnmente para asegurar redes Wi-Fi (WPA2)?",["AES","RSA","MD5","SHA-1"],0,"WPA2 utiliza AES (Estándar de Cifrado Avanzado) para asegurar el tráfico de la red inalámbrica."],["¿Cuál de las siguientes se considera una característica de la 'web oscura'?",["Requiere un navegador común como Chrome","Está indexada por Google para búsquedas","Requiere software especial como Tor para acceder","Se usa solo para compras legales"],2,"La web oscura es una parte de internet que requiere software especial, como Tor, para acceder y está diseñada para anonimizar la actividad del usuario."]]}</script>
+<script src="/quiz/quiz.js?v=qz2" defer></script>
+</body>
+</html>

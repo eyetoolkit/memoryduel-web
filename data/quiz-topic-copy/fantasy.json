@@ -1,0 +1,263 @@
+{
+  "slug": "fantasy",
+  "copy": {
+    "en": {
+      "eyebrow": "Fantasy quiz",
+      "crumb": "Fantasy worlds",
+      "h1": "Fantasy Quiz",
+      "intro": [
+        "Fantasy is the genre that builds a whole world and then invites you to check the details. This quiz does exactly that across books, films, television and games. You will name the school where Harry Potter learns magic, the family whose sigil is a three-headed dragon, the actor who replaced Richard Harris as Dumbledore, and the year the first Star Wars film reached cinemas. It is a memory test for people who have rewatched, reread and replayed.",
+        "The questions span several kinds of fantasy. There is J.R.R. Tolkien's Middle-earth, where Peter Jackson directed both trilogies, and the extended edition of The Return of the King, which runs 263 minutes. There is George R.R. Martin's A Song of Ice and Fire, adapted for HBO as Game of Thrones, and the board game Gloomhaven, built for one to four players. A quieter entry is Guillermo del Toro's Pan's Labyrinth, set during the Spanish Civil War.",
+        "Every answer is explained in a line, and the full key sits below the game — no sign-up, no time limit and no penalty for a second try. Some questions are about creators and dates, others about characters and creatures; a few ask for a number, such as the running time of a film or the player count of a game. Replay until the details stick."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The quiz treats fantasy as a family of media rather than a single shelf. Questions come from novels, blockbuster trilogies, an HBO series, a tabletop game and a video game, so you move between author, director, studio and game designer within a single round.",
+        "Several questions focus on Middle-earth and Harry Potter, the two worlds most people meet first; the rest widen the map to Star Wars, Pan's Labyrinth, The Legend of Zelda and Gloomhaven, with a couple of questions asking for hard numbers instead of names."
+      ],
+      "covers": [
+        "Harry Potter: J.K. Rowling's books, Hogwarts and the two actors who played Dumbledore",
+        "Middle-earth: Peter Jackson's The Lord of the Rings and The Hobbit, and the 263-minute extended Return of the King",
+        "Game of Thrones: A Song of Ice and Fire, the Stark motto and House Targaryen's three-headed dragon",
+        "Star Wars (1977), Gloomhaven's four-player maximum and Ganondorf in The Legend of Zelda",
+        "Pan's Labyrinth and The Shape of Water: Guillermo del Toro and Sally Hawkins's Oscar nomination"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Does the quiz cover only books?",
+          "No. It ranges across J.K. Rowling's novels, Peter Jackson's films, HBO's Game of Thrones, the Star Wars films, the board game Gloomhaven and the video game series The Legend of Zelda, plus Guillermo del Toro's Pan's Labyrinth and The Shape of Water."
+        ],
+        [
+          "Which Dumbledore does the quiz mean?",
+          "Both. Richard Harris played Albus Dumbledore in the first two Harry Potter films, and after his death Michael Gambon took over the role for the remaining films, so the answer names the pair."
+        ],
+        [
+          "Are there questions about the extended editions?",
+          "Yes. One asks for the original runtime of the extended edition of The Lord of the Rings: The Return of the King — 263 minutes, the longest of the three. Peter Jackson's trilogy also won 17 Academy Awards, including Best Picture for The Return of the King."
+        ],
+        [
+          "Why is a board game in a fantasy quiz?",
+          "Because fantasy lives in games as well as on screen. Gloomhaven supports one to four players in its standard configuration, and The Legend of Zelda's recurring villain Ganondorf is a character players know as well as any film villain."
+        ]
+      ],
+      "title": "Fantasy Quiz — {n} Questions on Harry Potter, Middle-earth and Westeros",
+      "desc": "A {n}-question fantasy quiz: Harry Potter, The Lord of the Rings, Game of Thrones, Star Wars and Pan's Labyrinth. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Fantasy-Quiz",
+      "crumb": "Fantasywelten",
+      "h1": "Fantasy-Quiz",
+      "intro": [
+        "Fantasy ist das Genre, das eine ganze Welt baut und Sie dann einlädt, die Details zu prüfen. Genau das tut dieses Quiz — über Bücher, Filme, Fernsehen und Spiele hinweg. Sie nennen die Schule, in der Harry Potter Magie lernt, die Familie, deren Wappentier ein dreiköpfiger Drache ist, den Schauspieler, der nach Richard Harris Dumbledore spielte, und das Jahr, in dem der erste Star-Wars-Film in die Kinos kam. Ein Gedächtnistest für alle, die mehrfach gesehen, gelesen und gespielt haben.",
+        "Die Fragen decken mehrere Spielarten der Fantasy ab. Da ist J.R.R. Tolkiens Mittelerde, wo Peter Jackson beide Trilogien inszenierte, und die Extended Edition von Die Rückkehr des Königs, die 263 Minuten läuft. Da ist George R.R. Martins Das Lied von Eis und Feuer, für HBO als Game of Thrones verfilmt, und das Brettspiel Gloomhaven für eine bis vier Personen. Leiser geht es bei Guillermo del Toros Pan's Labyrinth zu, das im Spanischen Bürgerkrieg spielt.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel — ohne Anmeldung, ohne Zeitlimit, ohne Strafe für einen zweiten Versuch. Manche Fragen drehen sich um Namen und Daten, andere um Figuren und Wesen; ein paar verlangen eine Zahl, etwa die Laufzeit eines Films oder die Spielerzahl eines Spiels. Wiederholen Sie, bis die Details sitzen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Das Quiz versteht Fantasy als eine Familie von Medien, nicht als ein einzelnes Regal. Die Fragen stammen aus Romanen, Blockbuster-Trilogien, einer HBO-Serie, einem Brettspiel und einem Videospiel, sodass Sie innerhalb einer Runde zwischen Autor, Regisseur, Studio und Spieleentwickler wechseln.",
+        "Mehrere Fragen kreisen um Mittelerde und Harry Potter, die beiden Welten, denen die meisten zuerst begegnen; der Rest erweitert die Karte um Star Wars, Pan's Labyrinth, The Legend of Zelda und Gloomhaven. Ein paar Fragen verlangen harte Zahlen statt Namen."
+      ],
+      "covers": [
+        "Harry Potter: J.K. Rowlings Bücher, Hogwarts und die beiden Darsteller Dumbledores",
+        "Mittelerde: Peter Jacksons Der Herr der Ringe und Der Hobbit, dazu die 263 Minuten lange Extended Edition von Die Rückkehr des Königs",
+        "Game of Thrones: Das Lied von Eis und Feuer, das Motto der Starks und das dreiköpfige Drachenwappen von Haus Targaryen",
+        "Star Wars (1977), Gloomhaven mit höchstens vier Spielenden und Ganondorf in The Legend of Zelda",
+        "Pan's Labyrinth und The Shape of Water: Guillermo del Toro und Sally Hawkins' Oscar-Nominierung"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Behandelt das Quiz nur Bücher?",
+          "Nein. Es reicht von J.K. Rowlings Romanen über Peter Jacksons Filme, HBOs Game of Thrones, die Star-Wars-Filme, das Brettspiel Gloomhaven und die Spielereihe The Legend of Zelda bis zu Guillermo del Toros Pan's Labyrinth und The Shape of Water."
+        ],
+        [
+          "Welcher Dumbledore ist gemeint?",
+          "Beide. Richard Harris spielte Albus Dumbledore in den ersten beiden Harry-Potter-Filmen, nach seinem Tod übernahm Michael Gambon die Rolle für die übrigen Filme. Die Antwort nennt daher das Paar."
+        ],
+        [
+          "Gibt es Fragen zu den Extended Editions?",
+          "Ja. Eine fragt nach der Laufzeit der Extended Edition von Der Herr der Ringe: Die Rückkehr des Königs: 263 Minuten, die längste der drei erweiterten Filme. Peter Jacksons Trilogie gewann zudem 17 Oscars, darunter den Preis für den besten Film für Die Rückkehr des Königs."
+        ],
+        [
+          "Warum kommt ein Brettspiel in einem Fantasy-Quiz vor?",
+          "Weil Fantasy auch in Spielen lebt. Gloomhaven unterstützt ein bis vier Spielende in der Standardkonfiguration, und Ganondorf, der wiederkehrende Bösewicht aus The Legend of Zelda, ist vielen Spielenden so vertraut wie jede Filmfigur."
+        ]
+      ],
+      "title": "Fantasy-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Fantasy: Harry Potter, Der Herr der Ringe, Game of Thrones, Star Wars und Pan's Labyrinth. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de fantasía",
+      "crumb": "Mundos de fantasía",
+      "h1": "Quiz de fantasía",
+      "intro": [
+        "La fantasía es el género que construye un mundo entero y luego te invita a revisar los detalles. Este quiz hace justamente eso, entre libros, películas, televisión y juegos. Nombrarás la escuela donde Harry Potter aprende magia, la familia cuyo emblema es un dragón de tres cabezas, el actor que sustituyó a Richard Harris como Dumbledore y el año en que el primer film de Star Wars llegó a los cines. Un examen de memoria para quien ha visto, leído y jugado varias veces.",
+        "Las preguntas recorren varios tipos de fantasía. Está la Tierra Media de J.R.R. Tolkien, donde Peter Jackson dirigió las dos trilogías, y la edición extendida de El retorno del Rey, que dura 263 minutos. Está Canción de hielo y fuego, de George R.R. Martin, adaptada por HBO como Juego de tronos, y el juego de mesa Gloomhaven, pensado para uno a cuatro jugadores. Más silenciosa es El laberinto del fauno, de Guillermo del Toro, ambientada en la Guerra Civil española.",
+        "Cada respuesta viene con una explicación breve y el solucionario completo está bajo el juego: sin registro, sin límite de tiempo y sin castigo por un segundo intento. Algunas preguntas tratan de autores y fechas, otras de personajes y criaturas; unas pocas piden un número, como la duración de una película o el número de jugadores de un juego. Repite hasta que los detalles queden fijos."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El quiz entiende la fantasía como una familia de medios, no como un solo estante. Las preguntas vienen de novelas, trilogías de éxito, una serie de HBO, un juego de mesa y un videojuego, así que en una misma ronda pasas del autor al director, del estudio al diseñador.",
+        "Varias preguntas giran en torno a la Tierra Media y Harry Potter, los dos mundos que casi todos conocen primero; el resto amplía el mapa a Star Wars, El laberinto del fauno, The Legend of Zelda y Gloomhaven, con un par de preguntas que piden cifras en lugar de nombres."
+      ],
+      "covers": [
+        "Harry Potter: los libros de J.K. Rowling, Hogwarts y los dos actores que interpretaron a Dumbledore",
+        "La Tierra Media: las trilogías de Peter Jackson y la versión extendida de El retorno del Rey, de 263 minutos",
+        "Juego de tronos: Canción de hielo y fuego, el lema de los Stark y el dragón de tres cabezas de la casa Targaryen",
+        "Star Wars (1977), Gloomhaven con un máximo de cuatro jugadores y Ganondorf en The Legend of Zelda",
+        "El laberinto del fauno y La forma del agua: Guillermo del Toro y la nominación al Oscar de Sally Hawkins"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El quiz trata solo de libros?",
+          "No. Recorre las novelas de J.K. Rowling, las películas de Peter Jackson, Juego de tronos de HBO, las películas de Star Wars, el juego de mesa Gloomhaven y la serie The Legend of Zelda, además de El laberinto del fauno y La forma del agua de Guillermo del Toro."
+        ],
+        [
+          "¿A qué Dumbledore se refiere?",
+          "A los dos. Richard Harris interpretó a Albus Dumbledore en las dos primeras películas de Harry Potter y, tras su muerte, Michael Gambon asumió el papel en las restantes, así que la respuesta nombra a la pareja."
+        ],
+        [
+          "¿Hay preguntas sobre las versiones extendidas?",
+          "Sí. Una pide la duración de la versión extendida de El Señor de los Anillos: El retorno del Rey: 263 minutos, la más larga de las tres. La trilogía de Peter Jackson ganó además 17 premios Óscar, incluido el de mejor película para El retorno del Rey."
+        ],
+        [
+          "¿Por qué aparece un juego de mesa en un quiz de fantasía?",
+          "Porque la fantasía también vive en los juegos. Gloomhaven admite de uno a cuatro jugadores en su configuración estándar, y Ganondorf, el villano recurrente de The Legend of Zelda, resulta tan familiar para quienes juegan como cualquier personaje de cine."
+        ]
+      ],
+      "title": "Quiz de fantasía — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre fantasía: Harry Potter, El Señor de los Anillos, Juego de tronos, Star Wars y El laberinto del fauno. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz fantasy",
+      "crumb": "Mondes fantastiques",
+      "h1": "Quiz fantasy",
+      "intro": [
+        "La fantasy est le genre qui construit un monde entier puis vous invite à en vérifier les détails. C'est exactement ce que fait ce quiz, à travers livres, films, séries et jeux. Vous nommerez l'école où Harry Potter apprend la magie, la famille dont l'emblème est un dragon à trois têtes, l'acteur qui a succédé à Richard Harris dans le rôle de Dumbledore, et l'année où le premier Star Wars est sorti en salle. Un test de mémoire pour ceux qui ont revu, relu et rejoué.",
+        "Les questions couvrent plusieurs visages de la fantasy. Il y a la Terre du Milieu de J.R.R. Tolkien, où Peter Jackson a réalisé les deux trilogies, et l'édition longue du Retour du roi, qui dure 263 minutes. Il y a Le Trône de fer de George R.R. Martin, adapté par HBO sous le titre Game of Thrones, et le jeu de société Gloomhaven, prévu pour un à quatre joueurs. Plus discret, Le Labyrinthe de Pan de Guillermo del Toro se déroule pendant la guerre civile espagnole.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu — sans inscription, sans chronomètre, sans pénalité pour un second essai. Certaines questions portent sur des auteurs et des dates, d'autres sur des personnages et des créatures ; quelques-unes demandent un chiffre, comme la durée d'un film ou le nombre de joueurs d'un jeu. Rejouez jusqu'à ce que les détails tiennent."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Le quiz considère la fantasy comme une famille de médias, non comme un seul rayon. Les questions viennent de romans, de trilogies à succès, d'une série HBO, d'un jeu de société et d'un jeu vidéo : en une manche, vous passez de l'auteur au réalisateur, du studio au créateur de jeu.",
+        "Plusieurs questions tournent autour de la Terre du Milieu et de Harry Potter, les deux mondes que l'on découvre en premier ; le reste élargit la carte à Star Wars, au Labyrinthe de Pan, à The Legend of Zelda et à Gloomhaven, avec deux questions qui demandent des chiffres plutôt que des noms."
+      ],
+      "covers": [
+        "Harry Potter : les livres de J.K. Rowling, Hogwarts et les deux acteurs qui ont incarné Dumbledore",
+        "La Terre du Milieu : les trilogies de Peter Jackson et l'édition longue du Retour du roi, longue de 263 minutes",
+        "Game of Thrones : Le Trône de fer, la devise des Stark et le dragon à trois têtes de la maison Targaryen",
+        "Star Wars (1977), Gloomhaven et ses quatre joueurs au maximum, Ganondorf dans The Legend of Zelda",
+        "Le Labyrinthe de Pan et La Forme de l'eau : Guillermo del Toro et la nomination aux Oscars de Sally Hawkins"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Le quiz ne parle-t-il que de livres ?",
+          "Non. Il va des romans de J.K. Rowling aux films de Peter Jackson, à Game of Thrones de HBO, aux films Star Wars, au jeu de société Gloomhaven et à la série The Legend of Zelda, sans oublier Le Labyrinthe de Pan et La Forme de l'eau de Guillermo del Toro."
+        ],
+        [
+          "De quel Dumbledore parle-t-il ?",
+          "Des deux. Richard Harris a joué Albus Dumbledore dans les deux premiers films Harry Potter ; après sa mort, Michael Gambon a repris le rôle pour les suivants. La réponse cite donc le duo."
+        ],
+        [
+          "Y a-t-il des questions sur les versions longues ?",
+          "Oui. L'une demande la durée de l'édition longue du Seigneur des anneaux : Le Retour du roi, soit 263 minutes, la plus longue des trois. La trilogie de Peter Jackson a aussi remporté 17 Oscars, dont celui du meilleur film pour Le Retour du roi."
+        ],
+        [
+          "Pourquoi un jeu de société dans un quiz fantasy ?",
+          "Parce que la fantasy vit aussi dans les jeux. Gloomhaven accueille un à quatre joueurs dans sa configuration standard, et Ganondorf, le méchant récurrent de The Legend of Zelda, est aussi familier aux joueurs que n'importe quel personnage de film."
+        ]
+      ],
+      "title": "Quiz fantasy — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions fantasy : Harry Potter, Le Seigneur des anneaux, Game of Thrones, Star Wars et Le Labyrinthe de Pan. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "奇幻测验",
+      "crumb": "奇幻世界",
+      "h1": "奇幻测验",
+      "intro": [
+        "奇幻是那种先把整个世界搭好、再请你核对细节的类型。这份测验正是如此，横跨小说、电影、电视与游戏。你要说出哈利·波特学习魔法的学校，家徽为三头龙的家族，接替理查德·哈里斯出演邓布利多的演员，以及第一部《星球大战》上映的年份。对看过、读过、玩过很多遍的人来说，这是一次记忆的测试。",
+        "题目覆盖奇幻的几种面貌。托尔金的中土世界里，彼得·杰克逊执导了两套三部曲，《王者归来》加长版长达 263 分钟；乔治·R·R·马丁的《冰与火之歌》被 HBO 改编为《权力的游戏》；桌游《幽暗港》标准配置供一至四人游玩；还有吉尔莫·德尔·托罗的《潘神的迷宫》，背景设在西班牙内战时期。",
+        "每题都有一行解释，完整答案就在游戏下方——不用注册，没有时限，第二次尝试也不会扣分。有些题考作者与年份，有些考角色与生物，还有几道要你报出一个数字，比如一部电影的长度或一款游戏的人数上限。玩到细节记牢为止。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "本测验把奇幻看成一组媒介家族，而不是某一排书架。题目取自小说、卖座三部曲、HBO 剧集、桌游和电子游戏，一轮之内你会从作者切换到导演，从制片厂切换到游戏设计师。",
+        "有几道题集中在多数人最早接触的两个世界——中土与霍格沃茨；其余则把地图扩展到《星球大战》、《潘神的迷宫》、《塞尔达传说》和《幽暗港》，还有两道题不要名字，只要数字。"
+      ],
+      "covers": [
+        "哈利·波特：J.K. 罗琳的小说、霍格沃茨，以及先后出演邓布利多的两位演员",
+        "中土世界：彼得·杰克逊的两套三部曲，以及长达 263 分钟的《王者归来》加长版",
+        "《权力的游戏》：原著《冰与火之歌》、史塔克家族的箴言，以及坦格利安家族的三头龙家徽",
+        "《星球大战》（1977）、《幽暗港》最多四人，以及《塞尔达传说》中的加农道夫",
+        "《潘神的迷宫》与《水形物语》：吉尔莫·德尔·托罗与莎莉·霍金斯的奥斯卡提名"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只考小说吗？",
+          "不是。它横跨 J.K. 罗琳的小说、彼得·杰克逊的电影、HBO 的《权力的游戏》、《星球大战》系列、桌游《幽暗港》和游戏《塞尔达传说》，还有吉尔莫·德尔·托罗的《潘神的迷宫》与《水形物语》。"
+        ],
+        [
+          "题目问的是哪位邓布利多？",
+          "两位都算。理查德·哈里斯在前两部《哈利·波特》电影中饰演阿不思·邓布利多，他去世后由迈克尔·甘本接演余下影片，所以答案把两人并列。"
+        ],
+        [
+          "有关于加长版的题吗？",
+          "有。一道题问《指环王：王者归来》加长版的原片长：263 分钟，是三套加长版中最长的一部。彼得·杰克逊的三部曲还获得 17 项奥斯卡奖，包括《王者归来》的最佳影片奖。"
+        ],
+        [
+          "奇幻测验里为什么会有桌游？",
+          "因为奇幻也活在游戏里。《幽暗港》标准配置支持一至四人游玩，而《塞尔达传说》中反复出现的反派加农道夫，对玩家来说和任何电影角色一样熟悉。"
+        ]
+      ],
+      "title": "奇幻测验 — {n} 道题附答案",
+      "desc": "{n} 道奇幻题：哈利·波特、指环王、权力的游戏、星球大战与潘神的迷宫，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "ファンタジークイズ",
+      "crumb": "ファンタジー",
+      "h1": "ファンタジークイズ",
+      "intro": [
+        "ファンタジーは、世界をひとつ丸ごと築き上げてから、その細部を確かめるよう招いてくれるジャンルです。このクイズもまさにそうで、小説、映画、テレビ、ゲームを横断します。ハリー・ポッターが魔法を学ぶ学校、三つ首の竜を紋章とする家、リチャード・ハリス亡き後にダンブルドアを演じた俳優、最初のスター・ウォーズが公開された年。何度も見て、読んで、遊んできた人への記憶力の試しです。",
+        "出題はファンタジーのさまざまな顔に及びます。トールキンの中つ国では、ピーター・ジャクソンが二つの三部作を監督し、『王の帰還』の拡張版は263分に及びます。ジョージ・R・R・マーティンの『氷と炎の歌』はHBOで『ゲーム・オブ・スローンズ』になり、ボードゲーム『グルームヘイヴン』は標準で一〜四人用。ギレルモ・デル・トロの『パンズ・ラビリンス』はスペイン内戦を舞台にした静かな一本です。",
+        "どの解答にも短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、時間制限なし、二度目の挑戦に罰もありません。作者や年を問う問題もあれば、登場人物や生き物を問う問題もあり、映画の上映時間やゲームの人数上限といった数字を尋ねる問題もいくつかあります。細部が身につくまで繰り返してください。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "クイズはファンタジーを一つの棚ではなく、メディアの家族として捉えています。小説、大ヒット三部作、HBOのシリーズ、ボードゲーム、ビデオゲームから出題され、一巡のうちに作家、監督、スタジオ、ゲームデザイナーの間を行き来します。",
+        "多くの人が最初に出会う二つの世界、中つ国とハリー・ポッターに問題が集中し、残りはスター・ウォーズ、『パンズ・ラビリンス』、『ゼルダの伝説』、『グルームヘイヴン』へと地図を広げます。名前ではなく数字を求める問題も二つあります。"
+      ],
+      "covers": [
+        "ハリー・ポッター：J.K. ローリングの小説、ホグワーツ、ダンブルドアを演じた二人の俳優",
+        "中つ国：ピーター・ジャクソンの二つの三部作と、263分に及ぶ『王の帰還』拡張版",
+        "ゲーム・オブ・スローンズ：『氷と炎の歌』、スターク家の家訓、ターガリエン家の三つ首の竜",
+        "スター・ウォーズ（1977年）、最大4人用の『グルームヘイヴン』、『ゼルダの伝説』のガノンドロフ",
+        "『パンズ・ラビリンス』と『シェイプ・オブ・ウォーター』：ギレルモ・デル・トロとサリー・ホーキンスのアカデミー賞ノミネート"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "小説だけを扱うクイズですか？",
+          "いいえ。J.K. ローリングの小説、ピーター・ジャクソンの映画、HBOの『ゲーム・オブ・スローンズ』、『スター・ウォーズ』映画、ボードゲーム『グルームヘイヴン』、ゲーム『ゼルダの伝説』、さらにギレルモ・デル・トロの『パンズ・ラビリンス』と『シェイプ・オブ・ウォーター』まで幅広く扱います。"
+        ],
+        [
+          "ダンブルドアはどちらのことですか？",
+          "二人ともです。リチャード・ハリスが最初の二作でアルバス・ダンブルドアを演じ、彼の死後はマイケル・ガンボンが残りの作品で引き継ぎました。答えは二人の名を挙げます。"
+        ],
+        [
+          "拡張版についての問題はありますか？",
+          "あります。『指輪物語：王の帰還』拡張版の上映時間を問う問題で、答えは263分、三作の拡張版の中で最長です。ピーター・ジャクソンの三部作はアカデミー賞を17部門受賞し、『王の帰還』では作品賞も獲得しました。"
+        ],
+        [
+          "ファンタジークイズにボードゲームが出るのはなぜ？",
+          "ファンタジーはゲームの中にも生きているからです。『グルームヘイヴン』は標準構成で一〜四人に対応し、『ゼルダの伝説』に繰り返し現れる悪役ガノンドロフは、プレイヤーにとってどの映画の登場人物にも劣らず馴染み深い存在です。"
+        ]
+      ],
+      "title": "ファンタジークイズ — {n}問・解答付き",
+      "desc": "ハリー・ポッター、指輪物語、ゲーム・オブ・スローンズ、スター・ウォーズ、パンズ・ラビリンスなど{n}問。すべて解説つき。"
+    }
+  }
+}

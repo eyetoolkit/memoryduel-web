@@ -1,0 +1,263 @@
+{
+  "slug": "software",
+  "copy": {
+    "en": {
+      "eyebrow": "Computer quiz",
+      "crumb": "Software basics",
+      "h1": "Software Quiz",
+      "intro": [
+        "Software is the part of computing you use without seeing, and this quiz pokes at the everyday knowledge underneath it. You will pick the browser from a list of programs, remember that Ctrl + C copies while Ctrl + X cuts, and recognise why a blue screen means a system crash rather than a subtle warning. It starts with buttons and shortcuts before moving deeper.",
+        "Then the questions turn to how code is built and protected: Git as a version control system, git push to send local commits to a remote, Python as a programming language beside HTML, JPEG and Wi-Fi, and the difference between a virus that copies itself and ransomware that encrypts files and demands payment. Open source gets a question of its own.",
+        "The final stretch asks for the vocabulary behind the machinery: what an API is, what AI stands for, why a REST API is stateless and resource-oriented, and the O(log n) search time of a balanced binary search tree. Every answer is explained, the full key sits below the quiz, and you can retry as often as you like without an account."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The fifteen questions move from the desktop outward: browsers, shortcuts and error screens first, then version control and programming languages, then malware and licensing, and finally the terms used to describe interfaces and complexity.",
+        "A few ideas are tested twice from different sides — copying appears as a shortcut question, open source as a definition, and Git both as a tool and as a command — so the quiz checks whether the concept is understood, not just the label."
+      ],
+      "covers": [
+        "Everyday software: Chrome as a browser, Android's origin at Android Inc. and the meaning of BSOD",
+        "Shortcuts and interface cues: Ctrl + C to copy, Red for Stop",
+        "Development tools: Git version control, git push, and Python among HTML, JPEG and Wi-Fi",
+        "Security and licensing: viruses, ransomware and open source",
+        "Concepts and complexity: APIs, AI, REST and O(log n) search in a balanced BST"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "What was Android before Google?",
+          "Android Inc. was founded in Palo Alto, California in 2003 by Andy Rubin, Rich Miner, Nick Sears and Chris White. Google acquired the company in 2005 for approximately $50 million, and Android went on to become a mobile operating system."
+        ],
+        [
+          "Does Ctrl + C copy or paste?",
+          "Ctrl + C copies the selected text or file. Ctrl + V pastes it, and Ctrl + X cuts it. The quiz also notes that the Stop button in most video players is red, while Play is usually green."
+        ],
+        [
+          "What is the difference between a virus and ransomware?",
+          "A virus is malicious software that replicates itself by copying itself into other programs. Ransomware is malware that encrypts a victim's files and demands a payment for decryption."
+        ],
+        [
+          "Why is a balanced BST search O(log n)?",
+          "A balanced binary search tree keeps its height at O(log n), so each comparison roughly halves the remaining search space. Searching for an element therefore takes logarithmic time rather than linear time."
+        ]
+      ],
+      "title": "Software Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on software: browsers, Git, Python, malware, open source, APIs, AI and big-O complexity. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Computer-Quiz",
+      "crumb": "Software-Grundlagen",
+      "h1": "Software-Quiz",
+      "intro": [
+        "Software ist der Teil der Informatik, den man benutzt, ohne ihn zu sehen, und dieses Quiz klopft an das Alltagswissen darunter. Sie wählen den Browser aus einer Liste von Programmen, erinnern sich, dass Ctrl + C kopiert und Ctrl + X ausschneidet, und erkennen, warum ein blauer Bildschirm einen Systemabsturz bedeutet und keine harmlose Warnung. Es beginnt bei Tasten und Symbolen, bevor es tiefer geht.",
+        "Dann wenden sich die Fragen zu, wie Code entsteht und geschützt wird: Git als Versionsverwaltung, git push zum Hochladen lokaler Commits, Python als Programmiersprache neben HTML, JPEG und Wi-Fi und der Unterschied zwischen einem Virus, das sich selbst kopiert, und Ransomware, die Dateien verschlüsselt und Lösegeld verlangt. Open Source bekommt eine eigene Frage.",
+        "Zum Schluss wird der Wortschatz hinter der Technik abgefragt: was eine API ist, wofür AI steht, warum eine REST-API zustandslos und ressourcenorientiert arbeitet und warum die Suche in einem balancierten binären Suchbaum O(log n) dauert. Jede Antwort wird erklärt, der vollständige Lösungsschlüssel steht unter dem Quiz, und Wiederholen ist ohne Konto beliebig oft möglich."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die fünfzehn Fragen bewegen sich vom Schreibtisch nach außen: zuerst Browser, Tastenkürzel und Fehlerbildschirme, dann Versionsverwaltung und Programmiersprachen, danach Schadsoftware und Lizenzen und schließlich Begriffe für Schnittstellen und Komplexität.",
+        "Einige Gedanken werden aus zwei Richtungen geprüft — Kopieren erscheint als Kürzelfrage, Open Source als Definition, Git sowohl als Werkzeug als auch als Befehl —, sodass das Quiz prüft, ob das Konzept verstanden ist und nicht nur die Bezeichnung."
+      ],
+      "covers": [
+        "Alltagssoftware: Chrome als Browser, Androids Ursprung bei Android Inc. und die Bedeutung des Bluescreens",
+        "Tastenkürzel und Oberflächenzeichen: Ctrl + C zum Kopieren, Rot für Stop",
+        "Entwicklungswerkzeuge: Git, git push und Python neben HTML, JPEG und Wi-Fi",
+        "Sicherheit und Lizenzen: Viren, Ransomware und Open Source",
+        "Konzepte und Komplexität: APIs, AI, REST und O(log n) bei der Suche im balancierten Suchbaum"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Was war Android vor Google?",
+          "Android Inc. wurde 2003 in Palo Alto, Kalifornien, von Andy Rubin, Rich Miner, Nick Sears und Chris White gegründet. Google übernahm das Unternehmen 2005 für rund 50 Millionen Dollar, und Android wurde daraus ein mobiles Betriebssystem."
+        ],
+        [
+          "Kopiert Ctrl + C oder fügt es ein?",
+          "Ctrl + C kopiert markierten Text oder eine Datei. Ctrl + V fügt ein, Ctrl + X schneidet aus. Das Quiz merkt außerdem an, dass die Stop-Taste in den meisten Videoplayern rot ist, während Play meist grün ist."
+        ],
+        [
+          "Was ist der Unterschied zwischen Virus und Ransomware?",
+          "Ein Virus ist Schadsoftware, die sich selbst kopiert, indem sie sich in andere Programme einschleust. Ransomware verschlüsselt Dateien des Opfers und verlangt für die Entschlüsselung eine Zahlung."
+        ],
+        [
+          "Warum dauert die Suche in einem balancierten Suchbaum O(log n)?",
+          "Ein balancierter binärer Suchbaum hält seine Höhe bei O(log n), sodass jeder Vergleich den verbleibenden Suchraum etwa halbiert. Die Suche nach einem Element dauert deshalb logarithmisch und nicht linear."
+        ]
+      ],
+      "title": "Software-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Software: Browser, Git, Python, Schadsoftware, Open Source, APIs, AI und Komplexität. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de informática",
+      "crumb": "Fundamentos de software",
+      "h1": "Quiz sobre software",
+      "intro": [
+        "El software es la parte de la informática que se usa sin verla, y este quiz sondea el conocimiento cotidiano que hay debajo. Elegirás el navegador entre varios programas, recordarás que Ctrl + C copia y Ctrl + X corta, y entenderás por qué una pantalla azul indica un fallo del sistema y no un aviso leve. Empieza por botones y atajos antes de ir más lejos.",
+        "Después las preguntas pasan a cómo se construye y protege el código: Git como sistema de control de versiones, git push para subir commits locales, Python como lenguaje de programación frente a HTML, JPEG y Wi-Fi, y la diferencia entre un virus que se copia a sí mismo y un ransomware que cifra archivos y exige un pago. El código abierto tiene su propia pregunta.",
+        "El tramo final pregunta por el vocabulario que sostiene la técnica: qué es una API, qué significa AI, por qué una API REST es sin estado y orientada a recursos, y por qué la búsqueda en un árbol binario de búsqueda equilibrado tarda O(log n). Cada respuesta se explica, el solucionario completo está debajo del quiz y puedes repetir sin cuenta tantas veces como quieras."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las quince preguntas van del escritorio hacia fuera: primero navegadores, atajos y pantallas de error; después control de versiones y lenguajes de programación; luego malware y licencias; y al final los términos de interfaces y complejidad.",
+        "Algunas ideas se prueban desde dos lados —copiar aparece como pregunta de atajo, el código abierto como definición y Git como herramienta y como comando—, así que el quiz comprueba si se entiende el concepto y no solo la etiqueta."
+      ],
+      "covers": [
+        "Software cotidiano: Chrome como navegador, el origen de Android en Android Inc. y el significado del pantallazo azul",
+        "Atajos e indicios de interfaz: Ctrl + C para copiar, rojo para Stop",
+        "Herramientas de desarrollo: Git, git push y Python junto a HTML, JPEG y Wi-Fi",
+        "Seguridad y licencias: virus, ransomware y código abierto",
+        "Conceptos y complejidad: API, AI, REST y O(log n) en la búsqueda de un árbol binario equilibrado"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Qué era Android antes de Google?",
+          "Android Inc. fue fundada en Palo Alto, California, en 2003 por Andy Rubin, Rich Miner, Nick Sears y Chris White. Google compró la empresa en 2005 por unos 50 millones de dólares, y Android se convirtió en un sistema operativo móvil."
+        ],
+        [
+          "¿Ctrl + C copia o pega?",
+          "Ctrl + C copia el texto o archivo seleccionado. Ctrl + V pega y Ctrl + X corta. El quiz también señala que el botón Stop de la mayoría de reproductores de vídeo es rojo, mientras que Play suele ser verde."
+        ],
+        [
+          "¿Qué diferencia hay entre un virus y un ransomware?",
+          "Un virus es software malicioso que se replica copiándose dentro de otros programas. El ransomware cifra los archivos de la víctima y exige un pago para descifrarlos."
+        ],
+        [
+          "¿Por qué la búsqueda en un árbol binario equilibrado es O(log n)?",
+          "Un árbol binario de búsqueda equilibrado mantiene su altura en O(log n), de modo que cada comparación reduce a la mitad el espacio restante. Buscar un elemento lleva tiempo logarítmico y no lineal."
+        ]
+      ],
+      "title": "Quiz sobre software — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre software: navegadores, Git, Python, malware, código abierto, API, AI y complejidad. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz informatique",
+      "crumb": "Bases du logiciel",
+      "h1": "Quiz sur le logiciel",
+      "intro": [
+        "Le logiciel est la partie de l'informatique qu'on utilise sans la voir, et ce quiz sonde les connaissances de tous les jours qui se trouvent dessous. Vous choisirez le navigateur dans une liste de programmes, vous vous rappellerez que Ctrl + C copie et que Ctrl + X coupe, et vous comprendrez pourquoi un écran bleu signale un plantage du système et non un simple avertissement. On commence par les boutons et les raccourcis.",
+        "Les questions passent ensuite à la fabrication et à la protection du code : Git comme système de contrôle de versions, git push pour envoyer des commits locaux, Python comme langage de programmation face à HTML, JPEG et Wi-Fi, et la différence entre un virus qui se copie lui-même et un rançongiciel qui chiffre des fichiers et exige un paiement. L'open source a sa propre question.",
+        "La dernière partie interroge le vocabulaire qui porte la technique : ce qu'est une API, ce que signifie AI, pourquoi une API REST est sans état et orientée ressources, et pourquoi la recherche dans un arbre binaire de recherche équilibré prend O(log n). Chaque réponse est expliquée, le corrigé complet se trouve sous le quiz et vous pouvez rejouer sans compte autant que vous voulez."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les quinze questions partent du bureau vers l'extérieur : d'abord navigateurs, raccourcis et écrans d'erreur ; puis contrôle de versions et langages de programmation ; ensuite logiciels malveillants et licences ; enfin les termes d'interfaces et de complexité.",
+        "Quelques idées sont testées par deux côtés — copier apparaît comme question de raccourci, l'open source comme définition, Git comme outil et comme commande —, de sorte que le quiz vérifie la compréhension du concept et pas seulement l'étiquette."
+      ],
+      "covers": [
+        "Logiciel du quotidien : Chrome comme navigateur, l'origine d'Android chez Android Inc. et le sens de l'écran bleu",
+        "Raccourcis et repères d'interface : Ctrl + C pour copier, le rouge pour Stop",
+        "Outils de développement : Git, git push et Python aux côtés de HTML, JPEG et Wi-Fi",
+        "Sécurité et licences : virus, rançongiciels et open source",
+        "Concepts et complexité : API, AI, REST et O(log n) pour la recherche dans un arbre équilibré"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Qu'était Android avant Google ?",
+          "Android Inc. a été fondée à Palo Alto, en Californie, en 2003 par Andy Rubin, Rich Miner, Nick Sears et Chris White. Google a racheté l'entreprise en 2005 pour environ 50 millions de dollars, et Android est devenu un système d'exploitation mobile."
+        ],
+        [
+          "Ctrl + C copie-t-il ou colle-t-il ?",
+          "Ctrl + C copie le texte ou le fichier sélectionné. Ctrl + V colle et Ctrl + X coupe. Le quiz précise aussi que le bouton Stop de la plupart des lecteurs vidéo est rouge, tandis que Play est généralement vert."
+        ],
+        [
+          "Quelle différence entre un virus et un rançongiciel ?",
+          "Un virus est un logiciel malveillant qui se réplique en se copiant dans d'autres programmes. Un rançongiciel chiffre les fichiers de la victime et exige un paiement pour les déchiffrer."
+        ],
+        [
+          "Pourquoi la recherche dans un arbre binaire équilibré est-elle O(log n) ?",
+          "Un arbre binaire de recherche équilibré maintient sa hauteur à O(log n), si bien que chaque comparaison divise à peu près par deux l'espace restant. La recherche d'un élément prend donc un temps logarithmique, et non linéaire."
+        ]
+      ],
+      "title": "Quiz sur le logiciel — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le logiciel : navigateurs, Git, Python, logiciels malveillants, open source, API, AI et complexité. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "计算机测验",
+      "crumb": "软件基础",
+      "h1": "软件基础测验",
+      "intro": [
+        "软件是计算机里你用得到却看不见的部分，这份测验来敲一敲它下面的日常知识。你要从一堆程序里挑出浏览器，记住 Ctrl + C 是复制、Ctrl + X 是剪切，还要明白蓝屏代表系统崩溃，而不是温和的提醒。题目从按钮和快捷键开始，再往深处走。",
+        "接着题目转向代码如何构建、如何被保护：Git 是版本控制系统，git push 把本地提交上传到远程；Python 是编程语言，而 HTML 是标记语言、JPEG 是图像格式、Wi-Fi 是无线网络技术；病毒会自我复制，勒索软件则加密文件并索要赎金。开源还单独占了一道题。",
+        "最后一段考技术背后的词汇：API 是什么、AI 代表什么、REST API 为什么无状态且面向资源，以及平衡二叉搜索树的查找为何是 O(log n)。每题都有解释，完整答案在测验下方，无需账号，可以想重玩多少次就重玩多少次。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "十五道题从桌面一步一步向外走：先考浏览器、快捷键和错误画面，再考版本控制与编程语言，然后考恶意软件与许可证，最后考描述接口和复杂度的术语。",
+        "有些概念会从两个方向各考一次——复制以快捷键题出现，开源以定义出现，Git 既是工具也是一条命令——因此测验看的是有没有理解概念，而不只是记住标签。"
+      ],
+      "covers": [
+        "日常软件：Chrome 是浏览器、Android 源自 Android Inc.、蓝屏代表什么",
+        "快捷键与界面提示：Ctrl + C 复制，Stop 按钮为红色",
+        "开发工具：Git 版本控制、git push，以及 Python 与 HTML、JPEG、Wi-Fi 的区别",
+        "安全与授权：病毒、勒索软件与开源",
+        "概念与复杂度：API、AI、REST 与平衡二叉搜索树的 O(log n) 查找"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "Android 在被 Google 收购前是什么？",
+          "Android Inc. 由 Andy Rubin、Rich Miner、Nick Sears 和 Chris White 于 2003 年在加州帕洛阿尔托创立。Google 在 2005 年以约 5000 万美元收购了这家公司，Android 后来成为移动操作系统。"
+        ],
+        [
+          "Ctrl + C 是复制还是粘贴？",
+          "Ctrl + C 复制选中的文本或文件，Ctrl + V 粘贴，Ctrl + X 剪切。测验还指出，多数视频播放器的 Stop 按钮是红色，而 Play 通常是绿色。"
+        ],
+        [
+          "病毒和勒索软件有什么区别？",
+          "病毒是恶意软件，会把自身复制到其他程序里来实现自我复制。勒索软件则加密受害者的文件，并要求付费才能解密。"
+        ],
+        [
+          "为什么平衡二叉搜索树的查找是 O(log n)？",
+          "平衡二叉搜索树把高度维持在 O(log n)，每次比较都会把剩余的查找范围大约减半，因此查找一个元素的时间是对数级而不是线性级。"
+        ]
+      ],
+      "title": "软件基础测验 — {n} 道题附答案",
+      "desc": "{n} 道软件题：浏览器、Git、Python、恶意软件、开源、API、AI 与复杂度基础，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "コンピュータークイズ",
+      "crumb": "ソフトウェアの基礎",
+      "h1": "ソフトウェアクイズ",
+      "intro": [
+        "ソフトウェアはコンピューターのうち、見えないまま使っている部分です。このクイズは、その下にある日常的な知識をたたきます。複数のプログラムからブラウザーを選び、Ctrl + C がコピー、Ctrl + X が切り取りだと覚え、青い画面が軽い警告ではなくシステムのクラッシュを意味する理由を考えます。ボタンとショートカットから始まり、少しずつ深く入ります。",
+        "次に、コードがどう作られ、どう守られるかに移ります。Git はバージョン管理システム、git push はローカルのコミットをリモートへ送る操作、Python はプログラミング言語で、HTML はマークアップ言語、JPEG は画像形式、Wi-Fi は無線ネットワーク技術です。自身をコピーして増えるウイルスと、ファイルを暗号化して支払いを要求するランサムウェアの違いも問われます。オープンソースには独自の問題があります。",
+        "終盤は技術を支える言葉です。API とは何か、AI は何の略か、REST API がなぜステートレスでリソース指向なのか、平衡二分探索木の探索がなぜ O(log n) なのかを答えます。すべての解答に解説があり、完全な解答一覧は下にあります。アカウント不要で、何度でも挑戦できます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "十五問はデスクトップから外へ向かって進みます。まずブラウザー、ショートカット、エラー画面。次にバージョン管理とプログラミング言語。さらにマルウェアとライセンス。最後にインターフェースと計算量の用語です。",
+        "いくつかの考えは二方向から試されます。コピーはショートカットの問題として、オープンソースは定義として、Git は道具とコマンドの両方として登場します。ラベルだけでなく概念を理解しているかを見る構成です。"
+      ],
+      "covers": [
+        "身近なソフトウェア：ブラウザーとしての Chrome、Android の起源 Android Inc.、ブルースクリーンの意味",
+        "ショートカットと画面の合図：コピーの Ctrl + C、赤い Stop ボタン",
+        "開発ツール：Git、git push、HTML・JPEG・Wi-Fi と並べたときの Python",
+        "セキュリティとライセンス：ウイルス、ランサムウェア、オープンソース",
+        "概念と計算量：API、AI、REST、平衡二分探索木の O(log n) 探索"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "Google に買収される前の Android は何でしたか？",
+          "Android Inc. は2003年、カリフォルニア州パロアルトでアンディ・ルービン、リッチ・マイナー、ニック・シアーズ、クリス・ホワイトによって設立されました。Google は2005年に約5,000万ドルで買収し、Android はモバイル向け OS になりました。"
+        ],
+        [
+          "Ctrl + C はコピーですか、貼り付けですか？",
+          "Ctrl + C は選択したテキストやファイルをコピーします。Ctrl + V が貼り付け、Ctrl + X が切り取りです。クイズは、多くの動画プレーヤーの Stop ボタンが赤で、Play がふつう緑であることも指摘します。"
+        ],
+        [
+          "ウイルスとランサムウェアの違いは何ですか？",
+          "ウイルスは他のプログラムへ自分をコピーして自己増殖する悪意あるソフトウェアです。ランサムウェアは被害者のファイルを暗号化し、復号のために支払いを要求します。"
+        ],
+        [
+          "平衡二分探索木の探索が O(log n) なのはなぜですか？",
+          "平衡二分探索木は高さを O(log n) に保つため、比較のたびに残りの探索範囲がおよそ半分になります。したがって要素の探索は線形ではなく対数の時間で済みます。"
+        ]
+      ],
+      "title": "ソフトウェアクイズ — {n}問・解答付き",
+      "desc": "ブラウザー、Git、Python、マルウェア、オープンソース、API、AI、計算量の基礎を問う{n}問。すべて解説付き。"
+    }
+  }
+}

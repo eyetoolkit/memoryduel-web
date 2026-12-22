@@ -1,0 +1,263 @@
+{
+  "slug": "japan",
+  "copy": {
+    "en": {
+      "eyebrow": "Culture quiz",
+      "crumb": "Japan",
+      "h1": "Japan Culture Quiz",
+      "intro": [
+        "Japan is a country where even everyday actions carry names, and half the pleasure of this quiz is learning them. You will be asked to name the tea ceremony built around matcha, the bow that greets a colleague, the paper-folding craft whose word comes from 'oru' and 'kami', and the miniature trees trained in pots. Fifteen questions on ritual, religion, festival and craft — the answers are Japanese words you may already half-know.",
+        "New Year gets a pair of questions of its own: ozoni, the soup with mochi rice cakes, and osechi ryōri, the symbolic dishes packed into stacked lacquered boxes called jūbako. Shinto appears through the jinja shrine, entered past a torii gate where the kami are enshrined, and through misogi, purification with water. Summer brings Obon, when families float lanterns on rivers for ancestral spirits and dance Bon Odori; spring brings hanami under the sakura.",
+        "Every answer is followed by a short explanation, and the full key sits below the game so you can check the ones that surprised you. There is no account to create, no clock running and no cap on attempts: play once for the score, then again for the words. A few subjects — hanami, Obon, the tea ceremony — are asked twice from different angles, which is how the quiz checks that you know the idea and not only the label."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions are arranged around the calendar and the household rather than around battles or politics: a New Year table, a summer grave-visiting season, a spring picnic, a bowl of tea, a shrine gate. That leaves room for the smaller vocabulary of daily life — greeting, folding, pruning — which is where most people's real knowledge of Japan actually begins.",
+        "Several items return on purpose. Obon is tested once by its floating lanterns and once by its Bon Odori dances; hanami once by its name and once by what people do under the trees; the tea ceremony once by country and once by its four principles. Recognising a word and understanding a custom are treated as two separate pieces of knowledge."
+      ],
+      "covers": [
+        "Chanoyu, the matcha tea ceremony, and its emphasis on harmony, respect, purity and tranquillity",
+        "Hanami under the cherry blossoms and Obon lanterns floating on rivers for ancestral spirits",
+        "New Year food: ozoni with mochi, and osechi ryōri served in lacquered jūbako boxes",
+        "Shinto: jinja shrines marked by a torii gate, the kami enshrined there, and misogi purification",
+        "Crafts and daily etiquette: ojigi bowing, origami, bonsai, and Mount Fuji as the country's tallest peak"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz about one country only?",
+          "Yes. Every question points to Japan — its tea ceremony, its shrines and its festivals — with the single exception of one item that names an Indian classical dance form, which the answer key flags as a flaw in the source question. The rest is a tour of Japanese custom from New Year to Bon Odori."
+        ],
+        [
+          "Do I need to speak any Japanese?",
+          "No. Terms appear in romanised form and the question usually gives the meaning alongside the word — chanoyu is explained as the Way of Tea, origami is linked to 'oru' and 'kami'. If you can read a sentence of English, you can reason your way to most answers."
+        ],
+        [
+          "Why do Obon and hanami appear more than once?",
+          "Because each has two faces. Obon is both a lantern ritual on the water and a season of Bon Odori dancing; hanami is both a name and a thing people physically do, sitting under cherry trees. Testing both halves is harder than testing one."
+        ],
+        [
+          "What is the difference between a jinja and a torii?",
+          "A jinja is the shrine itself, the sacred place where the kami are enshrined; a torii is the gate you pass through to enter it. The quiz uses the gate as the visual clue and asks you for the name of the shrine."
+        ]
+      ],
+      "title": "Japan Culture Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on Japan: chanoyu, hanami, Obon lanterns, ozoni, osechi ryōri, jinja shrines and origami. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Kultur-Quiz",
+      "crumb": "Japan",
+      "h1": "Quiz über die Kultur Japans",
+      "intro": [
+        "Japan ist ein Land, in dem selbst alltägliche Handgriffe einen eigenen Namen tragen, und der halbe Reiz dieses Quiz liegt darin, sie zu lernen. Gefragt wird nach der Teezeremonie mit Matcha, nach der Verbeugung zur Begrüßung, nach dem Papierfalten, dessen Wort aus „oru“ und „kami“ entsteht, und nach den Miniaturbäumen in Schalen. Fünfzehn Fragen zu Ritual, Religion, Fest und Handwerk – die Antworten sind japanische Wörter, die Sie vielleicht schon halb kennen.",
+        "Zwei Fragen gehören dem Neujahr: Ozoni, die Suppe mit Mochi-Reiskuchen, und Osechi Ryōri, die symbolträchtigen Speisen in gestapelten Lackboxen namens Jūbako. Der Shinto erscheint über den Jinja-Schrein, den man durch ein Torii-Tor betritt, und über Misogi, die Reinigung mit Wasser. Im Sommer kommt Obon, wenn Familien Lichter auf Flüssen treiben lassen und Bon Odori tanzen; im Frühling kommt Hanami unter den Sakura.",
+        "Jede Antwort hat eine kurze Erklärung, und der vollständige Schlüssel steht unter dem Spiel, damit Sie nachsehen können, was Sie überrascht hat. Kein Konto, keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, noch einmal für die Wörter. Einige Themen – Hanami, Obon, die Teezeremonie – werden aus zwei Blickwinkeln gefragt; so prüft das Quiz, ob Sie die Sache kennen und nicht nur das Etikett."
+      ],
+      "coversTitle": "Das steckt in diesem Quiz",
+      "coversProse": [
+        "Die Fragen richten sich nach Kalender und Haushalt, nicht nach Schlachten oder Politik: eine Neujahrstafel, eine sommerliche Zeit des Totengedenkens, ein Frühlingspicknick, eine Schale Tee, ein Schrein. Dadurch bleibt Raum für das kleinere Vokabular des Alltags – grüßen, falten, beschneiden –, und genau dort beginnt bei den meisten Menschen das echte Wissen über Japan.",
+        "Mehrere Punkte kehren mit Absicht wieder. Obon wird einmal über die schwimmenden Lichter geprüft und einmal über die Bon-Odori-Tänze, Hanami einmal über den Namen und einmal darüber, was man unter den Bäumen tut, die Teezeremonie einmal über das Land und einmal über ihre vier Grundsätze. Einen Begriff zu erkennen und einen Brauch zu verstehen gelten hier als zwei verschiedene Kenntnisse."
+      ],
+      "covers": [
+        "Chanoyu, die Matcha-Teezeremonie, und ihre vier Grundsätze Harmonie, Respekt, Reinheit und Ruhe",
+        "Hanami unter den Kirschblüten und Obon mit Lichtern, die auf Flüssen zu den Ahnen treiben",
+        "Neujahrsessen: Ozoni mit Mochi und Osechi Ryōri in lackierten Jūbako-Boxen",
+        "Shinto: Jinja-Schreine mit Torii-Tor, die dort verehrten Kami und die Reinigung Misogi",
+        "Handwerk und Alltagsetikette: Ojigi-Verbeugung, Origami, Bonsai und der Fuji als höchster Berg"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es in diesem Quiz nur um ein Land?",
+          "Ja. Jede Frage zielt auf Japan – Teezeremonie, Schreine, Feste –, mit einer einzigen Ausnahme: Ein Element nennt eine indische Tanzform, und der Lösungsschlüssel weist das selbst als Fehler der Quelle aus. Alles Übrige ist ein Gang durch japanische Bräuche vom Neujahr bis zum Bon Odori."
+        ],
+        [
+          "Muss ich Japanisch sprechen?",
+          "Nein. Die Begriffe erscheinen in lateinischer Umschrift, und meist steht die Bedeutung daneben – Chanoyu wird als Weg des Tees erklärt, Origami mit „oru“ und „kami“ verbunden. Wer einen englischen Satz lesen kann, kommt bei den meisten Antworten durch Nachdenken zum Ziel."
+        ],
+        [
+          "Warum kommen Obon und Hanami mehrfach vor?",
+          "Weil jeder Brauch zwei Seiten hat. Obon ist sowohl das Lichterritual auf dem Wasser als auch die Zeit der Bon-Odori-Tänze; Hanami ist sowohl ein Name als auch das, was man tatsächlich tut: unter Kirschbäumen sitzen. Beide Hälften abzufragen ist schwerer als nur eine."
+        ],
+        [
+          "Was ist der Unterschied zwischen Jinja und Torii?",
+          "Ein Jinja ist der Schrein selbst, der heilige Ort, an dem die Kami verehrt werden; ein Torii ist das Tor, durch das man ihn betritt. Das Quiz nutzt das Tor als optischen Hinweis und fragt Sie nach dem Namen des Schreins."
+        ]
+      ],
+      "title": "Quiz über die Kultur Japans — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Japan: Chanoyu, Hanami, Obon-Lichter, Ozoni, Osechi Ryōri, Jinja-Schreine und Origami. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de cultura",
+      "crumb": "Japón",
+      "h1": "Quiz sobre la cultura de Japón",
+      "intro": [
+        "Japón es un país donde hasta los gestos cotidianos tienen nombre propio, y la mitad del gusto de este quiz está en aprenderlos. Te preguntarán por la ceremonia del té con matcha, por la reverencia con la que se saluda, por el arte de plegar papel cuyo nombre viene de «oru» y «kami», y por los árboles en miniatura cultivados en macetas. Quince preguntas sobre ritual, religión, fiesta y oficio: las respuestas son palabras japonesas que quizá ya conozcas a medias.",
+        "El Año Nuevo tiene dos preguntas propias: el ozoni, la sopa con pastelitos de arroz mochi, y el osechi ryōri, los platos simbólicos servidos en cajas lacadas apiladas llamadas jūbako. El sintoísmo aparece a través del jinja, el santuario que se cruza por una puerta torii, y del misogi, la purificación con agua. En verano llega el Obon, cuando las familias echan farolillos al río y bailan bon odori; en primavera, el hanami bajo los sakura.",
+        "Cada respuesta va seguida de una explicación breve y el solucionario completo está bajo el juego, para que repases las que te sorprendieron. Sin cuenta, sin reloj y sin límite de intentos: juega una vez por la puntuación y otra por las palabras. Algunos temas —hanami, Obon, la ceremonia del té— se preguntan dos veces desde ángulos distintos, que es la forma de comprobar que sabes la idea y no solo la etiqueta."
+      ],
+      "coversTitle": "Qué temas trata este quiz",
+      "coversProse": [
+        "Las preguntas siguen el calendario y la casa, no las batallas ni la política: una mesa de Año Nuevo, una temporada de verano dedicada a los antepasados, un pícnic de primavera, un cuenco de té, una puerta de santuario. Así queda sitio para el vocabulario pequeño de la vida diaria —saludar, plegar, podar—, que es justo donde empieza casi todo el conocimiento real sobre Japón.",
+        "Varios puntos vuelven a propósito. Obon se examina una vez por sus farolillos flotantes y otra por sus danzas bon odori; hanami, una por el nombre y otra por lo que la gente hace bajo los árboles; la ceremonia del té, una por el país y otra por sus cuatro principios. Reconocer una palabra y entender una costumbre se tratan aquí como dos saberes distintos."
+      ],
+      "covers": [
+        "Chanoyu, la ceremonia del té con matcha, y sus cuatro principios de armonía, respeto, pureza y serenidad",
+        "Hanami bajo los cerezos y los farolillos de Obon que bajan por el río hacia los antepasados",
+        "Comida de Año Nuevo: ozoni con mochi y osechi ryōri servido en cajas lacadas jūbako",
+        "Sintoísmo: santuarios jinja con puerta torii, los kami venerados y la purificación misogi",
+        "Oficios y etiqueta diaria: la reverencia ojigi, el origami, el bonsái y el Fuji como cumbre más alta"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Este quiz trata de un solo país?",
+          "Sí. Todas las preguntas apuntan a Japón —su ceremonia del té, sus santuarios, sus fiestas— con una única excepción: una pregunta nombra una danza clásica india, y el solucionario lo señala como un fallo del enunciado original. El resto es un recorrido por la costumbre japonesa del Año Nuevo al bon odori."
+        ],
+        [
+          "¿Hace falta saber japonés?",
+          "No. Los términos aparecen en transcripción latina y casi siempre con su significado al lado: chanoyu se explica como el Camino del Té y origami se relaciona con «oru» y «kami». Si puedes leer una frase en español, puedes razonar la mayoría de las respuestas."
+        ],
+        [
+          "¿Por qué aparecen Obon y hanami más de una vez?",
+          "Porque cada costumbre tiene dos caras. Obon es a la vez el rito de los farolillos en el agua y la temporada de danzas bon odori; hanami es a la vez un nombre y algo que la gente hace de verdad: sentarse bajo los cerezos. Preguntar por ambas mitades resulta más exigente que preguntar por una."
+        ],
+        [
+          "¿Cuál es la diferencia entre jinja y torii?",
+          "El jinja es el santuario en sí, el lugar sagrado donde se venera a los kami; el torii es el pórtico que se atraviesa para entrar. El quiz usa la puerta como pista visual y te pide el nombre del santuario."
+        ]
+      ],
+      "title": "Quiz sobre la cultura de Japón — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre Japón: chanoyu, hanami, farolillos de Obon, ozoni, osechi ryōri, santuarios jinja y origami. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz culture",
+      "crumb": "Japon",
+      "h1": "Quiz sur la culture du Japon",
+      "intro": [
+        "Le Japon est un pays où jusqu'aux gestes du quotidien portent un nom, et la moitié du plaisir de ce quiz tient à les apprendre. On vous demandera la cérémonie du thé au matcha, la révérence qui sert de salut, l'art de plier le papier dont le nom vient de « oru » et « kami », et les arbres miniatures cultivés en pot. Quinze questions sur le rituel, la religion, la fête et l'artisanat : les réponses sont des mots japonais que vous connaissez peut-être à moitié.",
+        "Le Nouvel An a droit à deux questions : l'ozoni, la soupe aux gâteaux de riz mochi, et l'osechi ryōri, les plats symboliques rangés dans des boîtes laquées empilées appelées jūbako. Le shinto apparaît à travers le jinja, le sanctuaire que l'on franchit par un portique torii, et à travers le misogi, la purification par l'eau. L'été amène Obon, quand les familles confient des lanternes aux rivières et dansent le bon odori ; le printemps amène hanami sous les sakura.",
+        "Chaque réponse s'accompagne d'une explication courte et le corrigé complet se trouve sous le jeu, pour revoir celles qui ont surpris. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour les mots. Certains sujets — hanami, Obon, la cérémonie du thé — reviennent deux fois sous des angles différents : c'est ainsi que le quiz vérifie que vous connaissez l'idée et non seulement l'étiquette."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions suivent le calendrier et la maison plutôt que les batailles ou la politique : une table du Nouvel An, une saison d'été vouée aux ancêtres, un pique-nique de printemps, un bol de thé, un portique de sanctuaire. Il reste ainsi de la place pour le petit vocabulaire du quotidien — saluer, plier, tailler —, et c'est précisément là que commence, pour la plupart des gens, une vraie connaissance du Japon.",
+        "Plusieurs points reviennent volontairement. Obon est testé une fois par ses lanternes flottantes et une fois par ses danses bon odori, hanami une fois par son nom et une fois par ce que l'on fait sous les arbres, la cérémonie du thé une fois par le pays et une fois par ses quatre principes. Reconnaître un mot et comprendre une coutume sont traités ici comme deux savoirs distincts."
+      ],
+      "covers": [
+        "Chanoyu, la cérémonie du thé au matcha, et ses quatre principes : harmonie, respect, pureté, sérénité",
+        "Hanami sous les cerisiers et lanternes d'Obon confiées aux rivières pour les ancêtres",
+        "Table du Nouvel An : ozoni au mochi et osechi ryōri dans ses boîtes laquées jūbako",
+        "Shinto : sanctuaires jinja à portique torii, kami qui y sont honorés et purification misogi",
+        "Artisanat et politesse : révérence ojigi, origami, bonsaï et le mont Fuji, plus haut sommet du pays"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz ne porte-t-il que sur un seul pays ?",
+          "Oui. Toutes les questions visent le Japon — sa cérémonie du thé, ses sanctuaires, ses fêtes —, à une seule exception près : un énoncé nomme une danse classique indienne, et le corrigé signale lui-même cette erreur d'origine. Le reste est un parcours des usages japonais, du Nouvel An au bon odori."
+        ],
+        [
+          "Faut-il parler japonais ?",
+          "Non. Les termes sont donnés en transcription latine, presque toujours accompagnés de leur sens : chanoyu est expliqué comme la Voie du thé, origami renvoie à « oru » et « kami ». Si vous savez lire une phrase de français, vous pouvez raisonner la plupart des réponses."
+        ],
+        [
+          "Pourquoi Obon et hanami reviennent-ils plusieurs fois ?",
+          "Parce que chaque usage a deux visages. Obon est à la fois le rite des lanternes sur l'eau et la saison des danses bon odori ; hanami est à la fois un nom et une pratique bien réelle, s'asseoir sous les cerisiers. Interroger les deux moitiés est plus exigeant qu'une seule."
+        ],
+        [
+          "Quelle différence entre jinja et torii ?",
+          "Le jinja est le sanctuaire proprement dit, le lieu sacré où l'on honore les kami ; le torii est le portique que l'on franchit pour y entrer. Le quiz se sert du portique comme indice visuel et vous demande le nom du sanctuaire."
+        ]
+      ],
+      "title": "Quiz sur la culture du Japon — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le Japon : chanoyu, hanami, lanternes d'Obon, ozoni, osechi ryōri, sanctuaires jinja et origami. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "文化测验",
+      "crumb": "日本",
+      "h1": "日本文化测验",
+      "intro": [
+        "在日本，连日常动作都有自己的名字，这份测验的乐趣有一半就在于把它们学会。题目会问到抹茶茶道、见面时的鞠躬礼、名字来自「折」与「纸」的折纸手艺，还有种在小盆里的微型树木。十五道题，围绕仪式、宗教、节庆与手艺展开，答案是你也许早已半熟的日语词。",
+        "新年独占两道题：加了年糕的杂煮汤，以及装在叠层漆盒「重箱」里的御节料理。神道则通过鸟居之后的「神社」出现，也通过以水净身的「禊」出现。夏天是盂兰盆节，家家把灯笼放上河面，跳盆踊；春天是花见，在樱花树下铺席而坐。",
+        "每题后面都有简短解析，完整答案就在游戏下方，方便回头核对让你意外的那几道。不用注册、没有计时、不限次数：先玩一遍看分数，再玩一遍记词。有些题目——花见、盂兰盆、茶道——会从不同角度问两次，这样考的是你懂不懂这件事，而不只是记不记得这个词。"
+      ],
+      "coversTitle": "本测验涵盖什么",
+      "coversProse": [
+        "题目按历法与家庭生活排布，而不是按战争或政治：一桌年菜、一季夏日的祭祖、一次春日野餐、一碗茶、一道神社的门。这样才留出了日常小词的空间——打招呼、折叠、修剪——而大多数人对日本的真实了解，恰恰是从这里开始的。",
+        "有几处是故意重复的。盂兰盆节一次考河上的灯笼，一次考盆踊；花见一次考名字，一次考人们在树下做什么；茶道一次考它属于哪个国家，一次考它的四条原则。认出一个词和理解一种习俗，在这里被当作两种不同的知识。"
+      ],
+      "covers": [
+        "茶道与抹茶，以及和、敬、清、寂四条原则",
+        "樱花树下的花见，与盂兰盆节放上河面引渡先祖的灯笼",
+        "新年吃食：加年糕的杂煮，装在叠层漆盒「重箱」里的御节料理",
+        "神道：立着鸟居的神社、供奉其中的神明，以及以水净身的「禊」",
+        "手艺与日常礼节：鞠躬（ojigi）、折纸、盆栽，以及最高峰富士山"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这是一份只考一个国家的测验吗？",
+          "是的。所有题目都指向日本——茶道、神社、节庆——只有一处例外：有一道题的选项里出现了印度古典舞，答案区也自行标出这是原题的错误。其余部分是一趟从新年到盆踊的日本习俗之旅。"
+        ],
+        [
+          "需要会说日语吗？",
+          "不需要。术语都以拉丁字母拼写，题目通常还会顺带给出意思：茶道被解释为「茶之道」，折纸则与「折」「纸」两词相连。只要你能读懂一句中文，大多数答案都可以推出来。"
+        ],
+        [
+          "为什么盂兰盆节和花见会出现两次？",
+          "因为每个习俗都有两面。盂兰盆节既是水上的灯笼仪式，也是跳盆踊的时节；花见既是一个名字，也是人们真的会做的事——坐在樱花树下。两面都考，比只考一面更难。"
+        ],
+        [
+          "神社和鸟居有什么区别？",
+          "神社是供奉神明的地方本身；鸟居是走进神社时要穿过的那道门。测验把鸟居当作画面线索，问的是这座神社叫什么。"
+        ]
+      ],
+      "title": "日本文化测验 — {n} 道题附答案",
+      "desc": "{n} 道日本文化题：茶道、花见、盂兰盆灯笼、杂煮与御节料理、神社与折纸，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "文化クイズ",
+      "crumb": "日本",
+      "h1": "日本文化クイズ",
+      "intro": [
+        "日本では、日常のしぐさにまで名前がついています。このクイズの面白さの半分は、その名前を覚えることにあります。抹茶の茶道、あいさつのおじぎ、「折る」と「紙」から成る折り紙、鉢で育てる小さな木。祭儀、宗教、祭り、工芸にわたる十五問で、答えはどれも、どこかで聞いたことのある日本語です。",
+        "正月には二問が割かれています。餅の入った雑煮と、重箱に詰める縁起物の御節料理です。神道は、鳥居をくぐる神社と、水で身を清める禊を通して登場します。夏には盂蘭盆会があり、家族は灯籠を川に流し、盆踊りを踊ります。春には桜の下で花見をします。",
+        "どの解答にも短い解説がつき、完全な解答一覧はゲームの下にあります。意外だった問いを後から確かめられます。アカウント不要、時間制限なし、挑戦回数も無制限。まずは点数を、次は言葉を目当てに遊んでください。花見、盂蘭盆会、茶道のいくつかは角度を変えて二度問われます。名前だけでなく、中身を知っているかを見るためです。"
+      ],
+      "coversTitle": "このクイズの中身",
+      "coversProse": [
+        "問題は戦や政治ではなく、暦と暮らしに沿って並んでいます。正月の膳、夏の祖先を迎える季節、春の野遊び、一碗の茶、社の門。だからこそ、あいさつ、折る、刈り込むといった日々の小さな語彙のための余地が残ります。ほとんどの人が日本について本当に知っていることは、そこから始まるのです。",
+        "いくつかは意図的に繰り返されます。盂蘭盆会は川に流す灯籠と盆踊りの二面から、花見は名称と木の下で人が実際にしていることの二面から、茶道は国名と四つの原理の二面から問われます。語を覚えていることと習わしを理解していることは、別の知識として扱われています。"
+      ],
+      "covers": [
+        "茶道と抹茶、そして和・敬・清・寂の四つの原理",
+        "桜の下の花見と、祖先を導くために川へ流す盂蘭盆会の灯籠",
+        "正月の食べ物：餅の入った雑煮と、重箱に詰める御節料理",
+        "神道：鳥居の立つ神社、そこに祀られる神々、水で清める禊",
+        "工芸と日常の作法：おじぎ、折り紙、盆栽、そして最高峰の富士山"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "一つの国だけを扱うクイズですか？",
+          "はい。すべての問題が日本を指しています。茶道、神社、祭りなどです。例外は一つだけで、選択肢にインドの古典舞踊が混じった問題があり、解答一覧自身がそれを元の問題の誤りとして指摘しています。残りは正月から盆踊りまでの日本の習わしを辿る内容です。"
+        ],
+        [
+          "日本語を話せないと解けませんか？",
+          "いいえ。用語はローマ字で示され、たいてい意味も添えられています。茶道は「茶の道」と説明され、折り紙は「折る」と「紙」に結びつけられています。日本語の文が読めなくても、英語の一文が読めれば、多くの答えは筋道から導けます。"
+        ],
+        [
+          "なぜ盂蘭盆会と花見は二度も出てくるのですか？",
+          "どちらも二つの顔を持っているからです。盂蘭盆会は水の上の灯籠の儀式であり、盆踊りの季節でもあります。花見は名前であると同時に、桜の下に座るという実際の行いでもあります。半分ずつではなく両方を問うほうが難しいのです。"
+        ],
+        [
+          "神社と鳥居はどう違うのですか？",
+          "神社は神々を祀る神聖な場所そのもの、鳥居はそこへ入るためにくぐる門です。クイズでは鳥居を視覚的な手がかりとして使い、神社の名を答えさせます。"
+        ]
+      ],
+      "title": "日本文化クイズ — {n}問・解答付き",
+      "desc": "茶道、花見、盂蘭盆会の灯籠、雑煮と御節料理、神社、折り紙など{n}問。すべて解説つき。"
+    }
+  }
+}

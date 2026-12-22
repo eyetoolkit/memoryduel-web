@@ -1,0 +1,263 @@
+{
+  "slug": "golf",
+  "copy": {
+    "en": {
+      "eyebrow": "Sports quiz",
+      "crumb": "Golf",
+      "h1": "Golf Quiz",
+      "intro": [
+        "Golf is a quiet game with a precise vocabulary. A player who finishes a hole one stroke under par has made a birdie; two under is an eagle, three under an albatross, and one over is a bogey. This fifteen-question quiz moves through the language of the scorecard, the rules of the bag, the oldest stretches of the game and the tournaments that define a career — from the Ryder Cup and the PGA Tour to the Masters at Augusta National and the record eighteen major titles of Jack Nicklaus.",
+        "Several questions test the sport from the outside in, asking which game uses a birdie or produces a hole-in-one before naming the answer. Others go inside the rules: a golfer may carry no more than 14 clubs, the Ryder Cup pits teams from Europe against the United States every two years, and the Masters is held at Augusta National in Georgia. You also meet Jack Nicklaus, whose 18 major championships remain the men's record ahead of Tiger Woods on 15.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. There is no sign-up, no timer and no limit on retries: play once for a score, then again to remember what separates an eagle from an albatross. You do not need to have played a round or watched a tournament — the questions give the club, the course or the score, and the wrong options are close enough to make you pause."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between scoring, equipment and institutions. You meet birdies, eagles, albatrosses and bogeys, a hole-in-one made from the tee, and the 14-club limit that shapes how a player plans a round.",
+        "A second group is about places and people: golf's origins in fifteenth-century Scotland, the PGA Tour in North America, the biennial Ryder Cup between Europe and the United States, the Masters at Augusta National, and the major-championship records of Jack Nicklaus and Tiger Woods."
+      ],
+      "covers": [
+        "Scoring terms: birdie one under par, eagle two under, albatross three under and bogey one over",
+        "Hole-in-one from the tee and the 14-club limit in a round",
+        "Golf's origins in Scotland in the 15th century",
+        "The PGA Tour in North America and the Ryder Cup between Europe and the United States",
+        "The Masters at Augusta National in Georgia; Jack Nicklaus with 18 majors ahead of Tiger Woods on 15"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to have played golf?",
+          "No. The questions explain each term in plain language and often give the clue before the name. Knowing that a birdie is one stroke under par or that a golfer may carry 14 clubs is enough for many of the answers."
+        ],
+        [
+          "What is the difference between a birdie, an eagle and an albatross?",
+          "All three describe finishing a hole under par. A birdie is one stroke under, an eagle is two under, and an albatross is three under. A bogey is the opposite direction: one stroke over par."
+        ],
+        [
+          "How many clubs can a golfer carry?",
+          "Under the Rules of Golf, a player may carry no more than 14 clubs during a round. The quiz tests this as a rule question rather than asking you to name a particular club."
+        ],
+        [
+          "Why do several questions ask which sport something belongs to?",
+          "Because the quiz builds recognition from different clues. A birdie, a hole-in-one and a bag of clubs each point to golf, so the same sport is tested through its scoring, its shots and its equipment rather than through one definition."
+        ]
+      ],
+      "title": "Golf Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question golf quiz: birdies, eagles, the Masters, the Ryder Cup, Jack Nicklaus and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Sportquiz",
+      "crumb": "Golf",
+      "h1": "Golf-Quiz",
+      "intro": [
+        "Golf ist ein ruhiges Spiel mit einem sehr genauen Wortschatz. Wer ein Loch mit einem Schlag unter Par beendet, hat ein Birdie gespielt; zwei darunter sind ein Eagle, drei darunter ein Albatros, und eines darüber ist ein Bogey. Dieses Quiz mit fünfzehn Fragen wandert durch die Sprache der Scorekarte, die Regeln der Tasche, die ältesten Abschnitte des Spiels und die Turniere, die eine Karriere prägen — vom Ryder Cup und der PGA Tour bis zum Masters in Augusta National und den achtzehn Major-Titeln von Jack Nicklaus.",
+        "Mehrere Fragen prüfen den Sport von außen, indem sie fragen, welche Sportart ein Birdie kennt oder ein Hole-in-One hervorbringt, bevor sie die Antwort nennen. Andere gehen in die Regeln: Ein Golfer darf höchstens 14 Schläger mitführen, der Ryder Cup lässt alle zwei Jahre Teams aus Europa gegen die Vereinigten Staaten antreten, und das Masters findet in Augusta National in Georgia statt. Auch Jack Nicklaus begegnet Ihnen, dessen 18 Major-Siege bis heute den Männerrekord bilden, vor Tiger Woods mit 15.",
+        "Zu jeder Antwort gehört eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, noch einmal, um sich zu merken, was Eagle und Albatros unterscheidet. Sie müssen keine Runde gespielt oder ein Turnier gesehen haben — die Fragen nennen Schläger, Platz oder Ergebnis, und die falschen Optionen liegen nah genug, um kurz innezuhalten."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen bewegen sich zwischen Zählweise, Ausrüstung und Institutionen. Sie begegnen Birdie, Eagle, Albatros und Bogey, einem Hole-in-One vom Abschlag und der Grenze von 14 Schlägern, die bestimmt, wie ein Spieler seine Runde plant.",
+        "Eine zweite Gruppe handelt von Orten und Menschen: den Ursprüngen des Golfs im Schottland des 15. Jahrhunderts, der PGA Tour in Nordamerika, dem alle zwei Jahre ausgetragenen Ryder Cup zwischen Europa und den Vereinigten Staaten, dem Masters in Augusta National und den Major-Rekorden von Jack Nicklaus und Tiger Woods."
+      ],
+      "covers": [
+        "Zählbegriffe: Birdie ein Schlag unter Par, Eagle zwei darunter, Albatros drei darunter und Bogey eines darüber",
+        "Hole-in-One vom Abschlag und die Grenze von 14 Schlägern pro Runde",
+        "Die Ursprünge des Golfs in Schottland im 15. Jahrhundert",
+        "Die PGA Tour in Nordamerika und der Ryder Cup zwischen Europa und den Vereinigten Staaten",
+        "Das Masters in Augusta National in Georgia; Jack Nicklaus mit 18 Majors vor Tiger Woods mit 15"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich Golf gespielt haben?",
+          "Nein. Die Fragen erklären jeden Begriff in klarer Sprache und geben oft den Hinweis vor dem Namen. Wer weiß, dass ein Birdie einen Schlag unter Par bedeutet oder dass ein Golfer 14 Schläger mitführen darf, hat für viele Antworten genug."
+        ],
+        [
+          "Was unterscheidet Birdie, Eagle und Albatros?",
+          "Alle drei beschreiben ein Loch unter Par. Ein Birdie ist ein Schlag darunter, ein Eagle zwei darunter und ein Albatros drei darunter. Ein Bogey zeigt in die andere Richtung: einen Schlag über Par."
+        ],
+        [
+          "Wie viele Schläger darf ein Golfer mitführen?",
+          "Nach den Golfregeln darf ein Spieler während einer Runde höchstens 14 Schläger bei sich tragen. Das Quiz prüft dies als Regelfrage und verlangt nicht, einen bestimmten Schläger zu nennen."
+        ],
+        [
+          "Warum fragen mehrere Aufgaben, zu welcher Sportart etwas gehört?",
+          "Weil das Quiz die Wiedererkennung über verschiedene Hinweise aufbaut. Ein Birdie, ein Hole-in-One und eine Tasche voller Schläger führen jeweils zum Golf, sodass derselbe Sport über Zählweise, Schläge und Ausrüstung geprüft wird statt über eine einzige Definition."
+        ]
+      ],
+      "title": "Golf-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Golf: Birdie, Eagle, das Masters, der Ryder Cup, Jack Nicklaus und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de deportes",
+      "crumb": "Golf",
+      "h1": "Quiz de golf",
+      "intro": [
+        "El golf es un juego tranquilo con un vocabulario muy preciso. Quien termina un hoyo con un golpe bajo par ha hecho un birdie; dos bajo par es un eagle, tres bajo par un albatros, y uno sobre par es un bogey. Este quiz de quince preguntas recorre el lenguaje de la tarjeta, las reglas de la bolsa, los tramos más antiguos del juego y los torneos que definen una carrera: de la Ryder Cup y el PGA Tour al Masters en Augusta National y los dieciocho títulos mayores de Jack Nicklaus.",
+        "Varias preguntas examinan el deporte desde fuera, preguntando qué juego usa el birdie o produce un hoyo en uno antes de nombrar la respuesta. Otras entran en las reglas: un golfista puede llevar como máximo 14 palos, la Ryder Cup enfrenta cada dos años a equipos de Europa y Estados Unidos, y el Masters se juega en Augusta National, Georgia. También aparece Jack Nicklaus, cuyos 18 campeonatos mayores siguen siendo el récord masculino, por delante de Tiger Woods con 15.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está debajo del juego. Sin registro, sin cronómetro y sin límite de intentos: juega una vez para ver tu puntuación y otra para recordar qué separa un eagle de un albatros. No hace falta haber jugado un hoyo ni visto un torneo: las preguntas dan el palo, el campo o el resultado, y las opciones incorrectas se acercan lo suficiente para hacerte dudar."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se mueven entre la forma de contar, el equipo y las instituciones. Aparecen el birdie, el eagle, el albatros y el bogey, el hoyo en uno desde el tee y el límite de 14 palos que condiciona cómo se planea una vuelta.",
+        "Un segundo grupo trata de lugares y personas: los orígenes del golf en la Escocia del siglo XV, el PGA Tour en Norteamérica, la bienal Ryder Cup entre Europa y Estados Unidos, el Masters en Augusta National y los récords de majors de Jack Nicklaus y Tiger Woods."
+      ],
+      "covers": [
+        "Términos de puntuación: birdie un golpe bajo par, eagle dos menos, albatros tres menos y bogey uno más",
+        "El hoyo en uno desde el tee y el límite de 14 palos por vuelta",
+        "Los orígenes del golf en Escocia en el siglo XV",
+        "El PGA Tour en Norteamérica y la Ryder Cup entre Europa y Estados Unidos",
+        "El Masters en Augusta National, Georgia; Jack Nicklaus con 18 majors por delante de Tiger Woods con 15"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta haber jugado al golf?",
+          "No. Las preguntas explican cada término en lenguaje claro y a menudo dan la pista antes del nombre. Saber que un birdie es un golpe bajo par o que un golfista puede llevar 14 palos basta para muchas respuestas."
+        ],
+        [
+          "¿Qué diferencia hay entre birdie, eagle y albatros?",
+          "Los tres describen terminar un hoyo bajo par. El birdie es un golpe menos, el eagle dos menos y el albatros tres menos. El bogey va en la dirección contraria: un golpe por encima del par."
+        ],
+        [
+          "¿Cuántos palos puede llevar un golfista?",
+          "Según las Reglas de Golf, un jugador puede llevar como máximo 14 palos durante una vuelta. El quiz lo plantea como pregunta de reglamento, sin pedirte que nombres un palo concreto."
+        ],
+        [
+          "¿Por qué varias preguntas piden a qué deporte pertenece algo?",
+          "Porque el quiz construye el reconocimiento desde distintas pistas. Un birdie, un hoyo en uno y una bolsa de palos apuntan al golf, así que el mismo deporte se examina por su puntuación, sus golpes y su equipo en vez de por una sola definición."
+        ]
+      ],
+      "title": "Quiz de golf — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre golf: birdie, eagle, el Masters, la Ryder Cup, Jack Nicklaus y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz sport",
+      "crumb": "Golf",
+      "h1": "Quiz sur le golf",
+      "intro": [
+        "Le golf est un jeu tranquille au vocabulaire très précis. Un joueur qui termine un trou un coup sous le par a réussi un birdie ; deux sous le par, un eagle ; trois sous le par, un albatros ; et un au-dessus du par, un bogey. Ce quiz de quinze questions traverse le langage de la carte de score, les règles du sac, les plus anciens parcours du jeu et les tournois qui font une carrière — de la Ryder Cup et du PGA Tour au Masters à Augusta National et aux dix-huit titres majeurs de Jack Nicklaus.",
+        "Plusieurs questions examinent le sport de l'extérieur, en demandant quel jeu utilise le birdie ou produit un trou en un avant de nommer la réponse. D'autres entrent dans les règles : un golfeur peut porter au maximum 14 clubs, la Ryder Cup oppose tous les deux ans des équipes d'Europe et des États-Unis, et le Masters se joue à Augusta National, en Géorgie. Jack Nicklaus apparaît aussi, dont les 18 titres majeurs restent le record masculin devant Tiger Woods et ses 15.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Sans inscription, sans chronomètre et sans limite d'essais : jouez une fois pour le score, puis une seconde pour retenir ce qui distingue un eagle d'un albatros. Inutile d'avoir joué un parcours ou regardé un tournoi : les questions donnent le club, le terrain ou le score, et les mauvaises options sont assez proches pour faire hésiter."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions passent du décompte à l'équipement et aux institutions. Vous y croisez le birdie, l'eagle, l'albatros et le bogey, le trou en un réussi du départ et la limite de 14 clubs qui pèse sur la façon de préparer un parcours.",
+        "Un second groupe parle de lieux et de personnes : les origines du golf dans l'Écosse du XVe siècle, le PGA Tour en Amérique du Nord, la Ryder Cup biennale entre l'Europe et les États-Unis, le Masters à Augusta National et les records de tournois majeurs de Jack Nicklaus et Tiger Woods."
+      ],
+      "covers": [
+        "Termes de score : birdie un coup sous le par, eagle deux de moins, albatros trois de moins et bogey un de plus",
+        "Le trou en un depuis le départ et la limite de 14 clubs par tour",
+        "Les origines du golf en Écosse au XVe siècle",
+        "Le PGA Tour en Amérique du Nord et la Ryder Cup entre l'Europe et les États-Unis",
+        "Le Masters à Augusta National, en Géorgie ; Jack Nicklaus avec 18 majeurs devant Tiger Woods et ses 15"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il avoir joué au golf ?",
+          "Non. Les questions expliquent chaque terme en langage clair et donnent souvent l'indice avant le nom. Savoir qu'un birdie vaut un coup sous le par ou qu'un golfeur peut porter 14 clubs suffit pour bien des réponses."
+        ],
+        [
+          "Quelle différence entre birdie, eagle et albatros ?",
+          "Les trois décrivent un trou terminé sous le par. Le birdie est un coup de moins, l'eagle deux de moins et l'albatros trois de moins. Le bogey va dans l'autre sens : un coup au-dessus du par."
+        ],
+        [
+          "Combien de clubs un golfeur peut-il porter ?",
+          "Selon les Règles du golf, un joueur peut porter au maximum 14 clubs pendant un tour. Le quiz le présente comme une question de règlement, sans vous demander de nommer un club précis."
+        ],
+        [
+          "Pourquoi plusieurs questions demandent-elles à quel sport appartient un terme ?",
+          "Parce que le quiz construit la reconnaissance à partir d'indices variés. Un birdie, un trou en un et un sac de clubs mènent tous au golf : le même sport est donc interrogé par son score, ses coups et son équipement plutôt que par une seule définition."
+        ]
+      ],
+      "title": "Quiz sur le golf — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le golf : birdie, eagle, le Masters, la Ryder Cup, Jack Nicklaus et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "体育测验",
+      "crumb": "高尔夫",
+      "h1": "高尔夫测验",
+      "intro": [
+        "高尔夫是一项安静的运动，却有一套非常精确的词汇。以低于标准杆一杆完成一个洞，叫小鸟球；低于两杆是老鹰球，低于三杆是信天翁球，高于一杆则是柏忌。这份十五题测验走过记分卡的语言、球包里的规则、这项运动最古老的发源，以及定义职业生涯的赛事——从莱德杯、PGA巡回赛到奥古斯塔国家球场的美国大师赛，还有杰克·尼克劳斯的十八个大满贯冠军。",
+        "有几道题从外部考察这项运动，先问哪项运动使用小鸟球或能打出一杆进洞，再给出答案。另一些题深入到规则里：球手一场最多携带14支球杆；莱德杯每两年让欧洲队与美国队对阵；大师赛在佐治亚州的奥古斯塔国家球场举行。你还会遇到杰克·尼克劳斯，他的18个大满贯冠军仍是男子纪录，排在15冠的泰格·伍兹之前。",
+        "每题都附简短解析，完整答案就在游戏下方。无需注册、没有计时、不限重试：先玩一遍看分数，再玩一遍记住老鹰球与信天翁球差在哪里。你不需要打过高尔夫或看过比赛——题目会给出球杆、球场或成绩，而错误选项也足够接近，让你不得不停一下。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在计分、装备与赛事机构之间移动。你会遇到小鸟球、老鹰球、信天翁球和柏忌，从发球台打出的一杆进洞，以及决定一轮比赛如何安排的14支球杆上限。",
+        "第二组题目关于地点与人物：十五世纪苏格兰的高尔夫起源、北美的PGA巡回赛、每两年举行一次的欧美莱德杯、奥古斯塔国家球场的美国大师赛，以及杰克·尼克劳斯与泰格·伍兹的大满贯纪录。"
+      ],
+      "covers": [
+        "计分术语：小鸟球低于标准杆一杆、老鹰球低两杆、信天翁球低三杆、柏忌高出一杆",
+        "从发球台打出的一杆进洞，以及每轮14支球杆的上限",
+        "十五世纪苏格兰的高尔夫起源",
+        "北美的PGA巡回赛与欧洲对美国之间的莱德杯",
+        "佐治亚州奥古斯塔国家球场的美国大师赛；杰克·尼克劳斯18冠，领先泰格·伍兹的15冠"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要打过高尔夫吗？",
+          "不需要。题目用清晰的语言解释每个术语，而且常常先给线索再给名称。知道小鸟球是低于标准杆一杆，或球手最多能带14支球杆，就足以回答不少题目。"
+        ],
+        [
+          "小鸟球、老鹰球和信天翁球有什么区别？",
+          "三者都指低于标准杆完成一个洞。小鸟球低一杆，老鹰球低两杆，信天翁球低三杆。柏忌方向相反：高于标准杆一杆。"
+        ],
+        [
+          "球手最多能带多少支球杆？",
+          "根据《高尔夫规则》，球员一轮最多携带14支球杆。测验把这当作规则题来考，并不要求你说出某一支球杆的名字。"
+        ],
+        [
+          "为什么有几道题问某项术语属于哪项运动？",
+          "因为测验用不同线索建立识别。小鸟球、一杆进洞和装满球杆的球包都指向高尔夫，所以同一项运动从计分、击球和装备三个角度来考，而不是靠一条定义。"
+        ]
+      ],
+      "title": "高尔夫测验 — {n} 道题附答案",
+      "desc": "{n} 道高尔夫题：小鸟球、老鹰球、大师赛、莱德杯、尼克劳斯等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "スポーツクイズ",
+      "crumb": "ゴルフ",
+      "h1": "ゴルフクイズ",
+      "intro": [
+        "ゴルフは静かな競技ですが、非常に正確なことばを持っています。パーより一打少なくホールを終えるとバーディー、二打少なければイーグル、三打少なければアルバトロス、一打多ければボギーです。この十五問のクイズは、スコアカードのことば、バッグの規則、競技の最も古い地域、そしてキャリアを決める大会を巡ります。ライダーカップやPGAツアーから、オーガスタ・ナショナルで開かれるマスターズ、ジャック・ニクラスの十八のメジャー制覇まで。",
+        "いくつかの問題は外側から競技を確かめます。バーディーを使う競技は何か、ホールインワンが出るのは何かと問い、それから答えを示します。規則の内側に入る問題もあります。選手が一ラウンドに持ち込めるクラブは最大14本、ライダーカップは二年ごとに欧州選抜と米国選抜が戦い、マスターズはジョージア州のオーガスタ・ナショナルで行われます。ジャック・ニクラスも登場し、彼の18回のメジャー優勝は今も男子の記録で、15回のタイガー・ウッズを上回っています。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、再挑戦も無制限。一度目は点数を確かめ、二度目はイーグルとアルバトロスの違いを覚えるために。実際にラウンドしたことがなくても、大会を見たことがなくても大丈夫です。問題はクラブ、コース、スコアを示し、誤った選択肢も迷うほど近くに置かれています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はスコアの数え方、用具、組織の間を行き来します。バーディー、イーグル、アルバトロス、ボギー、ティーから打つホールインワン、そしてラウンドの組み立てを左右する14本というクラブの上限が登場します。",
+        "もう一組は場所と人についてです。十五世紀スコットランドでのゴルフの起源、北米のPGAツアー、欧州と米国が二年ごとに争うライダーカップ、オーガスタ・ナショナルのマスターズ、そしてジャック・ニクラスとタイガー・ウッズのメジャー記録です。"
+      ],
+      "covers": [
+        "スコア用語：パーより一打少ないバーディー、二打少ないイーグル、三打少ないアルバトロス、一打多いボギー",
+        "ティーからのホールインワンと、一ラウンド14本というクラブの上限",
+        "十五世紀スコットランドにおけるゴルフの起源",
+        "北米のPGAツアーと、欧州対米国のライダーカップ",
+        "ジョージア州オーガスタ・ナショナルのマスターズ、18回のジャック・ニクラスと15回のタイガー・ウッズ"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ゴルフをしたことがある必要がありますか？",
+          "いいえ。問題は各用語を平易なことばで説明し、名前の前に手がかりを示すことも多いです。バーディーがパーより一打少ないこと、選手が14本までクラブを持てることを知っていれば、多くの問いに答えられます。"
+        ],
+        [
+          "バーディー、イーグル、アルバトロスの違いは何ですか？",
+          "三つともパーより少ない打数でホールを終えることを表します。バーディーは一打少なく、イーグルは二打少なく、アルバトロスは三打少ないです。ボギーは逆方向で、パーより一打多いことを指します。"
+        ],
+        [
+          "選手は何本のクラブを持てますか？",
+          "ゴルフの規則では、選手は一ラウンドに最大14本まで持ち込めます。クイズはこれを規則の問題として問い、特定のクラブの名前を答えることは求めません。"
+        ],
+        [
+          "なぜ用語がどの競技に属するかを問う問題がいくつもあるのですか？",
+          "クイズがさまざまな手がかりから認識を組み立てるからです。バーディー、ホールインワン、クラブの入ったバッグはどれもゴルフを指すので、同じ競技を一つの定義ではなく、スコア、打ち方、用具から確かめています。"
+        ]
+      ],
+      "title": "ゴルフクイズ — {n}問・解答付き",
+      "desc": "バーディー、イーグル、マスターズ、ライダーカップ、ジャック・ニクラスなどゴルフの{n}問。すべて解説付き。"
+    }
+  }
+}

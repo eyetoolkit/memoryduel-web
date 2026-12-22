@@ -1,0 +1,263 @@
+{
+  "slug": "plants",
+  "copy": {
+    "en": {
+      "eyebrow": "Biology quiz",
+      "crumb": "Plants",
+      "h1": "Plants Quiz",
+      "intro": [
+        "Plants do the quiet work that makes everything else possible, and their vocabulary is full of small, precise ideas. This quiz moves from the roots in the soil to the pores in a leaf: transpiration through the stomata, the gas a tree draws out of the air, and the way a shoot bends toward a window when light falls on one side. Fifteen questions, no diagrams, no Latin required.",
+        "Grouping comes next: which tree keeps its leaves and which lets them go — oak against pine, palm and spruce — and why a conifer's seeds count as 'naked' rather than enclosed in fruit. Adaptation follows, from cacti that open their pores only at night to a desert biome that receives almost no rain. The set closes on the biggest idea of all, evolution by natural selection, and on a forest that seems to talk through fungus.",
+        "Every answer carries a one- or two-line explanation, and the full key sits under the game so you can check the wording of, say, autotroph or gymnosperm. No account, no timer, no limit on retries: play once for the score and again to fix the terms in memory. Several ideas — including roots and photosynthesis — are asked from two directions on purpose."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions run from physiology to ecology and then to evolution: how water leaves a plant, how a plant makes food, how it grows toward light, how it is classified, how it survives drought. Nothing needs a textbook diagram, but each item rewards knowing the correct technical word rather than a loose description.",
+        "A few themes are paired. Roots are tested once as the organ that takes up water and minerals and once by the whole job they do for the plant; photosynthesis appears both as the name of the process and as the gas it consumes. The pairing makes guessing harder and makes the explanation worth reading."
+      ],
+      "covers": [
+        "Transpiration through the stomata, and roots that absorb water and minerals while anchoring the plant",
+        "Photosynthesis, autotrophs and carbon dioxide — with grass as the primary producer at the base of a food web",
+        "Phototropism: the directional growth toward light, mediated by the redistribution of auxin",
+        "Classifying and adapting: gymnosperms and their naked seeds, deciduous oaks, CAM photosynthesis in cacti, desert xerophytes",
+        "Big-picture biology: natural selection, evolution, and the 'Wood Wide Web' of mycorrhizal fungi"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need a biology qualification?",
+          "No. Every question is written in plain English and the key terms are described before you have to pick them — stomata are the tiny pores, auxin is the hormone behind phototropism. General school biology is more than enough, and most of the explanations add a detail you did not know."
+        ],
+        [
+          "Why are roots asked about more than once?",
+          "One question asks which part of a plant absorbs water from the soil; another asks for the primary function of roots, which is to take up water and dissolved minerals and to hold the plant in place. The answers agree, so the second question teaches a fuller version of the first."
+        ],
+        [
+          "Is the 'Wood Wide Web' a real term?",
+          "Yes. It names the underground network of mycorrhizal fungi that links tree roots, letting trees share nutrients and pass on chemical warning signals about threats such as insect attack. The question notes that these networks have been studied extensively in old-growth forests, with work in the Amazon among the best known."
+        ],
+        [
+          "What makes CAM photosynthesis different?",
+          "Cacti and other desert plants open their stomata at night instead of during the heat of the day. That lets them fix carbon dioxide while losing far less water, which is why CAM is the classic answer for how a cactus survives a dry habitat."
+        ]
+      ],
+      "title": "Plants Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question plants quiz: transpiration, photosynthesis, phototropism, gymnosperms, CAM in cacti and the Wood Wide Web. Answers explained."
+    },
+    "de": {
+      "eyebrow": "Biologie-Quiz",
+      "crumb": "Pflanzen",
+      "h1": "Pflanzen-Quiz",
+      "intro": [
+        "Pflanzen verrichten die stille Arbeit, auf der alles andere beruht, und ihr Wortschatz steckt voller kleiner, genauer Begriffe. Dieses Quiz wandert von den Wurzeln im Boden zu den Poren im Blatt: Transpiration durch die Spaltöffnungen, das Gas, das ein Baum aus der Luft holt, und die Art, wie sich ein Trieb zum Fenster biegt, wenn das Licht nur von einer Seite kommt. Fünfzehn Fragen, keine Zeichnungen, kein Latein nötig.",
+        "Dann kommt die Ordnung: Welcher Baum behält seine Blätter, welcher lässt sie fallen — Eiche gegen Kiefer, Palme und Fichte —, und warum die Samen der Koniferen als „nackt“ gelten und nicht in einer Frucht eingeschlossen sind. Danach die Anpassung, von Kakteen, die ihre Poren nur nachts öffnen, bis zur Wüste, in der fast kein Regen fällt. Am Ende stehen die größten Begriffe: Evolution durch natürliche Selektion und ein Wald, der durch Pilze zu sprechen scheint.",
+        "Jede Antwort hat eine ein- oder zweizeilige Erklärung, und der vollständige Schlüssel steht unter dem Spiel, sodass Sie Autotroph oder Gymnosperme notfalls nachschlagen können. Kein Konto, keine Uhr, kein Limit bei den Versuchen: einmal spielen für den Punktestand, noch einmal, um die Begriffe im Gedächtnis zu verankern. Mehrere Themen – etwa Wurzeln und Photosynthese – werden absichtlich aus zwei Richtungen gefragt."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen führen von der Physiologie über die Ökologie bis zur Evolution: Wie Wasser eine Pflanze verlässt, wie sie Nahrung herstellt, wie sie zum Licht wächst, wie man sie einteilt, wie sie Dürre übersteht. Kein Punkt braucht eine Schulbuchzeichnung, aber jeder belohnt das richtige Fachwort mehr als eine vage Umschreibung.",
+        "Einige Themen treten als Paar auf. Die Wurzel wird einmal als Organ gefragt, das Wasser und Mineralstoffe aufnimmt, und einmal nach ihrer gesamten Aufgabe für die Pflanze; die Photosynthese erscheint als Name des Vorgangs und als das Gas, das er verbraucht. Das erschwert das Raten und macht die Erklärung lesenswert."
+      ],
+      "covers": [
+        "Transpiration durch die Spaltöffnungen und Wurzeln, die Wasser und Minerale aufnehmen und die Pflanze verankern",
+        "Photosynthese, Autotrophen und Kohlendioxid — mit Gras als Primärproduzent an der Basis eines Nahrungsnetzes",
+        "Phototropismus: gerichtetes Wachstum zum Licht, gesteuert über die Umverteilung von Auxin",
+        "Einteilen und Anpassen: Gymnospermen mit nackten Samen, laubwerfende Eichen, CAM-Photosynthese bei Kakteen, Wüstenpflanzen",
+        "Große Biologie: natürliche Selektion, Evolution und das „Wood Wide Web“ aus Mykorrhizapilzen"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Brauche ich eine Biologieausbildung?",
+          "Nein. Jede Frage ist in klarem Deutsch formuliert, und die Fachbegriffe werden beschrieben, bevor Sie wählen müssen – Spaltöffnungen sind die winzigen Poren, Auxin ist das Hormon hinter dem Phototropismus. Schulbiologie genügt vollauf, und die meisten Erklärungen liefern ein Detail, das Sie noch nicht kannten."
+        ],
+        [
+          "Warum kommt die Wurzel mehrfach vor?",
+          "Eine Frage will wissen, welcher Teil der Pflanze Wasser aus dem Boden aufnimmt; eine andere fragt nach der Hauptfunktion der Wurzeln, nämlich Wasser und gelöste Mineralstoffe aufzunehmen und die Pflanze zu verankern. Die Antworten decken sich, sodass die zweite Frage eine vollständigere Fassung der ersten liefert."
+        ],
+        [
+          "Ist das „Wood Wide Web“ ein echter Begriff?",
+          "Ja. Er bezeichnet das unterirdische Netz aus Mykorrhizapilzen, das Baumwurzeln verbindet; Bäume tauschen darüber Nährstoffe aus und geben chemische Warnsignale weiter, etwa vor Insektenbefall. Die Frage vermerkt, dass solche Netze in alten Wäldern eingehend erforscht wurden, mit Arbeiten im Amazonasgebiet als bekanntestem Beispiel."
+        ],
+        [
+          "Was ist bei der CAM-Photosynthese anders?",
+          "Kakteen und andere Wüstenpflanzen öffnen ihre Spaltöffnungen nachts statt in der Tageshitze. So binden sie Kohlendioxid und verlieren dabei weit weniger Wasser – darum ist CAM die klassische Antwort auf die Frage, wie ein Kaktus in einem trockenen Lebensraum überlebt."
+        ]
+      ],
+      "title": "Pflanzen-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Pflanzen: Transpiration, Photosynthese, Phototropismus, Gymnospermen, CAM bei Kakteen und das Wood Wide Web."
+    },
+    "es": {
+      "eyebrow": "Quiz de biología",
+      "crumb": "Plantas",
+      "h1": "Quiz sobre las plantas",
+      "intro": [
+        "Las plantas hacen el trabajo silencioso que vuelve posible todo lo demás, y su vocabulario está lleno de ideas pequeñas y precisas. Este quiz va de las raíces en el suelo a los poros de la hoja: la transpiración a través de los estomas, el gas que un árbol toma del aire y la manera en que un brote se inclina hacia la ventana cuando la luz llega por un solo lado. Quince preguntas, sin esquemas y sin necesidad de latín.",
+        "Después llega la clasificación: qué árbol conserva sus hojas y cuál las deja caer —el roble frente al pino, la palmera y la pícea— y por qué las semillas de las coníferas se consideran «desnudas» y no encerradas en un fruto. Sigue la adaptación, desde los cactus que abren sus poros solo de noche hasta el desierto donde casi no llueve. Y al final, lo más grande: evolución por selección natural y un bosque que parece hablar a través de los hongos.",
+        "Cada respuesta lleva una explicación de una o dos líneas, y el solucionario completo está bajo el juego para que consultes, por ejemplo, autótrofo o gimnosperma. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez por la puntuación y otra para fijar los términos. Varias ideas —las raíces, la fotosíntesis— se preguntan a propósito desde dos direcciones."
+      ],
+      "coversTitle": "Qué temas trata este quiz",
+      "coversProse": [
+        "Las preguntas van de la fisiología a la ecología y de ahí a la evolución: cómo sale el agua de una planta, cómo fabrica su alimento, cómo crece hacia la luz, cómo se clasifica, cómo sobrevive a la sequía. Nada exige un esquema de libro, pero cada punto premia la palabra técnica correcta más que una descripción aproximada.",
+        "Algunos temas van en pareja. La raíz se examina una vez como el órgano que absorbe agua y minerales y otra por la función completa que cumple en la planta; la fotosíntesis aparece como nombre del proceso y como el gas que consume. Esa repetición encarece las corazonadas y hace que valga la pena leer la explicación."
+      ],
+      "covers": [
+        "Transpiración a través de los estomas y raíces que absorben agua y minerales mientras fijan la planta",
+        "Fotosíntesis, autótrofos y dióxido de carbono, con la hierba como productor primario de la cadena trófica",
+        "Fototropismo: el crecimiento orientado hacia la luz, mediado por el reparto de las auxinas",
+        "Clasificar y adaptarse: gimnospermas con semillas desnudas, robles caducifolios, fotosíntesis CAM en cactus y plantas del desierto",
+        "Biología de gran escala: selección natural, evolución y la «Wood Wide Web» de hongos micorrícicos"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta formación en biología?",
+          "No. Cada pregunta está redactada en español claro y los términos se describen antes de tener que elegirlos: los estomas son los poros diminutos y la auxina es la hormona del fototropismo. Con la biología del colegio basta, y casi todas las explicaciones añaden un dato que no sabías."
+        ],
+        [
+          "¿Por qué se pregunta por las raíces más de una vez?",
+          "Una pregunta pide la parte de la planta que absorbe el agua del suelo; otra, la función principal de las raíces: tomar agua y minerales disueltos y sujetar la planta. Las respuestas coinciden, así que la segunda ofrece una versión más completa de la primera."
+        ],
+        [
+          "¿Es «Wood Wide Web» un término real?",
+          "Sí. Designa la red subterránea de hongos micorrícicos que une las raíces de los árboles, permitiéndoles compartir nutrientes y transmitir señales químicas de alerta ante amenazas como el ataque de insectos. La pregunta señala que estas redes se han estudiado a fondo en bosques maduros, con los trabajos en la Amazonia entre los más conocidos."
+        ],
+        [
+          "¿Qué tiene de especial la fotosíntesis CAM?",
+          "Los cactus y otras plantas del desierto abren sus estomas de noche en lugar de hacerlo con el calor del día. Así fijan el dióxido de carbono perdiendo mucha menos agua, y por eso CAM es la respuesta clásica a cómo sobrevive un cactus en un hábitat seco."
+        ]
+      ],
+      "title": "Quiz sobre las plantas — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre plantas: transpiración, fotosíntesis, fototropismo, gimnospermas, CAM en cactus y la Wood Wide Web."
+    },
+    "fr": {
+      "eyebrow": "Quiz de biologie",
+      "crumb": "Plantes",
+      "h1": "Quiz sur les plantes",
+      "intro": [
+        "Les plantes font le travail silencieux sans lequel rien d'autre n'existe, et leur vocabulaire est fait de petites idées très précises. Ce quiz part des racines dans le sol pour aller jusqu'aux pores de la feuille : la transpiration à travers les stomates, le gaz qu'un arbre prélève dans l'air, et la façon dont une pousse se penche vers la fenêtre quand la lumière n'arrive que d'un côté. Quinze questions, sans schéma et sans latin obligatoire.",
+        "Vient ensuite le classement : quel arbre garde ses feuilles et lequel les laisse tomber — le chêne face au pin, au palmier et à l'épicéa —, et pourquoi les graines des conifères sont dites « nues » plutôt qu'enfermées dans un fruit. Puis l'adaptation, des cactus qui n'ouvrent leurs pores que la nuit au désert où il ne pleut presque jamais. Enfin les grandes notions : l'évolution par sélection naturelle et une forêt qui semble parler par les champignons.",
+        "Chaque réponse est suivie d'une explication d'une ou deux lignes, et le corrigé complet se trouve sous le jeu pour vérifier, par exemple, autotrophe ou gymnosperme. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour fixer les termes. Plusieurs notions — les racines, la photosynthèse — sont interrogées délibérément sous deux angles."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont de la physiologie à l'écologie, puis à l'évolution : comment l'eau quitte une plante, comment elle fabrique sa nourriture, comment elle pousse vers la lumière, comment on la classe, comment elle résiste à la sécheresse. Aucun schéma de manuel n'est nécessaire, mais chaque point récompense le terme technique exact plus qu'une description approximative.",
+        "Certains thèmes vont par deux. La racine est interrogée une fois comme organe qui absorbe l'eau et les minéraux, une fois par la fonction complète qu'elle remplit pour la plante ; la photosynthèse apparaît comme nom du processus et comme gaz qu'elle consomme. Ce doublon rend la devinette plus difficile et l'explication plus utile."
+      ],
+      "covers": [
+        "Transpiration à travers les stomates et racines qui absorbent eau et minéraux en ancrant la plante",
+        "Photosynthèse, autotrophes et dioxyde de carbone, l'herbe servant de producteur primaire à la base du réseau trophique",
+        "Phototropisme : croissance orientée vers la lumière, sous l'effet de la redistribution des auxines",
+        "Classer et s'adapter : gymnospermes à graines nues, chênes caducs, photosynthèse CAM chez les cactus, plantes du désert",
+        "Biologie générale : sélection naturelle, évolution et la « Wood Wide Web » des champignons mycorhiziens"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il des études de biologie ?",
+          "Non. Chaque question est rédigée en français clair et les termes sont décrits avant qu'il faille les choisir : les stomates sont les pores minuscules, l'auxine est l'hormone du phototropisme. La biologie du collège suffit, et presque toutes les explications ajoutent un détail que vous ignoriez."
+        ],
+        [
+          "Pourquoi les racines reviennent-elles plusieurs fois ?",
+          "Une question demande quelle partie de la plante absorbe l'eau du sol, une autre la fonction principale des racines : prélever l'eau et les minéraux dissous, et maintenir la plante en place. Les réponses concordent, si bien que la seconde donne une version plus complète de la première."
+        ],
+        [
+          "« Wood Wide Web » est-il un vrai terme ?",
+          "Oui. Il désigne le réseau souterrain de champignons mycorhiziens qui relie les racines des arbres, leur permettant de partager des nutriments et de transmettre des signaux chimiques d'alerte face à une menace comme une attaque d'insectes. La question rappelle que ces réseaux ont été beaucoup étudiés dans les forêts anciennes, avec les travaux en Amazonie parmi les plus connus."
+        ],
+        [
+          "Qu'a de particulier la photosynthèse CAM ?",
+          "Les cactus et d'autres plantes du désert ouvrent leurs stomates la nuit au lieu de le faire dans la chaleur du jour. Ils fixent ainsi le dioxyde de carbone en perdant beaucoup moins d'eau : c'est pourquoi CAM est la réponse classique à la question de la survie d'un cactus en milieu sec."
+        ]
+      ],
+      "title": "Quiz sur les plantes — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les plantes : transpiration, photosynthèse, phototropisme, gymnospermes, CAM chez les cactus et Wood Wide Web."
+    },
+    "zh": {
+      "eyebrow": "生物测验",
+      "crumb": "植物",
+      "h1": "植物测验",
+      "intro": [
+        "植物做着静默的工作，让其他一切都成为可能；而它们的词汇里，全是小而精确的概念。这份测验从土里的根一路问到叶面上的孔：水分经由气孔散失的蒸腾，树从空气里取走的气体，还有当光只从一侧照来时嫩枝朝向窗户弯过去的样子。十五道题，不用看图，也不必懂拉丁文。",
+        "接着是分类：哪种树留着叶子，哪种树把叶子放下——橡树对着松树、棕榈与云杉——以及为什么针叶树的种子算作「裸露」，而不是包在果实里。然后是适应，从只在夜间开气孔的仙人掌，到几乎不下雨的荒漠。最后落在最大的概念上：自然选择推动的演化，以及一座仿佛借真菌在交谈的森林。",
+        "每题都配一两行解析，完整答案就在游戏下方，像自养生物、裸子植物这样的词可以事后查对。无需账号、不计时、不限次数：先玩一遍看分数，再玩一遍把术语坐实。有好几个知识点——比如根、光合作用——是故意从两个方向各问一次的。"
+      ],
+      "coversTitle": "本测验涵盖什么",
+      "coversProse": [
+        "题目从生理走到生态，再走到演化：水怎样离开植物，植物怎样制造养分，怎样朝光生长，怎样被分类，怎样熬过干旱。没有一道题需要教科书插图，但每一道都更青睐准确的术语，而不是含糊的描述。",
+        "有几组概念是成对出现的。根一次考「哪个部位吸水吸矿物质」，一次考它对整株植物的全部职能；光合作用一次考过程的名字，一次考它消耗的那口气体。这样既让瞎猜更难，也让解析更值得一读。"
+      ],
+      "covers": [
+        "经气孔散失的蒸腾，以及在固定植株的同时吸收水分与矿物质的根",
+        "光合作用、自养生物与二氧化碳——草作为食物网底层的初级生产者",
+        "向光性：朝向光源的方向性生长，由生长素的重新分布所介导",
+        "分类与适应：结裸露种子的裸子植物、落叶的橡树、仙人掌的CAM光合、荒漠旱生植物",
+        "大尺度生物学：自然选择、演化，以及由菌根真菌织成的「林间互联网」"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要生物学专业背景吗？",
+          "不需要。每道题都用平实的中文写成，术语在你要选之前就先给了说明：气孔是那些微小的孔，生长素是向光性背后的激素。中学的生物学知识已经够用，而且多数解析还会补上一个你没留意过的细节。"
+        ],
+        [
+          "为什么根会被问到不止一次？",
+          "一题问植物哪个部位从土壤中吸水；另一题问根的主要功能——吸收水和溶解的矿物质，并把植株固定住。两个答案是一致的，所以第二题其实是第一题更完整的版本。"
+        ],
+        [
+          "「林间互联网」是真实存在的说法吗？",
+          "是。它指由菌根真菌在地下织成的网络，把树的根系连起来，让树之间分享养分，并传递诸如虫害来袭这类威胁的化学警报。题目也提到，这类网络在老熟林里被广泛研究，亚马逊雨林中的工作最为人所知。"
+        ],
+        [
+          "CAM光合有什么不同？",
+          "仙人掌与其他荒漠植物在夜间而非白天酷热时打开气孔。这样既能固定二氧化碳，又少损失大量水分；所以问「仙人掌如何适应干燥生境」时，CAM就是那个经典答案。"
+        ]
+      ],
+      "title": "植物测验 — {n} 道题附答案",
+      "desc": "{n} 道植物题：蒸腾作用、光合作用、向光性、裸子植物、仙人掌的CAM光合与林间互联网，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "生物クイズ",
+      "crumb": "植物",
+      "h1": "植物クイズ",
+      "intro": [
+        "植物は、ほかのすべてを成り立たせる静かな仕事をしています。その語彙は、小さくて正確な考えに満ちています。このクイズは土の中の根から葉の表面の穴まで旅をします。気孔から水が抜けていく蒸散、木が空気から取り込む気体、そして光が片側からしか当たらないときに芽が窓のほうへ曲がっていく様子です。十五問、図版もラテン語も不要です。",
+        "次にくるのは分類です。葉を残す木と落とす木——ブナやカシに対するマツ、ヤシ、トウヒ——、そして針葉樹の種子がなぜ果実に包まれず「裸」とされるのか。続いて適応。夜だけ気孔を開くサボテンから、ほとんど雨の降らない砂漠まで。最後は最大の概念、自然選択による進化と、菌類を通じて語り合っているように見える森です。",
+        "どの解答にも一行か二行の解説がつき、完全な解答一覧はゲームの下にあるので、独立栄養生物や裸子植物といった語を後から確かめられます。アカウント不要、時間制限なし、挑戦回数も無制限。まずは点数に、次は用語の定着を目当てに遊んでください。根や光合成のようないくつかの主題は、意図的に二つの方向から問われます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は生理学から生態学へ、さらに進化へと進みます。水が植物からどう抜けるか、養分をどうつくるか、光のほうへどう伸びるか、どう分類されるか、乾燥にどう耐えるか。教科書の図は必要ありませんが、どの問も、あいまいな説明より正確な専門語を選んだほうが報われます。",
+        "いくつかの主題は対になっています。根は、水とミネラルを吸う器官として一度、植物全体にとっての働きとしてもう一度問われます。光合成は、過程の名としても、そこで消費する気体としても現れます。この重なりが当て推量を難しくし、解説を読む価値を生んでいます。"
+      ],
+      "covers": [
+        "気孔からの蒸散と、水とミネラルを吸収しながら植物を支える根",
+        "光合成、独立栄養生物、二酸化炭素——食物連鎖の土台に立つ草という生産者",
+        "光屈性：光に向かう方向性のある成長、オーキシンの再分配による調節",
+        "分類と適応：裸の種子をつくる裸子植物、落葉するカシ、サボテンのCAM光合成、砂漠の乾生植物",
+        "大きな視点：自然選択、進化、そして菌根菌がつくる「ウッドワイドウェブ」"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "生物学の専門知識は必要ですか？",
+          "いいえ。すべて平易な日本語で書かれ、用語は選ぶ前に説明されています。気孔はごく小さな穴、オーキシンは光屈性を支えるホルモンです。中学校の生物で十分で、解説の多くは知らなかった細部を一つ添えてくれます。"
+        ],
+        [
+          "なぜ根が何度も問われるのですか？",
+          "一つは植物のどの部分が土から水を吸うかを尋ね、もう一つは根の主な働き——水と溶けたミネラルを吸収し、植物を固定すること——を尋ねます。答えは一致しており、二問目は一問目のより完全な版になっています。"
+        ],
+        [
+          "「ウッドワイドウェブ」は実在する言葉ですか？",
+          "はい。樹木の根をつなぐ菌根菌の地下ネットワークを指し、木々はそこで養分を分け合い、害虫の襲来などの脅威について化学的な警告を伝えます。老齢林で盛んに研究されており、アマゾンでの研究がとりわけ知られている、と問題でも触れられています。"
+        ],
+        [
+          "CAM光合成の何が違うのですか？",
+          "サボテンやほかの砂漠の植物は、昼の暑さではなく夜に気孔を開きます。こうして二酸化炭素を取り込みつつ、失う水を大幅に減らせます。だから乾いた環境でサボテンがどう生き延びるかという問いには、CAMが定番の答えになるのです。"
+        ]
+      ],
+      "title": "植物クイズ — {n}問・解答付き",
+      "desc": "蒸散、光合成、光屈性、裸子植物、サボテンのCAM光合成、ウッドワイドウェブなど{n}問。すべて解説つき。"
+    }
+  }
+}

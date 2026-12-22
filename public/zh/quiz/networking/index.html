@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-site="memory">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F4F5F9">
+  <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#12131F');}}catch(e){}})();</script>
+  <title>计算机网络测验 — 15 道题附答案</title>
+  <meta name="description" content="15 道计算机网络题：Wi-Fi、防火墙、MAC 与 IP 地址、DNS、TCP、HTTP/2 和 IPv6，每题附解析。">
+  <link rel="canonical" href="https://www.memoryduel.com/zh/quiz/networking/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MemoryDuel">
+  <meta property="og:url" content="https://www.memoryduel.com/zh/quiz/networking/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="计算机网络测验 — 15 道题附答案">
+  <meta property="og:description" content="15 道计算机网络题：Wi-Fi、防火墙、MAC 与 IP 地址、DNS、TCP、HTTP/2 和 IPv6，每题附解析。">
+  <meta property="og:image" content="https://www.memoryduel.com/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="计算机网络测验 — 15 道题附答案">
+  <meta name="twitter:description" content="15 道计算机网络题：Wi-Fi、防火墙、MAC 与 IP 地址、DNS、TCP、HTTP/2 和 IPv6，每题附解析。">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/networking/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/networking/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/networking/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/networking/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/networking/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/networking/">
+  <link rel="stylesheet" href="/shared/tokens.css?v=v3">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Quiz","name":"计算机网络测验","description":"15 道计算机网络题：Wi-Fi、防火墙、MAC 与 IP 地址、DNS、TCP、HTTP/2 和 IPv6，每题附解析。","url":"https://www.memoryduel.com/zh/quiz/networking/","inLanguage":"zh","about":{"@type":"Thing","name":"网络"},"isPartOf":{"@type":"WebSite","name":"MemoryDuel","url":"https://www.memoryduel.com/"},"numberOfQuestions":15,"educationalUse":"自我测评"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://www.memoryduel.com/zh/"},{"@type":"ListItem","position":2,"name":"专题测验","item":"https://www.memoryduel.com/zh/quiz/"},{"@type":"ListItem","position":3,"name":"计算机网络测验","item":"https://www.memoryduel.com/zh/quiz/networking/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wi-Fi 是「Wireless Fidelity」的缩写吗？","acceptedAnswer":{"@type":"Answer","text":"不是。Wi-Fi 里的「Wi」并不代表任何词，它是 Wi-Fi 联盟创造的营销名称，就像 Kodak 或 Google 是品牌名一样。人们日常用它指无线网络技术。"}},{"@type":"Question","name":"交换机和服务器有什么区别？","acceptedAnswer":{"@type":"Answer","text":"交换机把局域网中的多台计算机连接起来，工作在第二层，依据 MAC 地址转发帧。服务器则是为其他计算机（客户端）提供数据或服务的计算机。"}},{"@type":"Question","name":"IPv6 为什么使用 128 位地址？","acceptedAnswer":{"@type":"Answer","text":"IPv4 的地址是 32 位，约 43 亿个，已经不够分配。IPv6 使用 128 位，约 340 万亿亿亿亿个地址，所以最大的优势是拥有大得多的唯一地址空间。"}},{"@type":"Question","name":"OSI 模型里哪一层负责差错恢复？","acceptedAnswer":{"@type":"Answer","text":"传输层，也就是第 4 层，负责端到端通信、流量控制和差错恢复。TCP 就是典型的传输层协议，保证数据可靠且按顺序送达。"}}]}]}</script>
+<link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
+  <link rel="stylesheet" href="/css/consent-md.css?v=md1">
+  <script src="/shared/analytics.js?v=ph0-1" defer></script>
+<link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
+</head>
+<body>
+<nav class="qz-nav">
+  <a class="qz-logo" href="/zh/"><span class="mk"></span>MemoryDuel</a>
+  <span class="sp"></span>
+  <a class="qz-navlink" href="/zh/quiz/">全部测验</a>
+</nav>
+<main class="qz-wrap">
+  <p class="qz-crumb"><a href="/zh/">首页</a> / <a href="/zh/quiz/">专题测验</a> / 网络基础</p>
+  <header class="qz-hero">
+    <p class="qz-eyebrow">科技测验</p>
+    <h1>计算机网络测验</h1>
+    <p class="qz-lead">大多数网络工作都发生在看不见的地方：一根网线后面，或者一个 Wi-Fi 图标后面。这份测验把那些隐藏的部分重新摆到眼前。你要判断防火墙拦截什么、交换机在局域网里做什么、DNS 服务器如何把域名换成地址，以及为什么 IPv4 用 32 位就够，IPv6 却需要 128 位。</p>
+    <p class="qz-lead">题目还会澄清一些人们常挂在嘴边却不加核实的说法：Wi-Fi 里的「Wi」并不是「Wireless Fidelity」的缩写，而是品牌名的一部分；MAC 是 Media Access Control（媒体访问控制）；TCP——Transmission Control Protocol（传输控制协议）——负责有序、可靠地送达数据。HTTP/2 则在单条连接上加入了头部压缩和多路复用。</p>
+    <p class="qz-lead">有一题沿 OSI 模型上到第 4 层，也就是传输层，它负责端到端通信与差错恢复；另一题问 IPv6 链路本地地址如何构成：64 位前缀，加上由 EUI-64 生成的 64 位接口标识符。每题都有解释，完整答案在下方，无需账号、没有计时，可以反复作答。</p>
+    <ul class="qz-stats"><li>15 道题</li><li>每题附解析</li></ul>
+    <ul class="qz-jump">
+    <li><a href="#play">开始作答</a></li>
+    <li><a href="#answers">答案与解析</a></li>
+    <li><a href="#covers">涵盖内容</a></li>
+    <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </header>
+  <section class="qz-card" id="play">
+    <h2>开始作答</h2>
+    <p class="qz-note">点击选项即可查看解析；也可以按数字键或 A–D 作答。</p>
+    <div id="qz-app"><p class="qz-note">交互版需要启用 JavaScript；完整答案与解析就在下方。</p></div>
+  </section>
+  <section class="qz-card" id="answers">
+    <h2>答案与解析</h2>
+    <p class="qz-note">全部 15 道题的正确选项与解析。</p>
+    <ol class="qz-key">
+      <li>
+        <p class="qz-kq">Wi-Fi 中的'Wi'代表什么？</p>
+        <p class="qz-ka">答案： <b>Wireless（无线的）</b></p>
+        <p class="qz-ke">Wi-Fi 是'Hi-Fi'（高保真）的文字游戏，在营销术语中代表'Wireless Fidelity'（无线保真）。</p>
+      </li>
+      <li>
+        <p class="qz-kq">防火墙的主要目的是什么？</p>
+        <p class="qz-ka">答案： <b>阻止未经授权的网络流量</b></p>
+        <p class="qz-ke">防火墙监控和控制入站/出站流量，阻止未经授权的访问。</p>
+      </li>
+      <li>
+        <p class="qz-kq">计算机关闭时哪种类型会丢失存储的数据？</p>
+        <p class="qz-ka">答案： <b>A) RAM</b></p>
+        <p class="qz-ke">RAM 是易失性存储器，断电后内容会丢失。</p>
+      </li>
+      <li>
+        <p class="qz-kq">术语“Wi-Fi”通常指的是什么？</p>
+        <p class="qz-ka">答案： <b>一种无线网络技术</b></p>
+        <p class="qz-ke">Wi-Fi 是一种无线网络技术，它允许计算机、智能手机和物联网设备等连接到互联网或彼此之间进行无线通信。</p>
+      </li>
+      <li>
+        <p class="qz-kq">哪种设备通常用于连接局域网（LAN）中的多台计算机？</p>
+        <p class="qz-ka">答案： <b>交换机</b></p>
+        <p class="qz-ke">交换机在第2层运行，基于MAC地址转发帧，连接LAN内的设备。</p>
+      </li>
+      <li>
+        <p class="qz-kq">计算中的“服务器”是什么？</p>
+        <p class="qz-ka">答案： <b>向其他计算机提供数据的计算机</b></p>
+        <p class="qz-ke">服务器向其他计算机（称为客户端）提供服务或资源。</p>
+      </li>
+      <li>
+        <p class="qz-kq">IP地址在网络中标识的是什么？</p>
+        <p class="qz-ka">答案： <b>一台设备或网络接口</b></p>
+        <p class="qz-ke">IP（互联网协议）地址唯一标识连接到网络上的设备。</p>
+      </li>
+      <li>
+        <p class="qz-kq">在计算机领域，'IP地址'主要用于什么？</p>
+        <p class="qz-ka">答案： <b>标识网络上的设备</b></p>
+        <p class="qz-ke">互联网协议（IP）地址是连接到计算机网络的设备的唯一标识符。</p>
+      </li>
+      <li>
+        <p class="qz-kq">哪种协议可以通过SSH连接实现安全的文件传输？</p>
+        <p class="qz-ka">答案： <b>SFTP</b></p>
+        <p class="qz-ke">SFTP基于SSH运行，提供加密的文件传输功能。</p>
+      </li>
+      <li>
+        <p class="qz-kq">DNS 服务器的主要用途是什么？</p>
+        <p class="qz-ka">答案： <b>将域名转换为 IP 地址</b></p>
+        <p class="qz-ke">DNS（域名系统）将人类可读的域名解析为 IP 地址。</p>
+      </li>
+      <li>
+        <p class="qz-kq">在计算机网络中DNS代表什么？</p>
+        <p class="qz-ka">答案： <b>域名系统</b></p>
+        <p class="qz-ke">DNS将人类可读的域名转换为计算机用来相互识别的IP地址。</p>
+      </li>
+      <li>
+        <p class="qz-kq">在TCP/IP协议套件中，“TCP”代表什么？</p>
+        <p class="qz-ka">答案： <b>传输控制协议</b></p>
+        <p class="qz-ke">TCP（传输控制协议）是互联网协议套件的主要协议之一，负责可靠、有序地传输数据。</p>
+      </li>
+      <li>
+        <p class="qz-kq">IPv6 相比 IPv4 的主要优势是什么？</p>
+        <p class="qz-ka">答案： <b>支持数量庞大的唯一 IP 地址</b></p>
+        <p class="qz-ke">IPv4 使用 32 位地址（约 43 亿个），而 IPv6 使用 128 位地址（约 3.4×10^38 个），解决了地址耗尽的问题。</p>
+      </li>
+      <li>
+        <p class="qz-kq">哪项技术允许在单个主机操作系统上运行多个隔离的容器？</p>
+        <p class="qz-ka">答案： <b>Docker</b></p>
+        <p class="qz-ke">Docker使用容器化技术在共享主机操作系统内核的同时运行隔离的应用程序。</p>
+      </li>
+      <li>
+        <p class="qz-kq">在计算机网络的OSI模型中，哪一层负责端到端通信和错误恢复？</p>
+        <p class="qz-ka">答案： <b>传输层</b></p>
+        <p class="qz-ke">OSI模型中的传输层（第4层）负责端到端通信、流量控制和错误恢复（例如TCP）。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="qz-card" id="covers">
+    <h2>本测验涵盖内容</h2>
+    <p class="qz-note">十五道题在名称、设备、协议和地址之间切换，而不是停留在某一层。它们展示局域网如何连起来、安全防护放在哪里，以及互联网怎样把可读的名字转换成路由器能用的数字。</p>
+    <p class="qz-note">有几组题成对出现——两道 Wi-Fi、两道 IP 地址、两道 IPv6——因为从第二个角度考同一个概念，能看出你是理解了原理，还是只记住了说法。</p>
+    <ul class="qz-covers">
+      <li>Wi-Fi 是品牌名，以及它实际指代的东西：无线网络技术</li>
+      <li>安全与身份：防火墙、MAC 地址和 IP 地址</li>
+      <li>设备与角色：局域网中的交换机、服务器和 DNS 解析</li>
+      <li>协议：TCP、带头部压缩与多路复用的 HTTP/2，以及 OSI 传输层</li>
+      <li>IPv6：128 位地址、EUI-64 生成的 64 位接口标识符与更大的地址空间</li>
+    </ul>
+  </section>
+
+  <section class="qz-card" id="faq">
+    <h2>常见问题</h2>
+    <dl class="qz-faq">
+      <dt>Wi-Fi 是「Wireless Fidelity」的缩写吗？</dt>
+      <dd>不是。Wi-Fi 里的「Wi」并不代表任何词，它是 Wi-Fi 联盟创造的营销名称，就像 Kodak 或 Google 是品牌名一样。人们日常用它指无线网络技术。</dd>
+      <dt>交换机和服务器有什么区别？</dt>
+      <dd>交换机把局域网中的多台计算机连接起来，工作在第二层，依据 MAC 地址转发帧。服务器则是为其他计算机（客户端）提供数据或服务的计算机。</dd>
+      <dt>IPv6 为什么使用 128 位地址？</dt>
+      <dd>IPv4 的地址是 32 位，约 43 亿个，已经不够分配。IPv6 使用 128 位，约 340 万亿亿亿亿个地址，所以最大的优势是拥有大得多的唯一地址空间。</dd>
+      <dt>OSI 模型里哪一层负责差错恢复？</dt>
+      <dd>传输层，也就是第 4 层，负责端到端通信、流量控制和差错恢复。TCP 就是典型的传输层协议，保证数据可靠且按顺序送达。</dd>
+    </dl>
+  </section>
+  <section class="qz-card">
+    <h2>继续挑战</h2>
+    <div class="qz-actions">
+      <a class="qz-btn" href="/zh/games/knowledge-duel/lobby/">来一局实时知识对决</a>
+      <a class="qz-btn ghost" href="/zh/quiz/">浏览全部测验</a>
+    </div>
+  </section>
+  <p class="qz-meta">最后更新：2026-12-22 · 共 15 题，全部附解析。</p>
+</main>
+<footer class="qz-foot">
+  MemoryDuel · <a href="/zh/">首页</a> · <a href="/zh/quiz/">专题测验</a> · <a href="/zh/daily/">每日挑战</a> · <a href="/zh/about/">关于我们</a>
+</footer>
+<script type="application/json" id="qz-data">{"t":"网络","q":[["Wi-Fi 中的'Wi'代表什么？",["Wireless（无线的）","Wide","Web","World"],0,"Wi-Fi 是'Hi-Fi'（高保真）的文字游戏，在营销术语中代表'Wireless Fidelity'（无线保真）。"],["防火墙的主要目的是什么？",["加快网络速度","压缩文件","阻止未经授权的网络流量","管理电子邮件"],2,"防火墙监控和控制入站/出站流量，阻止未经授权的访问。"],["计算机关闭时哪种类型会丢失存储的数据？",["A) RAM","B) ROM","C) 闪存","D) EEPROM"],0,"RAM 是易失性存储器，断电后内容会丢失。"],["术语“Wi-Fi”通常指的是什么？",["一种无线网络技术","一种计算机处理器","一种互联网浏览器","一种移动操作系统"],0,"Wi-Fi 是一种无线网络技术，它允许计算机、智能手机和物联网设备等连接到互联网或彼此之间进行无线通信。"],["哪种设备通常用于连接局域网（LAN）中的多台计算机？",["路由器","交换机","调制解调器","中继器"],1,"交换机在第2层运行，基于MAC地址转发帧，连接LAN内的设备。"],["计算中的“服务器”是什么？",["提供食物的服务人员","向其他计算机提供数据的计算机","一种病毒","移动应用程序"],1,"服务器向其他计算机（称为客户端）提供服务或资源。"],["IP地址在网络中标识的是什么？",["一台设备或网络接口","网站的内容","电脑的品牌","用户的密码"],0,"IP（互联网协议）地址唯一标识连接到网络上的设备。"],["在计算机领域，'IP地址'主要用于什么？",["加密数据以保障安全","标识网络上的设备","压缩文件以便存储","提高网络速度"],1,"互联网协议（IP）地址是连接到计算机网络的设备的唯一标识符。"],["哪种协议可以通过SSH连接实现安全的文件传输？",["FTP","SFTP","TFTP","HTTP"],1,"SFTP基于SSH运行，提供加密的文件传输功能。"],["DNS 服务器的主要用途是什么？",["自动分配 IP 地址","将域名转换为 IP 地址","加密网络流量","存储网站文件"],1,"DNS（域名系统）将人类可读的域名解析为 IP 地址。"],["在计算机网络中DNS代表什么？",["域名系统","数据网络服务","数字名称服务器","直接网络设置"],0,"DNS将人类可读的域名转换为计算机用来相互识别的IP地址。"],["在TCP/IP协议套件中，“TCP”代表什么？",["传输控制协议","传输通信协议","总连接过程","传输连接程序"],0,"TCP（传输控制协议）是互联网协议套件的主要协议之一，负责可靠、有序地传输数据。"],["IPv6 相比 IPv4 的主要优势是什么？",["耗电量更少","支持数量庞大的唯一 IP 地址","与旧硬件向后兼容","不需要路由器"],1,"IPv4 使用 32 位地址（约 43 亿个），而 IPv6 使用 128 位地址（约 3.4×10^38 个），解决了地址耗尽的问题。"],["哪项技术允许在单个主机操作系统上运行多个隔离的容器？",["Virtual machines","Docker","Hyper-V","BIOS"],1,"Docker使用容器化技术在共享主机操作系统内核的同时运行隔离的应用程序。"],["在计算机网络的OSI模型中，哪一层负责端到端通信和错误恢复？",["数据链路层","网络层","传输层","会话层"],2,"OSI模型中的传输层（第4层）负责端到端通信、流量控制和错误恢复（例如TCP）。"]]}</script>
+<script src="/quiz/quiz.js?v=qz2" defer></script>
+</body>
+</html>

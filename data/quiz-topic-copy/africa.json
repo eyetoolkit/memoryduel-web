@@ -1,0 +1,263 @@
+{
+  "slug": "africa",
+  "copy": {
+    "en": {
+      "eyebrow": "Geography quiz",
+      "crumb": "Africa",
+      "h1": "Africa Quiz",
+      "intro": [
+        "Africa is large enough that a single quiz has to choose: river systems or capitals, wildlife or modern history. This one does all four. You will trace the Nile and the Congo, name Rabat and Abuja, identify the African elephant and the zebra, and place Mount Kilimanjaro in Tanzania. The geography is precise — lengths, volumes, a mountain height — rather than vague.",
+        "The history questions carry dates that still shape the continent: Nelson Mandela became South Africa's first Black president in 1994, the year apartheid was formally dismantled, and Abuja replaced Lagos as Nigeria's capital in 1991. Culture gets equal weight, from the griot storytellers associated with Senegal to the Yoruba orishas and the philosophy of ubuntu. The mix keeps the quiz from being only a map exercise.",
+        "Some of the best details are comparative. The Congo is shorter than the Nile but carries more water, is the world's deepest river, and runs past Kinshasa and Brazzaville, the closest national capitals on Earth. Every answer is explained, the full key sits below the game, and you can replay without an account or a timer. The geography and the history are meant to reinforce each other."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The fifteen questions divide into physical geography, capitals, wildlife and modern history. You are asked for rivers by length, volume and depth, capitals by country, and a mountain by the country that holds it, so the map is tested from several directions.",
+        "The later questions turn to people and ideas — griots, orishas, ubuntu, Mandela and apartheid — and some facts return in different forms, such as the Congo's records or Abuja's date, so recalling a single word is rarely enough."
+      ],
+      "covers": [
+        "Major rivers: the Nile's 11 countries and the Congo's volume and depth",
+        "Capitals and countries: Cairo in Egypt, Rabat in Morocco, Abuja in Nigeria, Kinshasa and Brazzaville",
+        "Wildlife: the African elephant and the striped zebra",
+        "Mountains and history: Kilimanjaro in Tanzania, Mandela in 1994 and the end of apartheid",
+        "Culture and thought: Senegalese griots, Yoruba orishas and the ubuntu idea"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Which is longer, the Nile or the Congo?",
+          "The Nile is the longest river in Africa and widely considered the longest in the world, running roughly 6,650 km through 11 countries to the Mediterranean. The Congo is the second longest in Africa but carries the greatest volume of any African river."
+        ],
+        [
+          "Is the Congo really the deepest river?",
+          "Yes, as the quiz states: the Congo is notable as the world's deepest river. It also has the greatest discharge of any African river, second in the world only to the Amazon, and empties into the Atlantic near Douala."
+        ],
+        [
+          "What do the Yoruba orishas represent?",
+          "In the Yoruba religion, which originated in West Africa, orishas are spirits or deities that act as intermediaries between humans and the supreme god Olodumare. The concept travelled to the Americas and shaped figures in Candomblé and Santería."
+        ],
+        [
+          "When did apartheid end?",
+          "Apartheid was dismantled in the early 1990s and formally abolished in 1994, the year of the first fully democratic elections, in which Nelson Mandela became South Africa's first Black president."
+        ]
+      ],
+      "title": "Africa Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on Africa: the Nile and Congo, Cairo, Rabat and Abuja, Kilimanjaro, Mandela and Ubuntu. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Geografie-Quiz",
+      "crumb": "Afrika",
+      "h1": "Afrika-Quiz",
+      "intro": [
+        "Afrika ist so groß, dass ein einzelnes Quiz auswählen muss: Flusssysteme oder Hauptstädte, Tierwelt oder neuere Geschichte. Dieses Quiz nimmt alle vier. Sie verfolgen den Nil und den Kongo, nennen Rabat und Abuja, erkennen den Afrikanischen Elefanten und das Zebra und verorten den Kilimandscharo in Tansania. Die Geografie ist präzise — Längen, Wassermengen, eine Bergeshöhe —, nicht vage.",
+        "Die Geschichtsfragen tragen Jahreszahlen, die den Kontinent noch prägen: Nelson Mandela wurde 1994 Südafrikas erster schwarzer Präsident, im Jahr der formellen Demontage der Apartheid, und Abuja löste 1991 Lagos als Hauptstadt Nigerias ab. Kultur wiegt ebenso viel, von den Griot-Erzählern Senegals bis zu den Orisha der Yoruba-Religion und der Philosophie des Ubuntu.",
+        "Die schönsten Details sind Vergleiche. Der Kongo ist kürzer als der Nil, führt aber mehr Wasser, ist der tiefste Fluss der Welt und fließt an Kinshasa und Brazzaville vorbei, den am nächsten beieinanderliegenden Hauptstädten der Welt. Jede Antwort wird erklärt, der vollständige Lösungsschlüssel steht unter dem Spiel, und Wiederholen ist ohne Konto und ohne Uhr möglich."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die fünfzehn Fragen gliedern sich in physische Geografie, Hauptstädte, Tierwelt und neuere Geschichte. Gefragt wird nach Flüssen in Länge, Wassermenge und Tiefe, nach Hauptstädten zu Ländern und nach einem Berg samt Land, sodass die Karte aus mehreren Richtungen geprüft wird.",
+        "Die späteren Fragen wenden sich Menschen und Ideen zu — Griots, Orisha, Ubuntu, Mandela und Apartheid —, und einige Fakten kehren in anderer Form wieder, etwa die Rekorde des Kongo oder das Jahr Abuajas, sodass ein einzelnes Wort nur selten ausreicht."
+      ],
+      "covers": [
+        "Große Flüsse: die elf Länder des Nil und Wassermenge sowie Tiefe des Kongo",
+        "Hauptstädte und Länder: Kairo in Ägypten, Rabat in Marokko, Abuja in Nigeria, Kinshasa und Brazzaville",
+        "Wildtiere: der Afrikanische Elefant und das gestreifte Zebra",
+        "Berge und Geschichte: der Kilimandscharo in Tansania, Mandela 1994 und das Ende der Apartheid",
+        "Kultur und Denken: die Griots Senegals, die Orisha der Yoruba und die Ubuntu-Idee"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Welcher ist länger, der Nil oder der Kongo?",
+          "Der Nil ist der längste Fluss Afrikas und gilt weithin als längster der Welt; er fließt rund 6.650 km durch elf Länder bis zum Mittelmeer. Der Kongo ist der zweitlängste Afrikas, führt aber die größte Wassermenge aller afrikanischen Flüsse."
+        ],
+        [
+          "Ist der Kongo wirklich der tiefste Fluss?",
+          "Ja, wie das Quiz sagt: Der Kongo gilt als der tiefste Fluss der Welt. Er hat zudem die größte Abflussmenge aller afrikanischen Flüsse, weltweit nur vom Amazonas übertroffen, und mündet bei Douala in den Atlantik."
+        ],
+        [
+          "Was sind die Orisha der Yoruba?",
+          "In der Yoruba-Religion, die in Westafrika entstand, sind Orisha Geister oder Gottheiten, die zwischen Menschen und dem höchsten Gott Olodumare vermitteln. Das Konzept gelangte nach Amerika und prägte Figuren in Candomblé und Santería."
+        ],
+        [
+          "Wann endete die Apartheid?",
+          "Die Apartheid wurde Anfang der 1990er Jahre demontiert und 1994 formell abgeschafft, im Jahr der ersten freien Wahlen, bei denen Nelson Mandela Südafrikas erster schwarzer Präsident wurde."
+        ]
+      ],
+      "title": "Afrika-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Afrika: Nil und Kongo, Kairo, Rabat und Abuja, Kilimandscharo, Mandela, Apartheid und Ubuntu. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de geografía",
+      "crumb": "África",
+      "h1": "Quiz sobre África",
+      "intro": [
+        "África es tan grande que un solo quiz tiene que elegir: sistemas fluviales o capitales, fauna o historia reciente. Este hace las cuatro cosas. Recorrerás el Nilo y el Congo, nombrarás Rabat y Abuya, identificarás al elefante africano y la cebra y situarás el Kilimanjaro en Tanzania. La geografía es precisa —longitudes, caudales, la altura de una montaña— y no vaga.",
+        "Las preguntas de historia llevan fechas que aún marcan el continente: Nelson Mandela se convirtió en 1994 en el primer presidente negro de Sudáfrica, el año del desmantelamiento formal del apartheid, y Abuya sustituyó a Lagos como capital de Nigeria en 1991. La cultura pesa igual, desde los griots de Senegal hasta los orishas yoruba y la filosofía ubuntu.",
+        "Los mejores detalles son comparativos. El Congo es más corto que el Nilo pero lleva más agua, es el río más profundo del mundo y pasa junto a Kinsasa y Brazzaville, las capitales nacionales más cercanas del planeta. Cada respuesta se explica, el solucionario completo está debajo del juego y puedes repetir sin cuenta ni cronómetro."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las quince preguntas se dividen en geografía física, capitales, fauna e historia reciente. Se pregunta por ríos según longitud, caudal y profundidad, por capitales según su país y por una montaña según el país que la alberga, de modo que el mapa se pone a prueba desde varios lados.",
+        "Las últimas preguntas pasan a personas e ideas —griots, orishas, ubuntu, Mandela y el apartheid—, y algunos datos vuelven de otra forma, como los récords del Congo o la fecha de Abuya, así que rara vez basta con recordar una sola palabra."
+      ],
+      "covers": [
+        "Ríos principales: los once países del Nilo y el caudal y la profundidad del Congo",
+        "Capitales y países: El Cairo en Egipto, Rabat en Marruecos, Abuya en Nigeria, Kinsasa y Brazzaville",
+        "Fauna: el elefante africano y la cebra rayada",
+        "Montañas e historia: el Kilimanjaro en Tanzania, Mandela en 1994 y el fin del apartheid",
+        "Cultura y pensamiento: los griots de Senegal, los orishas yoruba y la idea de ubuntu"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Cuál es más largo, el Nilo o el Congo?",
+          "El Nilo es el río más largo de África y se considera ampliamente el más largo del mundo: recorre unos 6.650 km por once países hasta el Mediterráneo. El Congo es el segundo más largo de África, pero lleva el mayor caudal de cualquier río africano."
+        ],
+        [
+          "¿Es el Congo realmente el río más profundo?",
+          "Sí, como dice el quiz: el Congo destaca por ser el río más profundo del mundo. También tiene el mayor caudal de África, solo superado en el mundo por el Amazonas, y desemboca en el Atlántico cerca de Duala."
+        ],
+        [
+          "¿Qué representan los orishas yoruba?",
+          "En la religión yoruba, originada en África Occidental, los orishas son espíritus o deidades que actúan como intermediarios entre los humanos y el dios supremo Olodumare. El concepto viajó a América y dio forma a figuras del candomblé y la santería."
+        ],
+        [
+          "¿Cuándo terminó el apartheid?",
+          "El apartheid se desmanteló a principios de los años noventa y se abolió formalmente en 1994, el año de las primeras elecciones plenamente democráticas, en las que Nelson Mandela se convirtió en el primer presidente negro de Sudáfrica."
+        ]
+      ],
+      "title": "Quiz sobre África — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre África: el Nilo y el Congo, El Cairo, Rabat y Abuya, Kilimanjaro, Mandela y Ubuntu. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz géographie",
+      "crumb": "Afrique",
+      "h1": "Quiz sur l'Afrique",
+      "intro": [
+        "L'Afrique est si vaste qu'un seul quiz doit choisir : réseaux fluviaux ou capitales, faune ou histoire récente. Celui-ci fait les quatre. Vous suivrez le Nil et le Congo, nommerez Rabat et Abuja, identifierez l'éléphant d'Afrique et le zèbre et situerez le Kilimandjaro en Tanzanie. La géographie est précise — longueurs, débits, altitude d'un sommet — et non approximative.",
+        "Les questions d'histoire portent des dates qui pèsent encore sur le continent : Nelson Mandela est devenu en 1994 le premier président noir d'Afrique du Sud, l'année du démantèlement officiel de l'apartheid, et Abuja a remplacé Lagos comme capitale du Nigeria en 1991. La culture compte autant, des griots du Sénégal aux orishas yoruba et à la philosophie ubuntu.",
+        "Les plus beaux détails sont comparatifs. Le Congo est plus court que le Nil mais transporte plus d'eau, c'est le fleuve le plus profond du monde, et il longe Kinshasa et Brazzaville, les deux capitales nationales les plus proches de la planète. Chaque réponse est expliquée, le corrigé complet se trouve sous le jeu et vous pouvez rejouer sans compte ni chronomètre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les quinze questions se divisent entre géographie physique, capitales, faune et histoire récente. On demande des fleuves selon leur longueur, leur débit et leur profondeur, des capitales selon leur pays et une montagne selon le pays qui l'abrite : la carte est donc testée sous plusieurs angles.",
+        "Les dernières questions portent sur des personnes et des idées — griots, orishas, ubuntu, Mandela et apartheid —, et certains faits reviennent autrement, comme les records du Congo ou la date d'Abuja : se souvenir d'un seul mot suffit rarement."
+      ],
+      "covers": [
+        "Grands fleuves : les onze pays du Nil, le débit et la profondeur du Congo",
+        "Capitales et pays : Le Caire en Égypte, Rabat au Maroc, Abuja au Nigeria, Kinshasa et Brazzaville",
+        "Faune : l'éléphant d'Afrique et le zèbre rayé",
+        "Montagnes et histoire : le Kilimandjaro en Tanzanie, Mandela en 1994 et la fin de l'apartheid",
+        "Culture et pensée : les griots du Sénégal, les orishas yoruba et l'idée d'ubuntu"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Lequel est le plus long, le Nil ou le Congo ?",
+          "Le Nil est le fleuve le plus long d'Afrique et largement considéré comme le plus long du monde : il parcourt environ 6 650 km à travers onze pays jusqu'à la Méditerranée. Le Congo est le deuxième d'Afrique, mais charrie le plus grand volume de tous les fleuves africains."
+        ],
+        [
+          "Le Congo est-il vraiment le fleuve le plus profond ?",
+          "Oui, comme l'indique le quiz : le Congo est remarquable comme fleuve le plus profond du monde. Il possède aussi le plus fort débit d'Afrique, derrière seulement l'Amazone dans le monde, et se jette dans l'Atlantique près de Douala."
+        ],
+        [
+          "Que représentent les orishas yoruba ?",
+          "Dans la religion yoruba, née en Afrique de l'Ouest, les orishas sont des esprits ou des divinités qui servent d'intermédiaires entre les humains et le dieu suprême Olodumare. Cette notion a gagné les Amériques et façonné des figures du candomblé et de la santería."
+        ],
+        [
+          "Quand l'apartheid a-t-il pris fin ?",
+          "L'apartheid a été démantelé au début des années 1990 et officiellement aboli en 1994, l'année des premières élections pleinement démocratiques, lors desquelles Nelson Mandela est devenu le premier président noir d'Afrique du Sud."
+        ]
+      ],
+      "title": "Quiz sur l'Afrique — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur l'Afrique : Nil et Congo, Le Caire, Rabat et Abuja, Kilimandjaro, Mandela et Ubuntu. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "地理测验",
+      "crumb": "非洲",
+      "h1": "非洲测验",
+      "intro": [
+        "非洲大到一份测验必须做选择：河流系统还是首都，野生动物还是现代史。这份测验四样都考。你会沿着尼罗河与刚果河走，说出拉巴特和阿布贾，认出非洲象与斑马，并把乞力马扎罗山定位在坦桑尼亚。地理信息写得很精确——长度、水量、山的高度——不含糊。",
+        "历史题带着至今仍在塑造这片大陆的年份：纳尔逊·曼德拉 1994 年成为南非首位黑人总统，同年种族隔离制度正式拆除；阿布贾在 1991 年取代拉各斯成为尼日利亚首都。文化分量同样重，从塞内加尔的格里奥说唱叙述者，到约鲁巴的奥里沙，再到乌班图哲学。",
+        "最精彩的细节往往来自比较。刚果河比尼罗河短，水量却更大，是世界上最深的河，还流经金沙萨与布拉柴维尔——地球上距离最近的两座国家首都。每题都有解释，完整答案在下方，无需账号、没有计时，可以反复作答。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "十五道题分成自然地理、首都、野生动物和现代史四块。考河流时问长度、水量与深度，考首都时给出国家，考山峰时问它属于哪个国家，地图因此从多个方向被检验。",
+        "后面的题转向人物与思想——格里奥、奥里沙、乌班图、曼德拉和种族隔离——有些事实还会换一种问法回来，比如刚果河的各项纪录或阿布贾的年份，所以只记住一个词往往不够。"
+      ],
+      "covers": [
+        "主要河流：尼罗河途经的十一个国家，以及刚果河的水量与深度",
+        "首都与国家：埃及开罗、摩洛哥拉巴特、尼日利亚阿布贾、金沙萨与布拉柴维尔",
+        "野生动物：非洲象与黑白条纹的斑马",
+        "山川与历史：坦桑尼亚的乞力马扎罗山、1994 年的曼德拉与种族隔离的终结",
+        "文化与思想：塞内加尔的格里奥、约鲁巴的奥里沙与乌班图理念"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "尼罗河和刚果河哪个更长？",
+          "尼罗河是非洲最长的河，也被普遍认为是世界最长河，约 6,650 公里，流经十一个国家注入地中海。刚果河是非洲第二长河，但水量在所有非洲河流中最大。"
+        ],
+        [
+          "刚果河真的是最深的河吗？",
+          "是的，正如测验所说，刚果河以世界最深河流著称。它的水量也居非洲河流之首，在世界上仅次于亚马逊河，并在杜阿拉附近注入大西洋。"
+        ],
+        [
+          "约鲁巴的奥里沙指什么？",
+          "在起源于西非的约鲁巴宗教中，奥里沙是介于人类与至高神奥洛杜马雷之间的神灵或神祇。这一概念随大西洋奴隶贸易传到美洲，在坎东布莱和桑特里亚中演变成相关形象。"
+        ],
+        [
+          "种族隔离何时结束？",
+          "种族隔离在 1990 年代初被拆除，1994 年正式废除；同年举行首次完全民主的选举，纳尔逊·曼德拉成为南非首位黑人总统。"
+        ]
+      ],
+      "title": "非洲测验 — {n} 道题附答案",
+      "desc": "{n} 道非洲题：尼罗河与刚果河、开罗、拉巴特与阿布贾、乞力马扎罗山、曼德拉与乌班图，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "地理クイズ",
+      "crumb": "アフリカ",
+      "h1": "アフリカクイズ",
+      "intro": [
+        "アフリカは広すぎて、一つのクイズは選ばなければなりません。河川か首都か、野生動物か近現代史か。このクイズは四つとも扱います。ナイル川とコンゴ川をたどり、ラバトとアブジャの名を答え、アフリカゾウとシマウマを見分け、キリマンジャロ山をタンザニアに位置づけます。地理は長さ、水量、山の高さまで具体的です。",
+        "歴史の問題には、今も大陸を形づくる年が入っています。ネルソン・マンデラが南アフリカ初の黒人大統領になったのは1994年で、アパルトヘイトが正式に解体された年でもあります。アブジャは1991年にラゴスに代わってナイジェリアの首都になりました。文化も同じ重みを持ち、セネガルのグリオ、ヨルバのオリシャ、ウブントゥの思想が登場します。",
+        "いちばん面白いのは比較の細部です。コンゴ川はナイル川より短いのに水量が多く、世界で最も深い川で、キンシャサとブラザヴィルの間を流れます。この二つは世界で最も近い首都です。すべての解答に解説があり、完全な解答一覧は下にあります。アカウントもタイマーも不要で、何度でも挑戦できます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "十五問は、自然地理、首都、野生動物、近現代史の四つに分かれます。河川は長さ、水量、深さから、首都は国から、山はその山を抱く国から問われ、地図が複数の方向から試されます。",
+        "後半は人物と思想に向かい、グリオ、オリシャ、ウブントゥ、マンデラ、アパルトヘイトが並びます。コンゴ川の記録やアブジャの年のように、同じ事実が別の形で再び出るので、一語だけの記憶では足りません。"
+      ],
+      "covers": [
+        "主要河川：ナイル川が流れる11か国、コンゴ川の水量と深さ",
+        "首都と国：エジプトのカイロ、モロッコのラバト、ナイジェリアのアブジャ、キンシャサとブラザヴィル",
+        "野生動物：アフリカゾウと縞模様のシマウマ",
+        "山と歴史：タンザニアのキリマンジャロ、1994年のマンデラ、アパルトヘイトの終わり",
+        "文化と思想：セネガルのグリオ、ヨルバのオリシャ、ウブントゥの考え"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ナイル川とコンゴ川ではどちらが長いですか？",
+          "ナイル川はアフリカ最長で、世界でも最も長い川と広く考えられています。約6,650キロを11か国にわたって流れ、地中海に注ぎます。コンゴ川はアフリカで二番目に長いものの、水量はアフリカの河川で最大です。"
+        ],
+        [
+          "コンゴ川は本当に最も深い川ですか？",
+          "はい、クイズにあるとおり、コンゴ川は世界で最も深い川として知られます。水量もアフリカ最大で、世界ではアマゾン川に次ぐ規模です。ドゥアラ付近で大西洋に注ぎます。"
+        ],
+        [
+          "ヨルバのオリシャとは何ですか？",
+          "西アフリカで生まれたヨルバの宗教では、オリシャは人間と最高神オロドゥマレの仲立ちをする霊や神々です。この考えは大西洋奴隷貿易でアメリカ大陸に伝わり、カンドンブレやサンテリアの神々の形を整えました。"
+        ],
+        [
+          "アパルトヘイトはいつ終わりましたか？",
+          "アパルトヘイトは1990年代初めに解体が進み、1994年に正式に廃止されました。同年の最初の完全な民主選挙で、ネルソン・マンデラが南アフリカ初の黒人大統領になりました。"
+        ]
+      ],
+      "title": "アフリカクイズ — {n}問・解答付き",
+      "desc": "ナイル川とコンゴ川、カイロ、ラバト、アブジャ、キリマンジャロ、マンデラ、ウブントゥを問う{n}問。すべて解説付き。"
+    }
+  }
+}

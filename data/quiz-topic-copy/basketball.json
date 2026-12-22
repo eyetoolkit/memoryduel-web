@@ -1,0 +1,263 @@
+{
+  "slug": "basketball",
+  "copy": {
+    "en": {
+      "title": "Basketball Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question basketball quiz: court basics, NBA records, Michael Jordan, LeBron James, the Dream Team and more. Every answer explained.",
+      "eyebrow": "Sports quiz",
+      "crumb": "Basketball",
+      "h1": "Basketball Quiz",
+      "intro": [
+        "Basketball looks simple from the stands: one orange ball, two hoops, ten players and a clock. Then you start asking questions. How wide is the rim the ball has to fall through? How many players does each team actually put on the court? Which league counts as the best men's competition in the world, and which college tournament turns four schools into a national event?",
+        "This quiz moves between the rulebook and the record book. You will identify the ball and the slam dunk, sort out what happened at the 2020 Tokyo Olympics, and trace the names that define the modern game: John Stockton's 15,806 career assists, Michael Jordan's 69-point night in the 1989-90 season, and LeBron James passing Kareem Abdul-Jabbar as the NBA's all-time leading scorer in February 2023.",
+        "Every question comes with a short explanation, and the complete answer key sits below the game. There is no account to create, no timer and no cap on retries — play once for a score, then play again for the details. Whether you follow the NBA, remember the 1992 Dream Team or just know a slam dunk when you see one, the questions are built to be reasoned through."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The fifteen questions range from equipment and scoring rules to league history and Olympic results. Some test vocabulary a fan already uses — slam dunk, three-point line, Final Four — while others ask you to place a player or a moment in its proper setting.",
+        "Rather than repeating one era, the set moves from the 1989-90 season to February 2023, and from a 1998 comedy film to the basketball events of the Tokyo 2020 Olympics. Each question stands alone, so a gap in one corner of the game will not trip you up elsewhere."
+      ],
+      "covers": [
+        "Court basics: the orange sphere, five players per team, three points behind the arc and an 18-inch rim",
+        "Scoring records: Michael Jordan's 69 points in 1989-90 and his 30.12 career average, John Stockton's 15,806 assists, LeBron James passing Kareem Abdul-Jabbar in February 2023",
+        "Leagues and tournaments: the NBA as the premier men's league and the NCAA Final Four",
+        "The world stage: basketball at the 2020 Tokyo Olympics and the United States' 17 men's gold medals, Dream Team era included",
+        "Basketball in pop culture: the 1998 film 'Baseketball', which mixed baseball and basketball into one fictional sport"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about the NBA?",
+          "No. It also covers Olympic basketball at Tokyo 2020, the NCAA Final Four, basic rules such as the 18-inch rim and the three-point arc, and even a 1998 comedy film. The NBA appears often because so many records and landmarks live there."
+        ],
+        [
+          "Do I need to memorise statistics to play?",
+          "No. Each question gives enough context to reason toward the answer, and every answer is followed by a one-line explanation. Knowing the names helps, but the quiz is designed to be played and replayed until the facts stick."
+        ],
+        [
+          "Will the same questions appear every time?",
+          "Yes. The question order and answer choices stay fixed so results are reproducible, but you can retake the quiz as often as you like. The full answer key is shown below the game."
+        ],
+        [
+          "Why are there several questions about individual players?",
+          "Because basketball history is measured in names and numbers: Stockton's assists, Jordan's 69-point game and career average, LeBron's scoring record. Each one asks about a different milestone rather than repeating the same fact."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Basketball-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Basketball-Quiz mit {n} Fragen: Regeln, NBA-Rekorde, Michael Jordan, LeBron James und das Dream Team. Jede Antwort wird erklärt.",
+      "eyebrow": "Sport-Quiz",
+      "crumb": "Basketball",
+      "h1": "Basketball-Quiz",
+      "intro": [
+        "Von der Tribüne aus wirkt Basketball einfach: ein orangefarbener Ball, zwei Körbe, zehn Spieler und eine Uhr. Doch dann kommen die Fragen. Wie groß ist der Ring, durch den der Ball fallen muss, und wie viele Spieler stehen eigentlich pro Team auf dem Feld? Welche Liga gilt als die beste Männer-Liga der Welt, und welches College-Turnier macht aus vier Teams ein nationales Ereignis?",
+        "Dieses Quiz wechselt zwischen Regelbuch und Rekordbuch. Sie bestimmen den Ball und den Slam Dunk, klären, was bei den Olympischen Spielen 2020 in Tokio geschah, und folgen den Namen, die den modernen Sport prägen: 15.806 Vorlagen von John Stockton, Michael Jordans 69-Punkte-Spiel in der Saison 1989/90 und LeBron James, der im Februar 2023 Kareem Abdul-Jabbar als NBA-Rekordscorer ablöste.",
+        "Jede Frage kommt mit einer kurzen Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für die Punktzahl, noch einmal für die Details. Ob Sie die NBA verfolgen, sich an das Dream Team von 1992 erinnern oder einen Slam Dunk einfach erkennen: Die Fragen sind zum Mitdenken gebaut."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die fünfzehn Fragen reichen von Ausrüstung und Punktwertung bis zur Ligageschichte und olympischen Ergebnissen. Manche prüfen Begriffe, die Fans ohnehin benutzen — Slam Dunk, Dreierlinie, Final Four —, andere verlangen, einen Spieler oder Moment richtig einzuordnen.",
+        "Statt eine einzige Ära zu wiederholen, springt das Set von der Saison 1989/90 bis in den Februar 2023 und von einer Komödie aus dem Jahr 1998 zu den Basketball-Wettbewerben der Spiele von Tokio 2020. Jede Frage steht für sich, sodass eine Lücke nicht gleich die nächste Frage kippt."
+      ],
+      "covers": [
+        "Grundlagen auf dem Feld: der orangefarbene Ball, fünf Spieler pro Team, drei Punkte hinter der Dreierlinie und ein Ring von 18 Zoll",
+        "Scoring-Rekorde: Michael Jordans 69 Punkte 1989/90 und sein Karriereschnitt von 30,12, John Stocktons 15.806 Vorlagen, LeBron James im Februar 2023 vor Kareem Abdul-Jabbar",
+        "Ligen und Turniere: die NBA als beste Männer-Liga und das Final Four der NCAA",
+        "Die Weltbühne: Basketball bei Olympia 2020 in Tokio und die 17 Goldmedaillen der USA bei den Männern, Dream-Team-Ära inbegriffen",
+        "Basketball in der Popkultur: die Filmkomödie 'Baseketball' von 1998, die Baseball und Basketball zu einer erfundenen Sportart verschmilzt"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es in diesem Quiz nur um die NBA?",
+          "Nein. Es behandelt auch Olympia-Basketball in Tokio 2020, das Final Four der NCAA, Grundregeln wie den 18-Zoll-Ring und die Dreierlinie sowie eine Filmkomödie von 1998. Die NBA kommt oft vor, weil viele Rekorde und Meilensteine dort zu Hause sind."
+        ],
+        [
+          "Muss ich Statistiken auswendig können?",
+          "Nein. Jede Frage gibt genug Kontext, um zur Antwort zu kommen, und auf jede Antwort folgt eine einzeilige Erklärung. Namen zu kennen hilft, doch das Quiz ist zum wiederholten Spielen gedacht, bis die Fakten sitzen."
+        ],
+        [
+          "Kommen jedes Mal dieselben Fragen?",
+          "Ja. Reihenfolge und Antwortmöglichkeiten bleiben fest, damit das Ergebnis reproduzierbar ist; Sie können das Quiz aber so oft wiederholen, wie Sie möchten. Der vollständige Lösungsschlüssel steht unter dem Spiel."
+        ],
+        [
+          "Warum gibt es mehrere Fragen zu einzelnen Spielern?",
+          "Weil sich die Geschichte des Basketballs in Namen und Zahlen misst: Stocktons Vorlagen, Jordans 69-Punkte-Spiel und Karriereschnitt, LeBrons Scoring-Rekord. Jede Frage betrifft einen anderen Meilenstein, statt dieselbe Tatsache zu wiederholen."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de baloncesto — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre baloncesto: reglas, récords de la NBA, Michael Jordan, LeBron James, el Dream Team y más. Cada respuesta, explicada.",
+      "eyebrow": "Quiz de deportes",
+      "crumb": "Baloncesto",
+      "h1": "Quiz de baloncesto",
+      "intro": [
+        "Desde la grada, el baloncesto parece sencillo: un balón naranja, dos aros, diez jugadores y un reloj. Pero llegan las preguntas. ¿Cuánto mide el aro y cuántos jugadores pone cada equipo en la cancha? ¿Qué liga se considera la mejor del mundo en categoría masculina y qué torneo universitario convierte a cuatro equipos en un acontecimiento nacional?",
+        "Este quiz va del reglamento al libro de récords. Identificarás el balón y el mate, aclararás lo ocurrido en los Juegos Olímpicos de Tokio 2020 y seguirás los nombres que definen el juego moderno: las 15.806 asistencias de John Stockton, los 69 puntos de Michael Jordan en la temporada 1989-90 y LeBron James superando a Kareem Abdul-Jabbar como máximo anotador histórico de la NBA en febrero de 2023.",
+        "Cada pregunta incluye una breve explicación y el solucionario completo aparece bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para quedarte con los detalles. Sigas la NBA, recuerdes al Dream Team de 1992 o solo sepas reconocer un mate, las preguntas están hechas para razonarlas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las quince preguntas abarcan desde el material y la puntuación hasta la historia de las ligas y los resultados olímpicos. Unas ponen a prueba términos que cualquier aficionado usa —mate, línea de tres, Final Four—; otras piden situar a un jugador o un momento en su contexto.",
+        "En lugar de repetir una sola época, el conjunto salta de la temporada 1989-90 a febrero de 2023, y de una comedia de 1998 a las competiciones de baloncesto de los Juegos de Tokio 2020. Cada pregunta se sostiene sola, así que un hueco en un tema no arruina los demás."
+      ],
+      "covers": [
+        "Lo básico en la cancha: el balón naranja, cinco jugadores por equipo, tres puntos tras la línea de tres y un aro de 18 pulgadas",
+        "Récords anotadores: los 69 puntos de Michael Jordan en 1989-90 y su media de 30,12, las 15.806 asistencias de John Stockton, LeBron James superando a Kareem Abdul-Jabbar en febrero de 2023",
+        "Ligas y torneos: la NBA como mejor liga masculina y el Final Four de la NCAA",
+        "El escenario mundial: el baloncesto de los Juegos de Tokio 2020 y las 17 medallas de oro olímpicas de Estados Unidos, incluida la era del Dream Team",
+        "Baloncesto y cultura pop: la película de 1998 'Baseketball', que mezcló béisbol y baloncesto en un deporte inventado"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El quiz trata solo de la NBA?",
+          "No. También cubre el baloncesto olímpico de Tokio 2020, el Final Four de la NCAA, reglas básicas como el aro de 18 pulgadas y la línea de tres, e incluso una comedia de 1998. La NBA aparece a menudo porque allí están muchos récords e hitos."
+        ],
+        [
+          "¿Hay que memorizar estadísticas?",
+          "No. Cada pregunta da contexto suficiente para razonar la respuesta y debajo hay una explicación de una línea. Conocer los nombres ayuda, pero el quiz está pensado para jugarse y repetirse hasta que los datos se queden."
+        ],
+        [
+          "¿Salen las mismas preguntas cada vez?",
+          "Sí. El orden y las opciones son fijos para que el resultado se pueda reproducir, pero puedes repetirlo tantas veces como quieras. El solucionario completo está debajo del juego."
+        ],
+        [
+          "¿Por qué hay varias preguntas sobre jugadores concretos?",
+          "Porque la historia del baloncesto se mide en nombres y cifras: las asistencias de Stockton, los 69 puntos y la media de Jordan, el récord anotador de LeBron. Cada una pregunta por un hito distinto en vez de repetir el mismo dato."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz sur le basket-ball — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le basket : règles, records NBA, Michael Jordan, LeBron James, la Dream Team et plus. Chaque réponse est expliquée.",
+      "eyebrow": "Quiz sport",
+      "crumb": "Basket-ball",
+      "h1": "Quiz sur le basket-ball",
+      "intro": [
+        "Vu des tribunes, le basket-ball paraît simple : un ballon orange, deux paniers, dix joueurs et une horloge. Puis viennent les questions. Quel est le diamètre du cercle, combien de joueurs chaque équipe aligne-t-elle vraiment sur le terrain, quelle ligue passe pour la meilleure au monde chez les hommes et quel tournoi universitaire transforme quatre équipes en événement national ?",
+        "Ce quiz passe du règlement aux livres de records. Vous identifierez le ballon et le dunk, clarifierez ce qui s'est passé aux Jeux olympiques de Tokyo 2020 et suivrez les noms qui définissent le jeu moderne : les 15 806 passes décisives de John Stockton, les 69 points de Michael Jordan lors de la saison 1989-1990 et LeBron James dépassant Kareem Abdul-Jabbar au classement des marqueurs NBA en février 2023.",
+        "Chaque question s'accompagne d'une courte explication et le corrigé complet figure sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour les détails. Que vous suiviez la NBA, vous souveniez de la Dream Team de 1992 ou sachiez simplement reconnaître un dunk, les questions sont faites pour être raisonnées."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les quinze questions vont du matériel et du barème aux histoires de ligues et aux résultats olympiques. Certaines portent sur des termes que tout amateur emploie — dunk, ligne à trois points, Final Four —, d'autres demandent de situer un joueur ou un moment dans son contexte.",
+        "Plutôt que de répéter une seule époque, l'ensemble bondit de la saison 1989-1990 à février 2023, et d'une comédie de 1998 aux épreuves de basket des Jeux de Tokyo 2020. Chaque question tient seule, si bien qu'une lacune sur un point ne fait pas chuter les autres."
+      ],
+      "covers": [
+        "Les bases du terrain : le ballon orange, cinq joueurs par équipe, trois points derrière l'arc et un cercle de 18 pouces",
+        "Records de marque : les 69 points de Michael Jordan en 1989-1990 et sa moyenne de 30,12, les 15 806 passes de John Stockton, LeBron James devant Kareem Abdul-Jabbar en février 2023",
+        "Ligues et tournois : la NBA comme meilleure ligue masculine et le Final Four de la NCAA",
+        "La scène mondiale : le basket aux Jeux de Tokyo 2020 et les 17 médailles d'or olympiques des États-Unis chez les hommes, ère de la Dream Team comprise",
+        "Le basket et la culture populaire : le film 'Baseketball' (1998), qui mêlait baseball et basket en un sport fictif"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz parle-t-il uniquement de la NBA ?",
+          "Non. Il couvre aussi le basket olympique de Tokyo 2020, le Final Four de la NCAA, des règles de base comme le cercle de 18 pouces et l'arc à trois points, et même une comédie de 1998. La NBA revient souvent car beaucoup de records et de repères s'y trouvent."
+        ],
+        [
+          "Faut-il connaître les statistiques par cœur ?",
+          "Non. Chaque question donne assez de contexte pour trouver la réponse, et une explication d'une ligne la suit. Connaître les noms aide, mais le quiz est conçu pour être rejoué jusqu'à ce que les faits restent."
+        ],
+        [
+          "Les mêmes questions reviennent-elles à chaque fois ?",
+          "Oui. L'ordre et les réponses restent fixes pour que le résultat soit reproductible, mais vous pouvez rejouer autant que vous voulez. Le corrigé complet se trouve sous le jeu."
+        ],
+        [
+          "Pourquoi plusieurs questions sur des joueurs précis ?",
+          "Parce que l'histoire du basket se compte en noms et en chiffres : les passes de Stockton, les 69 points et la moyenne de Jordan, le record de LeBron. Chacune vise un jalon différent au lieu de répéter le même fait."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "篮球测验 — {n} 道题附答案",
+      "desc": "{n} 道篮球知识题：场上规则、NBA 纪录、迈克尔·乔丹、勒布朗·詹姆斯与梦之队等，每题附解析。",
+      "eyebrow": "体育测验",
+      "crumb": "篮球",
+      "h1": "篮球测验",
+      "intro": [
+        "从看台上看，篮球似乎很简单：一个橙色球、两个篮筐、十名球员，再加一块计时器。可一旦发问，事情就细了：篮筐直径是多少？每队究竟有几人同时在场？哪个联赛被视为世界最强的男子职业联赛？哪项大学锦标赛能把四支球队变成全国性事件？",
+        "这份测验在规则与纪录册之间来回切换。你会认出比赛用球和扣篮，理清 2020 年东京奥运会的篮球赛事，也会沿着定义现代篮球的名字往下走：约翰·斯托克顿生涯 15,806 次助攻、迈克尔·乔丹在 1989-90 赛季单场 69 分，以及勒布朗·詹姆斯于 2023 年 2 月超越卡里姆·阿卜杜勒-贾巴尔成为 NBA 历史得分王。",
+        "每题都配一段简短解析，完整答案就在游戏下方。无需注册、没有计时、不限重玩——第一遍看分数，第二遍记细节。无论你常看 NBA、记得 1992 年的梦之队，还是只认得扣篮的样子，这些题都可以靠推理答出来。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "十五道题从器材与计分规则，一直延伸到联赛历史和奥运战绩。有些考的是球迷张口就来的词——扣篮、三分线、最终四强；有些则要你把某位球员或某个时刻放回它所属的年代。",
+        "整套题不盯住同一个时代，而是从 1989-90 赛季跳到 2023 年 2 月，从 1998 年的一部喜剧片跳到 2020 年东京奥运会的篮球赛场。每道题各自独立，某个知识点没记住，不会连累后面的题。"
+      ],
+      "covers": [
+        "场上基础：橙色球体、每队五名球员、三分线外投中得三分，以及 18 英寸的篮筐",
+        "得分纪录：迈克尔·乔丹 1989-90 赛季单场 69 分与生涯场均 30.12 分、约翰·斯托克顿 15,806 次助攻、勒布朗·詹姆斯 2023 年 2 月超越卡里姆·阿卜杜勒-贾巴尔",
+        "联赛与锦标赛：作为顶级男子联赛的 NBA，以及 NCAA 最终四强",
+        "世界赛场：2020 年东京奥运会的篮球比赛，以及美国男篮的 17 枚奥运金牌（含梦之队时代）",
+        "流行文化里的篮球：1998 年电影《Baseketball》，把棒球与篮球混成一种虚构运动"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只考 NBA 吗？",
+          "不是。它还涉及 2020 年东京奥运会的篮球比赛、NCAA 最终四强、18 英寸篮筐和三分线等基本规则，甚至包括一部 1998 年的喜剧电影。NBA 出现得多，是因为大量纪录和里程碑都在那里。"
+        ],
+        [
+          "需要背下数据才能玩吗？",
+          "不需要。每道题都给了足够上下文让你推答案，答完还有一行解析。记得人名当然有帮助，但这份测验本来就适合反复玩，直到事实记住为止。"
+        ],
+        [
+          "每次玩的题目都一样吗？",
+          "一样。题目顺序和选项固定，以保证结果可复现，但你可以想重玩多少次就重玩多少次。完整答案就列在游戏下方。"
+        ],
+        [
+          "为什么有好几道关于具体球员的题？",
+          "因为篮球史是用名字和数字写成的：斯托克顿的助攻、乔丹的 69 分和生涯场均、勒布朗的得分纪录。每道题问的都是不同的里程碑，而不是重复同一个事实。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "バスケットボールクイズ — {n}問・解答付き",
+      "desc": "バスケットボールの{n}問クイズ。コートの基本、NBAの記録、マイケル・ジョーダン、レブロン・ジェームズ、ドリームチームまで、全問解説付き。",
+      "eyebrow": "スポーツクイズ",
+      "crumb": "バスケットボール",
+      "h1": "バスケットボールクイズ",
+      "intro": [
+        "観客席から見れば、バスケットボールは単純です。オレンジ色のボール、二つのゴール、十人の選手、そして時計。ところが質問を始めると、話は細かくなります。ゴールのリングは何インチあるのか。一チームからコートに出るのは何人なのか。世界最高峰とされる男子リーグはどれで、どの大学選手権が四校を全国的な話題に変えるのか。",
+        "このクイズはルールブックと記録集の間を行き来します。ボールやスラムダンクを見分け、2020年東京オリンピックのバスケットボール競技を確かめ、現代のゲームを形づくった名前をたどります。ジョン・ストックトンの通算15,806アシスト、マイケル・ジョーダンが1989-90シーズンに記録した69得点、そして2023年2月にカリーム・アブドゥル＝ジャバーを抜いてNBA通算得点王となったレブロン・ジェームズです。",
+        "どの問題にも短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦は何度でも。一度目は得点のために、二度目は細部のために。NBAを見ている人も、1992年のドリームチームを覚えている人も、スラムダンクの形だけ知っている人も、考えて答えにたどり着けるように作られています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "十五問は、用具や得点の基本から、リーグの歴史や五輪の成績まで幅広く広がります。ファンなら聞き慣れた言葉——スラムダンク、スリーポイントライン、ファイナルフォー——を確かめる問題もあれば、選手や場面を正しい時代に置き直す問題もあります。",
+        "一つの時代だけを繰り返すのではなく、1989-90シーズンから2023年2月へ、1998年のコメディ映画から2020年東京オリンピックのバスケットボール競技へと飛びます。各問題は独立しているので、一つの分野の穴が次の問題を妨げることはありません。"
+      ],
+      "covers": [
+        "コートの基本：オレンジ色の球、一チーム5人、スリーポイントラインの外は3点、そして直径18インチのリング",
+        "得点記録：マイケル・ジョーダンの1989-90シーズン69得点と通算平均30.12点、ジョン・ストックトンの15,806アシスト、2023年2月にカリーム・アブドゥル＝ジャバーを抜いたレブロン・ジェームズ",
+        "リーグと大会：男子最高峰とされるNBA、そしてNCAAのファイナルフォー",
+        "世界の舞台：2020年東京オリンピックのバスケットボールと、ドリームチーム時代を含むアメリカ男子の金メダル17個",
+        "ポップカルチャーのバスケ：野球とバスケを一つの架空の競技にした1998年の映画『Baseketball』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "NBAだけのクイズですか？",
+          "いいえ。2020年東京オリンピックのバスケットボール、NCAAのファイナルフォー、直径18インチのリングやスリーポイントラインといった基本ルール、さらには1998年のコメディ映画まで扱います。NBAが多いのは、多くの記録と節目がそこにあるからです。"
+        ],
+        [
+          "統計を暗記する必要はありますか？",
+          "いいえ。各問題には答えを導けるだけの文脈があり、答えた後には一行の解説が付きます。名前を知っていると有利ですが、事実が身につくまで何度でも遊べるように作られています。"
+        ],
+        [
+          "遊ぶたびに問題は変わりますか？",
+          "いいえ。結果を再現できるよう、問題の順番と選択肢は固定されていますが、何度でも挑戦できます。完全な解答一覧はゲームの下にあります。"
+        ],
+        [
+          "なぜ特定の選手の問題が複数あるのですか？",
+          "バスケの歴史は名前と数字で測られるからです。ストックトンのアシスト、ジョーダンの69得点と通算平均、レブロンの得点記録。どれも同じ事実の繰り返しではなく、別々の節目を問うています。"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "soccer",
+  "copy": {
+    "en": {
+      "eyebrow": "Sports quiz",
+      "crumb": "Soccer",
+      "h1": "Soccer Quiz: Rules, World Cup and Records",
+      "intro": [
+        "Football is the world's most popular sport, and this quiz covers both the rules that make it work and the records that made its history. Eleven players a side, a ball roughly the size of a human head, five substitutions, a red card that sends a player off for good — the basics are simple enough, and then the questions get more specific.",
+        "From there it moves to the stories: Brazil's five World Cup titles, Lothar Matthäus and his 25 World Cup appearances, the three finals between Argentina and Germany, Bayern Munich's 1-0 win over Paris Saint-Germain in the 2020 Champions League final. The quiz also recalls the nickname 'the beautiful game', the governing body FIFA, and the English Premier League's reputation as the strongest domestic competition.",
+        "Every answer is explained in a line, and the full key sits under the game. No account, no timer, no limit on retries — play once to see how many of the fifteen you know, then again to learn the ones you missed. Whether you call it soccer or football, the questions are the same, and the answers stay the same too."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The quiz divides neatly into laws and legends. Questions on the laws cover the number of players, how a goal is awarded, the meaning of a red card, the five substitutions now allowed and the size of the ball; the rest looks at competitions and the people who define them.",
+        "It also tests vocabulary: a bicycle kick, 'the beautiful game', a team nicknamed Les Bleus, and a governing body with a French name. Several answers are numbers — 11, 5, 25, five World Cup titles — which makes them easy to check and hard to forget."
+      ],
+      "covers": [
+        "The basics: 11 players including the goalkeeper, a goal when the ball crosses the line, and a size 5 ball about the size of a human head",
+        "The laws: a red card that sends a player off, up to five substitutions, and the bicycle kick",
+        "The World Cup: Brazil's five titles, Lothar Matthäus's 25 appearances and three Argentina–Germany finals",
+        "Clubs and Europe: the English Premier League and Bayern Munich's 1-0 win over Paris Saint-Germain in the 2020 final",
+        "Words and bodies: 'the beautiful game', the nickname Les Bleus for France, and FIFA as the governing body"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz about soccer or football?",
+          "Both names mean the same sport. The quiz uses 'soccer' in the questions so that the meaning is clear, but it also asks about the Fédération Internationale de Football Association — FIFA — and about the French team nicknamed Les Bleus."
+        ],
+        [
+          "How many substitutions are allowed?",
+          "Up to five per team in a FIFA World Cup match. The rule was temporarily expanded from three during the COVID-19 pandemic and has since been made permanent for competitions that choose to adopt it, though only three stoppages are permitted to make them."
+        ],
+        [
+          "Which country has won the most World Cups?",
+          "Brazil, with five men's titles: 1958, 1962, 1970, 1994 and 2002. The quiz also asks which player has made the most World Cup appearances — Lothar Matthäus, with 25 — and which two countries have met most often in finals: Argentina and Germany, three times."
+        ],
+        [
+          "Why is Bayern Munich in a quiz about soccer?",
+          "Because the quiz covers club football too. Bayern Munich beat Paris Saint-Germain 1-0 in the 2020 UEFA Champions League final, and the English Premier League is widely rated the strongest and wealthiest domestic league in the world."
+        ]
+      ],
+      "title": "Soccer Quiz: Rules, World Cup and Records — {n} Questions with Answers",
+      "desc": "A {n}-question soccer quiz: the 11-player team, red cards, the World Cup, Brazil, Bayern Munich's 2020 final and FIFA. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Sportquiz",
+      "crumb": "Fußball",
+      "h1": "Fußball-Quiz: Regeln, WM und Rekorde",
+      "intro": [
+        "Fußball ist der beliebteste Sport der Welt, und dieses Quiz behandelt sowohl die Regeln, die ihn funktionieren lassen, als auch die Rekorde, die seine Geschichte geschrieben haben. Elf Spieler pro Team, ein Ball etwa so groß wie ein Menschenschädel, fünf Wechsel, eine rote Karte, die einen Spieler endgültig vom Platz schickt — die Grundlagen sind einfach, und dann werden die Fragen konkreter.",
+        "Von dort geht es zu den Geschichten: Brasiliens fünf WM-Titel, Lothar Matthäus und seine 25 WM-Einsätze, die drei Endspiele zwischen Argentinien und Deutschland, Bayerns 1:0 gegen Paris Saint-Germain im Champions-League-Finale 2020. Auch der englische Spitzname „the beautiful game“ kommt vor, ebenso die FIFA als Weltverband.",
+        "Jede Antwort wird in einer Zeile erklärt, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen, um zu sehen, wie viele der fünfzehn Sie kennen, und noch einmal, um die verpassten zu lernen. Ob Sie Fußball oder Soccer sagen: Die Fragen bleiben dieselben, und die Antworten auch."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Das Quiz teilt sich sauber in Regeln und Legenden. Die Regelfragen behandeln die Zahl der Spieler, wann ein Tor zählt, die Bedeutung der roten Karte, die inzwischen fünf erlaubten Wechsel und die Ballgröße; der Rest blickt auf Wettbewerbe und die Menschen, die sie prägen.",
+        "Auch Vokabular wird geprüft: ein Fallrückzieher, „the beautiful game“, ein Team mit dem Spitznamen Les Bleus und ein Weltverband mit französischem Namen. Mehrere Antworten sind Zahlen — 11, 5, 25, fünf WM-Titel —, leicht zu prüfen und schwer zu vergessen."
+      ],
+      "covers": [
+        "Die Grundlagen: elf Spieler samt Torwart, ein Tor bei vollem Überschreiten der Linie und ein Ball der Größe 5, etwa so groß wie ein Kopf",
+        "Die Regeln: rote Karte und Platzverweis, bis zu fünf Wechsel und der Fallrückzieher",
+        "Die Weltmeisterschaft: Brasiliens fünf Titel, Lothar Matthäus' 25 Einsätze und drei Endspiele Argentinien–Deutschland",
+        "Vereine und Europa: die englische Premier League und Bayerns 1:0 gegen Paris Saint-Germain im Finale 2020",
+        "Wörter und Verbände: „the beautiful game“, der Spitzname Les Bleus für Frankreich und die FIFA als Weltverband"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es um Fußball oder um Soccer?",
+          "Beide Wörter meinen denselben Sport. Das Quiz verwendet im Text Soccer, damit nichts missverstanden wird, fragt aber auch nach der Fédération Internationale de Football Association — der FIFA — und nach der französischen Mannschaft mit dem Spitznamen Les Bleus."
+        ],
+        [
+          "Wie viele Wechsel sind erlaubt?",
+          "Bis zu fünf pro Team in einem WM-Spiel der FIFA. Die Regel wurde während der COVID-19-Pandemie vorübergehend von drei auf fünf erweitert und ist für Wettbewerbe, die sie übernehmen, inzwischen dauerhaft; erlaubt sind allerdings nur drei Unterbrechungen."
+        ],
+        [
+          "Welches Land hat die meisten WM-Titel?",
+          "Brasilien, mit fünf Titeln bei den Männern: 1958, 1962, 1970, 1994 und 2002. Das Quiz fragt auch nach den meisten WM-Einsätzen — Lothar Matthäus mit 25 — und nach den zwei Ländern mit den häufigsten Finalduellen: Argentinien und Deutschland, dreimal."
+        ],
+        [
+          "Warum kommt Bayern München in einem Fußball-Quiz vor?",
+          "Weil das Quiz auch den Vereinsfußball behandelt. Bayern München schlug Paris Saint-Germain im UEFA-Champions-League-Finale 2020 mit 1:0, und die englische Premier League gilt weithin als stärkste und finanzkräftigste Liga der Welt."
+        ]
+      ],
+      "title": "Fußball-Quiz: Regeln, WM und Rekorde — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Fußball: elf Spieler, rote Karten, WM-Titel, Brasilien, Bayerns Finale 2020 und FIFA. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de deportes",
+      "crumb": "Fútbol",
+      "h1": "Quiz de fútbol: reglas, Mundial y récords",
+      "intro": [
+        "El fútbol es el deporte más popular del mundo, y este quiz trata tanto las reglas que lo sostienen como los récords que escribieron su historia. Once jugadores por equipo, un balón del tamaño aproximado de una cabeza humana, cinco cambios, una tarjeta roja que expulsa a un jugador definitivamente: lo básico es sencillo, y luego las preguntas se vuelven más precisas.",
+        "Después llegan las historias: los cinco títulos mundiales de Brasil, Lothar Matthäus y sus 25 partidos de Mundial, las tres finales entre Argentina y Alemania, el 1-0 del Bayern de Múnich al Paris Saint-Germain en la final de la Champions de 2020. También aparecen la expresión «el juego bonito» y la FIFA como organismo rector.",
+        "Cada respuesta se explica en una línea y el solucionario completo está bajo el juego. Sin cuenta, sin reloj y sin límite de intentos: juega una vez para ver cuántas de las quince sabes y otra para aprender las que fallaste. Digas fútbol o soccer, las preguntas son las mismas, y las respuestas también."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El quiz se divide limpiamente entre reglas y leyendas. Las preguntas de reglamento tratan el número de jugadores, cuándo vale un gol, el significado de la tarjeta roja, los cinco cambios permitidos hoy y el tamaño del balón; el resto mira las competiciones y a quienes las definen.",
+        "También se prueba el vocabulario: una chilena, «el juego bonito», un equipo apodado Les Bleus y un organismo rector con nombre francés. Varias respuestas son números —11, 5, 25, cinco títulos mundiales—, fáciles de comprobar y difíciles de olvidar."
+      ],
+      "covers": [
+        "Lo básico: once jugadores con portero, gol cuando el balón cruza la línea y un balón talla 5 como una cabeza humana",
+        "El reglamento: la tarjeta roja y la expulsión, hasta cinco cambios y la chilena",
+        "El Mundial: los cinco títulos de Brasil, los 25 partidos de Lothar Matthäus y tres finales Argentina–Alemania",
+        "Clubes y Europa: la Premier League inglesa y el 1-0 del Bayern al Paris Saint-Germain en la final de 2020",
+        "Palabras e instituciones: el juego bonito, el apodo Les Bleus para Francia y la FIFA como organismo rector"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El quiz habla de fútbol o de soccer?",
+          "Los dos nombres designan el mismo deporte. El quiz usa «soccer» en las preguntas para que no haya dudas, pero también pregunta por la Fédération Internationale de Football Association —la FIFA— y por la selección francesa apodada Les Bleus."
+        ],
+        [
+          "¿Cuántos cambios se permiten?",
+          "Hasta cinco por equipo en un partido del Mundial de la FIFA. La regla se amplió temporalmente de tres a cinco durante la pandemia de COVID-19 y ya es permanente para las competiciones que la adopten, aunque solo se permiten tres interrupciones para hacerlos."
+        ],
+        [
+          "¿Qué país ha ganado más Mundiales?",
+          "Brasil, con cinco títulos masculinos: 1958, 1962, 1970, 1994 y 2002. El quiz también pregunta por el jugador con más partidos mundialistas —Lothar Matthäus, con 25— y por los dos países que más veces se han enfrentado en una final: Argentina y Alemania, tres veces."
+        ],
+        [
+          "¿Por qué aparece el Bayern en un quiz de fútbol?",
+          "Porque el quiz también cubre el fútbol de clubes. El Bayern de Múnich venció 1-0 al Paris Saint-Germain en la final de la UEFA Champions League de 2020, y la Premier League inglesa está considerada la liga más fuerte y rica del mundo."
+        ]
+      ],
+      "title": "Quiz de fútbol: reglas, Mundial y récords — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre fútbol: once jugadores, tarjetas rojas, el Mundial, Brasil, la final de 2020 y la FIFA. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz sport",
+      "crumb": "Football",
+      "h1": "Quiz football : règles, Coupe du monde et records",
+      "intro": [
+        "Le football est le sport le plus populaire du monde, et ce quiz traite à la fois des règles qui le font tenir et des records qui ont écrit son histoire. Onze joueurs par équipe, un ballon à peu près de la taille d'une tête humaine, cinq remplacements, un carton rouge qui exclut définitivement un joueur : les bases sont simples, puis les questions se précisent.",
+        "Vient ensuite le récit : les cinq titres mondiaux du Brésil, Lothar Matthäus et ses 25 matchs de Coupe du monde, les trois finales entre l'Argentine et l'Allemagne, le 1-0 du Bayern Munich sur le Paris Saint-Germain en finale de la Ligue des champions 2020. On y croise aussi l'expression « le beau jeu » et la FIFA, l'instance dirigeante.",
+        "Chaque réponse est expliquée en une ligne et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour voir combien des quinze vous connaissez, puis encore pour apprendre celles qui vous ont échappé. Que vous disiez football ou soccer, les questions sont les mêmes, et les réponses aussi."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Le quiz se partage nettement entre loi et légende. Les questions de règles portent sur le nombre de joueurs, le moment où un but est validé, le sens du carton rouge, les cinq remplacements désormais permis et la taille du ballon ; le reste regarde les compétitions et ceux qui les incarnent.",
+        "Le vocabulaire est aussi testé : un retourné, « le beau jeu », une équipe surnommée Les Bleus et une instance dirigeante au nom français. Plusieurs réponses sont des chiffres — 11, 5, 25, cinq titres mondiaux — faciles à vérifier et difficiles à oublier."
+      ],
+      "covers": [
+        "Les bases : onze joueurs dont le gardien, un but quand le ballon franchit la ligne et un ballon taille 5, de la taille d'une tête",
+        "Les règles : le carton rouge et l'exclusion, jusqu'à cinq remplacements et le retourné",
+        "La Coupe du monde : les cinq titres du Brésil, les 25 matchs de Lothar Matthäus et trois finales Argentine–Allemagne",
+        "Clubs et Europe : la Premier League anglaise et le 1-0 du Bayern sur le Paris Saint-Germain en finale 2020",
+        "Mots et instances : « le beau jeu », le surnom Les Bleus pour la France et la FIFA comme instance dirigeante"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz parle-t-il de football ou de soccer ?",
+          "Les deux mots désignent le même sport. Le quiz emploie « soccer » dans les questions pour éviter toute confusion, mais demande aussi la Fédération internationale de football association — la FIFA — et l'équipe de France surnommée Les Bleus."
+        ],
+        [
+          "Combien de remplacements sont autorisés ?",
+          "Jusqu'à cinq par équipe dans un match de Coupe du monde de la FIFA. La règle a été élargie temporairement de trois à cinq pendant la pandémie de COVID-19 et s'est depuis imposée pour les compétitions qui l'adoptent, avec toutefois trois arrêts seulement pour les effectuer."
+        ],
+        [
+          "Quel pays a gagné le plus de Coupes du monde ?",
+          "Le Brésil, avec cinq titres masculins : 1958, 1962, 1970, 1994 et 2002. Le quiz demande aussi le joueur le plus apparu en Coupe du monde — Lothar Matthäus, 25 matchs — et les deux pays qui se sont le plus rencontrés en finale : l'Argentine et l'Allemagne, trois fois."
+        ],
+        [
+          "Pourquoi le Bayern apparaît-il dans un quiz de football ?",
+          "Parce que le quiz couvre aussi le football de clubs. Le Bayern Munich a battu le Paris Saint-Germain 1-0 en finale de la Ligue des champions 2020, et la Premier League anglaise est largement tenue pour le championnat le plus fort et le plus riche du monde."
+        ]
+      ],
+      "title": "Quiz football : règles, Coupe du monde et records — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le football : onze joueurs, cartons rouges, Coupe du monde, Brésil, la finale 2020 et la FIFA. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "体育测验",
+      "crumb": "足球",
+      "h1": "足球测验：规则、世界杯与纪录",
+      "intro": [
+        "足球是世界上最受欢迎的运动，这份测验既考让它运转的规则，也考写下它历史的纪录。每队十一名球员，球大约有人头那么大，最多五次换人，一张红牌让球员彻底离场——基础部分并不难，之后题目才逐渐具体起来。",
+        "接着是故事：巴西的五座世界杯冠军、洛塔尔·马特乌斯的 25 场世界杯出场、阿根廷与德国之间的三次决赛、拜仁慕尼黑在 2020 年欧冠决赛 1 比 0 击败巴黎圣日耳曼。测验里还会出现“美丽的运动”这一说法，以及管理机构 FIFA。",
+        "每题都有一行解释，完整答案就在游戏下方。不用账号，没有计时，也不限尝试次数——先玩一遍看看十五题里会多少，再玩一遍把漏掉的学会。不管叫 football 还是 soccer，题目都一样，答案也一样。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "测验清楚分成规则与传奇两半。规则题问球员人数、进球怎样才算、红牌意味着什么、如今允许的五次换人以及球的大小；其余则看向赛事与定义赛事的人。",
+        "行话也在考查之列：倒钩射门、“美丽的运动”、绰号 Les Bleus 的球队，以及一个名字用法语书写的管理机构。好几个答案是数字——11、5、25、五座世界杯——容易核对，也难忘记。"
+      ],
+      "covers": [
+        "基础：含门将在内的十一名球员、球整体越过门线才算进球，以及大约人头大小的 5 号球",
+        "规则：红牌罚下、最多五次换人，以及倒钩射门",
+        "世界杯：巴西的五次夺冠、马特乌斯的 25 场出场，以及三次阿根廷对德国的决赛",
+        "俱乐部与欧洲：英格兰超级联赛，以及拜仁在 2020 年决赛 1 比 0 战胜巴黎圣日耳曼",
+        "词语与机构：“美丽的运动”、法国队的绰号 Les Bleus，以及管理机构 FIFA"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验讲的是足球还是 soccer？",
+          "两个词指的是同一项运动。题目里用“soccer”是为了不产生歧义，但测验也会问到国际足球联合会（FIFA），以及绰号 Les Bleus 的法国队。"
+        ],
+        [
+          "允许换几次人？",
+          "在 FIFA 世界杯比赛中每队最多五次。这条规则在新冠疫情期间由三次临时扩大到五次，如今对采用它的赛事已是永久规定，不过全场只允许三次换人时机。"
+        ],
+        [
+          "哪个国家夺冠最多？",
+          "巴西，男足五夺世界杯：1958、1962、1970、1994、2002。测验还问到世界杯出场最多的球员——洛塔尔·马特乌斯，25 场——以及在决赛中相遇最多的两支球队：阿根廷与德国，三次。"
+        ],
+        [
+          "足球测验里为什么会有拜仁？",
+          "因为测验也覆盖俱乐部足球。拜仁慕尼黑在 2020 年欧冠决赛中 1 比 0 击败巴黎圣日耳曼，而英格兰超级联赛被普遍视为实力最强、财力最雄厚的联赛。"
+        ]
+      ],
+      "title": "足球测验：规则、世界杯与纪录 — {n} 道题附答案",
+      "desc": "{n} 道足球题：十一名球员、红牌、世界杯、巴西、2020 年决赛与 FIFA，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "スポーツクイズ",
+      "crumb": "サッカー",
+      "h1": "サッカークイズ：ルール・W杯・記録",
+      "intro": [
+        "サッカーは世界で最も人気のあるスポーツであり、このクイズはそれを成り立たせるルールと、歴史を刻んだ記録の両方を扱います。1チーム11人、人間の頭ほどの大きさのボール、5人の交代、選手を永久に退場させるレッドカード。基本はシンプルで、そこから問いが具体的になっていきます。",
+        "そこから物語へ進みます。ブラジルのワールドカップ5回優勝、ロタール・マテウスのW杯出場25試合、アルゼンチンとドイツの3度の決勝、2020年チャンピオンズリーグ決勝でのバイエルン・ミュンヘンのパリ・サンジェルマンに対する1-0。あだ名「美しきゲーム」や、統括団体FIFAも登場します。",
+        "どの解答にも一行の解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、挑戦回数も無制限。まず一度解いて十五問のうち何問分かるか確かめ、もう一度解いて間違えたところを覚えてください。フットボールと呼んでもサッカーと呼んでも、問題は同じ、答えも同じです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "クイズはルールと伝説にきれいに分かれます。ルールの問題は選手数、ゴールが認められる条件、レッドカードの意味、現在認められている5人の交代、ボールの大きさを扱い、残りは大会とそれを形づくる人々を見ます。",
+        "言葉も試されます。オーバーヘッドキック、「美しきゲーム」、Les Bleus と呼ばれるチーム、そしてフランス語の名を持つ統括団体。答えのいくつかは数字——11、5、25、5回の優勝——で、確かめやすく忘れにくいものです。"
+      ],
+      "covers": [
+        "基本：GKを含む11人、ボールがラインを完全に越えればゴール、人間の頭ほどの大きさの5号球",
+        "ルール：退場となるレッドカード、最大5人の交代、オーバーヘッドキック",
+        "ワールドカップ：ブラジルの5回優勝、マテウスの25試合出場、アルゼンチン対ドイツの3度の決勝",
+        "クラブとヨーロッパ：イングランドのプレミアリーグ、2020年決勝でのバイエルンのパリ・サンジェルマンに対する1-0",
+        "言葉と団体：「美しきゲーム」、フランスのあだ名 Les Bleus、統括団体FIFA"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "サッカーとフットボール、どちらのクイズですか？",
+          "どちらも同じ競技を指します。問題文では誤解を避けるため「サッカー」としていますが、クイズでは国際サッカー連盟（FIFA）や、Les Bleus とあだ名されるフランス代表も問います。"
+        ],
+        [
+          "交代は何人まで認められますか？",
+          "FIFAワールドカップの試合では1チーム最大5人です。この規則は新型コロナウイルスの感染拡大中に3人から5人へ一時的に広げられ、採用する大会では現在は恒久的なものとなりましたが、交代を行える停止は3回までです。"
+        ],
+        [
+          "ワールドカップで最も多く優勝した国は？",
+          "ブラジルで、男子は5回の優勝です。1958年、1962年、1970年、1994年、2002年。クイズではW杯出場最多の選手——ロタール・マテウス、25試合——や、決勝で最も多く対戦した二国、アルゼンチンとドイツ（3回）も問います。"
+        ],
+        [
+          "なぜサッカーのクイズにバイエルンが出るのですか？",
+          "クイズがクラブサッカーも扱うからです。バイエルン・ミュンヘンは2020年のUEFAチャンピオンズリーグ決勝でパリ・サンジェルマンを1-0で下し、イングランドのプレミアリーグは世界で最も強く豊かなリーグと広く見なされています。"
+        ]
+      ],
+      "title": "サッカークイズ：ルール・W杯・記録 — {n}問・解答付き",
+      "desc": "11人制、レッドカード、ワールドカップ、ブラジル、2020年の決勝、FIFAなど、サッカーの{n}問。すべて解説つき。"
+    }
+  }
+}

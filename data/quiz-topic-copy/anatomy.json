@@ -1,0 +1,263 @@
+{
+  "slug": "anatomy",
+  "copy": {
+    "en": {
+      "eyebrow": "Anatomy quiz",
+      "crumb": "Anatomy & biology",
+      "h1": "Anatomy Quiz",
+      "intro": [
+        "The human body is a machine of roughly 206 bones, a four-chambered heart and a brain that splits the work between thinking and balance. This quiz's fifteen questions look inside it — the masseter that can bite with the force of tens of kilograms, the cerebellum behind your poise, hemoglobin carrying oxygen — and then step outside the human entirely, to a turtle, an insect and a plant.",
+        "You will name the hard upper shell of a turtle (the carapace, with the plastron underneath), count an insect's six legs, find the cochlea in the inner ear and the islets of Langerhans in the pancreas, and locate the highest density of sweat glands on the palms. The plant questions are a reminder that roots and stomata do the same jobs — absorbing and exchanging — for a different kind of body.",
+        "Every answer comes with a short explanation, and the complete answer key sits below the game. There is no account, no timer and no limit on retries: play once for the score, then again to learn why babies have around 270 bones and adults 206. A few questions are deliberately close pairs, so read each one carefully before you choose an option."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The core is human anatomy: how many chambers the heart has, how many bones an adult carries, which part of the brain handles balance, what hemoglobin does, where sweat glands are densest and where the neurons are concentrated. Several questions ask for a name rather than a number.",
+        "The rest widen the frame. An insect and a turtle bring comparative anatomy, while roots and stomata bring botany, so the quiz tests whether you can tell which body — animal, plant, human — an organ or cell belongs to."
+      ],
+      "covers": [
+        "The heart: four chambers and the pump that moves blood",
+        "Bones and muscles: 206 in an adult, about 270 at birth, and the masseter, the strongest muscle relative to its size",
+        "The brain and the senses: the cerebellum for balance, the cerebrum and its neurons, the cochlea for hearing",
+        "Body chemistry: hemoglobin carrying oxygen, the islets of Langerhans in the pancreas, sweat glands on the palms",
+        "Beyond the human body: an insect's 6 legs, a turtle's carapace, roots, and stomata for gas exchange"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "How many bones does an adult have?",
+          "206. Babies are born with about 270, and many of those fuse together as they grow."
+        ],
+        [
+          "Which part of the brain controls balance?",
+          "The cerebellum, which handles motor control, coordination and balance. The cerebrum, the largest part, holds the highest number of neurons."
+        ],
+        [
+          "Why is there a turtle and a plant in an anatomy quiz?",
+          "Because the quiz compares body plans. An insect has six legs, a turtle's hard upper shell is the carapace, and a plant's roots absorb water and nutrients while stomata handle gas exchange."
+        ],
+        [
+          "Which muscle is the strongest relative to its size?",
+          "The masseter, the jaw muscle, which can exert a force of up to 72 kg on a single molar."
+        ]
+      ],
+      "title": "Anatomy Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question anatomy quiz: the heart, 206 bones, the cerebellum, hemoglobin, sweat glands, a turtle's carapace and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Anatomie-Quiz",
+      "crumb": "Anatomie & Biologie",
+      "h1": "Anatomie-Quiz",
+      "intro": [
+        "Der menschliche Körper ist eine Maschine aus rund 206 Knochen, einem Herzen mit vier Kammern und einem Gehirn, das die Arbeit zwischen Denken und Gleichgewicht aufteilt. Die fünfzehn Fragen dieses Quiz schauen hinein — der Masseter, der mit der Kraft von Dutzenden Kilogramm zubeißt, das Kleinhirn hinter Ihrer Haltung, Hämoglobin als Sauerstofftransporteur — und treten dann ganz aus dem Menschen heraus, zu einer Schildkröte, einem Insekt und einer Pflanze.",
+        "Sie benennen den harten oberen Panzer einer Schildkröte (den Carapax, darunter das Plastron), zählen die sechs Beine eines Insekts, finden die Cochlea im Innenohr und die Langerhans-Inseln in der Bauchspeicheldrüse und suchen die dichteste Schweißdrüsenverteilung an den Handflächen. Die Pflanzenfragen erinnern daran, dass Wurzeln und Spaltöffnungen dieselben Aufgaben — aufnehmen und austauschen — für einen anderen Körper erfüllen.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, die vollständige Auflösung steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche: spielen Sie einmal auf Punkte, dann noch einmal, um zu lernen, warum Babys etwa 270 Knochen haben und Erwachsene 206. Einige Fragen sind bewusst nahe Paare — lesen Sie jede genau, bevor Sie wählen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Im Kern steht die menschliche Anatomie: wie viele Kammern das Herz hat, wie viele Knochen ein Erwachsener besitzt, welcher Hirnteil das Gleichgewicht steuert, was Hämoglobin tut, wo die Schweißdrüsen am dichtesten sitzen und wo sich die Neuronen ballen. Mehrere Fragen verlangen einen Namen statt einer Zahl.",
+        "Der Rest weitet den Rahmen. Ein Insekt und eine Schildkröte bringen vergleichende Anatomie, Wurzeln und Spaltöffnungen die Botanik — das Quiz prüft, ob Sie erkennen, zu welchem Körper — Tier, Pflanze, Mensch — ein Organ oder eine Zelle gehört."
+      ],
+      "covers": [
+        "Das Herz: vier Kammern und die Pumpe, die Blut bewegt",
+        "Knochen und Muskeln: 206 beim Erwachsenen, etwa 270 bei der Geburt, und der Masseter als stärkster Muskel im Verhältnis zu seiner Größe",
+        "Gehirn und Sinne: Kleinhirn für Gleichgewicht, Großhirn und seine Neuronen, Cochlea für das Hören",
+        "Körperchemie: Hämoglobin als Sauerstofftransporteur, die Langerhans-Inseln in der Bauchspeicheldrüse, Schweißdrüsen an den Handflächen",
+        "Jenseits des menschlichen Körpers: sechs Beine beim Insekt, der Carapax der Schildkröte, Wurzeln und Spaltöffnungen für den Gasaustausch"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Wie viele Knochen hat ein Erwachsener?",
+          "206. Babys kommen mit etwa 270 zur Welt, und viele davon verwachsen im Wachstum miteinander."
+        ],
+        [
+          "Welcher Teil des Gehirns steuert das Gleichgewicht?",
+          "Das Kleinhirn, zuständig für Motorik, Koordination und Gleichgewicht. Das Großhirn, der größte Teil, enthält die meisten Neuronen."
+        ],
+        [
+          "Warum kommen eine Schildkröte und eine Pflanze im Anatomie-Quiz vor?",
+          "Weil das Quiz Baupläne vergleicht. Ein Insekt hat sechs Beine, der harte obere Panzer der Schildkröte ist der Carapax, und bei Pflanzen nehmen Wurzeln Wasser und Nährstoffe auf, während Spaltöffnungen den Gasaustausch regeln."
+        ],
+        [
+          "Welcher Muskel ist im Verhältnis zu seiner Größe am stärksten?",
+          "Der Masseter, der Kaumuskel; er kann auf einen einzelnen Backenzahn eine Kraft von bis zu 72 kg ausüben."
+        ]
+      ],
+      "title": "Anatomie-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Anatomie: Herz, 206 Knochen, Kleinhirn, Hämoglobin, Schweißdrüsen, Schildkrötenpanzer und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de anatomía",
+      "crumb": "Anatomía y biología",
+      "h1": "Quiz de anatomía",
+      "intro": [
+        "El cuerpo humano es una máquina de unos 206 huesos, un corazón de cuatro cámaras y un cerebro que reparte el trabajo entre pensar y mantener el equilibrio. Las quince preguntas de este quiz miran hacia dentro —el masetero, que muerde con la fuerza de decenas de kilos; el cerebelo, detrás de tu postura; la hemoglobina, que transporta oxígeno— y luego salen del ser humano por completo, hacia una tortuga, un insecto y una planta.",
+        "Nombrarás el carapacho duro de una tortuga (con el plastrón por debajo), contarás las seis patas de un insecto, encontrarás la cóclea en el oído interno y los islotes de Langerhans en el páncreas, y situarás la mayor densidad de glándulas sudoríparas en las palmas. Las preguntas de plantas recuerdan que raíces y estomas cumplen las mismas tareas —absorber e intercambiar— en otro tipo de cuerpo.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para entender por qué los bebés tienen unos 270 huesos y los adultos 206. Algunas preguntas son parejas muy próximas, así que lee cada una con calma antes de elegir."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El núcleo es la anatomía humana: cuántas cámaras tiene el corazón, cuántos huesos carga un adulto, qué parte del cerebro gobierna el equilibrio, qué hace la hemoglobina, dónde se concentran más las glándulas sudoríparas y dónde las neuronas. Varias preguntas piden un nombre, no un número.",
+        "El resto amplía el marco. Un insecto y una tortuga aportan anatomía comparada; las raíces y los estomas, botánica. El quiz comprueba si sabes a qué cuerpo —animal, planta, humano— pertenece un órgano o una célula."
+      ],
+      "covers": [
+        "El corazón: cuatro cámaras y la bomba que mueve la sangre",
+        "Huesos y músculos: 206 en el adulto, unos 270 al nacer, y el masetero como el músculo más fuerte en relación con su tamaño",
+        "Cerebro y sentidos: el cerebelo para el equilibrio, el cerebro y sus neuronas, la cóclea para la audición",
+        "Química del cuerpo: la hemoglobina que transporta oxígeno, los islotes de Langerhans en el páncreas, las glándulas sudoríparas de las palmas",
+        "Más allá del cuerpo humano: seis patas del insecto, el carapacho de la tortuga, las raíces y los estomas para el intercambio de gases"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Cuántos huesos tiene un adulto?",
+          "206. Los bebés nacen con unos 270 y muchos de ellos se fusionan a medida que crecen."
+        ],
+        [
+          "¿Qué parte del cerebro controla el equilibrio?",
+          "El cerebelo, encargado del control motor, la coordinación y el equilibrio. El cerebro, la parte más grande, concentra el mayor número de neuronas."
+        ],
+        [
+          "¿Por qué aparecen una tortuga y una planta en un quiz de anatomía?",
+          "Porque el quiz compara planos corporales. Un insecto tiene seis patas, la parte dura superior de la tortuga es el carapacho, y en las plantas las raíces absorben agua y nutrientes mientras los estomas regulan el intercambio de gases."
+        ],
+        [
+          "¿Qué músculo es el más fuerte en relación con su tamaño?",
+          "El masetero, el músculo de la mandíbula, que puede ejercer una fuerza de hasta 72 kg sobre un solo molar."
+        ]
+      ],
+      "title": "Quiz de anatomía — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de anatomía: corazón, 206 huesos, cerebelo, hemoglobina, glándulas sudoríparas, carapacho de tortuga y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz d'anatomie",
+      "crumb": "Anatomie et biologie",
+      "h1": "Quiz d'anatomie",
+      "intro": [
+        "Le corps humain est une machine d'environ 206 os, d'un cœur à quatre cavités et d'un cerveau qui partage le travail entre penser et tenir debout. Les quinze questions de ce quiz regardent à l'intérieur — le masséter, qui mord avec la force de dizaines de kilos ; le cervelet, derrière votre équilibre ; l'hémoglobine, qui transporte l'oxygène — puis sortent tout à fait de l'humain, vers une tortue, un insecte et une plante.",
+        "Vous nommerez la carapace dure d'une tortue (le plastron se trouve dessous), compterez les six pattes d'un insecte, trouverez la cochlée dans l'oreille interne et les îlots de Langerhans dans le pancréas, et situerez la plus forte densité de glandes sudoripares sur les paumes. Les questions de botanique rappellent que racines et stomates remplissent les mêmes fonctions — absorber et échanger — pour un autre type de corps.",
+        "Chaque réponse s'accompagne d'une brève explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour comprendre pourquoi les bébés ont environ 270 os et les adultes 206. Quelques questions forment des paires très proches : lisez chacune attentivement avant de répondre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Le cœur du sujet est l'anatomie humaine : combien de cavités compte le cœur, combien d'os porte un adulte, quelle partie du cerveau gouverne l'équilibre, ce que fait l'hémoglobine, où les glandes sudoripares sont les plus denses et où se concentrent les neurones. Plusieurs questions demandent un nom plutôt qu'un nombre.",
+        "Le reste élargit le cadre. Un insecte et une tortue apportent l'anatomie comparée ; les racines et les stomates, la botanique. Le quiz vérifie si vous savez à quel corps — animal, plante, humain — appartient un organe ou une cellule."
+      ],
+      "covers": [
+        "Le cœur : quatre cavités et la pompe qui fait circuler le sang",
+        "Os et muscles : 206 chez l'adulte, environ 270 à la naissance, et le masséter, muscle le plus puissant par rapport à sa taille",
+        "Cerveau et sens : le cervelet pour l'équilibre, le cerveau et ses neurones, la cochlée pour l'ouïe",
+        "Chimie du corps : l'hémoglobine qui transporte l'oxygène, les îlots de Langerhans dans le pancréas, les glandes sudoripares des paumes",
+        "Au-delà du corps humain : les six pattes de l'insecte, la carapace de la tortue, les racines et les stomates pour les échanges gazeux"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Combien d'os compte un adulte ?",
+          "206. Les bébés naissent avec environ 270 os, dont beaucoup fusionnent en grandissant."
+        ],
+        [
+          "Quelle partie du cerveau contrôle l'équilibre ?",
+          "Le cervelet, chargé du contrôle moteur, de la coordination et de l'équilibre. Le cerveau, la plus grande partie, concentre le plus grand nombre de neurones."
+        ],
+        [
+          "Pourquoi une tortue et une plante dans un quiz d'anatomie ?",
+          "Parce que le quiz compare les plans corporels. Un insecte a six pattes, la partie dure supérieure de la tortue est la carapace, et chez les plantes les racines absorbent l'eau et les nutriments tandis que les stomates régulent les échanges gazeux."
+        ],
+        [
+          "Quel muscle est le plus puissant par rapport à sa taille ?",
+          "Le masséter, le muscle de la mâchoire, qui peut exercer une force allant jusqu'à 72 kg sur une seule molaire."
+        ]
+      ],
+      "title": "Quiz d'anatomie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions d'anatomie : cœur, 206 os, cervelet, hémoglobine, glandes sudoripares, carapace de tortue et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "解剖测验",
+      "crumb": "解剖与生物",
+      "h1": "解剖测验",
+      "intro": [
+        "人体是一台由约 206 块骨头、四腔心脏和一个把思考与平衡分工的大脑组成的机器。这份测验的十五道题先向内看——能咬出数十公斤力气的咬肌、掌管平衡的小脑、运送氧气的血红蛋白——然后再完全走出人体，去看看一只乌龟、一只昆虫和一株植物。",
+        "你要说出乌龟坚硬的上壳（下壳叫腹甲），数出昆虫的六条腿，在内耳里找到耳蜗、在胰腺里找到胰岛，并指出汗腺密度最高处在手掌。植物题则提醒你：根与气孔在为另一种身体做同样的事——吸收与交换。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——先答一遍看分数，再答一遍弄明白为什么婴儿约有 270 块骨头而成人是 206 块。有几道题是刻意安排的相近题对，选之前请仔细读题。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "核心是人体解剖：心脏有几腔、成人有多少块骨头、大脑哪部分管平衡、血红蛋白做什么、汗腺在哪里最密、神经元集中在哪里。有几道题要的是名称，而不是数字。",
+        "其余题目拓宽了视野。昆虫与乌龟带来比较解剖，根与气孔带来植物学——测验要看你能否判断某个器官或细胞属于哪种身体：动物、植物还是人体。"
+      ],
+      "covers": [
+        "心脏：四腔与推动血液循环的泵",
+        "骨头与肌肉：成人 206 块、出生时约 270 块，以及按比例最强的咬肌",
+        "大脑与感官：管平衡的小脑、拥有神经元的大脑、负责听觉的耳蜗",
+        "体内的化学：运送氧气的血红蛋白、胰腺中的胰岛、手掌上的汗腺",
+        "人体之外：昆虫的六条腿、乌龟的背甲、负责吸收的根与负责气体交换的气孔"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "成人有多少块骨头？",
+          "206 块。婴儿出生时约有 270 块，其中许多在成长过程中彼此融合。"
+        ],
+        [
+          "大脑的哪一部分控制平衡？",
+          "小脑，负责运动控制、协调与平衡。大脑是最大的部分，所含神经元最多。"
+        ],
+        [
+          "解剖测验里为什么会有乌龟和植物？",
+          "因为测验在比较不同的身体构造。昆虫有六条腿，乌龟坚硬的上壳叫背甲；在植物中，根吸收水分与养分，气孔调节气体交换。"
+        ],
+        [
+          "按比例最强的肌肉是哪一块？",
+          "咬肌，也就是下颌肌，对单颗磨牙可施加高达 72 公斤的力。"
+        ]
+      ],
+      "title": "解剖测验 — {n} 道题附答案",
+      "desc": "{n} 道解剖题：心脏、206 块骨头、小脑、血红蛋白、汗腺、乌龟背甲等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "解剖クイズ",
+      "crumb": "解剖と生物",
+      "h1": "解剖クイズ",
+      "intro": [
+        "人体は、およそ206の骨と四つの部屋をもつ心臓、そして考えることとバランスを分担する脳からなる機械です。このクイズの十五問は、まず内側をのぞきます。数十キロの力で噛む咬筋、姿勢を支える小脳、酸素を運ぶヘモグロビン。そして人間の外へ出て、カメ、昆虫、植物へと向かいます。",
+        "カメの硬い上側の甲（下側は腹甲）を名づけ、昆虫の六本の脚を数え、内耳の蝸牛と膵臓のランゲルハンス島を見つけ、汗腺が最も密なのは手のひらだと指摘します。植物の問題は、根と気孔が別の体のために同じ仕事——吸収と交換——をしていることを思い出させます。",
+        "すべての解答に短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限なし。一度目は得点を、二度目は、なぜ赤ちゃんが約270の骨で生まれ、大人が206なのかを学ぶために。よく似た対になる問題もあるので、選ぶ前にしっかり読みましょう。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "中心にあるのは人体解剖です。心臓の部屋の数、大人の骨の数、平衡をつかさどる脳の部分、ヘモグロビンの働き、汗腺が最も密な場所、ニューロンが集中する場所。数をではなく名を尋ねる問題もいくつかあります。",
+        "残りは枠を広げます。昆虫とカメは比較解剖を、根と気孔は植物学を連れてきます。ある器官や細胞がどの体——動物、植物、人間——に属するかを見分けられるかが試されます。"
+      ],
+      "covers": [
+        "心臓——四つの部屋と血液を送り出すポンプ",
+        "骨と筋肉——大人は206、誕生時は約270、そして大きさの割に最も強い咬筋",
+        "脳と感覚——平衡をつかさどる小脳、ニューロンを抱える大脳、聴覚の蝸牛",
+        "体の化学——酸素を運ぶヘモグロビン、膵臓のランゲルハンス島、手のひらの汗腺",
+        "人体の外へ——昆虫の六本の脚、カメの背甲、水を吸う根とガス交換を担う気孔"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "大人の骨はいくつありますか？",
+          "206です。赤ちゃんは約270の骨で生まれ、その多くが成長のなかで癒合します。"
+        ],
+        [
+          "脳のどの部分が平衡を制御しますか？",
+          "小脳です。運動の制御、協調、平衡を担います。最も大きい部分である大脳には、最も多くのニューロンがあります。"
+        ],
+        [
+          "なぜ解剖クイズにカメや植物が出るのですか？",
+          "体の設計を比べているからです。昆虫には六本の脚があり、カメの硬い上側の甲は背甲です。植物では根が水と養分を吸収し、気孔がガス交換を調節します。"
+        ],
+        [
+          "大きさの割に最も強い筋肉はどれですか？",
+          "咬筋、つまりあごの筋肉で、一本の奥歯に最大72キロの力をかけることができます。"
+        ]
+      ],
+      "title": "解剖クイズ — {n}問・解答付き",
+      "desc": "心臓、206の骨、小脳、ヘモグロビン、汗腺、カメの甲など解剖{n}問。すべて解説つき。"
+    }
+  }
+}

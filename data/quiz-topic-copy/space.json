@@ -1,0 +1,263 @@
+{
+  "slug": "space",
+  "copy": {
+    "en": {
+      "eyebrow": "Space quiz",
+      "crumb": "Space & astronomy",
+      "h1": "Space Quiz",
+      "intro": [
+        "Space is closer than it looks and far larger than it feels: a star at the centre of our neighbourhood, a year that takes 365.25 days, and a sky where hydrogen fills roughly three quarters of all ordinary matter. This quiz covers fifteen questions about the solar system, spaceflight and a few human records, from Mercury's closeness to the Sun to the fastest object we have ever built.",
+        "You will climb Olympus Mons on Mars, count Saturn's nine main rings and its confirmed moons, look into Jupiter's Great Red Spot and explain the Red Planet's rusty surface. Then the human history: Yuri Gagarin in 1961, Apollo 11 and Neil Armstrong in 1969, Valeri Polyakov's 437 days aboard the Mir station, and a handheld Game Boy running Tetris in orbit in 1993.",
+        "Every answer comes with a short explanation, and the full key sits below the game. No account, no timer, no limit on retries — play once for a score and again to remember which planet is closest to the Sun. One question asks for a speed of about 690,000 km/h; you do not need to calculate it, only to recognise the Parker Solar Probe."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The first half is a tour of the neighbourhood: the Sun as our nearest star, Earth's 365.25-day orbit and its leap days, Mercury, Mars with Olympus Mons, Saturn's rings and moon count, and Jupiter's Great Red Spot. The second half turns to people and machines.",
+        "That second thread runs from Gagarin and Apollo 11 to the records that still stand — Polyakov's uninterrupted stay in orbit and the Parker Solar Probe's speed — with room for a lighter note about cosmonauts and a handheld console."
+      ],
+      "covers": [
+        "The Sun and Earth: nearest star, 365.25-day orbit and the leap day every four years",
+        "The planets: Mercury closest to the Sun, Mars and Olympus Mons, Saturn's 9 main rings and moon count, Jupiter's Great Red Spot",
+        "Hydrogen: the most abundant element in the universe, about 75% of ordinary matter",
+        "Milestones: Yuri Gagarin in 1961, Apollo 11 and Neil Armstrong in 1969",
+        "Records: Valeri Polyakov's 437 days on Mir, the Parker Solar Probe at about 690,000 km/h, and Game Boy Tetris in orbit"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why does a year have 365.25 days?",
+          "Because that is roughly how long Earth takes to orbit the Sun once. The quarter-day adds up, which is why we add a leap day every four years."
+        ],
+        [
+          "How many rings does Saturn have?",
+          "The quiz counts nine main rings, though many smaller sub-rings exist within them; they are made mostly of ice and rock particles. Saturn also has the most confirmed moons, over 140."
+        ],
+        [
+          "Who was the first person on the Moon?",
+          "Neil Armstrong, on 20 July 1969, as part of NASA's Apollo 11 mission. The first human in space, eight years earlier, was Yuri Gagarin of the Soviet Union."
+        ],
+        [
+          "What is the fastest speed recorded for a human-made object?",
+          "About 690,000 km/h, reached by the Parker Solar Probe during a close pass of the Sun. It is the fastest any human-made object has travelled."
+        ]
+      ],
+      "title": "Space Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question space quiz: planets, Saturn's rings, Olympus Mons, Apollo 11, Gagarin, the Parker Solar Probe and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Weltraum-Quiz",
+      "crumb": "Weltraum & Astronomie",
+      "h1": "Weltraum-Quiz",
+      "intro": [
+        "Der Weltraum ist näher, als er aussieht, und größer, als er sich anfühlt: ein Stern im Zentrum unserer Nachbarschaft, ein Jahr von 365,25 Tagen und ein Himmel, in dem Wasserstoff rund drei Viertel aller gewöhnlichen Materie stellt. Dieses Quiz stellt fünfzehn Fragen zum Sonnensystem, zur Raumfahrt und zu ein paar menschlichen Rekorden, von Merkurs Nähe zur Sonne bis zum schnellsten Objekt, das wir je gebaut haben.",
+        "Sie steigen auf den Olympus Mons auf dem Mars, zählen Saturns neun Hauptringe und seine bestätigten Monde, blicken in Jupiters Großen Roten Fleck und erklären die rostige Oberfläche des Roten Planeten. Dann die Geschichte: Juri Gagarin 1961, Apollo 11 1969, Waleri Poljakows 437 Tage an Bord der Mir und ein Game Boy mit Tetris im Orbit 1993.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, die vollständige Auflösung steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — spielen Sie einmal auf Punkte und noch einmal, um sich zu merken, welcher Planet der Sonne am nächsten ist. Eine Frage fragt nach etwa 690.000 km/h; rechnen müssen Sie nicht, nur die Parker Solar Probe erkennen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die erste Hälfte ist ein Rundgang durch die Nachbarschaft: die Sonne als nächster Stern, Erdbahn von 365,25 Tagen und Schalttage, Merkur, Mars mit Olympus Mons, Saturns Ringe und Monde, Jupiters Großer Roter Fleck. Die zweite Hälfte wendet sich Menschen und Maschinen zu.",
+        "Dieser zweite Faden reicht von Gagarin und Apollo 11 bis zu den Rekorden, die noch gelten — Poljakows ununterbrochener Aufenthalt im Orbit und die Geschwindigkeit der Parker Solar Probe —, mit Platz für eine leichtere Note über Kosmonauten und eine Handspielkonsole."
+      ],
+      "covers": [
+        "Sonne und Erde: nächster Stern, 365,25-Tage-Bahn und der Schalttag alle vier Jahre",
+        "Die Planeten: Merkur am nächsten zur Sonne, Mars und Olympus Mons, Saturns 9 Hauptringe und Monde, Jupiters Großer Roter Fleck",
+        "Wasserstoff: das häufigste Element im Universum, rund 75 % der gewöhnlichen Materie",
+        "Meilensteine: Juri Gagarin 1961, Apollo 11 und Neil Armstrong 1969",
+        "Rekorde: Waleri Poljakows 437 Tage auf der Mir, die Parker Solar Probe mit rund 690.000 km/h und Game Boy Tetris im Orbit"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum hat ein Jahr 365,25 Tage?",
+          "Weil die Erde etwa so lange für einen Umlauf um die Sonne braucht. Der Vierteltag summiert sich, deshalb fügen wir alle vier Jahre einen Schalttag ein."
+        ],
+        [
+          "Wie viele Ringe hat Saturn?",
+          "Das Quiz zählt neun Hauptringe, obwohl es innerhalb davon viele kleinere Unterringe gibt; sie bestehen überwiegend aus Eis- und Gesteinspartikeln. Saturn hat außerdem die meisten bestätigten Monde, über 140."
+        ],
+        [
+          "Wer betrat als Erster den Mond?",
+          "Neil Armstrong am 20. Juli 1969 im Rahmen der NASA-Mission Apollo 11. Der erste Mensch im Weltraum, acht Jahre zuvor, war Juri Gagarin aus der Sowjetunion."
+        ],
+        [
+          "Welche Geschwindigkeit erreichte ein von Menschen gebautes Objekt?",
+          "Etwa 690.000 km/h, gemessen an der Parker Solar Probe bei einem nahen Vorbeiflug an der Sonne. Sie ist das schnellste Objekt, das je von Menschenhand gebaut wurde."
+        ]
+      ],
+      "title": "Weltraum-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Weltraum: Planeten, Saturns Ringe, Olympus Mons, Apollo 11, Gagarin, die Parker Solar Probe und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz del espacio",
+      "crumb": "Espacio y astronomía",
+      "h1": "Quiz del espacio",
+      "intro": [
+        "El espacio está más cerca de lo que parece y es más grande de lo que se siente: una estrella en el centro de nuestro barrio, un año de 365,25 días y un cielo donde el hidrógeno forma cerca de tres cuartas partes de toda la materia ordinaria. Este quiz reúne quince preguntas sobre el sistema solar, los vuelos espaciales y algunos récords humanos, de la cercanía de Mercurio al Sol hasta el objeto más rápido que hemos construido.",
+        "Subirás al monte Olimpo en Marte, contarás los nueve anillos principales de Saturno y sus lunas confirmadas, mirarás la Gran Mancha Roja de Júpiter y explicarás la superficie oxidada del planeta rojo. Después, la historia: Yuri Gagarin en 1961, el Apolo 11 en 1969, los 437 días de Valeri Polyakov a bordo de la Mir y un Game Boy con Tetris en órbita en 1993.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para recordar qué planeta está más cerca del Sol. Una pregunta pide unos 690.000 km/h; no hace falta calcularlo, solo reconocer a la sonda Parker Solar Probe."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "La primera mitad es un paseo por el vecindario: el Sol como estrella más cercana, la órbita de 365,25 días y los años bisiestos, Mercurio, Marte con el monte Olimpo, los anillos y las lunas de Saturno y la Gran Mancha Roja de Júpiter. La segunda mitad gira hacia las personas y las máquinas.",
+        "Ese segundo hilo va de Gagarin y el Apolo 11 a los récords que aún se mantienen —la estancia ininterrumpida de Polyakov en órbita y la velocidad de la Parker Solar Probe—, con espacio para una nota más ligera sobre cosmonautas y una consola portátil."
+      ],
+      "covers": [
+        "El Sol y la Tierra: estrella más cercana, órbita de 365,25 días y año bisiesto cada cuatro",
+        "Los planetas: Mercurio junto al Sol, Marte y el monte Olimpo, los 9 anillos principales y las lunas de Saturno, la Gran Mancha Roja de Júpiter",
+        "El hidrógeno: el elemento más abundante del universo, cerca del 75 % de la materia ordinaria",
+        "Hitos: Yuri Gagarin en 1961, el Apolo 11 y Neil Armstrong en 1969",
+        "Récords: los 437 días de Valeri Polyakov en la Mir, la Parker Solar Probe a unos 690.000 km/h y el Game Boy con Tetris en órbita"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué el año tiene 365,25 días?",
+          "Porque es más o menos lo que tarda la Tierra en dar una vuelta al Sol. Ese cuarto de día se acumula, y por eso añadimos un día bisiesto cada cuatro años."
+        ],
+        [
+          "¿Cuántos anillos tiene Saturno?",
+          "El quiz cuenta nueve anillos principales, aunque dentro hay muchos subanillos más pequeños; están formados sobre todo por partículas de hielo y roca. Saturno también tiene más lunas confirmadas, más de 140."
+        ],
+        [
+          "¿Quién pisó la Luna primero?",
+          "Neil Armstrong, el 20 de julio de 1969, en la misión Apolo 11 de la NASA. El primer ser humano en el espacio, ocho años antes, fue Yuri Gagarin, de la Unión Soviética."
+        ],
+        [
+          "¿Cuál es la velocidad más alta registrada de un objeto fabricado por el ser humano?",
+          "Unos 690.000 km/h, alcanzados por la sonda Parker Solar Probe durante un paso cercano al Sol. Es la velocidad más alta a la que ha viajado un objeto construido por personas."
+        ]
+      ],
+      "title": "Quiz del espacio — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas del espacio: planetas, anillos de Saturno, monte Olimpo, Apolo 11, Gagarin, Parker Solar Probe y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de l'espace",
+      "crumb": "Espace et astronomie",
+      "h1": "Quiz de l'espace",
+      "intro": [
+        "L'espace est plus proche qu'il n'y paraît et plus vaste qu'on ne le sent : une étoile au centre de notre voisinage, une année de 365,25 jours et un ciel où l'hydrogène représente environ les trois quarts de toute la matière ordinaire. Ce quiz réunit quinze questions sur le système solaire, les vols spatiaux et quelques records humains, de la proximité de Mercure au Soleil à l'objet le plus rapide que nous ayons construit.",
+        "Vous gravirez l'Olympus Mons sur Mars, compterez les neuf anneaux principaux de Saturne et ses lunes confirmées, regarderez la Grande Tache rouge de Jupiter et expliquerez la surface rouillée de la planète rouge. Puis l'histoire : Youri Gagarine en 1961, Apollo 11 en 1969, les 437 jours de Valeri Polyakov à bord de Mir et une Game Boy faisant tourner Tetris en orbite en 1993.",
+        "Chaque réponse s'accompagne d'une brève explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score et encore pour retenir quelle planète est la plus proche du Soleil. Une question demande environ 690 000 km/h ; inutile de calculer, il suffit de reconnaître Parker Solar Probe."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "La première moitié est une promenade dans le voisinage : le Soleil comme étoile la plus proche, l'orbite de 365,25 jours et les années bissextiles, Mercure, Mars et l'Olympus Mons, les anneaux et les lunes de Saturne, la Grande Tache rouge de Jupiter. La seconde moitié se tourne vers les humains et les machines.",
+        "Ce second fil va de Gagarine et d'Apollo 11 aux records qui tiennent toujours — le séjour ininterrompu de Polyakov en orbite et la vitesse de Parker Solar Probe —, avec une touche plus légère sur les cosmonautes et une console de poche."
+      ],
+      "covers": [
+        "Le Soleil et la Terre : étoile la plus proche, orbite de 365,25 jours et année bissextile tous les quatre ans",
+        "Les planètes : Mercure au plus près du Soleil, Mars et l'Olympus Mons, les 9 anneaux principaux et les lunes de Saturne, la Grande Tache rouge de Jupiter",
+        "L'hydrogène : l'élément le plus abondant de l'univers, environ 75 % de la matière ordinaire",
+        "Jalons : Youri Gagarine en 1961, Apollo 11 et Neil Armstrong en 1969",
+        "Records : les 437 jours de Valeri Polyakov sur Mir, Parker Solar Probe à environ 690 000 km/h et la Game Boy avec Tetris en orbite"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi l'année compte-t-elle 365,25 jours ?",
+          "C'est à peu près le temps que la Terre met à faire le tour du Soleil. Ce quart de jour s'accumule, d'où l'ajout d'un jour bissextile tous les quatre ans."
+        ],
+        [
+          "Combien d'anneaux Saturne a-t-elle ?",
+          "Le quiz en compte neuf principaux, même s'il existe à l'intérieur beaucoup de sous-anneaux plus petits ; ils sont faits surtout de particules de glace et de roche. Saturne détient aussi le plus grand nombre de lunes confirmées, plus de 140."
+        ],
+        [
+          "Qui a marché sur la Lune en premier ?",
+          "Neil Armstrong, le 20 juillet 1969, lors de la mission Apollo 11 de la NASA. Le premier humain dans l'espace, huit ans plus tôt, fut Youri Gagarine, de l'Union soviétique."
+        ],
+        [
+          "Quelle vitesse record pour un objet fabriqué par l'homme ?",
+          "Environ 690 000 km/h, atteints par Parker Solar Probe lors d'un passage près du Soleil. C'est la vitesse la plus élevée jamais atteinte par un objet construit par des humains."
+        ]
+      ],
+      "title": "Quiz de l'espace — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur l'espace : planètes, anneaux de Saturne, Olympus Mons, Apollo 11, Gagarine, Parker Solar Probe et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "太空测验",
+      "crumb": "太空与天文",
+      "h1": "太空测验",
+      "intro": [
+        "太空比看上去近，也比感觉到的更大：我们身边就有一颗恒星，一年有 365.25 天，而在天空里，氢占了所有普通物质的约四分之三。这份测验收录十五道题，关于太阳系、载人航天和几项人类纪录——从水星离太阳最近，到我们有史以来造出的最快飞行器。",
+        "你会登上火星的奥林帕斯山，数一数土星的九条主环和已确认的卫星，凝视木星的大红斑，并解释这颗红色星球表面为何生锈。然后是历史：1961 年的加加林、1969 年的阿波罗 11 号、波利亚科夫在和平号上度过的 437 天，以及 1993 年在轨道上玩俄罗斯方块的 Game Boy。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——先答一遍看分数，再答一遍记住哪颗行星离太阳最近。有一道题问的是约 69 万公里/小时；不用计算，认出帕克太阳探测器就够了。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "前半段是邻里漫游：作为最近恒星的太阳、365.25 天的轨道与闰年、水星、带奥林帕斯山的火星、土星的环与卫星数量、木星的大红斑。后半段转向人和机器。",
+        "这条线索从加加林和阿波罗 11 号一直延伸到至今仍保持的纪录——波利亚科夫在轨道上的不间断驻留，以及帕克太阳探测器的速度——中间还留了一处轻松的注脚：宇航员和掌上游戏机。"
+      ],
+      "covers": [
+        "太阳与地球：最近的恒星、365.25 天的公转与每四年一次的闰日",
+        "行星：离太阳最近的水星、火星与奥林帕斯山、土星的 9 条主环与卫星数量、木星大红斑",
+        "氢：宇宙中含量最丰富的元素，约占普通物质的 75%",
+        "里程碑：1961 年的加加林、1969 年的阿波罗 11 号与尼尔·阿姆斯特朗",
+        "纪录：波利亚科夫在和平号上的 437 天、约 69 万公里/小时的帕克太阳探测器，以及轨道上玩俄罗斯方块的 Game Boy"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "为什么一年有 365.25 天？",
+          "因为这大致是地球绕太阳公转一圈所需的时间。那四分之一天会累积起来，所以我们每四年补上一个闰日。"
+        ],
+        [
+          "土星有多少条环？",
+          "测验按九条主环计算，环内还有许多更小的子环；它们主要由冰和岩石颗粒组成。土星还拥有最多的已确认卫星，超过 140 颗。"
+        ],
+        [
+          "谁最先踏上月球？",
+          "尼尔·阿姆斯特朗，1969 年 7 月 20 日，执行美国宇航局阿波罗 11 号任务。第一位进入太空的人类是八年前的苏联宇航员尤里·加加林。"
+        ],
+        [
+          "人造物体创下的最高速度是多少？",
+          "约 69 万公里/小时，由帕克太阳探测器在近距离掠过太阳时达到。这是任何人造物体飞行过的最高速度。"
+        ]
+      ],
+      "title": "太空测验 — {n} 道题附答案",
+      "desc": "{n} 道太空题：行星、土星环、奥林帕斯山、阿波罗 11 号、加加林、帕克太阳探测器等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "宇宙クイズ",
+      "crumb": "宇宙と天文学",
+      "h1": "宇宙クイズ",
+      "intro": [
+        "宇宙は見た目より近く、感じるよりずっと広いものです。すぐ隣の中心にある恒星、365.25日の一年、そして普通の物質のおよそ四分の三を水素が占める空。このクイズは太陽系、有人宇宙飛行、そしていくつかの人類の記録について十五問を出します。水星が太陽に最も近いことから、私たちが造った最も速い物体まで。",
+        "火星のオリンポス山に登り、土星の九つの主な環と確認された衛星を数え、木星の大赤斑をのぞき込み、赤い惑星の表面がさびている理由を答えます。次に歴史です。1961年のガガーリン、1969年のアポロ11号、ミールで過ごしたワレリー・ポリャコフの437日、そして1993年に軌道上でテトリスを動かしたゲームボーイ。",
+        "すべての解答に短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限なし。一度目は得点を、二度目はどの惑星が太陽に最も近いかを覚えるために。時速約69万キロを尋ねる問題もありますが、計算は不要。パーカー・ソーラー・プローブと分かれば十分です。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "前半は身近な宇宙の散歩です。最も近い恒星としての太陽、365.25日の公転と閏年、水星、オリンポス山を持つ火星、土星の環と衛星の数、木星の大赤斑。後半は人と機械に目を向けます。",
+        "その流れはガガーリンとアポロ11号から、いまも破られていない記録へ続きます。ポリャコフの軌道上での連続滞在、そしてパーカー・ソーラー・プローブの速度です。宇宙飛行士と携帯型ゲーム機という軽い話題も用意されています。"
+      ],
+      "covers": [
+        "太陽と地球——最も近い恒星、365.25日の公転、四年に一度の閏日",
+        "惑星——太陽に最も近い水星、火星とオリンポス山、土星の9つの主な環と衛星の数、木星の大赤斑",
+        "水素——宇宙で最も豊富な元素、普通の物質のおよそ75％",
+        "節目——1961年のガガーリン、1969年のアポロ11号とニール・アームストロング",
+        "記録——ミールでのポリャコフの437日、時速約69万キロのパーカー・ソーラー・プローブ、軌道上のゲームボーイ『テトリス』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "なぜ一年は365.25日なのですか？",
+          "地球が太陽のまわりを一周するのにおよそこれだけかかるからです。四分の一日は積み重なるので、四年ごとに閏日を足します。"
+        ],
+        [
+          "土星の環はいくつありますか？",
+          "クイズでは九つの主な環と数えますが、その内側には小さな環が多数あります。主に氷と岩の粒でできています。土星は確認された衛星の数も最も多く、140以上あります。"
+        ],
+        [
+          "最初に月面を歩いたのは誰ですか？",
+          "1969年7月20日、NASAのアポロ11号のミッションでニール・アームストロングが歩きました。8年前に最初に宇宙へ到達した人間は、ソ連のユーリ・ガガーリンでした。"
+        ],
+        [
+          "人工物の最高速度はどれくらいですか？",
+          "時速約69万キロで、パーカー・ソーラー・プローブが太陽に近づいた際に記録しました。人が造った物体が出した最も速い速度です。"
+        ]
+      ],
+      "title": "宇宙クイズ — {n}問・解答付き",
+      "desc": "惑星、土星の環、オリンポス山、アポロ11号、ガガーリン、パーカー・ソーラー・プローブなど宇宙{n}問。すべて解説つき。"
+    }
+  }
+}

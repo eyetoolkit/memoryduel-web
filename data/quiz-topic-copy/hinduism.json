@@ -1,0 +1,263 @@
+{
+  "slug": "hinduism",
+  "copy": {
+    "en": {
+      "eyebrow": "Religion quiz",
+      "crumb": "Hinduism",
+      "h1": "Hinduism Quiz",
+      "intro": [
+        "Hinduism is less a single story than a library of them, and this quiz opens several volumes at once. You will name the Festival of Lights and the night of colours, explain why an elephant is sacred and linked to Ganesha, and say what a bindi or a tilak marks on the forehead. The questions move between festival, symbol, text and theology.",
+        "Some answers are doctrinal: samsara is the cycle of rebirth, dharma is cosmic law and right conduct, and the Trimurti names Brahma, Vishnu and Shiva as creation, preservation and destruction. Others are calendrical — the month of Shravan is devoted to Shiva, Navaratri honours Durga across nine nights, and Durga Puja celebrates her victory over the buffalo demon Mahishasura. The three gods of the Trimurti frame the whole cosmic cycle.",
+        "A few questions approach the same festival twice, asking what Holi means and where it is most associated, or what Diwali is called and what it stands for. Every answer carries a short explanation, the full key is below the quiz, and you can play again as often as you like — no sign-up, no timer, no penalty for a wrong guess."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The fifteen questions are divided between festivals, sacred signs, core ideas and the religious calendar. You will move from the lamps of Diwali and the powders of Holi to the elephant head of Ganesha, the forehead marks worn in daily worship, and the texts that describe four stages of life.",
+        "Several topics appear from more than one direction — Holi is asked about both its meaning and its country, Diwali about its name and its symbolism — and the questions on Durga link Navaratri to Durga Puja. That repetition rewards understanding rather than a single memorised phrase."
+      ],
+      "covers": [
+        "Diwali, the Festival of Lights, and what its lamps symbolise",
+        "Holi, the spring Festival of Colours, and its Indian heartland",
+        "Sacred animals and marks: Ganesha's elephant head, the bindi and the tilak",
+        "Core ideas: samsara, dharma and the Trimurti of Brahma, Vishnu and Shiva",
+        "Practice and calendar: the four ashramas of the Manusmriti, Shravan, Navaratri and Durga Puja"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why is the elephant linked to Ganesha?",
+          "Ganesha is traditionally depicted with an elephant's head, and the elephant is therefore held sacred in Hinduism, associated with wisdom and the removal of obstacles."
+        ],
+        [
+          "What are the four ashramas?",
+          "The Manusmriti outlines four stages of life: student, householder, retiree and ascetic. They are the classical Hindu framework for ordering duty across a lifetime."
+        ],
+        [
+          "Are Diwali and Holi the same kind of festival?",
+          "No. Diwali is the Festival of Lights, celebrated with lamps and symbolising the victory of light over darkness. Holi is the spring Festival of Colours, celebrated by throwing coloured powder and water, and is especially associated with India."
+        ],
+        [
+          "What does Navaratri celebrate?",
+          "Navaratri spans nine nights and honours the goddess Durga in her various forms. It celebrates her victory over the buffalo demon Mahishasura, and Durga Puja is the related festival especially prominent in West Bengal and among Bengali communities."
+        ]
+      ],
+      "title": "Hinduism Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on Hinduism: Diwali, Holi, Ganesha, the Trimurti, dharma, the four ashramas and Durga Puja. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Religions-Quiz",
+      "crumb": "Hinduismus",
+      "h1": "Quiz über den Hinduismus",
+      "intro": [
+        "Der Hinduismus ist weniger eine einzelne Geschichte als eine ganze Bibliothek, und dieses Quiz schlägt mehrere Bände zugleich auf. Sie benennen das Lichterfest und die Nacht der Farben, erklären, warum der Elefant heilig ist und mit Ganesha verbunden wird, und sagen, was ein Bindi oder ein Tilak auf der Stirn bezeichnet. Die Fragen bewegen sich zwischen Fest, Symbol, Text und Theologie.",
+        "Manche Antworten sind doktrinär: Samsara ist der Kreislauf der Wiedergeburt, Dharma das kosmische Gesetz und rechtes Handeln, und die Trimurti nennt Brahma, Vishnu und Shiva als Schöpfung, Erhaltung und Zerstörung. Andere sind kalendarisch — der Monat Shravan ist Shiva gewidmet, Navaratri ehrt Durga über neun Nächte, und Durga Puja feiert ihren Sieg über den Büffeldämon Mahishasura.",
+        "Einige Fragen nähern sich demselben Fest zweimal, indem sie fragen, was Holi bedeutet und wo es am engsten damit verbunden ist, oder wie Diwali heißt und wofür es steht. Jede Antwort trägt eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Quiz, und Sie können so oft wiederholen, wie Sie mögen — ohne Anmeldung, ohne Uhr, ohne Strafe für einen Fehlgriff."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die fünfzehn Fragen verteilen sich auf Feste, heilige Zeichen, Kernbegriffe und den religiösen Kalender. Sie gelangen von den Lampen des Diwali und den Farbpulvern des Holi zum Elefantenkopf des Ganesha, zu den Stirnzeichen des Alltags und zu den Texten, die vier Lebensstadien beschreiben.",
+        "Mehrere Themen erscheinen aus mehr als einer Richtung — Holi wird nach Bedeutung und Land gefragt, Diwali nach Name und Symbolik —, und die Fragen zu Durga verbinden Navaratri mit Durga Puja. Diese Wiederholung belohnt Verständnis statt einer auswendig gelernten Wendung."
+      ],
+      "covers": [
+        "Diwali, das Lichterfest, und was seine Lampen symbolisieren",
+        "Holi, das Frühlingsfest der Farben, und sein indisches Kernland",
+        "Heilige Tiere und Zeichen: Ganeshas Elefantenkopf, Bindi und Tilak",
+        "Kernbegriffe: Samsara, Dharma und die Trimurti aus Brahma, Vishnu und Shiva",
+        "Praxis und Kalender: die vier Ashramas der Manusmriti, Shravan, Navaratri und Durga Puja"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum wird der Elefant mit Ganesha verbunden?",
+          "Ganesha wird traditionell mit einem Elefantenkopf dargestellt; deshalb gilt der Elefant im Hinduismus als heilig und steht für Weisheit und die Beseitigung von Hindernissen."
+        ],
+        [
+          "Was sind die vier Ashramas?",
+          "Die Manusmriti beschreibt vier Lebensstadien: Schüler, Hausherr, Zurückgezogener und Asket. Sie bilden den klassischen hinduistischen Rahmen, um Pflichten über ein Leben hinweg zu ordnen."
+        ],
+        [
+          "Sind Diwali und Holi dieselbe Art Fest?",
+          "Nein. Diwali ist das Lichterfest, wird mit Lampen gefeiert und steht für den Sieg des Lichts über die Dunkelheit. Holi ist das Frühlingsfest der Farben, bei dem man farbiges Pulver und Wasser wirft, und wird vor allem mit Indien verbunden."
+        ],
+        [
+          "Was feiert Navaratri?",
+          "Navaratri dauert neun Nächte und ehrt die Göttin Durga in ihren verschiedenen Formen. Es feiert ihren Sieg über den Büffeldämon Mahishasura; Durga Puja ist das verwandte Fest, das besonders in Westbengalen und unter bengalischen Gemeinschaften begangen wird."
+        ]
+      ],
+      "title": "Quiz über den Hinduismus — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Hinduismus: Diwali, Holi, Ganesha, die Trimurti, Dharma, die vier Ashramas und Durga Puja. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de religión",
+      "crumb": "Hinduismo",
+      "h1": "Quiz sobre el hinduismo",
+      "intro": [
+        "El hinduismo es menos una sola historia que una biblioteca entera, y este quiz abre varios volúmenes a la vez. Nombrarás la Fiesta de las Luces y la noche de los colores, explicarás por qué el elefante es sagrado y se asocia con Ganesha, y dirás qué marcan el bindi o el tilak en la frente. Las preguntas se mueven entre fiesta, símbolo, texto y teología.",
+        "Algunas respuestas son doctrinales: el samsara es el ciclo de reencarnación, el dharma es la ley cósmica y la conducta recta, y la Trimurti nombra a Brahma, Vishnu y Shiva como creación, conservación y destrucción. Otras son calendáricas: el mes de Shravan está dedicado a Shiva, Navaratri honra a Durga durante nueve noches y Durga Puja celebra su victoria sobre el demonio búfalo Mahishasura.",
+        "Unas preguntas se acercan dos veces a la misma fiesta: preguntan qué significa Holi y con qué país se asocia, o cómo se llama Diwali y qué representa. Cada respuesta lleva una breve explicación, el solucionario completo está debajo del quiz y puedes volver a jugar cuantas veces quieras: sin registro, sin cronómetro y sin castigo por fallar."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las quince preguntas se reparten entre fiestas, signos sagrados, ideas centrales y el calendario religioso. Pasarás de las lámparas de Diwali y los polvos de Holi a la cabeza de elefante de Ganesha, las marcas de la frente y los textos que describen cuatro etapas de la vida.",
+        "Varios temas aparecen desde más de un lado —Holi se pregunta por su significado y por su país, Diwali por su nombre y su simbolismo—, y las preguntas sobre Durga enlazan Navaratri con Durga Puja. Esa repetición premia la comprensión más que una frase memorizada."
+      ],
+      "covers": [
+        "Diwali, la Fiesta de las Luces, y lo que simbolizan sus lámparas",
+        "Holi, la Fiesta de los Colores de primavera, y su corazón en India",
+        "Animales y marcas sagradas: la cabeza de elefante de Ganesha, el bindi y el tilak",
+        "Ideas centrales: samsara, dharma y la Trimurti de Brahma, Vishnu y Shiva",
+        "Práctica y calendario: las cuatro ashramas del Manusmriti, Shravan, Navaratri y Durga Puja"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué se relaciona el elefante con Ganesha?",
+          "Ganesha se representa tradicionalmente con cabeza de elefante; por eso el elefante es sagrado en el hinduismo y se asocia con la sabiduría y la eliminación de obstáculos."
+        ],
+        [
+          "¿Cuáles son las cuatro ashramas?",
+          "El Manusmriti describe cuatro etapas de la vida: estudiante, cabeza de familia, retirado y asceta. Son el marco clásico hindú para ordenar el deber a lo largo de una vida."
+        ],
+        [
+          "¿Diwali y Holi son el mismo tipo de fiesta?",
+          "No. Diwali es la Fiesta de las Luces, se celebra con lámparas y simboliza la victoria de la luz sobre la oscuridad. Holi es la Fiesta de los Colores de primavera, se celebra lanzando polvo y agua de colores y se asocia sobre todo con India."
+        ],
+        [
+          "¿Qué celebra Navaratri?",
+          "Navaratri dura nueve noches y honra a la diosa Durga en sus distintas formas. Celebra su victoria sobre el demonio búfalo Mahishasura; Durga Puja es la fiesta relacionada, especialmente destacada en Bengala Occidental y entre comunidades bengalíes."
+        ]
+      ],
+      "title": "Quiz sobre el hinduismo — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre el hinduismo: Diwali, Holi, Ganesha, la Trimurti, el dharma y las cuatro ashramas. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz religion",
+      "crumb": "Hindouisme",
+      "h1": "Quiz sur l'hindouisme",
+      "intro": [
+        "L'hindouisme est moins une seule histoire qu'une bibliothèque entière, et ce quiz ouvre plusieurs volumes à la fois. Vous nommerez la Fête des Lumières et la nuit des couleurs, expliquerez pourquoi l'éléphant est sacré et associé à Ganesha, et direz ce que marquent le bindi ou le tilak sur le front. Les questions passent de la fête au symbole, au texte et à la théologie.",
+        "Certaines réponses sont doctrinales : le samsara est le cycle des renaissances, le dharma la loi cosmique et la juste conduite, et la Trimurti nomme Brahma, Vishnu et Shiva comme création, conservation et destruction. D'autres sont calendaires : le mois de Shravan est consacré à Shiva, Navaratri honore Durga pendant neuf nuits et Durga Puja célèbre sa victoire sur le démon-buffle Mahishasura.",
+        "Quelques questions abordent deux fois la même fête : elles demandent ce que signifie Holi et à quel pays elle est surtout associée, ou comment s'appelle Diwali et ce qu'elle représente. Chaque réponse porte une courte explication, le corrigé complet se trouve sous le quiz et vous pouvez rejouer autant que vous voulez : sans inscription, sans chronomètre et sans pénalité en cas d'erreur."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les quinze questions se répartissent entre fêtes, signes sacrés, idées centrales et calendrier religieux. Vous passerez des lampes de Diwali et des poudres de Holi à la tête d'éléphant de Ganesha, aux marques du front et aux textes qui décrivent quatre étapes de la vie.",
+        "Plusieurs sujets reviennent sous plus d'un angle — Holi est interrogée sur son sens et sur son pays, Diwali sur son nom et sa symbolique —, et les questions sur Durga relient Navaratri à Durga Puja. Cette répétition récompense la compréhension plutôt qu'une formule apprise par cœur."
+      ],
+      "covers": [
+        "Diwali, la Fête des Lumières, et ce que symbolisent ses lampes",
+        "Holi, la Fête des Couleurs du printemps, et son ancrage indien",
+        "Animaux et marques sacrés : la tête d'éléphant de Ganesha, le bindi et le tilak",
+        "Idées centrales : samsara, dharma et la Trimurti de Brahma, Vishnu et Shiva",
+        "Pratique et calendrier : les quatre ashramas du Manusmriti, Shravan, Navaratri et Durga Puja"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi l'éléphant est-il lié à Ganesha ?",
+          "Ganesha est traditionnellement représenté avec une tête d'éléphant ; c'est pourquoi l'éléphant est sacré dans l'hindouisme et associé à la sagesse et à l'élimination des obstacles."
+        ],
+        [
+          "Que sont les quatre ashramas ?",
+          "Le Manusmriti décrit quatre étapes de la vie : étudiant, chef de famille, retiré et ascète. C'est le cadre hindou classique pour ordonner le devoir tout au long d'une vie."
+        ],
+        [
+          "Diwali et Holi sont-elles du même type de fête ?",
+          "Non. Diwali est la Fête des Lumières, célébrée avec des lampes et symbolisant la victoire de la lumière sur les ténèbres. Holi est la Fête des Couleurs du printemps, où l'on lance poudre et eau colorées, et elle est surtout associée à l'Inde."
+        ],
+        [
+          "Que célèbre Navaratri ?",
+          "Navaratri dure neuf nuits et honore la déesse Durga sous ses diverses formes. Elle célèbre sa victoire sur le démon-buffle Mahishasura ; Durga Puja est la fête associée, particulièrement importante au Bengale-Occidental et dans les communautés bengalies."
+        ]
+      ],
+      "title": "Quiz sur l'hindouisme — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur l'hindouisme : Diwali, Holi, Ganesha, la Trimurti, le dharma et les quatre ashramas. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "宗教测验",
+      "crumb": "印度教",
+      "h1": "印度教测验",
+      "intro": [
+        "印度教不像一个故事，更像一整座图书馆，而这份测验同时翻开好几卷。你要说出「灯节」与「色彩之夜」，解释大象为何神圣、又与象头神伽内什相连，还要说明额上的吉祥痣与提拉克代表什么。题目在节日、象征、经典与神学之间来回。",
+        "有些答案属于教义：轮回是生死循环，达摩是宇宙法则与正当行事，三相神则指梵天、毗湿奴和湿婆分别司创造、护持与毁灭。另一些属于历法：室罗伐拏月献给湿婆，九夜节连续九夜敬拜杜尔伽，杜尔伽祭祀庆祝她战胜水牛魔马希沙苏拉。",
+        "有几道题两次接近同一个节日：既问洒红节的含义，也问它最常与哪个国家相连；既问排灯节的名字，也问它象征什么。每题都附简短解释，完整答案在测验下方，你可以想玩几次就玩几次——不用注册、没有计时、答错也不扣分。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "十五道题分布在节日、神圣符号、核心观念与宗教历法之间。你会从排灯节的灯火和洒红节的彩粉，走到伽内什的象头、日常礼拜中的额上印记，以及讲述人生四阶段的经典。",
+        "几个主题从不止一个角度出现——洒红节既考含义也考国家，排灯节既考名称也考象征——杜尔伽相关题目又把九夜节与杜尔伽祭祀连起来。这种重复奖励的是理解，而不是背一句固定说法。"
+      ],
+      "covers": [
+        "排灯节（Diwali）——灯节——的灯火象征什么",
+        "洒红节（Holi）——春天的色彩节——与它在印度的中心地带",
+        "神圣的动物与印记：伽内什的象头、吉祥痣与提拉克",
+        "核心观念：轮回、达摩，以及梵天、毗湿奴、湿婆组成的三相神",
+        "实践与历法：《摩奴法论》的四行期、室罗伐拏月、九夜节与杜尔伽祭祀"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "为什么大象与伽内什有关？",
+          "伽内什传统上被描绘为象头人身，因此大象在印度教中被视为神圣，象征智慧与扫除障碍。"
+        ],
+        [
+          "四行期指的是什么？",
+          "《摩奴法论》描述了人生的四个阶段：学生、居家、林居与遁世。这是印度教安排一生责任的传统框架。"
+        ],
+        [
+          "排灯节和洒红节是同一类节日吗？",
+          "不是。排灯节是灯节，点灯庆祝，象征光明战胜黑暗；洒红节是春天的色彩节，人们抛洒彩粉和彩水，最常与印度相连。"
+        ],
+        [
+          "九夜节庆祝什么？",
+          "九夜节持续九个夜晚，敬拜杜尔伽女神的多种形象，庆祝她战胜水牛魔马希沙苏拉。杜尔伽祭祀是相关节日，在西孟加拉邦和孟加拉社群中尤为盛大。"
+        ]
+      ],
+      "title": "印度教测验 — {n} 道题附答案",
+      "desc": "{n} 道印度教题：排灯节、洒红节、伽内什、三相神、达摩与四行期，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "宗教クイズ",
+      "crumb": "ヒンドゥー教",
+      "h1": "ヒンドゥー教クイズ",
+      "intro": [
+        "ヒンドゥー教は一つの物語というより、図書館のようなものです。このクイズはいくつもの巻を同時に開きます。光の祭りと色の夜の名を答え、象がなぜ聖なる存在でガネーシャと結びつくのかを説明し、額のビンディーやティラクが何を表すのかを答えます。問題は祭り、象徴、聖典、神学の間を移ります。",
+        "教義に関わる答えもあります。サンサーラは輪廻の循環、ダルマは宇宙の法と正しい行い、トリムールティはブラフマー、ヴィシュヌ、シヴァを創造・維持・破壊として示します。暦に関わるものもあり、シュラーヴァン月はシヴァに捧げられ、ナヴァラートリは九夜にわたってドゥルガーを讃え、ドゥルガー・プージャーは水牛の魔物マヒシャースラへの勝利を祝います。",
+        "同じ祭りに二度近づく問題もあります。ホーリーの意味と最も結びつく国を問うもの、ディワリの名と象徴を問うものです。どの解答にも短い解説が付き、完全な解答一覧はクイズの下にあります。登録もタイマーも不要で、間違えても罰はなく、何度でも挑戦できます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "十五問は、祭り、聖なる印、中心となる考え、宗教暦に分かれています。ディワリの灯りとホーリーの色粉から、ガネーシャの象の頭、日々の礼拝で額に付ける印、人生の四段階を記す聖典へと進みます。",
+        "いくつかの話題は複数の角度から出てきます。ホーリーは意味と国の両方を、ディワリは名と象徴の両方を問われ、ドゥルガーに関する問題はナヴァラートリとドゥルガー・プージャーを結びます。繰り返しは、丸暗記した一言ではなく理解を評価します。"
+      ],
+      "covers": [
+        "ディワリ（光の祭り）と、その灯りが象徴するもの",
+        "ホーリー（春の色祭り）と、インドとの強い結びつき",
+        "聖なる動物と印：ガネーシャの象の頭、ビンディー、ティラク",
+        "中心概念：サンサーラ、ダルマ、ブラフマー・ヴィシュヌ・シヴァのトリムールティ",
+        "実践と暦：マヌスムリティの四住期、シュラーヴァン、ナヴァラートリ、ドゥルガー・プージャー"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "なぜ象がガネーシャと結びつくのですか？",
+          "ガネーシャは伝統的に象の頭で描かれるため、象はヒンドゥー教で聖なるものとされ、知恵や障害の除去を象徴します。"
+        ],
+        [
+          "四住期とは何ですか？",
+          "マヌスムリティは人生の四段階を示します。学生、家長、隠居、出家です。一生を通じて義務を整えるための古典的な枠組みです。"
+        ],
+        [
+          "ディワリとホーリーは同じ種類の祭りですか？",
+          "いいえ。ディワリは光の祭りで、灯りをともし、光が闇に勝つことを象徴します。ホーリーは春の色祭りで、色粉や色水をかけ合い、主にインドと結びつけられます。"
+        ],
+        [
+          "ナヴァラートリは何を祝うのですか？",
+          "ナヴァラートリは九夜にわたり、ドゥルガー女神を様々な姿で讃えます。水牛の魔物マヒシャースラへの勝利を祝い、ドゥルガー・プージャーは関連する祭りで、西ベンガル州やベンガル系コミュニティで特に盛んです。"
+        ]
+      ],
+      "title": "ヒンドゥー教クイズ — {n}問・解答付き",
+      "desc": "ディワリ、ホーリー、ガネーシャ、トリムールティ、ダルマ、四住期を問う{n}問。すべて解説付き。"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "south-america",
+  "copy": {
+    "en": {
+      "title": "South America Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question South America quiz: Machu Picchu, the Inca, the Andes, the Amazon, Buenos Aires and the Rio Carnival. Every answer explained.",
+      "eyebrow": "Geography quiz",
+      "crumb": "South America",
+      "h1": "South America Quiz",
+      "intro": [
+        "South America is a continent defined by a mountain range and a river. The Andes run roughly 7,000 kilometres down the western edge; the Amazon carries about a fifth of the world's river water to the Atlantic. Between them sit capital cities, Inca stonework and festivals that still fill the streets. This quiz asks you to connect the places on the map with the names and stories attached to them.",
+        "You will meet Machu Picchu, the 15th-century Inca citadel in Peru, and the knotted strings called quipu that the Inca used to keep records. You will place Buenos Aires and Lima in their countries, find the source of the Amazon in Peru, and stand at Aconcagua, the highest peak lying entirely inside one country. Then there is Inti Raymi, still reenacted in Cusco, and the Rio Carnival.",
+        "Each answer comes with a short explanation, and the full key is printed below the quiz. No account or timer is involved, so you can work through it once for a score and again for the geography. Whether you have travelled the continent or only studied it on a map, the questions are meant to be reasoned out rather than guessed."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions balance physical geography with human history: a mountain range, a river and its source sit beside capitals, an imperial citadel and a festival still performed. Several answers depend on knowing which country a landmark belongs to rather than just recognising its name.",
+        "Peru carries much of the weight, from Machu Picchu and Lima to Inti Raymi and the Amazon's headwaters, while Brazil, Argentina and the continent as a whole fill in the rest. Each item is self-contained, so the quiz works as a map-reading exercise as much as a memory test."
+      ],
+      "covers": [
+        "The Inca world: Machu Picchu, a 15th-century citadel in Peru built under Pachacuti, plus the quipu record-keeping strings",
+        "Mountains: the Andes along South America's western coast, and Aconcagua at 6,961 m, the highest peak entirely within one country",
+        "The Amazon: South America's largest river, rising in Peru, flowing through Brazil and carrying about one fifth of the world's river water",
+        "Capitals: Buenos Aires in Argentina on the Río de la Plata, and Lima in Peru, founded by the Spanish in 1535",
+        "Festivals and cities: Inti Raymi, the Inca festival of the sun god reenacted in Cusco, and the Rio Carnival in Brazil"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about Brazil?",
+          "No. Brazil appears for the Amazon and the Rio Carnival, but Peru carries many questions — Machu Picchu, Lima, Inti Raymi and the river's source — and Argentina appears through Buenos Aires and Aconcagua."
+        ],
+        [
+          "Do I need to know Spanish or Portuguese?",
+          "No. All questions are in plain English and the place names are given in their familiar forms. Enough context is included to work out each answer even if the word is new to you."
+        ],
+        [
+          "Will the questions repeat each time?",
+          "Yes, the order and options are fixed so the quiz is reproducible, but you can replay it as often as you like. Every answer and its explanation are listed below the game."
+        ],
+        [
+          "Why are there two questions about Machu Picchu and the Inca?",
+          "Because the citadel and its builders are two separate pieces of knowledge: one asks where Machu Picchu stands and which civilisation raised it, the other who ruled when it was built. Same subject, different angle."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Südamerika-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Südamerika-Quiz mit {n} Fragen: Machu Picchu, die Inka, die Anden, der Amazonas, Buenos Aires und der Rio-Karneval. Jede Antwort erklärt.",
+      "eyebrow": "Geografie-Quiz",
+      "crumb": "Südamerika",
+      "h1": "Südamerika-Quiz",
+      "intro": [
+        "Südamerika ist ein Kontinent aus einem Gebirge und einem Fluss. Die Anden ziehen sich rund 7.000 Kilometer am Westrand entlang, der Amazonas trägt etwa ein Fünftel des Flusswassers der Welt in den Atlantik. Dazwischen liegen Hauptstädte, Inkamauern und Feste, die noch heute die Straßen füllen. Dieses Quiz verbindet Orte auf der Karte mit den Namen und Geschichten, die zu ihnen gehören.",
+        "Sie begegnen Machu Picchu, der Inkazitadelle aus dem 15. Jahrhundert in Peru, und den geknoteten Schnüren namens Quipu, mit denen die Inka Aufzeichnungen führten. Sie ordnen Buenos Aires und Lima ihren Ländern zu, suchen die Quelle des Amazonas in Peru und stehen am Aconcagua, dem höchsten Gipfel, der ganz in einem Staat liegt. Dazu kommen Inti Raymi, das in Cusco nachgespielt wird, und der Karneval von Rio.",
+        "Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Quiz. Kein Konto, keine Uhr: einmal durchspielen für die Punktzahl, noch einmal für die Geografie. Ob Sie den Kontinent bereist haben oder nur auf der Karte kennen, die Fragen sind zum Herleiten gedacht, nicht zum Raten."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen verbinden physische Geografie mit menschlicher Geschichte: ein Gebirge, ein Fluss und seine Quelle stehen neben Hauptstädten, einer Herrscherzitadelle und einem Fest, das heute noch aufgeführt wird. Bei mehreren Antworten kommt es darauf an, zu welchem Land ein Ort gehört, nicht nur darauf, den Namen zu erkennen.",
+        "Peru trägt einen großen Teil, von Machu Picchu und Lima bis Inti Raymi und den Quellen des Amazonas; Brasilien, Argentinien und der Kontinent als Ganzes füllen den Rest. Jede Aufgabe steht für sich, daher funktioniert das Quiz ebenso als Kartenübung wie als Gedächtnistest."
+      ],
+      "covers": [
+        "Die Welt der Inka: Machu Picchu, eine Zitadelle aus dem 15. Jahrhundert in Peru unter Pachacuti, und die Knotenschnüre Quipu als Aufzeichnungssystem",
+        "Berge: die Anden am Westrand Südamerikas und der Aconcagua mit 6.961 Metern, der höchste Gipfel ganz innerhalb eines Landes",
+        "Der Amazonas: Südamerikas größter Fluss, entspringt in Peru, fließt durch Brasilien und führt etwa ein Fünftel des Flusswassers der Welt",
+        "Hauptstädte: Buenos Aires in Argentinien am Río de la Plata und Lima in Peru, 1535 von den Spaniern gegründet",
+        "Feste und Städte: Inti Raymi, das Inkafest für den Sonnengott, in Cusco nachgespielt, und der Karneval von Rio in Brasilien"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es nur um Brasilien?",
+          "Nein. Brasilien kommt wegen des Amazonas und des Karnevals von Rio vor, doch viele Fragen betreffen Peru — Machu Picchu, Lima, Inti Raymi und die Quelle des Amazonas —, und Argentinien erscheint mit Buenos Aires und dem Aconcagua."
+        ],
+        [
+          "Muss ich Spanisch oder Portugiesisch können?",
+          "Nein. Alle Fragen stehen in klarem Deutsch, die Ortsnamen in geläufiger Form. Der Kontext reicht aus, um jede Antwort zu erschließen, auch wenn Ihnen das Wort neu ist."
+        ],
+        [
+          "Wiederholen sich die Fragen?",
+          "Ja, Reihenfolge und Optionen bleiben fest, damit das Quiz reproduzierbar ist; Sie können es aber beliebig oft spielen. Jede Antwort mit Erklärung steht unter dem Spiel."
+        ],
+        [
+          "Warum gibt es zwei Fragen zu Machu Picchu und den Inka?",
+          "Weil Zitadelle und Erbauer zwei verschiedene Kenntnisse sind: Die eine fragt, wo Machu Picchu liegt und welche Kultur es errichtete, die andere, wer zur Bauzeit herrschte. Gleiches Thema, anderer Blickwinkel."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de Sudamérica — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre Sudamérica: Machu Picchu, los incas, los Andes, el Amazonas, Buenos Aires y el carnaval de Río. Cada respuesta, explicada.",
+      "eyebrow": "Quiz de geografía",
+      "crumb": "Sudamérica",
+      "h1": "Quiz de Sudamérica",
+      "intro": [
+        "Sudamérica es un continente definido por una cordillera y un río. Los Andes recorren unos 7.000 kilómetros por el borde occidental; el Amazonas lleva al Atlántico alrededor de una quinta parte del agua fluvial del mundo. Entre ambos hay capitales, muros incas y fiestas que todavía llenan las calles. Este quiz te pide unir los lugares del mapa con los nombres y las historias que les pertenecen.",
+        "Conocerás Machu Picchu, la ciudadela inca del siglo XV en Perú, y los quipus, esas cuerdas con nudos que los incas usaban para llevar registros. Situarás Buenos Aires y Lima en sus países, buscarás el nacimiento del Amazonas en Perú y subirás al Aconcagua, el pico más alto que queda entero dentro de un solo país. También aparecen el Inti Raymi, que se sigue representando en Cusco, y el carnaval de Río.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está bajo el quiz. Sin cuenta y sin cronómetro: resuélvelo una vez por la puntuación y otra por la geografía. Hayas viajado por el continente o solo lo conozcas en el mapa, las preguntas están pensadas para razonarlas, no para adivinarlas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas equilibran la geografía física y la historia humana: una cordillera, un río y su nacimiento conviven con capitales, una ciudadela imperial y una fiesta que aún se representa. Varias respuestas dependen de saber a qué país pertenece un lugar, no solo de reconocer su nombre.",
+        "Perú carga con buena parte del peso, desde Machu Picchu y Lima hasta el Inti Raymi y las cabeceras del Amazonas, mientras Brasil, Argentina y el continente en conjunto completan el resto. Cada punto es autónomo, así que el quiz sirve tanto para leer el mapa como para poner a prueba la memoria."
+      ],
+      "covers": [
+        "El mundo inca: Machu Picchu, ciudadela del siglo XV en Perú levantada bajo Pachacuti, y los quipus, cuerdas con nudos para registrar información",
+        "Montañas: los Andes en el borde occidental de Sudamérica y el Aconcagua, con 6.961 metros, el pico más alto enteramente dentro de un país",
+        "El Amazonas: el río más caudaloso de Sudamérica, nace en Perú, atraviesa Brasil y aporta cerca de una quinta parte del agua fluvial del mundo",
+        "Capitales: Buenos Aires en Argentina, junto al Río de la Plata, y Lima en Perú, fundada por los españoles en 1535",
+        "Fiestas y ciudades: el Inti Raymi, la fiesta inca del dios Sol representada en Cusco, y el carnaval de Río en Brasil"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El quiz trata solo de Brasil?",
+          "No. Brasil aparece por el Amazonas y el carnaval de Río, pero muchas preguntas son sobre Perú —Machu Picchu, Lima, el Inti Raymi y el nacimiento del Amazonas— y Argentina sale con Buenos Aires y el Aconcagua."
+        ],
+        [
+          "¿Hace falta saber español o portugués?",
+          "No. Las preguntas están en español claro y los topónimos aparecen en su forma habitual. El contexto basta para deducir cada respuesta aunque el nombre te resulte nuevo."
+        ],
+        [
+          "¿Se repiten las preguntas?",
+          "Sí, el orden y las opciones son fijos para que el quiz se pueda reproducir, pero puedes jugarlo cuantas veces quieras. Todas las respuestas con su explicación aparecen bajo el juego."
+        ],
+        [
+          "¿Por qué hay dos preguntas sobre Machu Picchu y los incas?",
+          "Porque la ciudadela y quienes la construyeron son dos conocimientos distintos: una pregunta dónde está Machu Picchu y qué civilización la levantó; la otra, quién gobernaba cuando se edificó. Mismo tema, otro enfoque."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz sur l'Amérique du Sud — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur l'Amérique du Sud : Machu Picchu, les Incas, les Andes, l'Amazone, Buenos Aires et le carnaval de Rio. Chaque réponse expliquée.",
+      "eyebrow": "Quiz de géographie",
+      "crumb": "Amérique du Sud",
+      "h1": "Quiz sur l'Amérique du Sud",
+      "intro": [
+        "L'Amérique du Sud est un continent fait d'une cordillère et d'un fleuve. Les Andes s'étirent sur environ 7 000 kilomètres le long du bord ouest ; l'Amazone porte vers l'Atlantique près d'un cinquième de l'eau fluviale du monde. Entre les deux se trouvent des capitales, des murs incas et des fêtes qui remplissent encore les rues. Ce quiz vous demande de relier les lieux de la carte aux noms et aux histoires qui leur sont attachés.",
+        "Vous croiserez Machu Picchu, la citadelle inca du XVe siècle au Pérou, et les quipus, ces cordelettes nouées qui servaient aux Incas à tenir leurs registres. Vous situerez Buenos Aires et Lima dans leur pays, chercherez la source de l'Amazone au Pérou et vous arrêterez à l'Aconcagua, le plus haut sommet entièrement contenu dans un seul pays. S'y ajoutent l'Inti Raymi, toujours rejoué à Cusco, et le carnaval de Rio.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet figure sous le quiz. Pas de compte, pas de chronomètre : faites-le une fois pour le score, puis une autre pour la géographie. Que vous ayez parcouru le continent ou que vous le connaissiez seulement sur une carte, les questions sont faites pour être raisonnées, pas devinées."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions équilibrent géographie physique et histoire humaine : une chaîne de montagnes, un fleuve et sa source voisinent avec des capitales, une citadelle impériale et une fête encore jouée. Plusieurs réponses supposent de savoir à quel pays appartient un lieu, pas seulement d'en reconnaître le nom.",
+        "Le Pérou porte une bonne part du quiz, de Machu Picchu et Lima à l'Inti Raymi et aux sources de l'Amazone, tandis que le Brésil, l'Argentine et le continent dans son ensemble complètent le reste. Chaque point est autonome : ce quiz sert autant à lire une carte qu'à tester sa mémoire."
+      ],
+      "covers": [
+        "Le monde inca : Machu Picchu, citadelle du XVe siècle au Pérou bâtie sous Pachacuti, et les quipus, cordelettes nouées servant à consigner des informations",
+        "Les montagnes : les Andes le long du bord ouest de l'Amérique du Sud et l'Aconcagua, 6 961 m, plus haut sommet entièrement situé dans un seul pays",
+        "L'Amazone : le plus grand fleuve d'Amérique du Sud, qui prend sa source au Pérou, traverse le Brésil et charrie environ un cinquième de l'eau fluviale du monde",
+        "Les capitales : Buenos Aires en Argentine, sur le Río de la Plata, et Lima au Pérou, fondée par les Espagnols en 1535",
+        "Fêtes et villes : l'Inti Raymi, fête inca du dieu Soleil rejouée à Cusco, et le carnaval de Rio au Brésil"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Le quiz parle-t-il uniquement du Brésil ?",
+          "Non. Le Brésil apparaît pour l'Amazone et le carnaval de Rio, mais beaucoup de questions portent sur le Pérou — Machu Picchu, Lima, l'Inti Raymi et la source de l'Amazone — et l'Argentine revient avec Buenos Aires et l'Aconcagua."
+        ],
+        [
+          "Faut-il connaître l'espagnol ou le portugais ?",
+          "Non. Les questions sont en français clair et les noms de lieux sont donnés sous leur forme habituelle. Le contexte suffit pour trouver chaque réponse, même si le nom vous est inconnu."
+        ],
+        [
+          "Les questions se répètent-elles ?",
+          "Oui, l'ordre et les options sont fixes pour que le quiz reste reproductible, mais vous pouvez y jouer autant que vous voulez. Toutes les réponses et leurs explications sont données sous le jeu."
+        ],
+        [
+          "Pourquoi deux questions sur Machu Picchu et les Incas ?",
+          "Parce que la citadelle et ses bâtisseurs sont deux savoirs distincts : l'une demande où se trouve Machu Picchu et quelle civilisation l'a élevée, l'autre qui régnait à sa construction. Même sujet, angle différent."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "南美洲测验 — {n} 道题附答案",
+      "desc": "{n} 道南美洲知识题：马丘比丘、印加文明、安第斯山、亚马孙河、布宜诺斯艾利斯与里约狂欢节等，每题附解析。",
+      "eyebrow": "地理测验",
+      "crumb": "南美洲",
+      "h1": "南美洲测验",
+      "intro": [
+        "南美洲是一块由山脉与河流定义的陆地。安第斯山脉沿西缘延伸约 7000 公里；亚马孙河把世界约五分之一的河流水量送进大西洋。两者之间，有首都、有印加石墙，还有至今仍挤满街头的节庆。这份测验要你把地图上的地点，与附着其上的名字和故事对起来。",
+        "你会遇见马丘比丘——秘鲁那座 15 世纪的印加城堡，以及印加人用来记事的打结绳索“基普”。你要把布宜诺斯艾利斯和利马放回各自的国家，在秘鲁找到亚马孙河的源头，并站上完全位于一国境内的最高峰阿空加瓜山。题目里还有至今仍在库斯科重演的太阳祭，以及里约狂欢节。",
+        "每道题都配简短解析，完整答案印在测验下方。无需注册、没有计时，你可以先答一遍看分数，再答一遍记地理。无论你走过这片大陆，还是只在地图上认识它，这些题都该靠推理，而不是靠猜。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目把自然地理与人文历史配在一起：一片山脉、一条河及其源头，旁边就是首都、一座帝国城堡，以及至今仍在搬演的节庆。有几道题的关键不在认出名字，而在知道这个地标属于哪个国家。",
+        "秘鲁占的分量最重，从马丘比丘、利马到太阳祭和亚马孙河上游；巴西、阿根廷以及整片大陆补足其余部分。每个知识点各自独立，所以这份测验既是在测记忆，也是在看地图。"
+      ],
+      "covers": [
+        "印加世界：秘鲁 15 世纪的马丘比丘城堡，建于帕查库蒂统治时期，以及用来记录信息的打结绳索“基普”",
+        "山脉：沿南美洲西缘延伸的安第斯山，以及海拔 6961 米、完全位于一国境内的最高峰阿空加瓜山",
+        "亚马孙河：南美洲最大的河，发源于秘鲁，流经巴西，携带世界约五分之一的河流水量",
+        "首都：阿根廷的布宜诺斯艾利斯，坐落在拉普拉塔河畔；秘鲁的利马，由西班牙人于 1535 年建立",
+        "节庆与城市：在库斯科重演的印加太阳神庆典太阳祭，以及巴西的里约狂欢节"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只讲巴西吗？",
+          "不是。巴西因亚马孙河和里约狂欢节出现，但不少题关于秘鲁——马丘比丘、利马、太阳祭和亚马孙河源头——阿根廷则通过布宜诺斯艾利斯和阿空加瓜山出现。"
+        ],
+        [
+          "需要懂西班牙语或葡萄牙语吗？",
+          "不需要。题目都用通顺的中文写成，地名用常见译名。即使这个词对你很陌生，题面也给足了能推出答案的上下文。"
+        ],
+        [
+          "题目会重复吗？",
+          "会。顺序和选项固定，以保证测验可复现，但你可以想玩多少次就玩多少次。所有答案和解析都列在游戏下方。"
+        ],
+        [
+          "为什么有两道关于马丘比丘和印加的题？",
+          "因为城堡和建造者是两类不同的知识：一道问马丘比丘在哪里、由哪个文明修建；另一道问建造时是谁在位。同一个主题，不同的角度。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "南アメリカクイズ — {n}問・解答付き",
+      "desc": "南アメリカの{n}問クイズ。マチュピチュ、インカ、アンデス、アマゾン川、ブエノスアイレス、リオのカーニバルまで、全問解説付き。",
+      "eyebrow": "地理クイズ",
+      "crumb": "南アメリカ",
+      "h1": "南アメリカクイズ",
+      "intro": [
+        "南アメリカは、一つの山脈と一本の川によって形づくられた大陸です。アンデス山脈は西縁に約7,000キロ続き、アマゾン川は世界の河川水量のおよそ五分の一を大西洋へ運びます。その間には首都があり、インカの石壁があり、今も通りを埋める祭りがあります。このクイズは、地図上の場所と、そこに結びついた名前や物語をつなぐことを求めます。",
+        "ペルーの15世紀のインカの城塞マチュピチュと、インカが記録に使った結び紐キープが登場します。ブエノスアイレスとリマをそれぞれの国に置き、ペルーでアマゾン川の源を探し、一国内に収まる最高峰アコンカグアに立ちます。さらに、クスコで今も再現される太陽の祭りインティ・ライミと、リオのカーニバルも出てきます。",
+        "どの解答にも短い解説が付き、完全な解答一覧はクイズの下にあります。アカウント不要、時間制限なし。一度目は得点のために、二度目は地理のために。大陸を旅した人も、地図でしか知らない人も、当てずっぽうではなく考えて解けるように作られています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は自然地理と人間の歴史を組み合わせています。山脈、川とその源が、首都や帝国の城塞、今も演じられる祭りと並びます。いくつかは、名前を覚えているかよりも、その場所がどの国に属するかを知っているかが鍵になります。",
+        "ペルーが分量の中心で、マチュピチュやリマからインティ・ライミ、アマゾン川の源まで幅広く登場します。ブラジル、アルゼンチン、そして大陸全体が残りを補います。各項目は独立しているので、記憶の確認であると同時に地図を読む練習にもなります。"
+      ],
+      "covers": [
+        "インカの世界：パチャクティの時代に築かれたペルーの15世紀の城塞マチュピチュと、記録用の結び紐キープ",
+        "山脈：南アメリカの西縁を走るアンデス山脈と、標高6,961メートルで一国内に完全に収まる最高峰アコンカグア",
+        "アマゾン川：南アメリカ最大の川。ペルーに源を発し、ブラジルを流れ、世界の河川水量の約五分の一を運ぶ",
+        "首都：ラ・プラタ川沿いのアルゼンチンのブエノスアイレスと、1535年にスペイン人が建てたペルーのリマ",
+        "祭りと都市：クスコで再現されるインカの太陽神の祭りインティ・ライミと、ブラジルのリオのカーニバル"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ブラジルだけのクイズですか？",
+          "いいえ。ブラジルはアマゾン川とリオのカーニバルで登場しますが、マチュピチュ、リマ、インティ・ライミ、アマゾン川の源などペルーに関する問題が多く、アルゼンチンもブエノスアイレスとアコンカグアで出てきます。"
+        ],
+        [
+          "スペイン語やポルトガル語を知る必要がありますか？",
+          "いいえ。問題は平易な日本語で書かれ、地名もよく知られた形で示されます。聞き慣れない名詞でも、答えを導けるだけの文脈が添えられています。"
+        ],
+        [
+          "問題は繰り返されますか？",
+          "はい。結果を再現できるよう順番と選択肢は固定ですが、何度でも遊べます。解答と解説はすべてゲームの下に載っています。"
+        ],
+        [
+          "なぜマチュピチュとインカの問題が二つあるのですか？",
+          "城塞と建設者が別々の知識だからです。一方はマチュピチュがどこにあり、どの文明が築いたかを問い、もう一方は建設時に誰が支配していたかを問います。同じ題材を別の角度から見ています。"
+        ]
+      ]
+    }
+  }
+}

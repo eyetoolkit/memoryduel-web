@@ -1,0 +1,263 @@
+{
+  "slug": "famous-artists",
+  "copy": {
+    "en": {
+      "eyebrow": "Arts quiz",
+      "crumb": "Famous artists",
+      "h1": "Artists and Musicians Quiz",
+      "intro": [
+        "An artist is often remembered by one object: a violin, a trumpet, a saxophone, a paintbrush. This quiz identifies fifteen of them through the tools they used and the works they left, moving from Vivaldi's violin concertos and Paganini's violin to Louis Armstrong's trumpet, Charlie Parker's saxophone, the voices behind Thriller and 1989, and the painters who turned brushes into images of pain and protest.",
+        "It also looks at the lives behind the work: Van Gogh as a Dutch Post-Impressionist painter, Frida Kahlo's self-portraits about pain and identity, Beethoven composing after losing most of his hearing, Picasso responding to the bombing of Guernica, Andrew Lloyd Webber writing The Phantom of the Opera, and the difference between Bob Dylan and Leonard Cohen, whose Hallelujah was not written by Dylan at all.",
+        "Every question has a short explanation, and the full key sits below the quiz. No sign-up, no timer and no limit on retries — play once for a score, then again to sort out who played which instrument and who wrote which song. You need no specialist training or prior knowledge of music history: the clues are in the questions."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions mix musicians and painters instead of separating them into different quizzes. You will be asked which instrument belongs to Paganini, Armstrong or Charlie Parker, which painter made The Starry Night and who painted Guernica, and which pop album marked a shift from country to pop.",
+        "A second layer is attribution and biography: who was called the King of Pop, which composer kept writing while deaf, which song was written by Leonard Cohen rather than Bob Dylan. The quiz keeps returning to the gap between recognising a name and knowing what that person actually made."
+      ],
+      "covers": [
+        "Instruments: Paganini and the violin, Louis Armstrong and the trumpet, Charlie Parker and the saxophone",
+        "Classical and stage: Vivaldi's Four Seasons violin concertos; Andrew Lloyd Webber and The Phantom of the Opera",
+        "Pop and songwriting: Michael Jackson's Thriller (1982), the King of Pop title, Taylor Swift's 1989 (2014), Bob Dylan and Hallelujah by Leonard Cohen (1984)",
+        "Painters: Van Gogh (Dutch Post-Impressionist, Starry Night, Sunflowers), Picasso (Guernica, 1937) and Frida Kahlo's self-portraits",
+        "Lives behind the work: Beethoven's deafness, Kahlo's themes of pain and identity, and the songs that were not written by Bob Dylan"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Which instruments are associated with Louis Armstrong and Paganini?",
+          "Louis Armstrong, the jazz legend, is associated with the trumpet; Niccolò Paganini, the Italian virtuoso, with the violin. Charlie Parker, nicknamed Bird, was an influential saxophonist and a pioneer of bebop."
+        ],
+        [
+          "Who is the King of Pop, and which album secured that title?",
+          "Michael Jackson. His 1982 album Thriller is his sixth studio album and the best-selling album of all time; the King of Pop title reflects his commercial success and his influence on pop music."
+        ],
+        [
+          "Which painters appear in the quiz?",
+          "Vincent van Gogh, the Dutch Post-Impressionist, painted The Starry Night in 1889 and created several versions of his Sunflowers. Picasso painted Guernica in 1937. Frida Kahlo, the Mexican painter, is known for self-portraits exploring pain and identity."
+        ],
+        [
+          "Which song in the quiz was not written by Bob Dylan?",
+          "Hallelujah was written by Leonard Cohen and released in 1984. The other songs in that question were written by Bob Dylan."
+        ]
+      ],
+      "title": "Artists and Musicians Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on famous artists and musicians: Vivaldi, Frida Kahlo, Charlie Parker, Van Gogh, Michael Jackson and more. Answers explained."
+    },
+    "de": {
+      "eyebrow": "Kultur-Quiz",
+      "crumb": "Berühmte Künstler",
+      "h1": "Quiz über Künstler und Musiker",
+      "intro": [
+        "Eine Künstlerin oder ein Künstler wird oft an einem Gegenstand erinnert: einer Geige, einer Trompete, einem Saxofon, einem Pinsel. Dieses Quiz erkennt fünfzehn von ihnen an ihren Werkzeugen und an dem, was sie hinterlassen haben — von Vivaldis Violinkonzerten und Paganinis Geige bis zu Louis Armstrongs Trompete, Charlie Parkers Saxofon und den Stimmen hinter Thriller und 1989.",
+        "Es schaut auch auf das Leben hinter dem Werk: Van Gogh als niederländischer Post-Impressionist, Frida Kahlos Selbstporträts über Schmerz und Identität, Beethoven, der nach dem Verlust seines Gehörs weiter komponierte, Picasso als Reaktion auf die Bombardierung von Guernica, Andrew Lloyd Webber mit dem Phantom der Oper und der Unterschied zwischen Bob Dylan und Leonard Cohen.",
+        "Jede Frage hat eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Quiz. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, dann noch einmal, um zu sortieren, wer welches Instrument spielte und wer welchen Song schrieb. Vorkenntnisse sind nicht nötig: Die Hinweise stehen in den Fragen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen mischen Musiker und Maler, statt sie in getrennte Quizze zu trennen. Gefragt wird, welches Instrument zu Paganini, Armstrong oder Charlie Parker gehört, welcher Maler die Sternennacht schuf und wer Guernica malte, und welches Popalbum den Wechsel von Country zu Pop markierte.",
+        "Eine zweite Ebene sind Zuordnung und Biografie: Wer hieß King of Pop, welcher Komponist schrieb trotz Taubheit weiter, welcher Song stammt von Leonard Cohen und nicht von Bob Dylan. Das Quiz kehrt immer wieder zu der Lücke zurück, die zwischen dem Erkennen eines Namens und dem Wissen um sein Werk liegt."
+      ],
+      "covers": [
+        "Instrumente: Paganini und die Geige, Louis Armstrong und die Trompete, Charlie Parker und das Saxofon",
+        "Klassik und Bühne: Vivaldis Vier Jahreszeiten als Violinkonzerte; Andrew Lloyd Webber und Das Phantom der Oper",
+        "Pop und Songwriting: Michael Jacksons Thriller (1982), der Titel King of Pop, Taylor Swifts 1989 (2014), Bob Dylan und Hallelujah von Leonard Cohen (1984)",
+        "Maler: Van Gogh (niederländischer Post-Impressionist, Sternennacht, Sonnenblumen), Picasso (Guernica, 1937) und Frida Kahlos Selbstporträts",
+        "Leben hinter dem Werk: Beethovens Taubheit, Kahlos Themen Schmerz und Identität und die Songs, die nicht von Bob Dylan stammen"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Welche Instrumente werden mit Louis Armstrong und Paganini verbunden?",
+          "Louis Armstrong, die Jazzlegende, ist mit der Trompete verbunden; Niccolò Paganini, der italienische Virtuose, mit der Geige. Charlie Parker, genannt Bird, war wiederum ein einflussreicher Saxofonist und Pionier des Bebop."
+        ],
+        [
+          "Wer ist der King of Pop, und welches Album machte ihn berühmt?",
+          "Michael Jackson. Sein Album Thriller von 1982 ist sein sechstes Studioalbum und bis heute das meistverkaufte Album der Geschichte; den Titel King of Pop trägt er wegen seines kommerziellen Erfolgs und seines Einflusses auf die Popmusik."
+        ],
+        [
+          "Welche Maler kommen im Quiz vor?",
+          "Vincent van Gogh, der niederländische Post-Impressionist, malte die Sternennacht 1889 und schuf mehrere Versionen seiner Sonnenblumen. Picasso malte 1937 Guernica. Frida Kahlo, die mexikanische Malerin, ist für ihre Selbstporträts über Schmerz und Identität bekannt."
+        ],
+        [
+          "Welcher Song im Quiz stammt nicht von Bob Dylan?",
+          "Hallelujah wurde von Leonard Cohen geschrieben und 1984 veröffentlicht. Die anderen Songs der Frage stammen von Bob Dylan."
+        ]
+      ],
+      "title": "Quiz über Künstler und Musiker — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu berühmten Künstlern und Musikern: Vivaldi, Frida Kahlo, Charlie Parker, Van Gogh, Michael Jackson und mehr."
+    },
+    "es": {
+      "eyebrow": "Quiz de arte",
+      "crumb": "Artistas famosos",
+      "h1": "Quiz de artistas y músicos",
+      "intro": [
+        "A un artista se le recuerda a menudo por un objeto: un violín, una trompeta, un saxofón, un pincel. Este quiz identifica a quince de ellos por sus herramientas y por lo que dejaron, desde los conciertos para violín de Vivaldi y el violín de Paganini hasta la trompeta de Louis Armstrong, el saxofón de Charlie Parker y las voces detrás de Thriller y 1989.",
+        "También mira la vida detrás de la obra: Van Gogh como pintor neerlandés postimpresionista, los autorretratos de Frida Kahlo sobre el dolor y la identidad, Beethoven componiendo tras perder casi toda la audición, Picasso respondiendo al bombardeo de Guernica, Andrew Lloyd Webber con El fantasma de la ópera y la diferencia entre Bob Dylan y Leonard Cohen.",
+        "Cada pregunta tiene una explicación breve y el solucionario completo está debajo del quiz. Sin registro, sin cronómetro y sin límite de intentos: juega una vez por la puntuación y otra para aclarar quién tocaba cada instrumento y quién escribió cada canción. No hace falta formación especializada: las pistas están en las preguntas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas mezclan músicos y pintores en lugar de separarlos en cuestionarios distintos. Te preguntarán qué instrumento corresponde a Paganini, Armstrong o Charlie Parker, qué pintor hizo La noche estrellada y quién pintó Guernica, y qué álbum pop marcó un paso del country al pop.",
+        "Una segunda capa es la atribución y la biografía: quién fue llamado el Rey del Pop, qué compositor siguió escribiendo aunque estaba sordo, qué canción la escribió Leonard Cohen y no Bob Dylan. El quiz vuelve una y otra vez a la distancia entre reconocer un nombre y saber qué hizo esa persona."
+      ],
+      "covers": [
+        "Instrumentos: Paganini y el violín, Louis Armstrong y la trompeta, Charlie Parker y el saxofón",
+        "Clásica y escena: Las cuatro estaciones de Vivaldi como conciertos para violín; Andrew Lloyd Webber y El fantasma de la ópera",
+        "Pop y composición: Thriller de Michael Jackson (1982), el título Rey del Pop, 1989 de Taylor Swift (2014), Bob Dylan y Hallelujah de Leonard Cohen (1984)",
+        "Pintores: Van Gogh (postimpresionista neerlandés, La noche estrellada, Los girasoles), Picasso (Guernica, 1937) y los autorretratos de Frida Kahlo",
+        "La vida detrás de la obra: la sordera de Beethoven, los temas de dolor e identidad de Kahlo y las canciones que no son de Bob Dylan"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Qué instrumentos se asocian con Louis Armstrong y Paganini?",
+          "Louis Armstrong, la leyenda del jazz, se asocia con la trompeta; Niccolò Paganini, el virtuoso italiano, con el violín. Charlie Parker, apodado Bird, fue un saxofonista muy influyente y pionero del bebop."
+        ],
+        [
+          "¿Quién es el Rey del Pop y qué álbum lo consagró?",
+          "Michael Jackson. Su álbum Thriller de 1982 es su sexto disco de estudio y el más vendido de la historia; el título de Rey del Pop le viene de su éxito comercial y su influencia en la música pop."
+        ],
+        [
+          "¿Qué pintores aparecen en el quiz?",
+          "Vincent van Gogh, el postimpresionista neerlandés, pintó La noche estrellada en 1889 y creó varias versiones de sus Girasoles. Picasso pintó Guernica en 1937. Frida Kahlo, la pintora mexicana, es conocida por sus autorretratos sobre el dolor y la identidad."
+        ],
+        [
+          "¿Qué canción del quiz no es de Bob Dylan?",
+          "Hallelujah fue escrita por Leonard Cohen y publicada en 1984. Las otras canciones de la pregunta sí son de Bob Dylan."
+        ]
+      ],
+      "title": "Quiz de artistas y músicos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre artistas y músicos famosos: Vivaldi, Frida Kahlo, Charlie Parker, Van Gogh, Michael Jackson y más."
+    },
+    "fr": {
+      "eyebrow": "Quiz culture",
+      "crumb": "Artistes célèbres",
+      "h1": "Quiz sur les artistes et musiciens",
+      "intro": [
+        "Un artiste est souvent retenu pour un objet : un violon, une trompette, un saxophone, un pinceau. Ce quiz en identifie quinze par leurs outils et par ce qu’ils ont laissé, des concertos pour violon de Vivaldi et du violon de Paganini à la trompette de Louis Armstrong, au saxophone de Charlie Parker et aux voix derrière Thriller et 1989.",
+        "Il regarde aussi la vie derrière l’œuvre : Van Gogh en peintre néerlandais postimpressionniste, les autoportraits de Frida Kahlo sur la douleur et l’identité, Beethoven composant après avoir perdu presque toute son ouïe, Picasso répondant au bombardement de Guernica, Andrew Lloyd Webber avec Le Fantôme de l’opéra, et la différence entre Bob Dylan et Leonard Cohen.",
+        "Chaque question s’accompagne d’une courte explication et le corrigé complet se trouve sous le quiz. Pas d’inscription, pas de chronomètre, pas de limite de tentatives : jouez une fois pour le score, puis une autre pour démêler qui jouait de quel instrument et qui a écrit quelle chanson. Aucune formation spécialisée n’est nécessaire : les indices sont dans les questions."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions mêlent musiciens et peintres au lieu de les séparer en plusieurs quiz. On vous demandera quel instrument appartient à Paganini, Armstrong ou Charlie Parker, quel peintre a fait La Nuit étoilée et qui a peint Guernica, et quel album pop a marqué un passage de la country à la pop.",
+        "Une seconde couche est celle de l’attribution et de la biographie : qui était surnommé le roi de la pop, quel compositeur continuait d’écrire malgré sa surdité, quelle chanson est de Leonard Cohen et non de Bob Dylan. Le quiz revient sans cesse à l’écart entre reconnaître un nom et savoir ce que cette personne a réellement créé."
+      ],
+      "covers": [
+        "Instruments : Paganini et le violon, Louis Armstrong et la trompette, Charlie Parker et le saxophone",
+        "Classique et scène : Les Quatre Saisons de Vivaldi, concertos pour violon ; Andrew Lloyd Webber et Le Fantôme de l’opéra",
+        "Pop et écriture : Thriller de Michael Jackson (1982), le titre de roi de la pop, 1989 de Taylor Swift (2014), Bob Dylan et Hallelujah de Leonard Cohen (1984)",
+        "Peintres : Van Gogh (postimpressionniste néerlandais, La Nuit étoilée, Les Tournesols), Picasso (Guernica, 1937) et les autoportraits de Frida Kahlo",
+        "La vie derrière l’œuvre : la surdité de Beethoven, les thèmes de douleur et d’identité chez Kahlo, et les chansons qui ne sont pas de Bob Dylan"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Quels instruments sont associés à Louis Armstrong et à Paganini ?",
+          "Louis Armstrong, la légende du jazz, est associé à la trompette ; Niccolò Paganini, le virtuose italien, au violon. Charlie Parker, surnommé Bird, était un saxophoniste très influent et un pionnier du bebop."
+        ],
+        [
+          "Qui est le roi de la pop et quel album l’a consacré ?",
+          "Michael Jackson. Son album Thriller de 1982 est son sixième album studio et l’album le plus vendu de tous les temps ; le titre de roi de la pop lui vient de son succès commercial et de son influence sur la musique pop."
+        ],
+        [
+          "Quels peintres apparaissent dans le quiz ?",
+          "Vincent van Gogh, le postimpressionniste néerlandais, a peint La Nuit étoilée en 1889 et réalisé plusieurs versions de ses Tournesols. Picasso a peint Guernica en 1937. Frida Kahlo, la peintre mexicaine, est connue pour ses autoportraits sur la douleur et l’identité."
+        ],
+        [
+          "Quelle chanson du quiz n’est pas de Bob Dylan ?",
+          "Hallelujah a été écrite par Leonard Cohen et publiée en 1984. Les autres chansons de la question sont bien de Bob Dylan."
+        ]
+      ],
+      "title": "Quiz sur les artistes et musiciens — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur des artistes et musiciens célèbres : Vivaldi, Frida Kahlo, Charlie Parker, Van Gogh, Michael Jackson et plus."
+    },
+    "zh": {
+      "eyebrow": "艺术测验",
+      "crumb": "著名艺术家",
+      "h1": "艺术家与音乐家测验",
+      "intro": [
+        "人们记住一位艺术家，往往是通过一件物品：小提琴、小号、萨克斯管或画笔。这份测验用他们手中的乐器和留下的作品来辨认十五位人物，从维瓦尔第的小提琴协奏曲、帕格尼尼的小提琴，到路易斯·阿姆斯特朗的小号、查理·帕克的萨克斯管，以及《颤栗》和《1989》背后的声音。",
+        "它也看向作品背后的人生：梵高是荷兰后印象派画家，弗里达·卡罗用自画像谈痛苦与身份，贝多芬在几乎失去听力后仍继续作曲，毕加索回应格尔尼卡遭轰炸，安德鲁·劳埃德·韦伯写下《歌剧魅影》，以及鲍勃·迪伦与莱昂纳德·科恩的区别。",
+        "每道题都有简短解析，完整答案就在测验下方。无需注册、没有计时、不限重试——先玩一遍看分数，再玩一遍理清谁演奏哪种乐器、谁写了哪首歌。你不需要专业训练：线索都在题目里。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目把音乐家与画家混在一起，而不是分成几份测验。它会问帕格尼尼、阿姆斯特朗或查理·帕克分别对应哪种乐器，哪位画家画了《星月夜》、谁画了《格尔尼卡》，以及哪张流行专辑标志了从乡村到流行的转向。",
+        "第二层是归属与生平：谁被称为“流行之王”、哪位作曲家在失聪后仍继续写作、哪首歌出自莱昂纳德·科恩而非鲍勃·迪伦。测验不断回到同一个差距——认得一个名字，和知道他究竟创作了什么，并不是一回事。"
+      ],
+      "covers": [
+        "乐器：帕格尼尼与小提琴、路易斯·阿姆斯特朗与小号、查理·帕克与萨克斯管",
+        "古典与舞台：维瓦尔第的小提琴协奏曲《四季》；安德鲁·劳埃德·韦伯与《歌剧魅影》",
+        "流行与创作：迈克尔·杰克逊的《颤栗》（1982）、流行之王称号、泰勒·斯威夫特的《1989》（2014）、鲍勃·迪伦与莱昂纳德·科恩的《Hallelujah》（1984）",
+        "画家：梵高（荷兰后印象派，《星月夜》《向日葵》）、毕加索（《格尔尼卡》，1937）与弗里达·卡罗的自画像",
+        "作品背后的人生：贝多芬的失聪、卡罗笔下的痛苦与身份，以及并非鲍勃·迪伦所写的歌曲"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "路易斯·阿姆斯特朗与帕格尼尼分别以什么乐器闻名？",
+          "爵士传奇路易斯·阿姆斯特朗以小号闻名；意大利演奏大师尼科洛·帕格尼尼以小提琴闻名。绰号“小鸟”的查理·帕克则是一位极具影响力的萨克斯管演奏家，也是比波普的先驱。"
+        ],
+        [
+          "“流行之王”是谁，哪张专辑让他登顶？",
+          "迈克尔·杰克逊。1982 年的《颤栗》是他的第六张录音室专辑，也是史上最畅销的专辑；“流行之王”的称号来自他的商业成就和对流行音乐的影响。"
+        ],
+        [
+          "测验中出现了哪些画家？",
+          "荷兰后印象派画家文森特·梵高于 1889 年画出《星月夜》，并创作了多幅《向日葵》。毕加索于 1937 年创作《格尔尼卡》。墨西哥画家弗里达·卡罗以表现痛苦与身份的自画像著称。"
+        ],
+        [
+          "测验中哪首歌不是鲍勃·迪伦写的？",
+          "《Hallelujah》由莱昂纳德·科恩创作，1984 年发行。题目中另外几首歌确实出自鲍勃·迪伦之手。"
+        ]
+      ],
+      "title": "艺术家与音乐家测验 — {n} 道题附答案",
+      "desc": "{n} 道著名艺术家与音乐家题：维瓦尔第、弗里达·卡罗、查理·帕克、梵高、迈克尔·杰克逊等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "アートクイズ",
+      "crumb": "有名なアーティスト",
+      "h1": "アーティストとミュージシャンのクイズ",
+      "intro": [
+        "芸術家は一つの道具で覚えられることが多いものです。バイオリン、トランペット、サックス、筆。このクイズはその道具と残した作品から十五人を見分けます。ヴィヴァルディのバイオリン協奏曲とパガニーニのバイオリンから、ルイ・アームストロングのトランペット、チャーリー・パーカーのサックス、そして『スリラー』と『1989』の歌声へと進みます。",
+        "作品の背後の人生も見ます。オランダのポスト印象派画家であるゴッホ、痛みとアイデンティティを描いたフリーダ・カーロの自画像、聴力の大部分を失ってからも作曲したベートーヴェン、ゲルニカ爆撃への応答として描かれたピカソ、アンドルー・ロイド・ウェバーの『オペラ座の怪人』、そしてボブ・ディランとレナード・コーエンの違いです。",
+        "すべての問題に短い解説が付き、完全な解答一覧はクイズの下にあります。登録不要、タイマーなし、再挑戦も自由です。まず一度解いて点数を確かめ、もう一度解いて、だれがどの楽器を演奏し、だれがどの歌を書いたのかを整理してください。専門的な知識は要りません。手がかりは問題の中にあります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は音楽家と画家を別々のクイズに分けず、混ぜて出します。パガニーニ、アームストロング、チャーリー・パーカーがそれぞれどの楽器なのか、だれが『星月夜』を描き、だれが『ゲルニカ』を描いたのか、どのポップアルバムがカントリーからポップへの転換を示したのかを尋ねます。",
+        "第二の層は帰属と伝記です。だれがキング・オブ・ポップと呼ばれたのか、どの作曲家がろう者になっても書き続けたのか、どの歌がボブ・ディランではなくレナード・コーエンの作なのか。クイズは、名前を知ることとその人が実際に何を作ったかを知ることの差に何度も戻ってきます。"
+      ],
+      "covers": [
+        "楽器：パガニーニとバイオリン、ルイ・アームストロングとトランペット、チャーリー・パーカーとサックス",
+        "クラシックと舞台：ヴィヴァルディのバイオリン協奏曲『四季』、アンドルー・ロイド・ウェバーと『オペラ座の怪人』",
+        "ポップスと作詞作曲：マイケル・ジャクソンの『スリラー』（1982年）、キング・オブ・ポップの称号、テイラー・スウィフトの『1989』（2014年）、ボブ・ディランとレナード・コーエンの『Hallelujah』（1984年）",
+        "画家：ゴッホ（オランダのポスト印象派、『星月夜』『ひまわり』）、ピカソ（『ゲルニカ』、1937年）、フリーダ・カーロの自画像",
+        "作品の背後の人生：ベートーヴェンの難聴、カーロの痛みとアイデンティティ、そしてボブ・ディラン作ではない歌"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ルイ・アームストロングとパガニーニはそれぞれどの楽器で知られていますか？",
+          "ジャズの伝説ルイ・アームストロングはトランペット、イタリアの演奏家ニコロ・パガニーニはバイオリンで知られています。バードの愛称で呼ばれたチャーリー・パーカーは、影響力の大きいサックス奏者でビバップの先駆者でした。"
+        ],
+        [
+          "キング・オブ・ポップはだれで、どのアルバムがその地位を確立しましたか？",
+          "マイケル・ジャクソンです。1982年の『スリラー』は彼の6枚目のスタジオアルバムで、史上最も売れたアルバムです。キング・オブ・ポップの称号は、商業的な成功とポップスへの影響によるものです。"
+        ],
+        [
+          "クイズにはどの画家が登場しますか？",
+          "オランダのポスト印象派画家フィンセント・ファン・ゴッホは1889年に『星月夜』を描き、『ひまわり』の複数バージョンも制作しました。ピカソは1937年に『ゲルニカ』を描きました。メキシコの画家フリーダ・カーロは、痛みとアイデンティティを表した自画像で知られています。"
+        ],
+        [
+          "クイズの中でボブ・ディランの作ではない歌はどれですか？",
+          "『Hallelujah』はレナード・コーエンが書き、1984年に発表しました。問題のほかの曲はボブ・ディランの作品です。"
+        ]
+      ],
+      "title": "アーティストとミュージシャンのクイズ — {n}問・解答付き",
+      "desc": "ヴィヴァルディ、フリーダ・カーロ、チャーリー・パーカー、ゴッホ、マイケル・ジャクソンなど{n}問のアーティストクイズ。すべて解説付き。"
+    }
+  }
+}

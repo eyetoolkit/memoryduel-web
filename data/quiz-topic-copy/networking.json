@@ -1,0 +1,263 @@
+{
+  "slug": "networking",
+  "copy": {
+    "en": {
+      "eyebrow": "Tech quiz",
+      "crumb": "Networking basics",
+      "h1": "Networking Quiz",
+      "intro": [
+        "Most of networking happens out of sight, behind a cable or a Wi-Fi symbol, and this quiz brings the invisible parts back into view. You will identify what a firewall blocks, what a switch does inside a local network, how a DNS server turns a name into an address, and why IPv6 needs 128-bit addresses when IPv4 manages with 32.",
+        "The questions also clear up vocabulary people use without checking: the 'Wi' in Wi-Fi is not short for 'Wireless Fidelity' but part of a brand name, MAC stands for Media Access Control, and TCP — Transmission Control Protocol — is the one that guarantees ordered, reliable delivery. HTTP/2, meanwhile, added header compression and multiplexing over a single connection rather than several.",
+        "One question climbs the OSI model to Layer 4, the Transport Layer, which handles end-to-end communication and error recovery, and another asks how a link-local IPv6 address is built: a 64-bit prefix followed by a 64-bit interface identifier from EUI-64. Every answer is explained, the full key is below, and you can retry without an account or even a clock."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "Fifteen questions move between names, devices, protocols and addresses rather than staying on one layer. You will see how a LAN is wired together, where security sits, and how the internet translates human-readable names into numbers that routers can use.",
+        "Several questions come in pairs — two on Wi-Fi, two on IP addresses, two on IPv6 — because testing the same idea from a second angle shows whether you know the concept or only the wording."
+      ],
+      "covers": [
+        "Wi-Fi as a brand name, and what it actually refers to: wireless networking",
+        "Security and identity: firewalls, MAC addresses and IP addresses",
+        "Devices and roles: switches in a LAN, servers and DNS resolution",
+        "Protocols: TCP, HTTP/2 with header compression and multiplexing, and the OSI Transport Layer",
+        "IPv6: 128-bit addressing, the EUI-64 64-bit interface identifier and the larger address space"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is Wi-Fi short for 'Wireless Fidelity'?",
+          "No. The 'Wi' in Wi-Fi does not stand for anything; Wi-Fi is a marketing name created by the Wi-Fi Alliance, in the same way that Kodak or Google are brands. It is commonly used to refer to wireless networking technology."
+        ],
+        [
+          "What is the difference between a switch and a server?",
+          "A switch connects multiple computers in a local area network, operating at Layer 2 and forwarding frames based on MAC addresses. A server is a computer that provides data or services to other computers, which are its clients."
+        ],
+        [
+          "Why does IPv6 use 128-bit addresses?",
+          "IPv4 has 32-bit addresses, about 4.3 billion of them, which are running out. IPv6 uses 128 bits, roughly 340 undecillion addresses, so the main advantage is a vastly larger pool of unique addresses."
+        ],
+        [
+          "Which OSI layer handles error recovery?",
+          "The Transport Layer, Layer 4, is responsible for end-to-end communication, flow control and error recovery. TCP is the standard example of a transport-layer protocol that delivers data reliably and in order."
+        ]
+      ],
+      "title": "Networking Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on networking: Wi-Fi, firewalls, MAC and IP addresses, DNS, TCP, HTTP/2 and IPv6, from LANs to the OSI model. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Technik-Quiz",
+      "crumb": "Netzwerkgrundlagen",
+      "h1": "Quiz über Netzwerke",
+      "intro": [
+        "Ein Großteil der Netzwerktechnik spielt sich unsichtbar ab, hinter einem Kabel oder einem Wi-Fi-Symbol, und dieses Quiz holt die verborgenen Teile ans Licht. Sie bestimmen, was eine Firewall blockiert, was ein Switch im lokalen Netzwerk tut, wie ein DNS-Server einen Namen in eine Adresse übersetzt und warum IPv6 128-Bit-Adressen braucht, während IPv4 mit 32 Bit auskommt.",
+        "Die Fragen räumen auch mit Begriffen auf, die man benutzt, ohne sie zu prüfen: Das „Wi“ in Wi-Fi ist keine Abkürzung für „Wireless Fidelity“, sondern Teil eines Markennamens, MAC steht für Media Access Control, und TCP — Transmission Control Protocol — ist das Protokoll, das geordnete, zuverlässige Zustellung garantiert. HTTP/2 wiederum führte Header-Komprimierung und Multiplexing über eine einzige Verbindung ein.",
+        "Eine Frage steigt im OSI-Modell bis zu Schicht 4 hinauf, der Transportschicht, die Ende-zu-Ende-Kommunikation und Fehlerbehebung übernimmt; eine andere fragt, wie eine Link-Local-Adresse unter IPv6 aufgebaut ist: ein 64-Bit-Präfix und ein 64-Bit-Interface-Identifier aus EUI-64. Jede Antwort wird erklärt, der vollständige Lösungsschlüssel steht unten, und Wiederholen ist ohne Konto und ohne Uhr möglich."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die fünfzehn Fragen bewegen sich zwischen Namen, Geräten, Protokollen und Adressen, statt auf einer Ebene zu bleiben. Sie zeigen, wie ein lokales Netzwerk aufgebaut ist, wo Sicherheit sitzt und wie das Internet lesbare Namen in Zahlen übersetzt, mit denen Router arbeiten können.",
+        "Mehrere Fragen treten paarweise auf — zwei zu Wi-Fi, zwei zu IP-Adressen, zwei zu IPv6 —, weil eine zweite Perspektive auf denselben Gedanken zeigt, ob Sie das Konzept kennen oder nur die Formulierung."
+      ],
+      "covers": [
+        "Wi-Fi als Markenname und seine tatsächliche Bedeutung: drahtlose Netzwerktechnik",
+        "Sicherheit und Identität: Firewalls, MAC-Adressen und IP-Adressen",
+        "Geräte und Rollen: Switches im LAN, Server und DNS-Auflösung",
+        "Protokolle: TCP, HTTP/2 mit Header-Komprimierung und Multiplexing sowie die Transportschicht im OSI-Modell",
+        "IPv6: 128-Bit-Adressen, der 64-Bit-Interface-Identifier nach EUI-64 und der größere Adressraum"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Steht Wi-Fi für „Wireless Fidelity“?",
+          "Nein. Das „Wi“ in Wi-Fi steht für nichts; Wi-Fi ist ein Marketingname der Wi-Fi Alliance, ähnlich wie Kodak oder Google Markennamen sind. Umgangssprachlich bezeichnet man mit Wi-Fi drahtlose Netzwerktechnik."
+        ],
+        [
+          "Was ist der Unterschied zwischen Switch und Server?",
+          "Ein Switch verbindet mehrere Computer in einem lokalen Netzwerk, arbeitet auf Schicht 2 und leitet Frames anhand von MAC-Adressen weiter. Ein Server ist ein Computer, der anderen Computern, seinen Clients, Daten oder Dienste bereitstellt."
+        ],
+        [
+          "Warum nutzt IPv6 128-Bit-Adressen?",
+          "IPv4 hat 32-Bit-Adressen, etwa 4,3 Milliarden, und diese gehen aus. IPv6 verwendet 128 Bit, rund 340 Undezillionen Adressen; der Hauptvorteil ist ein weit größerer Bestand eindeutiger Adressen."
+        ],
+        [
+          "Welche OSI-Schicht kümmert sich um Fehlerbehebung?",
+          "Die Transportschicht, Schicht 4, ist für Ende-zu-Ende-Kommunikation, Flusskontrolle und Fehlerbehebung zuständig. TCP ist das klassische Beispiel eines Transportschichtprotokolls, das Daten zuverlässig und in der richtigen Reihenfolge liefert."
+        ]
+      ],
+      "title": "Quiz über Netzwerke — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Netzwerken: Wi-Fi, Firewalls, MAC- und IP-Adressen, DNS, TCP, HTTP/2 und IPv6, vom LAN bis zum OSI-Modell. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de tecnología",
+      "crumb": "Fundamentos de redes",
+      "h1": "Quiz sobre redes informáticas",
+      "intro": [
+        "Gran parte de las redes ocurre fuera de la vista, detrás de un cable o de un símbolo de Wi-Fi, y este quiz devuelve a la superficie lo invisible. Identificarás qué bloquea un cortafuegos, qué hace un conmutador dentro de una red local, cómo un servidor DNS convierte un nombre en una dirección y por qué IPv6 necesita direcciones de 128 bits cuando IPv4 se arregla con 32.",
+        "Las preguntas también aclaran términos que se usan sin comprobarlos: el «Wi» de Wi-Fi no significa «Wireless Fidelity», sino que forma parte de un nombre de marca; MAC significa Media Access Control, y TCP —Transmission Control Protocol— es el protocolo que garantiza una entrega ordenada y fiable. HTTP/2, por su parte, añadió compresión de cabeceras y multiplexación sobre una sola conexión.",
+        "Una pregunta sube por el modelo OSI hasta la capa 4, la capa de transporte, que se ocupa de la comunicación extremo a extremo y de la recuperación de errores; otra pregunta cómo se forma una dirección link-local de IPv6: un prefijo de 64 bits y un identificador de interfaz de 64 bits obtenido con EUI-64. Todas las respuestas se explican, el solucionario completo está abajo y puedes repetir sin cuenta ni cronómetro."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las quince preguntas se mueven entre nombres, dispositivos, protocolos y direcciones en lugar de quedarse en una sola capa. Muestran cómo se conecta una red local, dónde está la seguridad y cómo internet traduce nombres legibles en números que los routers pueden usar.",
+        "Varias preguntas van por parejas —dos sobre Wi-Fi, dos sobre direcciones IP, dos sobre IPv6— porque una segunda mirada al mismo concepto revela si conoces la idea o solo la fórmula."
+      ],
+      "covers": [
+        "Wi-Fi como nombre de marca y lo que designa en realidad: tecnología de redes inalámbricas",
+        "Seguridad e identidad: cortafuegos, direcciones MAC y direcciones IP",
+        "Dispositivos y funciones: conmutadores en una LAN, servidores y resolución DNS",
+        "Protocolos: TCP, HTTP/2 con compresión de cabeceras y multiplexación, y la capa de transporte del modelo OSI",
+        "IPv6: direcciones de 128 bits, el identificador de interfaz de 64 bits de EUI-64 y el mayor espacio de direcciones"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Wi-Fi significa «Wireless Fidelity»?",
+          "No. El «Wi» de Wi-Fi no significa nada; Wi-Fi es un nombre comercial creado por la Wi-Fi Alliance, igual que Kodak o Google son marcas. Se usa habitualmente para referirse a la tecnología de redes inalámbricas."
+        ],
+        [
+          "¿Qué diferencia hay entre un conmutador y un servidor?",
+          "Un conmutador conecta varios ordenadores en una red de área local, opera en la capa 2 y reenvía tramas según las direcciones MAC. Un servidor es un ordenador que proporciona datos o servicios a otros ordenadores, sus clientes."
+        ],
+        [
+          "¿Por qué IPv6 usa direcciones de 128 bits?",
+          "IPv4 tiene direcciones de 32 bits, unos 4.300 millones, que se están agotando. IPv6 emplea 128 bits, alrededor de 340 undecillones de direcciones, así que su principal ventaja es un conjunto mucho mayor de direcciones únicas."
+        ],
+        [
+          "¿Qué capa del modelo OSI se encarga de recuperar errores?",
+          "La capa de transporte, la capa 4, se responsabiliza de la comunicación extremo a extremo, el control de flujo y la recuperación de errores. TCP es el ejemplo clásico de protocolo de transporte que entrega los datos de forma fiable y ordenada."
+        ]
+      ],
+      "title": "Quiz sobre redes informáticas — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre redes: Wi-Fi, cortafuegos, direcciones MAC e IP, DNS, TCP, HTTP/2 e IPv6. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz technologie",
+      "crumb": "Bases des réseaux",
+      "h1": "Quiz sur les réseaux informatiques",
+      "intro": [
+        "Une grande partie des réseaux se passe hors de vue, derrière un câble ou un symbole Wi-Fi, et ce quiz ramène à la surface ce qui reste invisible. Vous identifierez ce qu'un pare-feu bloque, ce que fait un commutateur dans un réseau local, comment un serveur DNS transforme un nom en adresse et pourquoi IPv6 a besoin d'adresses de 128 bits alors qu'IPv4 se contente de 32.",
+        "Les questions clarifient aussi des mots que l'on emploie sans vérifier : le « Wi » de Wi-Fi n'est pas l'abréviation de « Wireless Fidelity », mais fait partie d'un nom de marque ; MAC signifie Media Access Control, et TCP — Transmission Control Protocol — est le protocole qui garantit une livraison ordonnée et fiable. HTTP/2, de son côté, a ajouté la compression des en-têtes et le multiplexage sur une seule connexion.",
+        "Une question monte dans le modèle OSI jusqu'à la couche 4, la couche de transport, qui gère la communication de bout en bout et la correction des erreurs ; une autre demande comment se construit une adresse link-local IPv6 : un préfixe de 64 bits et un identifiant d'interface de 64 bits issu d'EUI-64. Chaque réponse est expliquée, le corrigé complet se trouve en dessous et vous pouvez rejouer sans compte ni chronomètre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les quinze questions passent des noms aux équipements, aux protocoles et aux adresses, sans rester sur une seule couche. Elles montrent comment un réseau local est relié, où se situe la sécurité et comment Internet traduit des noms lisibles en nombres utilisables par les routeurs.",
+        "Plusieurs questions vont par paires — deux sur Wi-Fi, deux sur les adresses IP, deux sur IPv6 —, car un second regard sur la même idée révèle si vous connaissez le concept ou seulement la formule."
+      ],
+      "covers": [
+        "Wi-Fi comme nom de marque et ce qu'il désigne vraiment : une technologie de réseau sans fil",
+        "Sécurité et identité : pare-feu, adresses MAC et adresses IP",
+        "Équipements et rôles : commutateurs dans un réseau local, serveurs et résolution DNS",
+        "Protocoles : TCP, HTTP/2 avec compression des en-têtes et multiplexage, et la couche de transport du modèle OSI",
+        "IPv6 : adressage sur 128 bits, identifiant d'interface de 64 bits d'EUI-64 et espace d'adresses élargi"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Wi-Fi signifie-t-il « Wireless Fidelity » ?",
+          "Non. Le « Wi » de Wi-Fi ne signifie rien ; Wi-Fi est un nom commercial créé par la Wi-Fi Alliance, comme Kodak ou Google sont des marques. On l'emploie couramment pour désigner la technologie de réseau sans fil."
+        ],
+        [
+          "Quelle différence entre un commutateur et un serveur ?",
+          "Un commutateur relie plusieurs ordinateurs dans un réseau local, travaille en couche 2 et transmet les trames selon les adresses MAC. Un serveur est un ordinateur qui fournit des données ou des services à d'autres ordinateurs, ses clients."
+        ],
+        [
+          "Pourquoi IPv6 utilise-t-il des adresses de 128 bits ?",
+          "IPv4 dispose d'adresses de 32 bits, environ 4,3 milliards, qui s'épuisent. IPv6 en utilise 128, soit environ 340 undécillions d'adresses : son principal avantage est donc un immense vivier d'adresses uniques."
+        ],
+        [
+          "Quelle couche du modèle OSI gère la correction des erreurs ?",
+          "La couche de transport, la couche 4, assure la communication de bout en bout, le contrôle de flux et la correction des erreurs. TCP en est l'exemple classique, avec une livraison fiable et dans l'ordre."
+        ]
+      ],
+      "title": "Quiz sur les réseaux informatiques — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les réseaux : Wi-Fi, pare-feu, adresses MAC et IP, DNS, TCP, HTTP/2 et IPv6. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "科技测验",
+      "crumb": "网络基础",
+      "h1": "计算机网络测验",
+      "intro": [
+        "大多数网络工作都发生在看不见的地方：一根网线后面，或者一个 Wi-Fi 图标后面。这份测验把那些隐藏的部分重新摆到眼前。你要判断防火墙拦截什么、交换机在局域网里做什么、DNS 服务器如何把域名换成地址，以及为什么 IPv4 用 32 位就够，IPv6 却需要 128 位。",
+        "题目还会澄清一些人们常挂在嘴边却不加核实的说法：Wi-Fi 里的「Wi」并不是「Wireless Fidelity」的缩写，而是品牌名的一部分；MAC 是 Media Access Control（媒体访问控制）；TCP——Transmission Control Protocol（传输控制协议）——负责有序、可靠地送达数据。HTTP/2 则在单条连接上加入了头部压缩和多路复用。",
+        "有一题沿 OSI 模型上到第 4 层，也就是传输层，它负责端到端通信与差错恢复；另一题问 IPv6 链路本地地址如何构成：64 位前缀，加上由 EUI-64 生成的 64 位接口标识符。每题都有解释，完整答案在下方，无需账号、没有计时，可以反复作答。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "十五道题在名称、设备、协议和地址之间切换，而不是停留在某一层。它们展示局域网如何连起来、安全防护放在哪里，以及互联网怎样把可读的名字转换成路由器能用的数字。",
+        "有几组题成对出现——两道 Wi-Fi、两道 IP 地址、两道 IPv6——因为从第二个角度考同一个概念，能看出你是理解了原理，还是只记住了说法。"
+      ],
+      "covers": [
+        "Wi-Fi 是品牌名，以及它实际指代的东西：无线网络技术",
+        "安全与身份：防火墙、MAC 地址和 IP 地址",
+        "设备与角色：局域网中的交换机、服务器和 DNS 解析",
+        "协议：TCP、带头部压缩与多路复用的 HTTP/2，以及 OSI 传输层",
+        "IPv6：128 位地址、EUI-64 生成的 64 位接口标识符与更大的地址空间"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "Wi-Fi 是「Wireless Fidelity」的缩写吗？",
+          "不是。Wi-Fi 里的「Wi」并不代表任何词，它是 Wi-Fi 联盟创造的营销名称，就像 Kodak 或 Google 是品牌名一样。人们日常用它指无线网络技术。"
+        ],
+        [
+          "交换机和服务器有什么区别？",
+          "交换机把局域网中的多台计算机连接起来，工作在第二层，依据 MAC 地址转发帧。服务器则是为其他计算机（客户端）提供数据或服务的计算机。"
+        ],
+        [
+          "IPv6 为什么使用 128 位地址？",
+          "IPv4 的地址是 32 位，约 43 亿个，已经不够分配。IPv6 使用 128 位，约 340 万亿亿亿亿个地址，所以最大的优势是拥有大得多的唯一地址空间。"
+        ],
+        [
+          "OSI 模型里哪一层负责差错恢复？",
+          "传输层，也就是第 4 层，负责端到端通信、流量控制和差错恢复。TCP 就是典型的传输层协议，保证数据可靠且按顺序送达。"
+        ]
+      ],
+      "title": "计算机网络测验 — {n} 道题附答案",
+      "desc": "{n} 道计算机网络题：Wi-Fi、防火墙、MAC 与 IP 地址、DNS、TCP、HTTP/2 和 IPv6，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "テクノロジークイズ",
+      "crumb": "ネットワークの基礎",
+      "h1": "ネットワーククイズ",
+      "intro": [
+        "ネットワークの多くは、ケーブルの向こうや Wi-Fi のアイコンの裏で見えないところに働いています。このクイズは、その見えない部分を表に引き出します。ファイアウォールが何を遮断するのか、LAN の中でスイッチが何をするのか、DNS サーバーがどのように名前をアドレスに変えるのか、そして IPv4 が32ビットで足りるのに IPv6 が128ビットを必要とする理由を考えます。",
+        "普段は確かめずに使っている言葉も整理します。Wi-Fi の「Wi」は「Wireless Fidelity」の略ではなく、ブランド名の一部です。MAC は Media Access Control の略で、TCP（Transmission Control Protocol）は順序どおりに確実に届けるためのプロトコルです。HTTP/2 は、一つの接続の上にヘッダー圧縮と多重化を加えました。",
+        "OSI モデルの第4層、トランスポート層まで上がる問題では、端末間の通信とエラー回復の役割を問います。別の問題では、IPv6 のリンクローカルアドレスが64ビットのプレフィックスと、EUI-64 で作る64ビットのインターフェース識別子から成ることを確認します。すべての解答に解説があり、完全な解答一覧は下にあります。アカウントもタイマーも不要で、何度でも挑戦できます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "十五問は、名前、機器、プロトコル、アドレスの間を移動し、一つの層にとどまりません。LAN がどうつながり、セキュリティがどこに置かれ、インターネットが読みやすい名前をルーターの使える数字にどう変えるかを示します。",
+        "いくつかの問題は対になっています。Wi-Fi が二問、IP アドレスが二問、IPv6 が二問です。同じ考えを別の角度から見ることで、仕組みを理解しているのか、言い回しだけを覚えているのかが分かります。"
+      ],
+      "covers": [
+        "Wi-Fi というブランド名と、実際に指すもの：無線ネットワーク技術",
+        "セキュリティと識別：ファイアウォール、MAC アドレス、IP アドレス",
+        "機器と役割：LAN のスイッチ、サーバー、DNS による名前解決",
+        "プロトコル：TCP、ヘッダー圧縮と多重化を備えた HTTP/2、OSI のトランスポート層",
+        "IPv6：128ビットアドレス、EUI-64 による64ビットのインターフェース識別子、広大なアドレス空間"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "Wi-Fi は「Wireless Fidelity」の略ですか？",
+          "いいえ。Wi-Fi の「Wi」は何かの略ではなく、Wi-Fi Alliance が作ったマーケティング上の名称です。Kodak や Google がブランド名であるのと同じです。日常的には無線ネットワーク技術を指す言葉として使われます。"
+        ],
+        [
+          "スイッチとサーバーの違いは何ですか？",
+          "スイッチは LAN 内の複数のコンピューターをつなぎ、第2層で動作して MAC アドレスに基づいてフレームを転送します。サーバーは、クライアントとなる他のコンピューターにデータやサービスを提供するコンピューターです。"
+        ],
+        [
+          "IPv6 はなぜ128ビットアドレスを使うのですか？",
+          "IPv4 のアドレスは32ビットで約43億個しかなく、枯渇が進んでいます。IPv6 は128ビットで約340垓個のアドレスを持てるため、最大の利点は一意なアドレスの空間が桁違いに広いことです。"
+        ],
+        [
+          "OSI モデルでエラー回復を担うのはどの層ですか？",
+          "トランスポート層、第4層です。端末間の通信、フロー制御、エラー回復を担当します。TCP は、データを確実かつ順序どおりに届ける代表的なトランスポート層プロトコルです。"
+        ]
+      ],
+      "title": "ネットワーククイズ — {n}問・解答付き",
+      "desc": "Wi-Fi、ファイアウォール、MAC・IPアドレス、DNS、TCP、HTTP/2、IPv6 を問う{n}問。すべて解説付き。"
+    }
+  }
+}

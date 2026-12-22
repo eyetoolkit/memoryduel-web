@@ -1,0 +1,263 @@
+{
+  "slug": "famous-artwork",
+  "copy": {
+    "en": {
+      "eyebrow": "Art quiz",
+      "crumb": "Famous artworks",
+      "h1": "Famous Artworks Quiz",
+      "intro": [
+        "A painting can outlive its painter by centuries and still argue with the room it hangs in. This fifteen-question quiz moves through some of the most recognizable works in Western art, from Leonardo da Vinci's Mona Lisa and The Last Supper to van Gogh's swirling night sky and Picasso's Guernica. It asks who made each piece, what it shows and where it belongs, so that the answers connect a name to an image rather than remain separate facts.",
+        "The range runs from the Italian Renaissance to Surrealism. You meet Michelangelo's David and Raphael's School of Athens, Rembrandt's Night Watch and Caravaggio's chiaroscuro, Monet's water lilies at Giverny and Dalí's melting clocks in The Persistence of Memory. Sculpture appears too: Auguste Rodin's The Thinker sits beside Bosch's Garden of Earthly Delights and the elephants that recur in Dalí's paintings.",
+        "Each answer includes a one-line explanation, and the full answer key is printed below the game. No account, no timer and no limit on retries: play once to test your memory, then again to learn the details. You do not need a degree in art history; the questions give the period, medium or subject where it helps, and the wrong options are plausible enough to make you think."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions span more than four centuries and several media. Most are paintings, but sculpture and frescoes appear as well, so you move between canvas, bronze and wall while the same habits of looking apply.",
+        "Several works are approached from different directions: by artist, by title and by subject. A question about a swirling sky and another about van Gogh's time in an asylum test the same canvas, while Picasso's Guernica appears twice for its subject and its historical occasion."
+      ],
+      "covers": [
+        "Leonardo da Vinci: the Mona Lisa and The Last Supper",
+        "Van Gogh's The Starry Night (1889) and Monet's water lilies at Giverny",
+        "Dalí's elephants and The Persistence of Memory (1931); Bosch and The Garden of Earthly Delights",
+        "Michelangelo's David, Rodin's The Thinker and Caravaggio's chiaroscuro",
+        "Rembrandt's Night Watch and self-portraits, Picasso's Guernica and Raphael's School of Athens"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about paintings?",
+          "Mostly, but not entirely. Sculpture is included too: Michelangelo's David, carved between 1501 and 1504, and Auguste Rodin's The Thinker, created in 1904. Frescoes such as The Last Supper and The School of Athens also appear alongside canvas works like Guernica."
+        ],
+        [
+          "Do I need to recognize each image?",
+          "No. The questions describe the work or name the artist and give the necessary context. If you know that Dalí painted melting clocks or that Monet painted water lilies, you can answer without ever having stood in front of the original."
+        ],
+        [
+          "Why do some artists appear more than once?",
+          "Because the same work can be tested from different angles. The Starry Night appears once by its painter and once by its swirling sky; Guernica appears for its creator and for the bombing that prompted it. Repetition here is a second look, not a duplicate."
+        ],
+        [
+          "Where do the original works hang?",
+          "Several locations are mentioned in the explanations: the Mona Lisa is in the Louvre in Paris, The Last Supper is in Milan at Santa Maria delle Grazie, The School of Athens is in the Vatican, and David stands in Florence."
+        ]
+      ],
+      "title": "Famous Artworks Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on famous artworks: Mona Lisa, The Starry Night, Guernica, The Thinker and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Kunstquiz",
+      "crumb": "Berühmte Kunstwerke",
+      "h1": "Quiz zu berühmten Kunstwerken",
+      "intro": [
+        "Ein Gemälde kann seinen Maler um Jahrhunderte überdauern und trotzdem mit dem Raum streiten, in dem es hängt. Dieses Quiz mit fünfzehn Fragen führt durch einige der bekanntesten Werke der westlichen Kunst, von Leonardo da Vincis Mona Lisa und dem Abendmahl bis zu van Goghs wirbelndem Nachthimmel und Picassos Guernica. Es fragt, wer jedes Stück schuf, was darauf zu sehen ist und wohin es gehört, damit die Antworten einen Namen mit einem Bild verbinden statt nur Einzelheiten zu bleiben.",
+        "Die Spanne reicht von der italienischen Renaissance bis zum Surrealismus. Sie begegnen Michelangelos David und Raffaels Schule von Athen, Rembrandts Nachtwache und Caravaggios Hell-Dunkel-Malerei, Monets Seerosen in Giverny und Dalís schmelzenden Uhren in Die Beständigkeit der Erinnerung. Auch Skulptur kommt vor: Auguste Rodins Der Denker steht neben Boschs Garten der Lüste und den Elefanten, die in Dalís Bildern wiederkehren.",
+        "Jede Antwort enthält eine einzeilige Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche: einmal spielen, um das Gedächtnis zu prüfen, noch einmal, um die Details zu lernen. Ein Kunstgeschichtsstudium brauchen Sie nicht; die Fragen nennen Epoche, Technik oder Motiv, wo es hilft, und die falschen Optionen sind verführerisch genug, um nachzudenken."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen umfassen mehr als vier Jahrhunderte und mehrere Techniken. Die meisten sind Gemälde, doch auch Skulptur und Fresko kommen vor, sodass Sie zwischen Leinwand, Bronze und Wand wechseln und dabei dieselbe Art des genauen Hinsehens üben.",
+        "Mehrere Werke werden aus verschiedenen Richtungen geprüft: nach Künstler, nach Titel und nach Motiv. Eine Frage zum wirbelnden Himmel und eine zu van Goghs Zeit in der Anstalt prüfen dieselbe Leinwand, während Picassos Guernica zweimal auftaucht, einmal für das Motiv und einmal für den historischen Anlass."
+      ],
+      "covers": [
+        "Leonardo da Vinci: Mona Lisa und Das Abendmahl",
+        "Vincent van Goghs Sternennacht (1889) und Claude Monets Seerosen in Giverny",
+        "Dalís Elefanten und Die Beständigkeit der Erinnerung (1931); Bosch und Der Garten der Lüste",
+        "Michelangelos David, Rodins Der Denker und Caravaggios Hell-Dunkel-Malerei",
+        "Rembrandts Nachtwache und Selbstporträts, Picassos Guernica und Raffaels Schule von Athen"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es in diesem Quiz nur um Gemälde?",
+          "Überwiegend, aber nicht ausschließlich. Auch Skulptur ist dabei: Michelangelos David, geschaffen zwischen 1501 und 1504, und Auguste Rodins Der Denker von 1904. Fresken wie das Abendmahl und die Schule von Athen stehen neben Leinwandwerken wie Guernica."
+        ],
+        [
+          "Muss ich jedes Bild erkennen?",
+          "Nein. Die Fragen beschreiben das Werk oder nennen den Künstler und liefern den nötigen Kontext. Wer weiß, dass Dalí schmelzende Uhren malte oder Monet Seerosen, kann antworten, ohne je vor dem Original gestanden zu haben."
+        ],
+        [
+          "Warum kommen manche Künstler mehrfach vor?",
+          "Weil dasselbe Werk aus verschiedenen Blickwinkeln geprüft werden kann. Die Sternennacht erscheint einmal über ihren Maler und einmal über den wirbelnden Himmel; Guernica einmal über den Schöpfer und einmal über den Bombenangriff, der es auslöste. Die Wiederholung ist hier ein zweiter Blick, keine Dopplung."
+        ],
+        [
+          "Wo hängen die Originale?",
+          "Mehrere Orte werden in den Erklärungen genannt: Die Mona Lisa hängt im Louvre in Paris, das Abendmahl in Mailand in Santa Maria delle Grazie, die Schule von Athen im Vatikan, und der David steht in Florenz."
+        ]
+      ],
+      "title": "Quiz zu berühmten Kunstwerken — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu berühmten Kunstwerken: Mona Lisa, Sternennacht, Guernica, Der Denker und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de arte",
+      "crumb": "Obras famosas",
+      "h1": "Quiz de obras de arte famosas",
+      "intro": [
+        "Un cuadro puede sobrevivir siglos a su autor y seguir discutiendo con la sala donde cuelga. Este quiz de quince preguntas recorre algunas de las obras más reconocibles del arte occidental, desde la Mona Lisa y La última cena de Leonardo da Vinci hasta el cielo arremolinado de Van Gogh y el Guernica de Picasso. Pregunta quién hizo cada pieza, qué muestra y a dónde pertenece, para que las respuestas unan un nombre con una imagen y no queden como datos sueltos.",
+        "El arco va del Renacimiento italiano al surrealismo. Aparecen el David de Miguel Ángel y La escuela de Atenas de Rafael, La ronda de noche de Rembrandt y el claroscuro de Caravaggio, los nenúfares de Monet en Giverny y los relojes derretidos de Dalí en La persistencia de la memoria. También hay escultura: El pensador de Auguste Rodin se sienta junto al Jardín de las delicias de Bosch y a los elefantes que vuelven en los cuadros de Dalí.",
+        "Cada respuesta incluye una explicación de una línea y el solucionario completo está impreso bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para poner a prueba la memoria y otra para aprender los detalles. No hace falta ser licenciado en historia del arte; las preguntas dan época, técnica o tema cuando ayuda, y las opciones incorrectas son lo bastante creíbles para hacerte dudar."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas abarcan más de cuatro siglos y varias técnicas. La mayoría son pinturas, pero también hay escultura y fresco, así que pasas del lienzo al bronce y a la pared manteniendo la misma costumbre de mirar con atención.",
+        "Varias obras se abordan desde distintos lados: por artista, por título y por tema. Una pregunta sobre el cielo arremolinado y otra sobre la estancia de Van Gogh en el asilo examinan el mismo lienzo, mientras el Guernica de Picasso aparece dos veces, por su tema y por la ocasión histórica."
+      ],
+      "covers": [
+        "Leonardo da Vinci: la Mona Lisa y La última cena",
+        "La noche estrellada de Van Gogh (1889) y los nenúfares de Monet en Giverny",
+        "Los elefantes de Dalí y La persistencia de la memoria (1931); Bosch y El jardín de las delicias",
+        "El David de Miguel Ángel, El pensador de Rodin y el claroscuro de Caravaggio",
+        "La ronda de noche y los autorretratos de Rembrandt, el Guernica de Picasso y La escuela de Atenas de Rafael"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El quiz trata solo de pinturas?",
+          "En su mayoría, pero no exclusivamente. También hay escultura: el David de Miguel Ángel, esculpido entre 1501 y 1504, y El pensador de Auguste Rodin, creado en 1904. Frescos como La última cena y La escuela de Atenas acompañan a lienzos como el Guernica."
+        ],
+        [
+          "¿Hace falta reconocer cada imagen?",
+          "No. Las preguntas describen la obra o nombran al artista y dan el contexto necesario. Si sabes que Dalí pintó relojes derretidos o que Monet pintó nenúfares, puedes responder sin haber estado nunca ante el original."
+        ],
+        [
+          "¿Por qué algunos artistas aparecen más de una vez?",
+          "Porque una misma obra se puede examinar desde ángulos distintos. La noche estrellada aparece una vez por su pintor y otra por su cielo arremolinado; el Guernica, por su creador y por el bombardeo que lo motivó. Aquí la repetición es una segunda mirada, no un duplicado."
+        ],
+        [
+          "¿Dónde se conservan las obras originales?",
+          "Las explicaciones mencionan varios lugares: la Mona Lisa está en el Louvre de París, La última cena en Milán, en Santa Maria delle Grazie, La escuela de Atenas en el Vaticano, y el David se alza en Florencia."
+        ]
+      ],
+      "title": "Quiz de obras de arte famosas — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre obras famosas: Mona Lisa, La noche estrellada, Guernica, El pensador y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz d'art",
+      "crumb": "Œuvres célèbres",
+      "h1": "Quiz sur les œuvres d'art célèbres",
+      "intro": [
+        "Un tableau peut survivre des siècles à son auteur et continuer de discuter avec la salle où il est accroché. Ce quiz de quinze questions parcourt quelques-unes des œuvres les plus reconnaissables de l'art occidental, de la Joconde et de La Cène de Léonard de Vinci au ciel tourbillonnant de Van Gogh et à Guernica de Picasso. Il demande qui a créé chaque pièce, ce qu'elle montre et où elle se trouve, afin que les réponses relient un nom à une image au lieu de rester des faits séparés.",
+        "L'éventail va de la Renaissance italienne au surréalisme. Vous croisez le David de Michel-Ange et L'École d'Athènes de Raphaël, La Ronde de nuit de Rembrandt et le clair-obscur de Caravage, les nymphéas de Monet à Giverny et les montres molles de Dalí dans La Persistance de la mémoire. La sculpture est là aussi : Le Penseur d'Auguste Rodin côtoie Le Jardin des délices de Bosch et les éléphants qui reviennent dans les tableaux de Dalí.",
+        "Chaque réponse s'accompagne d'une explication d'une ligne et le corrigé complet figure sous le jeu. Sans compte, sans chronomètre et sans limite d'essais : jouez une fois pour tester votre mémoire, puis une seconde pour retenir les détails. Nul besoin d'un diplôme d'histoire de l'art ; les questions indiquent l'époque, la technique ou le sujet quand cela aide, et les mauvaises réponses sont assez crédibles pour faire hésiter."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions couvrent plus de quatre siècles et plusieurs techniques. La plupart sont des peintures, mais la sculpture et la fresque figurent aussi au programme : vous passez de la toile au bronze et au mur en gardant la même habitude du regard attentif.",
+        "Plusieurs œuvres sont abordées sous différents angles : par artiste, par titre et par sujet. Une question sur le ciel tourbillonnant et une autre sur le séjour de Van Gogh à l'asile examinent la même toile, tandis que Guernica revient deux fois, pour son sujet et pour l'événement historique."
+      ],
+      "covers": [
+        "Léonard de Vinci : la Joconde et La Cène",
+        "La Nuit étoilée de Van Gogh (1889) et les nymphéas de Monet à Giverny",
+        "Les éléphants de Dalí et La Persistance de la mémoire (1931) ; Bosch et Le Jardin des délices",
+        "Le David de Michel-Ange, Le Penseur de Rodin et le clair-obscur de Caravage",
+        "La Ronde de nuit et les autoportraits de Rembrandt, Guernica de Picasso et L'École d'Athènes de Raphaël"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Le quiz ne parle-t-il que de peintures ?",
+          "Surtout, mais pas uniquement. La sculpture y figure aussi : le David de Michel-Ange, sculpté entre 1501 et 1504, et Le Penseur d'Auguste Rodin, créé en 1904. Des fresques comme La Cène et L'École d'Athènes côtoient des toiles comme Guernica."
+        ],
+        [
+          "Faut-il reconnaître chaque image ?",
+          "Non. Les questions décrivent l'œuvre ou nomment l'artiste et donnent le contexte nécessaire. Si vous savez que Dalí a peint des montres molles ou que Monet a peint des nymphéas, vous pouvez répondre sans avoir jamais vu l'original."
+        ],
+        [
+          "Pourquoi certains artistes reviennent-ils plusieurs fois ?",
+          "Parce qu'une même œuvre peut être examinée sous plusieurs angles. La Nuit étoilée apparaît une fois par son peintre et une fois par son ciel tourbillonnant ; Guernica, par son créateur et par le bombardement qui l'a inspiré. Ici, la répétition est un second regard, pas un doublon."
+        ],
+        [
+          "Où sont conservées les œuvres originales ?",
+          "Les explications mentionnent plusieurs lieux : la Joconde est au Louvre à Paris, La Cène à Milan dans Sainte-Marie-des-Grâces, L'École d'Athènes au Vatican, et le David se dresse à Florence."
+        ]
+      ],
+      "title": "Quiz sur les œuvres d'art célèbres — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les œuvres célèbres : Joconde, Nuit étoilée, Guernica, Le Penseur et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "艺术测验",
+      "crumb": "名画名作",
+      "h1": "著名艺术作品测验",
+      "intro": [
+        "一幅画可以比它的作者多活几个世纪，却仍在与悬挂它的房间争论。这份十五题测验走过西方艺术中最易辨认的一些作品，从达·芬奇的《蒙娜丽莎》和《最后的晚餐》，到梵高旋转的夜空与毕加索的《格尔尼卡》。它问每件作品出自谁手、画了什么、如今在哪里，好让答案把名字与图像连起来，而不只是零散的事实。",
+        "范围从意大利文艺复兴一直到超现实主义。你会遇到米开朗基罗的《大卫》和拉斐尔的《雅典学院》、伦勃朗的《夜巡》与卡拉瓦乔的明暗对照法、莫奈在吉维尼的睡莲，以及达利《记忆的永恒》里融化的时钟。雕塑也在其中：罗丹的《思想者》与博斯的《人间乐园》，还有达利画中反复出现的象并列出现。",
+        "每题都有一行解析，完整答案印在游戏下方。无需账号、没有计时、不限重试：先玩一遍检验记忆，再玩一遍记住细节。你不需要艺术史学位；题目会在有帮助时给出年代、材质或题材，而错误选项也足够像样，值得你多想一步。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目跨越四个多世纪和多种媒材。多数是绘画，但也有雕塑与壁画，于是你在画布、青铜和墙面之间移动，用同样的观看习惯去面对它们。",
+        "有几件作品从不同方向来考：按画家、按标题、按题材。一道题问旋转的夜空，另一道题问梵高在疗养院的时光，考的都是同一幅画；毕加索的《格尔尼卡》则两次出现，一次问题材，一次问历史缘由。"
+      ],
+      "covers": [
+        "达·芬奇：《蒙娜丽莎》与《最后的晚餐》",
+        "梵高的《星月夜》（1889）与莫奈在吉维尼的睡莲",
+        "达利的象与《记忆的永恒》（1931）；博斯与《人间乐园》",
+        "米开朗基罗的《大卫》、罗丹的《思想者》与卡拉瓦乔的明暗对照法",
+        "伦勃朗的《夜巡》与自画像、毕加索的《格尔尼卡》以及拉斐尔的《雅典学院》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这个测验只考绘画吗？",
+          "大部分是，但不全是。雕塑也包括在内：1501至1504年间雕刻的米开朗基罗《大卫》，以及1904年创作的罗丹《思想者》。像《最后的晚餐》和《雅典学院》这样的壁画，也与《格尔尼卡》这样的画布作品并列。"
+        ],
+        [
+          "我需要认得出每幅图吗？",
+          "不需要。题目会描述作品或点出画家，并给出必要背景。如果你知道达利画过融化的时钟、莫奈画过睡莲，就算从未站在原作面前也能作答。"
+        ],
+        [
+          "为什么有些画家出现不止一次？",
+          "因为同一件作品可以从不同角度来考。《星月夜》一次问画家，一次问旋转的夜空；《格尔尼卡》一次问创作者，一次问促成它的轰炸。这里的重复是再看一眼，而不是重复出题。"
+        ],
+        [
+          "原作都收藏在哪里？",
+          "解析中提到若干地点：《蒙娜丽莎》在巴黎卢浮宫，《最后的晚餐》在米兰的圣玛利亚感恩教堂，《雅典学院》在梵蒂冈，《大卫》立在佛罗伦萨。"
+        ]
+      ],
+      "title": "著名艺术作品测验 — {n} 道题附答案",
+      "desc": "{n} 道名作题：蒙娜丽莎、星月夜、格尔尼卡、思想者等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "アートクイズ",
+      "crumb": "有名な美術品",
+      "h1": "有名な美術品クイズ",
+      "intro": [
+        "一枚の絵は作者より何世紀も長生きし、飾られた部屋と今も議論を続けます。この十五問のクイズは、レオナルド・ダ・ヴィンチの『モナ・リザ』と『最後の晩餐』から、ゴッホの渦巻く夜空、ピカソの『ゲルニカ』まで、西洋美術で最も見覚えのある作品をたどります。誰が描いたか、何が描かれているか、どこにあるのかを尋ね、答えが名前とイメージを結びつくようにしています。",
+        "範囲はイタリア・ルネサンスからシュルレアリスムまで。ミケランジェロの『ダビデ』、ラファエロの『アテネの学堂』、レンブラントの『夜警』とカラヴァッジョの明暗法、ジヴェルニーのモネの睡蓮、ダリの『記憶の固執』の溶ける時計が登場します。彫刻も。ロダンの『考える人』が、ボスの『快楽の園』やダリの絵に繰り返し現れる象と並びます。",
+        "各解答には一行の解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦も無制限。一度目は記憶を試し、二度目は細部を覚えるために。美術史の学位は要りません。助けになる場合は時代や技法、主題が示され、誤った選択肢も迷うほどもっともらしく作られています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は四世紀以上にわたり、技術もさまざまです。大半は絵画ですが、彫刻やフレスコ画も登場するので、カンバス、青銅、壁のあいだを移動しながら、同じ注意力で見る練習をします。",
+        "いくつかの作品は、画家・題名・主題という異なる方向から問われます。渦巻く空を問う問題と、ゴッホが療養院で過ごした時期を問う問題は同じ絵を見ています。ピカソの『ゲルニカ』は、主題と歴史的な出来事の二度にわたって現れます。"
+      ],
+      "covers": [
+        "レオナルド・ダ・ヴィンチ：『モナ・リザ』と『最後の晩餐』",
+        "ゴッホの『星月夜』（1889）とジヴェルニーでのモネの睡蓮",
+        "ダリの象と『記憶の固執』（1931）、ボスと『快楽の園』",
+        "ミケランジェロの『ダビデ』、ロダンの『考える人』、カラヴァッジョの明暗法",
+        "レンブラントの『夜警』と自画像、ピカソの『ゲルニカ』、ラファエロの『アテネの学堂』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "このクイズは絵画だけですか？",
+          "ほとんどは絵画ですが、それだけではありません。1501年から1504年に制作されたミケランジェロの『ダビデ』、1904年に作られたロダンの『考える人』といった彫刻も含まれます。『最後の晩餐』や『アテネの学堂』のようなフレスコ画も、『ゲルニカ』のような油彩と並んで出題されます。"
+        ],
+        [
+          "それぞれの画像を見分ける必要がありますか？",
+          "いいえ。問題は作品を説明し、画家の名を挙げ、必要な文脈を与えます。ダリが溶ける時計を描いたこと、モネが睡蓮を描いたことを知っていれば、原作の前に立ったことがなくても答えられます。"
+        ],
+        [
+          "なぜ同じ画家が何度も出てくるのですか？",
+          "同じ作品を別の角度から確かめられるからです。『星月夜』は画家を問う問題と渦巻く空を問う問題の二回、『ゲルニカ』は制作者を問う問題と空爆を問う問題の二回登場します。ここでの反復は、もう一度見直すことであって重複ではありません。"
+        ],
+        [
+          "原作はどこにありますか？",
+          "解説にはいくつかの場所が記されています。『モナ・リザ』はパリのルーヴル美術館、『最後の晩餐』はミラノのサンタ・マリア・デッレ・グラツィエ修道院、『アテネの学堂』はバチカン、『ダビデ』はフィレンツェにあります。"
+        ]
+      ],
+      "title": "有名な美術品クイズ — {n}問・解答付き",
+      "desc": "モナ・リザ、星月夜、ゲルニカ、考える人など有名な美術品の{n}問。すべて解説付き。"
+    }
+  }
+}

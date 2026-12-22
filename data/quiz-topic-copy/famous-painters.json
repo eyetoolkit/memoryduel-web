@@ -1,0 +1,263 @@
+{
+  "slug": "famous-painters",
+  "copy": {
+    "en": {
+      "title": "Famous Painters and Their Masterpieces — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on famous painters and their masterpieces: Picasso, Van Gogh, Monet, Dalí, Kahlo, Bosch and Warhol. Every answer explained.",
+      "eyebrow": "Art quiz",
+      "crumb": "Famous painters",
+      "h1": "Famous Painters and Their Masterpieces",
+      "intro": [
+        "Paintings survive their painters, and a few of them have become shorthand for whole movements. A swirl of sky means Van Gogh, melting clocks mean Dalí, a grid of soup cans means Warhol. This quiz asks who actually made the work, where the artist came from, and which idea — Impressionism, Cubism, Surrealism, Pop Art — the picture belongs to.",
+        "You will place Picasso in Spain: his Guernica of 1937 answered the bombing of a Basque town, and Les Demoiselles d'Avignon of 1907 helped launch Cubism. You will walk Monet's garden at Giverny through the Water Lilies, meet Van Gogh's more than thirty self-portraits, and put Bosch's Garden of Earthly Delights, David's Coronation of Napoleon and Warhol's Campbell's Soup Cans in their centuries.",
+        "Each answer is followed by a short explanation, and the complete key sits below the game. No account, no clock and no limit on attempts — play once for the score and again for the stories behind the canvases. Whether you have stood in front of these pictures or only met them in reproductions, the questions give you enough to work them out."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions test three things at once: who painted a work, which country or movement the artist belongs to, and when the picture was made. Some names return more than once, but each time a different fact is asked — Picasso's homeland, his Cubist breakthrough and his anti-war canvas are separate questions.",
+        "The range is deliberately wide: a 15th-century Netherlandish fantasia, a 19th-century French garden, a Mexican painter born in 1907 and a set of soup cans from 1962. Recognising the painting is only the first step; the quiz also asks you to connect it to a movement or a date."
+      ],
+      "covers": [
+        "Picasso and Cubism: born in Málaga, co-founder of Cubism with Georges Braque, painter of Guernica (1937) and Les Demoiselles d'Avignon (1907)",
+        "Van Gogh: The Starry Night, painted in 1889 at Saint-Rémy, and more than 30 self-portraits in bold colour",
+        "Monet and Impressionism: the Water Lilies series of about 250 oil paintings, made at his garden in Giverny",
+        "Surrealism and Mexico: Salvador Dalí's The Persistence of Memory (1931) with its melting clocks, and Frida Kahlo, born in Mexico in 1907",
+        "From the Northern Renaissance to Pop: Bosch's Garden of Earthly Delights (1490-1510), David's Coronation of Napoleon (1805-1807) and Warhol's Campbell's Soup Cans (1962)"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need an art history background?",
+          "No. Each question points to a single artist, work or movement and gives enough context to narrow the choices. The explanation after each answer adds the dates and details, so the quiz doubles as a quick revision session."
+        ],
+        [
+          "Is this quiz only about Spanish painters?",
+          "No. Spain appears through Picasso and Dalí, but the set also covers Van Gogh, Monet, Bosch, Jacques-Louis David, Warhol and Frida Kahlo, stretching from the 15th century to Pop Art."
+        ],
+        [
+          "Will the same questions appear each time?",
+          "Yes, the order and options are fixed so the quiz stays reproducible, but you can replay it freely. The full answer key below the game includes a line of explanation for every question."
+        ],
+        [
+          "Why are there several questions about Picasso and Dalí?",
+          "Because each artist is tested from different angles: Picasso's nationality, his Cubist work and Guernica; Dalí's movement and his most famous canvas. Recognising a name is not the same as knowing the painting."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Berühmte Maler und ihre Meisterwerke — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu berühmten Malern: Picasso, Van Gogh, Monet, Dalí, Kahlo, Bosch und Warhol. Jede Antwort wird erklärt.",
+      "eyebrow": "Kunst-Quiz",
+      "crumb": "Berühmte Maler",
+      "h1": "Berühmte Maler und ihre Meisterwerke",
+      "intro": [
+        "Gemälde überleben ihre Maler, und manche sind zur Kurzform für eine ganze Bewegung geworden. Ein wirbelnder Himmel heißt Van Gogh, schmelzende Uhren heißen Dalí, ein Raster aus Suppendosen heißt Warhol. Dieses Quiz fragt, wer das Werk geschaffen hat, woher der Künstler kam und zu welcher Idee — Impressionismus, Kubismus, Surrealismus, Pop Art — das Bild gehört.",
+        "Picasso verorten Sie in Spanien: Seine Guernica von 1937 antwortete auf die Bombardierung einer baskischen Stadt, und Les Demoiselles d'Avignon von 1907 verhalf dem Kubismus zum Durchbruch. Sie gehen durch Monets Garten in Giverny anhand der Seerosen, begegnen Van Goghs mehr als dreißig Selbstbildnissen und ordnen Boschs Garten der Lüste, Davids Krönung Napoleons und Warhols Campbell's Soup Cans ihren Jahrhunderten zu.",
+        "Auf jede Antwort folgt eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für die Punktzahl, noch einmal für die Geschichten hinter den Bildern. Ob Sie vor diesen Werken gestanden haben oder sie nur aus Abbildungen kennen: Die Fragen geben Ihnen genug, um sie zu erschließen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen prüfen drei Dinge zugleich: wer ein Werk gemalt hat, zu welchem Land oder welcher Strömung der Künstler gehört und wann das Bild entstand. Manche Namen kehren mehrfach wieder, doch jedes Mal wird ein anderer Umstand gefragt — Picassos Herkunft, sein kubistischer Durchbruch und sein Antikriegsbild sind getrennte Fragen.",
+        "Die Spannweite ist bewusst groß: eine niederländische Fantasie des 15. Jahrhunderts, ein französischer Garten des 19. Jahrhunderts, eine 1907 geborene mexikanische Malerin und eine Serie Suppendosen von 1962. Das Gemälde zu erkennen ist nur der erste Schritt; das Quiz verbindet es auch mit einer Strömung oder einem Datum."
+      ],
+      "covers": [
+        "Picasso und der Kubismus: geboren in Málaga, Mitbegründer des Kubismus mit Georges Braque, Maler von Guernica (1937) und Les Demoiselles d'Avignon (1907)",
+        "Van Gogh: Die Sternennacht, 1889 in Saint-Rémy gemalt, und mehr als 30 Selbstbildnisse in kräftigen Farben",
+        "Monet und der Impressionismus: die Serie Seerosen mit rund 250 Ölbildern, entstanden in seinem Garten in Giverny",
+        "Surrealismus und Mexiko: Salvador Dalís Die Beständigkeit der Erinnerung (1931) mit den schmelzenden Uhren und Frida Kahlo, 1907 in Mexiko geboren",
+        "Vom Norden der Renaissance bis zur Pop Art: Boschs Garten der Lüste (1490-1510), Davids Krönung Napoleons (1805-1807) und Warhols Campbell's Soup Cans (1962)"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Brauche ich ein Kunststudium?",
+          "Nein. Jede Frage nennt einen Künstler, ein Werk oder eine Bewegung und gibt genug Kontext, um die Auswahl einzugrenzen. Die Erklärung nach jeder Antwort liefert Daten und Details, das Quiz taugt also auch als schnelle Wiederholung."
+        ],
+        [
+          "Geht es nur um spanische Maler?",
+          "Nein. Spanien ist mit Picasso und Dalí vertreten, doch das Set umfasst auch Van Gogh, Monet, Bosch, Jacques-Louis David, Warhol und Frida Kahlo — vom 15. Jahrhundert bis zur Pop Art."
+        ],
+        [
+          "Kommen jedes Mal dieselben Fragen?",
+          "Ja, Reihenfolge und Optionen bleiben fest, damit das Quiz reproduzierbar ist; Sie können es aber beliebig oft wiederholen. Der Lösungsschlüssel unter dem Spiel enthält zu jeder Frage eine Zeile Erklärung."
+        ],
+        [
+          "Warum gibt es mehrere Fragen zu Picasso und Dalí?",
+          "Weil jeder Künstler aus verschiedenen Blickwinkeln geprüft wird: Picassos Herkunft, sein kubistisches Werk und Guernica; bei Dalí die Strömung und sein bekanntestes Bild. Einen Namen zu kennen ist nicht dasselbe, wie das Gemälde zu kennen."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Pintores famosos y sus obras maestras — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre pintores famosos: Picasso, Van Gogh, Monet, Dalí, Kahlo, Bosch y Warhol. Cada respuesta, explicada.",
+      "eyebrow": "Quiz de arte",
+      "crumb": "Pintores famosos",
+      "h1": "Pintores famosos y sus obras maestras",
+      "intro": [
+        "Los cuadros sobreviven a sus autores y algunos se han vuelto la manera rápida de nombrar todo un movimiento. Un cielo que gira significa Van Gogh, unos relojes derretidos significan Dalí, una rejilla de latas de sopa significa Warhol. Este quiz pregunta quién hizo la obra, de dónde era el pintor y a qué idea —impresionismo, cubismo, surrealismo, pop art— pertenece la imagen.",
+        "Situarás a Picasso en España: su Guernica de 1937 respondió al bombardeo de una villa vasca, y Les Demoiselles d'Avignon, de 1907, ayudó a lanzar el cubismo. Pasearás por el jardín de Monet en Giverny a través de los Nenúfares, conocerás los más de treinta autorretratos de Van Gogh y colocarás en su siglo el Jardín de las delicias de Bosch, la Coronación de Napoleón de David y las latas de sopa de Warhol.",
+        "Cada respuesta va seguida de una explicación breve y el solucionario completo aparece bajo el juego. Sin cuenta, sin reloj y sin límite de intentos: juega una vez por la puntuación y otra por las historias que hay detrás de los lienzos. Hayas visto estos cuadros en persona o solo en reproducciones, las preguntas dan bastante para deducirlas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas comprueban tres cosas a la vez: quién pintó una obra, a qué país o movimiento pertenece el artista y cuándo se hizo el cuadro. Algunos nombres vuelven más de una vez, pero cada vez se pregunta un dato distinto: el origen de Picasso, su salto cubista y su lienzo antibélico son preguntas separadas.",
+        "El abanico es amplio a propósito: una fantasía flamenca del siglo XV, un jardín francés del XIX, una pintora mexicana nacida en 1907 y una serie de latas de sopa de 1962. Reconocer el cuadro es solo el primer paso; el quiz también pide relacionarlo con un movimiento o una fecha."
+      ],
+      "covers": [
+        "Picasso y el cubismo: nacido en Málaga, cofundador del cubismo junto a Georges Braque, autor de Guernica (1937) y Les Demoiselles d'Avignon (1907)",
+        "Van Gogh: La noche estrellada, pintada en 1889 en Saint-Rémy, y más de 30 autorretratos de color intenso",
+        "Monet y el impresionismo: la serie Nenúfares, unas 250 pinturas al óleo creadas en su jardín de Giverny",
+        "Surrealismo y México: La persistencia de la memoria (1931) de Salvador Dalí y sus relojes derretidos, y Frida Kahlo, nacida en México en 1907",
+        "Del norte renacentista al pop: El jardín de las delicias de Bosch (1490-1510), La coronación de Napoleón de David (1805-1807) y las latas de sopa de Warhol (1962)"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta haber estudiado arte?",
+          "No. Cada pregunta señala un artista, una obra o un movimiento y da contexto suficiente para acotar las opciones. La explicación tras cada respuesta aporta fechas y detalles, así que el quiz sirve también como repaso rápido."
+        ],
+        [
+          "¿Es un quiz solo de pintores españoles?",
+          "No. España está con Picasso y Dalí, pero el conjunto incluye también a Van Gogh, Monet, Bosch, Jacques-Louis David, Warhol y Frida Kahlo: va del siglo XV al pop art."
+        ],
+        [
+          "¿Salen las mismas preguntas cada vez?",
+          "Sí, el orden y las opciones son fijos para que el quiz se pueda reproducir, pero puedes repetirlo libremente. El solucionario bajo el juego incluye una línea de explicación por pregunta."
+        ],
+        [
+          "¿Por qué hay varias preguntas sobre Picasso y Dalí?",
+          "Porque cada artista se examina desde ángulos distintos: la procedencia de Picasso, su obra cubista y Guernica; en Dalí, el movimiento y su cuadro más célebre. Reconocer un nombre no es lo mismo que conocer el cuadro."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Peintres célèbres et leurs chefs-d’œuvre — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les peintres célèbres : Picasso, Van Gogh, Monet, Dalí, Kahlo, Bosch et Warhol. Chaque réponse expliquée.",
+      "eyebrow": "Quiz art",
+      "crumb": "Peintres célèbres",
+      "h1": "Peintres célèbres et leurs chefs-d’œuvre",
+      "intro": [
+        "Les tableaux survivent à leurs auteurs, et certains sont devenus le raccourci de tout un mouvement. Un ciel qui tourbillonne évoque Van Gogh, des montres molles évoquent Dalí, une grille de boîtes de soupe évoque Warhol. Ce quiz demande qui a peint l'œuvre, d'où venait l'artiste et à quelle idée — impressionnisme, cubisme, surréalisme, pop art — l'image se rattache.",
+        "Vous situerez Picasso en Espagne : son Guernica de 1937 répondait au bombardement d'une ville basque, et Les Demoiselles d'Avignon, en 1907, a contribué à lancer le cubisme. Vous traverserez le jardin de Monet à Giverny à travers les Nymphéas, croiserez les plus de trente autoportraits de Van Gogh et replacerez dans leur siècle le Jardin des délices de Bosch, le Sacre de Napoléon de David et les boîtes de soupe de Warhol.",
+        "Chaque réponse est suivie d'une courte explication et le corrigé complet figure sous le jeu. Pas de compte, pas d'horloge, pas de limite d'essais : jouez une fois pour le score, puis encore pour les histoires cachées derrière les toiles. Que vous ayez vu ces tableaux en vrai ou seulement en reproduction, les questions donnent assez d'éléments pour les résoudre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vérifient trois choses à la fois : qui a peint une œuvre, à quel pays ou mouvement appartient l'artiste, et quand le tableau a été réalisé. Certains noms reviennent plusieurs fois, mais chaque fois un fait différent est demandé : l'origine de Picasso, sa percée cubiste et sa toile antiguerre sont des questions distinctes.",
+        "L'éventail est volontairement large : une fantaisie flamande du XVe siècle, un jardin français du XIXe, une peintre mexicaine née en 1907 et une série de boîtes de soupe de 1962. Reconnaître le tableau n'est qu'un premier pas ; le quiz demande aussi de le relier à un mouvement ou à une date."
+      ],
+      "covers": [
+        "Picasso et le cubisme : né à Málaga, cofondateur du cubisme avec Georges Braque, auteur de Guernica (1937) et des Demoiselles d'Avignon (1907)",
+        "Van Gogh : La Nuit étoilée, peinte en 1889 à Saint-Rémy, et plus de 30 autoportraits aux couleurs intenses",
+        "Monet et l'impressionnisme : la série des Nymphéas, environ 250 huiles peintes dans son jardin de Giverny",
+        "Surréalisme et Mexique : La Persistance de la mémoire (1931) de Salvador Dalí et ses montres molles, et Frida Kahlo, née au Mexique en 1907",
+        "Du Nord de la Renaissance au pop : le Jardin des délices de Bosch (1490-1510), le Sacre de Napoléon de David (1805-1807) et les boîtes de soupe de Warhol (1962)"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il avoir étudié l'histoire de l'art ?",
+          "Non. Chaque question désigne un artiste, une œuvre ou un mouvement et donne assez de contexte pour restreindre les choix. L'explication qui suit chaque réponse apporte dates et détails : le quiz sert aussi de révision rapide."
+        ],
+        [
+          "Ce quiz parle-t-il seulement de peintres espagnols ?",
+          "Non. L'Espagne est présente avec Picasso et Dalí, mais l'ensemble inclut aussi Van Gogh, Monet, Bosch, Jacques-Louis David, Warhol et Frida Kahlo : du XVe siècle au pop art."
+        ],
+        [
+          "Les mêmes questions reviennent-elles ?",
+          "Oui, l'ordre et les options sont fixes pour que le quiz reste reproductible, mais vous pouvez le rejouer librement. Le corrigé sous le jeu donne une ligne d'explication par question."
+        ],
+        [
+          "Pourquoi plusieurs questions sur Picasso et Dalí ?",
+          "Parce que chaque artiste est interrogé sous différents angles : l'origine de Picasso, son œuvre cubiste et Guernica ; chez Dalí, le mouvement et son tableau le plus célèbre. Reconnaître un nom n'est pas connaître le tableau."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "名画家与传世名作 — {n} 道题附答案",
+      "desc": "{n} 道名画家知识题：毕加索、梵高、莫奈、达利、弗里达·卡罗、博斯与沃霍尔等，每题附解析。",
+      "eyebrow": "艺术测验",
+      "crumb": "名画家",
+      "h1": "名画家与传世名作",
+      "intro": [
+        "画作比画家活得更久，有些甚至成了整个流派的代名词。旋转的天空让人想到梵高，融化的钟表让人想到达利，一排排汤罐让人想到沃霍尔。这份测验问的是：这幅画出自谁手，画家来自哪里，它又属于哪一种主张——印象派、立体主义、超现实主义，还是波普艺术。",
+        "你会把毕加索放回西班牙：他 1937 年的《格尔尼卡》回应了巴斯克小镇遭轰炸的事件，1907 年的《亚威农少女》则助推了立体主义的诞生。你会透过《睡莲》走进莫奈在吉维尼的花园，认识梵高那三十多幅自画像，并把博斯的《人间乐园》、大卫的《拿破仑加冕》和沃霍尔的《金宝汤罐头》安放回各自的世纪。",
+        "每个答案后都有一段简短解析，完整答案就在游戏下方。无需账号、没有计时、不限重试——先答一遍看分数，再答一遍读画布背后的故事。无论你亲眼看过这些画，还是只在复制品里见过，题面都给足了推敲的线索。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "这些题同时考三件事：画作出自谁手、画家属于哪个国家或流派、作品大约成于何时。有些名字会反复出现，但每次问的都是不同事实——毕加索的国籍、他的立体主义突破与反战巨作，是彼此独立的题目。",
+        "取材范围刻意拉得很宽：15 世纪的尼德兰奇想、19 世纪的法国花园、1907 年出生的墨西哥画家，以及 1962 年的一排汤罐。认出画面只是第一步，测验还要你把它与某个流派或年份对应起来。"
+      ],
+      "covers": [
+        "毕加索与立体主义：生于马拉加，与乔治·布拉克共同开创立体主义，代表作《格尔尼卡》（1937）与《亚威农少女》（1907）",
+        "梵高：《星夜》于 1889 年画于圣雷米，另有三十多幅色彩强烈的自画像",
+        "莫奈与印象派：《睡莲》系列约 250 幅油画，取材于他在吉维尼的花园",
+        "超现实主义与墨西哥：达利《记忆的永恒》（1931）里融化的钟表，以及 1907 年生于墨西哥的弗里达·卡罗",
+        "从北方文艺复兴到波普：博斯《人间乐园》（1490–1510）、大卫《拿破仑加冕》（1805–1807）与沃霍尔《金宝汤罐头》（1962）"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要学过艺术史才能做吗？",
+          "不需要。每道题只指向一位画家、一件作品或一个流派，并给出足以缩小选项的上下文。每个答案后的解析会补上年代与细节，所以这份测验也适合当作快速复习。"
+        ],
+        [
+          "这份测验只考西班牙画家吗？",
+          "不是。西班牙有毕加索和达利，但整套题还包括梵高、莫奈、博斯、雅克-路易·大卫、沃霍尔和弗里达·卡罗，时间跨度从 15 世纪一直到波普艺术。"
+        ],
+        [
+          "每次玩的题目会变吗？",
+          "不变。顺序与选项固定，以保证测验可复现，但你可以自由重玩。游戏下方的完整答案会为每道题给出一行解析。"
+        ],
+        [
+          "为什么有好几道关于毕加索和达利的题？",
+          "因为每位画家都从不同角度被考：毕加索的国籍、他的立体主义作品与《格尔尼卡》；达利则考流派和他最著名的画作。认出一个名字，和了解一幅画，并不是一回事。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "有名画家とその代表作 — {n}問・解答付き",
+      "desc": "有名画家の{n}問クイズ。ピカソ、ゴッホ、モネ、ダリ、フリーダ・カーロ、ボス、ウォーホルまで、全問解説付き。",
+      "eyebrow": "アートクイズ",
+      "crumb": "有名画家",
+      "h1": "有名画家とその代表作",
+      "intro": [
+        "絵画は描いた人より長く残り、なかには一つの運動全体の代名詞になった作品もあります。渦巻く空ならゴッホ、溶ける時計ならダリ、スープ缶の並びならウォーホル。このクイズは、その作品を誰が描いたか、画家がどこから来たか、そしてその絵が印象派、キュビスム、シュルレアリスム、ポップ・アートのどれに属するかを問います。",
+        "ピカソはスペインに置きます。1937年の『ゲルニカ』はバスクの町への空爆への応答であり、1907年の『アヴィニョンの娘たち』はキュビスムの出発を後押ししました。『睡蓮』を通ってモネが暮らしたジヴェルニーの庭へ入り、ゴッホの三十点を超える自画像に出会い、ボスの『快楽の園』、ダヴィッドの『ナポレオンの戴冠』、ウォーホルの『キャンベル・スープ缶』をそれぞれの世紀に置きます。",
+        "どの解答にも短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦は何度でも。一度目は得点のために、二度目はキャンバスの背後の物語のために。実物を見たことがある人も、複製でしか知らない人も、考えて解けるだけの手がかりが用意されています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は三つを同時に確かめます。誰がその作品を描いたか、その画家がどの国や運動に属するか、そして絵がいつ生まれたか。同じ名前が何度も登場しますが、問われる事実は毎回異なります。ピカソの出身、キュビスムへの跳躍、反戦の大作は別々の問題です。",
+        "範囲は意図的に広くとってあります。15世紀のネーデルラントの幻想、19世紀フランスの庭、1907年生まれのメキシコの画家、そして1962年のスープ缶の連作。絵を見分けることは第一歩にすぎず、クイズはそれを運動や年代につなぐことも求めます。"
+      ],
+      "covers": [
+        "ピカソとキュビスム：マラガ生まれ、ジョルジュ・ブラックとともにキュビスムを創始し、『ゲルニカ』（1937）と『アヴィニョンの娘たち』（1907）を描いた",
+        "ゴッホ：1889年にサン＝レミで描かれた『星月夜』と、鮮やかな色彩の三十点を超える自画像",
+        "モネと印象派：ジヴェルニーの庭を描いた約250点の油彩からなる『睡蓮』シリーズ",
+        "シュルレアリスムとメキシコ：溶ける時計のダリ『記憶の固執』（1931）と、1907年にメキシコで生まれたフリーダ・カーロ",
+        "北方ルネサンスからポップ・アートまで：ボス『快楽の園』（1490–1510）、ダヴィッド『ナポレオンの戴冠』（1805–1807）、ウォーホル『キャンベル・スープ缶』（1962）"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "美術史を学んでいないと解けませんか？",
+          "いいえ。各問題は画家、作品、運動のいずれかを示し、選択肢を絞れるだけの文脈を与えます。解答後の解説が年代と細部を補うので、短い復習にもなります。"
+        ],
+        [
+          "スペインの画家だけのクイズですか？",
+          "いいえ。スペインはピカソとダリで登場しますが、ゴッホ、モネ、ボス、ジャック＝ルイ・ダヴィッド、ウォーホル、フリーダ・カーロも含み、15世紀からポップ・アートまで広がります。"
+        ],
+        [
+          "問題は毎回同じですか？",
+          "はい。結果を再現できるよう順番と選択肢は固定ですが、自由に繰り返せます。ゲームの下の完全な解答一覧には、各問題について一行の解説が付いています。"
+        ],
+        [
+          "なぜピカソとダリの問題が複数あるのですか？",
+          "それぞれの画家を違う角度から問うているからです。ピカソは出身国、キュビスムの作品、『ゲルニカ』。ダリは運動と最も有名な絵。名前を知ることと、その絵を知ることは別です。"
+        ]
+      ]
+    }
+  }
+}

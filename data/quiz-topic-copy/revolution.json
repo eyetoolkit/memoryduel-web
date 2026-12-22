@@ -1,0 +1,263 @@
+{
+  "slug": "revolution",
+  "copy": {
+    "en": {
+      "eyebrow": "History quiz",
+      "crumb": "Revolutions",
+      "h1": "Revolutions Quiz",
+      "intro": [
+        "A revolution is rarely one afternoon. It is a long argument about who pays tax, who eats and who decides, which at some point stops being an argument. This quiz follows fifteen moments when that argument turned — from the Bastille in July 1789 to the Winter Palace and the streets of Petrograd in 1917 — and asks not only when, but what pushed people into the street.",
+        "The range is wider than the two famous cases. Alongside France and the American colonies of 1776 sit Haiti, where the uprising that began in 1791 ended with independence in 1804 under Dessalines; the Decembrist Revolt of 1825 in the Russian Empire; the European upheavals of 1848; and the Wuchang Uprising of October 1911, which brought down the Qing dynasty.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. No sign-up, no clock, no limit on attempts. The questions test dates, leaders and causes, but the causes are the interesting part: food shortages, heavy taxation, war exhaustion and autocratic rule keep returning, in very different countries and decades apart. If you only remember the slogans, the explanations will supply the rest."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The set spans the Atlantic world, Russia and China, and it deliberately pairs political revolutions with social ones. France and America supply the classic dates and documents; Haiti supplies the only successful large-scale slave revolt that ended in an independent state.",
+        "Several questions ask why rather than when. The French Revolution is tied to inequality, food shortages, taxation and Enlightenment ideas; Russia in 1917 to food shortages, war exhaustion and Nicholas II's autocratic rule. Recognising the pattern is what the explanations are for."
+      ],
+      "covers": [
+        "France in 1789: the storming of the Bastille on 14 July, social inequality and economic crisis, the monarchy abolished in 1792",
+        "The Atlantic world: American independence declared on 4 July 1776, and Haiti from the revolt of 1791 to independence in 1804 under Dessalines",
+        "Russia: the Decembrist Revolt of 1825, the February Revolution that ended Nicholas II and the Romanovs, and the Bolshevik seizure of October 1917",
+        "China: the Wuchang Uprising of October 1911 and the abdication of the last Qing emperor in 1912",
+        "Waves and causes: the Revolutions of 1848 across Europe, plus food shortages, war exhaustion and autocratic rule as recurring triggers"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Which revolutions does this quiz include?",
+          "The French Revolution of 1789, the American Declaration of 1776, the Haitian Revolution from 1791 to 1804, the Decembrist Revolt, the revolutions of 1917 in Russia, the European upheavals of 1848 and the Wuchang Uprising of 1911 in China."
+        ],
+        [
+          "Why are there two Russian revolutions in 1917?",
+          "Because they were two separate events. The February Revolution forced Nicholas II to abdicate and ended the Romanov dynasty; the October Revolution put the Bolsheviks, led by Lenin, in power and led to the Soviet Union."
+        ],
+        [
+          "Is Haiti part of a quiz about revolutions?",
+          "Yes, and it matters. Beginning in 1791, it was the only successful large-scale slave revolt that led to an independent state, with Toussaint Louverture as a key general and Dessalines proclaiming independence in 1804."
+        ],
+        [
+          "Do I need to memorise every date?",
+          "A handful anchor the set: 1789, 1776, 1791, 1825, 1848, 1911 and 1917. Each explanation says what the date marks and why it mattered, so a near miss still teaches you the sequence."
+        ]
+      ],
+      "title": "Revolutions Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on revolutions: 1789 in France, 1776 in America, Haiti, Russia in 1917 and China in 1911. Every answer is explained."
+    },
+    "de": {
+      "eyebrow": "Geschichts-Quiz",
+      "crumb": "Revolutionen",
+      "h1": "Quiz über Revolutionen",
+      "intro": [
+        "Eine Revolution dauert selten einen Nachmittag. Sie ist ein langer Streit darüber, wer Steuern zahlt, wer zu essen hat und wer entscheidet — ein Streit, der irgendwann keiner mehr sein will. Dieses Quiz folgt fünfzehn Momenten, in denen er umschlug, von der Bastille im Juli 1789 bis zu den Straßen Petrograds 1917, und fragt nicht nur nach dem Wann, sondern auch nach dem Grund.",
+        "Die Spannweite ist breiter als die zwei bekannten Fälle. Neben Frankreich und den amerikanischen Kolonien von 1776 stehen Haiti, wo der Aufstand ab 1791 1804 unter Dessalines in die Unabhängigkeit mündete; der Dekabristenaufstand von 1825 im Russischen Reich; die europäischen Erhebungen von 1848; und der Wuchang-Aufstand im Oktober 1911, der die Qing-Dynastie zu Fall brachte.",
+        "Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche. Gefragt wird nach Daten, Personen und Ursachen, und die Ursachen sind der interessante Teil: Hungersnöte, hohe Steuern, Kriegsmüdigkeit und Willkürherrschaft kehren wieder, in sehr verschiedenen Ländern."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Der Satz reicht vom atlantischen Raum über Russland bis China und paart bewusst politische mit sozialen Revolutionen. Frankreich und Amerika liefern die klassischen Daten und Dokumente, Haiti liefert den einzigen erfolgreichen großen Sklavenaufstand, der in einen unabhängigen Staat mündete.",
+        "Mehrere Fragen fragen nach dem Warum statt nach dem Wann. Die Französische Revolution hängt an Ungleichheit, Hungersnöten, Steuern und Aufklärung; Russland 1917 an Hungersnöten, Kriegsmüdigkeit und der Willkürherrschaft Nikolaus' II. Das Muster zu erkennen ist der Zweck der Erklärungen."
+      ],
+      "covers": [
+        "Frankreich 1789: der Sturm auf die Bastille am 14. Juli, soziale Ungleichheit und Wirtschaftskrise, die Abschaffung der Monarchie 1792",
+        "Die atlantische Welt: die Unabhängigkeitserklärung vom 4. Juli 1776 und Haiti vom Aufstand 1791 bis zur Unabhängigkeit 1804 unter Dessalines",
+        "Russland: der Dekabristenaufstand 1825, die Februarrevolution mit dem Ende Nikolaus' II. und der Romanows sowie die Machtübernahme der Bolschewiki im Oktober 1917",
+        "China: der Wuchang-Aufstand im Oktober 1911 und die Abdankung des letzten Qing-Kaisers 1912",
+        "Wellen und Ursachen: die Revolutionen von 1848 in Europa sowie Hungersnöte, Kriegsmüdigkeit und Willkürherrschaft als wiederkehrende Auslöser"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Welche Revolutionen kommen in diesem Quiz vor?",
+          "Die Französische Revolution von 1789, die amerikanische Unabhängigkeitserklärung von 1776, die Haitianische Revolution von 1791 bis 1804, der Dekabristenaufstand, die Revolutionen von 1917 in Russland, die Erhebungen von 1848 in Europa und der Wuchang-Aufstand von 1911 in China."
+        ],
+        [
+          "Warum gibt es zwei russische Revolutionen im Jahr 1917?",
+          "Weil es zwei getrennte Ereignisse waren. Die Februarrevolution zwang Nikolaus II. zur Abdankung und beendete die Romanows; die Oktoberrevolution brachte die Bolschewiki unter Lenin an die Macht und führte zur Sowjetunion."
+        ],
+        [
+          "Gehört Haiti in ein Quiz über Revolutionen?",
+          "Ja, und zwar mit gutem Grund. Der Aufstand ab 1791 war der einzige erfolgreiche große Sklavenaufstand, der zu einem unabhängigen Staat führte; Toussaint Louverture war ein entscheidender General, Dessalines rief 1804 die Unabhängigkeit aus."
+        ],
+        [
+          "Muss ich mir jedes Datum merken?",
+          "Ein paar tragen den ganzen Satz: 1789, 1776, 1791, 1825, 1848, 1911 und 1917. Jede Erklärung nennt, was das Datum markiert und warum es zählte, sodass auch ein knapper Fehlgriff die Reihenfolge lehrt."
+        ]
+      ],
+      "title": "Quiz über Revolutionen — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu Revolutionen: 1789 in Frankreich, 1776 in Amerika, Haiti, Russland 1917 und China 1911. Antworten erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de historia",
+      "crumb": "Revoluciones",
+      "h1": "Quiz sobre revoluciones",
+      "intro": [
+        "Una revolución rara vez dura una tarde. Es una discusión larga sobre quién paga impuestos, quién come y quién decide, que en algún momento deja de ser una discusión. Este quiz recorre quince momentos en que esa discusión dio un giro, desde la Bastilla en julio de 1789 hasta las calles de Petrogrado en 1917, y no solo pregunta cuándo, sino qué empujó a la gente a salir.",
+        "El abanico es más ancho que los dos casos célebres. Junto a Francia y las colonias americanas de 1776 están Haití, donde el levantamiento iniciado en 1791 terminó en independencia en 1804 bajo Dessalines; la revuelta decembrista de 1825 en el Imperio ruso; las sacudidas europeas de 1848; y el levantamiento de Wuchang de octubre de 1911, que hizo caer la dinastía Qing.",
+        "Cada respuesta trae una explicación breve y el solucionario completo está bajo el juego. Sin registro, sin cronómetro y sin límite de intentos. Las preguntas examinan fechas, líderes y causas, y las causas son lo interesante: escasez de alimentos, impuestos altos, agotamiento por la guerra y gobierno autocrático reaparecen en países muy distintos."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El conjunto abarca el mundo atlántico, Rusia y China, y empareja a propósito revoluciones políticas con sociales. Francia y América aportan las fechas y los documentos clásicos; Haití aporta la única revuelta de esclavos a gran escala que acabó en un Estado independiente.",
+        "Varias preguntas preguntan por qué y no cuándo. La Revolución francesa se liga a la desigualdad, la escasez, los impuestos y la Ilustración; Rusia en 1917, a la falta de comida, el cansancio de la guerra y el autoritarismo de Nicolás II. Reconocer el patrón es para lo que sirven las explicaciones."
+      ],
+      "covers": [
+        "Francia en 1789: el asalto a la Bastilla el 14 de julio, la desigualdad social y la crisis económica, la monarquía abolida en 1792",
+        "El mundo atlántico: la independencia declarada el 4 de julio de 1776 y Haití, de la revuelta de 1791 a la independencia de 1804 con Dessalines",
+        "Rusia: la revuelta decembrista de 1825, la Revolución de Febrero que acabó con Nicolás II y los Románov, y la toma bolchevique de octubre de 1917",
+        "China: el levantamiento de Wuchang de octubre de 1911 y la abdicación del último emperador Qing en 1912",
+        "Olas y causas: las revoluciones de 1848 en Europa, más la escasez de alimentos, el agotamiento bélico y el autoritarismo como detonantes recurrentes"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Qué revoluciones incluye este quiz?",
+          "La Revolución francesa de 1789, la Declaración americana de 1776, la Revolución haitiana de 1791 a 1804, la revuelta decembrista, las revoluciones de 1917 en Rusia, las sacudidas europeas de 1848 y el levantamiento de Wuchang de 1911 en China."
+        ],
+        [
+          "¿Por qué hay dos revoluciones rusas en 1917?",
+          "Porque fueron dos hechos distintos. La Revolución de Febrero obligó a Nicolás II a abdicar y terminó con los Románov; la de Octubre llevó al poder a los bolcheviques de Lenin y desembocó en la Unión Soviética."
+        ],
+        [
+          "¿Haití entra en un quiz sobre revoluciones?",
+          "Sí, y con razón. Iniciada en 1791, fue la única revuelta de esclavos a gran escala que logró un Estado independiente, con Toussaint Louverture como general clave y Dessalines proclamando la independencia en 1804."
+        ],
+        [
+          "¿Hay que memorizar todas las fechas?",
+          "Un puñado sostiene el conjunto: 1789, 1776, 1791, 1825, 1848, 1911 y 1917. Cada explicación indica qué marca la fecha y por qué importó, así que un error leve igual te enseña la secuencia."
+        ]
+      ],
+      "title": "Quiz sobre revoluciones — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre revoluciones: 1789 en Francia, 1776 en América, Haití, Rusia en 1917 y China en 1911. Respuestas explicadas."
+    },
+    "fr": {
+      "eyebrow": "Quiz d'histoire",
+      "crumb": "Révolutions",
+      "h1": "Quiz sur les révolutions",
+      "intro": [
+        "Une révolution dure rarement un après-midi. C'est une longue dispute sur qui paie l'impôt, qui mange et qui décide, et qui finit un jour par ne plus être une dispute. Ce quiz suit quinze moments où elle a basculé, de la Bastille en juillet 1789 aux rues de Petrograd en 1917, et demande non seulement quand, mais ce qui a poussé les gens dehors.",
+        "L'éventail est plus large que les deux cas célèbres. À côté de la France et des colonies américaines de 1776 figurent Haïti, où le soulèvement commencé en 1791 s'achève sur l'indépendance en 1804 sous Dessalines ; la révolte des décembristes de 1825 dans l'Empire russe ; les secousses européennes de 1848 ; et le soulèvement de Wuchang en octobre 1911, qui fait tomber la dynastie Qing.",
+        "Chaque réponse est suivie d'une courte explication, et le corrigé complet se trouve sous le jeu. Pas d'inscription, pas de chronomètre, pas de limite d'essais. Les questions portent sur des dates, des dirigeants et des causes, et les causes sont le plus intéressant : pénuries alimentaires, impôts lourds, lassitude de la guerre et pouvoir autocratique reviennent dans des pays très différents."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "L'ensemble couvre le monde atlantique, la Russie et la Chine, et associe volontairement révolutions politiques et sociales. La France et l'Amérique fournissent les dates et les textes classiques ; Haïti fournit la seule grande révolte d'esclaves réussie, aboutie à un État indépendant.",
+        "Plusieurs questions demandent pourquoi plutôt que quand. La Révolution française est liée aux inégalités, aux pénuries, aux impôts et aux Lumières ; la Russie de 1917 aux pénuries, à la lassitude de la guerre et à l'autoritarisme de Nicolas II. Reconnaître ce schéma est la raison d'être des explications."
+      ],
+      "covers": [
+        "La France en 1789 : la prise de la Bastille le 14 juillet, les inégalités sociales et la crise économique, la monarchie abolie en 1792",
+        "Le monde atlantique : l'indépendance déclarée le 4 juillet 1776 et Haïti, de la révolte de 1791 à l'indépendance de 1804 avec Dessalines",
+        "La Russie : la révolte des décembristes de 1825, la révolution de Février qui met fin à Nicolas II et aux Romanov, et la prise du pouvoir par les bolcheviks en octobre 1917",
+        "La Chine : le soulèvement de Wuchang en octobre 1911 et l'abdication du dernier empereur Qing en 1912",
+        "Vagues et causes : les révolutions de 1848 en Europe, plus les pénuries, la lassitude de la guerre et l'autoritarisme comme déclencheurs récurrents"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Quelles révolutions ce quiz inclut-il ?",
+          "La Révolution française de 1789, la Déclaration américaine de 1776, la révolution haïtienne de 1791 à 1804, la révolte des décembristes, les révolutions de 1917 en Russie, les secousses européennes de 1848 et le soulèvement de Wuchang de 1911 en Chine."
+        ],
+        [
+          "Pourquoi deux révolutions russes en 1917 ?",
+          "Parce qu'il s'agit de deux événements distincts. La révolution de Février contraint Nicolas II à abdiquer et met fin aux Romanov ; celle d'Octobre porte les bolcheviks de Lénine au pouvoir et conduit à l'Union soviétique."
+        ],
+        [
+          "Haïti a-t-il sa place dans un quiz sur les révolutions ?",
+          "Oui, et c'est essentiel. Commencée en 1791, ce fut la seule grande révolte d'esclaves réussie aboutissant à un État indépendant, avec Toussaint Louverture comme général majeur et Dessalines proclamant l'indépendance en 1804."
+        ],
+        [
+          "Faut-il retenir toutes les dates ?",
+          "Quelques-unes structurent l'ensemble : 1789, 1776, 1791, 1825, 1848, 1911 et 1917. Chaque explication précise ce que la date marque et pourquoi elle compte, si bien qu'une erreur légère apprend quand même la chronologie."
+        ]
+      ],
+      "title": "Quiz sur les révolutions — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les révolutions : 1789 en France, 1776 en Amérique, Haïti, la Russie en 1917 et la Chine en 1911. Réponses expliquées."
+    },
+    "zh": {
+      "eyebrow": "历史测验",
+      "crumb": "革命",
+      "h1": "革命测验",
+      "intro": [
+        "革命很少是一个下午的事。它是一场关于谁纳税、谁吃饭、谁说了算的漫长争论，而这场争论总会在某一刻不再是争论。这份测验走过十五个转折时刻，从1789年7月的巴士底狱到1917年彼得格勒的街头，不只问时间，也问究竟是什么把人推上了街。",
+        "范围比那两个著名的例子更宽。除了法国和1776年的北美殖民地，还有海地——1791年开始的起义在1804年由德萨林宣布独立；1825年俄罗斯帝国的十二月党人起义；1848年席卷欧洲的动荡；以及1911年10月的武昌起义，它推翻了清朝。",
+        "每题都附一句解析，完整答案就在游戏下方。无需注册、没有计时、不限次数。题目考年份、人物与原因，而原因才是最有意思的部分：粮荒、重税、厌战与专制，在非常不同的国家里反复出现。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "整组题横跨大西洋世界、俄罗斯与中国，并有意把政治革命与社会革命配在一起。法国与美国提供经典的年表与文献；海地提供唯一一场成功的大规模奴隶起义，最终建立起独立国家。",
+        "好几道题问的是“为什么”而非“何时”。法国大革命关联着不平等、粮荒、赋税与启蒙思想；1917年的俄国则关联着粮食短缺、战争疲惫与尼古拉二世的专制统治。识别出这个模式，正是解析的用处。"
+      ],
+      "covers": [
+        "1789年的法国：7月14日攻占巴士底狱、社会不平等与经济危机、1792年废除君主制",
+        "大西洋世界：1776年7月4日发表独立宣言，以及海地从1791年起义到1804年德萨林宣布独立",
+        "俄国：1825年十二月党人起义、结束尼古拉二世与罗曼诺夫王朝的二月革命，以及1917年10月布尔什维克夺权",
+        "中国：1911年10月的武昌起义与1912年末代清帝退位",
+        "浪潮与原因：1848年席卷欧洲的革命，以及粮荒、厌战与专制这些反复出现的导火索"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验包括哪些革命？",
+          "1789年法国大革命、1776年美国独立宣言、1791至1804年海地革命、十二月党人起义、1917年俄国革命、1848年欧洲动荡，以及1911年中国武昌起义。"
+        ],
+        [
+          "为什么1917年的俄国有两场革命？",
+          "因为那是两件不同的事。二月革命迫使尼古拉二世退位，终结了罗曼诺夫王朝；十月革命把列宁领导的布尔什维克推上台，并最终导向苏联。"
+        ],
+        [
+          "海地也算革命吗？",
+          "算，而且很重要。它始于1791年，是唯一一场成功的大规模奴隶起义，最终建立了独立国家；杜桑·卢维杜尔是关键的将领，德萨林在1804年宣布独立。"
+        ],
+        [
+          "需要记住每一个年份吗？",
+          "几个年份就能撑起整套题：1789、1776、1791、1825、1848、1911、1917。每条解析都会说明这个年份标志什么、为何重要，所以即使答错一点，也仍然学到了顺序。"
+        ]
+      ],
+      "title": "革命测验 — {n} 道题附答案",
+      "desc": "{n} 道革命题：1789年法国、1776年美国、海地、1917年俄国与1911年中国，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "歴史クイズ",
+      "crumb": "革命",
+      "h1": "革命クイズ",
+      "intro": [
+        "革命が午後一時間で終わることはめったにありません。誰が税を払い、誰が食べ、誰が決めるのかをめぐる長い議論であり、その議論がある時点で議論でなくなるのです。このクイズは、1789年7月のバスティーユから1917年のペトログラードの街頭まで、議論が転じた十五の瞬間を辿り、いつ起きたかだけでなく、何が人々を街へ押し出したのかを尋ねます。",
+        "範囲は有名な二例より広いのです。フランスと1776年のアメリカ植民地に並んで、ハイチがあります。1791年に始まった蜂起は1804年にデサリーヌのもとで独立に至りました。ロシア帝国の1825年のデカブリストの乱、1848年にヨーロッパを襲った動揺、そして清朝を倒した1911年10月の武昌起義です。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、回数制限なし。年号、指導者、原因が問われますが、面白いのは原因のほうです。食糧不足、重い税、戦争による疲弊、専制支配が、まったく違う国々で繰り返し現れます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "全体は大西洋世界、ロシア、中国に及び、政治革命と社会革命を意識的に組み合わせています。フランスとアメリカは古典的な年号と文書を、ハイチは独立国家に至った唯一の成功した大規模奴隷反乱を提供します。",
+        "いくつもの問題が「いつ」より「なぜ」を尋ねます。フランス革命は不平等、食糧不足、税、啓蒙思想に結びつき、1917年のロシアは食糧不足、戦争の疲弊、ニコライ二世の専制に結びつきます。その型を見抜くことが、解説の役割です。"
+      ],
+      "covers": [
+        "1789年のフランス：7月14日のバスティーユ襲撃、社会的不平等と経済危機、1792年の王政廃止",
+        "大西洋世界：1776年7月4日の独立宣言と、1791年の蜂起から1804年にデサリーヌが独立を宣言するまでのハイチ",
+        "ロシア：1825年のデカブリストの乱、ニコライ二世とロマノフ朝を終わらせた二月革命、1917年10月のボリシェヴィキによる権力掌握",
+        "中国：1911年10月の武昌起義と1912年の清朝最後の皇帝の退位",
+        "波と原因：1848年にヨーロッパを覆った革命、そして食糧不足、戦争の疲弊、専制という繰り返す引き金"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "このクイズにはどの革命が入っていますか？",
+          "1789年のフランス革命、1776年のアメリカ独立宣言、1791年から1804年のハイチ革命、デカブリストの乱、1917年のロシア革命、1848年のヨーロッパの動揺、1911年の中国の武昌起義です。"
+        ],
+        [
+          "なぜ1917年のロシアに二つの革命があるのですか？",
+          "別々の出来事だからです。二月革命はニコライ二世に退位を強いてロマノフ朝を終わらせ、十月革命はレーニン率いるボリシェヴィキを権力の座に就け、ソビエト連邦へと向かいました。"
+        ],
+        [
+          "ハイチも革命のクイズに入るのですか？",
+          "はい、しかも重要です。1791年に始まり、独立国家を築いた唯一の成功した大規模奴隷反乱でした。トゥサン・ルーヴェルチュールが鍵となる将軍で、デサリーヌが1804年に独立を宣言しました。"
+        ],
+        [
+          "年号をすべて覚える必要がありますか？",
+          "1789、1776、1791、1825、1848、1911、1917という数個で全体を支えられます。各解説がその年が何を意味し、なぜ重要だったかを示すので、多少外しても順序は学べます。"
+        ]
+      ],
+      "title": "革命クイズ — {n}問・解答付き",
+      "desc": "1789年フランス、1776年アメリカ、ハイチ、1917年ロシア、1911年中国など革命{n}問。すべて解説つき。"
+    }
+  }
+}

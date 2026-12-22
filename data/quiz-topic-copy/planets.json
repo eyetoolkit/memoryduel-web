@@ -1,0 +1,263 @@
+{
+  "slug": "planets",
+  "copy": {
+    "en": {
+      "title": "Planets Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on the planets of the solar system: Mercury, Venus, Mars, Jupiter, Saturn and their records. Every answer explained.",
+      "eyebrow": "Space quiz",
+      "crumb": "Planets",
+      "h1": "Planets Quiz",
+      "intro": [
+        "The solar system is a set of eight planets with very different habits. Mercury sits closest to the Sun. Venus turns slowest, needing about 243 Earth days for a single rotation. Mars rusts in the open, which is why we call it the Red Planet. And the two giants, Jupiter and Saturn, hold nearly all the drama: storms, rings and moons.",
+        "This quiz moves from those basic labels to the numbers behind them. You will sort out which planet has the shortest day (Jupiter, roughly ten hours), which has the largest atmosphere and the Great Red Spot, and which currently holds the most confirmed moons — Saturn, with 146 as of 2024. You will also pick out Venus as the Morning Star or Evening Star.",
+        "Each answer is followed by a short explanation and the full key is printed below the game. No account, no timer and no cap on retries, so you can play once for the score and once for the astronomy. Whether you learned the planets as a child or keep up with new moon counts, the questions are built to be reasoned through."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move outward from the Sun: first Mercury and Venus, then Mars, and finally the giants Jupiter and Saturn. Along the way they test the kind of knowledge that is easy to half-remember — which planet is slowest, which is largest, which one has the shortest day.",
+        "A second thread concerns records and labels rather than position: the Red Planet, the Morning Star, the largest atmosphere, the most moons. Several facts appear more than once in different wording, which makes the quiz a useful check of whether a name has actually stuck."
+      ],
+      "covers": [
+        "Mercury: the first planet from the Sun and the closest of the eight",
+        "Venus: the Morning Star and Evening Star, and the slowest rotation at about 243 Earth days",
+        "Mars: the Red Planet, coloured by iron oxide — rust — on its surface",
+        "Jupiter: largest in mass and volume, largest atmosphere, shortest day at about 10 hours, and the Great Red Spot storm larger than Earth",
+        "Saturn: the prominent ring system and the most confirmed moons, 146 as of 2024, having overtaken Jupiter"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why are there several questions about Mars?",
+          "Because Mars is the easiest planet to describe and the hardest to forget: its red colour comes from iron oxide, or rust, on the surface. The quiz repeats the idea in different wording, but the fact and the explanation stay the same."
+        ],
+        [
+          "Which planet has the most moons?",
+          "Saturn, with 146 confirmed moons as of 2024. It overtook Jupiter, which had held the record for a long time; the figure matches the latest count given in the quiz."
+        ],
+        [
+          "Do I need a telescope or any astronomy study?",
+          "No. Everything asked is general knowledge about the eight planets — names, colours, rotation and size. Each answer has a one-line explanation underneath, so you can learn the details as you go."
+        ],
+        [
+          "Are the questions different each time I play?",
+          "No. The question order and options are fixed so the quiz stays reproducible, but you can replay it as often as you like. The answer key below the game explains every choice."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Planeten-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Planeten-Quiz mit {n} Fragen: Merkur, Venus, Mars, Jupiter, Saturn und ihre Rekorde. Jede Antwort wird erklärt.",
+      "eyebrow": "Weltraum-Quiz",
+      "crumb": "Planeten",
+      "h1": "Planeten-Quiz",
+      "intro": [
+        "Das Sonnensystem besteht aus acht Planeten mit sehr unterschiedlichen Gewohnheiten. Merkur liegt der Sonne am nächsten. Venus dreht sich am langsamsten und braucht für eine Umdrehung rund 243 Erdentage. Mars rostet an der Oberfläche, deshalb heißt er der Rote Planet. Und die beiden Riesen Jupiter und Saturn tragen fast das ganze Drama: Stürme, Ringe und Monde.",
+        "Dieses Quiz geht von diesen einfachen Bezeichnungen zu den Zahlen dahinter. Sie klären, welcher Planet den kürzesten Tag hat (Jupiter, rund zehn Stunden), welcher die größte Atmosphäre und den Großen Roten Fleck besitzt und welcher derzeit die meisten bestätigten Monde zählt — Saturn, mit 146 im Jahr 2024. Außerdem erkennen Sie Venus als Morgen- oder Abendstern.",
+        "Auf jede Antwort folgt eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für die Punktzahl, noch einmal für die Astronomie. Ob Sie die Planeten als Kind gelernt haben oder neue Mondzahlen verfolgen, die Fragen sind zum Herleiten gebaut."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wandern von der Sonne nach außen: zuerst Merkur und Venus, dann Mars, schließlich die Riesen Jupiter und Saturn. Unterwegs prüfen sie jenes Wissen, das man leicht nur halb behält — welcher Planet am langsamsten dreht, welcher der größte ist und welcher den kürzesten Tag hat.",
+        "Ein zweiter Strang dreht sich um Rekorde und Beinamen statt um die Position: der Rote Planet, der Morgenstern, die größte Atmosphäre, die meisten Monde. Mehrere Tatsachen tauchen in anderer Formulierung erneut auf, sodass das Quiz zugleich prüft, ob ein Name wirklich sitzt."
+      ],
+      "covers": [
+        "Merkur: der erste Planet von der Sonne und der nächste der acht",
+        "Venus: Morgenstern und Abendstern, und mit rund 243 Erdentagen die langsamste Drehung",
+        "Mars: der Rote Planet, gefärbt durch Eisenoxid — Rost — auf seiner Oberfläche",
+        "Jupiter: der größte nach Masse und Volumen, mit der größten Atmosphäre, dem kürzesten Tag von etwa zehn Stunden und dem Großen Roten Fleck, einem Sturm größer als die Erde",
+        "Saturn: das auffällige Ringsystem und die meisten bestätigten Monde, 146 im Jahr 2024, nachdem er Jupiter überholt hat"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum gibt es mehrere Fragen zu Mars?",
+          "Weil Mars der leichteste Planet zum Beschreiben und der schwerste zum Vergessen ist: Seine rote Farbe stammt von Eisenoxid, also Rost, auf der Oberfläche. Das Quiz wiederholt den Gedanken in anderer Formulierung, doch Tatsache und Erklärung bleiben gleich."
+        ],
+        [
+          "Welcher Planet hat die meisten Monde?",
+          "Saturn, mit 146 bestätigten Monden im Jahr 2024. Er hat Jupiter überholt, der den Rekord lange hielt; die Angabe entspricht dem aktuellen Stand im Quiz."
+        ],
+        [
+          "Brauche ich ein Teleskop oder Astronomiekenntnisse?",
+          "Nein. Gefragt ist Allgemeinwissen über die acht Planeten — Namen, Farben, Drehung und Größe. Unter jeder Antwort steht eine Erklärung in einem Satz, sodass Sie die Details beim Spielen mitlernen."
+        ],
+        [
+          "Sind die Fragen bei jedem Durchlauf anders?",
+          "Nein. Reihenfolge und Optionen sind fest, damit das Quiz reproduzierbar bleibt; Sie können es aber beliebig oft wiederholen. Der Lösungsschlüssel unter dem Spiel erklärt jede Wahl."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de planetas — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre planetas: Mercurio, Venus, Marte, Júpiter, Saturno y sus récords. Cada respuesta, explicada.",
+      "eyebrow": "Quiz de espacio",
+      "crumb": "Planetas",
+      "h1": "Quiz de planetas",
+      "intro": [
+        "El sistema solar es un conjunto de ocho planetas con costumbres muy distintas. Mercurio está pegado al Sol. Venus gira tan despacio que tarda unos 243 días terrestres en dar una vuelta. Marte se oxida al aire, y por eso lo llamamos el planeta rojo. Y los dos gigantes, Júpiter y Saturno, concentran casi todo el drama: tormentas, anillos y lunas.",
+        "Este quiz pasa de esas etiquetas básicas a los números que hay detrás. Aclararás qué planeta tiene el día más corto (Júpiter, unas diez horas), cuál posee la atmósfera más grande y la Gran Mancha Roja, y cuál reúne hoy más lunas confirmadas: Saturno, con 146 en 2024. También identificarás a Venus como lucero del alba o lucero del atardecer.",
+        "Cada respuesta va seguida de una explicación breve y el solucionario completo aparece bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos, para que juegues una vez por la puntuación y otra por la astronomía. Tanto si aprendiste los planetas de niño como si sigues el recuento de lunas, las preguntas están hechas para razonarlas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas avanzan desde el Sol hacia fuera: primero Mercurio y Venus, luego Marte y al final los gigantes Júpiter y Saturno. Por el camino ponen a prueba ese saber que se recuerda a medias: qué planeta gira más despacio, cuál es el mayor y cuál tiene el día más corto.",
+        "Un segundo hilo trata de récords y apodos más que de posición: el planeta rojo, el lucero, la atmósfera más extensa, más lunas. Varios datos aparecen más de una vez con otras palabras, así que el quiz también comprueba si un nombre se ha quedado de verdad."
+      ],
+      "covers": [
+        "Mercurio: el primer planeta desde el Sol y el más cercano de los ocho",
+        "Venus: lucero del alba y del atardecer, y la rotación más lenta, de unos 243 días terrestres",
+        "Marte: el planeta rojo, teñido por el óxido de hierro —herrumbre— de su superficie",
+        "Júpiter: el más grande en masa y volumen, con la atmósfera más extensa, el día más corto (unas diez horas) y la Gran Mancha Roja, una tormenta mayor que la Tierra",
+        "Saturno: el llamativo sistema de anillos y el mayor número de lunas confirmadas, 146 en 2024, tras superar a Júpiter"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué hay varias preguntas sobre Marte?",
+          "Porque Marte es el planeta más fácil de describir y el más difícil de olvidar: su color rojo viene del óxido de hierro, es decir, del herrumbre de la superficie. El quiz repite la idea con otras palabras, pero el dato y la explicación no cambian."
+        ],
+        [
+          "¿Qué planeta tiene más lunas?",
+          "Saturno, con 146 lunas confirmadas en 2024. Superó a Júpiter, que había mantenido el récord mucho tiempo; la cifra corresponde al dato más reciente del quiz."
+        ],
+        [
+          "¿Hace falta telescopio o estudios de astronomía?",
+          "No. Todo lo preguntado es cultura general sobre los ocho planetas: nombres, colores, rotación y tamaño. Bajo cada respuesta hay una explicación de una línea, así que aprendes los detalles mientras juegas."
+        ],
+        [
+          "¿Cambian las preguntas cada partida?",
+          "No. El orden y las opciones son fijos para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo explica cada elección."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz sur les planètes — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les planètes : Mercure, Vénus, Mars, Jupiter, Saturne et leurs records. Chaque réponse expliquée.",
+      "eyebrow": "Quiz espace",
+      "crumb": "Planètes",
+      "h1": "Quiz sur les planètes",
+      "intro": [
+        "Le système solaire est un ensemble de huit planètes aux habitudes très différentes. Mercure colle au Soleil. Vénus tourne si lentement qu'il lui faut environ 243 jours terrestres pour un tour. Mars rouille à l'air libre, d'où son surnom de planète rouge. Et les deux géantes, Jupiter et Saturne, concentrent presque tout le spectacle : tempêtes, anneaux et lunes.",
+        "Ce quiz passe de ces étiquettes de base aux chiffres qui les accompagnent. Vous déterminerez quelle planète a la journée la plus courte (Jupiter, une dizaine d'heures), laquelle possède la plus grande atmosphère et la Grande Tache rouge, et laquelle réunit aujourd'hui le plus de lunes confirmées : Saturne, avec 146 en 2024. Vous reconnaîtrez aussi Vénus comme étoile du matin ou du soir.",
+        "Chaque réponse est suivie d'une courte explication et le corrigé complet figure sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, une autre pour l'astronomie. Que vous ayez appris les planètes enfant ou que vous suiviez les nouveaux décomptes de lunes, les questions sont faites pour être raisonnées."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions s'éloignent progressivement du Soleil : d'abord Mercure et Vénus, puis Mars, enfin les géantes Jupiter et Saturne. Chemin faisant, elles testent ce savoir que l'on retient à moitié — quelle planète tourne le plus lentement, laquelle est la plus grande, laquelle a la journée la plus courte.",
+        "Un second fil concerne les records et les surnoms plutôt que la position : la planète rouge, l'étoile du matin, la plus vaste atmosphère, le plus grand nombre de lunes. Plusieurs faits reviennent sous une autre forme, ce qui permet de vérifier si un nom est vraiment resté."
+      ],
+      "covers": [
+        "Mercure : la première planète à partir du Soleil et la plus proche des huit",
+        "Vénus : étoile du matin et du soir, et la rotation la plus lente, environ 243 jours terrestres",
+        "Mars : la planète rouge, colorée par l'oxyde de fer — la rouille — présent à sa surface",
+        "Jupiter : la plus grande en masse et en volume, avec la plus vaste atmosphère, la journée la plus courte (environ dix heures) et la Grande Tache rouge, une tempête plus grande que la Terre",
+        "Saturne : le système d'anneaux bien visible et le plus grand nombre de lunes confirmées, 146 en 2024, après avoir dépassé Jupiter"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi plusieurs questions sur Mars ?",
+          "Parce que Mars est la planète la plus facile à décrire et la plus difficile à oublier : sa couleur rouge vient de l'oxyde de fer, autrement dit de la rouille, à sa surface. Le quiz reprend l'idée avec d'autres mots, mais le fait et l'explication ne changent pas."
+        ],
+        [
+          "Quelle planète a le plus de lunes ?",
+          "Saturne, avec 146 lunes confirmées en 2024. Elle a dépassé Jupiter, qui détenait le record depuis longtemps ; le chiffre correspond au dernier bilan donné dans le quiz."
+        ],
+        [
+          "Faut-il un télescope ou des études d'astronomie ?",
+          "Non. Tout relève de la culture générale sur les huit planètes : noms, couleurs, rotation et taille. Sous chaque réponse figure une explication d'une ligne, si bien que vous apprenez les détails en jouant."
+        ],
+        [
+          "Les questions changent-elles à chaque partie ?",
+          "Non. L'ordre et les options sont fixes pour que le quiz reste reproductible, mais vous pouvez le rejouer autant que vous voulez. Le corrigé sous le jeu explique chaque choix."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "行星测验 — {n} 道题附答案",
+      "desc": "{n} 道行星知识题：水星、金星、火星、木星、土星与它们的纪录，每题附解析。",
+      "eyebrow": "太空测验",
+      "crumb": "行星",
+      "h1": "行星测验",
+      "intro": [
+        "太阳系里有八颗习性各异的行星。水星离太阳最近。金星转得最慢，自转一圈要约 243 个地球日。火星表面会“生锈”，所以我们叫它红色星球。至于两颗巨行星——木星和土星——几乎包揽了全部戏码：风暴、光环和卫星。",
+        "这份测验从这些基本标签走向背后的数字。你会分辨哪颗行星一天最短（木星，约十小时），哪颗拥有最大的大气层和“大红斑”，以及目前谁拥有最多已确认的卫星——土星，截至 2024 年为 146 颗。你还会认出金星就是“晨星”或“昏星”。",
+        "每个答案后都有一段简短解析，完整答案印在游戏下方。无需账号、没有计时、不限重试，第一遍看分数，第二遍补天文。无论你是小时候背过行星顺序，还是一直在关注新的卫星计数，这些题都可以靠推理答出来。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目由太阳向外走：先是水星和金星，再到火星，最后是两颗巨行星木星与土星。一路考的都是容易只记个大概的知识——哪颗转得最慢、哪颗最大、哪颗一天最短。",
+        "另一条线索不考位置，而考纪录与别称：红色星球、晨星、最大的大气层、最多的卫星。若干事实会以不同说法重复出现，所以这份测验也顺手检验一个名字是不是真记住了。"
+      ],
+      "covers": [
+        "水星：离太阳最近的行星，也是八颗行星中距太阳最近的一颗",
+        "金星：晨星与昏星，自转最慢，一圈约 243 个地球日",
+        "火星：红色星球，颜色来自表面的氧化铁，也就是“锈”",
+        "木星：质量和体积都最大，大气层最大，一天最短（约十小时），还有比地球更大的风暴“大红斑”",
+        "土星：醒目的光环系统，以及最多的已确认卫星——2024 年为 146 颗，已超过木星"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "为什么有好几道关于火星的题？",
+          "因为火星既最好描述，也最难忘掉：它的红色来自表面的氧化铁，也就是“锈”。测验用不同说法重复了同一个知识点，事实与解释并没有变。"
+        ],
+        [
+          "哪颗行星的卫星最多？",
+          "土星，截至 2024 年有 146 颗已确认卫星。它超过了长期保持纪录的木星；这个数字对应测验中给出的最新数据。"
+        ],
+        [
+          "需要望远镜或天文专业背景吗？",
+          "不需要。题目考的都是八颗行星的常识：名字、颜色、自转和大小。每个答案下方都有一行解析，边玩边把细节记住。"
+        ],
+        [
+          "每次玩的题目会变吗？",
+          "不变。题目顺序与选项固定，以保证测验可复现，但你可以想重玩多少次就重玩多少次。游戏下方的答案会解释每个选项。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "惑星クイズ — {n}問・解答付き",
+      "desc": "惑星の{n}問クイズ。水星、金星、火星、木星、土星とその記録まで、全問解説付き。",
+      "eyebrow": "宇宙クイズ",
+      "crumb": "惑星",
+      "h1": "惑星クイズ",
+      "intro": [
+        "太陽系には、それぞれ違う癖を持つ八つの惑星があります。水星は太陽に最も近い。金星は最もゆっくり回り、自転一周に約243地球日かかります。火星は表面で錆びるため、赤い惑星と呼ばれます。そして木星と土星という二つの巨大惑星が、嵐、環、衛星という見どころのほとんどを引き受けています。",
+        "このクイズは、そうした基本的な呼び名からその背後の数字へ進みます。一日が最も短い惑星（木星、約10時間）、最大の大気と大赤斑を持つ惑星、そして現在確認されている衛星が最も多い惑星——2024年時点で146個を持つ土星——を見分けます。金星が明けの明星・宵の明星でもあることも確認します。",
+        "どの解答にも短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦は何度でも。一度目は得点のために、二度目は天文学のために。子どものころに惑星を覚えた人も、衛星の数の最新情報を追う人も、考えて解けるように作られています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は太陽から外へ進みます。まず水星と金星、次に火星、最後に木星と土星という巨大惑星です。途中では、うろ覚えになりやすい知識——どの惑星が最もゆっくり回るか、どれが最大か、どれが最も短い一日を持つか——を確かめます。",
+        "もう一つの流れは、位置よりも記録や呼び名に関するものです。赤い惑星、明けの明星、最大の大気、最多の衛星。いくつかの事実は別の言い方で再登場するので、名前が本当に身についているかも確かめられます。"
+      ],
+      "covers": [
+        "水星：太陽から数えて最初の惑星で、八つのうち太陽に最も近い",
+        "金星：明けの明星・宵の明星であり、自転は最も遅く約243地球日",
+        "火星：赤い惑星。表面の酸化鉄、つまり錆によって赤く見える",
+        "木星：質量と体積が最大で、大気も最大。一日は約10時間と最短で、地球より大きな嵐・大赤斑を持つ",
+        "土星：目立つ環を持ち、確認された衛星の数も最多。2024年時点で146個で、木星を上回った"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "なぜ火星の問題が複数あるのですか？",
+          "火星は説明しやすく、忘れにくい惑星だからです。赤い色は表面の酸化鉄、つまり錆によるものです。クイズは同じ知識を別の言い方で繰り返しますが、事実と解説は変わりません。"
+        ],
+        [
+          "衛星が最も多い惑星はどれですか？",
+          "土星で、2024年時点で146個の衛星が確認されています。長く記録を保っていた木星を上回りました。数字はクイズで示される最新の値に対応しています。"
+        ],
+        [
+          "望遠鏡や天文学の勉強は必要ですか？",
+          "いいえ。問われるのは八つの惑星についての一般常識——名前、色、自転、大きさ——です。各解答の下に一行の解説があるので、遊びながら細部を覚えられます。"
+        ],
+        [
+          "遊ぶたびに問題は変わりますか？",
+          "いいえ。結果を再現できるよう順番と選択肢は固定ですが、何度でも繰り返せます。ゲームの下の解答一覧が各選択肢を説明します。"
+        ]
+      ]
+    }
+  }
+}

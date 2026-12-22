@@ -1,0 +1,263 @@
+{
+  "slug": "cold-war",
+  "copy": {
+    "en": {
+      "eyebrow": "History quiz",
+      "crumb": "The Cold War",
+      "h1": "Cold War Quiz",
+      "intro": [
+        "For nearly half a century after 1945, the world was divided between two blocs that never fought each other directly but competed everywhere else — in Berlin, in Korea, in Cuba and in orbit. This quiz covers fifteen moments and terms from that standoff between the United States and the Soviet Union, from the Berlin Wall to the Bandung Conference, and asks who built what, when, and why.",
+        "Some questions are concrete: the Berlin Wall went up in 1961 and came down in 1989; the Korean War ran from 1950 to 1953; the Cuban Missile Crisis of 1962 brought the world closest to nuclear war. Others test the vocabulary of the era — the Iron Curtain, the Truman Doctrine and containment, the Non-Aligned Movement, and Yuri Gagarin's 1961 flight as the Space Race opened.",
+        "Every answer comes with a short explanation, and the full key sits below the game. No account and no timer, so you can play once for the score and again to remember the details. One question even drifts into games: Twilight Struggle and its Space Race track, proof that the Cold War still shapes how we tell stories about it."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions run chronologically and thematically at once. You will date the Berlin Wall both ways — 1961 for the building, 1989 for the fall — then move to the doctrines and crises that defined the confrontation between Washington and Moscow.",
+        "A second thread follows the countries that refused to choose a side, from Nehru's Non-Aligned Movement to the 1955 Bandung Conference, while the Space Race and a board game about the era show how far the rivalry reached."
+      ],
+      "covers": [
+        "The Berlin Wall: built in 1961, torn down on 9 November 1989, and the GDR's Walter Ulbricht",
+        "The Truman Doctrine, containment and the Iron Curtain",
+        "Hot moments of the standoff: the Korean War (1950–1953) and the Cuban Missile Crisis (1962)",
+        "Yuri Gagarin and the Soviet Union's first human spaceflight in 1961",
+        "Neutral ground: Nehru's Non-Aligned Movement and the 1955 Bandung Conference"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Was the Cold War ever fought as a war?",
+          "Not directly between the two superpowers. The United States and the Soviet Union avoided open combat with each other, but their rivalry played out in proxy conflicts such as the Korean War and in crises such as the Cuban Missile Crisis of 1962."
+        ],
+        [
+          "Who coined the phrase 'Iron Curtain'?",
+          "Winston Churchill coined it, while President Harry S. Truman popularized it in American political discourse. Truman also set out the policy of containment in his 1947 doctrine, which guided US foreign policy for decades."
+        ],
+        [
+          "Why does a board game appear in a history quiz?",
+          "Twilight Struggle is set in the Cold War, so one question borrows from it: the US gets a +3 die-roll modifier when attempting a manned lunar landing in Turn 8 of its Space Race track."
+        ],
+        [
+          "What was the Non-Aligned Movement?",
+          "A group of mostly newly independent nations, with India's Jawaharlal Nehru among its founding leaders, that tried to stay neutral between the US and Soviet blocs. The 1955 Bandung Conference laid much of its groundwork."
+        ]
+      ],
+      "title": "Cold War Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question Cold War quiz: the Berlin Wall, Cuban Missile Crisis, Korean War, Space Race, Truman Doctrine and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Geschichts-Quiz",
+      "crumb": "Der Kalte Krieg",
+      "h1": "Kalte-Krieg-Quiz",
+      "intro": [
+        "Fast ein halbes Jahrhundert nach 1945 war die Welt zwischen zwei Blöcken geteilt, die nie direkt gegeneinander kämpften, aber überall sonst konkurrierten — in Berlin, in Korea, in Kuba und im Orbit. Dieses Quiz behandelt fünfzehn Ereignisse und Begriffe aus dieser Konfrontation zwischen den USA und der Sowjetunion, von der Berliner Mauer bis zur Bandung-Konferenz, und fragt, wer was baute, wann und warum.",
+        "Manche Fragen sind ganz konkret: Die Berliner Mauer wurde 1961 errichtet und fiel 1989; der Koreakrieg dauerte von 1950 bis 1953; die Kubakrise von 1962 brachte die Welt der nuklearen Katastrophe am nächsten. Andere prüfen das Vokabular der Zeit — den Eisernen Vorhang, die Truman-Doktrin und die Eindämmung, die Blockfreie Bewegung und Juri Gagarins Flug von 1961, mit dem das Wettrennen ins All begann.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, die vollständige Auflösung steht unter dem Spiel. Kein Konto, keine Uhr — spielen Sie einmal auf Punkte und noch einmal, um die Details zu behalten. Eine Frage greift sogar zu einem Spiel: Twilight Struggle und seine Weltraum-Rennstrecke, ein Beleg dafür, wie sehr der Kalte Krieg bis heute unsere Erzählungen prägt."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen folgen zugleich der Zeit und den Themen. Sie datieren die Berliner Mauer in beide Richtungen — 1961 für den Bau, 1989 für den Fall — und gehen dann zu den Doktrinen und Krisen über, die die Konfrontation zwischen Washington und Moskau bestimmten.",
+        "Ein zweiter Faden folgt den Ländern, die sich keiner Seite anschließen wollten, von Nehrus Blockfreier Bewegung bis zur Bandung-Konferenz von 1955, während das Wettrennen ins All und ein Brettspiel über die Epoche zeigen, wie weit die Rivalität reichte."
+      ],
+      "covers": [
+        "Die Berliner Mauer: Bau 1961, Fall am 9. November 1989, und Walter Ulbricht in der DDR",
+        "Truman-Doktrin, Eindämmungspolitik und der Eiserne Vorhang",
+        "Heiße Momente der Konfrontation: Koreakrieg (1950–1953) und Kubakrise (1962)",
+        "Juri Gagarin und der erste bemannte Raumflug der Sowjetunion 1961",
+        "Neutraler Boden: Nehrus Blockfreie Bewegung und die Bandung-Konferenz 1955"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Wurde der Kalte Krieg je als Krieg geführt?",
+          "Nicht direkt zwischen den beiden Supermächten. Die USA und die Sowjetunion vermieden offene Kämpfe gegeneinander, doch ihre Rivalität spielte sich in Stellvertreterkonflikten wie dem Koreakrieg und in Krisen wie der Kubakrise von 1962 ab."
+        ],
+        [
+          "Wer prägte den Begriff 'Eiserner Vorhang'?",
+          "Winston Churchill prägte ihn, Präsident Harry S. Truman machte ihn in der amerikanischen Politik populär. Mit seiner Doktrin von 1947 legte Truman zudem die Politik der Eindämmung fest, die die US-Außenpolitik jahrzehntelang leitete."
+        ],
+        [
+          "Warum taucht ein Brettspiel in einem Geschichtsquiz auf?",
+          "Twilight Struggle spielt im Kalten Krieg, daher stammt eine Frage daraus: Die USA erhalten einen Spielwurf-Modifikator von +3, wenn sie in Runde 8 auf ihrer Weltraum-Rennstrecke eine bemannte Mondlandung versuchen."
+        ],
+        [
+          "Was war die Blockfreie Bewegung?",
+          "Ein Zusammenschluss vorwiegend neu unabhängiger Staaten, mit Indiens Jawaharlal Nehru unter den Gründungsführern, die zwischen den US- und Sowjetblöcken neutral bleiben wollten. Die Bandung-Konferenz von 1955 legte dafür viel Grund."
+        ]
+      ],
+      "title": "Kalte-Krieg-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Kalten Krieg: Berliner Mauer, Kubakrise, Koreakrieg, Wettlauf ins All, Truman-Doktrin und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de historia",
+      "crumb": "La Guerra Fría",
+      "h1": "Quiz de la Guerra Fría",
+      "intro": [
+        "Durante casi medio siglo después de 1945, el mundo estuvo dividido entre dos bloques que nunca se enfrentaron directamente pero compitieron en todos los demás frentes: en Berlín, en Corea, en Cuba y en órbita. Este quiz reúne quince momentos y términos de ese pulso entre Estados Unidos y la Unión Soviética, desde el Muro de Berlín hasta la Conferencia de Bandung, y pregunta quién construyó qué, cuándo y por qué.",
+        "Algunas preguntas son muy concretas: el Muro de Berlín se levantó en 1961 y cayó en 1989; la Guerra de Corea duró de 1950 a 1953; la crisis de los misiles de 1962 acercó al mundo a la guerra nuclear como nunca. Otras ponen a prueba el vocabulario de la época: el Telón de Acero, la doctrina Truman y la contención, el Movimiento de Países No Alineados y el vuelo de Yuri Gagarin en 1961, con el que arrancó la carrera espacial.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego. Sin cuenta y sin cronómetro: juega una vez para la puntuación y otra para fijar los detalles. Una pregunta se pasa incluso a los juegos de mesa: Twilight Struggle y su pista de la carrera espacial, prueba de que la Guerra Fría sigue moldeando cómo la contamos."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas siguen a la vez la cronología y los temas. Fecharás el Muro de Berlín en los dos sentidos —1961 para su construcción, 1989 para su caída— y luego pasarás a las doctrinas y crisis que definieron el enfrentamiento entre Washington y Moscú.",
+        "Un segundo hilo sigue a los países que se negaron a elegir bando, desde el Movimiento de Países No Alineados de Nehru hasta la Conferencia de Bandung de 1955, mientras la carrera espacial y un juego de mesa sobre la época muestran hasta dónde llegó la rivalidad."
+      ],
+      "covers": [
+        "El Muro de Berlín: levantado en 1961, derribado el 9 de noviembre de 1989, y Walter Ulbricht en la RDA",
+        "La doctrina Truman, la contención y el Telón de Acero",
+        "Momentos calientes: la Guerra de Corea (1950-1953) y la crisis de los misiles de Cuba (1962)",
+        "Yuri Gagarin y el primer vuelo espacial tripulado soviético, en 1961",
+        "Terreno neutral: el Movimiento de Países No Alineados de Nehru y la Conferencia de Bandung de 1955"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Se libró alguna vez como guerra?",
+          "No directamente entre las dos superpotencias. Estados Unidos y la Unión Soviética evitaron el combate abierto entre ellas, pero su rivalidad se jugó en conflictos por interposición como la Guerra de Corea y en crisis como la de los misiles de 1962."
+        ],
+        [
+          "¿Quién acuñó la expresión «Telón de Acero»?",
+          "La acuñó Winston Churchill, y el presidente Harry S. Truman la popularizó en el discurso político estadounidense. Ese mismo presidente fijó en 1947, con su doctrina, la política de contención que guió durante décadas la diplomacia de su país."
+        ],
+        [
+          "¿Por qué aparece un juego de mesa en un quiz de historia?",
+          "Twilight Struggle transcurre en la Guerra Fría, así que una pregunta sale de él: Estados Unidos recibe un modificador de +3 a la tirada cuando intenta un alunizaje tripulado en el turno 8 de su pista de la carrera espacial."
+        ],
+        [
+          "¿Qué era el Movimiento de Países No Alineados?",
+          "Un grupo de naciones en su mayoría recién independizadas, con Jawaharlal Nehru, de la India, entre sus líderes fundadores, que buscaban mantenerse neutrales entre los bloques estadounidense y soviético. La Conferencia de Bandung de 1955 preparó buena parte del terreno."
+        ]
+      ],
+      "title": "Quiz de la Guerra Fría — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre la Guerra Fría: Muro de Berlín, crisis de los misiles, Guerra de Corea, carrera espacial, doctrina Truman y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz d'histoire",
+      "crumb": "La guerre froide",
+      "h1": "Quiz sur la guerre froide",
+      "intro": [
+        "Pendant près d'un demi-siècle après 1945, le monde s'est partagé entre deux blocs qui ne se sont jamais combattus directement mais s'affrontaient partout ailleurs : à Berlin, en Corée, à Cuba et en orbite. Ce quiz réunit quinze moments et termes de ce face-à-face entre les États-Unis et l'Union soviétique, du mur de Berlin à la conférence de Bandung, et demande qui a construit quoi, quand et pourquoi.",
+        "Certaines questions sont très concrètes : le mur de Berlin est élevé en 1961 et tombe en 1989 ; la guerre de Corée dure de 1950 à 1953 ; la crise des missiles de 1962 rapproche le monde de la guerre nucléaire comme jamais. D'autres testent le vocabulaire de l'époque : le rideau de fer, la doctrine Truman et l'endiguement, le mouvement des non-alignés et le vol de Youri Gagarine en 1961, qui ouvre la course à l'espace.",
+        "Chaque réponse s'accompagne d'une brève explication et le corrigé complet figure sous le jeu. Pas de compte, pas de chronomètre : jouez une fois pour le score et une autre pour retenir les détails. Une question déborde même sur le jeu de société : Twilight Struggle et sa piste de course à l'espace, preuve que la guerre froide façonne encore nos récits."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions suivent à la fois la chronologie et les thèmes. Vous daterez le mur de Berlin dans les deux sens — 1961 pour la construction, 1989 pour la chute — avant de passer aux doctrines et aux crises qui ont défini l'affrontement entre Washington et Moscou.",
+        "Un second fil suit les pays qui refusaient de choisir un camp, du mouvement des non-alignés de Nehru à la conférence de Bandung de 1955, tandis que la course à l'espace et un jeu de société sur l'époque montrent jusqu'où la rivalité s'est étendue."
+      ],
+      "covers": [
+        "Le mur de Berlin : construit en 1961, tombé le 9 novembre 1989, et Walter Ulbricht à la tête de la RDA",
+        "La doctrine Truman, l'endiguement et le rideau de fer",
+        "Les points chauds : la guerre de Corée (1950-1953) et la crise des missiles de Cuba (1962)",
+        "Youri Gagarine et le premier vol spatial habité soviétique, en 1961",
+        "Terrain neutre : les non-alignés de Nehru et la conférence de Bandung de 1955"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "La guerre froide a-t-elle jamais été livrée ?",
+          "Pas directement entre les deux superpuissances. Les États-Unis et l'Union soviétique ont évité l'affrontement ouvert, mais leur rivalité s'est jouée dans des conflits par procuration comme la guerre de Corée et dans des crises comme celle des missiles de 1962."
+        ],
+        [
+          "Qui a forgé l'expression « rideau de fer » ?",
+          "Winston Churchill l'a forgée, et le président Harry S. Truman l'a popularisée dans le discours politique américain. Ce même président fixe en 1947, par sa doctrine, la politique d'endiguement qui guidera des décennies durant la diplomatie de son pays."
+        ],
+        [
+          "Pourquoi un jeu de société dans un quiz d'histoire ?",
+          "Twilight Struggle se déroule pendant la guerre froide ; une question en vient : les États-Unis bénéficient d'un modificateur de +3 au dé lorsqu'ils tentent un alunissage habité au tour 8 de leur piste de course à l'espace."
+        ],
+        [
+          "Qu'était le mouvement des non-alignés ?",
+          "Un groupe de nations majoritairement fraîchement indépendantes, avec Jawaharlal Nehru, de l'Inde, parmi ses dirigeants fondateurs, qui cherchaient à rester neutres entre les blocs américain et soviétique. La conférence de Bandung de 1955 en a préparé le terrain."
+        ]
+      ],
+      "title": "Quiz sur la guerre froide — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur la guerre froide : mur de Berlin, crise des missiles, guerre de Corée, course à l'espace, doctrine Truman et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "历史测验",
+      "crumb": "冷战",
+      "h1": "冷战测验",
+      "intro": [
+        "1945 年之后的近半个世纪里，世界被两大阵营分开：它们从未直接交战，却在其他所有地方较量——柏林、朝鲜、古巴，乃至地球轨道。这份测验收录这场美苏对峙中的十五个事件与术语，从柏林墙到万隆会议，追问谁在何时、为何建起了什么。",
+        "有些题很具体：柏林墙 1961 年修建、1989 年倒塌；朝鲜战争从 1950 年打到 1953 年；1962 年的古巴导弹危机让世界离核战争最近。另一些题考那个年代的词汇——“铁幕”、杜鲁门主义与遏制政策、不结盟运动，以及 1961 年加加林的飞行，它拉开了太空竞赛的序幕。",
+        "每题都附简短解析，完整答案就在下方。无需账号，也不计时——先答一遍看分数，再答一遍记住细节。甚至有一道题拐进了桌游：《冷战热斗》及其太空竞赛轨道，可见冷战至今仍在塑造我们讲述它的方式。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目同时按时间与主题推进。你会从两个方向给柏林墙定年——1961 年建造、1989 年倒塌——随后转向界定华盛顿与莫斯科对抗的主义与危机。",
+        "另一条线索追随那些拒绝选边的国家，从尼赫鲁的不结盟运动到 1955 年万隆会议；而太空竞赛与一款以该时代为背景的桌游，则显示这场较量延伸得有多远。"
+      ],
+      "covers": [
+        "柏林墙：1961 年修建、1989 年 11 月 9 日倒塌，以及东德领导人瓦尔特·乌布利希",
+        "杜鲁门主义、遏制政策与“铁幕”",
+        "对峙的燃点：朝鲜战争（1950—1953）与古巴导弹危机（1962）",
+        "1961 年加加林与苏联首次载人航天",
+        "中立地带：尼赫鲁的不结盟运动与 1955 年万隆会议"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "冷战真的打过仗吗？",
+          "两个超级大国之间没有直接开战。美苏避免了彼此正面交锋，但它们的对抗体现在朝鲜战争这样的代理人冲突，以及 1962 年古巴导弹危机这样的危机之中。"
+        ],
+        [
+          "“铁幕”一词是谁提出的？",
+          "温斯顿·丘吉尔首创了这一说法，而美国总统哈里·S·杜鲁门让它在美式政治话语中流行起来。也正是杜鲁门在 1947 年通过其主义确立了遏制政策，主导美国外交数十年。"
+        ],
+        [
+          "历史测验里为什么会出现桌游？",
+          "《冷战热斗》以冷战为背景，所以有一道题取自其中：美国在第 8 回合尝试载人登月时，其太空竞赛轨道上的掷骰会得到 +3 修正。"
+        ],
+        [
+          "什么是不结盟运动？",
+          "主要由新独立国家组成的集团，印度总理尼赫鲁是其创始领袖之一，力求在美苏两大阵营之间保持中立。1955 年召开的万隆会议为其奠定了基础。"
+        ]
+      ],
+      "title": "冷战测验 — {n} 道题附答案",
+      "desc": "{n} 道冷战题：柏林墙、古巴导弹危机、朝鲜战争、太空竞赛、杜鲁门主义等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "歴史クイズ",
+      "crumb": "冷戦",
+      "h1": "冷戦クイズ",
+      "intro": [
+        "1945年からのほぼ半世紀、世界は二つの陣営に分かれていました。直接戦うことはなくても、ベルリンで、朝鮮で、キューバで、そして軌道上で競い合っていました。このクイズは、ベルリンの壁からバンドン会議まで、アメリカとソ連の対立をめぐる十五の出来事と用語を集め、誰がいつ何を建てたのか、なぜなのかを問います。",
+        "具体的な年を問う問題もあります。ベルリンの壁は1961年に築かれ、1989年に崩れました。朝鮮戦争は1950年から1953年まで続き、1962年のキューバ危機では世界は核戦争に最も近づきました。時代の言葉を問う問題もあります。鉄のカーテン、トルーマン・ドクトリンと封じ込め、非同盟運動、そして宇宙開発競争の幕を開けた1961年のガガーリンの飛行です。",
+        "すべての解答に短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし。一度目は得点を、二度目は細部を覚えるために。ボードゲームに話が及ぶ問題も一つあります。『トワイライト・ストラグル』とその宇宙開発レースのトラックで、冷戦がいまなお語られ方を形づくっていることが分かります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は年代順であると同時にテーマ別に進みます。ベルリンの壁は建てられた1961年と崩れた1989年の両方で登場し、続いてワシントンとモスクワの対立を規定したドクトリンと危機へ移ります。",
+        "もう一つの流れは、どちらにも与しない国々を追います。ネルーの非同盟運動から1955年のバンドン会議まで。宇宙開発競争と、その時代を題材にしたボードゲームは、対立がどれほど広がったかを示します。"
+      ],
+      "covers": [
+        "ベルリンの壁——1961年の建設、11月9日の崩壊、東ドイツのヴァルター・ウルブリヒト",
+        "トルーマン・ドクトリン、封じ込め政策、鉄のカーテン",
+        "対立の火種——朝鮮戦争（1950〜1953）とキューバ危機（1962）",
+        "1961年、ガガーリンとソ連初の有人宇宙飛行",
+        "中立の場——ネルーの非同盟運動と1955年のバンドン会議"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "冷戦は実際に戦争になったのですか？",
+          "二大超大国が直接戦うことはありませんでした。アメリカとソ連は正面衝突を避けましたが、対立は朝鮮戦争のような代理戦争や、1962年のキューバ危機のような危機の中で現れました。"
+        ],
+        [
+          "「鉄のカーテン」という言葉を作ったのは誰ですか？",
+          "ウィンストン・チャーチルが作った言葉で、ハリー・S・トルーマン大統領がアメリカの政治言説で普及させました。その同じ大統領が1947年、ドクトリンによって封じ込め政策を定め、以後数十年のアメリカ外交を方向づけました。"
+        ],
+        [
+          "なぜ歴史クイズにボードゲームが出るのですか？",
+          "『トワイライト・ストラグル』は冷戦時代を舞台にしているため、そこから一問が出ています。アメリカが第8ターンに有人月面着陸を試みる際、宇宙開発レースのトラックでサイコロの目に+3の修正が付きます。"
+        ],
+        [
+          "非同盟運動とは何でしたか？",
+          "主に独立したばかりの国々による集まりで、インドのジャワハルラール・ネルーが創設者の一人でした。米ソ両陣営の間で中立を保とうとし、1955年のバンドン会議がその土台を築きました。"
+        ]
+      ],
+      "title": "冷戦クイズ — {n}問・解答付き",
+      "desc": "ベルリンの壁、キューバ危機、朝鮮戦争、宇宙開発競争、トルーマン・ドクトリンなど冷戦{n}問。すべて解説つき。"
+    }
+  }
+}

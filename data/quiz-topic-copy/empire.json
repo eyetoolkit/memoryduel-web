@@ -1,0 +1,263 @@
+{
+  "slug": "empire",
+  "copy": {
+    "en": {
+      "eyebrow": "History quiz",
+      "crumb": "Empires",
+      "h1": "Empires Quiz",
+      "intro": [
+        "Empires are how the ancient and early modern world organised power: a capital, a throne, a tax roll and a story about why one ruler should command many peoples. This quiz follows fifteen of them across four continents, from the Qin unification of China in 221 BCE to the collapse of the Ottoman Empire in 1922, and asks who founded each one, where its armies reached and what finally ended it.",
+        "Some names are familiar — Genghis Khan, Suleiman the Magnificent, Ashoka — and some questions look at the people behind them: Babur, who founded the Mughal Empire in 1526, Batu Khan, whose forces sacked Kiev in 1240, and Chandragupta Maurya, who built the first great Indian empire around 322 BCE. A few test the vocabulary historians use, such as the 'Gunpowder Empires' or the migration-period explanation for the fall of Rome.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. There is no account to create and no timer, so you can weigh the difference between Byzantium and the Ottomans before you commit. Play once for a score, then replay to fix the chronology: 221 BCE, 330 CE, 1066, 1453 and 1922 are the dates worth keeping."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions range over four continents and more than two thousand years. They move from the Qin and Maurya empires through the Mongol and Mughal states to the Ottomans, Safavids and Byzantines, with a stop in Norman England for the Battle of Hastings in 1066.",
+        "Some items ask about founders, others about territory and reach, others about collapse. That mix is the point: knowing the map but not the chronology tends to show at 1453, when one capital changes hands and two empires end at a stroke."
+      ],
+      "covers": [
+        "China: Qin Shi Huang, the unification of 221 BCE and the foundations of the Great Wall",
+        "The steppe: Genghis Khan, the Mongol Empire as the largest contiguous land empire, and Batu Khan's sack of Kiev in 1240",
+        "The Islamic gunpowder empires: Ottoman, Safavid and Mughal — Babur in 1526, Akbar and Aurangzeb, Suleiman the Magnificent from 1520 to 1566",
+        "Byzantium and Rome: Constantinople as capital from 330 to 1453, Mehmed II's conquest, the Ottoman end in 1922 and the Turkish Republic under Atatürk",
+        "India and Europe: the Maurya Empire under Ashoka in the 3rd century BCE, and Hastings in 1066 between Harold II and William the Conqueror"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Does this quiz cover only European empires?",
+          "No. China, India, the steppe and the Middle East all feature: Qin and Maurya, the Mongol Empire, the Mughals, the Ottomans and the Byzantines. Europe appears mainly through the Norman victory at Hastings in 1066 and the Roman legacy in the west."
+        ],
+        [
+          "Why does the Ottoman Empire come up several times?",
+          "Because it stands at three turning points: Mehmed II's capture of Constantinople in 1453, the peak under Suleiman the Magnificent, and the dissolution of 1922 that led to the Republic of Turkey under Mustafa Kemal Atatürk."
+        ],
+        [
+          "Which dates should I remember?",
+          "A handful anchor the whole set: the Qin unification in 221 BCE, Constantinople as an imperial capital from 330 CE, Hastings in 1066, the fall of Constantinople in 1453 and the end of the Ottoman Empire in 1922. Each explanation says why the date matters."
+        ],
+        [
+          "What are the 'Gunpowder Empires'?",
+          "The term groups the Ottoman, Safavid and Mughal empires, which rose between the 15th and 18th centuries by turning gunpowder weapons into an advantage in warfare and state-building."
+        ]
+      ],
+      "title": "Empires Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on empires from Qin China to the Ottoman Empire: founders, dates, battles and collapses, with every answer explained."
+    },
+    "de": {
+      "eyebrow": "Geschichts-Quiz",
+      "crumb": "Imperien",
+      "h1": "Quiz über Imperien",
+      "intro": [
+        "Imperien sind die Art, wie die antike und die frühneuzeitliche Welt Macht organisiert hat: eine Hauptstadt, ein Thron, ein Steuerverzeichnis und eine Geschichte darüber, warum ein Herrscher über viele Völker gebieten sollte. Dieses Quiz folgt fünfzehn von ihnen über vier Kontinente, von der Reichseinigung Qins in China 221 v. Chr. bis zum Ende des Osmanischen Reiches 1922, und fragt, wer jedes gründete, wohin seine Heere kamen und was ihm schließlich ein Ende setzte.",
+        "Manche Namen sind vertraut — Dschingis Khan, Suleiman der Prächtige, Ashoka —, und andere Fragen blicken auf die Menschen dahinter: Babur, der 1526 das Mogulreich gründete, Batu Khan, dessen Truppen 1240 Kiew zerstörten, und Tschandragupta Maurya, der um 322 v. Chr. das erste große indische Reich aufbaute. Einige prüfen auch Begriffe der Geschichtswissenschaft, etwa die „Pulverimperien“ oder die Völkerwanderungs-These zum Untergang Roms.",
+        "Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Man braucht kein Konto und keine Uhr und kann deshalb erst über den Unterschied zwischen Byzanz und den Osmanen nachdenken, bevor man sich festlegt. Einmal spielen für die Punktzahl, dann noch einmal für die Chronologie: 221 v. Chr., 330 n. Chr., 1066, 1453 und 1922 sollte man im Kopf behalten."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen reichen über vier Kontinente und mehr als zweitausend Jahre. Sie führen von den Qin und Maurya über Mongolen und Moguln zu Osmanen, Safawiden und Byzantinern, mit einem Abstecher ins normannische England zur Schlacht bei Hastings 1066.",
+        "Einige Fragen fragen nach Gründern, andere nach Gebiet und Reichweite, andere nach dem Untergang. Genau diese Mischung zählt: Wer die Karte kennt, aber die Chronologie nicht, merkt es spätestens 1453, als eine Hauptstadt den Besitzer wechselt und zwei Reiche zugleich enden."
+      ],
+      "covers": [
+        "China: Qin Shihuang, die Reichseinigung 221 v. Chr. und die Anfänge der Großen Mauer",
+        "Die Steppe: Dschingis Khan, das Mongolische Reich als größtes zusammenhängendes Landreich und Batu Khans Zerstörung Kiews 1240",
+        "Die islamischen Pulverimperien: Osmanen, Safawiden und Moguln — Babur 1526, Akbar und Aurangzeb, Suleiman der Prächtige von 1520 bis 1566",
+        "Byzanz und Rom: Konstantinopel als Hauptstadt von 330 bis 1453, die Eroberung durch Mehmed II., das Ende der Osmanen 1922 und die Türkei unter Atatürk",
+        "Indien und Europa: das Maurya-Reich unter Ashoka im 3. Jahrhundert v. Chr. sowie Hastings 1066 zwischen Harold II. und Wilhelm dem Eroberer"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Behandelt dieses Quiz nur europäische Imperien?",
+          "Nein. China, Indien, die Steppe und der Nahe Osten kommen alle vor: Qin und Maurya, das Mongolische Reich, die Moguln, die Osmanen und die Byzantiner. Europa erscheint vor allem durch den normannischen Sieg bei Hastings 1066 und das römische Erbe im Westen."
+        ],
+        [
+          "Warum taucht das Osmanische Reich mehrmals auf?",
+          "Weil es an drei Wendepunkten steht: der Einnahme Konstantinopels durch Mehmed II. 1453, der Blütezeit unter Suleiman dem Prächtigen und der Auflösung 1922, die zur Republik Türkei unter Mustafa Kemal Atatürk führte."
+        ],
+        [
+          "Welche Daten sollte ich mir merken?",
+          "Ein paar tragen den ganzen Satz: die Reichseinigung der Qin 221 v. Chr., Konstantinopel als Kaiserresidenz seit 330 n. Chr., Hastings 1066, der Fall Konstantinopels 1453 und das Ende des Osmanischen Reiches 1922. Jede Erklärung sagt, warum das Datum zählt."
+        ],
+        [
+          "Was sind die „Pulverimperien“?",
+          "Der Begriff fasst Osmanen, Safawiden und Moguln zusammen. Sie stiegen zwischen dem 15. und 18. Jahrhundert auf, weil sie Schusswaffen und Pulvertechnik für Krieg und Staatsaufbau zu nutzen verstanden."
+        ]
+      ],
+      "title": "Quiz über Imperien — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu Imperien: Qin, Mongolen, Moguln, Osmanen und Byzanz. Jede Antwort wird erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de historia",
+      "crumb": "Imperios",
+      "h1": "Quiz sobre imperios",
+      "intro": [
+        "Los imperios son la forma en que el mundo antiguo y el de la primera Edad Moderna organizaron el poder: una capital, un trono, un registro de impuestos y un relato sobre por qué un gobernante debía mandar sobre muchos pueblos. Este quiz recorre quince de ellos en cuatro continentes, desde la unificación Qin de China en 221 a. C. hasta la disolución del Imperio otomano en 1922, y pregunta quién fundó cada uno, hasta dónde llegaron sus ejércitos y qué lo terminó.",
+        "Algunos nombres resultan familiares —Gengis Kan, Solimán el Magnífico, Ashoka— y otras preguntas miran a las personas que hay detrás: Babur, que fundó el Imperio mogol en 1526; Batu Kan, cuyas tropas saquearon Kiev en 1240, y Chandragupta Maurya, que construyó el primer gran imperio indio hacia 322 a. C. Unas pocas examinan el vocabulario de los historiadores, como los «imperios de la pólvora» o la explicación de las invasiones bárbaras para la caída de Roma.",
+        "Cada respuesta trae una explicación breve y el solucionario completo está bajo el juego. No hay que crear cuenta ni hay cronómetro, así que puedes sopesar la diferencia entre Bizancio y los otomanos antes de decidirte. Juega una vez para la puntuación y otra para fijar la cronología: 221 a. C., 330 d. C., 1066, 1453 y 1922 son las fechas que conviene retener."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas abarcan cuatro continentes y más de dos mil años. Van de los imperios Qin y Maurya a los estados mongol y mogol, y de ahí a otomanos, safávidas y bizantinos, con una parada en la Inglaterra normanda de la batalla de Hastings en 1066.",
+        "Unos apartados preguntan por los fundadores, otros por el territorio y el alcance, otros por el derrumbe. La mezcla es intencionada: conocer el mapa sin la cronología se nota en 1453, cuando una capital cambia de manos y dos imperios acaban a la vez."
+      ],
+      "covers": [
+        "China: Qin Shi Huang, la unificación de 221 a. C. y los orígenes de la Gran Muralla",
+        "La estepa: Gengis Kan, el Imperio mongol como mayor imperio terrestre continuo y el saqueo de Kiev por Batu Kan en 1240",
+        "Los imperios de la pólvora: otomano, safávida y mogol — Babur en 1526, Akbar y Aurangzeb, Solimán el Magnífico entre 1520 y 1566",
+        "Bizancio y Roma: Constantinopla como capital de 330 a 1453, la conquista de Mehmed II, el final otomano de 1922 y la República de Turquía con Atatürk",
+        "India y Europa: el Imperio maurya bajo Ashoka en el siglo III a. C. y Hastings en 1066 entre Haroldo II y Guillermo el Conquistador"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Solo trata imperios europeos?",
+          "No. China, la India, la estepa y Oriente Próximo están presentes: Qin y Maurya, el Imperio mongol, los mogoles, los otomanos y los bizantinos. Europa aparece sobre todo por la victoria normanda de Hastings en 1066 y la herencia romana en Occidente."
+        ],
+        [
+          "¿Por qué aparece varias veces el Imperio otomano?",
+          "Porque marca tres giros: la toma de Constantinopla por Mehmed II en 1453, el apogeo con Solimán el Magnífico y la disolución de 1922 que llevó a la República de Turquía bajo Mustafá Kemal Atatürk."
+        ],
+        [
+          "¿Qué fechas conviene recordar?",
+          "Unas pocas sostienen todo el conjunto: la unificación Qin en 221 a. C., Constantinopla como capital imperial desde 330 d. C., Hastings en 1066, la caída de Constantinopla en 1453 y el fin del Imperio otomano en 1922. Cada explicación dice por qué importa la fecha."
+        ],
+        [
+          "¿Qué son los «imperios de la pólvora»?",
+          "El término agrupa a los imperios otomano, safávida y mogol, que crecieron entre los siglos XV y XVIII al convertir las armas de pólvora en ventaja para la guerra y la construcción del Estado."
+        ]
+      ],
+      "title": "Quiz sobre imperios — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre imperios: Qin, mongol, mogol, otomano y bizantino. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz d'histoire",
+      "crumb": "Empires",
+      "h1": "Quiz sur les empires",
+      "intro": [
+        "Les empires sont la manière dont le monde antique et le début de l'époque moderne ont organisé le pouvoir : une capitale, un trône, un registre d'impôts et un récit expliquant pourquoi un souverain devait commander à tant de peuples. Ce quiz en suit quinze sur quatre continents, de l'unification Qin en Chine en 221 av. J.-C. à la disparition de l'Empire ottoman en 1922, et demande qui a fondé chacun, jusqu'où ses armées sont allées et ce qui y a mis fin.",
+        "Certains noms sont familiers — Gengis Khan, Soliman le Magnifique, Ashoka — et d'autres questions s'intéressent à ceux qui les portent : Babur, fondateur de l'Empire moghol en 1526, Batu Khan, dont les troupes ont mis Kiev à sac en 1240, et Chandragupta Maurya, bâtisseur du premier grand empire indien vers 322 av. J.-C. Quelques-unes portent sur le vocabulaire des historiens, comme les « empires de la poudre » ou l'explication des invasions barbares pour la chute de Rome.",
+        "Chaque réponse s'accompagne d'une courte explication, et le corrigé complet se trouve sous le jeu. Aucun compte à créer, aucun chronomètre : vous pouvez peser la différence entre Byzance et les Ottomans avant de trancher. Jouez une fois pour le score, puis encore pour fixer la chronologie : 221 av. J.-C., 330 apr. J.-C., 1066, 1453 et 1922 méritent de rester en mémoire."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions couvrent quatre continents et plus de deux mille ans. Elles passent des empires Qin et Maurya aux États mongol et moghol, puis aux Ottomans, aux Safavides et aux Byzantins, avec une étape dans l'Angleterre normande de la bataille de Hastings, en 1066.",
+        "Certaines portent sur les fondateurs, d'autres sur le territoire et la portée, d'autres sur l'effondrement. Ce mélange est voulu : connaître la carte sans la chronologie se voit en 1453, quand une capitale change de mains et que deux empires finissent d'un coup."
+      ],
+      "covers": [
+        "Chine : Qin Shi Huang, l'unification de 221 av. J.-C. et les débuts de la Grande Muraille",
+        "La steppe : Gengis Khan, l'Empire mongol plus grand empire terrestre continu, et le sac de Kiev par Batu Khan en 1240",
+        "Les empires de la poudre : ottoman, safavide et moghol — Babur en 1526, Akbar et Aurangzeb, Soliman le Magnifique de 1520 à 1566",
+        "Byzance et Rome : Constantinople capitale de 330 à 1453, la conquête de Mehmed II, la fin ottomane de 1922 et la République turque sous Atatürk",
+        "Inde et Europe : l'Empire maurya sous Ashoka au IIIe siècle av. J.-C., et Hastings en 1066 entre Harold II et Guillaume le Conquérant"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz ne parle-t-il que d'empires européens ?",
+          "Non. La Chine, l'Inde, la steppe et le Proche-Orient y figurent tous : Qin et Maurya, l'Empire mongol, les Moghols, les Ottomans et les Byzantins. L'Europe apparaît surtout par la victoire normande de Hastings en 1066 et l'héritage romain en Occident."
+        ],
+        [
+          "Pourquoi l'Empire ottoman revient-il plusieurs fois ?",
+          "Parce qu'il marque trois tournants : la prise de Constantinople par Mehmed II en 1453, l'apogée sous Soliman le Magnifique et la dissolution de 1922 qui mène à la République turque sous Mustafa Kemal Atatürk."
+        ],
+        [
+          "Quelles dates retenir ?",
+          "Quelques-unes suffisent à structurer l'ensemble : l'unification Qin en 221 av. J.-C., Constantinople capitale impériale depuis 330 apr. J.-C., Hastings en 1066, la chute de Constantinople en 1453 et la fin de l'Empire ottoman en 1922. Chaque explication indique pourquoi la date compte."
+        ],
+        [
+          "Que sont les « empires de la poudre » ?",
+          "L'expression regroupe les empires ottoman, safavide et moghol, qui montent entre le XVe et le XVIIIe siècle en tirant des armes à feu un avantage pour la guerre et la construction de l'État."
+        ]
+      ],
+      "title": "Quiz sur les empires — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les empires : Qin, mongol, moghol, ottoman et byzantin. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "历史测验",
+      "crumb": "帝国",
+      "h1": "帝国测验",
+      "intro": [
+        "帝国是古代与早期近代世界组织权力的方式：一座都城、一张王座、一本税册，再加一套说法，解释为何一位君主该统辖众多民族。这份测验跨越四大洲、十五个帝国，从公元前221年秦统一中国，到1922年奥斯曼帝国解体，问的是谁创立了它们、军队打到了哪里、又是什么让它们终结。",
+        "有些名字耳熟能详——成吉思汗、苏莱曼大帝、阿育王——有些题则追问名字背后的人：1526年建立莫卧儿帝国的巴布尔，1240年攻陷基辅的拔都，以及约公元前322年缔造印度第一个大帝国的旃陀罗笈多。还有几道题考史学术语，比如“火药帝国”，或解释西罗马灭亡的“蛮族入侵”说。",
+        "每题都附一句解析，完整答案就在游戏下方。无需注册、没有计时，所以你可以先想清楚拜占庭与奥斯曼的区别再作答。先玩一遍看分数，再玩一遍记年表：公元前221年、公元330年、1066年、1453年、1922年，这几个年份值得记牢。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目横跨四大洲、两千多年。它们从秦与孔雀王朝出发，经过蒙古与莫卧儿，再到奥斯曼、萨法维与拜占庭，还顺路去了1066年诺曼征服时期的英格兰。",
+        "有的题问创立者，有的问疆域与兵锋所至，有的问覆亡原因。这种搭配正是用意：只背地图不记年表的人，到1453年就会露怯——一座都城易手，两个帝国同时落幕。"
+      ],
+      "covers": [
+        "中国：秦始皇、公元前221年的统一，以及万里长城的最初基础",
+        "草原：成吉思汗、作为史上最大连片陆地帝国的蒙古帝国，以及拔都1240年攻陷基辅",
+        "伊斯兰火药帝国：奥斯曼、萨法维与莫卧儿——1526年的巴布尔、阿克巴与奥朗则布、1520至1566年的苏莱曼大帝",
+        "拜占庭与罗马：330年至1453年以君士坦丁堡为都，穆罕默德二世的征服，1922年奥斯曼终结与凯末尔治下的土耳其共和国",
+        "印度与欧洲：公元前3世纪阿育王时期的孔雀帝国，以及1066年哈罗德二世与征服者威廉的哈斯廷斯之战"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只考欧洲帝国吗？",
+          "不是。中国、印度、草原与中东都有：秦与孔雀、蒙古帝国、莫卧儿、奥斯曼、拜占庭。欧洲主要通过1066年哈斯廷斯之战的诺曼胜利和西部的罗马遗产出现。"
+        ],
+        [
+          "为什么奥斯曼帝国出现好几次？",
+          "因为它站在三个转折点上：1453年穆罕默德二世攻取君士坦丁堡、苏莱曼大帝时期的极盛，以及1922年的解体——由此产生了凯末尔领导的土耳其共和国。"
+        ],
+        [
+          "该记住哪些年份？",
+          "几个年份就能撑起整套题：公元前221年秦统一、公元330年君士坦丁堡成为帝都、1066年哈斯廷斯之战、1453年君士坦丁堡陷落、1922年奥斯曼帝国终结。每条解析都会说明这个年份为何重要。"
+        ],
+        [
+          "什么是“火药帝国”？",
+          "这个词指奥斯曼、萨法维与莫卧儿三国。它们从15世纪到18世纪崛起，靠的是把火药武器变成战争与国家建设的优势。"
+        ]
+      ],
+      "title": "帝国测验 — {n} 道题附答案",
+      "desc": "{n} 道帝国题：秦、蒙古、莫卧儿、奥斯曼与拜占庭等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "歴史クイズ",
+      "crumb": "帝国",
+      "h1": "帝国クイズ",
+      "intro": [
+        "帝国とは、古代から近世の世界が権力を組み立てる方法でした。首都、玉座、租税の台帳、そしてなぜ一人の支配者が多くの民を治めるのかという物語。このクイズは四大陸にまたがる十五の帝国を、紀元前221年の秦による中国統一から1922年のオスマン帝国の解体まで辿り、誰が築き、軍はどこまで届き、何が終わらせたのかを尋ねます。",
+        "馴染みのある名前もあります。チンギス・ハン、スレイマン大帝、アショーカ王です。その人物の背景を見る問いもあります。1526年にムガル帝国を立てたバーブル、1240年にキエフを陥落させたバトゥ、紀元前322年ごろ最初のインドの大帝国を作ったチャンドラグプタ・マウリヤ。歴史学の用語を問うものもあり、「火薬帝国」や、ローマ滅亡をゲルマン民族の侵入で説明する説などが登場します。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなしなので、ビザンツとオスマンの違いを落ち着いて考えてから答えられます。まずは得点のために、次に年表を覚えるためにもう一度。紀元前221年、330年、1066年、1453年、1922年は覚えておく価値のある年です。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は四大陸、二千年以上に及びます。秦とマウリヤ朝からモンゴル、ムガルへ、さらにオスマン、サファヴィー、ビザンツへと進み、1066年のヘイスティングズの戦いのノルマン朝イングランドにも寄り道します。",
+        "建国者を問うもの、領域と勢力範囲を問うもの、滅亡を問うものがあります。この組み合わせが狙いです。地図は知っていても年表を知らない人は、1453年にばれます。一つの首都が持ち主を変え、二つの帝国が同時に終わる年だからです。"
+      ],
+      "covers": [
+        "中国：始皇帝、紀元前221年の統一、そして万里の長城の基礎",
+        "草原：チンギス・ハン、史上最大の連続した陸上帝国モンゴル、バトゥによる1240年のキエフ陥落",
+        "火薬帝国：オスマン、サファヴィー、ムガル——1526年のバーブル、アクバルとアウラングゼーブ、1520〜1566年のスレイマン大帝",
+        "ビザンツとローマ：330年から1453年まで首都だったコンスタンティノープル、メフメト2世の征服、1922年のオスマン終焉とアタテュルクのトルコ共和国",
+        "インドとヨーロッパ：紀元前3世紀アショーカ王のマウリヤ朝、1066年のヘイロルド2世と征服王ウィリアムのヘイスティングズの戦い"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ヨーロッパの帝国だけを扱うクイズですか？",
+          "いいえ。中国、インド、草原、中東がすべて登場します。秦とマウリヤ、モンゴル帝国、ムガル、オスマン、ビザンツです。ヨーロッパは主に1066年のヘイスティングズの戦いでのノルマン勝利と、西側のローマの遺産として現れます。"
+        ],
+        [
+          "なぜオスマン帝国が何度も出てくるのですか？",
+          "三つの転換点に立っているからです。1453年のメフメト2世によるコンスタンティノープル征服、スレイマン大帝の時代の最盛、そして1922年の解体と、アタテュルクによるトルコ共和国の成立です。"
+        ],
+        [
+          "どの年を覚えておくべきですか？",
+          "全体を支える年はいくつかあります。紀元前221年の秦の統一、330年からの帝都コンスタンティノープル、1066年のヘイスティングズ、1453年のコンスタンティノープル陥落、1922年のオスマン帝国終焉です。解説がその年の意味を説明します。"
+        ],
+        [
+          "「火薬帝国」とは何ですか？",
+          "オスマン、サファヴィー、ムガルの三国をまとめた呼び方です。15世紀から18世紀にかけて、火薬を用いた兵器を戦争と国家づくりの強みに変えて台頭しました。"
+        ]
+      ],
+      "title": "帝国クイズ — {n}問・解答付き",
+      "desc": "秦、モンゴル、ムガル、オスマン、ビザンツなど帝国{n}問。すべて解説つき。"
+    }
+  }
+}

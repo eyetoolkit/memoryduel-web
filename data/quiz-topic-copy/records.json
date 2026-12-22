@@ -1,0 +1,263 @@
+{
+  "slug": "records",
+  "copy": {
+    "en": {
+      "eyebrow": "Trivia quiz",
+      "crumb": "World records",
+      "h1": "World Records Quiz",
+      "intro": [
+        "Records are the simplest way to argue about the world: faster, taller, bigger, more. This quiz collects fifteen of them from sport, music, nature and the internet, and asks not only who or what holds each mark but how the mark is measured. A cheetah beats a sprinter on land; a brown bat out-sleeps everyone; the largest desert is not hot at all.",
+        "Some questions need a calendar. Brazil has five FIFA World Cup titles; Beyoncé once took home six Grammys in a single night in 2010; Usain Bolt ran 9.58 seconds in Berlin in 2009; and Florence Griffith-Joyner's 10.49 for the women's 100 m, set in 1988, still stands. Others ask for a place: Antarctica is the biggest desert, and The International is the richest esports event.",
+        "Every question comes with an explanation, and the full answer key sits below the game. No sign-up, no timer, no limit on retries: play once for the score, then again to remember why the Antarctic Desert counts as a desert at all. A few questions turn to motorsport and swimming — Lewis Hamilton's wins and Michael Phelps's 23 gold medals. Both belong to sports where one number can settle an argument."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions range across five arenas: music sales, awards and online video; World Cup and Olympic sport; track, field and Formula One; animals and geography; and one esports prize pool. Each answer is a single number, name or place that can be checked.",
+        "Several records depend on how you define the category. The Antarctic Desert is the largest because a desert is measured by rainfall, not heat; the brown bat sleeps nearly twenty hours a day; and Brazil's total of five World Cup titles is separated from the four held by Germany and Italy."
+      ],
+      "covers": [
+        "Music and internet: Thriller's 70 million-plus sales, Beyoncé's six Grammys in one night and Baby Shark Dance on YouTube",
+        "Sporting nations and athletes: Brazil's five World Cups, Usain Bolt's 9.58 seconds and Michael Phelps's 23 Olympic golds",
+        "Speed and endurance in nature: the cheetah, the brown bat and the giraffe",
+        "Geography and motorsport: the Antarctic Desert, plus the UK's Formula One champions and Lewis Hamilton's win record",
+        "More firsts: the United States in the men's 4x100m freestyle relay, Florence Griffith-Joyner's 10.49, and The International's Dota 2 prize pool"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Are these records still current?",
+          "Several are dated in the questions themselves — as of 2024 for Brazil's World Cup titles and Lewis Hamilton's wins, as of 2023 for The International's prize pool. Others, like Florence Griffith-Joyner's 10.49, are described as marks that still stand."
+        ],
+        [
+          "Why is Antarctica called a desert?",
+          "Because a desert is defined by very low precipitation rather than by temperature. Antarctica is the largest at roughly 14 million square kilometres, which is why it appears in a quiz that otherwise looks for heat and speed."
+        ],
+        [
+          "Is the quiz only about sport?",
+          "No. It mixes music, online video, animals, geography and esports with athletics, swimming, football and Formula One, so each round moves between very different kinds of record."
+        ],
+        [
+          "Can I play again?",
+          "Yes. The answer order is fixed so the quiz stays reproducible, but you can replay it as often as you like. The answer key below gives the correct option and a one-line explanation for each question."
+        ]
+      ],
+      "title": "World Records Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on world records: Thriller's sales, Usain Bolt's 9.58, the cheetah, Michael Phelps and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Wissensquiz",
+      "crumb": "Weltrekorde",
+      "h1": "Rekorde-Quiz",
+      "intro": [
+        "Rekorde sind die einfachste Art, über die Welt zu streiten: schneller, höher, größer, mehr. Dieses Quiz versammelt fünfzehn davon aus Sport, Musik, Natur und Internet und fragt nicht nur, wer oder was einen Rekord hält, sondern auch, wie er gemessen wird. Ein Gepard schlägt jeden Sprinter an Land; eine braune Fledermaus verschläft alle; die größte Wüste ist alles andere als heiß.",
+        "Manche Fragen brauchen einen Kalender. Brasilien hat fünf WM-Titel; Beyoncé holte 2010 an einem einzigen Abend sechs Grammys; Usain Bolt lief 2009 in Berlin 9,58 Sekunden; und Florence Griffith-Joyners 10,49 über 100 Meter der Frauen von 1988 gelten noch immer. Andere fragen nach einem Ort: Die Antarktis ist die größte Wüste, und The International ist das reichste Esport-Turnier.",
+        "Zu jeder Frage gibt es eine Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand und noch einmal, um zu behalten, warum die Antarktische Wüste überhaupt als Wüste zählt. Einige Fragen wenden sich dem Motorsport und dem Schwimmen zu — Lewis Hamiltons Siege und Michael Phelps' 23 Goldmedaillen. Beide gehören zu Sportarten, in denen eine Zahl eine Debatte entscheiden kann."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen streifen fünf Bereiche: Musikverkäufe, Preise und Online-Videos; WM- und olympischer Sport; Leichtathletik und Formel 1; Tiere und Geografie; und einen Esport-Preispool. Jede Antwort ist eine einzelne Zahl, ein Name oder ein Ort, die sich überprüfen lassen.",
+        "Mehrere Rekorde hängen davon ab, wie man die Kategorie definiert. Die Antarktische Wüste ist die größte, weil eine Wüste am Niederschlag gemessen wird, nicht an der Hitze; die braune Fledermaus schläft fast zwanzig Stunden am Tag; und Brasiliens fünf WM-Titel stehen getrennt neben den vier von Deutschland und Italien."
+      ],
+      "covers": [
+        "Musik und Internet: Thrillers über 70 Millionen verkaufte Exemplare, Beyoncés sechs Grammys an einem Abend und Baby Shark Dance auf YouTube",
+        "Sportnationen und Athleten: Brasiliens fünf WM-Titel, Usain Bolts 9,58 Sekunden und Michael Phelps' 23 olympische Goldmedaillen",
+        "Schnelligkeit und Ausdauer in der Natur: der Gepard, die braune Fledermaus und die Giraffe",
+        "Geografie und Motorsport: die Antarktische Wüste sowie die britischen Formel-1-Weltmeister und Lewis Hamiltons Siegrekord",
+        "Weitere Bestwerte: die USA in der 4x100-Meter-Freistilstaffel, Florence Griffith-Joyners 10,49 und der Dota-2-Preispool von The International"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Sind diese Rekorde noch aktuell?",
+          "Mehrere sind in den Fragen selbst datiert — Stand 2024 für Brasiliens WM-Titel und Lewis Hamiltons Siege, Stand 2023 für den Preispool von The International. Andere, wie Florence Griffith-Joyners 10,49, werden als Rekorde beschrieben, die noch Bestand haben."
+        ],
+        [
+          "Warum heißt die Antarktis Wüste?",
+          "Weil eine Wüste über sehr geringe Niederschläge definiert wird und nicht über die Temperatur. Die Antarktis ist mit rund 14 Millionen Quadratkilometern die größte, deshalb erscheint sie in einem Quiz, das sonst Hitze und Geschwindigkeit sucht."
+        ],
+        [
+          "Geht es nur um Sport?",
+          "Nein. Es mischt Musik, Online-Videos, Tiere, Geografie und Esport mit Leichtathletik, Schwimmen, Fußball und Formel 1, sodass jede Runde zwischen sehr verschiedenen Rekordarten wechselt."
+        ],
+        [
+          "Kann ich wieder spielen?",
+          "Ja. Die Reihenfolge der Antworten ist fest, damit das Quiz reproduzierbar bleibt, aber Sie können es beliebig oft wiederholen. Der Lösungsschlüssel unten nennt bei jeder Frage die richtige Option und eine einzeilige Erklärung."
+        ]
+      ],
+      "title": "Rekorde-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu Weltrekorden: Thrillers Verkäufe, Usain Bolts 9,58 Sekunden, der Gepard, Michael Phelps und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de trivia",
+      "crumb": "Récords del mundo",
+      "h1": "Quiz de récords mundiales",
+      "intro": [
+        "Los récords son la forma más sencilla de discutir sobre el mundo: más rápido, más alto, más grande, más. Este quiz reúne quince de ellos del deporte, la música, la naturaleza e internet, y pregunta no solo quién o qué tiene cada marca, sino cómo se mide. Un guepardo gana a cualquier velocista en tierra; un murciélago marrón duerme más que nadie; el mayor desierto no es caluroso en absoluto.",
+        "Algunas preguntas necesitan calendario. Brasil tiene cinco títulos del Mundial; Beyoncé ganó seis Grammys en una sola noche en 2010; Usain Bolt corrió 9,58 segundos en Berlín en 2009; y los 10,49 de Florence Griffith-Joyner en los 100 m femeninos, de 1988, siguen vigentes. Otras piden un lugar: la Antártida es el mayor desierto y The International es el torneo de esports con mayor premio.",
+        "Cada pregunta incluye una explicación y el solucionario completo está bajo el juego. Sin registro, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para recordar por qué el Desierto Antártico cuenta como desierto. Algunas preguntas pasan al motor y a la natación: las victorias de Lewis Hamilton y las 23 medallas de oro de Michael Phelps. Ambas pertenecen a deportes donde una cifra puede zanjar una discusión."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas recorren cinco terrenos: ventas musicales, premios y vídeo en línea; fútbol y deporte olímpico; atletismo y Fórmula 1; animales y geografía; y un premio de esports. Cada respuesta es un número, un nombre o un lugar comprobable.",
+        "Varios récords dependen de cómo se defina la categoría. El Desierto Antártico es el mayor porque el desierto se mide por la lluvia y no por el calor; el murciélago marrón duerme casi veinte horas al día; y los cinco títulos mundiales de Brasil se separan de los cuatro de Alemania e Italia."
+      ],
+      "covers": [
+        "Música e internet: más de 70 millones de copias de Thriller, los seis Grammys de Beyoncé en una noche y Baby Shark Dance en YouTube",
+        "Naciones y atletas: los cinco Mundiales de Brasil, los 9,58 segundos de Usain Bolt y las 23 medallas de oro olímpicas de Michael Phelps",
+        "Velocidad y resistencia en la naturaleza: el guepardo, el murciélago marrón y la jirafa",
+        "Geografía y motor: el Desierto Antártico, los campeones británicos de Fórmula 1 y el récord de victorias de Lewis Hamilton",
+        "Más marcas: Estados Unidos en el relevo 4x100 libre, los 10,49 de Florence Griffith-Joyner y el premio de The International en Dota 2"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Siguen vigentes estos récords?",
+          "Varios llevan fecha en la propia pregunta: a 2024 los títulos mundiales de Brasil y las victorias de Lewis Hamilton, a 2023 el premio de The International. Otros, como los 10,49 de Florence Griffith-Joyner, se presentan como marcas que siguen en pie."
+        ],
+        [
+          "¿Por qué la Antártida es un desierto?",
+          "Porque un desierto se define por las precipitaciones muy escasas y no por la temperatura. La Antártida es el mayor, con unos 14 millones de kilómetros cuadrados, y por eso aparece en un quiz que por lo demás busca calor y velocidad."
+        ],
+        [
+          "¿Es un quiz solo de deporte?",
+          "No. Mezcla música, vídeo en línea, animales, geografía y esports con atletismo, natación, fútbol y Fórmula 1, de modo que cada ronda pasa entre tipos de récord muy distintos."
+        ],
+        [
+          "¿Puedo jugar otra vez?",
+          "Sí. El orden de las respuestas es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo indica la opción correcta y una explicación de una línea para cada pregunta."
+        ]
+      ],
+      "title": "Quiz de récords mundiales — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre récords mundiales: las ventas de Thriller, los 9,58 de Usain Bolt, el guepardo, Michael Phelps y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de culture générale",
+      "crumb": "Records du monde",
+      "h1": "Quiz des records du monde",
+      "intro": [
+        "Les records sont la façon la plus simple de discuter du monde : plus vite, plus haut, plus grand, davantage. Ce quiz en réunit quinze venus du sport, de la musique, de la nature et d'internet, et demande non seulement qui ou quoi détient chaque marque, mais aussi comment elle se mesure. Un guépard bat n'importe quel sprinteur sur terre ; une chauve-souris brune dort plus que tout le monde ; le plus grand désert n'a rien de chaud.",
+        "Certaines questions demandent un calendrier. Le Brésil compte cinq titres de la Coupe du monde ; Beyoncé a remporté six Grammy Awards en une seule soirée en 2010 ; Usain Bolt a couru 9,58 secondes à Berlin en 2009 ; et les 10,49 de Florence Griffith-Joyner sur 100 m féminins, établis en 1988, tiennent toujours. D'autres demandent un lieu : l'Antarctique est le plus grand désert et The International est le tournoi d'esport le mieux doté.",
+        "Chaque question s'accompagne d'une explication et le corrigé complet se trouve sous le jeu. Sans inscription, sans chronomètre et sans limite d'essais : jouez une fois pour le score, puis encore pour retenir pourquoi le désert antarctique compte bel et bien comme un désert. Quelques questions passent au sport automobile et à la natation : les victoires de Lewis Hamilton et les 23 médailles d'or de Michael Phelps. Tous deux appartiennent à des sports où un chiffre peut trancher un débat."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions parcourent cinq terrains : ventes de disques, récompenses et vidéo en ligne ; football et sport olympique ; athlétisme et Formule 1 ; animaux et géographie ; et une dotation d'esport. Chaque réponse est un nombre, un nom ou un lieu vérifiable.",
+        "Plusieurs records dépendent de la définition de la catégorie. Le désert antarctique est le plus grand parce qu'un désert se mesure aux précipitations et non à la chaleur ; la chauve-souris brune dort près de vingt heures par jour ; et les cinq titres mondiaux du Brésil se distinguent des quatre de l'Allemagne et de l'Italie."
+      ],
+      "covers": [
+        "Musique et internet : plus de 70 millions d'exemplaires vendus de Thriller, les six Grammy Awards de Beyoncé en une soirée et Baby Shark Dance sur YouTube",
+        "Nations et athlètes : les cinq Coupes du monde du Brésil, les 9,58 secondes d'Usain Bolt et les 23 médailles d'or olympiques de Michael Phelps",
+        "Vitesse et endurance dans la nature : le guépard, la chauve-souris brune et la girafe",
+        "Géographie et sport automobile : le désert antarctique, les champions britanniques de Formule 1 et le record de victoires de Lewis Hamilton",
+        "Autres sommets : les États-Unis au relais 4x100 m nage libre, les 10,49 de Florence Griffith-Joyner et la dotation de The International sur Dota 2"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ces records sont-ils toujours valables ?",
+          "Plusieurs sont datés dans la question même : à 2024 pour les titres mondiaux du Brésil et les victoires de Lewis Hamilton, à 2023 pour la dotation de The International. D'autres, comme les 10,49 de Florence Griffith-Joyner, sont présentés comme des marques toujours en vigueur."
+        ],
+        [
+          "Pourquoi l'Antarctique est-elle un désert ?",
+          "Parce qu'un désert se définit par de très faibles précipitations et non par la température. L'Antarctique est le plus grand, avec environ 14 millions de kilomètres carrés, d'où sa place dans un quiz qui cherche par ailleurs la chaleur et la vitesse."
+        ],
+        [
+          "Ce quiz parle-t-il seulement de sport ?",
+          "Non. Il mêle musique, vidéo en ligne, animaux, géographie et esport à l'athlétisme, la natation, le football et la Formule 1, si bien que chaque manche passe entre des types de records très différents."
+        ],
+        [
+          "Puis-je rejouer ?",
+          "Oui. L'ordre des réponses est fixe pour que le quiz reste reproductible, mais vous pouvez le rejouer autant que vous voulez. Le corrigé ci-dessous indique la bonne option et une explication d'une ligne pour chaque question."
+        ]
+      ],
+      "title": "Quiz des records du monde — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les records du monde : les ventes de Thriller, les 9,58 d'Usain Bolt, le guépard, Michael Phelps et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "百科测验",
+      "crumb": "世界纪录",
+      "h1": "世界纪录测验",
+      "intro": [
+        "纪录是讨论世界最简单的方式：更快、更高、更大、更多。这份测验从体育、音乐、自然和互联网里收集了十五个纪录，不只问谁或什么保持着它，也问它怎么被测量。陆地上猎豹跑赢任何短跑选手；棕色蝙蝠睡得比谁都久；最大的沙漠一点也不热。",
+        "有些题需要翻日历。巴西有五座世界杯；碧昂丝在2010年一晚拿下六座格莱美；博尔特2009年在柏林跑出9秒58；弗洛伦斯·格里菲斯-乔伊娜1988年创造的女子百米10秒49至今仍在。另一些题问的是地点：南极洲是最大的沙漠，而 The International 是奖金最高的电竞比赛。",
+        "每题都附解析，完整答案就在游戏下方。无需注册、没有计时、不限重试：先答一遍看分数，再答一遍记住为什么南极沙漠也算沙漠。有几道题转向赛车与游泳——汉密尔顿的胜场和菲尔普斯的23枚金牌。这两项都属于那种一个数字就能定论的体育项目。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目横跨五个领域：唱片销量、奖项与网络视频；世界杯与奥运项目；田径与一级方程式；动物与地理；以及一项电竞奖金。每个答案都是可以核对的数字、名字或地点。",
+        "有几个纪录取决于类别怎么定义。南极沙漠之所以最大，是因为沙漠按降水量而非温度来衡量；棕色蝙蝠每天睡近二十小时；巴西的五座世界杯，也与德国和意大利各四座区分开来。"
+      ],
+      "covers": [
+        "音乐与网络：《颤栗》超过七千万张的销量、碧昂丝一晚六座格莱美，以及 YouTube 上的《鲨鱼宝宝》",
+        "体育国家与运动员：巴西五夺世界杯、博尔特的9秒58、菲尔普斯23枚奥运金牌",
+        "自然界的速度与耐力：猎豹、棕色蝙蝠与长颈鹿",
+        "地理与赛车：南极沙漠，以及英国的一级方程式世界冠军和汉密尔顿的胜场纪录",
+        "更多之最：美国在男子4×100米自由泳接力、格里菲斯-乔伊娜的10秒49，以及 The International 的 Dota 2 奖金池"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这些纪录现在还有效吗？",
+          "有几项在题目里就注明了时间：截至2024年的巴西世界杯冠军数与汉密尔顿胜场，截至2023年的 The International 奖金池。另一些，如格里菲斯-乔伊娜的10秒49，则被表述为至今仍然成立的纪录。"
+        ],
+        [
+          "南极洲为什么算沙漠？",
+          "因为沙漠是按降水极少来定义的，不是按气温。南极洲面积约1400万平方公里，是最大的沙漠，所以会出现在一份平时寻找高温与速度的测验里。"
+        ],
+        [
+          "这是只考体育的测验吗？",
+          "不是。它把音乐、网络视频、动物、地理和电竞，与田径、游泳、足球和一级方程式混在一起，每一轮都在不同类型的纪录之间切换。"
+        ],
+        [
+          "可以再玩一次吗？",
+          "可以。答案顺序固定，保证测验可复现，但你想重玩多少次都行。下方答案会给出每题的正确选项和一行解析。"
+        ]
+      ],
+      "title": "世界纪录测验 — {n} 道题附答案",
+      "desc": "{n} 道世界纪录题：《颤栗》的销量、博尔特的9秒58、猎豹、菲尔普斯、南极沙漠等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "雑学クイズ",
+      "crumb": "世界記録",
+      "h1": "世界記録クイズ",
+      "intro": [
+        "記録は世界について議論するいちばん簡単な方法です。より速く、より高く、より大きく、より多く。このクイズはスポーツ、音楽、自然、インターネットから十五の記録を集め、誰が、あるいは何が記録を保っているかだけでなく、どう測るのかも尋ねます。陸上ではチーターがどんな短距離選手にも勝ち、ブラウンバットは誰よりも長く眠り、最大の砂漠は少しも暑くありません。",
+        "暦を必要とする問題もあります。ブラジルはワールドカップを五度制し、ビヨンセは2010年に一夜でグラミー賞を六つ獲得し、ウサイン・ボルトは2009年にベルリンで9秒58を走り、フローレンス・グリフィス＝ジョイナーが1988年に出した女子100メートルの10秒49は今も残ります。場所を問う問題もあります。南極大陸は最大の砂漠で、The International は賞金総額が最も大きいeスポーツ大会です。",
+        "どの問題にも解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、再挑戦の制限もなし。一度目は得点のために、二度目は、なぜ南極の砂漠が砂漠として数えられるのかを覚えるために。いくつかの問題はモータースポーツと水泳に向かいます。ルイス・ハミルトンの勝利数と、マイケル・フェルプスの金メダル23個です。どちらも、一つの数字が議論を決められるスポーツに属しています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は五つの領域を横切ります。音楽の売上、賞とオンライン動画。ワールドカップとオリンピックの競技。陸上とフォーミュラ1。動物と地理。そしてeスポーツの賞金です。答えはどれも、確認できる一つの数字か名前か場所です。",
+        "いくつかの記録は、分類の定義によって決まります。南極の砂漠が最大なのは、砂漠が気温ではなく降水量で測られるからです。ブラウンバットは一日に二十時間近く眠り、ブラジルのワールドカップ五回は、ドイツとイタリアのそれぞれ四回と区別されます。"
+      ],
+      "covers": [
+        "音楽とネット：『スリラー』の7000万枚超の売上、ビヨンセの一夜六つのグラミー賞、YouTubeの『ベイビー・シャーク』",
+        "スポーツの国と選手：ブラジルのワールドカップ五回、ウサイン・ボルトの9秒58、マイケル・フェルプスの金メダル23個",
+        "自然界の速さと持久力：チーター、ブラウンバット、キリン",
+        "地理とモータースポーツ：南極の砂漠、イギリスのフォーミュラ1王者、ルイス・ハミルトンの勝利記録",
+        "さらなる最高記録：男子4×100メートル自由形リレーのアメリカ、グリフィス＝ジョイナーの10秒49、The International の Dota 2 賞金"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "これらの記録は今も有効ですか？",
+          "いくつかは問題のなかで時点が示されています。ブラジルのワールドカップ制覇とルイス・ハミルトンの勝利数は2024年時点、The International の賞金は2023年時点です。グリフィス＝ジョイナーの10秒49のように、今も残る記録として示されるものもあります。"
+        ],
+        [
+          "なぜ南極大陸は砂漠なのですか？",
+          "砂漠は気温ではなく、降水量がきわめて少ないことで定義されるからです。南極大陸は約1400万平方キロメートルで最大なので、普段は暑さと速さを探すクイズにも登場します。"
+        ],
+        [
+          "スポーツだけのクイズですか？",
+          "いいえ。音楽、オンライン動画、動物、地理、eスポーツに、陸上、水泳、サッカー、フォーミュラ1を混ぜています。どのラウンドも大きく異なる種類の記録の間を移ります。"
+        ],
+        [
+          "もう一度遊べますか？",
+          "はい。再現性のため選択肢の順は固定ですが、何度でも遊べます。下の解答一覧に、各問題の正しい選択肢と一行の解説があります。"
+        ]
+      ],
+      "title": "世界記録クイズ — {n}問・解答付き",
+      "desc": "世界の記録についての{n}問：スリラーの売上、ウサイン・ボルトの9秒58、チーター、マイケル・フェルプス、南極の砂漠など。すべて解説付き。"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "chess",
+  "copy": {
+    "en": {
+      "eyebrow": "Chess quiz",
+      "crumb": "Chess",
+      "h1": "Chess Quiz",
+      "intro": [
+        "Sixty-four squares, eight by eight, and a set of pieces whose moves have not changed in centuries: chess is small enough to learn in an afternoon and deep enough to occupy a lifetime. This quiz starts with the board and the pieces — the diagonally moving bishop, the knight that jumps in an L — and works up to castling, forks and checkmate.",
+        "It also asks where the game came from. Chess began in India around the sixth century as chaturanga and travelled through Persia and the Arab world before reaching Europe; no company and no single inventor can claim it. Along the way the quiz touches the opening called the Ruy Lopez, the notation O-O for kingside castling, FIDE in Lausanne, and Lewis Carroll's Through the Looking-Glass, which borrowed the board as a framework.",
+        "Each answer comes with a short explanation, and the full key is below the game. No account, no timer, no limit on retries. A few questions look simple and are not — the one about forcing mate from the starting position has an answer worth reading twice — so it pays to play once for the score and again for the reasoning."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move in three layers: the board and the pieces, the vocabulary of play, and the game's history. The first layer counts squares and values and asks what a pawn may become; the second covers castling, the fork, the Ruy Lopez and algebraic notation such as O-O.",
+        "The third layer is about origins and institutions: chaturanga in sixth-century India, FIDE as the governing body headquartered in Lausanne, and the chessboard in Through the Looking-Glass. One question is a deliberate trap about a 'God's number' for chess, and its answer says plainly that no forced mate is guaranteed."
+      ],
+      "covers": [
+        "Board and pieces: 64 squares on an 8x8 grid, the queen as the most valuable piece, the bishop on diagonals, the knight's L-shaped jump",
+        "Special moves and terms: castling and its notation O-O for kingside, promotion of a pawn, the fork, and checkmate",
+        "Openings: the Ruy Lopez and White's first move, the king's pawn",
+        "Origins: chaturanga in India in the 6th century, and the fact that no company or individual created the game",
+        "Culture and governance: FIDE headquartered in Lausanne, and Lewis Carroll's Through the Looking-Glass"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Where did chess come from?",
+          "From India, around the sixth century, where it was known as chaturanga. It then evolved through Persia and the Arab world before reaching Europe. No company or single inventor created it, which is exactly the point of one question."
+        ],
+        [
+          "Which piece is worth the most, and what can a pawn become?",
+          "The queen, usually valued at nine points. A pawn that reaches the far end of the board can be promoted to any piece except a king, most often a queen."
+        ],
+        [
+          "What is the difference between checkmate and stalemate?",
+          "Checkmate is when the king is under attack and has no legal move to escape, which ends the game. Stalemate is when a player is not in check but has no legal move at all, and that is a draw."
+        ],
+        [
+          "Is there a known number of moves to force a win from the start?",
+          "No. With perfect play from both sides the starting position is a draw, so there is no guaranteed forced mate and no 'God's number' to force checkmate. The quiz asks for exactly that answer."
+        ]
+      ],
+      "title": "Chess Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question chess quiz: 64 squares, the queen and the bishop, castling, forks, the Ruy Lopez, chaturanga and FIDE. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Schach-Quiz",
+      "crumb": "Schach",
+      "h1": "Schach-Quiz",
+      "intro": [
+        "Vierundsechzig Felder, acht mal acht, und Figuren, deren Züge sich seit Jahrhunderten nicht geändert haben: Schach lässt sich an einem Nachmittag lernen und ein Leben lang vertiefen. Dieses Quiz beginnt beim Brett und den Figuren — dem Läufer, der nur diagonal zieht, dem Springer, der im L-Sprung über andere hinwegsetzt — und steigt auf zu Rochade, Gabel und Matt.",
+        "Es fragt auch nach der Herkunft. Schach entstand um das sechste Jahrhundert in Indien als Chaturanga und wanderte über Persien und die arabische Welt nach Europa; weder ein Unternehmen noch ein einzelner Erfinder kann es für sich beanspruchen. Unterwegs streift das Quiz die Eröffnung namens Spanisch, die Notation O-O für die kurze Rochade, die FIDE in Lausanne und Lewis Carrolls Through the Looking-Glass, das das Brett als Gerüst nutzt.",
+        "Jede Antwort kommt mit einer kurzen Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche. Manche Fragen wirken einfach und sind es nicht — die nach dem erzwungenen Matt aus der Grundstellung sollte man zweimal lesen —, deshalb lohnt sich ein Durchgang für die Punkte und ein zweiter für die Begründung."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen bewegen sich in drei Schichten: Brett und Figuren, Fachsprache des Spiels und Geschichte. Die erste Schicht zählt Felder und Werte und fragt, was aus einem Bauern werden darf; die zweite behandelt Rochade, Gabel, Spanisch und die algebraische Notation wie O-O.",
+        "Die dritte Schicht dreht sich um Ursprung und Institutionen: Chaturanga im Indien des sechsten Jahrhunderts, die FIDE als Dachverband mit Sitz in Lausanne und das Schachbrett in Through the Looking-Glass. Eine Frage ist eine bewusste Falle über eine „Gottes Zahl“ des Schachs, und ihre Antwort sagt klar, dass kein erzwungenes Matt garantiert ist."
+      ],
+      "covers": [
+        "Brett und Figuren: 64 Felder im 8x8-Raster, die Dame als wertvollste Figur, der Läufer auf Diagonalen, der L-Sprung des Springers",
+        "Sonderzüge und Begriffe: Rochade und ihre Notation O-O für die kurze Seite, Umwandlung eines Bauern, die Gabel, das Matt",
+        "Eröffnungen: das Spanisch und Weiß' erster Zug, der Königsbauer",
+        "Ursprung: Chaturanga in Indien im sechsten Jahrhundert und die Tatsache, dass kein Unternehmen und kein Einzelner das Spiel erfand",
+        "Kultur und Verband: die FIDE mit Sitz in Lausanne und Lewis Carrolls Through the Looking-Glass"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Woher stammt Schach?",
+          "Aus Indien, um das sechste Jahrhundert, wo es Chaturanga hieß. Danach entwickelte es sich über Persien und die arabische Welt bis nach Europa. Kein Unternehmen und kein einzelner Erfinder hat es geschaffen — genau das ist der Punkt einer Frage."
+        ],
+        [
+          "Welche Figur ist am wertvollsten, und was kann ein Bauer werden?",
+          "Die Dame, meist mit neun Punkten bewertet. Ein Bauer, der die gegnerische Grundreihe erreicht, kann sich in jede Figur außer dem König umwandeln, am häufigsten in eine Dame."
+        ],
+        [
+          "Was ist der Unterschied zwischen Matt und Patt?",
+          "Matt bedeutet: Der König steht im Angriff und hat keinen legalen Ausweg, das Spiel endet. Patt bedeutet: Der Spieler steht nicht im Schach, hat aber keinen legalen Zug — das ist remis."
+        ],
+        [
+          "Gibt es eine bekannte Zahl von Zügen, die aus der Grundstellung ein Matt erzwingt?",
+          "Nein. Bei perfektem Spiel beider Seiten ist die Grundstellung remis, es gibt also kein garantiertes Matt und keine „Gottes Zahl“. Genau diese Antwort verlangt das Quiz."
+        ]
+      ],
+      "title": "Schach-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Schach: 64 Felder, Dame und Läufer, Rochade, Gabel, Spanisch, Chaturanga und FIDE. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de ajedrez",
+      "crumb": "Ajedrez",
+      "h1": "Quiz de ajedrez",
+      "intro": [
+        "Sesenta y cuatro casillas, ocho por ocho, y piezas cuyos movimientos no han cambiado en siglos: el ajedrez se aprende en una tarde y se profundiza toda la vida. Este quiz empieza por el tablero y las piezas —el alfil que solo se mueve en diagonal, el caballo que salta en forma de L— y sube hasta el enroque, la horquilla y el jaque mate.",
+        "También pregunta de dónde viene el juego. El ajedrez nació en la India hacia el siglo VI como chaturanga y viajó por Persia y el mundo árabe antes de llegar a Europa; ninguna empresa ni ningún inventor individual puede reclamarlo. Por el camino el quiz toca la apertura llamada Ruy Lopez, la notación O-O para el enroque corto, la FIDE en Lausana y Through the Looking-Glass de Lewis Carroll, que usó el tablero como estructura.",
+        "Cada respuesta lleva una explicación breve y el solucionario completo está debajo del juego. Sin cuenta, sin reloj y sin límite de intentos. Algunas preguntas parecen fáciles y no lo son —la del mate forzado desde la posición inicial merece leerse dos veces—, así que conviene jugar una vez por la puntuación y otra por el razonamiento."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se mueven en tres capas: tablero y piezas, vocabulario del juego e historia. La primera cuenta casillas y valores y pregunta en qué puede convertirse un peón; la segunda trata el enroque, la horquilla, el Ruy Lopez y la notación algebraica como O-O.",
+        "La tercera capa va de orígenes e instituciones: el chaturanga en la India del siglo VI, la FIDE como organismo rector con sede en Lausana y el tablero en Through the Looking-Glass. Una pregunta es una trampa deliberada sobre un «número de Dios» del ajedrez, y su respuesta dice con claridad que no hay mate forzado garantizado."
+      ],
+      "covers": [
+        "Tablero y piezas: 64 casillas en una cuadrícula de 8x8, la dama como pieza más valiosa, el alfil en diagonal, el salto en L del caballo",
+        "Movimientos y términos: el enroque y su notación O-O para el flanco de rey, la coronación del peón, la horquilla y el jaque mate",
+        "Aperturas: el Ruy Lopez y el primer movimiento de las blancas, el peón de rey",
+        "Orígenes: el chaturanga en la India del siglo VI y el hecho de que ninguna empresa ni persona inventó el juego",
+        "Cultura y gobierno: la FIDE con sede en Lausana y Through the Looking-Glass de Lewis Carroll"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿De dónde viene el ajedrez?",
+          "De la India, hacia el siglo VI, donde se llamaba chaturanga. Después evolucionó por Persia y el mundo árabe hasta Europa. No lo creó ninguna empresa ni un inventor concreto, que es justo lo que pide una de las preguntas."
+        ],
+        [
+          "¿Qué pieza vale más y en qué se puede convertir un peón?",
+          "La dama, que suele valorarse en nueve puntos. Un peón que llega al otro extremo del tablero puede coronarse en cualquier pieza menos en rey, casi siempre en dama."
+        ],
+        [
+          "¿Qué diferencia hay entre jaque mate y ahogado?",
+          "El jaque mate es cuando el rey está atacado y no tiene jugada legal para escapar; ahí termina la partida. El ahogado es cuando el jugador no está en jaque pero no tiene ninguna jugada legal, y eso es tablas."
+        ],
+        [
+          "¿Existe un número conocido de jugadas para forzar el mate desde el inicio?",
+          "No. Con juego perfecto por ambas partes la posición inicial es tablas, así que no hay mate forzado garantizado ni un «número de Dios». El quiz pide exactamente esa respuesta."
+        ]
+      ],
+      "title": "Quiz de ajedrez — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de ajedrez: 64 casillas, dama y alfil, enroque, horquilla, Ruy Lopez, chaturanga y la FIDE."
+    },
+    "fr": {
+      "eyebrow": "Quiz échecs",
+      "crumb": "Échecs",
+      "h1": "Quiz échecs",
+      "intro": [
+        "Soixante-quatre cases, huit par huit, et des pièces dont les déplacements n'ont pas changé depuis des siècles : les échecs s'apprennent en un après-midi et s'approfondissent toute une vie. Ce quiz part de l'échiquier et des pièces — le fou qui ne se déplace qu'en diagonale, le cavalier qui saute en L — et monte jusqu'au roque, à la fourchette et au mat.",
+        "Il demande aussi d'où vient le jeu. Les échecs naissent en Inde vers le VIe siècle sous le nom de chaturanga et gagnent l'Europe en passant par la Perse et le monde arabe ; ni une entreprise ni un inventeur isolé ne peut se les attribuer. En chemin, le quiz aborde l'ouverture appelée Ruy Lopez, la notation O-O pour le petit roque, la FIDE à Lausanne et Through the Looking-Glass de Lewis Carroll, qui prend l'échiquier pour structure.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet figure sous le jeu. Pas de compte, pas de chrono, pas de limite d'essais. Quelques questions paraissent simples et ne le sont pas — celle du mat forcé depuis la position initiale mérite deux lectures —, d'où l'intérêt de jouer une fois pour le score et une fois pour le raisonnement."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions se déploient en trois couches : l'échiquier et les pièces, le vocabulaire du jeu, l'histoire. La première compte les cases et les valeurs et demande ce qu'un pion peut devenir ; la deuxième traite du roque, de la fourchette, du Ruy Lopez et de la notation algébrique comme O-O.",
+        "La troisième couche concerne les origines et les institutions : le chaturanga dans l'Inde du VIe siècle, la FIDE comme fédération dont le siège est à Lausanne, et l'échiquier dans Through the Looking-Glass. Une question est un piège assumé sur un « nombre de Dieu » des échecs, et sa réponse dit clairement qu'aucun mat forcé n'est garanti."
+      ],
+      "covers": [
+        "Échiquier et pièces : 64 cases sur une grille de 8x8, la dame comme pièce la plus précieuse, le fou en diagonale, le saut en L du cavalier",
+        "Coups et termes : le roque et sa notation O-O pour le petit roque, la promotion du pion, la fourchette, le mat",
+        "Ouvertures : le Ruy Lopez et le premier coup des blancs, le pion roi",
+        "Origines : le chaturanga dans l'Inde du VIe siècle et le fait qu'aucune entreprise ni personne n'a inventé le jeu",
+        "Culture et institutions : la FIDE dont le siège est à Lausanne et Through the Looking-Glass de Lewis Carroll"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "D'où viennent les échecs ?",
+          "D'Inde, vers le VIe siècle, où le jeu s'appelait chaturanga. Il évolue ensuite à travers la Perse et le monde arabe avant d'arriver en Europe. Ni une entreprise ni un inventeur unique ne l'a créé, ce que demande précisément une des questions."
+        ],
+        [
+          "Quelle pièce vaut le plus, et que peut devenir un pion ?",
+          "La dame, généralement estimée à neuf points. Un pion parvenu à l'autre extrémité de l'échiquier peut être promu en n'importe quelle pièce sauf le roi, le plus souvent en dame."
+        ],
+        [
+          "Quelle différence entre échec et mat et pat ?",
+          "L'échec et mat, c'est un roi attaqué sans coup légal pour s'échapper : la partie s'arrête. Le pat, c'est un joueur qui n'est pas en échec mais n'a aucun coup légal : c'est la nulle."
+        ],
+        [
+          "Existe-t-il un nombre de coups connu pour forcer le mat dès le départ ?",
+          "Non. Avec un jeu parfait des deux côtés, la position initiale est nulle : aucun mat forcé n'est garanti et il n'y a pas de « nombre de Dieu ». Le quiz attend exactement cette réponse."
+        ]
+      ],
+      "title": "Quiz échecs — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les échecs : 64 cases, dame et fou, roque, fourchette, Ruy Lopez, chaturanga et FIDE."
+    },
+    "zh": {
+      "eyebrow": "国际象棋测验",
+      "crumb": "国际象棋",
+      "h1": "国际象棋测验",
+      "intro": [
+        "六十四格，八乘八，棋子的走法几个世纪没变过：国际象棋一个下午能学会，一辈子也研究不完。这份测验从棋盘和棋子开始——只走斜线的象、跳“日”字的马——再往上走到王车易位、捉双和将死。",
+        "它也问这套棋从哪来。国际象棋约在公元六世纪起源于印度的恰图兰卡（chaturanga），经波斯与阿拉伯世界传入欧洲；没有任何公司或某位发明者能认领它。沿途测验还碰到西班牙开局（Ruy Lopez）、王翼易位的记谱 O-O、总部在洛桑的国际棋联（FIDE），以及刘易斯·卡罗尔借用棋盘结构的《爱丽丝镜中奇遇》（Through the Looking-Glass）。",
+        "每题都附简短解析，完整答案在游戏下方。不用账号、没有计时、不限重试。有些题看着简单其实不然——那道关于从初始局面强行将死要几步的题，值得读两遍——所以不妨先玩一遍看分数，再玩一遍看推理。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目分三层推进：棋盘与棋子、行棋术语、历史由来。第一层数格子和分值，并问兵能变成什么；第二层讲王车易位、捉双、西班牙开局以及 O-O 这样的代数记谱。",
+        "第三层谈起源与机构：六世纪印度的恰图兰卡、总部设在洛桑的国际棋联，以及《爱丽丝镜中奇遇》里的棋盘。有一道题是刻意设下的陷阱，问国际象棋的“上帝之数”，而它的答案说得很清楚：并不存在保证获胜的强制将死。"
+      ],
+      "covers": [
+        "棋盘与棋子：8x8 共 64 格、价值最高的后、只走斜线的象、走“日”字跳跃的马",
+        "特殊走法与术语：王车易位及王翼易位的记谱 O-O、兵的升变、捉双、将死",
+        "开局：西班牙开局与白方第一步——王前兵",
+        "起源：六世纪印度的恰图兰卡，以及这盘棋并非任何公司或个人发明",
+        "文化与组织：总部在洛桑的国际棋联，以及刘易斯·卡罗尔的《爱丽丝镜中奇遇》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "国际象棋起源于哪里？",
+          "印度，约在公元六世纪，当时叫做恰图兰卡（chaturanga）。之后它经波斯与阿拉伯世界演变，传入欧洲。它不由任何公司或个人发明，这正是其中一道题要考的。"
+        ],
+        [
+          "哪枚棋子价值最高？兵能变成什么？",
+          "后，通常计为 9 分。兵走到对方底线后，可以升变为除王以外的任何棋子，最常见的是升变为后。"
+        ],
+        [
+          "将死和逼和有什么区别？",
+          "将死是王正被攻击且没有合法的逃脱着法，对局就此结束；逼和是一方并未被将军却没有任何合法着法，结果是和棋。"
+        ],
+        [
+          "从初始局面强行将死有确定的步数吗？",
+          "没有。双方都走得完美时，初始局面就是和棋，所以不存在保证的强制将死，也没有所谓的“上帝之数”。测验要的正是这个回答。"
+        ]
+      ],
+      "title": "国际象棋测验 — {n} 道题附答案",
+      "desc": "{n} 道国际象棋题：64 格、后与象、王车易位、捉双、西班牙开局、恰图兰卡与国际棋联，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "チェスクイズ",
+      "crumb": "チェス",
+      "h1": "チェスクイズ",
+      "intro": [
+        "64のマス、8×8、そして何世紀も動き方の変わらない駒。チェスは午後のひとときで覚えられ、一生かけて深められるゲームです。このクイズは盤と駒から始まります。斜めにしか動けないビショップ、L字に跳ぶナイト。そしてキャスリング、フォーク、チェックメイトへと進みます。",
+        "ゲームの由来も尋ねます。チェスは6世紀ごろインドでチャトランガとして生まれ、ペルシャとアラブ世界を経てヨーロッパへ渡りました。特定の企業も個人の発明者もいません。途中でこのクイズは、ルイ・ロペスと呼ばれるオープニング、キングサイドのキャスリングを表す O-O という表記、ローザンヌに本部を置く FIDE、そして盤を骨組みに使ったルイス・キャロルの『鏡の国のアリス』にも触れます。",
+        "すべての解答に短い解説が付き、完全な解答はゲームの下にあります。アカウント不要、時計なし、再挑戦も無制限。簡単そうに見えてそうでない問題もあります。初期配置から強制的にメイトにする手数についての問いは、二度読む価値があります。一度目はスコアのために、二度目は筋道のために。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は三つの層を進みます。盤と駒、対局の用語、そして歴史です。第一の層はマスの数と駒の価値を数え、ポーンが何になれるかを尋ねます。第二の層はキャスリング、フォーク、ルイ・ロペス、そして O-O のような代数表記を扱います。",
+        "第三の層は起源と組織です。6世紀インドのチャトランガ、ローザンヌに本部を置く FIDE、『鏡の国のアリス』の盤。チェスの「神の数」をめぐる問いは意図的な罠で、答えは強制的なメイトが保証されないことをはっきり述べています。"
+      ],
+      "covers": [
+        "盤と駒：8×8で64マス、最も価値の高いクイーン、斜めに動くビショップ、L字に跳ぶナイト",
+        "特殊な指し手と用語：キャスリングとキングサイドの O-O 表記、ポーンのプロモーション、フォーク、チェックメイト",
+        "オープニング：ルイ・ロペスと白の初手、キング・ポーン",
+        "起源：6世紀インドのチャトランガ、そしてどの企業も個人もゲームを発明していないこと",
+        "文化と組織：ローザンヌに本部を置く FIDE、ルイス・キャロルの『鏡の国のアリス』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "チェスはどこで生まれた？",
+          "インドです。6世紀ごろにチャトランガと呼ばれていました。その後ペルシャとアラブ世界を経てヨーロッパへ伝わりました。特定の企業や個人の発明ではなく、そこが一つの問題の要点です。"
+        ],
+        [
+          "最も価値の高い駒は？ポーンは何になれる？",
+          "クイーンで、通常9点とされます。ポーンが相手の端の段に届くと、キング以外のどの駒にもプロモーションでき、多くはクイーンになります。"
+        ],
+        [
+          "チェックメイトとステイルメイトの違いは？",
+          "チェックメイトはキングが攻撃され、逃れる合法手がない状態で、対局は終わります。ステイルメイトはチェックされていないのに合法手が一つもない状態で、引き分けになります。"
+        ],
+        [
+          "初期配置から強制的にメイトにする手数は決まっている？",
+          "いいえ。双方が完璧に指せば初期配置は引き分けで、強制的なメイトは保証されず「神の数」もありません。クイズはまさにその答えを求めています。"
+        ]
+      ],
+      "title": "チェスクイズ — {n}問・解答付き",
+      "desc": "64マス、クイーンとビショップ、キャスリング、フォーク、ルイ・ロペス、チャトランガ、FIDE まで{n}問。すべて解説付き。"
+    }
+  }
+}

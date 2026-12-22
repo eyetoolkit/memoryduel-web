@@ -1,0 +1,263 @@
+{
+  "slug": "medieval-history",
+  "copy": {
+    "en": {
+      "eyebrow": "History quiz",
+      "crumb": "Medieval history",
+      "h1": "Medieval History Quiz",
+      "intro": [
+        "The medieval world was never one story. Between the fall of Rome and the early modern age, popes and kings argued over law, steppe horsemen stitched together an empire from Hungary to Korea, and a German monk's protest split Latin Christendom. This fifteen-question quiz moves across those centuries, from the Magna Carta and the Mongol Empire to the Hundred Years' War, asking who ruled, who rebelled and which dates still shape the map.",
+        "Some questions test a single event from two sides — the Magna Carta's sealing in 1215 and the country where it happened; the Thirty Years' War's start in 1618 and the religious divide behind it. Others cross continents: the Mali Empire of Mansa Musa, the Rashidun Caliphate at Yarmouk in 636, the fall of Constantinople to Mehmed II in 1453, and the Mongol Empire founded by Genghis Khan.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. There is no sign-up, no timer and no limit on retries: play once for a score, then again to remember the dates. Whether you learned this history at school or only from films, the questions reward careful reading and a sense of how one century leads into the next."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions range from the seventh century to the seventeenth, pairing political turning points with the institutions and ideas behind them. You move from a royal charter sealed at Runnymede to the fall of Constantinople, from the Black Death to the Protestant Reformation.",
+        "A second thread follows power across borders: the Mongol Empire as the largest contiguous land empire, the Mali Empire's gold and salt wealth under Mansa Musa, and the Hundred Years' War between England and France. Several items ask about the same event from different angles."
+      ],
+      "covers": [
+        "Magna Carta in 1215: King John, Runnymede and England",
+        "The Mongol Empire under Genghis Khan and the Mali Empire of Mansa Musa",
+        "Italy and the Renaissance, Martin Luther in 1517 and the Black Death in the 14th century",
+        "Hastings in 1066, the Hundred Years' War between England and France, and Constantinople in 1453",
+        "Yarmouk in 636 and the Rashidun Caliphate; the Thirty Years' War from 1618 between Protestants and Catholics"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "What period does the quiz cover?",
+          "The questions run from 636 to 1648, with most set between the eleventh and seventeenth centuries. They include the Magna Carta of 1215, the Battle of Hastings in 1066, the Hundred Years' War of 1337 to 1453 and the Thirty Years' War of 1618 to 1648."
+        ],
+        [
+          "Do I need to memorize every date?",
+          "No. Each question is written in plain English and the options are short. Dates such as 1066 or 1453 are presented with enough context that you can reason toward the answer even if you are not certain of the year."
+        ],
+        [
+          "Why are there two questions about the Magna Carta?",
+          "Because the same event can be tested from different angles: who signed it, where it was agreed, and what principle it established. Knowing the king's name does not automatically give you the country, so the quiz checks both."
+        ],
+        [
+          "Is this only about England and Western Europe?",
+          "No. Alongside England and France, the questions cover the Mongol Empire, the Mali Empire in West Africa, the Byzantine Empire and the Rashidun Caliphate. Part of the aim is to see these regions side by side rather than as separate stories."
+        ]
+      ],
+      "title": "Medieval History Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question medieval history quiz: Magna Carta, Genghis Khan, the Black Death, the Renaissance and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Geschichtsquiz",
+      "crumb": "Mittelalter",
+      "h1": "Quiz zur Geschichte des Mittelalters",
+      "intro": [
+        "Das Mittelalter ist selten eine einzige Geschichte. Zwischen dem Ende Roms und der frühen Neuzeit stritten Päpste und Könige über das Recht, Reiterhorden aus der Steppe schmiedeten ein Reich von Ungarn bis Korea, und der Protest eines deutschen Mönchs spaltete die lateinische Christenheit. Dieses Quiz mit fünfzehn Fragen wandert durch diese Jahrhunderte, von der Magna Carta und dem Mongolischen Reich bis zum Hundertjährigen Krieg, und fragt, wer herrschte, wer sich erhob und welche Jahreszahlen noch heute die Landkarte prägen.",
+        "Manche Fragen prüfen ein Ereignis von zwei Seiten — die Besiegelung der Magna Carta 1215 und das Land, in dem sie geschah; der Beginn des Dreißigjährigen Krieges 1618 und der religiöse Gegensatz dahinter. Andere führen über Kontinente: das Malireich des Mansa Musa, das rashidunische Kalifat bei Yarmuk 636, der Fall Konstantinopels an Mehmed II. 1453 und das von Dschingis Khan gegründete Mongolische Reich.",
+        "Zu jeder Antwort gehört eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, noch einmal, um sich die Daten einzuprägen. Ob Sie diese Geschichte in der Schule gelernt haben oder nur aus Filmen kennen, die Fragen belohnen genaues Lesen und ein Gefühl dafür, wie ein Jahrhundert aus dem anderen entsteht."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen reichen vom siebten bis ins siebzehnte Jahrhundert und verbinden politische Wendepunkte mit den Institutionen und Ideen dahinter. Sie führen von einer Königsurkunde aus Runnymede zum Fall Konstantinopels, vom Schwarzen Tod zur Reformation.",
+        "Ein zweiter Faden folgt der Macht über Ländergrenzen hinweg: dem Mongolischen Reich als größtem zusammenhängenden Landreich, dem Reichtum des Malireichs an Gold und Salz unter Mansa Musa und dem Hundertjährigen Krieg zwischen England und Frankreich. Mehrere Aufgaben prüfen dasselbe Ereignis aus verschiedenen Blickwinkeln."
+      ],
+      "covers": [
+        "Magna Carta 1215: König Johann, Runnymede und England",
+        "Das Mongolische Reich unter Dschingis Khan und das Malireich des Mansa Musa",
+        "Italien und die Renaissance, Martin Luther 1517 und der Schwarze Tod im 14. Jahrhundert",
+        "Hastings 1066, der Hundertjährige Krieg zwischen England und Frankreich und Konstantinopel 1453",
+        "Yarmuk 636 und das rashidunische Kalifat; der Dreißigjährige Krieg ab 1618 zwischen Protestanten und Katholiken"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Welchen Zeitraum deckt das Quiz ab?",
+          "Die Fragen reichen von 636 bis 1648, die meisten spielen zwischen dem elften und dem siebzehnten Jahrhundert. Dazu gehören die Magna Carta von 1215, die Schlacht bei Hastings 1066, der Hundertjährige Krieg von 1337 bis 1453 und der Dreißigjährige Krieg von 1618 bis 1648."
+        ],
+        [
+          "Muss ich alle Jahreszahlen auswendig wissen?",
+          "Nein. Jede Frage ist in klarem Deutsch formuliert und die Optionen sind kurz. Daten wie 1066 oder 1453 werden mit genug Kontext genannt, dass Sie die Antwort herleiten können, auch wenn Sie sich beim Jahr nicht ganz sicher sind."
+        ],
+        [
+          "Warum gibt es zwei Fragen zur Magna Carta?",
+          "Weil dasselbe Ereignis aus verschiedenen Blickwinkeln geprüft werden kann: wer sie besiegelte, wo sie vereinbart wurde und welchen Grundsatz sie festhielt. Wer den König nennt, kennt damit noch nicht das Land, deshalb fragt das Quiz beides ab."
+        ],
+        [
+          "Geht es nur um England und Westeuropa?",
+          "Nein. Neben England und Frankreich kommen das Mongolische Reich, das Malireich in Westafrika, das Byzantinische Reich und das rashidunische Kalifat vor. Ein Teil des Reizes liegt darin, diese Räume nebeneinander zu sehen statt als getrennte Geschichten."
+        ]
+      ],
+      "title": "Quiz zur Geschichte des Mittelalters — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Mittelalter: Magna Carta, Dschingis Khan, der Schwarze Tod, die Renaissance und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de historia",
+      "crumb": "Edad Media",
+      "h1": "Quiz de historia medieval",
+      "intro": [
+        "La Edad Media nunca fue una sola historia. Entre la caída de Roma y la entrada en la Edad Moderna, papas y reyes discutieron por la ley, jinetes de la estepa cosieron un imperio desde Hungría hasta Corea y la protesta de un monje alemán dividió a la cristiandad latina. Este quiz de quince preguntas recorre esos siglos, de la Carta Magna y el Imperio mongol a la Guerra de los Cien Años, y pregunta quién gobernó, quién se rebeló y qué fechas siguen dibujando el mapa.",
+        "Algunas preguntas examinan un mismo hecho desde dos lados: la Carta Magna sellada en 1215 y el país donde ocurrió; el inicio de la Guerra de los Treinta Años en 1618 y la división religiosa que había detrás. Otras cruzan continentes: el Imperio de Malí de Mansa Musa, el califato rashidun en Yarmuk en 636, la caída de Constantinopla ante Mehmed II en 1453 y el Imperio mongol fundado por Gengis Kan.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está debajo del juego. Sin registro, sin cronómetro y sin límite de intentos: juega una vez para ver tu puntuación y otra para recordar las fechas. Aprendieras esta historia en la escuela o solo en el cine, las preguntas premian la lectura atenta y la intuición de cómo un siglo desemboca en el siguiente."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van del siglo VII al XVII y combinan puntos de inflexión políticos con las instituciones e ideas que los sostienen. Pasas de una carta real sellada en Runnymede a la caída de Constantinopla, de la Peste Negra a la Reforma protestante.",
+        "Un segundo hilo sigue el poder más allá de las fronteras: el Imperio mongol como el mayor imperio terrestre continuo, la riqueza en oro y sal del Imperio de Malí bajo Mansa Musa y la Guerra de los Cien Años entre Inglaterra y Francia. Varias preguntas abordan el mismo hecho desde ángulos distintos."
+      ],
+      "covers": [
+        "La Carta Magna de 1215: el rey Juan, Runnymede e Inglaterra",
+        "El Imperio mongol de Gengis Kan y el Imperio de Malí de Mansa Musa",
+        "Italia y el Renacimiento, Martín Lutero en 1517 y la Peste Negra del siglo XIV",
+        "Hastings en 1066, la Guerra de los Cien Años entre Inglaterra y Francia y Constantinopla en 1453",
+        "Yarmuk en 636 y el califato rashidun; la Guerra de los Treinta Años desde 1618 entre protestantes y católicos"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Qué periodo abarca el quiz?",
+          "Las preguntas van de 636 a 1648, y la mayoría se sitúa entre los siglos XI y XVII. Aparecen la Carta Magna de 1215, la batalla de Hastings en 1066, la Guerra de los Cien Años de 1337 a 1453 y la Guerra de los Treinta Años de 1618 a 1648."
+        ],
+        [
+          "¿Hace falta saberse todas las fechas?",
+          "No. Cada pregunta está redactada en español claro y las opciones son breves. Fechas como 1066 o 1453 se acompañan del contexto suficiente para deducir la respuesta aunque no estés seguro del año."
+        ],
+        [
+          "¿Por qué hay dos preguntas sobre la Carta Magna?",
+          "Porque un mismo hecho admite varios enfoques: quién la selló, dónde se acordó y qué principio estableció. Saber el nombre del rey no te da automáticamente el país, así que el quiz comprueba ambas cosas."
+        ],
+        [
+          "¿Solo trata de Inglaterra y Europa occidental?",
+          "No. Junto a Inglaterra y Francia aparecen el Imperio mongol, el Imperio de Malí en África occidental, el Imperio bizantino y el califato rashidun. Parte de la gracia es ver estas regiones juntas y no como historias separadas."
+        ]
+      ],
+      "title": "Quiz de historia medieval — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre la Edad Media: Carta Magna, Gengis Kan, la Peste Negra, el Renacimiento y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz d'histoire",
+      "crumb": "Moyen Âge",
+      "h1": "Quiz sur l'histoire médiévale",
+      "intro": [
+        "Le Moyen Âge n'a jamais été une seule histoire. Entre la fin de Rome et le début de l'époque moderne, papes et rois se sont disputé le droit, des cavaliers des steppes ont cousu un empire de la Hongrie à la Corée, et la protestation d'un moine allemand a divisé la chrétienté latine. Ce quiz de quinze questions traverse ces siècles, de la Magna Carta et de l'Empire mongol à la guerre de Cent Ans, en demandant qui gouvernait, qui se révoltait et quelles dates dessinent encore la carte.",
+        "Certaines questions examinent un même événement sous deux angles : la Magna Carta scellée en 1215 et le pays où elle fut accordée ; le début de la guerre de Trente Ans en 1618 et la fracture religieuse qui la sous-tend. D'autres traversent les continents : l'Empire du Mali de Mansa Moussa, le califat rashidun à Yarmouk en 636, la chute de Constantinople face à Mehmed II en 1453 et l'Empire mongol fondé par Gengis Khan.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Sans inscription, sans chronomètre et sans limite de tentatives : jouez une première fois pour le score, puis une seconde pour retenir les dates. Que vous ayez appris cette histoire à l'école ou seulement au cinéma, les questions récompensent une lecture attentive et le sens du lien entre deux siècles."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont du VIIe au XVIIe siècle et associent les tournants politiques aux institutions et aux idées qui les portent. Vous passez d'une charte royale scellée à Runnymede à la chute de Constantinople, de la Peste noire à la Réforme protestante.",
+        "Un second fil suit le pouvoir au-delà des frontières : l'Empire mongol, plus grand empire terrestre continu, la richesse en or et en sel de l'Empire du Mali sous Mansa Moussa, et la guerre de Cent Ans entre l'Angleterre et la France. Plusieurs questions abordent le même événement sous des angles différents."
+      ],
+      "covers": [
+        "La Magna Carta de 1215 : le roi Jean, Runnymede et l'Angleterre",
+        "L'Empire mongol de Gengis Khan et l'Empire du Mali de Mansa Moussa",
+        "L'Italie et la Renaissance, Martin Luther en 1517 et la Peste noire du XIVe siècle",
+        "Hastings en 1066, la guerre de Cent Ans entre l'Angleterre et la France et Constantinople en 1453",
+        "Yarmouk en 636 et le califat rashidun ; la guerre de Trente Ans à partir de 1618 entre protestants et catholiques"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Quelle période le quiz couvre-t-il ?",
+          "Les questions vont de 636 à 1648, et la plupart se situent entre le XIe et le XVIIe siècle. On y trouve la Magna Carta de 1215, la bataille de Hastings en 1066, la guerre de Cent Ans de 1337 à 1453 et la guerre de Trente Ans de 1618 à 1648."
+        ],
+        [
+          "Faut-il connaître toutes les dates par cœur ?",
+          "Non. Chaque question est rédigée en français clair et les options sont courtes. Des dates comme 1066 ou 1453 sont accompagnées d'assez de contexte pour que vous puissiez déduire la réponse même si l'année vous échappe."
+        ],
+        [
+          "Pourquoi y a-t-il deux questions sur la Magna Carta ?",
+          "Parce qu'un même événement se prête à plusieurs angles : qui l'a scellée, où elle a été négociée et quel principe elle a établi. Savoir le nom du roi ne donne pas le pays, le quiz vérifie donc les deux."
+        ],
+        [
+          "Le quiz ne parle-t-il que de l'Angleterre et de l'Europe de l'Ouest ?",
+          "Non. Aux côtés de l'Angleterre et de la France figurent l'Empire mongol, l'Empire du Mali en Afrique de l'Ouest, l'Empire byzantin et le califat rashidun. L'intérêt vient justement de voir ces espaces côte à côte, et non comme des histoires séparées."
+        ]
+      ],
+      "title": "Quiz sur l'histoire médiévale — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le Moyen Âge : Magna Carta, Gengis Khan, la Peste noire, la Renaissance et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "历史测验",
+      "crumb": "中世纪史",
+      "h1": "中世纪历史测验",
+      "intro": [
+        "中世纪从来不是单一的故事。从罗马衰落到近代早期，教皇与君主争夺法理，草原骑兵把疆域从匈牙利一路连到朝鲜半岛，一位德意志修士的抗议分裂了拉丁基督教世界。这份十五题测验穿过这些世纪，从《大宪章》与蒙古帝国讲到百年战争，追问谁在统治、谁在反抗，以及哪些年份至今仍在塑造地图。",
+        "有些题从两个角度考同一事件——《大宪章》于1215年加盖印章以及它发生在哪个国家；三十年战争于1618年爆发以及背后的宗教分歧。另一些题跨越大陆：曼萨·穆萨的马里帝国、636年雅尔穆克战役中的拉希敦哈里发国、1453年君士坦丁堡落入穆罕默德二世之手，以及成吉思汗缔造的蒙古帝国。",
+        "每题都附简短解析，完整答案就在下方。无需注册、没有计时、不限重试：先玩一遍看分数，再玩一遍记住年份。无论你的历史来自课堂还是电影，这些题都奖励仔细阅读，以及对一个世纪如何引出下一个世纪的直觉。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从七世纪延伸到十七世纪，把政治转折与支撑它们的制度、观念放在一起。你会从在兰尼米德加盖印章的王室特许状走到君士坦丁堡的陷落，从黑死病走到宗教改革。",
+        "第二条线索越过国界追踪权力：作为史上最大连片陆地帝国的蒙古帝国、曼萨·穆萨治下以黄金和盐致富的马里帝国，以及英法之间的百年战争。有几道题从不同角度考同一事件。"
+      ],
+      "covers": [
+        "1215年《大宪章》：约翰王、兰尼米德与英格兰",
+        "成吉思汗的蒙古帝国与曼萨·穆萨的马里帝国",
+        "意大利与文艺复兴、1517年的马丁·路德，以及14世纪的黑死病",
+        "1066年黑斯廷斯战役、英法百年战争与1453年的君士坦丁堡",
+        "636年雅尔穆克战役与拉希敦哈里发国；1618年起新教与天主教之间的三十年战争"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "测验覆盖哪段时间？",
+          "题目从636年一直到1648年，多数集中在11至17世纪。包括1215年的《大宪章》、1066年的黑斯廷斯战役、1337至1453年的百年战争，以及1618至1648年的三十年战争。"
+        ],
+        [
+          "需要背下所有年份吗？",
+          "不需要。每题都用清晰的中文写成，选项也很短。像1066或1453这样的年份都给了足够上下文，即使你对年份没有把握，也能推理出答案。"
+        ],
+        [
+          "为什么有两道关于《大宪章》的题？",
+          "因为同一事件可以从不同角度考：谁签署、在哪里达成、确立了什么原则。知道国王的名字并不等于知道国家，所以测验两边都问。"
+        ],
+        [
+          "只考英格兰和西欧吗？",
+          "不是。除了英格兰和法国，题目还涉及蒙古帝国、西非的马里帝国、拜占庭帝国和拉希敦哈里发国。把这些地区并排来看，而不是当成彼此割裂的故事，正是趣味之一。"
+        ]
+      ],
+      "title": "中世纪历史测验 — {n} 道题附答案",
+      "desc": "{n} 道中世纪史题：大宪章、成吉思汗、黑死病、文艺复兴等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "歴史クイズ",
+      "crumb": "中世史",
+      "h1": "中世史クイズ",
+      "intro": [
+        "中世は決して一つの物語ではありません。ローマの終わりから近世の入口まで、教皇と王は法の在り方を争い、草原の騎馬民はハンガリーから朝鮮半島まで帝国を結び、ドイツの修道士の抗議がラテン・キリスト教世界を分裂させました。この十五問のクイズは、マグナ・カルタとモンゴル帝国から百年戦争まで、そうした世紀を旅しながら、誰が支配し、誰が立ち上がり、どの年号が今なお地図を形づくるのかを問います。",
+        "同じ出来事を二つの角度から問う問題もあります。1215年に調印されたマグナ・カルタと、それが生まれた国。1618年に始まった三十年戦争と、その背後の宗教対立。さらに大陸を越える問題も。マンサ・ムーサのマリ帝国、636年のヤルムークの戦いの正統カリフ国、1453年にメフメト二世へ落ちたコンスタンティノープル、そしてチンギス・ハンが築いたモンゴル帝国です。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、再挑戦も無制限。一度目は点数を確かめ、二度目は年号を覚えるために。学校で学んだ人も映画で知った人も、丁寧に読むことと、ある世紀が次の世紀へどうつながるかを感じる力が点数に表れます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は七世紀から十七世紀にわたり、政治の転換点と、それを支えた制度や思想を組み合わせています。ラニーミードで調印された王の特許状からコンスタンティノープルの陥落へ、黒死病から宗教改革へと進みます。",
+        "もう一つの軸は国境を越えた権力です。史上最大の連続した陸上帝国となったモンゴル帝国、マンサ・ムーサのもと金と塩で富んだマリ帝国、イングランドとフランスの百年戦争。同じ出来事を別の角度から問う問題も複数あります。"
+      ],
+      "covers": [
+        "1215年のマグナ・カルタ：ジョン王、ラニーミード、イングランド",
+        "チンギス・ハンのモンゴル帝国とマンサ・ムーサのマリ帝国",
+        "イタリアとルネサンス、1517年のマルティン・ルター、14世紀の黒死病",
+        "1066年のヘイスティングズの戦い、英仏百年戦争、1453年のコンスタンティノープル",
+        "636年のヤルムークの戦いと正統カリフ国、1618年から続くプロテスタントとカトリックの三十年戦争"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "クイズが扱う時代はいつからいつまでですか？",
+          "出題は636年から1648年までで、多くは11世紀から17世紀に含まれます。1215年のマグナ・カルタ、1066年のヘイスティングズの戦い、1337年から1453年の百年戦争、1618年から1648年の三十年戦争などが登場します。"
+        ],
+        [
+          "年号をすべて暗記している必要がありますか？",
+          "いいえ。各問題は平易な日本語で書かれ、選択肢も短いです。1066年や1453年といった年号には十分な文脈が添えられているので、年を確信していなくても答えにたどり着けます。"
+        ],
+        [
+          "なぜマグナ・カルタの問題が二つあるのですか？",
+          "同じ出来事を複数の角度から確かめられるからです。誰が調印したか、どこで取り決められたか、どんな原理を定めたか。王の名を知っていても国名はすぐには出てこないため、両方を問うています。"
+        ],
+        [
+          "イングランドと西ヨーロッパだけの問題ですか？",
+          "いいえ。イングランドやフランスに加え、モンゴル帝国、西アフリカのマリ帝国、ビザンツ帝国、正統カリフ国も登場します。これらの地域を別々の物語としてではなく、並べて見る面白さが狙いの一つです。"
+        ]
+      ],
+      "title": "中世史クイズ — {n}問・解答付き",
+      "desc": "マグナ・カルタ、チンギス・ハン、黒死病、ルネサンスなど中世史の{n}問。すべて解説付き。"
+    }
+  }
+}

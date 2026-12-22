@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-site="memory">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F4F5F9">
+  <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#12131F');}}catch(e){}})();</script>
+  <title>网络安全测验 — 15 道题附答案</title>
+  <meta name="description" content="15 道网络安全题：防火墙、钓鱼邮件、HTTPS与TLS、哈希校验、AES与暗网，每题附解析。">
+  <link rel="canonical" href="https://www.memoryduel.com/zh/quiz/security/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MemoryDuel">
+  <meta property="og:url" content="https://www.memoryduel.com/zh/quiz/security/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="网络安全测验 — 15 道题附答案">
+  <meta property="og:description" content="15 道网络安全题：防火墙、钓鱼邮件、HTTPS与TLS、哈希校验、AES与暗网，每题附解析。">
+  <meta property="og:image" content="https://www.memoryduel.com/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="网络安全测验 — 15 道题附答案">
+  <meta name="twitter:description" content="15 道网络安全题：防火墙、钓鱼邮件、HTTPS与TLS、哈希校验、AES与暗网，每题附解析。">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/security/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/security/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/security/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/security/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/security/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/security/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/security/">
+  <link rel="stylesheet" href="/shared/tokens.css?v=v3">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Quiz","name":"网络安全测验","description":"15 道网络安全题：防火墙、钓鱼邮件、HTTPS与TLS、哈希校验、AES与暗网，每题附解析。","url":"https://www.memoryduel.com/zh/quiz/security/","inLanguage":"zh","about":{"@type":"Thing","name":"安全"},"isPartOf":{"@type":"WebSite","name":"MemoryDuel","url":"https://www.memoryduel.com/"},"numberOfQuestions":15,"educationalUse":"自我测评"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://www.memoryduel.com/zh/"},{"@type":"ListItem","position":2,"name":"专题测验","item":"https://www.memoryduel.com/zh/quiz/"},{"@type":"ListItem","position":3,"name":"网络安全测验","item":"https://www.memoryduel.com/zh/quiz/security/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"需要技术基础吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。所有题目都是选择题，并用平实的描述：防火墙被解释为流量过滤器，钓鱼是来自可信机构的假消息，哈希则是数据固定长度的“指纹”。"}},{"@type":"Question","name":"为什么有些主题出现两次？","acceptedAnswer":{"@type":"Answer","text":"因为测验既考辨认也考定义。防火墙以功能、目的和定义三种问法出现；钓鱼一次作例子、一次作描述；HTTPS 则通过挂锁、名称和 TLS/SSL 协议来检验。"}},{"@type":"Question","name":"这是关于黑客攻击工具的吗？","acceptedAnswer":{"@type":"Answer","text":"不是。内容停留在防御概念：拦截流量、识别钓鱼、加密连接、校验完整性，以及理解 Tor 这类匿名软件。这里没有任何攻击系统的操作方法。"}},{"@type":"Question","name":"可以反复玩吗？","acceptedAnswer":{"@type":"Answer","text":"可以。答案顺序固定，保证测验可复现，但你想重玩多少次都行。下方答案会给出每题的正确选项和一行解析。"}}]}]}</script>
+<link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
+  <link rel="stylesheet" href="/css/consent-md.css?v=md1">
+  <script src="/shared/analytics.js?v=ph0-1" defer></script>
+<link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
+</head>
+<body>
+<nav class="qz-nav">
+  <a class="qz-logo" href="/zh/"><span class="mk"></span>MemoryDuel</a>
+  <span class="sp"></span>
+  <a class="qz-navlink" href="/zh/quiz/">全部测验</a>
+</nav>
+<main class="qz-wrap">
+  <p class="qz-crumb"><a href="/zh/">首页</a> / <a href="/zh/quiz/">专题测验</a> / 网络安全</p>
+  <header class="qz-hero">
+    <p class="qz-eyebrow">科技测验</p>
+    <h1>网络安全测验</h1>
+    <p class="qz-lead">信息安全大多是一组清晰的想法，只是名字有点陌生。防火墙不是墙，而是一套管理流量的规则；钓鱼不是病毒，而是邮件里的一句谎话；HTTPS 是那把小小的锁，说明这段对话被加密过。这份测验把这些问题一条条理清，每次只问一个短问题。</p>
+    <p class="qz-lead">有些题考词汇：HTTPS 里的 H 代表什么，OAuth 的 O 是什么意思，WPA2 为什么用 AES。另一些题考辨认：会在机器之间自我复制的蠕虫、冒充银行索要密码的假消息、能看出数据是否被改动的哈希，以及必须通过 Tor 才能打开的暗网页面。有几道题回到防火墙，从两个角度打量它。</p>
+    <p class="qz-lead">每题都配一句平实的解析，完整答案就在游戏下方。无需账号、没有计时、不限尝试：先答一遍看分数，再答到能分清病毒与蠕虫、HTTPS 与 TLS 的区别为止。这些题都不需要实验室或特殊软件，只需要仔细阅读的习惯。</p>
+    <ul class="qz-stats"><li>15 道题</li><li>每题附解析</li></ul>
+    <ul class="qz-jump">
+    <li><a href="#play">开始作答</a></li>
+    <li><a href="#answers">答案与解析</a></li>
+    <li><a href="#covers">涵盖内容</a></li>
+    <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </header>
+  <section class="qz-card" id="play">
+    <h2>开始作答</h2>
+    <p class="qz-note">点击选项即可查看解析；也可以按数字键或 A–D 作答。</p>
+    <div id="qz-app"><p class="qz-note">交互版需要启用 JavaScript；完整答案与解析就在下方。</p></div>
+  </section>
+  <section class="qz-card" id="answers">
+    <h2>答案与解析</h2>
+    <p class="qz-note">全部 15 道题的正确选项与解析。</p>
+    <ol class="qz-key">
+      <li>
+        <p class="qz-kq">防火墙的主要功能是什么？</p>
+        <p class="qz-ka">答案： <b>防止未经授权访问专用网络或从专用网络访问外部</b></p>
+        <p class="qz-ke">防火墙在受信任的网络和不受信任的网络（如互联网）之间充当屏障，监控和控制进出流量。</p>
+      </li>
+      <li>
+        <p class="qz-kq">防火墙的主要目的是什么？</p>
+        <p class="qz-ka">答案： <b>阻止未经授权的网络流量</b></p>
+        <p class="qz-ke">防火墙监控和控制入站/出站流量，阻止未经授权的访问。</p>
+      </li>
+      <li>
+        <p class="qz-kq">以下哪项是计算机病毒的一种类型？</p>
+        <p class="qz-ka">答案： <b>蠕虫</b></p>
+        <p class="qz-ke">蠕虫是一种独立的恶意软件程序，通过自我复制来传播到其他计算机。</p>
+      </li>
+      <li>
+        <p class="qz-kq">以下哪项是“网络钓鱼”的常见例子？</p>
+        <p class="qz-ka">答案： <b>一封冒充银行的邮件，要求你提供密码</b></p>
+        <p class="qz-ke">网络钓鱼是一种网络攻击，诈骗者发送欺诈性信息（通常是电子邮件），冒充知名机构，诱骗人们泄露密码或信用卡号等敏感信息。</p>
+      </li>
+      <li>
+        <p class="qz-kq">损坏计算机的恶意软件程序的常用术语是什么？</p>
+        <p class="qz-ka">答案： <b>病毒（Virus）</b></p>
+        <p class="qz-ke">计算机病毒是一种恶意软件，当被执行时，它通过修改其他计算机程序并插入自己的代码来进行自我复制。</p>
+      </li>
+      <li>
+        <p class="qz-kq">以下哪项是用于保护网页浏览最常用的协议（在浏览器中以锁形图标表示）？</p>
+        <p class="qz-ka">答案： <b>HTTPS</b></p>
+        <p class="qz-ke">HTTPS（HTTP 安全协议）对网络浏览器和服务器之间的通信进行加密，从而提供安全性和隐私保护。</p>
+      </li>
+      <li>
+        <p class="qz-kq">能够自我复制并传播到其他计算机、通常会造成损害的计算机程序被称为什么？</p>
+        <p class="qz-ka">答案： <b>病毒</b></p>
+        <p class="qz-ke">计算机病毒是一种恶意程序，通过将自己附加到文件或程序上并进行复制来传播。</p>
+      </li>
+      <li>
+        <p class="qz-kq">主要通过 'https://' 表示、用于在互联网上安全传输数据的协议是哪一个？</p>
+        <p class="qz-ka">答案： <b>TLS/SSL</b></p>
+        <p class="qz-ke">HTTPS 使用 TLS（传输层安全协议）或其前身 SSL 来加密浏览器与服务器之间的通信。</p>
+      </li>
+      <li>
+        <p class="qz-kq">哪种技术使用固定大小的哈希值来验证数据的完整性？</p>
+        <p class="qz-ka">答案： <b>哈希</b></p>
+        <p class="qz-ke">哈希生成一个确定性的固定大小摘要，可以检测原始数据的任何更改。</p>
+      </li>
+      <li>
+        <p class="qz-kq">计算机安全中的“防火墙”是什么？</p>
+        <p class="qz-ka">答案： <b>监控和控制网络流量的系统</b></p>
+        <p class="qz-ke">防火墙监控进出的网络流量，并根据安全规则阻止未经授权的访问。</p>
+      </li>
+      <li>
+        <p class="qz-kq">'HTTPS'中的'H'代表什么？</p>
+        <p class="qz-ka">答案： <b>超文本</b></p>
+        <p class="qz-ke">HTTPS代表超文本传输安全协议。其中的'S'表示用户浏览器与网站之间的通信是使用SSL/TLS加密的。</p>
+      </li>
+      <li>
+        <p class="qz-kq">以下哪项最能描述'网络钓鱼'？</p>
+        <p class="qz-ka">答案： <b>一种窃取凭据的社会工程学攻击</b></p>
+        <p class="qz-ke">网络钓鱼是一种社会工程学攻击，攻击者冒充可信实体来诱骗用户泄露敏感信息。</p>
+      </li>
+      <li>
+        <p class="qz-kq">'OAuth'中的'O'代表什么？</p>
+        <p class="qz-ka">答案： <b>开放</b></p>
+        <p class="qz-ke">OAuth（开放授权）是一种开放的访问委托标准，通常用于让互联网用户在不泄露密码的情况下，授权网站或应用访问其在其他网站上的信息。</p>
+      </li>
+      <li>
+        <p class="qz-kq">哪种加密标准常用于保护 Wi-Fi 网络（WPA2）？</p>
+        <p class="qz-ka">答案： <b>AES</b></p>
+        <p class="qz-ke">WPA2 使用 AES（高级加密标准）来保护无线网络流量。</p>
+      </li>
+      <li>
+        <p class="qz-kq">以下哪项被认为是“暗网”的特征？</p>
+        <p class="qz-ka">答案： <b>需要 Tor 等特殊软件才能访问</b></p>
+        <p class="qz-ke">暗网是互联网的一部分，需要 Tor 等特殊软件才能访问，并且旨在匿名化用户活动。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="qz-card" id="covers">
+    <h2>本测验涵盖内容</h2>
+    <p class="qz-note">题目从网络防御一路走到日常上网安全：防火墙过滤什么、按类型划分的恶意软件、安全连接背后的锁与协议、用哈希验证数据完整性，以及暗网的匿名工具。</p>
+    <p class="qz-note">有些概念会用不同说法出现两次。防火墙分别按功能、目的和定义来问；钓鱼一次作为例子、一次作为描述；HTTPS 则从锁形标志、字母含义和底层的 TLS/SSL 三层来考。</p>
+    <ul class="qz-covers">
+      <li>防火墙：按规则过滤流量、阻挡未授权访问、监控进出网络的内容</li>
+      <li>恶意软件与社工：病毒、自我复制的蠕虫，以及冒充银行的钓鱼邮件</li>
+      <li>安全浏览：HTTPS 与挂锁图标、名称里的 HyperText，以及底层的 TLS/SSL 加密</li>
+      <li>完整性与无线网络：用固定长度的哈希值发现被改动的数据，以及 WPA2 中的 AES</li>
+      <li>协议与隐私：OAuth 里的“Open”，以及访问暗网所需的 Tor 软件</li>
+    </ul>
+  </section>
+
+  <section class="qz-card" id="faq">
+    <h2>常见问题</h2>
+    <dl class="qz-faq">
+      <dt>需要技术基础吗？</dt>
+      <dd>不需要。所有题目都是选择题，并用平实的描述：防火墙被解释为流量过滤器，钓鱼是来自可信机构的假消息，哈希则是数据固定长度的“指纹”。</dd>
+      <dt>为什么有些主题出现两次？</dt>
+      <dd>因为测验既考辨认也考定义。防火墙以功能、目的和定义三种问法出现；钓鱼一次作例子、一次作描述；HTTPS 则通过挂锁、名称和 TLS/SSL 协议来检验。</dd>
+      <dt>这是关于黑客攻击工具的吗？</dt>
+      <dd>不是。内容停留在防御概念：拦截流量、识别钓鱼、加密连接、校验完整性，以及理解 Tor 这类匿名软件。这里没有任何攻击系统的操作方法。</dd>
+      <dt>可以反复玩吗？</dt>
+      <dd>可以。答案顺序固定，保证测验可复现，但你想重玩多少次都行。下方答案会给出每题的正确选项和一行解析。</dd>
+    </dl>
+  </section>
+  <section class="qz-card">
+    <h2>继续挑战</h2>
+    <div class="qz-actions">
+      <a class="qz-btn" href="/zh/games/knowledge-duel/lobby/">来一局实时知识对决</a>
+      <a class="qz-btn ghost" href="/zh/quiz/">浏览全部测验</a>
+    </div>
+  </section>
+  <p class="qz-meta">最后更新：2026-12-22 · 共 15 题，全部附解析。</p>
+</main>
+<footer class="qz-foot">
+  MemoryDuel · <a href="/zh/">首页</a> · <a href="/zh/quiz/">专题测验</a> · <a href="/zh/daily/">每日挑战</a> · <a href="/zh/about/">关于我们</a>
+</footer>
+<script type="application/json" id="qz-data">{"t":"安全","q":[["防火墙的主要功能是什么？",["防止未经授权访问专用网络或从专用网络访问外部","提高互联网连接速度","存储网站数据以加快加载速度","为网站加密密码"],0,"防火墙在受信任的网络和不受信任的网络（如互联网）之间充当屏障，监控和控制进出流量。"],["防火墙的主要目的是什么？",["加快网络速度","压缩文件","阻止未经授权的网络流量","管理电子邮件"],2,"防火墙监控和控制入站/出站流量，阻止未经授权的访问。"],["以下哪项是计算机病毒的一种类型？",["蠕虫","笔记本电脑","浏览器","防火墙"],0,"蠕虫是一种独立的恶意软件程序，通过自我复制来传播到其他计算机。"],["以下哪项是“网络钓鱼”的常见例子？",["一封冒充银行的邮件，要求你提供密码","因积尘导致的电脑过热","因软件漏洞导致的视频游戏崩溃","因网络拥堵导致的网速缓慢"],0,"网络钓鱼是一种网络攻击，诈骗者发送欺诈性信息（通常是电子邮件），冒充知名机构，诱骗人们泄露密码或信用卡号等敏感信息。"],["损坏计算机的恶意软件程序的常用术语是什么？",["Cookie（小甜饼）","病毒（Virus）","防火墙（Firewall）","缓存（Cache）"],1,"计算机病毒是一种恶意软件，当被执行时，它通过修改其他计算机程序并插入自己的代码来进行自我复制。"],["以下哪项是用于保护网页浏览最常用的协议（在浏览器中以锁形图标表示）？",["HTTP","FTP","HTTPS","SMTP"],2,"HTTPS（HTTP 安全协议）对网络浏览器和服务器之间的通信进行加密，从而提供安全性和隐私保护。"],["能够自我复制并传播到其他计算机、通常会造成损害的计算机程序被称为什么？",["Cookie","病毒","缓存","防火墙"],1,"计算机病毒是一种恶意程序，通过将自己附加到文件或程序上并进行复制来传播。"],["主要通过 'https://' 表示、用于在互联网上安全传输数据的协议是哪一个？",["FTP","HTTP","SSH","TLS/SSL"],3,"HTTPS 使用 TLS（传输层安全协议）或其前身 SSL 来加密浏览器与服务器之间的通信。"],["哪种技术使用固定大小的哈希值来验证数据的完整性？",["加密","冗余","哈希","压缩"],2,"哈希生成一个确定性的固定大小摘要，可以检测原始数据的任何更改。"],["计算机安全中的“防火墙”是什么？",["监控和控制网络流量的系统","服务器周围的物理屏障","一种杀毒软件","一种加密算法"],0,"防火墙监控进出的网络流量，并根据安全规则阻止未经授权的访问。"],["'HTTPS'中的'H'代表什么？",["超文本","高科技","主机","硬件"],0,"HTTPS代表超文本传输安全协议。其中的'S'表示用户浏览器与网站之间的通信是使用SSL/TLS加密的。"],["以下哪项最能描述'网络钓鱼'？",["一种加快下载速度的技术","一种数据加密方法","一种窃取凭据的社会工程学攻击","一种压缩图像的方法"],2,"网络钓鱼是一种社会工程学攻击，攻击者冒充可信实体来诱骗用户泄露敏感信息。"],["'OAuth'中的'O'代表什么？",["开放","在线","优化","开源"],0,"OAuth（开放授权）是一种开放的访问委托标准，通常用于让互联网用户在不泄露密码的情况下，授权网站或应用访问其在其他网站上的信息。"],["哪种加密标准常用于保护 Wi-Fi 网络（WPA2）？",["AES","RSA","MD5","SHA-1"],0,"WPA2 使用 AES（高级加密标准）来保护无线网络流量。"],["以下哪项被认为是“暗网”的特征？",["需要 Chrome 等常规浏览器","被 Google 索引以供搜索","需要 Tor 等特殊软件才能访问","仅用于合法购物"],2,"暗网是互联网的一部分，需要 Tor 等特殊软件才能访问，并且旨在匿名化用户活动。"]]}</script>
+<script src="/quiz/quiz.js?v=qz2" defer></script>
+</body>
+</html>

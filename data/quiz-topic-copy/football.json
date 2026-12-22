@@ -1,0 +1,263 @@
+{
+  "slug": "football",
+  "copy": {
+    "en": {
+      "eyebrow": "Sports quiz",
+      "crumb": "Football",
+      "h1": "Football Quiz: Teams, Legends and World Cup History",
+      "intro": [
+        "Football — the game most of the world calls football, and some of it calls soccer — needs very little to start: a round ball, two goals and eleven players a side. This quiz begins with that simple picture, stays close to it for a while, and then follows the sport into its record books, its nicknames and its great tournaments.",
+        "Some questions are about the men's game: Brazil is the only nation to have appeared at every FIFA World Cup since 1930, Germany has won more European Championships than anyone, and Just Fontaine's 13 goals at the 1958 World Cup remain the mark for a single tournament. Others turn to the women's game, where the United States has four World Cup titles, or to individual awards, where Brazil leads again with the most Ballon d'Or winners.",
+        "Every question carries a short explanation and the full answer key sits below the game. No registration, no timer and no limit on attempts: play through once for the score, then again for the context. Several questions can be answered from general knowledge of the sport alone, so you do not need to be a statistician to do well, and a careful read of each prompt is usually enough."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions range from the rules of the game to the history of its competitions. One group checks basic facts — how many players, what a goal is, which sport is played mainly with the feet — while another asks about nicknames such as La Furia Roja, which belongs to Spain, and about the phrase 'the king of sports'.",
+        "A third group works in records: Brazil's nine Olympic gold medals in men's football, the two host nations who have staged the World Cup twice, Cameroon's first quarter-final in 1990, and the individual marks set by Cristiano Ronaldo and Just Fontaine. The overall picture is a sport measured both by team trophies and by single careers."
+      ],
+      "covers": [
+        "The basics: eleven players per side, a goal scored when the ball crosses the line, a round ball played with the feet",
+        "Nicknames and reputation: Spain as La Furia Roja and football as 'the king of sports'",
+        "World Cup history: Brazil at every tournament since 1930, and Mexico and Brazil as two-time hosts",
+        "Records: Cristiano Ronaldo's international goals, Just Fontaine's 13 in 1958, the USA's four Women's World Cup titles",
+        "Continental and individual honours: Germany's three Euros titles, Brazil's nine Olympic golds and most Ballon d'Or winners"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz about American football?",
+          "No. The questions use 'football (soccer)' and describe the game as a round ball played mainly with the feet, eleven players a side, with the FIFA World Cup and the Ballon d'Or as its reference points."
+        ],
+        [
+          "Which country has played at every FIFA World Cup?",
+          "Brazil, the only national team to have appeared at every tournament since the competition began in 1930. Brazil is also the leader in men's Olympic football gold medals and in Ballon d'Or winners."
+        ],
+        [
+          "Who has scored the most goals in men's international football?",
+          "Cristiano Ronaldo of Portugal, who has passed the previous record held by Ali Daei. For a single World Cup tournament, the record is Just Fontaine's 13 goals at the 1958 edition."
+        ],
+        [
+          "Why are there questions about the United States and Cameroon?",
+          "Because the quiz covers the women's game and World Cup history as well as current stars. The United States has won the FIFA Women's World Cup four times, and Cameroon first reached the quarter-finals in 1990."
+        ]
+      ],
+      "title": "Football Quiz: Teams, Legends and World Cup History — {n} Questions with Answers",
+      "desc": "A {n}-question football quiz: eleven-a-side basics, La Furia Roja, Brazil's World Cup record, Just Fontaine and Cristiano Ronaldo. Answers explained."
+    },
+    "de": {
+      "eyebrow": "Sportquiz",
+      "crumb": "Fußball",
+      "h1": "Fußball-Quiz: Teams, Legenden und WM-Geschichte",
+      "intro": [
+        "Fußball braucht wenig, um zu beginnen: einen runden Ball, zwei Tore und elf Spieler pro Mannschaft. Dieses Quiz startet bei diesem einfachen Bild und folgt dem Sport dann in seine Rekordbücher, seine Spitznamen und seine großen Turniere.",
+        "Einige Fragen betreffen den Männerfußball: Brasilien ist die einzige Nation, die seit 1930 bei jeder Weltmeisterschaft dabei war, Deutschland hat mehr Europameistertitel als jedes andere Land, und Just Fontaines 13 Tore bei der WM 1958 sind bis heute der Bestwert für ein einzelnes Turnier. Andere fragen nach dem Frauenfußball, in dem die USA vier WM-Titel haben, oder nach persönlichen Auszeichnungen, bei denen mit den meisten Ballon-d'Or-Gewinnern wieder Brasilien vorn liegt.",
+        "Jede Frage kommt mit einer kurzen Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Zeitmessung, keine Begrenzung der Versuche — einmal durchspielen für die Punkte, noch einmal für den Zusammenhang. Mehrere Fragen lassen sich allein mit Allgemeinwissen über den Sport beantworten, Sie müssen also kein Statistiker sein."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen reichen von den Regeln bis zur Geschichte der Wettbewerbe. Eine Gruppe prüft Grundlagen — wie viele Spieler, was ein Tor ist, welche Sportart vor allem mit den Füßen gespielt wird —, eine andere fragt nach Spitznamen wie La Furia Roja für Spanien und nach dem Ausdruck „König der Sportarten“.",
+        "Eine dritte Gruppe arbeitet mit Rekorden: Brasiliens neun olympische Goldmedaillen im Männerfußball, die beiden Gastgeberländer mit zwei Weltmeisterschaften, Kameruns erstes Viertelfinale 1990 und die persönlichen Bestmarken von Cristiano Ronaldo und Just Fontaine. Insgesamt zeigt das Quiz einen Sport, der sich sowohl in Mannschaftspokalen als auch in einzelnen Karrieren messen lässt."
+      ],
+      "covers": [
+        "Die Grundlagen: elf Spieler pro Team, ein Tor beim Überqueren der Linie, ein runder Ball am Fuß",
+        "Spitznamen und Ruf: Spanien als La Furia Roja und Fußball als „König der Sportarten“",
+        "WM-Geschichte: Brasilien bei jedem Turnier seit 1930, Mexiko und Brasilien als zweimalige Gastgeber",
+        "Rekorde: Cristiano Ronaldos Länderspieltore, Just Fontaines 13 bei der WM 1958, vier WM-Titel der USA",
+        "Kontinentale und persönliche Ehren: Deutschlands drei EM-Titel, Brasiliens neun Olympiasiege und die meisten Ballon-d'Or-Gewinner"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es hier um American Football?",
+          "Nein. Die Fragen sprechen von „football (soccer)“, beschreiben einen runden Ball, der vor allem mit den Füßen gespielt wird, elf Spieler pro Team und nennen die FIFA-Weltmeisterschaft und den Ballon d'Or als Bezug."
+        ],
+        [
+          "Welches Land war bei jeder FIFA-Weltmeisterschaft dabei?",
+          "Brasilien, die einzige Nationalmannschaft, die seit dem Start 1930 bei jedem Turnier antrat. Brasilien führt zudem bei den olympischen Goldmedaillen im Männerfußball und bei den Ballon-d'Or-Gewinnern."
+        ],
+        [
+          "Wer hat die meisten Tore in der Männer-Nationalmannschaft erzielt?",
+          "Cristiano Ronaldo aus Portugal, der den früheren Rekord von Ali Daei überboten hat. Für ein einzelnes WM-Turnier liegt der Rekord bei Just Fontaines 13 Toren von 1958."
+        ],
+        [
+          "Warum kommen die USA und Kamerun vor?",
+          "Weil das Quiz neben aktuellen Stars auch Frauenfußball und WM-Geschichte behandelt. Die USA haben die Frauen-WM viermal gewonnen, und Kamerun erreichte 1990 erstmals das Viertelfinale."
+        ]
+      ],
+      "title": "Fußball-Quiz: Teams, Legenden und WM-Geschichte — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Fußball: Elf gegen Elf, La Furia Roja, Brasiliens WM-Rekord, Just Fontaine und Cristiano Ronaldo. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de deportes",
+      "crumb": "Fútbol",
+      "h1": "Quiz de fútbol: selecciones, leyendas e historia del Mundial",
+      "intro": [
+        "El fútbol necesita muy poco para empezar: un balón redondo, dos porterías y once jugadores por equipo. Este quiz arranca con esa imagen sencilla y luego sigue al deporte hasta sus libros de récords, sus apodos y sus grandes torneos.",
+        "Algunas preguntas tratan del fútbol masculino: Brasil es la única nación que ha estado en todos los Mundiales desde 1930, Alemania tiene más títulos de la Eurocopa que nadie y los 13 goles de Just Fontaine en el Mundial de 1958 siguen siendo la marca de un solo torneo. Otras miran al fútbol femenino, donde Estados Unidos suma cuatro títulos mundiales, o a los premios individuales, donde Brasil vuelve a liderar con más ganadores del Balón de Oro.",
+        "Cada pregunta lleva una explicación breve y el solucionario completo está debajo del juego. Sin registro, sin cronómetro y sin límite de intentos: juega una vez por la puntuación y otra por el contexto. Varias respuestas salen solo con cultura general del deporte, así que no hace falta ser estadístico para hacerlo bien."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van de las reglas a la historia de las competiciones. Un grupo repasa lo básico —cuántos jugadores, qué es un gol, qué deporte se juega sobre todo con los pies—; otro pregunta por apodos como La Furia Roja, que es de España, y por la expresión «el rey de los deportes».",
+        "Un tercer grupo trabaja con récords: las nueve medallas de oro olímpicas de Brasil en fútbol masculino, los dos países que han albergado dos Mundiales, los primeros cuartos de final de Camerún en 1990 y las marcas individuales de Cristiano Ronaldo y Just Fontaine. En conjunto, un deporte que se mide tanto en trofeos de equipo como en carreras individuales."
+      ],
+      "covers": [
+        "Lo básico: once jugadores por bando, gol cuando el balón cruza la línea, balón redondo jugado con los pies",
+        "Apodos y fama: España como La Furia Roja y el fútbol como «el rey de los deportes»",
+        "Historia de los Mundiales: Brasil en todos los torneos desde 1930, México y Brasil como anfitriones en dos ocasiones",
+        "Récords: los goles internacionales de Cristiano Ronaldo, los 13 de Just Fontaine en 1958, los cuatro Mundiales femeninos de EE. UU.",
+        "Honores continentales e individuales: tres Eurocopas de Alemania, nueve oros olímpicos de Brasil y más ganadores del Balón de Oro"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Este quiz trata de fútbol americano?",
+          "No. Las preguntas dicen «football (soccer)», describen un balón redondo que se juega sobre todo con los pies, once jugadores por equipo, y citan la Copa Mundial de la FIFA y el Balón de Oro como referencia."
+        ],
+        [
+          "¿Qué país ha jugado todos los Mundiales de la FIFA?",
+          "Brasil, la única selección que ha participado en todos los torneos desde que empezaron en 1930. Brasil también lidera las medallas de oro olímpicas en fútbol masculino y los ganadores del Balón de Oro."
+        ],
+        [
+          "¿Quién ha marcado más goles con su selección masculina?",
+          "Cristiano Ronaldo, de Portugal, que superó el récord anterior de Ali Daei. En un solo Mundial, la marca es de Just Fontaine, con 13 goles en 1958."
+        ],
+        [
+          "¿Por qué aparecen Estados Unidos y Camerún?",
+          "Porque el quiz cubre el fútbol femenino y la historia de los Mundiales además de las estrellas actuales. Estados Unidos ha ganado cuatro veces el Mundial femenino y Camerún llegó por primera vez a cuartos en 1990."
+        ]
+      ],
+      "title": "Quiz de fútbol: selecciones, leyendas e historia del Mundial — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de fútbol: once contra once, La Furia Roja, el récord mundialista de Brasil, Just Fontaine y Cristiano Ronaldo."
+    },
+    "fr": {
+      "eyebrow": "Quiz sport",
+      "crumb": "Football",
+      "h1": "Quiz football : équipes, légendes et histoire de la Coupe du monde",
+      "intro": [
+        "Le football demande peu pour commencer : un ballon rond, deux buts et onze joueurs par équipe. Ce quiz part de cette image simple, puis suit le sport dans ses livres de records, ses surnoms et ses grands tournois.",
+        "Certaines questions portent sur le football masculin : le Brésil est la seule nation présente à toutes les Coupes du monde depuis 1930, l'Allemagne compte plus de titres européens que n'importe qui, et les 13 buts de Just Fontaine au Mondial 1958 restent la marque pour un seul tournoi. D'autres regardent le football féminin, où les États-Unis totalisent quatre titres mondiaux, ou les récompenses individuelles, où le Brésil domine encore avec le plus de Ballons d'or.",
+        "Chaque question est accompagnée d'une explication courte et le corrigé complet figure sous le jeu. Sans inscription, sans chrono, sans limite de tentatives : une partie pour le score, une autre pour le contexte. Plusieurs réponses se déduisent de la culture générale sportive, inutile donc d'être statisticien pour bien faire."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont des règles à l'histoire des compétitions. Un groupe vérifie les bases — nombre de joueurs, ce qu'est un but, quel sport se joue surtout avec les pieds —, un autre interroge les surnoms comme La Furia Roja, celui de l'Espagne, et l'expression « roi des sports ».",
+        "Un troisième groupe travaille sur les records : les neuf médailles d'or olympiques du Brésil en football masculin, les deux pays qui ont accueilli deux Coupes du monde, le premier quart de finale du Cameroun en 1990 et les marques individuelles de Cristiano Ronaldo et de Just Fontaine. Au total, un sport qui se mesure autant en trophées d'équipe qu'en carrières."
+      ],
+      "covers": [
+        "Les bases : onze joueurs par équipe, un but quand le ballon franchit la ligne, un ballon rond joué avec les pieds",
+        "Surnoms et réputation : l'Espagne en La Furia Roja et le football comme « roi des sports »",
+        "Histoire de la Coupe du monde : le Brésil à tous les tournois depuis 1930, le Mexique et le Brésil hôtes à deux reprises",
+        "Records : les buts internationaux de Cristiano Ronaldo, les 13 de Just Fontaine en 1958, les quatre Mondiaux féminins des États-Unis",
+        "Honneurs continentaux et individuels : trois Euros pour l'Allemagne, neuf ors olympiques pour le Brésil, le plus de Ballons d'or"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "S'agit-il de football américain ?",
+          "Non. Les questions parlent de « football (soccer) », décrivent un ballon rond joué surtout avec les pieds, onze joueurs par équipe, et citent la Coupe du monde de la FIFA et le Ballon d'or comme repères."
+        ],
+        [
+          "Quel pays a participé à toutes les Coupes du monde ?",
+          "Le Brésil, seule sélection présente à chaque tournoi depuis le début en 1930. Le Brésil domine aussi les médailles d'or olympiques en football masculin et le nombre de Ballons d'or."
+        ],
+        [
+          "Qui a marqué le plus de buts en sélection masculine ?",
+          "Cristiano Ronaldo, du Portugal, qui a dépassé l'ancien record d'Ali Daei. Sur un seul Mondial, la marque appartient à Just Fontaine, avec 13 buts en 1958."
+        ],
+        [
+          "Pourquoi les États-Unis et le Cameroun apparaissent-ils ?",
+          "Parce que le quiz couvre le football féminin et l'histoire de la Coupe du monde autant que les stars actuelles. Les États-Unis ont gagné quatre fois le Mondial féminin et le Cameroun a atteint les quarts pour la première fois en 1990."
+        ]
+      ],
+      "title": "Quiz football : équipes, légendes et histoire de la Coupe du monde — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le football : onze contre onze, La Furia Roja, le record mondial du Brésil, Just Fontaine et Cristiano Ronaldo."
+    },
+    "zh": {
+      "eyebrow": "体育测验",
+      "crumb": "足球",
+      "h1": "足球测验：球队、传奇与世界杯历史",
+      "intro": [
+        "足球所需极少：一个圆球、两座球门、每边十一名球员。这份测验就从这幅简单的画面开始，然后跟着这项运动走进它的纪录册、绰号与大赛。",
+        "有些题讲男子足球：自 1930 年以来，巴西是唯一一届不落参加国际足联世界杯的球队；德国拿下的欧锦赛冠军最多；方丹在 1958 年世界杯上的 13 球至今仍是单届纪录。另一些题转向女足——美国已四次夺得世界杯——以及个人荣誉，巴西又以最多的金球奖得主排在前头。",
+        "每题都附简短解析，完整答案在游戏下方。不用注册、没有计时、不限重试——玩一遍看分数，再玩一遍看背景。有好几道题只靠这项运动的常识就能答出来，不必是数据专家。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从规则一路问到赛事历史。一组考基本常识——上场多少人、什么叫进球、哪项运动主要用脚踢球；另一组问绰号，比如属于西班牙的“红色狂怒”（La Furia Roja），以及“运动之王”这个说法。",
+        "第三组围绕纪录展开：巴西在男足奥运会的九枚金牌、两度举办世界杯的两个东道主、喀麦隆在 1990 年首次闯入八强，以及 C 罗与方丹留下的个人纪录。整体看，这项运动既用团队奖杯衡量，也用个人生涯衡量。"
+      ],
+      "covers": [
+        "基础常识：每边十一人、球越过球门线才算进球、用脚踢的圆球",
+        "绰号与名声：西班牙的“红色狂怒”，以及足球是“运动之王”",
+        "世界杯历史：1930 年以来届届参赛的巴西，两度办赛的墨西哥与巴西",
+        "纪录：C 罗的国家队进球、方丹 1958 年的 13 球、美国女足的四座世界杯",
+        "洲际与个人荣誉：德国三夺欧锦赛、巴西九枚奥运金牌、金球奖得主最多"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验考的是美式橄榄球吗？",
+          "不是。题目里写的是 football (soccer)，描述的是主要用脚踢的圆球、每边十一人，并以国际足联世界杯和金球奖作为参照。"
+        ],
+        [
+          "哪个国家参加了每一届世界杯？",
+          "巴西，自 1930 年赛事创办以来唯一每届都参赛的国家队。巴西同时也在男足奥运金牌数和金球奖得主数量上领先。"
+        ],
+        [
+          "男子国家队进球最多的是谁？",
+          "葡萄牙的 C 罗（Cristiano Ronaldo），他超过了阿里·代伊保持的旧纪录。单届世界杯的纪录则属于方丹，1958 年打入 13 球。"
+        ],
+        [
+          "为什么会有美国和喀麦隆的题目？",
+          "因为测验除了当红球星，也覆盖女足和世界杯历史。美国四次夺得女足世界杯，喀麦隆则在 1990 年首次打进八强。"
+        ]
+      ],
+      "title": "足球测验：球队、传奇与世界杯历史 — {n} 道题附答案",
+      "desc": "{n} 道足球题：十一人制常识、“红色狂怒”、巴西的世界杯纪录、方丹与 C 罗，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "スポーツクイズ",
+      "crumb": "サッカー",
+      "h1": "サッカークイズ：チーム・レジェンド・W杯史",
+      "intro": [
+        "サッカーは、丸いボール一つ、ゴール二つ、そして片側11人いれば始まります。このクイズはその素朴な光景から出発し、記録集、愛称、そして大きな大会へと歩みを進めます。",
+        "男子サッカーの問題では、1930年以降すべてのFIFAワールドカップに出場してきた唯一の国ブラジル、欧州選手権で最も多い優勝回数を誇るドイツ、そして1958年大会の13得点という1大会記録を持つジュスト・フォンテーヌが登場します。女子サッカーでは米国が4度の世界一、個人表彰ではブラジルが最多のバロンドール受賞者を出してトップに立っています。",
+        "すべての問題に短い解説が付き、完全な解答はゲームの下にあります。登録不要、タイマーなし、挑戦回数も無制限。一度目はスコアのために、二度目は背景のために。競技の常識だけで答えられる問題も多く、データの専門家でなくても十分に挑めます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はルールから大会の歴史へと広がります。基本を確かめる組では、出場人数、ゴールの条件、主に足で扱う球技は何か。別の組では、スペインを指す「ラ・フリア・ロハ」のような愛称や、「スポーツの王様」という言い方を尋ねます。",
+        "三つ目の組は記録を扱います。男子サッカーのオリンピック金メダル9個を誇るブラジル、ワールドカップを2度開催した二か国、1990年に初めて準々決勝へ進んだカメルーン、そしてクリスティアーノ・ロナウドとフォンテーヌの個人記録です。全体として、チームのタイトルと個人のキャリアの両方から測る構成です。"
+      ],
+      "covers": [
+        "基本：片側11人、ボールがラインを越えればゴール、足で扱う丸いボール",
+        "愛称と評価：スペインの「ラ・フリア・ロハ」、サッカーは「スポーツの王様」",
+        "ワールドカップの歴史：1930年以降皆勤のブラジル、2度の開催国メキシコとブラジル",
+        "記録：クリスティアーノ・ロナウドの代表得点、フォンテーヌの1958年13得点、米国の女子W杯4冠",
+        "大陸別・個人の栄誉：ドイツの欧州選手権3回、ブラジルの五輪金9個、バロンドール最多輩出"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "これはアメリカンフットボールのクイズですか？",
+          "いいえ。設問では「football (soccer)」と表記し、主に足で扱う丸いボール、片側11人という説明で、FIFAワールドカップとバロンドールを基準として挙げています。"
+        ],
+        [
+          "すべてのFIFAワールドカップに出場した国は？",
+          "ブラジルです。1930年の開始以来、毎回出場している唯一の代表チームです。男子五輪の金メダル数とバロンドール受賞者数でもブラジルが首位です。"
+        ],
+        [
+          "男子代表で最も多く得点した選手は？",
+          "ポルトガルのクリスティアーノ・ロナウドで、アリ・ダエイの従来の記録を上回りました。1大会の記録は、1958年に13得点を挙げたジュスト・フォンテーヌです。"
+        ],
+        [
+          "なぜ米国とカメルーンの問題があるの？",
+          "現在のスター選手だけでなく、女子サッカーとワールドカップの歴史も扱っているからです。米国は女子W杯を4度制し、カメルーンは1990年に初めて準々決勝へ進みました。"
+        ]
+      ],
+      "title": "サッカークイズ：チーム・レジェンド・W杯史 — {n}問・解答付き",
+      "desc": "11人制の基本、ラ・フリア・ロハ、ブラジルのW杯記録、フォンテーヌとC・ロナウドまで{n}問。すべて解説付き。"
+    }
+  }
+}

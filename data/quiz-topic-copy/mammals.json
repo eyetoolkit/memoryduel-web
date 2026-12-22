@@ -1,0 +1,263 @@
+{
+  "slug": "mammals",
+  "copy": {
+    "en": {
+      "eyebrow": "Animal quiz",
+      "crumb": "Mammals",
+      "h1": "Mammals Quiz",
+      "intro": [
+        "Ask someone to name a mammal and they will usually think of a lion or a dog, but the group is far stranger and wider than that. Whales and dolphins are mammals, bats fly, kangaroos carry their young in a pouch and a cheetah can hit 112 km/h in short bursts. This fifteen-question quiz tests that breadth, from the blue whale and the giraffe to the snow leopard and the Arctic fox, asking not only which animal is largest or fastest but what makes a mammal different.",
+        "Several questions test the same idea from more than one angle: two ask which animal is a marsupial, and the kangaroo is the answer both times, with its pouch as the giveaway. Others reward a sharper distinction — the giraffe is the tallest mammal, the blue whale the heaviest animal known to have lived, and the cheetah the fastest on land, while the humpback whale migrates some 8,000 km a year and the polar bear is the largest land carnivore.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. There is no sign-up, no timer and no limit on retries: play once for a score, then again to learn why a dolphin is not a fish and a bat is not a bird. The questions use common names and plain clues, so you can reason them out even if you have never studied zoology."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between oceans, mountains, forests and tundra. Marine mammals appear alongside land giants, and the recurring theme is adaptation: the blue whale's sheer mass, the humpback's annual migration, the snow leopard's high-altitude home and the Arctic fox's winter torpor.",
+        "A second group checks definitions. A dolphin breathes air and nurses its young, a bat achieves true sustained flight, and a kangaroo's pouch marks it as a marsupial. By asking both records and basic traits, the quiz tests whether you can separate what an animal looks like from what it actually is."
+      ],
+      "covers": [
+        "The blue whale as the largest animal, the humpback's 8,000 km migration and dolphins as marine mammals",
+        "Kangaroos and the marsupial pouch; bats as the only mammals capable of true flight",
+        "The giraffe as tallest, the cheetah at 112 km/h and the snow leopard above 6,000 m",
+        "The giant panda eating bamboo, the polar bear as largest land carnivore and the Arctic fox in torpor",
+        "Mammal traits: warm blood, live young, milk and hair — and why a dolphin is not a fish"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is a whale really a mammal?",
+          "Yes. Whales and dolphins are warm-blooded marine mammals that breathe air, give birth to live young and nurse them with milk. The quiz uses the blue whale for the heaviest animal and the humpback for the longest migration among mammals."
+        ],
+        [
+          "What is the difference between largest and tallest?",
+          "Largest refers to overall mass, which is why the blue whale wins; it can exceed 150 tons. Tallest refers to height, which belongs to the giraffe at roughly 5 to 6 meters. A reader who confuses the two will find the wrong answer waiting as an option."
+        ],
+        [
+          "Why do several questions repeat the kangaroo and the dolphin?",
+          "Because the quiz checks the same concept from different angles. Dolphin appears as an example of a mammal disguised among fish and as an animal that nurses its young; kangaroo appears in three questions about marsupials, always with the pouch as the marker."
+        ],
+        [
+          "Do I need to know scientific names?",
+          "No. All the animals are named in everyday language, and the clues are about diet, habitat, speed or body covering. If you know that a panda eats bamboo or that a bat flies, you already have what you need for those questions."
+        ]
+      ],
+      "title": "Mammals Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question mammals quiz: blue whale, cheetah, kangaroo, snow leopard, bat and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Tierquiz",
+      "crumb": "Säugetiere",
+      "h1": "Säugetier-Quiz",
+      "intro": [
+        "Fragt man jemanden nach einem Säugetier, denkt er meist an einen Löwen oder einen Hund, doch die Gruppe ist viel seltsamer und weiter. Wale und Delfine sind Säugetiere, Fledermäuse fliegen, Kängurus tragen ihre Jungen im Beutel, und ein Gepard erreicht in kurzen Sprints 112 km/h. Dieses Quiz mit fünfzehn Fragen prüft diese Bandbreite, vom Blauwal und der Giraffe bis zum Schneeleoparden und Polarfuchs, und fragt nicht nur, welches Tier das größte oder schnellste ist, sondern was ein Säugetier überhaupt ausmacht.",
+        "Mehrere Fragen prüfen denselben Gedanken aus verschiedenen Winkeln: Zwei fragen, welches Tier ein Beuteltier ist, und beide Male ist die Antwort das Känguru, wobei der Beutel den Hinweis gibt. Andere verlangen eine feinere Unterscheidung — die Giraffe ist das höchste Säugetier, der Blauwal das schwerste bekannte Tier, das je gelebt hat, und der Gepard das schnellste an Land, während der Buckelwal jährlich rund 8.000 km wandert und der Eisbär als größtes Landraubtier gilt.",
+        "Zu jeder Antwort gehört eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, noch einmal, um zu verstehen, warum ein Delfin kein Fisch und eine Fledermaus kein Vogel ist. Die Fragen nutzen geläufige Namen und einfache Hinweise, sodass Sie sie auch ohne Zoologiestudium herleiten können."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen bewegen sich zwischen Ozeanen, Gebirgen, Wäldern und Tundra. Meeressäuger stehen neben Landriesen, und das wiederkehrende Thema ist Anpassung: die schiere Masse des Blauwals, der jährliche Zug des Buckelwals, die Heimat des Schneeleoparden in großer Höhe und die Winterstarre des Polarfuchses.",
+        "Eine zweite Gruppe prüft Begriffe. Ein Delfin atmet Luft und säugt seine Jungen, eine Fledermaus beherrscht echten Dauernflug, und der Beutel kennzeichnet das Känguru als Beuteltier. Indem das Quiz sowohl Rekorde als auch Grundmerkmale abfragt, prüft es, ob Sie äußere Erscheinung und tatsächliche Zugehörigkeit trennen können."
+      ],
+      "covers": [
+        "Der Blauwal als größtes Tier, der Zug des Buckelwals über 8.000 km und Delfine als Meeressäuger",
+        "Kängurus und der Beutel; Fledermäuse als einzige Säugetiere mit echtem Dauernflug",
+        "Die Giraffe als höchstes Tier, der Gepard mit 112 km/h und der Schneeleopard über 6.000 m",
+        "Der Große Panda und sein Bambus, der Eisbär als größtes Landraubtier und der Polarfuchs in Starre",
+        "Merkmale der Säugetiere: warmblütig, lebende Jungen, Milch und Haar — und warum ein Delfin kein Fisch ist"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist ein Wal wirklich ein Säugetier?",
+          "Ja. Wale und Delfine sind warmblütige Meeressäuger, die Luft atmen, lebende Junge zur Welt bringen und sie mit Milch säugen. Das Quiz verwendet den Blauwal für das schwerste Tier und den Buckelwal für die längste Wanderung unter Säugetieren."
+        ],
+        [
+          "Was ist der Unterschied zwischen größtem und höchstem Tier?",
+          "Größt bezieht sich auf die Masse, deshalb gewinnt der Blauwal; er kann über 150 Tonnen erreichen. Höchst bezieht sich auf die Körperhöhe, und die gehört mit etwa fünf bis sechs Metern der Giraffe. Wer beide Begriffe verwechselt, findet die falsche Antwort als Option."
+        ],
+        [
+          "Warum kommen Känguru und Delfin mehrfach vor?",
+          "Weil das Quiz denselben Begriff aus verschiedenen Blickwinkeln prüft. Der Delfin erscheint als Säugetier, das zwischen Fischen verborgen ist, und als Tier, das seine Jungen säugt; das Känguru erscheint in drei Fragen zu Beuteltieren, stets mit dem Beutel als Merkmal."
+        ],
+        [
+          "Muss ich wissenschaftliche Namen kennen?",
+          "Nein. Alle Tiere werden umgangssprachlich benannt, und die Hinweise betreffen Nahrung, Lebensraum, Geschwindigkeit oder Körperbedeckung. Wer weiß, dass ein Panda Bambus frisst oder dass eine Fledermaus fliegt, hat für diese Fragen schon alles Nötige."
+        ]
+      ],
+      "title": "Säugetier-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Säugetieren: Blauwal, Gepard, Känguru, Schneeleopard, Fledermaus und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de animales",
+      "crumb": "Mamíferos",
+      "h1": "Quiz de mamíferos",
+      "intro": [
+        "Si pides a alguien que nombre un mamífero, casi siempre piensa en un león o un perro, aunque el grupo es mucho más extraño y amplio. Las ballenas y los delfines son mamíferos, los murciélagos vuelan, los canguros llevan a sus crías en una bolsa y un guepardo alcanza 112 km/h en arranques cortos. Este quiz de quince preguntas pone a prueba esa diversidad, desde la ballena azul y la jirafa hasta el leopardo de las nieves y el zorro ártico, y no solo pregunta qué animal es el más grande o el más rápido, sino qué hace que un mamífero sea mamífero.",
+        "Varias preguntas examinan la misma idea desde distintos ángulos: dos preguntan qué animal es un marsupial, y en ambas la respuesta es el canguro, con la bolsa como pista. Otras piden una distinción más fina: la jirafa es el mamífero más alto, la ballena azul el animal más pesado que se conoce, el guepardo el más rápido en tierra, la ballena jorobada migra unos 8.000 km al año y el oso polar es el mayor carnívoro terrestre.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está debajo del juego. Sin registro, sin cronómetro y sin límite de intentos: juega una vez para ver tu puntuación y otra para entender por qué un delfín no es un pez y un murciélago no es un ave. Las preguntas usan nombres comunes y pistas sencillas, de modo que puedes razonarlas aunque nunca hayas estudiado zoología."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se mueven entre océanos, montañas, bosques y tundra. Los mamíferos marinos aparecen junto a los gigantes terrestres, y el tema recurrente es la adaptación: la masa enorme de la ballena azul, la migración anual de la ballena jorobada, el hogar de altura del leopardo de las nieves y el letargo invernal del zorro ártico.",
+        "Un segundo grupo revisa definiciones. Un delfín respira aire y amamanta a sus crías, un murciélago logra un vuelo sostenido real y la bolsa del canguro lo señala como marsupial. Al preguntar por récords y por rasgos básicos, el quiz comprueba si sabes separar el aspecto de un animal de lo que realmente es."
+      ],
+      "covers": [
+        "La ballena azul como animal más grande, la migración de 8.000 km de la jorobada y los delfines como mamíferos marinos",
+        "Los canguros y la bolsa de los marsupiales; los murciélagos como únicos mamíferos capaces de vuelo sostenido",
+        "La jirafa como más alta, el guepardo a 112 km/h y el leopardo de las nieves por encima de 6.000 m",
+        "El panda gigante y su bambú, el oso polar como mayor carnívoro terrestre y el zorro ártico en letargo",
+        "Rasgos de los mamíferos: sangre caliente, crías vivas, leche y pelo, y por qué un delfín no es un pez"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Una ballena es de verdad un mamífero?",
+          "Sí. Las ballenas y los delfines son mamíferos marinos de sangre caliente que respiran aire, paren crías vivas y las amamantan. El quiz usa la ballena azul para el animal más pesado y la jorobada para la migración más larga entre los mamíferos."
+        ],
+        [
+          "¿Qué diferencia hay entre el más grande y el más alto?",
+          "Más grande se refiere a la masa total, por eso gana la ballena azul, que puede superar las 150 toneladas. Más alto se refiere a la estatura, que pertenece a la jirafa con unos cinco o seis metros. Quien confunde ambos términos encontrará la respuesta equivocada entre las opciones."
+        ],
+        [
+          "¿Por qué se repiten el canguro y el delfín?",
+          "Porque el quiz comprueba el mismo concepto desde ángulos distintos. El delfín aparece como ejemplo de mamífero escondido entre peces y como animal que amamanta a sus crías; el canguro aparece en tres preguntas sobre marsupiales, siempre con la bolsa como marca."
+        ],
+        [
+          "¿Hace falta saberse los nombres científicos?",
+          "No. Todos los animales se nombran en lenguaje corriente y las pistas tratan de dieta, hábitat, velocidad o cubierta corporal. Si sabes que un panda come bambú o que un murciélago vuela, ya tienes lo necesario para esas preguntas."
+        ]
+      ],
+      "title": "Quiz de mamíferos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre mamíferos: ballena azul, guepardo, canguro, leopardo de las nieves y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz animalier",
+      "crumb": "Mammifères",
+      "h1": "Quiz sur les mammifères",
+      "intro": [
+        "Si l'on demandait de citer un mammifère, on penserait aussitôt au lion ou au chien, mais le groupe est bien plus étrange et vaste. Les baleines et les dauphins sont des mammifères, les chauves-souris volent, les kangourous portent leurs petits dans une poche et un guépard atteint 112 km/h sur de courtes accélérations. Ce quiz de quinze questions éprouve cette diversité, de la baleine bleue et de la girafe au léopard des neiges et au renard arctique, en demandant non seulement quel animal est le plus grand ou le plus rapide, mais ce qui fait d'un mammifère un mammifère.",
+        "Plusieurs questions examinent la même idée sous des angles différents : deux demandent quel animal est un marsupial, et deux fois la réponse est le kangourou, la poche servant d'indice. D'autres réclament une distinction plus fine : la girafe est le mammifère le plus haut, la baleine bleue l'animal le plus lourd connu, le guépard le plus rapide au sol, la baleine à bosse migre sur environ 8 000 km par an et l'ours polaire est le plus grand carnivore terrestre.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Sans inscription, sans chronomètre et sans limite d'essais : jouez une fois pour le score, puis une seconde pour comprendre pourquoi un dauphin n'est pas un poisson ni une chauve-souris un oiseau. Les questions emploient des noms courants et des indices simples, si bien que vous pouvez raisonner même sans avoir étudié la zoologie."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions passent des océans aux montagnes, aux forêts et à la toundra. Les mammifères marins côtoient les géants terrestres, et le thème récurrent est l'adaptation : la masse de la baleine bleue, la migration annuelle de la baleine à bosse, le domaine d'altitude du léopard des neiges et l'engourdissement hivernal du renard arctique.",
+        "Un second groupe vérifie les définitions. Un dauphin respire l'air et allaite ses petits, une chauve-souris réussit un vrai vol soutenu, et la poche du kangourou en fait un marsupial. En mêlant records et caractères fondamentaux, le quiz vérifie si vous distinguez l'apparence d'un animal de ce qu'il est réellement."
+      ],
+      "covers": [
+        "La baleine bleue comme plus grand animal, la migration de 8 000 km de la baleine à bosse et les dauphins comme mammifères marins",
+        "Les kangourous et la poche des marsupiaux ; les chauves-souris, seuls mammifères capables d'un vrai vol soutenu",
+        "La girafe comme plus haute, le guépard à 112 km/h et le léopard des neiges au-dessus de 6 000 m",
+        "Le panda géant et son bambou, l'ours polaire comme plus grand carnivore terrestre et le renard arctique en engourdissement",
+        "Les traits des mammifères : sang chaud, petits vivants, lait et poils — et pourquoi un dauphin n'est pas un poisson"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Une baleine est-elle vraiment un mammifère ?",
+          "Oui. Les baleines et les dauphins sont des mammifères marins à sang chaud qui respirent l'air, mettent bas des petits vivants et les allaitent. Le quiz utilise la baleine bleue pour l'animal le plus lourd et la baleine à bosse pour la plus longue migration parmi les mammifères."
+        ],
+        [
+          "Quelle différence entre le plus grand et le plus haut ?",
+          "Le plus grand désigne la masse totale, d'où la victoire de la baleine bleue, qui peut dépasser 150 tonnes. Le plus haut désigne la stature, qui revient à la girafe avec environ cinq à six mètres. Celui qui confond les deux trouvera la mauvaise réponse parmi les options."
+        ],
+        [
+          "Pourquoi le kangourou et le dauphin reviennent-ils ?",
+          "Parce que le quiz vérifie le même concept sous des angles différents. Le dauphin apparaît comme exemple de mammifère caché parmi les poissons et comme animal qui allaite ses petits ; le kangourou apparaît dans trois questions sur les marsupiaux, toujours avec la poche comme repère."
+        ],
+        [
+          "Faut-il connaître les noms scientifiques ?",
+          "Non. Tous les animaux sont nommés en langage courant et les indices portent sur le régime, l'habitat, la vitesse ou le pelage. Si vous savez qu'un panda mange du bambou ou qu'une chauve-souris vole, vous avez déjà l'essentiel pour ces questions."
+        ]
+      ],
+      "title": "Quiz sur les mammifères — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les mammifères : baleine bleue, guépard, kangourou, léopard des neiges et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "动物测验",
+      "crumb": "哺乳动物",
+      "h1": "哺乳动物测验",
+      "intro": [
+        "让别人说出一种哺乳动物，他们多半会想到狮子或狗，但这个类群远比这奇怪、宽广。鲸与海豚是哺乳动物，蝙蝠会飞，袋鼠把幼崽装在育儿袋里，猎豹短时间内能跑到112公里/小时。这份十五题测验检验这种广度，从蓝鲸、长颈鹿到雪豹和北极狐，不仅问哪种动物最大或最快，也问究竟是什么让哺乳动物成为哺乳动物。",
+        "有几道题从不同角度考同一个概念：两道题问哪种动物是有袋类，两次答案都是袋鼠，育儿袋就是线索。另一些题要求更细的区分——长颈鹿是最高的哺乳动物，蓝鲸是已知最重的动物，猎豹是陆地上最快的，座头鲸每年迁徙约8000公里，北极熊则是最大的陆生食肉动物。",
+        "每题都附简短解析，完整答案就在游戏下方。无需注册、没有计时、不限重试：先玩一遍看分数，再玩一遍弄懂为什么海豚不是鱼、蝙蝠不是鸟。题目用常见名称和简单线索，即使从未学过动物学，也能推理出答案。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目穿梭于海洋、高山、森林与苔原之间。海洋哺乳动物与陆地巨兽并列出现，反复出现的主题是适应：蓝鲸庞大的体重、座头鲸每年的迁徙、雪豹的高海拔家园，以及北极狐的冬季蛰伏。",
+        "另一组题目检查定义。海豚呼吸空气并哺乳幼崽，蝙蝠能真正持续飞行，而袋鼠的育儿袋标明它是有袋类。测验既问纪录，也问基本特征，看你能否把动物的外表和它真正的身份区分开来。"
+      ],
+      "covers": [
+        "蓝鲸是最大的动物、座头鲸迁徙约8000公里，以及作为海洋哺乳动物的海豚",
+        "袋鼠与有袋类的育儿袋；蝙蝠是唯一能真正持续飞行的哺乳动物",
+        "长颈鹿最高、猎豹时速112公里，以及生活在6000米以上的雪豹",
+        "吃竹子的大熊猫、作为最大陆生食肉动物的北极熊，以及进入蛰伏的北极狐",
+        "哺乳动物的特征：温血、胎生、哺乳与毛发——以及为什么海豚不是鱼"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "鲸真的是哺乳动物吗？",
+          "是的。鲸与海豚是温血的海洋哺乳动物，呼吸空气，产下活幼崽并用乳汁哺育。测验用蓝鲸代表最重的动物，用座头鲸代表哺乳动物中最长的迁徙。"
+        ],
+        [
+          "最大和最高有什么区别？",
+          "最大指总体重量，所以蓝鲸胜出，它能超过150吨。最高指身高，属于长颈鹿，大约五到六米。把两者弄混的人，会在选项里遇到那个错误答案。"
+        ],
+        [
+          "为什么袋鼠和海豚反复出现？",
+          "因为测验从不同角度检查同一概念。海豚一次作为混在鱼群里的哺乳动物例子，一次作为哺乳幼崽的动物；袋鼠在三道有关有袋类的题里出现，每次都以育儿袋为标志。"
+        ],
+        [
+          "需要知道学名吗？",
+          "不需要。所有动物都用日常名称，线索围绕食性、栖息地、速度或体表。如果你知道熊猫吃竹子、蝙蝠会飞，就已经具备回答这些题所需的知识。"
+        ]
+      ],
+      "title": "哺乳动物测验 — {n} 道题附答案",
+      "desc": "{n} 道哺乳动物题：蓝鲸、猎豹、袋鼠、雪豹、蝙蝠等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "動物クイズ",
+      "crumb": "哺乳類",
+      "h1": "哺乳類クイズ",
+      "intro": [
+        "哺乳類を一つ挙げてと言われて、ライオンや犬を思い浮かべる人は多いでしょう。しかしこのグループはもっと奇妙で広いものです。クジラやイルカは哺乳類で、コウモリは飛び、カンガルーは育児袋で子どもを育て、チーターは短い距離なら時速112キロに達します。この十五問のクイズは、シロナガスクジラやキリンからユキヒョウ、ホッキョクギツネまで、その幅広さを確かめます。どれが最大か、どれが最速かだけでなく、そもそも何が哺乳類を哺乳類たらすのかを問います。",
+        "同じ考えを別の角度から問う問題も複数あります。有袋類はどれかと問う問題が二つあり、どちらも答えはカンガルーで、袋が手がかりになります。より細かな区別を求める問題もあります。キリンは最も背の高い哺乳類、シロナガスクジラは知られている中で最も重い動物、チーターは陸上で最速、ザトウクジラは年に約8000キロ移動し、ホッキョクグマは最大の陸上肉食動物です。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、再挑戦も無制限。一度目は点数を確かめ、二度目は、イルカが魚ではなくコウモリが鳥ではない理由を理解するために。問題は身近な名前と平易な手がかりを使うので、動物学を学んだことがなくても筋道を立てて答えられます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は海、山、森、ツンドラを行き来します。海の哺乳類と陸の巨獣が並び、繰り返し現れるテーマは適応です。シロナガスクジラの桁外れの重さ、ザトウクジラの毎年の移動、ユキヒョウの高地のすみか、ホッキョクギツネの冬の休眠。",
+        "もう一組は定義を確かめます。イルカは空気を吸い、子どもに乳を与え、コウモリは本当の持続飛行をなし、カンガルーは袋によって有袋類だと分かります。記録と基本形質の両方を問うことで、見た目と実際の分類を切り離して考えられるかを試します。"
+      ],
+      "covers": [
+        "最大の動物シロナガスクジラ、ザトウクジラの8000キロの移動、海の哺乳類イルカ",
+        "カンガルーと有袋類の袋、本当の持続飛行ができる唯一の哺乳類コウモリ",
+        "最も背の高いキリン、時速112キロのチーター、標高6000メートルを超えるユキヒョウ",
+        "竹を食べるジャイアントパンダ、最大の陸上肉食動物ホッキョクグマ、休眠するホッキョクギツネ",
+        "哺乳類の特徴：温血、胎生、授乳、毛——そしてイルカが魚ではない理由"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "クジラは本当に哺乳類ですか？",
+          "はい。クジラやイルカは温血の海獣で、空気を呼吸し、子を産み、乳で育てます。クイズでは最も重い動物としてシロナガスクジラ、哺乳類で最も長い移動としてザトウクジラを使っています。"
+        ],
+        [
+          "最大と最長の違いは何ですか？",
+          "最大は全体の重さを指し、150トンを超えることもあるシロナガスクジラが当てはまります。最も高いは身長を指し、約5〜6メートルのキリンが当てはまります。二つを混同すると、誤った選択肢に引っかかります。"
+        ],
+        [
+          "なぜカンガルーとイルカが何度も出るのですか？",
+          "同じ概念を別の角度から確かめるからです。イルカは魚に紛れた哺乳類の例として、また子に乳を与える動物として現れます。カンガルーは有袋類に関する三問に登場し、いつも袋が目印です。"
+        ],
+        [
+          "学名を覚える必要がありますか？",
+          "いいえ。動物はすべて日常的な名前で示され、手がかりは食べ物、すみか、速さ、体表に関するものです。パンダが竹を食べることやコウモリが飛ぶことを知っていれば、それらの問題には十分です。"
+        ]
+      ],
+      "title": "哺乳類クイズ — {n}問・解答付き",
+      "desc": "シロナガスクジラ、チーター、カンガルー、ユキヒョウ、コウモリなど哺乳類の{n}問。すべて解説付き。"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "cricket",
+  "copy": {
+    "en": {
+      "eyebrow": "Sports quiz",
+      "crumb": "Cricket",
+      "h1": "Cricket Quiz",
+      "intro": [
+        "Cricket is a game built from a handful of numbers that carry enormous weight: eleven players on the field, ten wickets to end a Test innings, fifty overs in a one-day international, and a six that is worth exactly six runs. This quiz starts with the shape of the game — an oval field, two sets of wickets, and a batter running between them — and moves out to the rivalries and records that made it famous.",
+        "The history runs from England, where the sport began, to the Ashes series against Australia and the first World Cup in 1975, won by the West Indies. Australia has since collected six ODI World Cup titles, and India have met Australia in the most finals. The quiz also checks the modern formats: 50-over one-day matches, the coloured clothing of the chasing side, and The Hundred, where each innings lasts 100 balls.",
+        "Every question comes with a short explanation, and the full answer key sits below the game. There is no account to create, no timer, and no limit on retries: play once for a score, then play again to remember what a six, a wicket and an over actually mean. Whether you follow Test matches closely or only know the name of the game, you can start straight away."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move from the rules to the record book. You will be asked where cricket began, how a field is shaped, how many players a side fields, and how runs are scored — then pushed into the formats, from 50-over internationals to the 100-ball innings of The Hundred.",
+        "A second thread is history and rivalry: the Ashes, the 1975 World Cup final, Australia's six ODI titles, and the repeated finals between India and Australia. One question also tests cricket's place in the Olympic programme, which is less straightforward than it sounds."
+      ],
+      "covers": [
+        "The basics: England as the sport's home, an oval field, two sets of wickets and 11 players including the wicket-keeper",
+        "Scoring: a six clears the boundary without bouncing and is worth 6 runs; 10 wickets end a Test innings",
+        "Formats: 50 overs per side in an ODI, coloured clothing for the chasing team, and The Hundred's 100 balls",
+        "The Ashes: Australia against England in Test cricket's oldest rivalry",
+        "World Cup history: West Indies in 1975, Australia's six ODI titles, India vs Australia finals, and cricket at the 1900 and 2028 Olympics"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is cricket an Olympic sport?",
+          "Not in the traditional Summer Olympic programme — cricket appeared only in 1900 and is due to return in 2028. The quiz asks you to pick the sport that is not a regular Olympic event, and the answer is cricket rather than rowing, boxing or cycling."
+        ],
+        [
+          "How many runs does a six score?",
+          "Six. A batter scores a six by clearing the boundary without the ball touching the ground; if it bounces first, the same shot is worth four. The quiz also asks how many wickets end a Test innings, and the answer is ten."
+        ],
+        [
+          "Why do some teams wear coloured clothing?",
+          "In limited-overs cricket the side batting second traditionally wears coloured clothing, such as blue or yellow, while white is associated with the longer formats. The question asks which team is linked to coloured kit, and the answer is the side chasing a target."
+        ],
+        [
+          "Who has had the most Cricket World Cup success?",
+          "Australia, with six ODI World Cup titles — 1987, 1999, 2003, 2007, 2015 and 2023. The West Indies won the first tournament in 1975, beating Australia in the final, and India and Australia have met in more finals than any other pair."
+        ]
+      ],
+      "title": "Cricket Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question cricket quiz on the Ashes, sixes, World Cup history, ODI overs and The Hundred. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Sport-Quiz",
+      "crumb": "Cricket",
+      "h1": "Cricket-Quiz",
+      "intro": [
+        "Cricket ist ein Spiel aus wenigen Zahlen, die enorm viel Gewicht tragen: elf Spieler auf dem Feld, zehn Wickets, die ein Test-Innings beenden, fünfzig Overs in einem One-Day-International und ein Six, das genau sechs Runs wert ist. Dieses Quiz beginnt bei der Form des Spiels — ein ovales Feld, zwei Wicket-Sätze und ein Schlagmann, der zwischen ihnen läuft — und führt dann zu den Rivalitäten und Rekorden, die den Sport berühmt gemacht haben.",
+        "Die Geschichte reicht von England, wo der Sport entstand, über die Ashes-Serie gegen Australien bis zur ersten Weltmeisterschaft 1975, die die West Indies gewannen. Australien hat seitdem sechs ODI-WM-Titel gesammelt, und Indien traf Australien in den meisten Finals. Das Quiz prüft auch die modernen Formate: 50-Overs-Eintagesspiele, die farbige Kleidung des jagenden Teams und The Hundred, bei dem jedes Innings 100 Bälle dauert.",
+        "Zu jeder Frage gibt es eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr und keine Begrenzung der Versuche: einmal spielen für den Punktestand, dann noch einmal, um zu behalten, was ein Six, ein Wicket und ein Over wirklich bedeuten. Ob Sie Testspiele aufmerksam verfolgen oder nur den Namen des Sports kennen — Sie können sofort loslegen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen führen von den Regeln zum Rekordbuch. Gefragt wird, wo Cricket entstand, welche Form das Feld hat, wie viele Spieler eine Mannschaft stellt und wie Runs erzielt werden — danach geht es in die Formate, von den 50-Overs-Internationalen bis zum 100-Ball-Innings von The Hundred.",
+        "Ein zweiter Faden ist Geschichte und Rivalität: die Ashes, das WM-Finale von 1975, Australiens sechs ODI-Titel und die wiederholten Finals zwischen Indien und Australien. Eine Frage prüft außerdem den Platz des Crickets bei Olympischen Spielen, der weniger einfach liegt, als er klingt."
+      ],
+      "covers": [
+        "Die Grundlagen: England als Heimat des Sports, ein ovales Feld, zwei Wicket-Sätze und 11 Spieler einschließlich des Wicket-Keepers",
+        "Punkte: Ein Six überquert die Boundary ohne Aufprall und zählt 6 Runs; 10 Wickets beenden ein Test-Innings",
+        "Formate: 50 Overs pro Seite im ODI, farbige Kleidung für das jagende Team und 100 Bälle in The Hundred",
+        "Die Ashes: Australien gegen England in der ältesten Rivalität des Test-Crickets",
+        "WM-Geschichte: West Indies 1975, Australiens sechs ODI-Titel, Finals Indien gegen Australien und Cricket bei Olympia 1900 und 2028"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist Cricket eine olympische Sportart?",
+          "Nicht im traditionellen Programm der Sommerspiele — Cricket war nur 1900 vertreten und soll 2028 zurückkehren. Das Quiz fragt, welche Sportart kein fester olympischer Bestandteil ist, und die Antwort lautet Cricket, nicht Rudern, Boxen oder Radsport."
+        ],
+        [
+          "Wie viele Runs bringt ein Six?",
+          "Sechs. Ein Schlagmann erzielt ein Six, wenn der Ball die Boundary überquert, ohne den Boden zu berühren; springt er vorher auf, bringt derselbe Schlag vier Runs. Das Quiz fragt außerdem, wie viele Wickets ein Test-Innings beenden — es sind zehn."
+        ],
+        [
+          "Warum tragen manche Teams farbige Kleidung?",
+          "Im Limited-Overs-Cricket trägt die Mannschaft, die als zweite schlägt, traditionell farbige Kleidung wie Blau oder Gelb, während Weiß für die längeren Formate steht. Die Frage dazu will wissen, welches Team farbig auftritt — nämlich das Team, das ein Ziel jagt."
+        ],
+        [
+          "Wer war im Cricket-Weltcup am erfolgreichsten?",
+          "Australien mit sechs ODI-WM-Titeln: 1987, 1999, 2003, 2007, 2015 und 2023. Die West Indies gewannen das erste Turnier 1975 und besiegten im Finale Australien; Indien und Australien standen sich in mehr Finals gegenüber als jedes andere Paar."
+        ]
+      ],
+      "title": "Cricket-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Cricket-Quiz mit {n} Fragen zu Ashes, Sixes, WM-Geschichte, ODI-Overs und The Hundred. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de deportes",
+      "crumb": "Críquet",
+      "h1": "Quiz de críquet",
+      "intro": [
+        "El críquet es un juego hecho de unos pocos números que pesan muchísimo: once jugadores en el campo, diez wickets para cerrar un innings de Test, cincuenta overs en un partido de un día y un six que vale exactamente seis carreras. Este quiz empieza por la forma del juego —un campo ovalado, dos juegos de wickets y un bateador que corre entre ellos— y luego avanza hacia las rivalidades y los récords que lo hicieron famoso.",
+        "La historia va de Inglaterra, donde nació el deporte, a la serie de las Ashes contra Australia y a la primera Copa del Mundo de 1975, que ganó las Indias Occidentales. Desde entonces Australia ha reunido seis títulos mundiales ODI, e India se ha enfrentado con Australia en más finales que cualquier otra pareja. El quiz también repasa los formatos modernos: partidos de 50 overs, la ropa de color del equipo que persigue la meta y The Hundred, con 100 bolas por innings.",
+        "Cada pregunta trae una explicación breve y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para recordar qué significan realmente un six, un wicket y un over. Tanto si sigues los partidos de Test con atención como si solo conoces el nombre del deporte, puedes empezar ya mismo."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas pasan de las reglas al libro de récords. Te preguntarán dónde nació el críquet, qué forma tiene el campo, cuántos jugadores alinea un equipo y cómo se anotan las carreras; después entran los formatos, desde los internacionales de 50 overs hasta los 100 lanzamientos de The Hundred.",
+        "Un segundo hilo es la historia y la rivalidad: las Ashes, la final de la Copa del Mundo de 1975, los seis títulos ODI de Australia y las finales repetidas entre India y Australia. Una pregunta también examina la presencia del críquet en los Juegos Olímpicos, que es menos sencilla de lo que parece."
+      ],
+      "covers": [
+        "Lo básico: Inglaterra como cuna del deporte, un campo ovalado, dos juegos de wickets y 11 jugadores, incluido el wicket-keeper",
+        "Puntuación: un six supera la boundary sin botar y vale 6 carreras; 10 wickets cierran un innings de Test",
+        "Formatos: 50 overs por lado en un ODI, ropa de color para el equipo que persigue y las 100 bolas de The Hundred",
+        "Las Ashes: Australia contra Inglaterra, la rivalidad más antigua del críquet de Test",
+        "Historia mundialista: las Indias Occidentales en 1975, los seis títulos ODI de Australia, finales India-Australia y el críquet olímpico de 1900 y 2028"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El críquet es un deporte olímpico?",
+          "No está en el programa tradicional de los Juegos de Verano: el críquet solo apareció en 1900 y volverá en 2028. El quiz pide elegir el deporte que no es parte habitual de los Juegos, y la respuesta es el críquet, no el remo, el boxeo o el ciclismo."
+        ],
+        [
+          "¿Cuántas carreras vale un six?",
+          "Seis. El bateador logra un six cuando la bola cruza la boundary sin tocar el suelo; si bota antes, el mismo golpe vale cuatro carreras. El quiz también pregunta cuántos wickets cierran un innings de Test, y son diez."
+        ],
+        [
+          "¿Por qué algunos equipos visten de colores?",
+          "En el críquet de overs limitados, el equipo que batea en segundo lugar suele llevar ropa de color, como azul o amarillo, mientras que el blanco se asocia a los formatos largos. La pregunta quiere saber qué equipo viste así: el que persigue una meta."
+        ],
+        [
+          "¿Quién ha triunfado más en la Copa del Mundo?",
+          "Australia, con seis títulos mundialistas ODI: 1987, 1999, 2003, 2007, 2015 y 2023. Las Indias Occidentales ganaron el primer torneo en 1975 al vencer a Australia en la final, e India y Australia han coincidido en más finales que cualquier otra pareja."
+        ]
+      ],
+      "title": "Quiz de críquet — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre críquet: las Ashes, los seis, la Copa del Mundo de 1975, los overs ODI y The Hundred. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz sport",
+      "crumb": "Cricket",
+      "h1": "Quiz de cricket",
+      "intro": [
+        "Le cricket est un jeu fait de quelques chiffres qui pèsent très lourd : onze joueurs sur le terrain, dix wickets pour mettre fin à un innings de Test, cinquante overs dans un match d’un jour et un six qui vaut exactement six runs. Ce quiz part de la forme du jeu — un terrain ovale, deux séries de wickets et un batteur qui court entre elles — puis rejoint les rivalités et les records qui l’ont rendu célèbre.",
+        "L’histoire va de l’Angleterre, où le sport est né, à la série des Ashes face à l’Australie et à la première Coupe du monde de 1975, remportée par les Indes occidentales. L’Australie a depuis décroché six titres mondiaux ODI, et l’Inde a rencontré l’Australie en finale plus souvent que toute autre paire. Le quiz vérifie aussi les formats modernes : les matchs de 50 overs, les couleurs de l’équipe qui court après la cible et The Hundred, avec ses 100 balles par innings.",
+        "Chaque question s’accompagne d’une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d’essais : jouez une fois pour le score, puis une autre pour retenir ce que signifient vraiment un six, un wicket et un over. Que vous suiviez les matchs de Test de près ou que vous connaissiez seulement le nom du sport, vous pouvez commencer tout de suite."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions passent des règles au livre des records. On vous demandera où le cricket est né, quelle forme a le terrain, combien de joueurs compte une équipe et comment les runs sont marqués ; puis viennent les formats, des internationaux de 50 overs aux 100 balles de The Hundred.",
+        "Un second fil est celui de l’histoire et de la rivalité : les Ashes, la finale de la Coupe du monde de 1975, les six titres ODI de l’Australie et les finales répétées entre l’Inde et l’Australie. Une question examine aussi la place du cricket aux Jeux olympiques, moins simple qu’elle n’en a l’air."
+      ],
+      "covers": [
+        "Les bases : l’Angleterre berceau du sport, un terrain ovale, deux séries de wickets et 11 joueurs dont le wicket-keeper",
+        "Le score : un six franchit la boundary sans rebondir et vaut 6 runs ; 10 wickets mettent fin à un innings de Test",
+        "Les formats : 50 overs par équipe en ODI, les couleurs de l’équipe qui poursuit la cible et les 100 balles de The Hundred",
+        "Les Ashes : l’Australie contre l’Angleterre, la plus ancienne rivalité du cricket de Test",
+        "Histoire de la Coupe du monde : les Indes occidentales en 1975, les six titres ODI de l’Australie, les finales Inde-Australie et le cricket olympique de 1900 et 2028"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Le cricket est-il un sport olympique ?",
+          "Il ne fait pas partie du programme traditionnel des Jeux d’été : le cricket n’a figuré qu’en 1900 et doit revenir en 2028. Le quiz demande de désigner le sport qui n’est pas un rendez-vous olympique régulier ; la réponse est le cricket, pas l’aviron, la boxe ni le cyclisme."
+        ],
+        [
+          "Combien de runs vaut un six ?",
+          "Six. Le batteur marque un six quand la balle franchit la boundary sans toucher le sol ; si elle rebondit avant, le même coup vaut quatre runs. Le quiz demande aussi combien de wickets mettent fin à un innings de Test : dix."
+        ],
+        [
+          "Pourquoi certaines équipes jouent-elles en couleur ?",
+          "En cricket à overs limités, l’équipe qui bat en second porte traditionnellement des couleurs, comme le bleu ou le jaune, tandis que le blanc est lié aux formats longs. La question veut savoir quelle équipe est en couleur : celle qui court après la cible."
+        ],
+        [
+          "Qui a le plus réussi en Coupe du monde ?",
+          "L’Australie, avec six titres mondiaux ODI : 1987, 1999, 2003, 2007, 2015 et 2023. Les Indes occidentales ont remporté le premier tournoi en 1975 en battant l’Australie en finale, et l’Inde et l’Australie se sont retrouvées en finale plus souvent que toute autre paire."
+        ]
+      ],
+      "title": "Quiz de cricket — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le cricket : les Ashes, les six, la Coupe du monde de 1975, les overs ODI et The Hundred. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "体育测验",
+      "crumb": "板球",
+      "h1": "板球测验",
+      "intro": [
+        "板球是一项由几个分量十足的数字撑起来的运动：场上有十一名球员，十个三柱门就能结束测试赛的一局，单日国际赛每队最多五十轮投球，而一记六分球正好值六分。这份测验从这项运动的形状开始——椭圆形场地、两组三柱门，以及在三柱门之间奔跑的击球手——再一路问到让它声名远播的宿敌对决与纪录。",
+        "历史从板球的发源地英格兰讲起，经过对阵澳大利亚的灰烬系列赛，到 1975 年首届世界杯——冠军是西印度群岛。此后澳大利亚已拿下六座单日世界杯冠军，而印度与澳大利亚在决赛相遇的次数超过任何一对对手。测验还考察现代赛制：每队五十轮的单日赛、追分球队的彩色球衣，以及每局恰好一百球的 The Hundred。",
+        "每道题都附简短解析，完整答案就在游戏下方。无需注册账号、没有计时、不限重试：先玩一遍拿分数，再玩一遍记住六分球、三柱门和一轮投球到底意味着什么。无论你平时细看测试赛，还是只知道这项运动的名字，都可以立刻开始。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从规则一路走到纪录册：板球发源于哪里、场地是什么形状、一队上场多少人、分数怎么得到；随后进入赛制，从五十轮的单日国际赛到 The Hundred 的一百球一局。",
+        "第二条线索是历史与对抗：灰烬系列赛、1975 年世界杯决赛、澳大利亚的六座单日世界杯冠军，以及印度与澳大利亚多次在决赛碰面。还有一道题考察板球在奥运会的处境，答案没有听起来那么直白。"
+      ],
+      "covers": [
+        "基础知识：发源地英格兰、椭圆场地、两组三柱门，以及包括守门手在内的 11 名上场球员",
+        "得分规则：球不落地越过边界线即六分球，值 6 分；10 个三柱门结束测试赛一局",
+        "赛制：单日国际赛每队 50 轮、追分一方穿彩色球衣，以及 The Hundred 每局 100 球",
+        "灰烬系列赛：澳大利亚对阵英格兰，测试赛最古老的对抗",
+        "世界杯历史：1975 年西印度群岛夺冠、澳大利亚六夺单日世界杯、印度与澳大利亚的决赛对决，以及 1900 年与 2028 年的奥运板球"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "板球是奥运项目吗？",
+          "它不在夏季奥运会传统项目之列：板球只在 1900 年出现过，并将在 2028 年回归。题目要求选出不属于奥运常规项目的运动，答案是板球，而不是赛艇、拳击或自行车。"
+        ],
+        [
+          "一记六分球得几分？",
+          "六分。击球手把球打过边界线且不落地，就得到六分；若球先落地再越界，同样一击只有四分。测验还会问多少个三柱门结束测试赛一局——答案是十个。"
+        ],
+        [
+          "为什么有些球队穿彩色球衣？",
+          "在限轮比赛中，后击球的一方传统上穿彩色球衣，例如蓝色或黄色；白色则与更长的赛制相关联。题目问的是哪一方穿彩色，答案是正在追赶目标分的球队。"
+        ],
+        [
+          "世界杯历史上哪支球队最成功？",
+          "澳大利亚，共六座单日世界杯冠军：1987、1999、2003、2007、2015 和 2023 年。1975 年首届赛事由西印度群岛夺冠，决赛击败澳大利亚；印度与澳大利亚在决赛相遇的次数也多于其他任何一对球队。"
+        ]
+      ],
+      "title": "板球测验 — {n} 道题附答案",
+      "desc": "{n} 道板球题：灰烬系列赛、六分球、1975 年世界杯、单日赛制与 The Hundred，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "スポーツクイズ",
+      "crumb": "クリケット",
+      "h1": "クリケットクイズ",
+      "intro": [
+        "クリケットは、重みのあるわずかな数字の集まりでできたスポーツです。フィールドに立つ11人、テストのイニングを終わらせる10ウィケット、ワンデー国際戦の50オーバー、そしてちょうど6点分の価値があるシックス。このクイズは競技の形——楕円形のフィールド、二組のウィケット、その間を走るバッター——から始まり、競技を有名にしたライバル関係と記録へと進みます。",
+        "歴史は競技が生まれたイングランドから、オーストラリアとのアッシュズ・シリーズ、そして西インド諸島が制した1975年の第1回ワールドカップへと続きます。その後オーストラリアはODIワールドカップで6度優勝し、インドはオーストラリアと最も多く決勝で顔を合わせています。クイズでは現代の形式も確認します。50オーバーのワンデー戦、追う側のカラーウェア、そして1イニング100球のThe Hundredです。",
+        "すべての問題に短い解説が付き、完全な解答はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の回数制限もありません。まずは得点のために一度、次にシックス、ウィケット、オーバーが本当は何を意味するのかを覚えるためにもう一度。テストマッチを詳しく追っていても、競技名だけを知っていても、すぐに始められます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はルールから記録集へと進みます。クリケットが生まれた国、フィールドの形、1チームが置く選手の数、得点の入り方を尋ね、続いて50オーバーの国際戦からThe Hundredの100球イニングまで、形式をたどります。",
+        "もう一つの軸は歴史とライバル関係です。アッシュズ、1975年ワールドカップ決勝、オーストラリアのODI優勝6回、そしてインドとオーストラリアが繰り返した決勝戦。オリンピックにおけるクリケットの扱いを問う問題もあり、答えは見た目より単純ではありません。"
+      ],
+      "covers": [
+        "基礎：競技の発祥地イングランド、楕円形のフィールド、二組のウィケット、ウィケットキーパーを含む11人の選手",
+        "得点：バウンドせずにバウンダリーを越えるシックスは6点、10ウィケットでテストのイニングが終了",
+        "形式：ODIは1チーム50オーバー、追うチームのカラーウェア、The Hundredは1イニング100球",
+        "アッシュズ：オーストラリア対イングランド、テスト・クリケット最古のライバル対決",
+        "ワールドカップ史：1975年の西インド諸島、オーストラリアのODI優勝6回、インド対オーストラリアの決勝、1900年と2028年のオリンピック"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "クリケットはオリンピック競技ですか？",
+          "伝統的な夏季五輪の種目には入っていません。クリケットが出場したのは1900年だけで、2028年に復帰する予定です。クイズでは五輪の常設種目ではない競技を選びますが、答えはボート、ボクシング、自転車ではなくクリケットです。"
+        ],
+        [
+          "シックスは何点ですか？",
+          "6点です。ボールが地面に触れずにバウンダリーを越えるとシックスになり、先にバウンドしていれば同じショットでも4点です。クイズではテストのイニングを終わらせるウィケットの数も尋ねており、答えは10です。"
+        ],
+        [
+          "なぜカラーのユニフォームを着るチームがあるのですか？",
+          "オーバー制限のあるクリケットでは、後から打つチームが青や黄色などのカラーウェアを伝統的に着用し、白はより長い形式の色とされます。問題はどちらがカラーかを尋ね、答えは目標を追うチームです。"
+        ],
+        [
+          "ワールドカップで最も成功したのは？",
+          "オーストラリアで、ODIワールドカップ優勝は6回、1987年、1999年、2003年、2007年、2015年、2023年です。西インド諸島が1975年の第1回大会でオーストラリアを決勝で破り、インドとオーストラリアはどの組み合わせよりも多く決勝で対戦しています。"
+        ]
+      ],
+      "title": "クリケットクイズ — {n}問・解答付き",
+      "desc": "アッシュズ、シックス、1975年ワールドカップ、ODIのオーバー、The Hundredなど{n}問のクリケットクイズ。すべて解説付き。"
+    }
+  }
+}

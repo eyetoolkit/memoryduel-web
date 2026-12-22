@@ -1,0 +1,263 @@
+{
+  "slug": "tennis",
+  "copy": {
+    "en": {
+      "eyebrow": "Sports quiz",
+      "crumb": "Tennis",
+      "h1": "Tennis Quiz",
+      "intro": [
+        "Tennis has a vocabulary of its own, and half the fun of the sport is learning to speak it. This quiz begins with the words — 'love' for zero, an ace, a volley, a love game in which the server drops not a single point — and then moves outwards to the tournament calendar: the four majors that make up a Grand Slam, and the oldest of them all, Wimbledon, played on grass in London.",
+        "From there the questions widen: a clay court at the French Open, the Davis Cup as a men's team competition founded in 1900, and the record of Novak Djokovic, who by 2024 had passed 420 weeks at world No. 1. One question reaches back to the start of the Open Era, when Nancy Richey won the 1968 French Open, and another asks which country gave the game its modern lawn form.",
+        "No account, no clock and no limit on attempts — answer the fifteen questions at your own pace, then check the full key below the game. Every answer comes with a one-line explanation, so a wrong guess about which surface Roland Garros uses or when the Davis Cup began still teaches you something. Play it once for the score, then again for the scoreboard of the sport's history."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The quiz splits between language and places. Several questions test the terms that confuse newcomers most — love, ace, volley, love game — and how a set is actually won: six games, and two clear games once it reaches 6–6.",
+        "The rest is geography and record-keeping: England as the birthplace of lawn tennis, Wimbledon's grass, Roland Garros's clay, the Davis Cup and its 1900 start, Djokovic's weeks at No. 1 and the first women's singles champion of the Open Era."
+      ],
+      "covers": [
+        "Scoring language: love for zero, aces, volleys and the perfect love game",
+        "The Grand Slam: the Australian Open, French Open, Wimbledon and US Open — all four in one calendar year",
+        "Wimbledon, the oldest tournament, on grass in London — and the French Open, the only clay major",
+        "The Davis Cup, founded in 1900, and how a set is won: six games with a two-game margin",
+        "Records: Novak Djokovic's 420-plus weeks at No. 1 and Nancy Richey's 1968 French Open title"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why is zero called love in tennis?",
+          "Nobody knows for certain; the origin of the term is debated. What is documented is that 'love' has been used for a score of zero since the late 19th century, and that a love game is one a server wins without conceding a single point."
+        ],
+        [
+          "What counts as a Grand Slam?",
+          "Winning all four major championships — the Australian Open, the French Open, Wimbledon and the US Open — in the same calendar year. The quiz also asks about surfaces: Wimbledon on grass, the French Open on clay."
+        ],
+        [
+          "Is Wimbledon really the oldest?",
+          "Yes. Wimbledon is the oldest tennis tournament in the world, held in London on grass, and the only Grand Slam still played on that surface. It is also the tournament most people associate with the term 'Grand Slam' itself."
+        ],
+        [
+          "Who has spent longest at world No. 1?",
+          "Novak Djokovic. As of 2024 he had spent more than 420 weeks at the top of the ATP rankings, the most of any player. The quiz also asks about the Davis Cup, an international men's team competition established in 1900."
+        ]
+      ],
+      "title": "Tennis Quiz — {n} Questions on Grand Slams, Wimbledon and the Scoring",
+      "desc": "A {n}-question tennis quiz: the scoring, love and love games, the four Grand Slams, Wimbledon, clay courts and the Davis Cup. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Sportquiz",
+      "crumb": "Tennis",
+      "h1": "Tennis-Quiz",
+      "intro": [
+        "Tennis hat seine eigene Sprache, und ein guter Teil des Reizes liegt darin, sie sprechen zu lernen. Dieses Quiz beginnt bei den Wörtern — „love“ für null, Ass, Volley, ein Love Game, in dem der Aufschläger keinen einzigen Punkt abgibt — und geht dann hinaus in den Turnierkalender: die vier Majors, die zusammen einen Grand Slam bilden, und der älteste von ihnen, Wimbledon, auf Rasen in London.",
+        "Von dort wird der Blick weiter: Sandplatz bei den French Open, der Davis Cup als Mannschaftswettbewerb, der 1900 ins Leben gerufen wurde, und die Bestmarke von Novak Djokovic, der bis 2024 mehr als 420 Wochen an der Weltspitze stand. Eine Frage reicht zurück an den Beginn der Open Era, als Nancy Richey 1968 die French Open gewann; eine andere fragt, welches Land dem Spiel seine moderne Rasenform gab.",
+        "Kein Konto, keine Uhr, keine Begrenzung der Versuche — beantworten Sie die fünfzehn Fragen in Ihrem Tempo und prüfen Sie danach den vollständigen Lösungsschlüssel unter dem Spiel. Jede Antwort kommt mit einer einzeiligen Erklärung, sodass auch ein falscher Tipp zum Belag von Roland Garros oder zum Start des Davis Cup noch etwas beibringt. Einmal spielen für den Punktestand, noch einmal für die Geschichte des Sports."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Das Quiz teilt sich in Sprache und Orte. Mehrere Fragen prüfen die Begriffe, die Neue am meisten verwirren — Love, Ass, Volley, Love Game — und wie ein Satz wirklich gewonnen wird: sechs Spiele, und bei 6:6 zwei Spiele Vorsprung.",
+        "Der Rest ist Geografie und Statistik: England als Geburtsland des Rasentennis, Wimbledons Rasen, der Sand von Roland Garros, der Davis Cup und sein Start 1900, Djokovics Wochen an der Nummer eins und die erste Siegerin der Open Era."
+      ],
+      "covers": [
+        "Die Sprache der Zählung: Love für null, Asse, Volleys und das perfekte Love Game",
+        "Der Grand Slam: Australian Open, French Open, Wimbledon und US Open — alle vier in einem Kalenderjahr",
+        "Wimbledon, das älteste Turnier, auf Rasen in London — und die French Open als einziges Sand-Major",
+        "Der Davis Cup, 1900 gegründet, und der Satzgewinn: sechs Spiele mit zwei Spielen Vorsprung",
+        "Bestmarken: Novak Djokovics mehr als 420 Wochen an der Nummer eins und Nancy Richeys Titel 1968"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum heißt null im Tennis „love“?",
+          "Sicher weiß es niemand; die Herkunft des Begriffs ist umstritten. Belegt ist, dass „love“ seit dem späten 19. Jahrhundert für null Punkte steht und dass ein Love Game ein Aufschlagspiel ist, in dem der Aufschläger keinen einzigen Punkt abgibt."
+        ],
+        [
+          "Was zählt als Grand Slam?",
+          "Der Gewinn aller vier Major-Turniere — Australian Open, French Open, Wimbledon und US Open — im selben Kalenderjahr. Das Quiz fragt auch nach dem Belag: Wimbledon auf Rasen, die French Open auf Sand."
+        ],
+        [
+          "Ist Wimbledon wirklich das älteste?",
+          "Ja. Wimbledon ist das älteste Tennisturnier der Welt, wird in London auf Rasen ausgetragen und ist das einzige Grand-Slam-Turnier auf diesem Belag. Mit ihm verbindet man den Begriff Grand Slam am ehesten."
+        ],
+        [
+          "Wer stand am längsten an der Weltspitze?",
+          "Novak Djokovic. Bis 2024 hatte er mehr als 420 Wochen an der Spitze der ATP-Rangliste verbracht, so viele wie kein anderer. Das Quiz fragt außerdem nach dem Davis Cup, einem internationalen Mannschaftswettbewerb, der 1900 ins Leben gerufen wurde."
+        ]
+      ],
+      "title": "Tennis-Quiz — {n} Fragen zu Grand Slams, Wimbledon und Zählweise",
+      "desc": "Ein {n}-Fragen-Quiz zum Tennis: Zählweise, Love und Love Game, die vier Grand Slams, Wimbledon, Sandplätze und der Davis Cup. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de deportes",
+      "crumb": "Tenis",
+      "h1": "Quiz de tenis",
+      "intro": [
+        "El tenis tiene un vocabulario propio, y buena parte de su encanto está en aprender a hablarlo. Este quiz empieza por las palabras —«love» para el cero, el ace, el volea, el love game en que el sacador no cede ni un punto— y luego sale al calendario: los cuatro grandes que forman un Grand Slam y el más antiguo de todos, Wimbledon, sobre hierba en Londres.",
+        "Desde ahí las preguntas se abren: la tierra batida de Roland Garros, la Copa Davis como competición por equipos fundada en 1900 y la marca de Novak Djokovic, que en 2024 ya había superado las 420 semanas como número uno. Una pregunta mira al inicio de la Era Abierta, cuando Nancy Richey ganó Roland Garros en 1968, y otra pregunta qué país dio al juego su forma moderna sobre hierba.",
+        "Sin cuenta, sin reloj y sin límite de intentos: responde las quince preguntas a tu ritmo y luego consulta el solucionario completo bajo el juego. Cada respuesta trae una explicación de una línea, así que un fallo sobre la superficie de Roland Garros o el año de la Copa Davis sigue enseñando algo. Juega una vez por la puntuación y otra por la historia del deporte."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El quiz se reparte entre lenguaje y lugares. Varias preguntas examinan los términos que más confunden a quien empieza —love, ace, volea, love game— y cómo se gana de verdad un set: seis juegos, y con 6-6, dos juegos de ventaja.",
+        "El resto es geografía y estadística: Inglaterra como cuna del tenis sobre hierba, la hierba de Wimbledon, la tierra de Roland Garros, la Copa Davis y su inicio en 1900, las semanas de Djokovic como número uno y la primera campeona femenina de la Era Abierta."
+      ],
+      "covers": [
+        "El lenguaje de la puntuación: love para el cero, aces, voleas y el love game perfecto",
+        "El Grand Slam: Abierto de Australia, Roland Garros, Wimbledon y Abierto de Estados Unidos, los cuatro en un mismo año",
+        "Wimbledon, el torneo más antiguo, sobre hierba en Londres, y Roland Garros, el único grande sobre tierra batida",
+        "La Copa Davis, fundada en 1900, y cómo se gana un set: seis juegos con dos de ventaja",
+        "Récords: las más de 420 semanas de Novak Djokovic como número uno y el título de Nancy Richey en 1968"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué el cero se llama love en tenis?",
+          "Nadie lo sabe con certeza; el origen del término se discute. Lo documentado es que «love» se usa para el cero desde finales del siglo XIX y que un love game es un juego de servicio que el sacador gana sin ceder ni un punto."
+        ],
+        [
+          "¿Qué cuenta como Grand Slam?",
+          "Ganar los cuatro torneos mayores —Abierto de Australia, Roland Garros, Wimbledon y Abierto de Estados Unidos— en el mismo año natural. El quiz también pregunta por la superficie: Wimbledon sobre hierba y Roland Garros sobre tierra."
+        ],
+        [
+          "¿Wimbledon es de verdad el más antiguo?",
+          "Sí. Wimbledon es el torneo de tenis más antiguo del mundo, se juega en Londres sobre hierba y es el único Grand Slam que sigue disputándose en esa superficie. Es también el torneo que más se asocia con el término Grand Slam."
+        ],
+        [
+          "¿Quién ha estado más tiempo como número uno?",
+          "Novak Djokovic. En 2024 llevaba más de 420 semanas al frente de la clasificación de la ATP, más que cualquier otro jugador. El quiz pregunta además por la Copa Davis, competición internacional por equipos creada en 1900."
+        ]
+      ],
+      "title": "Quiz de tenis — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre tenis: la puntuación, love y el love game, los cuatro Grand Slams, Wimbledon, la tierra batida y la Copa Davis. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz sport",
+      "crumb": "Tennis",
+      "h1": "Quiz tennis",
+      "intro": [
+        "Le tennis a son vocabulaire, et une bonne part de son charme tient à la façon de le parler. Ce quiz commence par les mots — « love » pour zéro, l'ace, la volée, le love game où le serveur ne cède aucun point — puis s'ouvre sur le calendrier : les quatre tournois qui forment un Grand Chelem et le plus ancien d'entre eux, Wimbledon, sur gazon à Londres.",
+        "Ensuite, les questions s'élargissent : la terre battue de Roland-Garros, la Coupe Davis, compétition par équipes créée en 1900, et le record de Novak Djokovic, qui en 2024 dépassait les 420 semaines passées au sommet du classement mondial. Une question remonte au début de l'ère Open, quand Nancy Richey a gagné Roland-Garros en 1968, et une autre demande quel pays a donné au jeu sa forme moderne sur gazon.",
+        "Pas de compte, pas de chronomètre, pas de limite d'essais : répondez aux quinze questions à votre rythme, puis consultez le corrigé complet sous le jeu. Chaque réponse s'accompagne d'une explication d'une ligne, si bien qu'une erreur sur la surface de Roland-Garros ou sur les débuts de la Coupe Davis apprend encore quelque chose. Jouez une fois pour le score, une autre pour la mémoire du sport."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Le quiz se partage entre langue et lieux. Plusieurs questions portent sur les termes qui perdent le plus les débutants — love, ace, volée, love game — et sur la façon dont un set se gagne vraiment : six jeux, et deux jeux d'écart à 6-6.",
+        "Le reste relève de la géographie et des statistiques : l'Angleterre comme berceau du tennis sur gazon, le gazon de Wimbledon, la terre de Roland-Garros, la Coupe Davis et ses débuts en 1900, les semaines de Djokovic à la place de numéro un et la première championne de l'ère Open."
+      ],
+      "covers": [
+        "Le langage du score : love pour zéro, aces, volées et le love game parfait",
+        "Le Grand Chelem : Open d'Australie, Roland-Garros, Wimbledon et US Open, les quatre la même année civile",
+        "Wimbledon, le plus ancien tournoi, sur gazon à Londres, et Roland-Garros, le seul Grand Chelem sur terre battue",
+        "La Coupe Davis, fondée en 1900, et le gain d'un set : six jeux avec deux jeux d'avance",
+        "Records : les plus de 420 semaines de Novak Djokovic à la première place et le titre de Nancy Richey en 1968"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi le zéro s'appelle-t-il « love » au tennis ?",
+          "Nul ne le sait avec certitude ; l'origine du terme est débattue. Ce qui est établi, c'est que « love » désigne le zéro depuis la fin du XIXe siècle et qu'un love game est un jeu de service gagné sans céder un seul point."
+        ],
+        [
+          "Qu'est-ce qui compte comme un Grand Chelem ?",
+          "Remporter les quatre tournois majeurs — Open d'Australie, Roland-Garros, Wimbledon et US Open — la même année civile. Le quiz demande aussi la surface : gazon à Wimbledon, terre battue à Roland-Garros."
+        ],
+        [
+          "Wimbledon est-il vraiment le plus ancien ?",
+          "Oui. Wimbledon est le plus ancien tournoi de tennis du monde, se joue à Londres sur gazon et reste le seul Grand Chelem disputé sur cette surface. C'est aussi le tournoi auquel on associe le plus l'expression Grand Chelem."
+        ],
+        [
+          "Qui est resté le plus longtemps numéro un mondial ?",
+          "Novak Djokovic. En 2024, il avait passé plus de 420 semaines en tête du classement ATP, davantage que tout autre joueur. Le quiz demande aussi la Coupe Davis, compétition internationale par équipes créée en 1900."
+        ]
+      ],
+      "title": "Quiz tennis — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le tennis : le décompte des points, love et le love game, les quatre Grands Chelems, Wimbledon, la terre battue et la Coupe Davis. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "体育测验",
+      "crumb": "网球",
+      "h1": "网球测验",
+      "intro": [
+        "网球有自己的一套行话，这项运动的趣味有一半就在学会说它。这份测验从词语开始——表示零分的“love”、发球直接得分的 ace、截击，以及发球方一分不失的 love game——再走向赛历：组成“大满贯”的四项大赛，以及其中最古老的一项——在伦敦草场举行的温布尔登。",
+        "题目接着向外扩展：法网的红土、1900 年创办的男子团体赛戴维斯杯，以及德约科维奇的纪录——到 2024 年，他已累计超过 420 周位居世界第一。有一道题回溯公开赛年代的开端，1968 年南希·里奇在法网夺冠；另一道题问哪个国家赋予了这项运动现代草场形态。",
+        "不用账号，没有计时，也不限尝试次数——按自己的节奏答完十五题，再去核对游戏下方的完整答案。每题都有一行解释，所以即使把罗兰·加洛斯的场地或戴维斯杯的创办年份记错，也仍然学到东西。先为分数玩一遍，再为这项运动的历史玩一遍。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "测验一半考语言，一半考地点。有几道题专门考最让新手困惑的术语——love、ace、截击、love game——以及一盘究竟怎么赢：先拿六局，打到 6 比 6 后要领先两局。",
+        "其余考的是地理与纪录：英格兰是草场网球的发源地，温网在草场，罗兰·加洛斯在红土，戴维斯杯始于 1900 年，德约科维奇的世界第一周数，以及公开赛年代的第一位女单大满贯冠军。"
+      ],
+      "covers": [
+        "计分语言：表示零分的 love、ace、截击与完美的 love game",
+        "大满贯：澳网、法网、温网、美网——同一日历年内全部拿下",
+        "温网是最古老的赛事，在伦敦草场举行；法网则是唯一的红土大满贯",
+        "1900 年创办的戴维斯杯，以及一盘的取胜方式：六局且领先两局",
+        "纪录：德约科维奇超过 420 周世界第一，以及南希·里奇 1968 年的法网冠军"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "网球里为什么把零分叫作 love？",
+          "没有人确切知道，这个词的来源至今有争议。可以确定的是，自 19 世纪末起，“love”就用来表示零分；而 love game 指发球方一分未失就拿下一局。"
+        ],
+        [
+          "什么才算大满贯？",
+          "在同一日历年内赢下四项大赛——澳网、法网、温网和美网。测验还会问场地：温网在草场，法网在红土。"
+        ],
+        [
+          "温网真的是最古老的吗？",
+          "是的。温布尔登是世界上最古老的网球赛事，在伦敦的草场举行，也是唯一仍在草场进行的大满贯。提到“大满贯”这个词，人们最先想到的也是它。"
+        ],
+        [
+          "谁占据世界第一的时间最长？",
+          "诺瓦克·德约科维奇。到 2024 年，他位居 ATP 榜首的周数已超过 420 周，是史上最多的球员。测验还问到戴维斯杯——这项 1900 年创办的国际男子团体赛事。"
+        ]
+      ],
+      "title": "网球测验 — {n} 道题附答案",
+      "desc": "{n} 道网球题：计分术语、love 与 love game、四大满贯、温网、红土与戴维斯杯，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "スポーツクイズ",
+      "crumb": "テニス",
+      "h1": "テニスクイズ",
+      "intro": [
+        "テニスには独自の言葉があり、その魅力の半分はそれを話せるようになることにあります。このクイズは言葉から始まります。ゼロを表す「ラブ」、エース、ボレー、サーバーが一点も失わずに取るラブゲーム。そこから日程表へと広がり、四大大会でグランドスラムを成す四つのトーナメント、そして最古のウィンブルドン（ロンドンの芝コート）へ進みます。",
+        "さらに問いは広がります。全仏オープンのクレーコート、1900年に創設された男子国別対抗戦デビスカップ、そして2024年までに世界ランキング1位の在位週数が420週を超えたノバク・ジョコビッチの記録です。オープン化時代の幕開けにさかのぼり、1968年全仏で優勝したナンシー・リッチーを問う問題もあれば、近代の芝のテニスを生んだ国を問う問題もあります。",
+        "アカウント不要、タイマーなし、挑戦回数も無制限。十五問を自分のペースで解き、ゲームの下にある完全な解答一覧で確かめてください。どの解答にも一行の解説がつくので、全仏のサーフェスやデビスカップの創設年を間違えても学びは残ります。まずは得点のために、もう一度はテニスの歴史のために。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "クイズは言葉と場所の二つに分かれます。初心者が最も戸惑う用語——ラブ、エース、ボレー、ラブゲーム——や、セットを実際にどう取るのか（六ゲーム、6-6からは二ゲーム差）を問う問題がいくつかあります。",
+        "残りは地理と記録です。芝のテニス発祥の地イングランド、ウィンブルドンの芝、ローラン・ギャロスのクレー、1900年に始まったデビスカップ、ジョコビッチの1位在位週数、そしてオープン化時代最初の女子シングルス王者。"
+      ],
+      "covers": [
+        "得点の言葉：ゼロのラブ、エース、ボレー、そして完璧なラブゲーム",
+        "グランドスラム：全豪、全仏、ウィンブルドン、全米を同じ暦年にすべて制する",
+        "最古の大会ウィンブルドン（ロンドンの芝）と、唯一クレーで行われる全仏",
+        "1900年創設のデビスカップ、そしてセットの取り方：六ゲーム、二ゲーム差",
+        "記録：ジョコビッチの420週超の世界1位在位と、ナンシー・リッチーの1968年全仏制覇"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "テニスでゼロをラブと呼ぶのはなぜ？",
+          "確かなことは分かっておらず、語源には諸説あります。分かっているのは、19世紀後半からゼロ点を「ラブ」と呼んできたこと、そしてラブゲームがサーバーが一点も失わずに取るサービスゲームだということです。"
+        ],
+        [
+          "グランドスラムとは何ですか？",
+          "同じ暦年に四大大会——全豪オープン、全仏オープン、ウィンブルドン、全米オープン——をすべて制することです。クイズではサーフェスも問います。ウィンブルドンは芝、全仏はクレーです。"
+        ],
+        [
+          "ウィンブルドンは本当に最も古いのですか？",
+          "はい。ウィンブルドンは世界最古のテニストーナメントで、ロンドンの芝コートで行われ、今も芝で争われる唯一のグランドスラムです。「グランドスラム」という言葉から最も連想される大会でもあります。"
+        ],
+        [
+          "世界1位の在位が最も長いのは誰ですか？",
+          "ノバク・ジョコビッチです。2024年までにATPランキング首位の在位週数は420週を超え、どの選手よりも長くなりました。クイズでは、1900年に始まった国際男子団体戦デビスカップも問います。"
+        ]
+      ],
+      "title": "テニスクイズ — {n}問・解答付き",
+      "desc": "テニスの得点用語、ラブとラブゲーム、四大大会、ウィンブルドン、クレーコート、デビスカップなど{n}問。すべて解説つき。"
+    }
+  }
+}

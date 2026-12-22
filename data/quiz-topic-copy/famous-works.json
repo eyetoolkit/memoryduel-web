@@ -1,0 +1,263 @@
+{
+  "slug": "famous-works",
+  "copy": {
+    "en": {
+      "eyebrow": "Arts quiz",
+      "crumb": "Famous works",
+      "h1": "Famous Works Quiz",
+      "intro": [
+        "Some works are recognised in a single second: four notes of a symphony, a swirl of blue over a village, a guitar line from a 1970s rock album. This quiz brings together fifteen of them across classical music, painting, ballet, opera, pop and rock, asking who made each one, which instrument or voice carries it, and what made it unforgettable in the first place.",
+        "The classical line runs from Vivaldi's Four Seasons and Beethoven's Moonlight Sonata, Für Elise, Fifth and Ninth symphonies to Tchaikovsky's Swan Lake, Stravinsky's Rite of Spring and Puccini's Turandot, with its famous aria Nessun Dorma. The modern line jumps to Van Gogh's Starry Night, Picasso's Guernica, Pink Floyd's The Dark Side of the Moon, Queen's We Are the Champions and The Eagles' Hotel California.",
+        "Every answer comes with a short explanation, and the full key sits below the quiz. No account, no timer and no limit on replays — play once for the score, then again to connect the work to its maker and to the moment that produced it. Whether you know the canon or just recognise the tunes, each question gives you enough to reason from."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions spread across centuries and forms rather than staying with one composer or one genre. You will move from Baroque violin concertos and Viennese symphonies to a Russian ballet, an Italian opera, two modernist paintings and a pair of rock albums, with each work identified by a clue about its sound, its subject or its history.",
+        "A second thread is the story behind the work: Beethoven continuing to compose as his hearing failed, the riots at the premiere of The Rite of Spring, the bombing that produced Guernica. Knowing who made a thing and knowing why it exists are treated as two separate questions."
+      ],
+      "covers": [
+        "Beethoven: the Moonlight Sonata for piano, Für Elise, the four-note opening of the Fifth and the Ode to Joy in the Ninth, which he finished while almost completely deaf",
+        "Vivaldi, Tchaikovsky and Stravinsky: The Four Seasons, Swan Lake and The Rite of Spring",
+        "Opera and song: Puccini's Turandot and Nessun Dorma; Queen's We Are the Champions",
+        "Painting: Van Gogh's Starry Night and Picasso's Guernica",
+        "Albums and rock: Pink Floyd's The Dark Side of the Moon and The Eagles' Hotel California"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Who composed the Fifth Symphony, and what is its famous motif?",
+          "Ludwig van Beethoven. Symphony No. 5 opens with four striking notes often described as da-da-da-DUM, one of the most recognisable motifs in all of classical music."
+        ],
+        [
+          "Which composer kept working after going deaf?",
+          "Ludwig van Beethoven. He began losing his hearing in his late twenties and was almost completely deaf by the time he composed his Ninth Symphony in 1824, whose fourth movement contains the Ode to Joy."
+        ],
+        [
+          "Which ballet caused a scandal at its premiere?",
+          "The Rite of Spring by Igor Stravinsky, composed in 1913. The work is famous for its revolutionary rhythm and for the riots it provoked at its first performance."
+        ],
+        [
+          "Which famous paintings came from Van Gogh and Picasso?",
+          "Vincent van Gogh painted The Starry Night in 1889 while staying at an asylum in France. Picasso painted Guernica in 1937 in response to the bombing of the Basque town of Guernica during the Spanish Civil War."
+        ]
+      ],
+      "title": "Famous Works Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on famous works: Beethoven's Fifth, Starry Night, Guernica, Swan Lake, Hotel California and more. All answers explained."
+    },
+    "de": {
+      "eyebrow": "Kultur-Quiz",
+      "crumb": "Berühmte Werke",
+      "h1": "Quiz über berühmte Werke",
+      "intro": [
+        "Manche Werke erkennt man in einer Sekunde: vier Töne einer Sinfonie, ein Wirbel aus Blau über einem Dorf, eine Gitarrenlinie von einem Rockalbum der 1970er. Dieses Quiz versammelt fünfzehn davon aus klassischer Musik, Malerei, Ballett, Oper, Pop und Rock und fragt, wer jedes geschaffen hat und was es unvergesslich machte.",
+        "Die klassische Linie reicht von Vivaldis Vier Jahreszeiten und Beethovens Mondscheinsonate, Für Elise, Fünfter und Neunter Sinfonie bis zu Tschaikowskis Schwanensee, Strawinskis Frühlingsopfer und Puccinis Turandot. Die moderne Linie springt zu Van Goghs Sternennacht, Picassos Guernica, Pink Floyds The Dark Side of the Moon, Queens We Are the Champions und den Eagles mit Hotel California.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Quiz. Kein Konto, keine Uhr, keine Begrenzung der Wiederholungen — einmal spielen für den Punktestand, dann noch einmal, um Werk und Urheber zu verbinden. Ob Sie den Kanon kennen oder nur die Melodien wiedererkennen: Jede Frage gibt Ihnen genug, um darauf zu schließen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen verteilen sich über Jahrhunderte und Gattungen, statt bei einem Komponisten oder einer Musikrichtung zu bleiben. Sie wandern von barocken Violinkonzerten und Wiener Sinfonien zu einem russischen Ballett, einer italienischen Oper, zwei modernen Gemälden und zwei Rockalben — jedes Werk wird über einen Hinweis zu Klang, Motiv oder Entstehung erkannt.",
+        "Ein zweiter Faden ist die Geschichte hinter dem Werk: Beethoven, der trotz nachlassenden Gehörs weiter komponierte, die Unruhen bei der Uraufführung des Frühlingsopfers, der Bombenangriff, aus dem Guernica entstand. Zu wissen, wer etwas geschaffen hat, und zu wissen, warum es existiert, gilt hier als zweierlei Wissen."
+      ],
+      "covers": [
+        "Beethoven: die Mondscheinsonate für Klavier, Für Elise, die vier Töne zu Beginn der Fünften und die Ode an die Freude in der Neunten, die er fast vollständig ertaubt vollendete",
+        "Vivaldi, Tschaikowski und Strawinski: Die vier Jahreszeiten, Schwanensee, Das Frühlingsopfer",
+        "Oper und Song: Puccinis Turandot mit Nessun Dorma; Queens We Are the Champions",
+        "Gemälde: Van Goghs Sternennacht und Picassos Guernica",
+        "Alben und Rock: Pink Floyds The Dark Side of the Moon und Hotel California der Eagles"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Wer komponierte die Fünfte Sinfonie, und was ist ihr berühmtes Motiv?",
+          "Ludwig van Beethoven. Die Sinfonie Nr. 5 beginnt mit vier markanten Tönen, die oft als da-da-da-DUM beschrieben werden — eines der bekanntesten Motive der gesamten klassischen Musik."
+        ],
+        [
+          "Welcher Komponist arbeitete weiter, obwohl er taub wurde?",
+          "Ludwig van Beethoven. In seinen späten Zwanzigern verlor er sein Gehör und war bei der Neunten Sinfonie 1824 nahezu vollständig taub; deren vierter Satz enthält den Freudenchor."
+        ],
+        [
+          "Welches Ballett sorgte bei der Uraufführung für einen Skandal?",
+          "Das Frühlingsopfer von Igor Strawinski, komponiert 1913. Das Werk ist für seinen revolutionären Rhythmus und die Unruhen bei der Uraufführung berühmt."
+        ],
+        [
+          "Welche berühmten Gemälde stammen von Van Gogh und Picasso?",
+          "Vincent van Gogh malte die Sternennacht 1889, während er in einer Anstalt in Frankreich lebte. Picasso malte Guernica 1937 als Reaktion auf die Bombardierung der baskischen Stadt Guernica im Spanischen Bürgerkrieg."
+        ]
+      ],
+      "title": "Quiz über berühmte Werke — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu berühmten Werken: Beethovens Fünfte, Sternennacht, Guernica, Schwanensee, Hotel California und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de arte",
+      "crumb": "Obras famosas",
+      "h1": "Quiz de obras famosas",
+      "intro": [
+        "Hay obras que se reconocen en un segundo: cuatro notas de una sinfonía, un remolino de azul sobre un pueblo, una línea de guitarra de un álbum de rock de los setenta. Este quiz reúne quince de ellas entre música clásica, pintura, ballet, ópera, pop y rock, y pregunta quién hizo cada una y qué la volvió inolvidable.",
+        "La línea clásica va de Las cuatro estaciones de Vivaldi y la Sonata Claro de Luna, Para Elisa, la Quinta y la Novena de Beethoven al Lago de los cisnes de Chaikovski, La consagración de la primavera de Stravinski y Turandot de Puccini. La línea moderna salta a La noche estrellada de Van Gogh, el Guernica de Picasso, The Dark Side of the Moon de Pink Floyd, We Are the Champions de Queen y Hotel California de The Eagles.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está debajo del quiz. Sin cuenta, sin cronómetro y sin límite de repeticiones: juega una vez por la puntuación y otra para unir cada obra con su autor. Tanto si conoces el canon como si solo reconoces las melodías, cada pregunta te da suficiente para razonar."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se reparten por siglos y formatos en vez de quedarse con un compositor o un género. Pasarás de los conciertos barrocos para violín y las sinfonías vienesas a un ballet ruso, una ópera italiana, dos cuadros modernistas y dos álbumes de rock, y cada obra se identifica por una pista sobre su sonido, su tema o su historia.",
+        "Un segundo hilo es la historia detrás de la obra: Beethoven siguiendo con la composición mientras perdía audición, los disturbios en el estreno de La consagración de la primavera, el bombardeo que dio origen al Guernica. Saber quién hizo algo y saber por qué existe se tratan como dos preguntas distintas."
+      ],
+      "covers": [
+        "Beethoven: la Sonata Claro de Luna para piano, Para Elisa, las cuatro notas iniciales de la Quinta y el Himno a la Alegría en la Novena, que terminó cuando ya era casi completamente sordo",
+        "Vivaldi, Chaikovski y Stravinski: Las cuatro estaciones, El lago de los cisnes y La consagración de la primavera",
+        "Ópera y canción: Turandot de Puccini con Nessun Dorma; We Are the Champions de Queen",
+        "Pintura: La noche estrellada de Van Gogh y el Guernica de Picasso",
+        "Álbumes y rock: The Dark Side of the Moon de Pink Floyd y Hotel California de The Eagles"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Quién compuso la Quinta Sinfonía y cuál es su famoso motivo?",
+          "Ludwig van Beethoven. La Sinfonía n.º 5 empieza con cuatro notas muy reconocibles, a menudo descritas como da-da-da-DUM, uno de los motivos más célebres de toda la música clásica."
+        ],
+        [
+          "¿Qué compositor siguió trabajando aunque se quedó sordo?",
+          "Ludwig van Beethoven. Empezó a perder audición a finales de los veinte y estaba casi completamente sordo cuando compuso la Novena Sinfonía en 1824, cuyo cuarto movimiento contiene el Himno a la Alegría."
+        ],
+        [
+          "¿Qué ballet escandalizó en su estreno?",
+          "La consagración de la primavera de Igor Stravinski, compuesta en 1913. La obra es famosa por su ritmo revolucionario y por los disturbios que provocó en el estreno."
+        ],
+        [
+          "¿Qué cuadros famosos pintaron Van Gogh y Picasso?",
+          "Vincent van Gogh pintó La noche estrellada en 1889 mientras estaba en un sanatorio en Francia. Picasso pintó Guernica en 1937 como respuesta al bombardeo de la localidad vasca de Guernica durante la Guerra Civil española."
+        ]
+      ],
+      "title": "Quiz de obras famosas — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre obras famosas: la Quinta de Beethoven, La noche estrellada, Guernica, El lago de los cisnes, Hotel California y más."
+    },
+    "fr": {
+      "eyebrow": "Quiz culture",
+      "crumb": "Œuvres célèbres",
+      "h1": "Quiz sur les œuvres célèbres",
+      "intro": [
+        "Certaines œuvres se reconnaissent en une seconde : quatre notes d’une symphonie, une spirale de bleu au-dessus d’un village, une ligne de guitare d’un album de rock des années 1970. Ce quiz en réunit quinze, de la musique classique à la peinture, du ballet à l’opéra, du pop au rock, et demande qui a créé chacune et ce qui l’a rendue inoubliable.",
+        "La ligne classique va des Quatre Saisons de Vivaldi et de la Sonate au clair de lune, de Für Elise, de la Cinquième et de la Neuvième de Beethoven au Lac des cygnes de Tchaïkovski, au Sacre du printemps de Stravinski et à Turandot de Puccini. La ligne moderne saute à La Nuit étoilée de Van Gogh, à Guernica de Picasso, à The Dark Side of the Moon de Pink Floyd, à We Are the Champions de Queen et à Hotel California des Eagles.",
+        "Chaque réponse s’accompagne d’une courte explication et le corrigé complet se trouve sous le quiz. Pas de compte, pas de chronomètre, pas de limite de reprises : jouez une fois pour le score, puis une autre pour relier l’œuvre à son auteur. Que vous connaissiez le canon ou que vous reconnaissiez seulement les mélodies, chaque question donne assez d’indices pour raisonner."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions se répartissent sur plusieurs siècles et plusieurs formes, au lieu de rester chez un compositeur ou dans un genre. Vous passerez des concertos baroques pour violon et des symphonies viennoises à un ballet russe, un opéra italien, deux tableaux modernistes et deux albums de rock ; chaque œuvre est identifiée par un indice sur son son, son sujet ou son histoire.",
+        "Un second fil est l’histoire derrière l’œuvre : Beethoven continuant à composer alors que son ouïe déclinait, les émeutes à la création du Sacre du printemps, le bombardement à l’origine de Guernica. Savoir qui a fait une chose et savoir pourquoi elle existe sont traités comme deux questions distinctes."
+      ],
+      "covers": [
+        "Beethoven : la Sonate au clair de lune pour piano, Für Elise, les quatre notes d’ouverture de la Cinquième et l’Ode à la joie dans la Neuvième, achevée alors qu’il était presque totalement sourd",
+        "Vivaldi, Tchaïkovski et Stravinski : Les Quatre Saisons, Le Lac des cygnes et Le Sacre du printemps",
+        "Opéra et chanson : Turandot de Puccini avec Nessun Dorma ; We Are the Champions de Queen",
+        "Peinture : La Nuit étoilée de Van Gogh et Guernica de Picasso",
+        "Albums et rock : The Dark Side of the Moon de Pink Floyd et Hotel California des Eagles"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Qui a composé la Cinquième Symphonie et quel est son motif célèbre ?",
+          "Ludwig van Beethoven. La Symphonie n° 5 s’ouvre sur quatre notes très reconnaissables, souvent décrites comme da-da-da-DUM, l’un des motifs les plus célèbres de toute la musique classique."
+        ],
+        [
+          "Quel compositeur a continué à travailler malgré sa surdité ?",
+          "Ludwig van Beethoven. Il a commencé à perdre l’audition vers la fin de la vingtaine et était presque totalement sourd lorsqu’il composa la Neuvième Symphonie en 1824, dont le quatrième mouvement contient l’Ode à la joie."
+        ],
+        [
+          "Quel ballet a scandalisé lors de sa création ?",
+          "Le Sacre du printemps d’Igor Stravinski, composé en 1913. L’œuvre est célèbre pour son rythme révolutionnaire et pour les émeutes qu’elle a provoquées à la première."
+        ],
+        [
+          "Quels tableaux célèbres ont été peints par Van Gogh et Picasso ?",
+          "Vincent van Gogh a peint La Nuit étoilée en 1889 pendant son séjour dans un asile en France. Picasso a peint Guernica en 1937 en réponse au bombardement de la ville basque de Guernica durant la guerre civile espagnole."
+        ]
+      ],
+      "title": "Quiz sur les œuvres célèbres — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur des œuvres célèbres : la Cinquième de Beethoven, La Nuit étoilée, Guernica, Le Lac des cygnes, Hotel California et plus."
+    },
+    "zh": {
+      "eyebrow": "艺术测验",
+      "crumb": "著名作品",
+      "h1": "著名作品测验",
+      "intro": [
+        "有些作品一秒就能认出来：一部交响曲开头的四个音符、村庄上空盘旋的蓝色、七十年代摇滚专辑里的一段吉他乐句。这份测验汇集了十五件这样的作品，横跨古典音乐、绘画、芭蕾、歌剧、流行与摇滚，问的是谁创作了它们，又是什么让它们令人难忘。",
+        "古典一线从维瓦尔第的《四季》与贝多芬的《月光奏鸣曲》《致爱丽丝》《第五交响曲》《第九交响曲》，延伸到柴可夫斯基的《天鹅湖》、斯特拉文斯基的《春之祭》和普契尼的《图兰朵》。现代一线则跳到梵高的《星月夜》、毕加索的《格尔尼卡》、平克·弗洛伊德的《The Dark Side of the Moon》、皇后乐队的《我们是冠军》和老鹰乐队的《加州旅馆》。",
+        "每道答案都附简短解析，完整答案就在测验下方。无需账号、没有计时、不限重玩——先玩一遍看分数，再玩一遍把作品和作者连起来。无论你熟悉经典，还是只认得旋律，每道题都给了足够的线索供你推理。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目分布在数百年与多种体裁之间，而不是集中在一位作曲家或一种风格上。你会从巴洛克小提琴协奏曲与维也纳交响曲，走到一部俄罗斯芭蕾、一部意大利歌剧、两幅现代主义绘画和两张摇滚专辑；每件作品都靠声音、题材或来历的线索来辨认。",
+        "第二条线索是作品背后的故事：贝多芬在听力衰退时仍继续创作，《春之祭》首演引发骚乱，《格尔尼卡》因一场轰炸而诞生。知道作品是谁做的，和知道它为什么存在，在这里被当成两个不同的问题。"
+      ],
+      "covers": [
+        "贝多芬：钢琴曲《月光奏鸣曲》《致爱丽丝》、《第五交响曲》开头的四个音符，以及《第九交响曲》末乐章的《欢乐颂》——他在几近完全失聪时完成了后者",
+        "维瓦尔第、柴可夫斯基与斯特拉文斯基：《四季》《天鹅湖》《春之祭》",
+        "歌剧与歌曲：普契尼《图兰朵》中的《今夜无人入睡》；皇后乐队的《我们是冠军》",
+        "绘画：梵高的《星月夜》与毕加索的《格尔尼卡》",
+        "专辑与摇滚：平克·弗洛伊德的《The Dark Side of the Moon》与老鹰乐队的《加州旅馆》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "《第五交响曲》是谁创作的，它的著名动机是什么？",
+          "路德维希·范·贝多芬。《第五交响曲》以四个极具辨识度的音符开场，常被形容为“哒-哒-哒-哒——”，是古典音乐中最著名的动机之一。"
+        ],
+        [
+          "哪位作曲家在失聪后仍继续创作？",
+          "路德维希·范·贝多芬。他二十多岁末开始丧失听力，到 1824 年创作《第九交响曲》时已几乎完全失聪，而这部作品的第四乐章正是《欢乐颂》合唱。"
+        ],
+        [
+          "哪部芭蕾舞剧的首演引发了骚动？",
+          "伊戈尔·斯特拉文斯基的《春之祭》，创作于 1913 年。这部作品以革命性的节奏和首演时引发的骚乱而闻名。"
+        ],
+        [
+          "梵高与毕加索画了哪些名画？",
+          "文森特·梵高于 1889 年在法国一家疗养院期间画下《星月夜》。毕加索于 1937 年创作《格尔尼卡》，回应西班牙内战期间巴斯克城镇格尔尼卡遭轰炸的事件。"
+        ]
+      ],
+      "title": "著名作品测验 — {n} 道题附答案",
+      "desc": "{n} 道著名作品题：贝多芬《第五交响曲》、《星月夜》、《格尔尼卡》、《天鹅湖》、《加州旅馆》等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "アートクイズ",
+      "crumb": "有名な作品",
+      "h1": "有名な作品クイズ",
+      "intro": [
+        "一瞬でそれとわかる作品があります。交響曲の最初の四つの音、村の上を渦巻く青、1970年代のロックアルバムのギターリフ。このクイズは、クラシック音楽、絵画、バレエ、オペラ、ポップス、ロックから十五の作品を集め、だれが作り、何がそれを忘れがたくしたのかを尋ねます。",
+        "クラシックの線は、ヴィヴァルディの『四季』とベートーヴェンの『月光ソナタ』『エリーゼのために』『第五交響曲』『第九交響曲』から、チャイコフスキーの『白鳥の湖』、ストラヴィンスキーの『春の祭典』、プッチーニの『トゥーランドット』へと続きます。現代の線は、ゴッホの『星月夜』、ピカソの『ゲルニカ』、ピンク・フロイドの『The Dark Side of the Moon』、クイーンの『ウィー・アー・ザ・チャンピオンズ』、イーグルスの『ホテル・カリフォルニア』へ跳びます。",
+        "すべての解答に短い解説が付き、完全な解答一覧はクイズの下にあります。アカウント不要、タイマーなし、繰り返しも自由です。まず一度解いて点数を確かめ、もう一度解いて作品と作者を結びつけてください。定番に詳しくても、メロディーだけを覚えていても、どの問題にも推理できるだけの手がかりがあります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は一人の作曲家や一つのジャンルに偏らず、時代と形式にまたがっています。バロックのヴァイオリン協奏曲やウィーンの交響曲から、ロシアのバレエ、イタリアのオペラ、二つの近代絵画、二枚のロックアルバムへと進み、どの作品も音や題材、来歴の手がかりによって見分けます。",
+        "もう一つの軸は作品の背景です。聴力を失いながら作曲を続けたベートーヴェン、『春の祭典』の初演で起きた騒動、『ゲルニカ』を生んだ爆撃。だれが作ったかを知ることと、なぜ存在するのかを知ることは、ここでは別の問いとして扱われます。"
+      ],
+      "covers": [
+        "ベートーヴェン：ピアノ曲『月光ソナタ』『エリーゼのために』、『第五交響曲』冒頭の四つの音、そして『第九交響曲』の『歓喜の歌』——ほぼ聞こえない状態で完成させた",
+        "ヴィヴァルディ、チャイコフスキー、ストラヴィンスキー：『四季』『白鳥の湖』『春の祭典』",
+        "オペラと歌：プッチーニ『トゥーランドット』の『誰も寝てはならぬ』、クイーンの『ウィー・アー・ザ・チャンピオンズ』",
+        "絵画：ゴッホの『星月夜』とピカソの『ゲルニカ』",
+        "アルバムとロック：ピンク・フロイドの『The Dark Side of the Moon』とイーグルスの『ホテル・カリフォルニア』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "『第五交響曲』を作ったのはだれで、有名な動機は何ですか？",
+          "ルートヴィヒ・ヴァン・ベートーヴェンです。交響曲第5番は四つの印象的な音で始まり、しばしばダダダダーンと表されます。クラシック音楽で最も有名な動機の一つです。"
+        ],
+        [
+          "聴力を失っても作曲を続けたのはだれですか？",
+          "ルートヴィヒ・ヴァン・ベートーヴェンです。20代の終わり頃から聴力を失い始め、1824年に交響曲第9番を作ったときにはほとんど聞こえませんでしたが、その第4楽章に『歓喜の歌』の合唱があります。"
+        ],
+        [
+          "初演で騒動を起こしたバレエはどれですか？",
+          "イーゴリ・ストラヴィンスキーの『春の祭典』で、1913年に作曲されました。革新的なリズムと、初演時に起きた騒動で知られています。"
+        ],
+        [
+          "ゴッホとピカソはどの有名な絵を描きましたか？",
+          "フィンセント・ファン・ゴッホは1889年、フランスの療養所にいたときに『星月夜』を描きました。ピカソは1937年、スペイン内戦中のバスク地方の町ゲルニカへの爆撃に応えて『ゲルニカ』を描きました。"
+        ]
+      ],
+      "title": "有名な作品クイズ — {n}問・解答付き",
+      "desc": "ベートーヴェンの第五、星月夜、ゲルニカ、白鳥の湖、ホテル・カリフォルニアなど{n}問の有名作品クイズ。すべて解説付き。"
+    }
+  }
+}

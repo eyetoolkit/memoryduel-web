@@ -1,0 +1,263 @@
+{
+  "slug": "geology",
+  "copy": {
+    "en": {
+      "eyebrow": "Science quiz",
+      "crumb": "Geology",
+      "h1": "Geology Quiz",
+      "intro": [
+        "Geology is the study of a machine that runs on a clock measured in millions of years. Its parts are familiar — rock, ice, air, magma — but the way they move is not: a crust thin enough to be a skin, an outer core of liquid iron and nickel whose motion makes the magnetic field, glaciers that grind valleys over millennia, and a supercontinent called Pangaea that came together about 335 million years ago.",
+        "The fifteen questions here run from the outermost layer where life exists to the tallest known mountain in the solar system, Olympus Mons on Mars, roughly 21 km high. Along the way you get the hardest natural substance, diamond at 10 on the Mohs scale; the three rock families; the Great Oxygenation Event; the Ring of Fire around the Pacific; and the silicate weathering that pulls carbon dioxide out of the air.",
+        "Each answer comes with a short explanation, and the full answer key sits below the game. No account, no timer, no limit on retries. Some items are pure definition, others ask you to connect one part of the planet to another — which layer is liquid, which gas dominates the atmosphere, which element dominates the crust — and the explanations keep the reasoning visible."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions are organised around systems rather than list-learning. You will meet the crust, the liquid outer core and the magnetic reversals it produces, then move outward to glaciers, atmosphere and the rock cycle, before jumping to Mars for a sense of scale.",
+        "A few items deliberately separate geology from chemistry and astronomy. A mineral is not a rock; oxygen, not nitrogen, is the most abundant element in the crust, even though nitrogen dominates the air; and the tallest mountain is not on Earth at all."
+      ],
+      "covers": [
+        "Earth's interior: the crust as the outermost layer, the liquid iron-nickel outer core and the magnetic reversals that swap the poles",
+        "Rocks and minerals: diamond at 10 on the Mohs scale, the three rock types, and the mineral as building block rather than rock",
+        "Air and ice: nitrogen at about 78% of the atmosphere against oxygen at 21%, and glaciation as the slow movement of ice",
+        "Deep time: an Earth roughly 4.5 billion years old, the Great Oxygenation Event, Pangaea at 335 million years ago and the carbon cycle",
+        "Scale and hazards: Olympus Mons at about 21 km on Mars, the Ring of Fire around the Pacific, and oxygen at about 46% of the crust"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is geology only about rocks?",
+          "No. The quiz covers the atmosphere, the liquid outer core and the magnetic field, glaciers, the age of the Earth and even a mountain on Mars. Rocks are the starting point, but the subject is the whole planet and how its parts move."
+        ],
+        [
+          "Why is Olympus Mons in a geology quiz?",
+          "Because geology is not limited to Earth. Olympus Mons on Mars rises about 21 km and is the tallest known mountain in the solar system; it is a useful reminder of how large volcanic structures can become on a smaller planet."
+        ],
+        [
+          "How old is the Earth, and how do we know?",
+          "About 4.5 billion years — radiometric dating and other evidence point to roughly 4.54 billion, which is about one-third of the age of the universe. That figure is one of the answers in the set."
+        ],
+        [
+          "Do I need chemistry to answer these questions?",
+          "Only a little. You need to know that the crust is about 46% oxygen by mass, that the atmosphere is mostly nitrogen, and that weathering of silicate rocks draws down carbon dioxide over geological time. Each explanation states the point plainly."
+        ]
+      ],
+      "title": "Geology Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question geology quiz on Earth's crust and core, diamond, Pangaea, the Ring of Fire and Olympus Mons. Every answer is explained."
+    },
+    "de": {
+      "eyebrow": "Wissenschafts-Quiz",
+      "crumb": "Geologie",
+      "h1": "Geologie-Quiz",
+      "intro": [
+        "Geologie ist die Lehre von einer Maschine, die nach einer Uhr in Jahrmillionen läuft. Ihre Teile kennt man — Gestein, Eis, Luft, Magma —, ihre Bewegungen nicht: eine Kruste, dünn wie Haut; ein äußerer Kern aus flüssigem Eisen und Nickel, dessen Strömung das Magnetfeld erzeugt; Gletscher, die über Jahrtausende Täler schleifen; und ein Superkontinent namens Pangaea, der vor etwa 335 Millionen Jahren zusammenfand.",
+        "Die fünfzehn Fragen reichen von der äußersten Schicht, in der Leben existiert, bis zum höchsten bekannten Berg des Sonnensystems, Olympus Mons auf dem Mars mit rund 21 km. Unterwegs begegnen Ihnen die härteste natürliche Substanz, Diamant mit 10 auf der Mohs-Skala; die drei Gesteinsfamilien; das Große Oxidationsereignis; der Ring of Fire im Pazifik; und die Silikatverwitterung, die Kohlendioxid aus der Luft zieht.",
+        "Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche. Manche Fragen sind reine Definition, andere verlangen, einen Teil des Planeten mit einem anderen zu verbinden — welche Schicht flüssig ist, welches Gas die Luft beherrscht, welches Element die Kruste."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen sind um Systeme herum gebaut, nicht um Listenwissen. Zuerst Kruste, flüssiger äußerer Kern und die Umpolungen des Magnetfelds, dann nach außen zu Gletschern, Atmosphäre und Gesteinskreislauf, bevor es zum Maßstab auf den Mars geht.",
+        "Einige Fragen trennen bewusst Geologie von Chemie und Astronomie. Ein Mineral ist kein Gestein; Sauerstoff, nicht Stickstoff, ist das häufigste Element der Kruste, obwohl Stickstoff die Luft dominiert; und der höchste Berg steht gar nicht auf der Erde."
+      ],
+      "covers": [
+        "Das Innere der Erde: die Kruste als äußerste Schicht, der flüssige äußere Kern aus Eisen und Nickel und die Umpolungen des Magnetfelds",
+        "Gesteine und Minerale: Diamant mit 10 auf der Mohs-Skala, die drei Gesteinsarten und das Mineral als Baustein statt als Gestein",
+        "Luft und Eis: Stickstoff mit etwa 78 % der Atmosphäre gegen Sauerstoff mit 21 %, und Vergletscherung als langsames Fließen des Eises",
+        "Tiefe Zeit: eine Erde von rund 4,5 Milliarden Jahren, das Große Oxidationsereignis, Pangaea vor 335 Millionen Jahren und der Kohlenstoffkreislauf",
+        "Maßstab und Gefahren: Olympus Mons mit etwa 21 km auf dem Mars, der Ring of Fire im Pazifik und Sauerstoff mit rund 46 % der Kruste"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es in der Geologie nur um Gesteine?",
+          "Nein. Das Quiz behandelt Atmosphäre, flüssigen äußeren Kern und Magnetfeld, Gletscher, das Alter der Erde und sogar einen Berg auf dem Mars. Gesteine sind der Ausgangspunkt, doch das Fach umfasst den ganzen Planeten und die Bewegungen seiner Teile."
+        ],
+        [
+          "Warum kommt Olympus Mons in einem Geologie-Quiz vor?",
+          "Weil Geologie nicht auf die Erde beschränkt ist. Olympus Mons auf dem Mars ragt etwa 21 km auf und ist der höchste bekannte Berg des Sonnensystems; er zeigt, wie gewaltig Vulkane auf einem kleineren Planeten werden können."
+        ],
+        [
+          "Wie alt ist die Erde, und woher weiß man das?",
+          "Etwa 4,5 Milliarden Jahre — radiometrische Datierungen und andere Belege deuten auf rund 4,54 Milliarden, also etwa ein Drittel des Alters des Universums. Diese Zahl ist eine der Antworten im Satz."
+        ],
+        [
+          "Brauche ich Chemie für diese Fragen?",
+          "Nur ein wenig. Man sollte wissen, dass die Kruste nach Masse etwa 46 % Sauerstoff enthält, dass die Atmosphäre überwiegend aus Stickstoff besteht und dass die Verwitterung von Silikatgestein über geologische Zeiträume Kohlendioxid bindet. Jede Erklärung sagt das schlicht."
+        ]
+      ],
+      "title": "Geologie-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Geologie-Quiz mit {n} Fragen: Erdkruste und Kern, Diamant, Pangaea, Ring of Fire und Olympus Mons. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de ciencia",
+      "crumb": "Geología",
+      "h1": "Quiz de geología",
+      "intro": [
+        "La geología estudia una máquina que funciona con un reloj medido en millones de años. Sus piezas resultan conocidas —roca, hielo, aire, magma—, pero sus movimientos no: una corteza fina como una piel, un núcleo externo de hierro y níquel líquidos cuyo movimiento genera el campo magnético, glaciares que excavan valles durante milenios y un supercontinente llamado Pangea que se reunió hace unos 335 millones de años.",
+        "Las quince preguntas van desde la capa más externa donde existe la vida hasta la montaña más alta conocida del sistema solar, el Olympus Mons en Marte, de unos 21 km. Por el camino aparecen la sustancia natural más dura, el diamante con 10 en la escala de Mohs; las tres familias de rocas; el Gran Evento de Oxigenación; el Anillo de Fuego del Pacífico; y la meteorización de silicatos que retira dióxido de carbono del aire.",
+        "Cada respuesta trae una explicación breve y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos. Unas preguntas son definición pura; otras piden conectar una parte del planeta con otra: qué capa es líquida, qué gas domina la atmósfera, qué elemento domina la corteza."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se organizan por sistemas y no como una lista para memorizar. Primero la corteza, el núcleo externo líquido y las inversiones del campo magnético; después, hacia fuera, los glaciares, la atmósfera y el ciclo de las rocas, antes de saltar a Marte para tomar la escala.",
+        "Algunas preguntas separan a propósito la geología de la química y la astronomía. Un mineral no es una roca; el oxígeno, no el nitrógeno, es el elemento más abundante de la corteza, aunque el nitrógeno domine el aire; y la montaña más alta no está en la Tierra."
+      ],
+      "covers": [
+        "El interior de la Tierra: la corteza como capa externa, el núcleo externo líquido de hierro y níquel y las inversiones magnéticas que cambian los polos",
+        "Rocas y minerales: el diamante con 10 en la escala de Mohs, los tres tipos de roca y el mineral como ladrillo y no como roca",
+        "Aire y hielo: nitrógeno en torno al 78 % de la atmósfera frente a oxígeno al 21 %, y la glaciación como movimiento lento del hielo",
+        "Tiempo profundo: una Tierra de unos 4.500 millones de años, el Gran Evento de Oxigenación, Pangea hace 335 millones de años y el ciclo del carbono",
+        "Escala y peligros: el Olympus Mons de unos 21 km en Marte, el Anillo de Fuego del Pacífico y el oxígeno con cerca del 46 % de la corteza"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿La geología trata solo de rocas?",
+          "No. El quiz cubre la atmósfera, el núcleo externo líquido y el campo magnético, los glaciares, la edad de la Tierra e incluso una montaña de Marte. Las rocas son el punto de partida, pero la disciplina abarca el planeta entero y el movimiento de sus partes."
+        ],
+        [
+          "¿Por qué aparece el Olympus Mons en un quiz de geología?",
+          "Porque la geología no se limita a la Tierra. El Olympus Mons en Marte se eleva unos 21 km y es la montaña más alta conocida del sistema solar; sirve para ver hasta dónde crecen los volcanes en un planeta más pequeño."
+        ],
+        [
+          "¿Cuántos años tiene la Tierra y cómo lo sabemos?",
+          "Unos 4.500 millones de años: la datación radiométrica y otras pruebas apuntan a unos 4.540 millones, cerca de un tercio de la edad del universo. Esa cifra es una de las respuestas del conjunto."
+        ],
+        [
+          "¿Hace falta química para responder?",
+          "Solo un poco. Hay que saber que la corteza tiene cerca del 46 % de oxígeno en masa, que la atmósfera es sobre todo nitrógeno y que la meteorización de silicatos retira dióxido de carbono a lo largo del tiempo geológico. Cada explicación lo dice con claridad."
+        ]
+      ],
+      "title": "Quiz de geología — {n} preguntas con respuestas",
+      "desc": "Un quiz de geología con {n} preguntas: corteza y núcleo, diamante, Pangea, Anillo de Fuego y Olympus Mons. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de science",
+      "crumb": "Géologie",
+      "h1": "Quiz sur la géologie",
+      "intro": [
+        "La géologie étudie une machine dont l'horloge se compte en millions d'années. Ses pièces sont familières — roche, glace, air, magma —, mais pas leurs mouvements : une croûte mince comme une peau, un noyau externe de fer et de nickel liquides dont les courants créent le champ magnétique, des glaciers qui creusent des vallées sur des millénaires et un supercontinent appelé Pangée, réuni il y a environ 335 millions d'années.",
+        "Les quinze questions vont de la couche la plus externe, où la vie existe, jusqu'à la plus haute montagne connue du système solaire, Olympus Mons sur Mars, haute d'environ 21 km. Au passage : la substance naturelle la plus dure, le diamant à 10 sur l'échelle de Mohs ; les trois familles de roches ; le Grand Événement d'oxygénation ; la ceinture de feu du Pacifique ; et l'altération des silicates qui extrait le dioxyde de carbone de l'air.",
+        "Chaque réponse s'accompagne d'une courte explication, et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais. Certaines questions sont de pure définition ; d'autres demandent de relier une partie de la planète à une autre : quelle couche est liquide, quel gaz domine l'atmosphère, quel élément domine la croûte."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions s'organisent par systèmes plutôt que comme une liste à apprendre. D'abord la croûte, le noyau externe liquide et les inversions du champ magnétique, puis vers l'extérieur les glaciers, l'atmosphère et le cycle des roches, avant un saut sur Mars pour l'échelle.",
+        "Quelques questions séparent volontairement la géologie de la chimie et de l'astronomie. Un minéral n'est pas une roche ; l'oxygène, et non l'azote, est l'élément le plus abondant de la croûte, bien que l'azote domine l'air ; et la plus haute montagne n'est pas sur Terre."
+      ],
+      "covers": [
+        "L'intérieur de la Terre : la croûte comme couche externe, le noyau externe liquide de fer et de nickel et les inversions magnétiques qui échangent les pôles",
+        "Roches et minéraux : le diamant à 10 sur l'échelle de Mohs, les trois types de roches et le minéral comme brique et non comme roche",
+        "Air et glace : l'azote pour environ 78 % de l'atmosphère contre l'oxygène à 21 %, et la glaciation comme lent mouvement de la glace",
+        "Temps profond : une Terre d'environ 4,5 milliards d'années, le Grand Événement d'oxygénation, la Pangée il y a 335 millions d'années et le cycle du carbone",
+        "Échelle et dangers : Olympus Mons à environ 21 km sur Mars, la ceinture de feu du Pacifique et l'oxygène pour près de 46 % de la croûte"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "La géologie ne parle-t-elle que de roches ?",
+          "Non. Le quiz couvre l'atmosphère, le noyau externe liquide et le champ magnétique, les glaciers, l'âge de la Terre et même une montagne de Mars. Les roches sont le point de départ, mais la discipline englobe la planète entière et le mouvement de ses parties."
+        ],
+        [
+          "Pourquoi Olympus Mons dans un quiz de géologie ?",
+          "Parce que la géologie ne s'arrête pas à la Terre. Olympus Mons, sur Mars, culmine à environ 21 km et constitue la plus haute montagne connue du système solaire ; cela montre l'ampleur que prennent les volcans sur une planète plus petite."
+        ],
+        [
+          "Quel âge a la Terre, et comment le sait-on ?",
+          "Environ 4,5 milliards d'années : la datation radiométrique et d'autres indices donnent environ 4,54 milliards, soit près d'un tiers de l'âge de l'univers. Ce chiffre est l'une des réponses de la série."
+        ],
+        [
+          "Faut-il de la chimie pour répondre ?",
+          "Un peu seulement. Il faut savoir que la croûte contient environ 46 % d'oxygène en masse, que l'atmosphère est surtout de l'azote et que l'altération des silicates retire du dioxyde de carbone sur les temps géologiques. Chaque explication le dit simplement."
+        ]
+      ],
+      "title": "Quiz sur la géologie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur la géologie : croûte et noyau, diamant, Pangée, ceinture de feu et Olympus Mons. Réponses expliquées."
+    },
+    "zh": {
+      "eyebrow": "科学测验",
+      "crumb": "地质学",
+      "h1": "地质学测验",
+      "intro": [
+        "地质学研究一台用“百万年”作刻度的机器。它的零件都很熟悉——岩石、冰、空气、岩浆——可它们运动的方式却不然：一层薄得像皮肤的地壳；由液态铁镍组成的外核，其流动产生了磁场；用几千年磨出山谷的冰川；还有约3.35亿年前拼合起来的超大陆盘古。",
+        "这十五道题从有生命存在的最外层开始，一直到太阳系已知最高的山——火星上的奥林帕斯山，高约21公里。沿途你会遇到最硬的天然物质金刚石（莫氏硬度10）、三大岩类、大氧化事件、环太平洋的“火环”，以及把二氧化碳从空气中带走的硅酸盐风化。",
+        "每题附一句解析，完整答案就在游戏下方。无需注册、没有计时、不限次数。有些题纯考定义，有些则要你把行星的这一部分和另一部分联系起来：哪一层是液态、什么气体在大气中占主导、什么元素在地壳中最多。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目按系统编排，而不是按清单记忆。先讲地壳、液态外核与它带来的地磁反转，再向外走到冰川、大气与岩石循环，最后跳到火星去体会尺度。",
+        "有几道题有意把地质学与化学、天文学分开：矿物不是岩石；地壳中含量最多的元素是氧而不是氮，尽管大气由氮主导；最高的山根本不在大地上。"
+      ],
+      "covers": [
+        "地球内部：作为最外层的地壳、液态铁镍外核，以及南北磁极互换的地磁反转",
+        "岩石与矿物：莫氏硬度10的金刚石、三大岩类，以及作为“砖块”而非岩石的矿物",
+        "空气与冰：大气中约78%的氮与21%的氧，以及冰川缓慢流动的冰川作用",
+        "深时：约45亿岁的地球、大氧化事件、3.35亿年前的盘古大陆与碳循环",
+        "尺度与灾害：火星上约21公里的奥林帕斯山、环太平洋火环，以及占地壳约46%的氧"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "地质学只讲岩石吗？",
+          "不是。测验还涉及大气、液态外核与磁场、冰川、地球的年龄，甚至火星上的一座山。岩石只是起点，这门学科研究的是整颗行星以及各部分如何运动。"
+        ],
+        [
+          "为什么地质学测验里会有奥林帕斯山？",
+          "因为地质学并不限于地球。火星上的奥林帕斯山高约21公里，是太阳系已知最高的山；它提醒我们，在较小的行星上火山能长到多大规模。"
+        ],
+        [
+          "地球有多大年纪，我们怎么知道？",
+          "约45亿年——放射性定年与其他证据指向约45.4亿年，大约是宇宙年龄的三分之一。这个数字本身就是本组题的一个答案。"
+        ],
+        [
+          "答这些题需要化学吗？",
+          "只需要一点。要知道地壳按质量约含46%的氧、大气主要是氮，以及硅酸盐风化在漫长地质时间里吸收二氧化碳。每条解析都会把这一点讲明白。"
+        ]
+      ],
+      "title": "地质学测验 — {n} 道题附答案",
+      "desc": "{n} 道地质学题：地壳与地核、金刚石、盘古大陆、环太平洋火环与奥林帕斯山，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "理科クイズ",
+      "crumb": "地質学",
+      "h1": "地質学クイズ",
+      "intro": [
+        "地質学は、百万年という目盛りの時計で動く機械を研究します。部品は見慣れたものです。岩石、氷、空気、マグマ。しかしその動き方はそうではありません。皮膚のように薄い地殻、液体の鉄とニッケルからなる外核とその流れが生む磁場、何千年もかけて谷を削る氷河、そして約三億三千五百万年前に集まった超大陸パンゲアです。",
+        "十五の問いは、生命が存在する最も外側の層から、太陽系で知られる最も高い山、火星のオリンポス山（高さ約二十一キロ）まで及びます。途中で最も硬い天然の物質ダイヤモンド（モース硬度10）、三つの岩石の種類、大酸化イベント、太平洋の環状火帯、そして空気から二酸化炭素を引き抜くケイ酸塩の風化に出会います。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、回数制限なし。定義だけを問うものもあれば、惑星の一部と別の部分を結びつけるものもあります。どの層が液体か、どの気体が大気を占めるか、どの元素が地殻に多いか。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は暗記項目の一覧ではなく、仕組みごとに並んでいます。まず地殻、液体の外核、そしてそれが生む地磁気の逆転。次に外へ向かって氷河、大気、岩石の循環へ進み、最後に火星へ跳んで尺度を確かめます。",
+        "地質学を化学や天文学から切り分ける問いもいくつかあります。鉱物は岩石ではありません。大気を窒素が占めても、地殻で最も多い元素は酸素です。そして最も高い山は地球にはありません。"
+      ],
+      "covers": [
+        "地球の内部：最も外側の層としての地殻、液体の鉄とニッケルの外核、南北の磁極が入れ替わる地磁気逆転",
+        "岩石と鉱物：モース硬度10のダイヤモンド、三つの岩石の種類、そして岩石ではなく素材である鉱物",
+        "空気と氷：大気の約78パーセントを占める窒素と21パーセントの酸素、氷がゆっくり流れる氷河作用",
+        "深い時間：約45億歳の地球、大酸化イベント、三億三千五百万年前のパンゲア、炭素循環",
+        "尺度と災害：火星の高さ約21キロのオリンポス山、太平洋の環状火帯、地殻の約46パーセントを占める酸素"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "地質学は岩石だけの学問ですか？",
+          "いいえ。このクイズは大気、液体の外核と磁場、氷河、地球の年齢、そして火星の山まで扱います。岩石は出発点にすぎず、学問全体は惑星とその各部分の動きを見るものです。"
+        ],
+        [
+          "なぜ地質学のクイズにオリンポス山が出るのですか？",
+          "地質学は地球に限られないからです。火星のオリンポス山は高さ約二十一キロで、太陽系で知られる最も高い山です。小さな惑星で火山がどれほど大きくなれるかを教えてくれます。"
+        ],
+        [
+          "地球の年齢はどれくらいで、どうして分かるのですか？",
+          "約45億年です。放射年代測定などの証拠は約45.4億年を示し、宇宙の年齢の約三分の一に当たります。この数字もこの回の答えの一つです。"
+        ],
+        [
+          "答えるのに化学の知識は必要ですか？",
+          "少しだけです。地殻の質量の約46パーセントが酸素であること、大気の主成分が窒素であること、ケイ酸塩の風化が地質学的な時間で二酸化炭素を減らすことを知っておけば十分です。どの解説もそれを平易に述べています。"
+        ]
+      ],
+      "title": "地質学クイズ — {n}問・解答付き",
+      "desc": "地殻と核、ダイヤモンド、パンゲア、環状火帯、オリンポス山など地質学{n}問。すべて解説つき。"
+    }
+  }
+}

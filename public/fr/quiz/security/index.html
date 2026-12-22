@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr" data-site="memory">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F4F5F9">
+  <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#12131F');}}catch(e){}})();</script>
+  <title>Quiz de cybersécurité — 15 questions avec réponses</title>
+  <meta name="description" content="Un quiz de 15 questions sur la sécurité informatique : pare-feu, phishing, HTTPS, hachage, AES et dark web. Chaque réponse expliquée.">
+  <link rel="canonical" href="https://www.memoryduel.com/fr/quiz/security/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MemoryDuel">
+  <meta property="og:url" content="https://www.memoryduel.com/fr/quiz/security/">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Quiz de cybersécurité — 15 questions avec réponses">
+  <meta property="og:description" content="Un quiz de 15 questions sur la sécurité informatique : pare-feu, phishing, HTTPS, hachage, AES et dark web. Chaque réponse expliquée.">
+  <meta property="og:image" content="https://www.memoryduel.com/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quiz de cybersécurité — 15 questions avec réponses">
+  <meta name="twitter:description" content="Un quiz de 15 questions sur la sécurité informatique : pare-feu, phishing, HTTPS, hachage, AES et dark web. Chaque réponse expliquée.">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/quiz/security/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/quiz/security/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/quiz/security/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/quiz/security/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/quiz/security/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/quiz/security/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/quiz/security/">
+  <link rel="stylesheet" href="/shared/tokens.css?v=v3">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Quiz","name":"Quiz de cybersécurité","description":"Un quiz de 15 questions sur la sécurité informatique : pare-feu, phishing, HTTPS, hachage, AES et dark web. Chaque réponse expliquée.","url":"https://www.memoryduel.com/fr/quiz/security/","inLanguage":"fr","about":{"@type":"Thing","name":"sécurité"},"isPartOf":{"@type":"WebSite","name":"MemoryDuel","url":"https://www.memoryduel.com/"},"numberOfQuestions":15,"educationalUse":"auto-évaluation"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.memoryduel.com/fr/"},{"@type":"ListItem","position":2,"name":"Quiz","item":"https://www.memoryduel.com/fr/quiz/"},{"@type":"ListItem","position":3,"name":"Quiz de cybersécurité","item":"https://www.memoryduel.com/fr/quiz/security/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Faut-il des connaissances techniques ?","acceptedAnswer":{"@type":"Answer","text":"Non. Chaque question est à choix multiples et utilise des descriptions simples : le pare-feu est présenté comme un filtre de trafic, le phishing comme un faux message d'une entité de confiance et le hachage comme une empreinte de taille fixe."}},{"@type":"Question","name":"Pourquoi certains sujets reviennent-ils deux fois ?","acceptedAnswer":{"@type":"Answer","text":"Parce que le quiz vérifie à la fois la reconnaissance et la définition. Les pare-feu apparaissent comme fonction, but et définition ; le phishing comme exemple et comme description ; HTTPS est testé par son cadenas, son nom et le protocole TLS/SSL."}},{"@type":"Question","name":"Le quiz parle-t-il d'outils d'attaque ?","acceptedAnswer":{"@type":"Answer","text":"Non. Il reste sur des notions défensives : bloquer du trafic, repérer le phishing, chiffrer les connexions, vérifier l'intégrité et comprendre un logiciel d'anonymat comme Tor. Rien ici n'apprend à attaquer un système."}},{"@type":"Question","name":"Puis-je le refaire ?","acceptedAnswer":{"@type":"Answer","text":"Oui. L'ordre des réponses est fixe pour que le quiz reste reproductible, mais vous pouvez le refaire autant que vous voulez. Le corrigé ci-dessous montre la bonne option et une explication d'une ligne pour chaque question."}}]}]}</script>
+<link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
+  <link rel="stylesheet" href="/css/consent-md.css?v=md1">
+  <script src="/shared/analytics.js?v=ph0-1" defer></script>
+<link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+  <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
+</head>
+<body>
+<nav class="qz-nav">
+  <a class="qz-logo" href="/fr/"><span class="mk"></span>MemoryDuel</a>
+  <span class="sp"></span>
+  <a class="qz-navlink" href="/fr/quiz/">Tous les quiz</a>
+</nav>
+<main class="qz-wrap">
+  <p class="qz-crumb"><a href="/fr/">Accueil</a> / <a href="/fr/quiz/">Quiz</a> / Cybersécurité</p>
+  <header class="qz-hero">
+    <p class="qz-eyebrow">Quiz technologie</p>
+    <h1>Quiz de cybersécurité</h1>
+    <p class="qz-lead">La sécurité informatique est surtout un ensemble d'idées claires affublées de noms peu familiers. Un pare-feu n'est pas un mur mais un règlement pour le trafic ; le phishing n'est pas un virus mais un mensonge envoyé par courriel ; HTTPS est le petit cadenas qui signale une conversation chiffrée. Ce quiz met ces idées en ordre, une question courte à la fois.</p>
+    <p class="qz-lead">Certains items portent sur le vocabulaire : ce que signifie le H de HTTPS, ce que veut dire le O d'OAuth, pourquoi WPA2 utilise AES. D'autres portent sur la reconnaissance : un ver qui se copie d'une machine à l'autre, un faux message bancaire qui réclame votre mot de passe, un hachage qui révèle si les données ont changé, un site du dark web qui ne s'ouvre que par Tor. Plusieurs reviennent au pare-feu pour l'observer sous deux angles.</p>
+    <p class="qz-lead">Chaque réponse s'accompagne d'une explication simple et le corrigé complet se trouve sous le jeu. Sans compte, sans chronomètre et sans limite d'essais : jouez une fois pour le score, puis encore jusqu'à ce que la différence entre un virus et un ver, ou entre HTTPS et TLS, devienne évidente. Aucune question n'exige de laboratoire ni de logiciel particulier : seulement l'habitude de lire attentivement.</p>
+    <ul class="qz-stats"><li>15 questions</li><li>chaque réponse expliquée</li></ul>
+    <ul class="qz-jump">
+    <li><a href="#play">Jouer</a></li>
+    <li><a href="#answers">Corrigé</a></li>
+    <li><a href="#covers">Sujets</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </header>
+  <section class="qz-card" id="play">
+    <h2>Faire le quiz</h2>
+    <p class="qz-note">Touchez une réponse pour voir l’explication. Les touches numériques ou A–D fonctionnent aussi.</p>
+    <div id="qz-app"><p class="qz-note">La version interactive nécessite JavaScript. Le corrigé complet se trouve quelques lignes plus bas.</p></div>
+  </section>
+  <section class="qz-card" id="answers">
+    <h2>Corrigé</h2>
+    <p class="qz-note">Les 15 questions, avec la bonne réponse et l’explication.</p>
+    <ol class="qz-key">
+      <li>
+        <p class="qz-kq">Quelle est la fonction principale d'un pare-feu ?</p>
+        <p class="qz-ka">Réponse : <b>Empêcher les accès non autorisés à un réseau privé ou depuis celui-ci</b></p>
+        <p class="qz-ke">Un pare-feu agit comme une barrière entre un réseau de confiance et un réseau non fiable (comme Internet), surveillant et contrôlant le trafic entrant et sortant.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Quel est le but principal d'un pare-feu ?</p>
+        <p class="qz-ka">Réponse : <b>Bloquer le trafic réseau non autorisé</b></p>
+        <p class="qz-ke">Les pare-feux surveillent et contrôlent le trafic entrant et sortant, bloquant les accès non autorisés.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Lequel de ces éléments est un type de virus informatique ?</p>
+        <p class="qz-ka">Réponse : <b>Ver</b></p>
+        <p class="qz-ke">Un ver est un programme malveillant autonome qui se réplique afin de se propager à d'autres ordinateurs.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Laquelle de ces situations est un exemple courant de « phishing » ?</p>
+        <p class="qz-ka">Réponse : <b>Un e-mail se faisant passer pour une banque et demandant votre mot de passe</b></p>
+        <p class="qz-ke">Le phishing est une cyberattaque où les escrocs envoient des messages frauduleux (souvent des e-mails) se faisant passer pour des organisations réputées afin d'inciter les gens à divulguer des informations sensibles comme des mots de passe ou des numéros de carte de crédit.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Quel est le terme courant pour désigner un programme logiciel malveillant qui endommage les ordinateurs ?</p>
+        <p class="qz-ka">Réponse : <b>Virus</b></p>
+        <p class="qz-ke">Un virus informatique est un type de logiciel malveillant qui, une fois exécuté, se réplique en modifiant d'autres programmes informatiques et en insérant son propre code.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Lequel des protocoles suivants est le plus couramment utilisé pour sécuriser la navigation sur le web (indiqué par une icône de cadenas dans le navigateur) ?</p>
+        <p class="qz-ka">Réponse : <b>HTTPS</b></p>
+        <p class="qz-ke">HTTPS (HTTP Secure) chiffre la communication entre un navigateur web et un serveur, offrant sécurité et confidentialité.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Quel est le terme pour désigner un programme informatique qui se réplique et se propage à d'autres ordinateurs, causant souvent des dommages ?</p>
+        <p class="qz-ka">Réponse : <b>Virus</b></p>
+        <p class="qz-ke">Un virus informatique est un programme malveillant qui se propage en s'attachant à des fichiers ou des programmes et en se répliquant.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Quel protocole est principalement utilisé pour transférer des données de manière sécurisée sur Internet, indiqué par 'https://' ?</p>
+        <p class="qz-ka">Réponse : <b>TLS/SSL</b></p>
+        <p class="qz-ke">HTTPS utilise TLS (Transport Layer Security) ou son prédécesseur SSL pour chiffrer la communication entre un navigateur et un serveur.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Quel langage de programmation est principalement utilisé pour les scripts côté client dans les navigateurs web ?</p>
+        <p class="qz-ka">Réponse : <b>JavaScript</b></p>
+        <p class="qz-ke">JavaScript s'exécute dans le navigateur pour ajouter de l'interactivité aux pages web.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Qu'est-ce qu'un « pare-feu » (firewall) en matière de sécurité informatique ?</p>
+        <p class="qz-ka">Réponse : <b>Un système qui surveille et contrôle le trafic réseau</b></p>
+        <p class="qz-ke">Un pare-feu surveille le trafic réseau entrant et sortant et bloque tout accès non autorisé en fonction de règles de sécurité.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Que signifie le 'H' dans 'HTTPS' ?</p>
+        <p class="qz-ka">Réponse : <b>HyperText</b></p>
+        <p class="qz-ke">HTTPS signifie HyperText Transfer Protocol Secure. Le 'S' indique que la communication entre le navigateur de l'utilisateur et le site web est chiffrée à l'aide de SSL/TLS.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Lequel de ces éléments décrit le mieux le « phishing » ?</p>
+        <p class="qz-ka">Réponse : <b>Une attaque d'ingénierie sociale visant à voler des identifiants</b></p>
+        <p class="qz-ke">Le phishing est une attaque d'ingénierie sociale où les attaquants se font passer pour des entités de confiance afin de tromper les utilisateurs et de les inciter à divulguer des informations sensibles.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Que signifie le 'O' dans 'OAuth' ?</p>
+        <p class="qz-ka">Réponse : <b>Open</b></p>
+        <p class="qz-ke">OAuth (Open Authorization) est un standard ouvert pour la délégation d'accès, couramment utilisé pour permettre aux utilisateurs d'internet d'autoriser des sites web ou des applications à accéder à leurs informations sur d'autres sites web sans divulguer leurs mots de passe.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Quel standard de chiffrement est couramment utilisé pour sécuriser les réseaux Wi-Fi (WPA2) ?</p>
+        <p class="qz-ka">Réponse : <b>AES</b></p>
+        <p class="qz-ke">WPA2 utilise AES (Advanced Encryption Standard) pour sécuriser le trafic du réseau sans fil.</p>
+      </li>
+      <li>
+        <p class="qz-kq">Lequel des éléments suivants est considéré comme une caractéristique du « dark web » ?</p>
+        <p class="qz-ka">Réponse : <b>Il nécessite un logiciel spécial comme Tor pour y accéder</b></p>
+        <p class="qz-ke">Le dark web est une partie de l'internet qui nécessite un logiciel spécial, comme Tor, pour y accéder et qui est conçu pour anonymiser l'activité des utilisateurs.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="qz-card" id="covers">
+    <h2>Ce que couvre ce quiz</h2>
+    <p class="qz-note">Les questions vont de la défense du réseau à la sécurité quotidienne sur le web : pare-feu et ce qu'ils filtrent, malwares par type, le cadenas et les protocoles derrière une connexion sûre, le contrôle d'intégrité par hachage et les outils d'anonymat du dark web.</p>
+    <p class="qz-note">Plusieurs notions reviennent deux fois sous des mots différents. Le pare-feu est interrogé par sa fonction, son but et sa définition ; le phishing, une fois comme exemple et une fois comme description ; HTTPS est examiné par son cadenas, ses lettres et la couche TLS/SSL en dessous.</p>
+    <ul class="qz-covers">
+      <li>Pare-feu : filtrer le trafic selon des règles, bloquer les accès non autorisés et surveiller ce qui entre et sort</li>
+      <li>Malwares et ingénierie sociale : virus, vers qui se répliquent et courriels de phishing usurpant une banque</li>
+      <li>Navigation sûre : HTTPS et son cadenas, le HyperText de son nom et le chiffrement TLS/SSL en dessous</li>
+      <li>Intégrité et Wi-Fi : des hachages de taille fixe qui détectent des données modifiées, et AES au cœur de WPA2</li>
+      <li>Protocoles et vie privée : le « Open » d'OAuth et le logiciel Tor nécessaire pour atteindre le dark web</li>
+    </ul>
+  </section>
+
+  <section class="qz-card" id="faq">
+    <h2>Questions fréquentes</h2>
+    <dl class="qz-faq">
+      <dt>Faut-il des connaissances techniques ?</dt>
+      <dd>Non. Chaque question est à choix multiples et utilise des descriptions simples : le pare-feu est présenté comme un filtre de trafic, le phishing comme un faux message d'une entité de confiance et le hachage comme une empreinte de taille fixe.</dd>
+      <dt>Pourquoi certains sujets reviennent-ils deux fois ?</dt>
+      <dd>Parce que le quiz vérifie à la fois la reconnaissance et la définition. Les pare-feu apparaissent comme fonction, but et définition ; le phishing comme exemple et comme description ; HTTPS est testé par son cadenas, son nom et le protocole TLS/SSL.</dd>
+      <dt>Le quiz parle-t-il d'outils d'attaque ?</dt>
+      <dd>Non. Il reste sur des notions défensives : bloquer du trafic, repérer le phishing, chiffrer les connexions, vérifier l'intégrité et comprendre un logiciel d'anonymat comme Tor. Rien ici n'apprend à attaquer un système.</dd>
+      <dt>Puis-je le refaire ?</dt>
+      <dd>Oui. L'ordre des réponses est fixe pour que le quiz reste reproductible, mais vous pouvez le refaire autant que vous voulez. Le corrigé ci-dessous montre la bonne option et une explication d'une ligne pour chaque question.</dd>
+    </dl>
+  </section>
+  <section class="qz-card">
+    <h2>Continuer</h2>
+    <div class="qz-actions">
+      <a class="qz-btn" href="/fr/games/knowledge-duel/lobby/">Jouer un duel en direct</a>
+      <a class="qz-btn ghost" href="/fr/quiz/">Parcourir tous les quiz</a>
+    </div>
+  </section>
+  <p class="qz-meta">Dernière mise à jour : 2026-12-22 · 15 questions, toutes expliquées.</p>
+</main>
+<footer class="qz-foot">
+  MemoryDuel · <a href="/fr/">Accueil</a> · <a href="/fr/quiz/">Quiz</a> · <a href="/fr/daily/">défi du jour</a> · <a href="/fr/about/">à propos</a>
+</footer>
+<script type="application/json" id="qz-data">{"t":"sécurité","q":[["Quelle est la fonction principale d'un pare-feu ?",["Empêcher les accès non autorisés à un réseau privé ou depuis celui-ci","Augmenter la vitesse de la connexion Internet","Stocker les données des sites Web pour un chargement plus rapide","Chiffrer les mots de passe des sites Web"],0,"Un pare-feu agit comme une barrière entre un réseau de confiance et un réseau non fiable (comme Internet), surveillant et contrôlant le trafic entrant et sortant."],["Quel est le but principal d'un pare-feu ?",["Accélérer Internet","Compresser des fichiers","Bloquer le trafic réseau non autorisé","Gérer les e-mails"],2,"Les pare-feux surveillent et contrôlent le trafic entrant et sortant, bloquant les accès non autorisés."],["Lequel de ces éléments est un type de virus informatique ?",["Ver","Ordinateur portable","Navigateur","Pare-feu"],0,"Un ver est un programme malveillant autonome qui se réplique afin de se propager à d'autres ordinateurs."],["Laquelle de ces situations est un exemple courant de « phishing » ?",["Un e-mail se faisant passer pour une banque et demandant votre mot de passe","Un ordinateur qui surchauffe à cause de l'accumulation de poussière","Un jeu vidéo qui se bloque à cause d'un bug logiciel","Une connexion Internet lente due à la congestion du réseau"],0,"Le phishing est une cyberattaque où les escrocs envoient des messages frauduleux (souvent des e-mails) se faisant passer pour des organisations réputées afin d'inciter les gens à divulguer des informations sensibles comme des mots de passe ou des numéros de carte de crédit."],["Quel est le terme courant pour désigner un programme logiciel malveillant qui endommage les ordinateurs ?",["Cookie","Virus","Pare-feu","Cache"],1,"Un virus informatique est un type de logiciel malveillant qui, une fois exécuté, se réplique en modifiant d'autres programmes informatiques et en insérant son propre code."],["Lequel des protocoles suivants est le plus couramment utilisé pour sécuriser la navigation sur le web (indiqué par une icône de cadenas dans le navigateur) ?",["HTTP","FTP","HTTPS","SMTP"],2,"HTTPS (HTTP Secure) chiffre la communication entre un navigateur web et un serveur, offrant sécurité et confidentialité."],["Quel est le terme pour désigner un programme informatique qui se réplique et se propage à d'autres ordinateurs, causant souvent des dommages ?",["Cookie","Virus","Cache","Pare-feu"],1,"Un virus informatique est un programme malveillant qui se propage en s'attachant à des fichiers ou des programmes et en se répliquant."],["Quel protocole est principalement utilisé pour transférer des données de manière sécurisée sur Internet, indiqué par 'https://' ?",["FTP","HTTP","SSH","TLS/SSL"],3,"HTTPS utilise TLS (Transport Layer Security) ou son prédécesseur SSL pour chiffrer la communication entre un navigateur et un serveur."],["Quel langage de programmation est principalement utilisé pour les scripts côté client dans les navigateurs web ?",["JavaScript","Python","Java","C#"],0,"JavaScript s'exécute dans le navigateur pour ajouter de l'interactivité aux pages web."],["Qu'est-ce qu'un « pare-feu » (firewall) en matière de sécurité informatique ?",["Un système qui surveille et contrôle le trafic réseau","Une barrière physique autour des serveurs","Un type de logiciel antivirus","Un algorithme de chiffrement"],0,"Un pare-feu surveille le trafic réseau entrant et sortant et bloque tout accès non autorisé en fonction de règles de sécurité."],["Que signifie le 'H' dans 'HTTPS' ?",["HyperText","High-Tech","Host","Hardware"],0,"HTTPS signifie HyperText Transfer Protocol Secure. Le 'S' indique que la communication entre le navigateur de l'utilisateur et le site web est chiffrée à l'aide de SSL/TLS."],["Lequel de ces éléments décrit le mieux le « phishing » ?",["Une technique pour accélérer les téléchargements","Une méthode de cryptage des données","Une attaque d'ingénierie sociale visant à voler des identifiants","Une façon de compresser des images"],2,"Le phishing est une attaque d'ingénierie sociale où les attaquants se font passer pour des entités de confiance afin de tromper les utilisateurs et de les inciter à divulguer des informations sensibles."],["Que signifie le 'O' dans 'OAuth' ?",["Open","Online","Optimized","Open-source"],0,"OAuth (Open Authorization) est un standard ouvert pour la délégation d'accès, couramment utilisé pour permettre aux utilisateurs d'internet d'autoriser des sites web ou des applications à accéder à leurs informations sur d'autres sites web sans divulguer leurs mots de passe."],["Quel standard de chiffrement est couramment utilisé pour sécuriser les réseaux Wi-Fi (WPA2) ?",["AES","RSA","MD5","SHA-1"],0,"WPA2 utilise AES (Advanced Encryption Standard) pour sécuriser le trafic du réseau sans fil."],["Lequel des éléments suivants est considéré comme une caractéristique du « dark web » ?",["Il nécessite un navigateur régulier comme Chrome","Il est indexé par Google pour la recherche","Il nécessite un logiciel spécial comme Tor pour y accéder","Il n'est utilisé que pour des achats légaux"],2,"Le dark web est une partie de l'internet qui nécessite un logiciel spécial, comme Tor, pour y accéder et qui est conçu pour anonymiser l'activité des utilisateurs."]]}</script>
+<script src="/quiz/quiz.js?v=qz2" defer></script>
+</body>
+</html>

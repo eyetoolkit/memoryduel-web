@@ -1,0 +1,263 @@
+{
+  "slug": "architecture",
+  "copy": {
+    "en": {
+      "eyebrow": "Architecture quiz",
+      "crumb": "Architecture",
+      "h1": "Architecture Quiz",
+      "intro": [
+        "Architecture is where a civilisation answers a plain question: what should stand, and how. This quiz moves from the Great Pyramid of Giza and the Lighthouse of Alexandria to the Taj Mahal, the rock-cut city of Petra and Machu Picchu, asking who built each one, for whom, and which idea held it up. Along the way it asks for measurements as often as for names, because scale is part of how these monuments are remembered.",
+        "It also keeps the second meaning of the word in view. Two questions leave stone behind for computing: a fat client that can keep working offline, and fault tolerance in a system that survives a failed component. Elsewhere a torii gate marks the passage into a Shinto shrine, a nine-sided Bahá'í House of Worship opens to every faith, and the Forbidden City and the Great Wall carry the Ming dynasty's signature.",
+        "Each answer is explained in a line or two, and the full key is printed under the quiz. There is no account to create, no clock running and no penalty for trying again. Whether you read buildings as history, as engineering or simply as places you would like to visit, the questions are written so that careful reading gets you close to the answer."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The set is arranged around builders and their signatures: the Fourth Dynasty at Giza, the Mughal court at Agra, the Inca on a Peruvian ridge, the Nabataeans in the desert of Jordan, the Ming at the heart of Beijing. Where a monument is famous for scale, a question asks for the measurement; where it is famous for meaning, the question asks what the building does.",
+        "Two questions borrow 'architecture' from software and networks — the fat client and fault tolerance — so the quiz doubles as a check on whether you noticed the word being used twice. Dates appear only where the questions give them, such as the Ming dynasty's 1368-1644 span for the best-known sections of the Great Wall."
+      ],
+      "covers": [
+        "Ancient wonders: the Great Pyramid of Giza under Egypt's Fourth Dynasty and the Lighthouse of Alexandria",
+        "Walls, gates and palaces: the Great Wall and the Forbidden City under the Ming, plus the torii gate of Shinto shrines",
+        "Tombs and cities: the Taj Mahal built by Shah Jahan, Petra as a Nabataean capital, and Inca-built Machu Picchu",
+        "Figures and measures: the 828 m Burj Khalifa and the Great Wall's total length of 21,196 km",
+        "The word at work: a nine-sided Bahá'í House of Worship, fat-client offline capability and fault tolerance"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Who built the Taj Mahal, and why?",
+          "The Mughal emperor Shah Jahan, as a mausoleum for his wife Mumtaz Mahal in Agra, completed around 1653. The quiz asks for the emperor behind the building rather than the name of the tomb itself."
+        ],
+        [
+          "How long is the Great Wall of China?",
+          "About 21,196 kilometres, according to a 2012 survey by the Chinese government that counted every section, including trenches and natural barriers. Its best-known stretches date from the Ming dynasty."
+        ],
+        [
+          "What does a torii gate mean?",
+          "In Shinto belief it marks the transition from the mundane, everyday world to the sacred space of the shrine. That symbolic role is the answer the quiz looks for, not the materials the gate is made from."
+        ],
+        [
+          "Why are there questions about software architecture?",
+          "Because 'architecture' describes systems as well as buildings. A fat client can keep working offline because it performs many operations locally, and fault tolerance is what lets a system keep running correctly after a component fails."
+        ]
+      ],
+      "title": "Architecture Quiz — {n} Questions with Answers",
+      "desc": "An {n}-question architecture quiz: Giza, the Great Wall, the Taj Mahal, Machu Picchu, Burj Khalifa and software architecture. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Architektur-Quiz",
+      "crumb": "Architektur",
+      "h1": "Architektur-Quiz",
+      "intro": [
+        "Architektur ist der Ort, an dem eine Zivilisation beantwortet, was stehen soll und wie. Dieses Quiz wandert von der Großen Pyramide von Gizeh und dem Leuchtturm von Alexandria zum Taj Mahal, zur Felsstadt Petra und nach Machu Picchu — und fragt, wer gebaut hat, für wen und aus welcher Idee heraus.",
+        "Der zweite Sinn des Wortes bleibt dabei im Blick. Zwei Fragen verlassen den Stein: ein Fat Client, der offline weiterarbeitet, und Fehlertoleranz in einem System, das den Ausfall einer Komponente übersteht. Außerdem markiert ein Torii den Übergang in einen Shinto-Schrein, ein neunseitiges Bahá'í-Haus der Andacht steht jedem Glauben offen, und Verbotene Stadt wie Chinesische Mauer tragen die Handschrift der Ming-Dynastie.",
+        "Jede Antwort wird erklärt, der vollständige Lösungsschlüssel steht unter dem Quiz. Kein Konto, keine Uhr, kein Nachteil beim zweiten Versuch. Ob Sie Bauwerke als Geschichte, als Technik oder einfach als Reiseziele lesen — die Fragen sind so geschrieben, dass genaues Lesen Sie nah an die Lösung heranführt."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen ordnen sich nach Erbauern und ihrer Handschrift: die vierte Dynastie in Gizeh, der Mogulhof in Agra, die Inka auf einem Bergrücken in Peru, die Nabatäer in der Wüste Jordaniens, die Ming im Herzen Pekings. Wo ein Bauwerk durch seine Größe berühmt ist, fragt das Quiz nach dem Maß; wo es durch seine Bedeutung berühmt ist, danach, was das Bauwerk leistet.",
+        "Zwei Fragen entlehnen das Wort bei Software und Netzwerken — Fat Client und Fehlertoleranz —, sodass das Quiz auch prüft, ob Sie bemerkt haben, dass der Begriff zweimal vorkommt. Jahreszahlen tauchen nur dort auf, wo die Fragen sie nennen, etwa die Ming-Zeit von 1368 bis 1644 für die bekanntesten Abschnitte der Chinesischen Mauer."
+      ],
+      "covers": [
+        "Antike Wunder: die Große Pyramide von Gizeh unter Ägyptens vierter Dynastie und der Leuchtturm von Alexandria",
+        "Mauern, Tore, Paläste: Chinesische Mauer und Verbotene Stadt unter den Ming, dazu das Torii der Shinto-Schreine",
+        "Gräber und Städte: das Taj Mahal von Shah Jahan, Petra als Hauptstadt der Nabatäer, das Inka-Bauwerk Machu Picchu",
+        "Zahlen und Maße: der 828 Meter hohe Burj Khalifa und die Gesamtlänge der Chinesischen Mauer von 21.196 Kilometern",
+        "Das Wort im Einsatz: neunseitiges Bahá'í-Haus der Andacht, Offline-Fähigkeit des Fat Client, Fehlertoleranz"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Wer baute das Taj Mahal und warum?",
+          "Der Mogulherrscher Shah Jahan, als Mausoleum für seine Frau Mumtaz Mahal in Agra, fertiggestellt um 1653. Gefragt ist der Herrscher hinter dem Bau, nicht der Name des Grabmals."
+        ],
+        [
+          "Wie lang ist die Chinesische Mauer?",
+          "Rund 21.196 Kilometer, laut einer Erhebung der chinesischen Regierung von 2012, die alle Abschnitte samt Gräben und natürlichen Barrieren zählte. Die bekanntesten Teile stammen aus der Ming-Dynastie."
+        ],
+        [
+          "Was bedeutet ein Torii-Tor?",
+          "Im Shinto-Glauben markiert es den Übergang von der alltäglichen Welt zum heiligen Raum des Schreins. Gefragt ist diese symbolische Aufgabe, nicht das Material des Tores."
+        ],
+        [
+          "Warum kommen Fragen zur Software-Architektur vor?",
+          "Weil Architektur auch Systeme beschreibt, nicht nur Gebäude. Ein Fat Client arbeitet offline weiter, weil er viele Berechnungen lokal ausführt, und Fehlertoleranz sorgt dafür, dass ein System nach dem Ausfall einer Komponente korrekt weiterläuft."
+        ]
+      ],
+      "title": "Architektur-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Architektur: Gizeh, Chinesische Mauer, Taj Mahal, Machu Picchu, Burj Khalifa und Software-Architektur, erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de arquitectura",
+      "crumb": "Arquitectura",
+      "h1": "Quiz de arquitectura",
+      "intro": [
+        "La arquitectura es donde una civilización responde a una pregunta sencilla: qué debe permanecer en pie y cómo. Este quiz va de la Gran Pirámide de Guiza y el Faro de Alejandría al Taj Mahal, la ciudad excavada en la roca de Petra y Machu Picchu, preguntando quién construyó cada lugar, para quién y desde qué idea.",
+        "El otro sentido de la palabra también cuenta. Dos preguntas dejan la piedra por la informática: un cliente grueso que sigue funcionando sin conexión y la tolerancia a fallos de un sistema que sobrevive a la avería de un componente. Además, una puerta torii marca el paso a un santuario sintoísta, un templo bahá'í de nueve lados está abierto a todas las confesiones, y la Ciudad Prohibida y la Gran Muralla llevan la firma de los Ming.",
+        "Cada respuesta viene explicada y el solucionario completo aparece bajo el quiz. Sin cuenta, sin reloj y sin castigo por repetir. Tanto si lees los edificios como historia, como ingeniería o como lugares que te gustaría visitar, las preguntas están escritas para que leer con atención te acerque a la respuesta."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El conjunto se ordena por constructores y por su firma: la cuarta dinastía en Guiza, la corte mogol en Agra, los incas en una cresta peruana, los nabateos en el desierto jordano, los Ming en el corazón de Pekín. Cuando un monumento es famoso por su tamaño, la pregunta pide la medida; cuando lo es por su significado, pide qué hace el edificio.",
+        "Dos preguntas toman el término de las redes y del software —el cliente grueso y la tolerancia a fallos—, así que el quiz comprueba también si notaste que la palabra aparecía dos veces. Las fechas solo salen cuando la pregunta las da, como el periodo Ming de 1368 a 1644 para los tramos más conocidos de la Gran Muralla."
+      ],
+      "covers": [
+        "Maravillas antiguas: la Gran Pirámide de Guiza bajo la cuarta dinastía egipcia y el Faro de Alejandría",
+        "Muros, puertas y palacios: la Gran Muralla y la Ciudad Prohibida bajo los Ming, y la puerta torii de los santuarios sintoístas",
+        "Tumbas y ciudades: el Taj Mahal de Shah Jahan, Petra como capital nabatea y Machu Picchu, obra inca",
+        "Cifras y medidas: el Burj Khalifa de 828 m y los 21.196 km de longitud total de la Gran Muralla",
+        "La palabra en acción: templo bahá'í de nueve lados, capacidad sin conexión del cliente grueso y tolerancia a fallos"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Quién construyó el Taj Mahal y para qué?",
+          "El emperador mogol Shah Jahan, como mausoleo para su esposa Mumtaz Mahal en Agra, terminado hacia 1653. El quiz pregunta por el emperador, no por el nombre del sepulcro."
+        ],
+        [
+          "¿Cuánto mide la Gran Muralla China?",
+          "Unos 21.196 kilómetros, según un estudio del gobierno chino de 2012 que contó todos los tramos, incluidos fosos y barreras naturales. Los sectores más conocidos son de la dinastía Ming."
+        ],
+        [
+          "¿Qué significa una puerta torii?",
+          "En la fe sintoísta marca el tránsito del mundo cotidiano al espacio sagrado del santuario. Lo que se pregunta es ese papel simbólico, no el material de la puerta."
+        ],
+        [
+          "¿Por qué hay preguntas de arquitectura de software?",
+          "Porque la palabra describe sistemas además de edificios. Un cliente grueso sigue operativo sin conexión porque ejecuta muchas operaciones en local, y la tolerancia a fallos permite que un sistema siga funcionando bien tras fallar un componente."
+        ]
+      ],
+      "title": "Quiz de arquitectura — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de arquitectura: Guiza, la Gran Muralla, el Taj Mahal, Machu Picchu, el Burj Khalifa y arquitectura de software."
+    },
+    "fr": {
+      "eyebrow": "Quiz architecture",
+      "crumb": "Architecture",
+      "h1": "Quiz architecture",
+      "intro": [
+        "L'architecture est l'endroit où une civilisation répond à une question simple : que doit-on faire tenir debout, et comment. Ce quiz va de la grande pyramide de Gizeh et du phare d'Alexandrie au Taj Mahal, à la cité taillée dans la roche de Pétra et au Machu Picchu, en demandant qui a bâti, pour qui et à partir de quelle idée.",
+        "Le second sens du mot reste présent. Deux questions quittent la pierre pour l'informatique : un client lourd qui continue de fonctionner hors ligne et la tolérance aux pannes d'un système qui survit à la défaillance d'un composant. Ailleurs, un torii marque le passage vers un sanctuaire shinto, un temple bahá'í à neuf côtés accueille toutes les croyances, et la Cité interdite comme la Grande Muraille portent la marque des Ming.",
+        "Chaque réponse est expliquée, et le corrigé complet figure sous le quiz. Pas de compte, pas de chrono, aucune pénalité si vous recommencez. Que vous lisiez les bâtiments comme de l'histoire, de l'ingénierie ou de simples lieux à visiter, les questions sont écrites pour qu'une lecture attentive vous rapproche de la solution."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "L'ensemble s'organise par bâtisseurs et par signatures : la IVe dynastie à Gizeh, la cour moghole à Agra, les Incas sur une crête péruvienne, les Nabatéens dans le désert jordanien, les Ming au cœur de Pékin. Quand un monument est célèbre par sa taille, la question demande la mesure ; quand il l'est par son sens, elle demande ce que fait l'édifice.",
+        "Deux questions empruntent le mot aux réseaux et aux logiciels — le client lourd et la tolérance aux pannes —, de sorte que le quiz vérifie aussi si vous avez remarqué que le terme revient deux fois. Les dates n'apparaissent que là où les questions les donnent, comme la période Ming, 1368-1644, pour les parties les plus connues de la Grande Muraille."
+      ],
+      "covers": [
+        "Merveilles antiques : la grande pyramide de Gizeh sous la IVe dynastie égyptienne et le phare d'Alexandrie",
+        "Murs, portes et palais : la Grande Muraille et la Cité interdite sous les Ming, et le torii des sanctuaires shinto",
+        "Tombeaux et cités : le Taj Mahal de Shah Jahan, Pétra capitale nabatéenne et le Machu Picchu bâti par les Incas",
+        "Chiffres et mesures : le Burj Khalifa de 828 m et les 21 196 km de longueur totale de la Grande Muraille",
+        "Le mot à l'œuvre : temple bahá'í à neuf côtés, fonctionnement hors ligne du client lourd, tolérance aux pannes"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Qui a fait bâtir le Taj Mahal, et pourquoi ?",
+          "L'empereur moghol Shah Jahan, comme mausolée pour son épouse Mumtaz Mahal à Agra, achevé vers 1653. Le quiz demande l'empereur, pas le nom du tombeau."
+        ],
+        [
+          "Quelle est la longueur de la Grande Muraille de Chine ?",
+          "Environ 21 196 kilomètres, selon une enquête du gouvernement chinois de 2012 qui a recensé tous les tronçons, fossés et barrières naturelles compris. Les parties les plus connues datent de la dynastie Ming."
+        ],
+        [
+          "Que signifie un torii ?",
+          "Dans la foi shinto, il marque le passage du monde ordinaire à l'espace sacré du sanctuaire. C'est ce rôle symbolique qui est demandé, pas le matériau de la porte."
+        ],
+        [
+          "Pourquoi des questions sur l'architecture logicielle ?",
+          "Parce que le mot décrit aussi des systèmes. Un client lourd fonctionne hors ligne car il exécute beaucoup d'opérations en local, et la tolérance aux pannes permet à un système de continuer à fonctionner correctement après la défaillance d'un composant."
+        ]
+      ],
+      "title": "Quiz architecture — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur l'architecture : Gizeh, la Grande Muraille, le Taj Mahal, le Machu Picchu, le Burj Khalifa et l'architecture logicielle."
+    },
+    "zh": {
+      "eyebrow": "建筑测验",
+      "crumb": "建筑",
+      "h1": "建筑测验",
+      "intro": [
+        "建筑，是一个文明对“什么应当立着、以什么方式立着”这个朴素问题的回答。这份测验从吉萨大金字塔与亚历山大灯塔出发，走到泰姬陵、佩特拉岩凿之城和马丘比丘，追问每座建筑由谁而建、为谁而建、靠怎样的想法支撑。",
+        "“建筑”的另一种含义也没有被放过。有两道题离开石头，转向计算机：断网时仍能运转的胖客户端（fat client），以及某个部件失灵后系统仍能正常工作的容错（fault tolerance）。此外，鸟居标示着进入神社的界线，九边的巴哈伊灵曦堂向所有信仰敞开，故宫与长城则带着明代的印记。",
+        "每题都配有简短解析，完整答案就在测验下方。无需注册、没有计时，答错也不受罚。无论你把建筑当作历史、当作工程，还是当作想去看看的地方，题目都写得足够清楚——认真读题，答案往往就在字里行间。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目按建造者及其手笔排列：吉萨的第四王朝、阿格拉的莫卧儿宫廷、秘鲁山脊上的印加人、约旦沙漠里的纳巴泰人、北京城中心的明代。凡以规模闻名的遗迹，题目问的是数字；凡以意义闻名的遗迹，题目问的是这座建筑究竟起了什么作用。",
+        "有两道题把“建筑”一词借给了网络与软件——胖客户端与容错——所以这份测验也在检查你是否留意到同一词语出现了两次。年份只在题目本身给出时才出现，比如长城最著名的那几段所在的明代 1368—1644 年。"
+      ],
+      "covers": [
+        "古代奇迹：埃及第四王朝的吉萨大金字塔与亚历山大灯塔",
+        "城墙、门与宫殿：明代的长城与故宫，以及神道教神社的鸟居",
+        "陵墓与城市：沙贾汗建的泰姬陵、作为纳巴泰首都的佩特拉、印加人建造的马丘比丘",
+        "数字与尺度：828 米的哈利法塔，以及总长 21196 公里的长城",
+        "一词多用的“建筑”：九边的巴哈伊灵曦堂、胖客户端的离线能力、容错"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "泰姬陵是谁建的，为了什么？",
+          "莫卧儿皇帝沙贾汗，在阿格拉为亡妻慕塔芝·玛哈尔修建的陵墓，约在 1653 年完工。题目问的是背后的皇帝，而不是陵墓本身的名字。"
+        ],
+        [
+          "中国长城全长多少？",
+          "约 21196 公里，出自 2012 年中国政府的一次调查，统计了包括壕堑与天然屏障在内的所有段落。最广为人知的几段建于明代。"
+        ],
+        [
+          "鸟居代表什么？",
+          "在神道信仰中，它标示着从日常世俗世界进入神社神圣空间的过渡。题目要的正是这一象征作用，而不是鸟居用什么材料做成。"
+        ],
+        [
+          "为什么会有软件架构的题目？",
+          "因为“建筑”一词同样用于描述系统。胖客户端能在离线状态下工作，是因为许多操作在本地完成；容错则让系统在某个部件失效后仍能正确运行。"
+        ]
+      ],
+      "title": "建筑测验 — {n} 道题附答案",
+      "desc": "{n} 道建筑题：吉萨金字塔、长城、泰姬陵、马丘比丘、哈利法塔，还有软件架构，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "建築クイズ",
+      "crumb": "建築",
+      "h1": "建築クイズ",
+      "intro": [
+        "建築とは、文明が「何を、どのように立たせるか」という素朴な問いに答える場所です。このクイズはギザの大ピラミッドとアレクサンドリアの灯台から、タージ・マハル、岩を刻んだ都市ペトラ、マチュピチュへと歩みを進め、誰が、誰のために、どんな考えで建てたのかを問います。",
+        "言葉のもう一つの意味も見逃しません。二つの問題は石を離れ、コンピュータへ向かいます。オフラインでも動き続けるファットクライアントと、部品が故障しても正しく動き続けるためのフォールトトレランスです。ほかにも、鳥居は神社への境界を示し、九角形のバハイ礼拝堂はあらゆる信仰に開かれ、紫禁城と万里の長城には明の刻印が残ります。",
+        "すべての解答に短い解説が付き、完全な解答はクイズの下にあります。アカウント不要、タイマーなし、間違えても罰はありません。建造物を歴史として、工学として、あるいは訪れてみたい場所として読む人にとっても、設問はよく読めば答えに近づけるように書かれています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は建てた人とその特徴ごとに並びます。ギザの第4王朝、アーグラのムガル宮廷、ペルーの尾根に立つインカ、ヨルダンの砂漠のナバテア人、北京の中心にいた明。規模で名高い遺跡には数値を、意味で名高い遺跡にはその建物が果たす役割を問います。",
+        "二つの問題は「建築」という語をネットワークとソフトウェアに借りています。ファットクライアントとフォールトトレランスです。同じ語が二度出てくることに気づいたかどうかも、このクイズは確かめています。年号は設問が示した場合にだけ登場し、たとえば万里の長城の最も有名な区間については明の 1368〜1644 年です。"
+      ],
+      "covers": [
+        "古代の驚異：エジプト第4王朝のギザの大ピラミッドとアレクサンドリアの灯台",
+        "城壁・門・宮殿：明の万里の長城と紫禁城、そして神社の鳥居",
+        "墓と都市：シャー・ジャハーンが建てたタージ・マハル、ナバテアの首都ペトラ、インカが築いたマチュピチュ",
+        "数値と尺度：828 メートルのブルジュ・ハリファ、総延長 21,196 キロの万里の長城",
+        "「建築」という語の働き：九角形のバハイ礼拝堂、ファットクライアントのオフライン能力、フォールトトレランス"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "タージ・マハルを建てたのは誰で、何のため？",
+          "ムガル皇帝シャー・ジャハーンが、アーグラで妻ムムターズ・マハルの墓廟として建て、1653年ごろに完成しました。問われているのは建築を命じた皇帝であり、墓廟の名ではありません。"
+        ],
+        [
+          "万里の長城の全長は？",
+          "約 21,196 キロメートル。2012 年に中国政府が行った調査で、堀や自然の障壁も含めたすべての区間を数えた結果です。最もよく知られる区間は明の時代のものです。"
+        ],
+        [
+          "鳥居にはどんな意味がある？",
+          "神道では、日常の俗世から神社の聖なる空間へ移る境目を示します。問われているのはその象徴的な役割であり、鳥居の材質ではありません。"
+        ],
+        [
+          "なぜソフトウェア建築の問題があるの？",
+          "「建築」という語は建物だけでなくシステムも表すからです。ファットクライアントは処理を手元で行うためオフラインでも動き続け、フォールトトレランスは部品が壊れてもシステムが正しく動き続けることを可能にします。"
+        ]
+      ],
+      "title": "建築クイズ — {n}問・解答付き",
+      "desc": "ギザ、万里の長城、タージ・マハル、マチュピチュ、ブルジュ・ハリファ、ソフトウェア建築まで{n}問。すべて解説付き。"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "security",
+  "copy": {
+    "en": {
+      "eyebrow": "Tech quiz",
+      "crumb": "Cybersecurity",
+      "h1": "Cybersecurity Quiz",
+      "intro": [
+        "Computer security is mostly a set of clear ideas wearing unfamiliar names. A firewall is not a wall but a rulebook for traffic; phishing is not a virus but a lie told in an email; HTTPS is the small padlock that means a conversation was encrypted. This quiz asks you to sort those ideas out, one short question at a time.",
+        "Some items test vocabulary — what the H in HTTPS stands for, what the O in OAuth means, why WPA2 uses AES. Others test recognition: a worm that copies itself across machines, a fake bank message asking for your password, a hash that reveals whether data has been changed, and a dark-web site that only opens through Tor. A few questions return to the firewall to see it from two sides.",
+        "Every answer comes with a plain explanation, and the full key is below the game. No account, no timer, no limit on tries: play once for the score, then again until the difference between a virus and a worm, or between HTTPS and TLS, feels obvious. None of these questions needs a lab or special software — just the habit of reading carefully."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions run from network defence to everyday web safety: firewalls and what they filter, malware by type, the padlock and protocols behind a secure connection, integrity checks by hashing, and the anonymity tools of the dark web.",
+        "Several concepts appear twice in different words. The firewall is asked about by function, by purpose and by definition; phishing is tested once as an example and once as a description; and HTTPS is probed through its padlock, its letters and the TLS/SSL layer beneath it."
+      ],
+      "covers": [
+        "Firewalls: filtering traffic by rules, blocking unauthorized access and monitoring what enters and leaves a network",
+        "Malware and social engineering: viruses, self-replicating worms, and phishing emails that impersonate a bank",
+        "Secure browsing: HTTPS and its padlock, the HyperText in its name, and TLS/SSL encryption underneath",
+        "Integrity and Wi-Fi: fixed-size hash values that detect altered data, and AES inside WPA2",
+        "Protocols and privacy: the 'Open' in OAuth and the Tor software needed to reach the dark web"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need technical experience?",
+          "No. Every question is multiple choice and uses plain descriptions: a firewall is explained as a traffic filter, phishing as a fake message from a trusted organisation, and hashing as a fixed-size fingerprint of data."
+        ],
+        [
+          "Why are some topics asked twice?",
+          "Because the quiz checks both recognition and definition. Firewalls appear as a function, a purpose and a definition; phishing appears as an example and as a description; HTTPS is tested through its padlock, its name and the TLS/SSL protocol."
+        ],
+        [
+          "Is the quiz about hacking tools?",
+          "No. It stays on defensive concepts — blocking traffic, spotting phishing, encrypting connections, verifying integrity and understanding anonymity software such as Tor. Nothing here is a how-to for attacking a system."
+        ],
+        [
+          "Can I replay it?",
+          "Yes. The answer order is fixed so the quiz is reproducible, but you can retake it as often as you like. The answer key below shows the correct option and a one-line explanation for every question."
+        ]
+      ],
+      "title": "Cybersecurity Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on computer security: firewalls and network traffic, phishing emails, HTTPS and TLS, hashing, AES and the dark web. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Technik-Quiz",
+      "crumb": "IT-Sicherheit",
+      "h1": "IT-Sicherheits-Quiz",
+      "intro": [
+        "Computersicherheit besteht meist aus klaren Ideen mit ungewohnten Namen. Eine Firewall ist keine Mauer, sondern ein Regelwerk für Datenverkehr; Phishing ist kein Virus, sondern eine Lüge in einer E-Mail; HTTPS ist das kleine Schloss, das besagt, dass ein Gespräch verschlüsselt war. Dieses Quiz bringt diese Ideen in Ordnung, eine kurze Frage nach der anderen.",
+        "Manche Aufgaben prüfen Begriffe — wofür das H in HTTPS steht, was das O in OAuth bedeutet, warum WPA2 auf AES setzt. Andere prüfen das Erkennen: ein Wurm, der sich auf andere Rechner kopiert, eine gefälschte Banknachricht, die nach dem Passwort fragt, ein Hash, der zeigt, ob Daten verändert wurden, und eine Darknet-Seite, die sich nur über Tor öffnet. Einige Fragen kehren zur Firewall zurück und betrachten sie von zwei Seiten.",
+        "Jede Antwort hat eine schlichte Erklärung, und der vollständige Schlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, dann noch einmal, bis der Unterschied zwischen Virus und Wurm oder zwischen HTTPS und TLS selbstverständlich wirkt. Keine dieser Fragen braucht ein Labor oder besondere Software — nur die Gewohnheit, genau zu lesen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen reichen von Netzverteidigung bis Alltag im Web: Firewalls und was sie filtern, Schadsoftware nach Art, das Schloss und die Protokolle hinter einer sicheren Verbindung, Integritätsprüfung per Hash und die Anonymisierungswerkzeuge des Darknets.",
+        "Mehrere Begriffe erscheinen zweimal in anderer Form. Die Firewall wird nach Funktion, Zweck und Definition gefragt; Phishing einmal als Beispiel und einmal als Beschreibung; HTTPS wird über sein Schloss, seine Buchstaben und die darunterliegende TLS/SSL-Schicht geprüft."
+      ],
+      "covers": [
+        "Firewalls: Datenverkehr nach Regeln filtern, unbefugten Zugriff blockieren und Ein- und Ausgehendes überwachen",
+        "Schadsoftware und Social Engineering: Viren, sich selbst kopierende Würmer und Phishing-Mails, die eine Bank vortäuschen",
+        "Sicheres Surfen: HTTPS und sein Schloss, das HyperText im Namen und die TLS/SSL-Verschlüsselung darunter",
+        "Integrität und WLAN: feste Hashwerte, die veränderte Daten erkennen, und AES in WPA2",
+        "Protokolle und Privatsphäre: das „Open“ in OAuth und die Tor-Software, die für das Darknet nötig ist"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Brauche ich technische Vorkenntnisse?",
+          "Nein. Jede Frage ist eine Auswahlfrage mit schlichten Beschreibungen: Eine Firewall wird als Verkehrsfilter erklärt, Phishing als gefälschte Nachricht einer vertrauten Stelle und Hashing als Fingerabdruck fester Größe."
+        ],
+        [
+          "Warum kommen einige Themen doppelt vor?",
+          "Weil das Quiz sowohl Erkennen als auch Definieren prüft. Firewalls erscheinen als Funktion, Zweck und Definition; Phishing als Beispiel und als Beschreibung; HTTPS wird über Schloss, Namen und das TLS/SSL-Protokoll geprüft."
+        ],
+        [
+          "Geht es um Werkzeuge für Angriffe?",
+          "Nein. Es bleibt bei defensiven Begriffen — Datenverkehr blockieren, Phishing erkennen, Verbindungen verschlüsseln, Integrität prüfen und Anonymisierungssoftware wie Tor verstehen. Nichts davon ist eine Anleitung zum Angriff auf ein System."
+        ],
+        [
+          "Kann ich das Quiz wiederholen?",
+          "Ja. Die Reihenfolge der Antworten ist fest, damit das Quiz reproduzierbar bleibt, aber Sie können es beliebig oft wiederholen. Der Lösungsschlüssel unten zeigt bei jeder Frage die richtige Option und eine einzeilige Erklärung."
+        ]
+      ],
+      "title": "IT-Sicherheits-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zur Computersicherheit: Firewalls, Phishing, HTTPS, Hashing, AES und das Darknet. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de tecnología",
+      "crumb": "Ciberseguridad",
+      "h1": "Quiz de ciberseguridad",
+      "intro": [
+        "La seguridad informática es, sobre todo, un conjunto de ideas claras con nombres poco familiares. Un cortafuegos no es un muro sino un reglamento para el tráfico; el phishing no es un virus sino una mentira enviada por correo; HTTPS es el pequeño candado que indica que una conversación iba cifrada. Este quiz ordena esas ideas, una pregunta breve cada vez.",
+        "Algunas preguntas examinan vocabulario: qué significa la H de HTTPS, qué quiere decir la O de OAuth, por qué WPA2 usa AES. Otras examinan el reconocimiento: un gusano que se copia a otros equipos, un mensaje falso de un banco que pide la contraseña, un hash que revela si los datos cambiaron y un sitio de la dark web que solo se abre con Tor. Varias vuelven al cortafuegos para verlo desde dos lados.",
+        "Cada respuesta incluye una explicación sencilla y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra hasta que la diferencia entre virus y gusano, o entre HTTPS y TLS, resulte obvia. Ninguna pregunta necesita un laboratorio ni software especial: solo el hábito de leer con atención."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van de la defensa de la red a la seguridad cotidiana en la web: cortafuegos y lo que filtran, malware por tipos, el candado y los protocolos tras una conexión segura, la verificación de integridad mediante hash y las herramientas de anonimato de la dark web.",
+        "Varios conceptos aparecen dos veces con palabras distintas. El cortafuegos se pregunta por su función, su propósito y su definición; el phishing, una vez como ejemplo y otra como descripción; y HTTPS se examina por su candado, sus letras y la capa TLS/SSL que lleva debajo."
+      ],
+      "covers": [
+        "Cortafuegos: filtrar el tráfico según reglas, bloquear accesos no autorizados y vigilar lo que entra y sale",
+        "Malware e ingeniería social: virus, gusanos que se replican y correos de phishing que suplantan a un banco",
+        "Navegación segura: HTTPS y su candado, el HyperText de su nombre y el cifrado TLS/SSL que hay debajo",
+        "Integridad y wifi: valores hash de tamaño fijo que detectan datos alterados y AES dentro de WPA2",
+        "Protocolos y privacidad: el «Open» de OAuth y el software Tor necesario para llegar a la dark web"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hacen falta conocimientos técnicos?",
+          "No. Todas las preguntas son de opción múltiple y usan descripciones llanas: el cortafuegos se explica como filtro de tráfico, el phishing como un mensaje falso de una entidad de confianza y el hashing como una huella de tamaño fijo."
+        ],
+        [
+          "¿Por qué algunos temas aparecen dos veces?",
+          "Porque el quiz comprueba tanto el reconocimiento como la definición. Los cortafuegos aparecen como función, propósito y definición; el phishing como ejemplo y como descripción; HTTPS se prueba mediante su candado, su nombre y el protocolo TLS/SSL."
+        ],
+        [
+          "¿Trata el quiz de herramientas para atacar?",
+          "No. Se mantiene en conceptos defensivos: bloquear tráfico, detectar phishing, cifrar conexiones, verificar integridad y entender software de anonimato como Tor. Nada aquí enseña a atacar un sistema."
+        ],
+        [
+          "¿Puedo repetirlo?",
+          "Sí. El orden de las respuestas es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo muestra la opción correcta y una explicación de una línea para cada pregunta."
+        ]
+      ],
+      "title": "Quiz de ciberseguridad — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre seguridad informática: cortafuegos, phishing, HTTPS, hashing, AES y la dark web. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz technologie",
+      "crumb": "Cybersécurité",
+      "h1": "Quiz de cybersécurité",
+      "intro": [
+        "La sécurité informatique est surtout un ensemble d'idées claires affublées de noms peu familiers. Un pare-feu n'est pas un mur mais un règlement pour le trafic ; le phishing n'est pas un virus mais un mensonge envoyé par courriel ; HTTPS est le petit cadenas qui signale une conversation chiffrée. Ce quiz met ces idées en ordre, une question courte à la fois.",
+        "Certains items portent sur le vocabulaire : ce que signifie le H de HTTPS, ce que veut dire le O d'OAuth, pourquoi WPA2 utilise AES. D'autres portent sur la reconnaissance : un ver qui se copie d'une machine à l'autre, un faux message bancaire qui réclame votre mot de passe, un hachage qui révèle si les données ont changé, un site du dark web qui ne s'ouvre que par Tor. Plusieurs reviennent au pare-feu pour l'observer sous deux angles.",
+        "Chaque réponse s'accompagne d'une explication simple et le corrigé complet se trouve sous le jeu. Sans compte, sans chronomètre et sans limite d'essais : jouez une fois pour le score, puis encore jusqu'à ce que la différence entre un virus et un ver, ou entre HTTPS et TLS, devienne évidente. Aucune question n'exige de laboratoire ni de logiciel particulier : seulement l'habitude de lire attentivement."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont de la défense du réseau à la sécurité quotidienne sur le web : pare-feu et ce qu'ils filtrent, malwares par type, le cadenas et les protocoles derrière une connexion sûre, le contrôle d'intégrité par hachage et les outils d'anonymat du dark web.",
+        "Plusieurs notions reviennent deux fois sous des mots différents. Le pare-feu est interrogé par sa fonction, son but et sa définition ; le phishing, une fois comme exemple et une fois comme description ; HTTPS est examiné par son cadenas, ses lettres et la couche TLS/SSL en dessous."
+      ],
+      "covers": [
+        "Pare-feu : filtrer le trafic selon des règles, bloquer les accès non autorisés et surveiller ce qui entre et sort",
+        "Malwares et ingénierie sociale : virus, vers qui se répliquent et courriels de phishing usurpant une banque",
+        "Navigation sûre : HTTPS et son cadenas, le HyperText de son nom et le chiffrement TLS/SSL en dessous",
+        "Intégrité et Wi-Fi : des hachages de taille fixe qui détectent des données modifiées, et AES au cœur de WPA2",
+        "Protocoles et vie privée : le « Open » d'OAuth et le logiciel Tor nécessaire pour atteindre le dark web"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il des connaissances techniques ?",
+          "Non. Chaque question est à choix multiples et utilise des descriptions simples : le pare-feu est présenté comme un filtre de trafic, le phishing comme un faux message d'une entité de confiance et le hachage comme une empreinte de taille fixe."
+        ],
+        [
+          "Pourquoi certains sujets reviennent-ils deux fois ?",
+          "Parce que le quiz vérifie à la fois la reconnaissance et la définition. Les pare-feu apparaissent comme fonction, but et définition ; le phishing comme exemple et comme description ; HTTPS est testé par son cadenas, son nom et le protocole TLS/SSL."
+        ],
+        [
+          "Le quiz parle-t-il d'outils d'attaque ?",
+          "Non. Il reste sur des notions défensives : bloquer du trafic, repérer le phishing, chiffrer les connexions, vérifier l'intégrité et comprendre un logiciel d'anonymat comme Tor. Rien ici n'apprend à attaquer un système."
+        ],
+        [
+          "Puis-je le refaire ?",
+          "Oui. L'ordre des réponses est fixe pour que le quiz reste reproductible, mais vous pouvez le refaire autant que vous voulez. Le corrigé ci-dessous montre la bonne option et une explication d'une ligne pour chaque question."
+        ]
+      ],
+      "title": "Quiz de cybersécurité — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur la sécurité informatique : pare-feu, phishing, HTTPS, hachage, AES et dark web. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "科技测验",
+      "crumb": "网络安全",
+      "h1": "网络安全测验",
+      "intro": [
+        "信息安全大多是一组清晰的想法，只是名字有点陌生。防火墙不是墙，而是一套管理流量的规则；钓鱼不是病毒，而是邮件里的一句谎话；HTTPS 是那把小小的锁，说明这段对话被加密过。这份测验把这些问题一条条理清，每次只问一个短问题。",
+        "有些题考词汇：HTTPS 里的 H 代表什么，OAuth 的 O 是什么意思，WPA2 为什么用 AES。另一些题考辨认：会在机器之间自我复制的蠕虫、冒充银行索要密码的假消息、能看出数据是否被改动的哈希，以及必须通过 Tor 才能打开的暗网页面。有几道题回到防火墙，从两个角度打量它。",
+        "每题都配一句平实的解析，完整答案就在游戏下方。无需账号、没有计时、不限尝试：先答一遍看分数，再答到能分清病毒与蠕虫、HTTPS 与 TLS 的区别为止。这些题都不需要实验室或特殊软件，只需要仔细阅读的习惯。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从网络防御一路走到日常上网安全：防火墙过滤什么、按类型划分的恶意软件、安全连接背后的锁与协议、用哈希验证数据完整性，以及暗网的匿名工具。",
+        "有些概念会用不同说法出现两次。防火墙分别按功能、目的和定义来问；钓鱼一次作为例子、一次作为描述；HTTPS 则从锁形标志、字母含义和底层的 TLS/SSL 三层来考。"
+      ],
+      "covers": [
+        "防火墙：按规则过滤流量、阻挡未授权访问、监控进出网络的内容",
+        "恶意软件与社工：病毒、自我复制的蠕虫，以及冒充银行的钓鱼邮件",
+        "安全浏览：HTTPS 与挂锁图标、名称里的 HyperText，以及底层的 TLS/SSL 加密",
+        "完整性与无线网络：用固定长度的哈希值发现被改动的数据，以及 WPA2 中的 AES",
+        "协议与隐私：OAuth 里的“Open”，以及访问暗网所需的 Tor 软件"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要技术基础吗？",
+          "不需要。所有题目都是选择题，并用平实的描述：防火墙被解释为流量过滤器，钓鱼是来自可信机构的假消息，哈希则是数据固定长度的“指纹”。"
+        ],
+        [
+          "为什么有些主题出现两次？",
+          "因为测验既考辨认也考定义。防火墙以功能、目的和定义三种问法出现；钓鱼一次作例子、一次作描述；HTTPS 则通过挂锁、名称和 TLS/SSL 协议来检验。"
+        ],
+        [
+          "这是关于黑客攻击工具的吗？",
+          "不是。内容停留在防御概念：拦截流量、识别钓鱼、加密连接、校验完整性，以及理解 Tor 这类匿名软件。这里没有任何攻击系统的操作方法。"
+        ],
+        [
+          "可以反复玩吗？",
+          "可以。答案顺序固定，保证测验可复现，但你想重玩多少次都行。下方答案会给出每题的正确选项和一行解析。"
+        ]
+      ],
+      "title": "网络安全测验 — {n} 道题附答案",
+      "desc": "{n} 道网络安全题：防火墙、钓鱼邮件、HTTPS与TLS、哈希校验、AES与暗网，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "テッククイズ",
+      "crumb": "サイバーセキュリティ",
+      "h1": "サイバーセキュリティクイズ",
+      "intro": [
+        "情報セキュリティは、ほとんどが明快な考え方に馴染みの薄い名前がついたものです。ファイアウォールは壁ではなく通信の規則集、フィッシングはウイルスではなくメールでつく嘘、HTTPS は会話が暗号化されていたことを示す小さな錠前です。このクイズは、その考え方を一つずつ整理していきます。",
+        "語彙を問う問題もあります。HTTPS の H は何の略か、OAuth の O は何を意味するか、なぜ WPA2 が AES を使うのか。見分け方を問う問題もあります。機器から機器へ自分をコピーするワーム、銀行を装ってパスワードを求める偽メッセージ、データが変わったかを明らかにするハッシュ、Tor でしか開けないダークウェブのページ。ファイアウォールに戻り、二つの角度から見る問題もいくつかあります。",
+        "どの答えにも平易な解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、試行回数の制限もなし。一度目は得点のために、二度目はウイルスとワーム、HTTPS と TLS の違いが当たり前に感じられるまで。どの問題も実験室も特別なソフトウェアも必要としません。必要なのは、丁寧に読む習慣だけです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はネットワークの防御から日常のウェブ利用まで続きます。ファイアウォールが何を漉すか、種類ごとのマルウェア、安全な接続の背後の錠前とプロトコル、ハッシュによる完全性の確認、そしてダークウェブの匿名化ツールです。",
+        "いくつかの概念は別の言い方で二度登場します。ファイアウォールは機能、目的、定義の三通りに問われ、フィッシングは例と説明の二通り、HTTPS は錠前、名の由来、下層の TLS/SSL という三つの層から問われます。"
+      ],
+      "covers": [
+        "ファイアウォール：規則に従って通信を漉し、不正アクセスを遮断し、出入りする通信を監視する",
+        "マルウェアとソーシャルエンジニアリング：ウイルス、自己複製するワーム、銀行を装うフィッシングメール",
+        "安全な閲覧：HTTPS と錠前、名前に含まれる HyperText、そして土台の TLS/SSL 暗号化",
+        "完全性と Wi-Fi：改変を検知する固定長のハッシュ値、そして WPA2 のなかの AES",
+        "プロトコルとプライバシー：OAuth の「Open」と、ダークウェブに届くために必要な Tor ソフトウェア"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "技術的な予備知識は必要ですか？",
+          "いいえ。すべて選択式で、平易な説明を使っています。ファイアウォールは通信のフィルター、フィッシングは信頼できる組織を装う偽メッセージ、ハッシュは固定長の「指紋」として説明されます。"
+        ],
+        [
+          "なぜ同じテーマが二度出るのですか？",
+          "見分けることと定義することの両方を試すからです。ファイアウォールは機能、目的、定義として現れ、フィッシングは例と説明として、HTTPS は錠前、名前、TLS/SSL プロトコルによって問われます。"
+        ],
+        [
+          "攻撃用ツールのクイズですか？",
+          "いいえ。通信の遮断、フィッシングの見抜き方、接続の暗号化、完全性の確認、Tor のような匿名化ソフトの理解といった防御の概念にとどまります。システムへの攻撃手順は一切含みません。"
+        ],
+        [
+          "何度でも遊べますか？",
+          "はい。再現性のため選択肢の順は固定ですが、何度でも遊べます。下の解答一覧に、各問題の正しい選択肢と一行の解説があります。"
+        ]
+      ],
+      "title": "サイバーセキュリティクイズ — {n}問・解答付き",
+      "desc": "コンピュータセキュリティについての{n}問：ファイアウォール、フィッシング、HTTPS、ハッシュ、AES、ダークウェブ。すべて解説付き。"
+    }
+  }
+}

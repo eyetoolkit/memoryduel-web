@@ -1,0 +1,263 @@
+{
+  "slug": "albums",
+  "copy": {
+    "en": {
+      "eyebrow": "Music quiz",
+      "crumb": "Albums",
+      "h1": "Albums Quiz",
+      "intro": [
+        "An album is a container with a face, and this quiz tests both. You will be given the cover before the sound: the zebra crossing outside the studio for Abbey Road, the swimming baby of Nevermind. Then come the years, the bands and the people behind them — Pink Floyd building The Dark Side of the Moon out of sound effects, Queen stretching Bohemian Rhapsody over six minutes, Miles Davis opening up modal jazz on Kind of Blue in 1959.",
+        "The questions cross more than half a century of recorded music: Thriller, released in 1982 and still the best-selling album of all time at an estimated 66 million copies, and Sgt. Pepper's Lonely Hearts Club Band, which closes on 'A Day in the Life'. Adele's 21 and 25, Eminem's Recovery, Beyoncé's visual album Lemonade and Marvin Gaye's What's Going On fill in the rest, era by era.",
+        "Every answer comes with a short note on what makes the record notable, and the full key sits underneath the game. No account, no timer, no limit on attempts: play once for the score and again for the details — release years, band names, session musicians. A few albums are asked twice from different angles, so the quiz ends up testing whether you know the record itself, not just its title."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The selection runs from 1959 to 2016 and deliberately refuses one genre: jazz trumpet, Motown-era soul, hard rock, prog, grunge, British pop, American rap and a visual album all appear. Knowing one period well will earn you a few points; the rest requires an ear for what came out when.",
+        "Two ideas are checked repeatedly. First, the album as an object with an image — a zebra crossing, a baby underwater. Second, the album as a piece of production, where the sound effects on The Dark Side of the Moon or the six-minute suite that is Bohemian Rhapsody matter as much as the songs."
+      ],
+      "covers": [
+        "Michael Jackson's Thriller (1982) and Nirvana's Nevermind (1991) — biggest seller and iconic debut cover",
+        "The Beatles: Abbey Road (1969) and its zebra crossing, plus Sgt. Pepper's Lonely Hearts Club Band and 'A Day in the Life'",
+        "Pink Floyd's The Dark Side of the Moon (1973) and Queen's A Night at the Opera (1975), home of 'Bohemian Rhapsody'",
+        "Adele's 21 and 25, Eminem's Recovery (2010), and Beyoncé's Lemonade (2016) with 'Formation'",
+        "Landmarks of jazz and soul: Miles Davis's Kind of Blue (1959) and Marvin Gaye's What's Going On (1971)"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this a rock quiz?",
+          "No. Rock is well represented — the Beatles, Pink Floyd, Queen, Nirvana — but so are pop, soul, jazz and rap. Eminem's Recovery, Beyoncé's Lemonade, Adele's 21 and 25, Marvin Gaye's What's Going On and Miles Davis's Kind of Blue all have their own questions."
+        ],
+        [
+          "Do I need to recognise album covers?",
+          "No images are shown. Where a cover matters, it is described in words: the band walking across a zebra crossing for Abbey Road, or a baby swimming underwater for Nevermind. You only have to connect the description to the title."
+        ],
+        [
+          "Why do some albums come up more than once?",
+          "Because an album can be approached by its maker or by its content. Thriller is asked as Michael Jackson's record and as the best-selling album of all time; Sgt. Pepper is asked for its closing track and again as a Beatles album; The Dark Side of the Moon is asked by band and by its use of sound effects."
+        ],
+        [
+          "What makes Kind of Blue stand out?",
+          "Recorded by Miles Davis in 1959, it is the best-selling jazz album of all time and a founding document of modal jazz, with John Coltrane and Bill Evans among the players. The question uses it to test whether you can place jazz alongside the rock and pop titles."
+        ]
+      ],
+      "title": "Albums Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on classic albums: Thriller, Abbey Road, Nevermind, The Dark Side of the Moon and Kind of Blue. Answers explained."
+    },
+    "de": {
+      "eyebrow": "Musik-Quiz",
+      "crumb": "Alben",
+      "h1": "Alben-Quiz",
+      "intro": [
+        "Ein Album ist ein Behälter mit einem Gesicht, und dieses Quiz prüft beides. Zuerst kommt das Cover, dann der Klang: der Zebrastreifen vor dem Studio für Abbey Road, das schwimmende Baby auf Nevermind. Danach folgen Jahre, Bands und die Namen dahinter — Pink Floyd, die The Dark Side of the Moon aus Geräuscheffekten bauen, Queen, die Bohemian Rhapsody auf sechs Minuten dehnen, Miles Davis, der 1959 mit Kind of Blue den modalen Jazz öffnet.",
+        "Die Fragen wandern durch mehr als ein halbes Jahrhundert Schallplatte: Thriller von 1982, mit geschätzten 66 Millionen Exemplaren noch immer das meistverkaufte Album aller Zeiten, und Sgt. Pepper's Lonely Hearts Club Band, das mit „A Day in the Life“ endet. Adeles 21 und 25, Eminems Recovery, Beyoncés visuelles Album Lemonade und Marvin Gayes What's Going On füllen den Rest, Epoche für Epoche.",
+        "Jede Antwort erklärt kurz, was die Platte bemerkenswert macht, und der vollständige Schlüssel steht unter dem Spiel. Kein Konto, keine Uhr, kein Limit bei den Versuchen: einmal spielen für den Punktestand, noch einmal für die Einzelheiten — Erscheinungsjahre, Bandnamen, Studio-Musiker. Einige Alben werden aus zwei Blickwinkeln gefragt; am Ende prüft das Quiz also, ob Sie die Platte kennen und nicht nur ihren Titel."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Auswahl reicht von 1959 bis 2016 und verweigert sich bewusst einem einzigen Genre: Jazztrompete, Soul, Hard Rock, Prog, Grunge, britischer Pop, amerikanischer Rap und ein visuelles Album kommen alle vor. Wer eine Epoche gut kennt, holt ein paar Punkte; für den Rest braucht man ein Ohr dafür, was wann erschien.",
+        "Zwei Ideen werden wiederholt geprüft. Erstens das Album als Gegenstand mit einem Bild — ein Zebrastreifen, ein Baby unter Wasser. Zweitens das Album als Produktion, bei der die Geräuscheffekte auf The Dark Side of the Moon oder die sechsminütige Suite Bohemian Rhapsody so viel zählen wie die Lieder."
+      ],
+      "covers": [
+        "Michael Jacksons Thriller (1982) und Nirvanas Nevermind (1991) — Bestseller und berühmtes Debüt-Cover",
+        "The Beatles: Abbey Road (1969) mit dem Zebrastreifen, dazu Sgt. Pepper's Lonely Hearts Club Band und „A Day in the Life“",
+        "Pink Floyds The Dark Side of the Moon (1973) und Queens A Night at the Opera (1975) mit „Bohemian Rhapsody“",
+        "Adeles 21 und 25, Eminems Recovery (2010) sowie Beyoncés Lemonade (2016) mit „Formation“",
+        "Marksteine von Jazz und Soul: Miles Davis' Kind of Blue (1959) und Marvin Gayes What's Going On (1971)"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist das ein Rock-Quiz?",
+          "Nein. Rock ist gut vertreten — die Beatles, Pink Floyd, Queen, Nirvana —, aber ebenso Pop, Soul, Jazz und Rap. Eminems Recovery, Beyoncés Lemonade, Adeles 21 und 25, Marvin Gayes What's Going On und Miles Davis' Kind of Blue haben alle ihre eigenen Fragen."
+        ],
+        [
+          "Muss ich Albumcover erkennen?",
+          "Es werden keine Bilder gezeigt. Wo ein Cover zählt, wird es in Worten beschrieben: die Band auf dem Zebrastreifen bei Abbey Road oder ein Baby unter Wasser bei Nevermind. Sie müssen die Beschreibung nur mit dem Titel verbinden."
+        ],
+        [
+          "Warum kommen manche Alben mehrfach vor?",
+          "Weil man sich einem Album über den Urheber oder über den Inhalt nähern kann. Thriller wird als Michael-Jackson-Platte gefragt und als meistverkauftes Album aller Zeiten; Sgt. Pepper nach dem letzten Stück und noch einmal als Beatles-Album; The Dark Side of the Moon nach der Band und nach dem Einsatz von Geräuscheffekten."
+        ],
+        [
+          "Was macht Kind of Blue besonders?",
+          "Miles Davis nahm es 1959 auf; es ist das meistverkaufte Jazzalbum aller Zeiten und ein Gründungsdokument des modalen Jazz, mit John Coltrane und Bill Evans unter den Musikern. Die Frage nutzt es, um zu sehen, ob Sie Jazz neben den Rock- und Pop-Titeln einordnen können."
+        ]
+      ],
+      "title": "Alben-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Klassikern: Thriller, Abbey Road, Nevermind, The Dark Side of the Moon und Kind of Blue. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de música",
+      "crumb": "Álbumes",
+      "h1": "Quiz de álbumes",
+      "intro": [
+        "Un álbum es un recipiente con cara, y este quiz examina las dos cosas. Primero llega la portada, después el sonido: el paso de cebra frente al estudio en Abbey Road, el bebé que nada bajo el agua en Nevermind. Luego vienen los años, las bandas y los nombres detrás: Pink Floyd construyendo The Dark Side of the Moon con efectos de sonido, Queen estirando Bohemian Rhapsody hasta los seis minutos, Miles Davis abriendo el jazz modal en Kind of Blue en 1959.",
+        "Las preguntas recorren más de medio siglo de discos: Thriller, publicado en 1982 y todavía el álbum más vendido de todos los tiempos con unos 66 millones de copias, y Sgt. Pepper's Lonely Hearts Club Band, que cierra con «A Day in the Life». El 21 y el 25 de Adele, Recovery de Eminem, el álbum visual Lemonade de Beyoncé y What's Going On de Marvin Gaye completan el resto, época por época.",
+        "Cada respuesta explica en pocas líneas qué tiene de notable el disco, y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez por la puntuación y otra por los detalles: año de publicación, banda, músicos de sesión. Algunos álbumes se preguntan desde dos ángulos, así que al final el quiz comprueba si conoces el disco y no solo el título."
+      ],
+      "coversTitle": "Qué temas trata este quiz",
+      "coversProse": [
+        "La selección va de 1959 a 2016 y rechaza a propósito un solo género: trompeta de jazz, soul, rock duro, progresivo, grunge, pop británico, rap estadounidense y un álbum visual aparecen todos. Quien domine una época se lleva unos puntos; el resto pide oído para saber qué salió cuándo.",
+        "Dos ideas se comprueban una y otra vez. La primera, el álbum como objeto con una imagen: un paso de cebra, un bebé bajo el agua. La segunda, el álbum como producción, donde los efectos de The Dark Side of the Moon o la suite de seis minutos que es Bohemian Rhapsody pesan tanto como las canciones."
+      ],
+      "covers": [
+        "Thriller de Michael Jackson (1982) y Nevermind de Nirvana (1991): superventas y portada de debut icónica",
+        "The Beatles: Abbey Road (1969) y su paso de cebra, más Sgt. Pepper's Lonely Hearts Club Band y «A Day in the Life»",
+        "The Dark Side of the Moon de Pink Floyd (1973) y A Night at the Opera de Queen (1975), casa de «Bohemian Rhapsody»",
+        "El 21 y el 25 de Adele, Recovery de Eminem (2010) y Lemonade de Beyoncé (2016) con «Formation»",
+        "Hitos del jazz y del soul: Kind of Blue de Miles Davis (1959) y What's Going On de Marvin Gaye (1971)"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Es un quiz de rock?",
+          "No. El rock está bien representado —The Beatles, Pink Floyd, Queen, Nirvana—, pero también el pop, el soul, el jazz y el rap. Recovery de Eminem, Lemonade de Beyoncé, el 21 y el 25 de Adele, What's Going On de Marvin Gaye y Kind of Blue de Miles Davis tienen sus propias preguntas."
+        ],
+        [
+          "¿Hace falta reconocer las portadas?",
+          "No se muestran imágenes. Cuando una portada importa, se describe con palabras: la banda cruzando un paso de cebra en Abbey Road, o un bebé nadando bajo el agua en Nevermind. Solo hay que relacionar la descripción con el título."
+        ],
+        [
+          "¿Por qué algunos álbumes salen más de una vez?",
+          "Porque a un álbum se llega por su autor o por su contenido. Thriller se pregunta como disco de Michael Jackson y como el más vendido de la historia; Sgt. Pepper, por su última canción y de nuevo como álbum de los Beatles; The Dark Side of the Moon, por la banda y por el uso de efectos de sonido."
+        ],
+        [
+          "¿Qué tiene Kind of Blue de especial?",
+          "Miles Davis lo grabó en 1959: es el álbum de jazz más vendido de todos los tiempos y documento fundacional del jazz modal, con John Coltrane y Bill Evans entre los músicos. La pregunta lo usa para ver si sabes colocar el jazz junto a los títulos de rock y pop."
+        ]
+      ],
+      "title": "Quiz de álbumes — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre discos clásicos: Thriller, Abbey Road, Nevermind, The Dark Side of the Moon y Kind of Blue."
+    },
+    "fr": {
+      "eyebrow": "Quiz musique",
+      "crumb": "Albums",
+      "h1": "Quiz sur les albums",
+      "intro": [
+        "Un album est un contenant avec un visage, et ce quiz interroge les deux. D'abord la pochette, puis le son : le passage piéton devant le studio pour Abbey Road, le bébé qui nage sous l'eau pour Nevermind. Puis viennent les années, les groupes et les noms derrière eux — Pink Floyd bâtissant The Dark Side of the Moon à coups d'effets sonores, Queen étirant Bohemian Rhapsody sur six minutes, Miles Davis ouvrant le jazz modal sur Kind of Blue en 1959.",
+        "Les questions traversent plus d'un demi-siècle de disques : Thriller, paru en 1982 et toujours l'album le plus vendu de tous les temps avec quelque 66 millions d'exemplaires, et Sgt. Pepper's Lonely Hearts Club Band, qui se referme sur « A Day in the Life ». Le 21 et le 25 d'Adele, Recovery d'Eminem, l'album visuel Lemonade de Beyoncé et What's Going On de Marvin Gaye complètent le tableau, époque par époque.",
+        "Chaque réponse explique en quelques lignes ce que le disque a de remarquable, et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, encore une pour les détails — année de sortie, groupe, musiciens de studio. Certains albums sont interrogés sous deux angles : le quiz finit donc par vérifier si vous connaissez le disque, pas seulement son titre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "La sélection va de 1959 à 2016 et refuse volontairement un seul genre : trompette de jazz, soul, rock dur, progressif, grunge, pop britannique, rap américain et album visuel y figurent tous. Bien connaître une période rapporte quelques points ; le reste demande de l'oreille pour savoir quoi est sorti quand.",
+        "Deux idées sont vérifiées de façon répétée. D'abord l'album comme objet porteur d'une image — un passage piéton, un bébé sous l'eau. Ensuite l'album comme travail de production, où les effets sonores de The Dark Side of the Moon ou la suite de six minutes qu'est Bohemian Rhapsody comptent autant que les chansons."
+      ],
+      "covers": [
+        "Thriller de Michael Jackson (1982) et Nevermind de Nirvana (1991) : record de ventes et pochette de début iconique",
+        "Les Beatles : Abbey Road (1969) et son passage piéton, plus Sgt. Pepper's Lonely Hearts Club Band et « A Day in the Life »",
+        "The Dark Side of the Moon de Pink Floyd (1973) et A Night at the Opera de Queen (1975), où se trouve « Bohemian Rhapsody »",
+        "Le 21 et le 25 d'Adele, Recovery d'Eminem (2010) et Lemonade de Beyoncé (2016) avec « Formation »",
+        "Jalons du jazz et de la soul : Kind of Blue de Miles Davis (1959) et What's Going On de Marvin Gaye (1971)"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Est-ce un quiz de rock ?",
+          "Non. Le rock est bien représenté — les Beatles, Pink Floyd, Queen, Nirvana —, mais la pop, la soul, le jazz et le rap aussi. Recovery d'Eminem, Lemonade de Beyoncé, le 21 et le 25 d'Adele, What's Going On de Marvin Gaye et Kind of Blue de Miles Davis ont chacun leurs questions."
+        ],
+        [
+          "Faut-il reconnaître les pochettes ?",
+          "Aucune image n'est montrée. Quand une pochette compte, elle est décrite en mots : le groupe traversant un passage piéton pour Abbey Road, ou un bébé nageant sous l'eau pour Nevermind. Il suffit de relier la description au titre."
+        ],
+        [
+          "Pourquoi certains albums reviennent-ils plusieurs fois ?",
+          "Parce qu'on accède à un album par son auteur ou par son contenu. Thriller est demandé comme disque de Michael Jackson et comme album le plus vendu de tous les temps ; Sgt. Pepper, pour son dernier morceau puis de nouveau comme album des Beatles ; The Dark Side of the Moon, par le groupe et par l'usage des effets sonores."
+        ],
+        [
+          "Qu'est-ce qui distingue Kind of Blue ?",
+          "Miles Davis l'a enregistré en 1959 : c'est l'album de jazz le plus vendu de tous les temps et un acte fondateur du jazz modal, avec John Coltrane et Bill Evans parmi les musiciens. La question sert à voir si vous savez situer le jazz à côté des titres de rock et de pop."
+        ]
+      ],
+      "title": "Quiz sur les albums — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les albums cultes : Thriller, Abbey Road, Nevermind, The Dark Side of the Moon et Kind of Blue."
+    },
+    "zh": {
+      "eyebrow": "音乐测验",
+      "crumb": "专辑",
+      "h1": "专辑测验",
+      "intro": [
+        "专辑是一个有脸的容器，这份测验两边都考。先看封面，再听声音：《Abbey Road》是录音室前的斑马线，《Nevermind》是水下游动的婴儿。接着是年份、乐队与背后的人名：平克·弗洛伊德用音效拼出《The Dark Side of the Moon》，皇后乐队把《Bohemian Rhapsody》拉长到六分钟，迈尔斯·戴维斯在1959年的《Kind of Blue》上打开调式爵士的门。",
+        "题目横跨半个多世纪的唱片：1982年发行的《Thriller》，至今仍以约6600万张的销量位居史上最畅销专辑；还有以《A Day in the Life》收尾的《Sgt. Pepper's Lonely Hearts Club Band》。阿黛尔的《21》与《25》、埃米纳姆的《Recovery》、碧昂丝的视觉专辑《Lemonade》以及马文·盖伊的《What's Going On》，一个个年代补齐了其余部分。",
+        "每道答案都用几行说明这张唱片了不起在哪里，完整答案就在游戏下方。不用注册，不计时，不限次数：先玩一遍看分数，再玩一遍记细节——发行年份、乐队名、录音室乐手。有几张专辑会从两个角度各问一次，所以到最后，考的是你懂不懂这张唱片，而不只是记不记得标题。"
+      ],
+      "coversTitle": "本测验涵盖什么",
+      "coversProse": [
+        "曲目从上世纪五十年代末排到2016年，并且刻意拒绝单一门类：爵士小号、灵魂乐、硬摇滚、前卫摇滚、垃圾摇滚、英国流行、美国说唱和一张视觉专辑都在其中。熟透一个年代能拿到几分，其余部分则要靠耳朵分辨什么东西出在哪一年。",
+        "有两个观念被反复检验。其一是专辑作为带形象的物件——一道斑马线，一个水下的婴儿；其二是专辑作为制作，在《The Dark Side of the Moon》里是音效，在《Bohemian Rhapsody》里是那首六分钟的组曲，它们和歌曲本身一样重要。"
+      ],
+      "covers": [
+        "迈克尔·杰克逊的《Thriller》（1982）与涅槃的《Nevermind》（1991）：史上最畅销与标志性出道封面",
+        "披头士：《Abbey Road》（1969）与那道斑马线，以及《Sgt. Pepper's Lonely Hearts Club Band》和《A Day in the Life》",
+        "平克·弗洛伊德的《The Dark Side of the Moon》（1973）与皇后乐队的《A Night at the Opera》（1975），《Bohemian Rhapsody》的家",
+        "阿黛尔的《21》与《25》、埃米纳姆的《Recovery》（2010），以及碧昂丝收录《Formation》的《Lemonade》（2016）",
+        "爵士与灵魂乐的里程碑：迈尔斯·戴维斯的《Kind of Blue》（1959）与马文·盖伊的《What's Going On》（1971）"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这是一份摇滚测验吗？",
+          "不是。摇滚占了不少——披头士、平克·弗洛伊德、皇后、涅槃——但流行、灵魂、爵士与说唱同样在场。埃米纳姆的《Recovery》、碧昂丝的《Lemonade》、阿黛尔的《21》与《25》、马文·盖伊的《What's Going On》和迈尔斯·戴维斯的《Kind of Blue》都有各自的题目。"
+        ],
+        [
+          "需要认得出专辑封面吗？",
+          "不会放图。凡是封面重要的题目，都会用文字描述：乐队走过斑马线，或者一个婴儿在水下游泳。你只要把描述和标题对上就行。"
+        ],
+        [
+          "为什么有些专辑会出现两次？",
+          "因为接近一张专辑有两条路：作者，或内容。《Thriller》一次问它属于谁，一次问它是最畅销专辑；《Sgt. Pepper》一次问它最后一首歌，一次问它是哪支乐队的专辑；《The Dark Side of the Moon》一次问乐队，一次问它对音效的运用。"
+        ],
+        [
+          "《Kind of Blue》特别在哪里？",
+          "迈尔斯·戴维斯1959年录下它，它至今是最畅销的爵士专辑，也是调式爵士的开山之作，乐手中有约翰·柯川与比尔·埃文斯。题目用它来考察你能不能把爵士和那些摇滚、流行唱片放在同一张谱系上。"
+        ]
+      ],
+      "title": "专辑测验 — {n} 道题附答案",
+      "desc": "{n} 道经典专辑题：Thriller、Abbey Road、Nevermind、The Dark Side of the Moon 与 Kind of Blue，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "音楽クイズ",
+      "crumb": "アルバム",
+      "h1": "アルバムクイズ",
+      "intro": [
+        "アルバムは顔を持った入れ物であり、このクイズはその両方を問います。まずジャケット、次に音です。《Abbey Road》はスタジオ前の横断歩道、《Nevermind》は水中を泳ぐ赤ん坊。続いて年、バンド、背後の人名が並びます。ピンク・フロイドが効果音で組み上げた《The Dark Side of the Moon》、クイーンが六分に引き延ばした《Bohemian Rhapsody》、マイルス・デイヴィスが一九五九年に《Kind of Blue》でモード・ジャズを開いたことです。",
+        "問題は半世紀を超えるレコードを渡ります。一九八二年の《Thriller》は、推定六千六百万枚で今も史上最も売れたアルバム。《A Day in the Life》で幕を閉じる《Sgt. Pepper's Lonely Hearts Club Band》。アデルの《21》と《25》、エミネムの《Recovery》、ビヨンセの視覚アルバム《Lemonade》、マーヴィン・ゲイの《What's Going On》が、残りを年代順に埋めていきます。",
+        "どの解答にも、その盤の何が特別なのかを短く説明します。完全な解答一覧はゲームの下にあります。アカウント不要、時間制限なし、挑戦回数も無制限。まず点数、次は細部のために——発売年、バンド名、録音に参加したミュージシャン。いくつかのアルバムは二つの角度から問われます。結局このクイズは、題名だけでなく盤そのものを知っているかを見ているのです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "選曲は一九五九年から二〇一六年まで及び、意図的に一つのジャンルを拒んでいます。ジャズのトランペット、ソウル、ハードロック、プログレ、グランジ、英国ポップ、米国のラップ、そして視覚アルバム。一つの時代をよく知る人は数点を稼げますが、残りは何がいつ出たのかを聞き分ける耳が要ります。",
+        "二つの考え方が繰り返し試されます。一つは、形象を宿す物体としてのアルバム——横断歩道、水の中の赤ん坊。もう一つは、制作物としてのアルバム。《The Dark Side of the Moon》の効果音や、《Bohemian Rhapsody》という六分の組曲は、曲そのものと同じ重みを持ちます。"
+      ],
+      "covers": [
+        "マイケル・ジャクソンの《Thriller》（1982）とニルヴァーナの《Nevermind》（1991）——史上最大の売上と象徴的なデビュー盤",
+        "ビートルズ：《Abbey Road》（1969）と横断歩道、さらに《Sgt. Pepper's Lonely Hearts Club Band》と《A Day in the Life》",
+        "ピンク・フロイドの《The Dark Side of the Moon》（1973）とクイーンの《A Night at the Opera》（1975）、《Bohemian Rhapsody》を収める盤",
+        "アデルの《21》と《25》、エミネムの《Recovery》（2010）、ビヨンセの《Lemonade》（2016）と《Formation》",
+        "ジャズとソウルの到達点：マイルス・デイヴィスの《Kind of Blue》（1959）とマーヴィン・ゲイの《What's Going On》（1971）"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ロックのクイズなのですか？",
+          "いいえ。ロックは多く入っていますが——ビートルズ、ピンク・フロイド、クイーン、ニルヴァーナ——ポップ、ソウル、ジャズ、ラップも同じです。エミネムの《Recovery》、ビヨンセの《Lemonade》、アデルの《21》と《25》、マーヴィン・ゲイの《What's Going On》、マイルス・デイヴィスの《Kind of Blue》にそれぞれ問題があります。"
+        ],
+        [
+          "ジャケットを見分ける必要がありますか？",
+          "画像は出ません。ジャケットが重要な場合は言葉で描写されます。横断歩道を渡るバンド、あるいは水中を泳ぐ赤ん坊。その描写と題名を結びつけるだけで十分です。"
+        ],
+        [
+          "なぜ同じアルバムが何度も出るのですか？",
+          "アルバムには作り手から近づく道と、中身から近づく道があるからです。《Thriller》はマイケル・ジャクソンの盤として、また史上最も売れた盤として問われ、《Sgt. Pepper》は最後の曲と、ビートルズの盤として問われ、《The Dark Side of the Moon》はバンドと効果音の使い方から問われます。"
+        ],
+        [
+          "《Kind of Blue》の何が特別なのですか？",
+          "マイルス・デイヴィスが一九五九年に録音したこの盤は、史上最も売れたジャズ・アルバムであり、モード・ジャズの出発点です。参加者にはジョン・コルトレーンやビル・エヴァンスがいます。ロックやポップの題名の隣にジャズを置けるかを見るための問題です。"
+        ]
+      ],
+      "title": "アルバムクイズ — {n}問・解答付き",
+      "desc": "《Thriller》《Abbey Road》《Nevermind》《The Dark Side of the Moon》《Kind of Blue》など{n}問。すべて解説つき。"
+    }
+  }
+}

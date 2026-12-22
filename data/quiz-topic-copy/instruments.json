@@ -1,0 +1,263 @@
+{
+  "slug": "instruments",
+  "copy": {
+    "en": {
+      "eyebrow": "Music quiz",
+      "crumb": "Musical instruments",
+      "h1": "Musical Instruments Quiz",
+      "intro": [
+        "An orchestra is a map of sound, and every instrument on it has a job, a family and a range. This quiz walks through the families one question at a time: the strings that are bowed, the brass that is blown through pursed lips, the woodwinds that use a reed, and the piano, which sits apart with its eighty-eight keys. Some answers are famous names; others are quiet pieces of anatomy, like the highest note on the keyboard.",
+        "You will meet the double bass as the largest string instrument, the violin as the smallest and highest of the bowed strings, and the saxophone — made of brass yet classed as a woodwind because of its reed. The trumpet carries jazz from Louis Armstrong to Miles Davis, while Bach wrote his Cello Suites for the violoncello. Jimi Hendrix and his upside-down, restrung Fender Stratocaster make an appearance too.",
+        "Every question comes with a short explanation, and the full answer key is printed below the game. No sign-up, no clock, no limit on attempts: play once for the score and again to remember why the brass family includes the French horn. The last stretch gets precise — the piano spans 88 keys from A0 to C8 — and precision, like good tuning, is part of the pleasure."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The fifteen questions move through four families — strings, brass, woodwind and keyboard — and then add the people who made certain instruments unmistakable. Several items return to the piano from different angles, because its range, its role and its repertoire are separate facts.",
+        "A few questions are about classification rather than identification: the saxophone looks like brass but is a woodwind, and the violin belongs to the bowed strings. Others test listening knowledge — which instrument leads a jazz rhythm section, or which composer wrote the Cello Suites."
+      ],
+      "covers": [
+        "Strings: the double bass as the orchestra's largest, the violin as the highest bowed string, the cello and Bach's Cello Suites",
+        "The piano: 88 keys, 52 white and 36 black, spanning A0 to C8, and its role in the jazz rhythm section",
+        "Brass and woodwind: the trumpet, trombone and French horn in brass; the reed-driven, brass-built saxophone in woodwind",
+        "Jazz names: Louis Armstrong and Miles Davis on trumpet, and the piano anchoring a quartet with bass and drums",
+        "Players and precision: Jimi Hendrix's flipped, restrung Stratocaster and 'Flight of the Bumblebee' as a speed test"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to read music to answer?",
+          "No. Every question is about the instrument itself — its family, its size, its range or a musician associated with it. Terms such as double bass, reed and C8 are explained in the answer key in plain language."
+        ],
+        [
+          "Why does the saxophone count as a woodwind?",
+          "Because it produces its sound with a reed, even though its body is made of brass. The same logic puts the trumpet, trombone and French horn in the brass family, where the player buzzes their lips into a mouthpiece."
+        ],
+        [
+          "Are there repeated questions about the piano?",
+          "Yes, deliberately. The piano appears through its 88 keys, its white and black note layout, its top note C8 and its job in a jazz quartet — the same instrument seen from range, construction and musical role."
+        ],
+        [
+          "Can I replay the quiz?",
+          "Yes. The order of the answer options is fixed so the quiz stays reproducible, and you can retake it as often as you like. The answer key below gives the correct option and a one-line explanation for each question."
+        ]
+      ],
+      "title": "Musical Instruments Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on musical instruments: the piano's 88 keys, the double bass, saxophone, brass family and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Musik-Quiz",
+      "crumb": "Musikinstrumente",
+      "h1": "Quiz über Musikinstrumente",
+      "intro": [
+        "Ein Orchester ist eine Landkarte des Klangs, und jedes Instrument darauf hat eine Aufgabe, eine Familie und einen Tonumfang. Dieses Quiz geht die Familien Frage für Frage durch: die gestrichenen Saiten, das Blech, das mit gespitzten Lippen angeblasen wird, die Holzbläser mit Rohrblatt und das Klavier, das mit seinen 88 Tasten für sich steht. Manche Antworten sind berühmte Namen, andere stille Details wie der höchste Ton der Klaviatur.",
+        "Sie treffen den Kontrabass als größtes Streichinstrument, die Violine als kleinstes und höchstes der gestrichenen Saiteninstrumente und das Saxophon — aus Messing gebaut und doch wegen seines Rohrblatts zu den Holzbläsern gezählt. Die Trompete trägt den Jazz von Louis Armstrong bis Miles Davis, während Bach seine Cellosuiten für das Violoncello schrieb. Auch Jimi Hendrix mit seiner umgedrehten, neu besaiteten Fender Stratocaster kommt vor.",
+        "Zu jeder Frage gehört eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, noch einmal, um sich zu merken, warum das Horn zur Blechbläserfamilie gehört. Der Schluss wird genau — das Klavier reicht über 88 Tasten von A0 bis C8 —, und Genauigkeit ist, wie gutes Stimmen, ein Teil des Vergnügens."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die fünfzehn Fragen wandern durch vier Familien — Streicher, Blechbläser, Holzbläser und Tasteninstrumente — und nehmen dann die Menschen dazu, die bestimmte Instrumente unverwechselbar gemacht haben. Mehrere Aufgaben kehren zum Klavier zurück, aus verschiedenen Blickwinkeln, denn Umfang, Rolle und Repertoire sind getrennte Fakten.",
+        "Einige Fragen betreffen die Einordnung statt das Erkennen: Das Saxophon sieht aus wie Blech, ist aber ein Holzblasinstrument, und die Violine gehört zu den gestrichenen Saiteninstrumenten. Andere prüfen Hörwissen — welches Instrument eine Jazzrhythmusgruppe führt oder welcher Komponist die Cellosuiten schrieb."
+      ],
+      "covers": [
+        "Saiteninstrumente: der Kontrabass als größtes Orchesterinstrument, die Violine als höchste gestrichene Saite, das Cello und Bachs Cellosuiten",
+        "Das Klavier: 88 Tasten, 52 weiße und 36 schwarze, von A0 bis C8, und seine Rolle in der Jazzrhythmusgruppe",
+        "Blech und Holz: Trompete, Posaune und Horn bei den Blechbläsern; das Saxophon mit Rohrblatt bei den Holzbläsern",
+        "Jazznamen: Louis Armstrong und Miles Davis an der Trompete, das Klavier als Fundament eines Quartetts mit Bass und Schlagzeug",
+        "Spieler und Präzision: Jimi Hendrix' umgedrehte, neu besaitete Stratocaster und 'Flight of the Bumblebee' als Schnelligkeitstest"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich Noten lesen können?",
+          "Nein. Jede Frage handelt vom Instrument selbst — seiner Familie, Größe, Tonumfang oder einem Musiker, der mit ihm verbunden ist. Begriffe wie Kontrabass, Rohrblatt und C8 werden im Lösungsschlüssel verständlich erklärt."
+        ],
+        [
+          "Warum zählt das Saxophon zu den Holzbläsern?",
+          "Weil es den Ton mit einem Rohrblatt erzeugt, obwohl sein Korpus aus Messing besteht. Nach derselben Logik gehören Trompete, Posaune und Horn zu den Blechbläsern, bei denen der Spieler die Lippen in ein Mundstück summen lässt."
+        ],
+        [
+          "Gibt es mehrere Fragen zum Klavier?",
+          "Ja, absichtlich. Das Klavier erscheint über seine 88 Tasten, die Anordnung von weißen und schwarzen Tasten, den obersten Ton C8 und seine Aufgabe im Jazzquartett — dasselbe Instrument aus den Blickwinkeln Umfang, Bauweise und musikalische Rolle."
+        ],
+        [
+          "Kann ich das Quiz wiederholen?",
+          "Ja. Die Reihenfolge der Antwortoptionen ist fest, damit das Quiz reproduzierbar bleibt, und Sie können es beliebig oft wiederholen. Der Lösungsschlüssel unten nennt bei jeder Frage die richtige Option und eine einzeilige Erklärung."
+        ]
+      ],
+      "title": "Instrumente-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Quiz mit {n} Fragen zu Musikinstrumenten: die 88 Tasten des Klaviers, Kontrabass, Saxophon, Blechbläser und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de música",
+      "crumb": "Instrumentos musicales",
+      "h1": "Quiz de instrumentos musicales",
+      "intro": [
+        "Una orquesta es un mapa de sonido, y cada instrumento tiene una tarea, una familia y una extensión. Este quiz recorre las familias pregunta a pregunta: las cuerdas que se frotan con el arco, los metales que se soplan con los labios, las maderas que usan lengüeta y el piano, que se aparta con sus ochenta y ocho teclas. Algunas respuestas son nombres célebres; otras son detalles discretos, como la nota más aguda del teclado.",
+        "Aparecen el contrabajo como el mayor instrumento de cuerda de la orquesta, el violín como el más pequeño y agudo de los frotados, y el saxofón, construido en metal pero clasificado como madera por su lengüeta. La trompeta lleva el jazz de Louis Armstrong a Miles Davis, mientras Bach escribió sus Suites para violonchelo para el violonchelo. También asoma Jimi Hendrix con su Fender Stratocaster invertida y con las cuerdas al revés.",
+        "Cada pregunta incluye una breve explicación y el solucionario completo está impreso bajo el juego. Sin registro, sin reloj y sin límite de intentos: juega una vez para la puntuación y otra para recordar por qué el corno francés pertenece a los metales. El tramo final se vuelve preciso —el piano abarca 88 teclas de A0 a C8— y la precisión, como una buena afinación, forma parte del placer."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las quince preguntas recorren cuatro familias —cuerdas, metales, maderas y teclados— y luego añaden a las personas que hicieron inconfundibles ciertos instrumentos. Varias vuelven al piano desde ángulos distintos, porque su extensión, su papel y su repertorio son datos separados.",
+        "Algunas preguntas tratan de clasificación más que de identificación: el saxofón parece un metal, pero es una madera, y el violín pertenece a las cuerdas frotadas. Otras ponen a prueba el oído: qué instrumento guía una sección rítmica de jazz o qué compositor escribió las Suites para violonchelo."
+      ],
+      "covers": [
+        "Cuerdas: el contrabajo como el mayor de la orquesta, el violín como la cuerda frotada más aguda, el violonchelo y las Suites de Bach",
+        "El piano: 88 teclas, 52 blancas y 36 negras, de A0 a C8, y su papel en la sección rítmica de jazz",
+        "Metales y maderas: trompeta, trombón y corno francés en los metales; el saxofón de lengüeta entre las maderas",
+        "Nombres del jazz: Louis Armstrong y Miles Davis a la trompeta, y el piano que sostiene un cuarteto con bajo y batería",
+        "Intérpretes y precisión: la Stratocaster invertida de Jimi Hendrix y 'Flight of the Bumblebee' como prueba de velocidad"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta saber leer música?",
+          "No. Todas las preguntas tratan del instrumento en sí —su familia, tamaño, extensión o un músico asociado—. Términos como contrabajo, lengüeta y C8 se explican con claridad en el solucionario."
+        ],
+        [
+          "¿Por qué el saxofón cuenta como madera?",
+          "Porque produce el sonido con una lengüeta, aunque su cuerpo sea de metal. La misma lógica sitúa a la trompeta, el trombón y el corno francés entre los metales, donde el intérprete hace vibrar los labios contra una boquilla."
+        ],
+        [
+          "¿Hay varias preguntas sobre el piano?",
+          "Sí, a propósito. El piano aparece por sus 88 teclas, la disposición de teclas blancas y negras, la nota superior C8 y su función en un cuarteto de jazz: el mismo instrumento visto desde la extensión, la construcción y el papel musical."
+        ],
+        [
+          "¿Puedo repetir el quiz?",
+          "Sí. El orden de las opciones es fijo para que el quiz sea reproducible y puedes repetirlo cuantas veces quieras. El solucionario de abajo indica la opción correcta y una explicación de una línea para cada pregunta."
+        ]
+      ],
+      "title": "Quiz de instrumentos musicales — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre instrumentos musicales: las 88 teclas del piano, el contrabajo, el saxofón, los metales y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz musique",
+      "crumb": "Instruments de musique",
+      "h1": "Quiz sur les instruments de musique",
+      "intro": [
+        "Un orchestre est une carte de sons, et chaque instrument y a un rôle, une famille et une étendue. Ce quiz parcourt les familles question après question : les cordes frottées à l'archet, les cuivres que l'on souffle avec les lèvres, les bois à anche et le piano, à part avec ses quatre-vingt-huit touches. Certaines réponses sont des noms célèbres ; d'autres, des détails discrets comme la note la plus aiguë du clavier.",
+        "On y rencontre la contrebasse, plus grand instrument à cordes de l'orchestre, le violon, le plus petit et le plus aigu des cordes frottées, et le saxophone, fabriqué en laiton mais classé parmi les bois à cause de son anche. La trompette porte le jazz de Louis Armstrong à Miles Davis, tandis que Bach a écrit ses Suites pour violoncelle pour le violoncelle. Jimi Hendrix apparaît aussi avec sa Fender Stratocaster retournée et réaccordée à l'envers.",
+        "Chaque question s'accompagne d'une courte explication et le corrigé complet figure sous le jeu. Sans inscription, sans chronomètre et sans limite d'essais : jouez une fois pour le score, puis une fois encore pour retenir pourquoi le cor d'harmonie appartient aux cuivres. La fin devient précise — le piano couvre 88 touches de A0 à C8 — et la précision, comme un bon accord, fait partie du plaisir."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les quinze questions traversent quatre familles — cordes, cuivres, bois et claviers — puis ajoutent ceux qui ont rendu certains instruments reconnaissables entre tous. Plusieurs reviennent au piano sous des angles différents, car son étendue, son rôle et son répertoire sont des faits distincts.",
+        "Quelques questions portent sur le classement plutôt que sur l'identification : le saxophone ressemble à un cuivre mais reste un bois, et le violon appartient aux cordes frottées. D'autres testent l'oreille : quel instrument mène une section rythmique de jazz, ou quel compositeur a écrit les Suites pour violoncelle."
+      ],
+      "covers": [
+        "Cordes : la contrebasse, plus grand instrument de l'orchestre, le violon, corde frottée la plus aiguë, le violoncelle et les Suites de Bach",
+        "Le piano : 88 touches, 52 blanches et 36 noires, de A0 à C8, et son rôle dans la section rythmique de jazz",
+        "Cuivres et bois : trompette, trombone et cor d'harmonie chez les cuivres ; le saxophone à anche chez les bois",
+        "Noms du jazz : Louis Armstrong et Miles Davis à la trompette, le piano soutenant un quartet avec contrebasse et batterie",
+        "Interprètes et précision : la Stratocaster retournée de Jimi Hendrix et « Flight of the Bumblebee » comme test de vitesse"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il savoir lire la musique ?",
+          "Non. Chaque question porte sur l'instrument lui-même — sa famille, sa taille, son étendue ou un musicien qui lui est associé. Des termes comme contrebasse, anche ou C8 sont expliqués clairement dans le corrigé."
+        ],
+        [
+          "Pourquoi le saxophone compte-t-il parmi les bois ?",
+          "Parce qu'il produit le son avec une anche, même si son corps est en laiton. La même logique place la trompette, le trombone et le cor d'harmonie parmi les cuivres, où l'interprète fait vibrer ses lèvres dans une embouchure."
+        ],
+        [
+          "Y a-t-il plusieurs questions sur le piano ?",
+          "Oui, volontairement. Le piano revient par ses 88 touches, la disposition des touches blanches et noires, la note supérieure C8 et son rôle dans un quartet de jazz : le même instrument vu par son étendue, sa fabrication et sa fonction musicale."
+        ],
+        [
+          "Puis-je refaire le quiz ?",
+          "Oui. L'ordre des réponses est fixe pour que le quiz reste reproductible, et vous pouvez le refaire autant de fois que vous voulez. Le corrigé ci-dessous indique la bonne option et une explication d'une ligne pour chaque question."
+        ]
+      ],
+      "title": "Quiz sur les instruments de musique — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les instruments : les 88 touches du piano, la contrebasse, le saxophone, les cuivres et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "音乐测验",
+      "crumb": "乐器",
+      "h1": "乐器测验",
+      "intro": [
+        "管弦乐队是一张声音的地图，每件乐器都有自己的职责、家族和音域。这份测验按家族一题一题地走：用弓摩擦的弦乐、靠双唇吹响的铜管、用簧片发声的木管，还有自成一格的钢琴——八十八个琴键。有些答案是响亮的名字，另一些则是安静的细节，比如键盘上最高的那个音。",
+        "你会遇见作为管弦乐队最大弦乐器的低音提琴、弓弦乐器中最小也最高的小提琴，以及在铜管与木管之间“身份微妙”的萨克斯——它由黄铜制成，却因簧片归入木管。小号把爵士乐从路易斯·阿姆斯特朗带到迈尔斯·戴维斯，巴赫则为大提琴写下《大提琴组曲》。吉米·亨德里克斯和他倒装、反弦的芬达斯特拉托卡斯特也会出场。",
+        "每题都附简短解析，完整答案印在游戏下方。无需注册、没有计时、不限重试：先打一遍看分数，再打一遍记住圆号为什么属于铜管家族。最后几题变得精确——钢琴从A0到C8共88个琴键——而精确，正如调准音，本身就是乐趣的一部分。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "十五道题穿行于四个家族——弦乐、铜管、木管和键盘——随后又加上那些让某些乐器变得一听即认的人。有几题从不同角度回到钢琴，因为它的音域、角色与曲目是彼此独立的事实。",
+        "有些题考的是分类而非辨认：萨克斯外形像铜管，实为木管；小提琴属于弓弦乐器。另一些题考听辨常识：爵士节奏组由哪件乐器领路，或者哪一位作曲家写下了《大提琴组曲》。"
+      ],
+      "covers": [
+        "弦乐：管弦乐队中最大的低音提琴、最高音区的弓弦乐器小提琴、大提琴与巴赫《大提琴组曲》",
+        "钢琴：88个琴键，52白36黑，从A0到C8，以及它在爵士节奏组中的位置",
+        "铜管与木管：小号、长号、圆号归铜管；带簧片的萨克斯归木管",
+        "爵士名家：路易斯·阿姆斯特朗与迈尔斯·戴维斯的小号，以及为贝斯和鼓撑起和声的钢琴",
+        "演奏者与精确度：吉米·亨德里克斯倒装反弦的斯特拉托卡斯特，以及作为速度试金石的《野蜂飞舞》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要会看乐谱吗？",
+          "不需要。每道题问的都是乐器本身——家族、大小、音域或与之相关的音乐家。低音提琴、簧片、C8这类术语，答案解析里都用浅显的话解释清楚了。"
+        ],
+        [
+          "萨克斯为什么算木管？",
+          "因为它靠簧片发声，尽管管身是黄铜做的。同样的逻辑把小号、长号和圆号归入铜管：演奏者双唇振动，把气吹进号嘴。"
+        ],
+        [
+          "为什么有几题都问钢琴？",
+          "这是有意的。钢琴以88个琴键、黑白键的排列、最高音C8和它在爵士四重奏中的职责反复出现——同一件乐器，从音域、构造和音乐角色三个角度看。"
+        ],
+        [
+          "可以反复玩吗？",
+          "可以。选项顺序固定，保证测验可复现，但你想重玩多少次都行。下方答案会给出每题的正确选项和一行解析。"
+        ]
+      ],
+      "title": "乐器测验 — {n} 道题附答案",
+      "desc": "{n} 道乐器测验题：钢琴的88个琴键、低音提琴、小提琴、萨克斯与铜管家族等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "音楽クイズ",
+      "crumb": "楽器",
+      "h1": "楽器クイズ",
+      "intro": [
+        "オーケストラは音の地図であり、どの楽器にも役割、一族、音域があります。このクイズは一族ずつ順にたどります。弓でこする弦楽器、唇で吹く金管、リードで鳴らす木管、そして88の鍵を持つピアノ。答えは有名な名前のこともあれば、鍵盤の最高音のような静かな細部のこともあります。",
+        "オーケストラ最大の弦楽器コントラバス、こする弦楽器で最小かつ最高音のヴァイオリン、真鍮で作られながらリードのために木管に分類されるサックスが登場します。トランペットはルイ・アームストロングからマイルス・デイヴィスまでジャズを運び、バッハは『無伴奏チェロ組曲』をチェロのために書きました。裏返して弦を逆に張ったフェンダー・ストラトキャスターのジミ・ヘンドリックスも現れます。",
+        "どの問題にも短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、再挑戦の制限もなし。一度目は得点のために、二度目は、なぜホルンが金管に属するのかを覚えるために。終盤は精密になります。ピアノはA0からC8まで88鍵にわたり、その正確さは、良い調律と同じように、楽しみの一部です。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "十五問は弦楽器、金管楽器、木管楽器、鍵盤楽器という四つの一族を巡り、さらに、ある楽器を紛れもないものにした人々を加えます。ピアノには複数の角度から戻る問いがあり、音域、役割、レパートリーはそれぞれ別の事実です。",
+        "見分け方よりも分類を問う問題もあります。サックスは金管に見えますが木管であり、ヴァイオリンはこする弦楽器に属します。ジャズのリズムセクションを導く楽器や、『無伴奏チェロ組曲』を書いた作曲家を問う、耳の知識を試す問題もあります。"
+      ],
+      "covers": [
+        "弦楽器：オーケストラ最大のコントラバス、最も高いこする弦楽器ヴァイオリン、チェロとバッハの『無伴奏チェロ組曲』",
+        "ピアノ：88鍵、白52・黒36、A0からC8まで、そしてジャズのリズムセクションでの役割",
+        "金管と木管：トランペット、トロンボーン、ホルンは金管。リードのサックスは木管",
+        "ジャズの名手：トランペットのルイ・アームストロングとマイルス・デイヴィス、ベースとドラムと組む四重奏の和声を担うピアノ",
+        "奏者と精密さ：ジミ・ヘンドリックスの裏返したストラトキャスターと、速度の試金石『熊蜂の飛行』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "楽譜を読める必要はありますか？",
+          "いいえ。どの問題も楽器そのもの——一族、大きさ、音域、ゆかりの音楽家——についてです。コントラバス、リード、C8 といった用語は解答一覧で平易に説明されています。"
+        ],
+        [
+          "サックスはなぜ木管なのですか？",
+          "管体は真鍮でも、リードで音を出すからです。同じ理屈で、トランペット、トロンボーン、ホルンは金管に入ります。奏者が唇を振動させてマウスピースに息を吹き込むのです。"
+        ],
+        [
+          "ピアノの問題が複数あるのはなぜですか？",
+          "意図的です。ピアノは88鍵、白鍵と黒鍵の並び、最高音C8、ジャズ四重奏での役割として繰り返し登場します。同じ楽器を音域、構造、音楽的な役割という別々の角度から見るのです。"
+        ],
+        [
+          "何度でも遊べますか？",
+          "はい。再現性のため選択肢の順は固定ですが、何度でも繰り返せます。下の解答一覧に、各問題の正しい選択肢と一行の解説があります。"
+        ]
+      ],
+      "title": "楽器クイズ — {n}問・解答付き",
+      "desc": "ピアノの88鍵、コントラバス、サックス、金管楽器など、楽器についての{n}問。すべて解説付き。"
+    }
+  }
+}

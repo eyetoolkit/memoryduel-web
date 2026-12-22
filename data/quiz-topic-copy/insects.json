@@ -1,0 +1,263 @@
+{
+  "slug": "insects",
+  "copy": {
+    "en": {
+      "eyebrow": "Nature quiz",
+      "crumb": "Insects",
+      "h1": "Insects Quiz",
+      "intro": [
+        "Insects are the small animals that run the planet's basic services — pollination, decomposition, and a food supply for almost everything with a beak or a set of teeth. This quiz looks at what they are made of and what they do, from the chitin exoskeleton that supports a body with no bones to the nectar a bee carries home and turns into honey.",
+        "Several questions test the line between insects and their lookalikes: spiders have eight legs and two body parts, while true insects such as ants have six legs, three body segments and a pair of antennae. Others follow a life cycle — egg, caterpillar, chrysalis, adult — and ask which animal is a complete metamorphoser, or how long a housefly actually lives on average.",
+        "The harder questions are about consequences: monarch butterflies travelling up to 4,800 kilometers, honeybee colonies built on a queen, workers and drones, and the 'insect apocalypse' — the worldwide fall in insect numbers driven mainly by habitat loss and pesticide use. Every question comes with a short explanation, the answer key sits below the quiz, and you can retry without any account or timer."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move from anatomy to ecology: what an insect is made of, how it grows up, how it feeds a colony, and why its numbers are falling. Bees appear from several angles — nectar gathering, honey production, eusocial castes and pollination of crops such as apples and almonds.",
+        "Two questions look closely at what separates insects from arachnids, two return to the idea of complete metamorphosis, and the final group asks about decline — the difference between a single species' habit and a planet-wide pattern."
+      ],
+      "covers": [
+        "Bee biology: nectar collected from flowers, turned into honey, and pollination of apples and almonds",
+        "Insect anatomy: the chitin exoskeleton, six legs, three body segments, versus a spider's eight legs",
+        "Metamorphosis: butterfly egg, caterpillar, chrysalis and adult — and the housefly's roughly 28-day life",
+        "Migration: monarch butterflies covering up to 4,800 kilometers each year",
+        "Decline: habitat loss and pesticides behind the so-called 'insect apocalypse'"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is a spider an insect?",
+          "No. Spiders are arachnids: they have eight legs and two body parts. Insects such as ants have six legs, three body segments — head, thorax and abdomen — compound eyes and one pair of antennae."
+        ],
+        [
+          "What is the difference between complete and incomplete metamorphosis?",
+          "In complete metamorphosis a butterfly passes through four stages: egg, larva (caterpillar), pupa (chrysalis) and adult. Grasshoppers skip the pupal stage and change gradually, which is called incomplete metamorphosis."
+        ],
+        [
+          "Why are bees so important for food?",
+          "Bees carry pollen between flowers as they collect nectar, which lets plants reproduce. They are the main pollinators for many economically important crops, including apples and almonds, and honeybees also form large colonies led by a queen."
+        ],
+        [
+          "What is the 'insect apocalypse'?",
+          "It is a name for the documented worldwide decline in insect numbers and diversity. The main drivers are habitat loss from urbanization and agriculture and the widespread use of pesticides, with climate change also playing a role."
+        ]
+      ],
+      "title": "Insects Quiz — {n} Questions on Bees, Bugs and Metamorphosis",
+      "desc": "A {n}-question insect quiz: bee pollination, exoskeletons, butterfly metamorphosis, monarch migration and the 'insect apocalypse'. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Natur-Quiz",
+      "crumb": "Insekten",
+      "h1": "Insekten-Quiz",
+      "intro": [
+        "Insekten sind die kleinen Tiere, die die grundlegenden Dienste des Planeten am Laufen halten — Bestäubung, Zersetzung und Nahrung für fast alles mit Schnabel oder Zähnen. Dieses Quiz fragt, woraus sie bestehen und was sie tun: vom Chitin-Außenskelett, das einen Körper ohne Knochen stützt, bis zum Nektar, den eine Biene nach Hause trägt und zu Honig macht.",
+        "Mehrere Fragen prüfen die Grenze zwischen Insekten und ihren Doppelgängern: Spinnen haben acht Beine und zwei Körperteile, echte Insekten wie Ameisen dagegen sechs Beine, drei Körperabschnitte und ein Fühlerpaar. Andere folgen dem Lebenszyklus — Ei, Raupe, Puppe, Falter — und fragen, welches Tier eine vollständige Metamorphose durchläuft oder wie lange eine Stubenfliege tatsächlich lebt.",
+        "Schwieriger wird es bei den Folgen: Monarchfalter, die bis zu 4.800 Kilometer wandern, Honigbienenvölker mit Königin, Arbeiterinnen und Drohnen und das sogenannte Insektensterben — der weltweite Rückgang, der vor allem auf Lebensraumverlust und Pestizide zurückgeht. Zu jeder Frage gibt es eine kurze Erklärung, der Lösungsschlüssel steht unter dem Quiz, und Sie können ohne Konto und ohne Timer so oft wiederholen, wie Sie mögen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen führen von der Anatomie zur Ökologie: woraus ein Insekt besteht, wie es heranwächst, wie es ein Volk ernährt und warum seine Zahl sinkt. Bienen tauchen aus mehreren Blickwinkeln auf — Nektarsammeln, Honigproduktion, eusoziale Kasten und die Bestäubung von Nutzpflanzen wie Äpfeln und Mandeln.",
+        "Zwei Fragen klären den Unterschied zwischen Insekten und Spinnentieren, zwei kehren zur vollständigen Metamorphose zurück, und die letzte Gruppe handelt vom Rückgang — davon, was eine einzelne Art ausmacht und was ein weltweites Muster."
+      ],
+      "covers": [
+        "Bienenbiologie: Nektar aus Blüten, daraus Honig, und die Bestäubung von Äpfeln und Mandeln",
+        "Insektenanatomie: Chitinskelett, sechs Beine, drei Körperabschnitte — gegen acht Beine bei Spinnen",
+        "Metamorphose: Ei, Raupe, Puppe und Falter — und das rund 28-tägige Leben einer Stubenfliege",
+        "Wanderung: Monarchfalter legen jährlich bis zu 4.800 Kilometer zurück",
+        "Rückgang: Lebensraumverlust und Pestizide hinter dem sogenannten Insektensterben"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist eine Spinne ein Insekt?",
+          "Nein. Spinnen sind Spinnentiere: Sie haben acht Beine und zwei Körperteile. Insekten wie Ameisen besitzen sechs Beine, drei Körperabschnitte — Kopf, Brust und Hinterleib —, Facettenaugen und ein Fühlerpaar."
+        ],
+        [
+          "Was unterscheidet vollständige von unvollständiger Metamorphose?",
+          "Bei der vollständigen Metamorphose durchläuft ein Schmetterling vier Stadien: Ei, Raupe, Puppe und Falter. Heuschrecken überspringen das Puppenstadium und verändern sich schrittweise; das nennt man unvollständige Metamorphose."
+        ],
+        [
+          "Warum sind Bienen für unsere Nahrung so wichtig?",
+          "Bienen übertragen beim Sammeln von Nektar Pollen von Blüte zu Blüte und ermöglichen so die Fortpflanzung der Pflanzen. Sie sind die wichtigsten Bestäuber vieler Nutzpflanzen, darunter Äpfel und Mandeln, und Honigbienen bilden große Völker mit einer Königin."
+        ],
+        [
+          "Was bedeutet der Begriff Insektensterben?",
+          "Er bezeichnet den dokumentierten weltweiten Rückgang von Insektenzahl und -vielfalt. Die Hauptursachen sind Lebensraumverlust durch Urbanisierung und Landwirtschaft sowie der flächendeckende Pestizideinsatz; der Klimawandel spielt ebenfalls eine Rolle."
+        ]
+      ],
+      "title": "Insekten-Quiz — {n} Fragen zu Bienen, Käfern und Metamorphose",
+      "desc": "Ein {n}-Fragen-Quiz zu Insekten: Bestäubung durch Bienen, Chitinskelett, Schmetterlingsmetamorphose, Monarchfalter-Wanderung und Insektensterben."
+    },
+    "es": {
+      "eyebrow": "Quiz de naturaleza",
+      "crumb": "Insectos",
+      "h1": "Quiz sobre insectos",
+      "intro": [
+        "Los insectos son los animales pequeños que mantienen en marcha los servicios básicos del planeta: la polinización, la descomposición y el alimento de casi todo lo que tiene pico o dientes. Este quiz pregunta de qué están hechos y qué hacen, desde el exoesqueleto de quitina que sostiene un cuerpo sin huesos hasta el néctar que una abeja lleva a casa y convierte en miel.",
+        "Varias preguntas ponen a prueba la frontera entre los insectos y sus imitadores: las arañas tienen ocho patas y dos partes en el cuerpo, mientras que los insectos de verdad, como las hormigas, tienen seis patas, tres segmentos y un par de antenas. Otras siguen el ciclo vital —huevo, oruga, crisálida, adulto— y preguntan qué animal completa la metamorfosis o cuánto vive en realidad una mosca doméstica.",
+        "Las preguntas difíciles son las de consecuencias: mariposas monarca que viajan hasta 4.800 kilómetros, colonias de abejas con reina, obreras y zánganos, y el llamado «apocalipsis de los insectos», la caída mundial causada sobre todo por la pérdida de hábitat y los pesticidas. Cada pregunta trae una explicación breve, el solucionario está debajo del juego y puedes repetirlo sin cuenta ni cronómetro."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van de la anatomía a la ecología: de qué está hecho un insecto, cómo crece, cómo alimenta a una colonia y por qué bajan sus números. Las abejas aparecen desde varios ángulos: recoger néctar, fabricar miel, las castas eusociales y la polinización de cultivos como manzanas y almendras.",
+        "Dos preguntas aclaran qué separa a los insectos de los arácnidos, dos vuelven a la metamorfosis completa y el último grupo aborda el declive: la diferencia entre lo que hace una especie concreta y un patrón que afecta al planeta entero."
+      ],
+      "covers": [
+        "Biología de las abejas: néctar de las flores convertido en miel y polinización de manzanas y almendras",
+        "Anatomía: exoesqueleto de quitina, seis patas y tres segmentos frente a las ocho patas de una araña",
+        "Metamorfosis: huevo, oruga, crisálida y adulto en la mariposa, y los casi 28 días de vida de la mosca doméstica",
+        "Migración: las mariposas monarca recorren hasta 4.800 kilómetros al año",
+        "Declive: pérdida de hábitat y pesticidas detrás del llamado «apocalipsis de los insectos»"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Una araña es un insecto?",
+          "No. Las arañas son arácnidos: tienen ocho patas y dos partes en el cuerpo. Los insectos como las hormigas tienen seis patas, tres segmentos —cabeza, tórax y abdomen—, ojos compuestos y un par de antenas."
+        ],
+        [
+          "¿Qué diferencia hay entre metamorfosis completa e incompleta?",
+          "En la completa, la mariposa pasa por cuatro etapas: huevo, larva (oruga), pupa (crisálida) y adulto. Los saltamontes se saltan la pupa y cambian poco a poco, lo que se llama metamorfosis incompleta."
+        ],
+        [
+          "¿Por qué son tan importantes las abejas para la comida?",
+          "Al recoger néctar, las abejas llevan polen de flor en flor y permiten que las plantas se reproduzcan. Son los principales polinizadores de muchos cultivos, como manzanas y almendras, y las abejas melíferas forman colonias grandes con una reina."
+        ],
+        [
+          "¿Qué es el «apocalipsis de los insectos»?",
+          "Es el nombre que se da al descenso mundial documentado en número y diversidad de insectos. Los principales causantes son la pérdida de hábitat por la urbanización y la agricultura y el uso generalizado de pesticidas, con el cambio climático como factor añadido."
+        ]
+      ],
+      "title": "Quiz sobre insectos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre insectos: polinización de las abejas, exoesqueleto, metamorfosis de la mariposa, migración monarca y el apocalipsis de los insectos."
+    },
+    "fr": {
+      "eyebrow": "Quiz nature",
+      "crumb": "Insectes",
+      "h1": "Quiz sur les insectes",
+      "intro": [
+        "Les insectes sont les petits animaux qui font tourner les services de base de la planète : pollinisation, décomposition et nourriture pour presque tout ce qui a un bec ou des dents. Ce quiz demande de quoi ils sont faits et ce qu'ils font, de l'exosquelette de chitine qui soutient un corps sans os au nectar que l'abeille rapporte et transforme en miel.",
+        "Plusieurs questions testent la frontière entre les insectes et leurs sosies : les araignées ont huit pattes et deux parties au corps, alors que les vrais insectes comme les fourmis en ont six, trois segments et une paire d'antennes. D'autres suivent le cycle de vie — œuf, chenille, chrysalide, adulte — et demandent quel animal fait une métamorphose complète ou combien de temps vit vraiment une mouche domestique.",
+        "Les questions plus difficiles portent sur les conséquences : les papillons monarques qui parcourent jusqu'à 4 800 kilomètres, les colonies d'abeilles avec reine, ouvrières et faux bourdons, et la « apocalypse des insectes », ce recul mondial dû surtout à la perte d'habitat et aux pesticides. Chaque question s'accompagne d'une courte explication, le corrigé se trouve sous le jeu et vous pouvez recommencer sans compte ni chronomètre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont de l'anatomie à l'écologie : de quoi est fait un insecte, comment il grandit, comment il nourrit une colonie et pourquoi ses effectifs baissent. Les abeilles reviennent sous plusieurs angles — récolte du nectar, fabrication du miel, castes eusociales et pollinisation de cultures comme la pomme et l'amande.",
+        "Deux questions précisent ce qui sépare les insectes des arachnides, deux reviennent sur la métamorphose complète et le dernier groupe traite du déclin : la différence entre le comportement d'une espèce et un phénomène planétaire."
+      ],
+      "covers": [
+        "Biologie des abeilles : nectar des fleurs transformé en miel et pollinisation des pommiers et amandiers",
+        "Anatomie : exosquelette de chitine, six pattes et trois segments contre les huit pattes d'une araignée",
+        "Métamorphose : œuf, chenille, chrysalide et adulte chez le papillon, et les quelque 28 jours de la mouche domestique",
+        "Migration : les papillons monarques parcourent jusqu'à 4 800 kilomètres par an",
+        "Déclin : perte d'habitat et pesticides derrière la « apocalypse des insectes »"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Une araignée est-elle un insecte ?",
+          "Non. Les araignées sont des arachnides : elles ont huit pattes et deux parties au corps. Les insectes comme les fourmis ont six pattes, trois segments — tête, thorax et abdomen —, des yeux composés et une paire d'antennes."
+        ],
+        [
+          "Quelle est la différence entre métamorphose complète et incomplète ?",
+          "Lors d'une métamorphose complète, le papillon passe par quatre stades : œuf, larve (chenille), pupe (chrysalide) et adulte. Les sauterelles sautent l'étape de la pupe et se transforment progressivement : c'est la métamorphose incomplète."
+        ],
+        [
+          "Pourquoi les abeilles sont-elles si importantes pour l'alimentation ?",
+          "En récoltant le nectar, les abeilles transportent le pollen de fleur en fleur et permettent aux plantes de se reproduire. Elles sont les principaux pollinisateurs de nombreuses cultures, dont les pommes et les amandes, et les abeilles mellifères forment de grandes colonies menées par une reine."
+        ],
+        [
+          "Qu'appelle-t-on l'« apocalypse des insectes » ?",
+          "C'est le nom donné au déclin mondial documenté du nombre et de la diversité des insectes. Les causes principales sont la perte d'habitat liée à l'urbanisation et à l'agriculture et l'usage généralisé des pesticides, le changement climatique jouant aussi un rôle."
+        ]
+      ],
+      "title": "Quiz sur les insectes — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les insectes : pollinisation par les abeilles, exosquelette, métamorphose du papillon, migration du monarque et apocalypse des insectes."
+    },
+    "zh": {
+      "eyebrow": "自然测验",
+      "crumb": "昆虫",
+      "h1": "昆虫测验",
+      "intro": [
+        "昆虫是维持地球基本运转的小动物——授粉、分解，以及为几乎所有长喙或长牙的生灵提供食物。这份测验要问的是：它们由什么构成，又在做些什么。从支撑无骨之躯的几丁质外骨骼，到蜜蜂带回巢中酿成蜂蜜的花蜜，都在题目之内。",
+        "有几道题检验昆虫与“冒牌货”的分界线：蜘蛛有八条腿、两个体段，而蚂蚁这样的真正昆虫有六条腿、三个体段和一对触角。另一些题沿着生命周期走——卵、毛毛虫、蛹、成虫——问哪种动物经历完全变态，也问一只家蝇平均究竟能活多久。",
+        "更难的题问的是后果：黑脉金斑蝶每年迁徙可达 4800 公里，蜜蜂群体由蜂后、工蜂和雄蜂组成，以及所谓“昆虫末日”——主要由栖息地丧失和农药使用导致的全球昆虫数量下降。每题都附简短解析，完整答案就在下方，无需账号、没有计时，想重玩几次都可以。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从解剖一路走到生态：昆虫由什么组成、如何长大、如何养活一个群体，以及数量为何下滑。蜜蜂从多个角度出现——采集花蜜、酿造蜂蜜、真社会性阶级，以及为苹果、扁桃等作物授粉。",
+        "两道题厘清昆虫与蛛形纲的区别，两道题回扣完全变态，最后一组则谈衰退——单一物种的习性与全球性现象之间，差在哪里。"
+      ],
+      "covers": [
+        "蜜蜂生物学：采集花蜜酿成蜂蜜，并为苹果和扁桃授粉",
+        "昆虫解剖：几丁质外骨骼、六条腿、三个体段，对比蜘蛛的八条腿",
+        "变态：蝴蝶经历卵、毛毛虫、蛹、成虫，家蝇平均寿命约 28 天",
+        "迁徙：黑脉金斑蝶每年飞行可达 4800 公里",
+        "衰退：栖息地丧失与农药使用催生所谓“昆虫末日”"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "蜘蛛是昆虫吗？",
+          "不是。蜘蛛属于蛛形纲，有八条腿和两个体段。蚂蚁这样的昆虫有六条腿、三个体段——头、胸、腹——还有复眼和一对触角。"
+        ],
+        [
+          "完全变态和不完全变态有什么区别？",
+          "完全变态的蝴蝶要经过四个阶段：卵、幼虫（毛毛虫）、蛹、成虫。蝗虫跳过蛹期、逐步变化，这叫不完全变态。"
+        ],
+        [
+          "蜜蜂为什么对粮食这么重要？",
+          "蜜蜂采集花蜜时把花粉从一朵花带到另一朵花，让植物得以繁殖。它们是苹果、扁桃等许多经济作物的主要授粉者，蜜蜂群体还由一只蜂后统领，分工明确。"
+        ],
+        [
+          "什么是“昆虫末日”？",
+          "这是对全球昆虫数量与多样性有记录下降的称呼。主要推手是城市化和农业造成的栖息地丧失，以及农药的广泛使用，气候变化也起了一定作用。"
+        ]
+      ],
+      "title": "昆虫测验 — {n} 道题附答案",
+      "desc": "{n} 道昆虫知识题：蜜蜂采蜜与授粉、几丁质外骨骼、蝴蝶变态、黑脉金斑蝶迁徙与“昆虫末日”，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "自然クイズ",
+      "crumb": "昆虫",
+      "h1": "昆虫クイズ",
+      "intro": [
+        "昆虫は、地球の基本的な仕事を回している小さな生き物です。受粉、分解、そしてくちばしや歯を持つほとんどすべての生き物の食料。このクイズは、彼らが何でできていて何をしているのかを問います。骨のない体を支えるキチン質の外骨格から、ミツバチが巣に運んでハチミツに変える花蜜まで。",
+        "いくつかの問題は、昆虫と似て非なるものの境界を試します。クモは脚が八本で体は二部分、一方アリのような昆虫は脚が六本、体は三部分で、触角が一対あります。別の問題は生活環をたどります。卵、幼虫、さなぎ、成虫。どの動物が完全変態を行うのか、ハエは実際にどれくらい生きるのかを尋ねます。",
+        "難しいのは結果を問う問題です。最大4,800キロを移動するモナークチョウ、女王蜂・働き蜂・雄蜂で成り立つミツバチの群れ、そして主に生息地の喪失と農薬によって進む「昆虫の黙示録」と呼ばれる世界的な減少。全問に短い解説が付き、解答一覧はクイズの下にあります。アカウントもタイマーも不要で、何度でも挑戦できます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は解剖学から生態学へと進みます。昆虫が何でできているか、どう育つか、どう群れを養うか、そしてなぜ数が減っているのか。ミツバチは複数の角度から登場します。花蜜集め、ハチミツづくり、真社会性のカースト、そしてリンゴやアーモンドの受粉です。",
+        "二問は昆虫とクモ類の違いを確かめ、二問は完全変態に戻り、最後のグループは減少を扱います。一つの種の習性と、地球規模の傾向はどこが違うのかという問いです。"
+      ],
+      "covers": [
+        "ミツバチの生態：花の蜜を集めてハチミツに変え、リンゴやアーモンドを受粉させる",
+        "昆虫の解剖：キチン質の外骨格、六本の脚、三つの体部分と、クモの八本の脚",
+        "変態：チョウの卵・幼虫・さなぎ・成虫、そしてハエの平均約28日の寿命",
+        "渡り：モナークチョウは毎年最大4,800キロを移動する",
+        "減少：生息地の喪失と農薬が招く「昆虫の黙示録」"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "クモは昆虫ですか？",
+          "いいえ。クモはクモ類で、脚が八本、体は二部分です。アリのような昆虫は脚が六本、体は頭・胸・腹の三部分で、複眼と一対の触角を持ちます。"
+        ],
+        [
+          "完全変態と不完全変態はどう違いますか？",
+          "完全変態のチョウは、卵、幼虫（イモムシ）、さなぎ、成虫の四段階を経ます。バッタはさなぎの段階を飛ばして少しずつ姿を変えるので、不完全変態と呼ばれます。"
+        ],
+        [
+          "ミツバチはなぜ食料にとって重要なのですか？",
+          "ミツバチは花蜜を集めるときに花粉を花から花へ運び、植物が繁殖できるようにします。リンゴやアーモンドなど多くの作物の主要な送粉者で、群れは女王蜂を中心に大きな社会をつくります。"
+        ],
+        [
+          "「昆虫の黙示録」とは何ですか？",
+          "昆虫の数と多様性が世界的に記録的な低下を見せている現象を指す言葉です。主な原因は都市化や農業による生息地の喪失と農薬の広範な使用で、気候変動も一役買っています。"
+        ]
+      ],
+      "title": "昆虫クイズ — {n}問・解答付き",
+      "desc": "蜜蜂の採蜜と受粉、キチン質の外骨格、チョウの変態、モナークの渡り、そして「昆虫の黙示録」まで{n}問。すべて解説付き。"
+    }
+  }
+}

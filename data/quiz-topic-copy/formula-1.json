@@ -1,0 +1,263 @@
+{
+  "slug": "formula-1",
+  "copy": {
+    "en": {
+      "eyebrow": "Motorsport quiz",
+      "crumb": "Formula 1",
+      "h1": "Formula 1 Quiz",
+      "intro": [
+        "Formula 1 is a sport where small rules shape an entire afternoon: a flap opens on the rear wing, a flag falls, and a race changes. This quiz covers those mechanics and the histories attached to them — what the chequered flag means, what DRS actually stands for, what pole position is on the starting grid, and why red is the colour that marks it.",
+        "The questions mix race procedure with the sport's colour and geography. Red marks pole position in F1 graphics and is also the traditional Italian racing colour, rosso corsa, worn by teams such as Ferrari. The Monaco Grand Prix is run on a street circuit through Monte Carlo in the principality, and its winner takes home the Coupe du Prince Rainier III.",
+        "The record questions are a little trickier, because two drivers share one mark. Lewis Hamilton and Michael Schumacher each hold seven World Championships, with Hamilton ahead on race wins — he passed Schumacher's 91 victories — while Ferrari leads constructors with 16 titles. Great Britain has produced the most World Drivers' Champions. Every answer is explained; the key is below, and you can replay without an account."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions cluster around three sides of the sport: signals and procedure, colour and place, and the record book. Signals include the chequered flag that ends a race, pole position and its red marker, and DRS, the Drag Reduction System that opens a rear-wing flap in designated zones to help overtaking.",
+        "Colour and place cover rosso corsa, the red of Italian teams such as Ferrari, and Monaco — the principality whose Grand Prix runs through Monte Carlo and awards the Coupe du Prince Rainier III. The record questions compare drivers' and constructors' tables, where Hamilton, Schumacher and Ferrari define the top of the lists."
+      ],
+      "covers": [
+        "Race signals: the chequered flag ends a session, and pole position is the first slot on the grid, marked in red",
+        "DRS: the Drag Reduction System, a movable rear-wing flap used in designated zones to aid overtaking",
+        "Colour: rosso corsa red, the traditional national racing colour of Italian teams like Ferrari",
+        "Monaco: a street circuit through Monte Carlo, host of the Monaco Grand Prix, with the Coupe du Prince Rainier III as its trophy",
+        "Records: Britain's drivers' champions, Hamilton and Schumacher on seven titles each with Hamilton's win record, and Ferrari's 16 constructors' championships"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "What does DRS stand for and what does it do?",
+          "DRS is the Drag Reduction System: a movable flap on the rear wing that drivers can activate in designated zones. Opening it reduces drag and helps overtaking."
+        ],
+        [
+          "What is pole position?",
+          "Pole position is the first spot on the starting grid, awarded to the driver who sets the fastest time in qualifying. In Formula 1 graphics it is traditionally shown in red."
+        ],
+        [
+          "Who holds the Formula 1 records?",
+          "Lewis Hamilton and Michael Schumacher share the record of seven World Championships, with Hamilton ahead on race wins after passing Schumacher's 91 victories. Ferrari has won the most constructors' titles, 16, and the United Kingdom has produced the most World Drivers' Champions."
+        ],
+        [
+          "Where is the Monaco Grand Prix held, and what does the winner receive?",
+          "It is raced on the Circuit de Monaco, a street circuit winding through Monte Carlo in the Principality of Monaco. The winner receives the Coupe du Prince Rainier III, named after the former prince."
+        ]
+      ],
+      "title": "Formula 1 Quiz — {n} Questions on Flags, DRS and Records",
+      "desc": "A {n}-question Formula 1 quiz: chequered flags, pole position, DRS, Ferrari red, Monaco's trophy and Lewis Hamilton's records. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Motorsport-Quiz",
+      "crumb": "Formel 1",
+      "h1": "Formel-1-Quiz",
+      "intro": [
+        "Die Formel 1 ist ein Sport, in dem kleine Regeln einen ganzen Nachmittag bestimmen: Eine Klappe am Heckflügel öffnet sich, eine Flagge fällt, und das Rennen ändert sich. Dieses Quiz behandelt diese Mechanismen und die Geschichten dahinter — was die schwarz-weiß karierte Flagge bedeutet, wofür DRS steht und was die Pole-Position auf der Startaufstellung ist.",
+        "Die Fragen mischen Rennablauf mit Farbe und Geografie des Sports. Rot markiert die Pole-Position in der Formel-1-Grafik und ist zugleich die traditionelle italienische Rennfarbe Rosso Corsa, die Teams wie Ferrari tragen. Der Große Preis von Monaco findet auf einem Stadtkurs durch Monte Carlo statt, und sein Sieger erhält die Coupe du Prince Rainier III.",
+        "Die Rekordfragen sind etwas kniffliger, weil sich zwei Fahrer eine Bestmarke teilen. Lewis Hamilton und Michael Schumacher halten je sieben Weltmeisterschaften, wobei Hamilton bei den Rennsiegen vorn liegt — er übertraf Schumachers 91 Siege —, während Ferrari mit 16 Konstrukteurstiteln führt. Die meisten Fahrerweltmeister hat Großbritannien hervorgebracht. Jede Antwort wird erklärt, der Lösungsschlüssel steht unten, und Sie können ohne Konto wiederholen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen gruppieren sich um drei Seiten des Sports: Signale und Ablauf, Farbe und Ort sowie das Rekordbuch. Zu den Signalen gehören die Zielflagge, die ein Rennen beendet, die Pole-Position mit ihrer roten Markierung und DRS, das Drag Reduction System, das in ausgewiesenen Zonen eine Heckflügelklappe öffnet und Überholen erleichtert.",
+        "Farbe und Ort behandeln Rosso Corsa, das Rot italienischer Teams wie Ferrari, und Monaco — das Fürstentum, dessen Grand Prix durch Monte Carlo führt und die Coupe du Prince Rainier III vergibt. Die Rekordfragen vergleichen Fahrer- und Konstrukteurswertungen, wo Hamilton, Schumacher und Ferrari die Spitze bestimmen."
+      ],
+      "covers": [
+        "Rennsignale: Die Zielflagge beendet eine Session, die Pole-Position ist der erste Startplatz und wird rot markiert",
+        "DRS: das Drag Reduction System, eine bewegliche Heckflügelklappe in ausgewiesenen Zonen zur Unterstützung beim Überholen",
+        "Farbe: Rosso Corsa, die traditionelle nationale Rennfarbe italienischer Teams wie Ferrari",
+        "Monaco: ein Stadtkurs durch Monte Carlo, Austragungsort des Großen Preises von Monaco, mit der Coupe du Prince Rainier III als Pokal",
+        "Rekorde: Großbritanniens Fahrerweltmeister, Hamilton und Schumacher mit je sieben Titeln, Hamiltons Siegrekord und Ferraris 16 Konstrukteurstitel"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Wofür steht DRS, und was bewirkt es?",
+          "DRS ist das Drag Reduction System: eine bewegliche Klappe am Heckflügel, die Fahrer in ausgewiesenen Zonen aktivieren können. Geöffnet verringert sie den Luftwiderstand und erleichtert das Überholen."
+        ],
+        [
+          "Was ist die Pole-Position?",
+          "Die Pole-Position ist der erste Platz in der Startaufstellung und geht an den Fahrer mit der schnellsten Qualifying-Zeit. In der Formel-1-Grafik wird sie traditionell rot dargestellt."
+        ],
+        [
+          "Wer hält die Rekorde der Formel 1?",
+          "Lewis Hamilton und Michael Schumacher teilen sich den Rekord von je sieben Weltmeisterschaften, wobei Hamilton nach Rennsiegen vorn liegt — er übertraf Schumachers 91 Erfolge. Ferrari führt mit 16 Konstrukteurstiteln, und die meisten Fahrerweltmeister stammen aus Großbritannien."
+        ],
+        [
+          "Wo findet der Große Preis von Monaco statt, und was bekommt der Sieger?",
+          "Er wird auf dem Circuit de Monaco ausgetragen, einem Stadtkurs durch Monte Carlo im Fürstentum Monaco. Der Sieger erhält die Coupe du Prince Rainier III, benannt nach dem früheren Fürsten."
+        ]
+      ],
+      "title": "Formel-1-Quiz — {n} Fragen zu Flaggen, DRS und Rekorden",
+      "desc": "Ein {n}-Fragen-Quiz zur Formel 1: Zielflagge, Pole-Position, DRS, Ferraris Rot, der Monaco-Pokal und Lewis Hamiltons Rekorde. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de motor",
+      "crumb": "Fórmula 1",
+      "h1": "Quiz de Fórmula 1",
+      "intro": [
+        "La Fórmula 1 es un deporte en el que unas reglas pequeñas deciden una tarde entera: se abre una solapa en el alerón trasero, cae una bandera y cambia la carrera. Este quiz trata esos mecanismos y la historia que llevan detrás: qué significa la bandera a cuadros, qué es en realidad el DRS y qué es la pole position en la parrilla de salida.",
+        "Las preguntas mezclan el procedimiento de carrera con el color y la geografía del deporte. El rojo marca la pole position en los gráficos de F1 y es también el color nacional de carreras de Italia, el rosso corsa, que visten equipos como Ferrari. El Gran Premio de Mónaco se corre en un circuito urbano por Montecarlo, y su ganador se lleva la Coupe du Prince Rainier III.",
+        "Las preguntas de récords son algo más delicadas, porque dos pilotos comparten una marca. Lewis Hamilton y Michael Schumacher tienen siete campeonatos del mundo cada uno, con Hamilton por delante en victorias —superó las 91 de Schumacher—, mientras Ferrari lidera entre constructores con 16 títulos. El Reino Unido es el país que más campeones del mundo ha producido. Cada respuesta se explica, el solucionario está abajo y puedes rejugar sin cuenta."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se agrupan en tres caras del deporte: señales y procedimiento, color y lugar, y el libro de récords. Las señales incluyen la bandera a cuadros que termina la carrera, la pole position con su marca roja y el DRS, el Drag Reduction System que abre una solapa del alerón trasero en zonas designadas para facilitar los adelantamientos.",
+        "El color y el lugar abarcan el rosso corsa, el rojo de los equipos italianos como Ferrari, y Mónaco, el principado cuyo Gran Premio recorre Montecarlo y entrega la Coupe du Prince Rainier III. Las preguntas de récords comparan las tablas de pilotos y constructores, donde Hamilton, Schumacher y Ferrari marcan la cima."
+      ],
+      "covers": [
+        "Señales de carrera: la bandera a cuadros cierra la sesión y la pole position es el primer puesto de la parrilla, marcado en rojo",
+        "DRS: el Drag Reduction System, una solapa móvil del alerón trasero que se usa en zonas designadas para ayudar a adelantar",
+        "Color: el rosso corsa, color nacional de carreras de los equipos italianos como Ferrari",
+        "Mónaco: un circuito urbano por Montecarlo, sede del Gran Premio de Mónaco, con la Coupe du Prince Rainier III como trofeo",
+        "Récords: los campeones británicos, Hamilton y Schumacher con siete títulos cada uno, el récord de victorias de Hamilton y los 16 títulos de Ferrari"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Qué significa DRS y para qué sirve?",
+          "DRS son las siglas de Drag Reduction System: una solapa móvil del alerón trasero que los pilotos pueden activar en zonas designadas. Al abrirla se reduce la resistencia al aire y se facilita el adelantamiento."
+        ],
+        [
+          "¿Qué es la pole position?",
+          "La pole position es el primer puesto de la parrilla de salida y se concede al piloto con el mejor tiempo en la clasificación. En los gráficos de Fórmula 1 se muestra tradicionalmente en rojo."
+        ],
+        [
+          "¿Quién tiene los récords de la Fórmula 1?",
+          "Lewis Hamilton y Michael Schumacher comparten el récord de siete campeonatos del mundo, con Hamilton por delante en victorias tras superar las 91 de Schumacher. Ferrari lidera con 16 títulos de constructores y el Reino Unido es el país con más campeones del mundo."
+        ],
+        [
+          "¿Dónde se corre el Gran Premio de Mónaco y qué recibe el ganador?",
+          "Se disputa en el Circuit de Mónaco, un trazado urbano que serpentea por Montecarlo, en el principado de Mónaco. El ganador recibe la Coupe du Prince Rainier III, nombrada en honor al antiguo príncipe."
+        ]
+      ],
+      "title": "Quiz de Fórmula 1 — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre Fórmula 1: bandera a cuadros, pole position, DRS, el rojo de Ferrari, el trofeo de Mónaco y los récords de Hamilton."
+    },
+    "fr": {
+      "eyebrow": "Quiz sport auto",
+      "crumb": "Formule 1",
+      "h1": "Quiz Formule 1",
+      "intro": [
+        "La Formule 1 est un sport où de petites règles décident d'un après-midi entier : un volet s'ouvre sur l'aileron arrière, un drapeau tombe, et la course change. Ce quiz porte sur ces mécanismes et sur l'histoire qui les accompagne : ce que signifie le drapeau à damier, ce que DRS veut dire, et ce qu'est la pole position sur la grille de départ.",
+        "Les questions mêlent la procédure de course à la couleur et à la géographie du sport. Le rouge marque la pole position dans les graphiques de F1 et reste la couleur nationale de course de l'Italie, le rosso corsa, portée par des écuries comme Ferrari. Le Grand Prix de Monaco se court sur un circuit urbain à travers Monte-Carlo, et son vainqueur reçoit la Coupe du Prince Rainier III.",
+        "Les questions de records sont un peu plus délicates, car deux pilotes partagent une marque. Lewis Hamilton et Michael Schumacher comptent chacun sept titres mondiaux, Hamilton gardant l'avantage aux victoires — il a dépassé les 91 succès de Schumacher —, tandis que Ferrari mène chez les constructeurs avec 16 titres. Le Royaume-Uni a produit le plus de champions du monde. Chaque réponse est expliquée, le corrigé est en bas et vous pouvez rejouer sans compte."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions se regroupent autour de trois aspects du sport : les signaux et la procédure, la couleur et le lieu, et le livre des records. Les signaux comprennent le drapeau à damier qui met fin à la course, la pole position et son repère rouge, ainsi que le DRS, le Drag Reduction System qui ouvre un volet de l'aileron arrière dans des zones définies pour faciliter les dépassements.",
+        "La couleur et le lieu couvrent le rosso corsa, le rouge des écuries italiennes comme Ferrari, et Monaco — la principauté dont le Grand Prix traverse Monte-Carlo et remet la Coupe du Prince Rainier III. Les questions de records comparent les tableaux des pilotes et des constructeurs, où Hamilton, Schumacher et Ferrari occupent le sommet."
+      ],
+      "covers": [
+        "Signaux de course : le drapeau à damier clôt la séance et la pole position est la première place de la grille, marquée en rouge",
+        "DRS : le Drag Reduction System, un volet mobile de l'aileron arrière utilisé dans des zones définies pour aider à dépasser",
+        "Couleur : le rosso corsa, couleur nationale de course des écuries italiennes comme Ferrari",
+        "Monaco : un circuit urbain à travers Monte-Carlo, siège du Grand Prix de Monaco, avec la Coupe du Prince Rainier III pour trophée",
+        "Records : les champions britanniques, Hamilton et Schumacher à sept titres chacun, le record de victoires de Hamilton et les 16 titres de Ferrari"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Que signifie DRS et à quoi sert-il ?",
+          "DRS signifie Drag Reduction System : un volet mobile de l'aileron arrière que les pilotes peuvent activer dans des zones définies. Ouvert, il réduit la traînée et facilite les dépassements."
+        ],
+        [
+          "Qu'est-ce que la pole position ?",
+          "La pole position est la première place sur la grille de départ, attribuée au pilote qui signe le meilleur temps en qualification. Dans les graphiques de Formule 1, elle est traditionnellement affichée en rouge."
+        ],
+        [
+          "Qui détient les records de la Formule 1 ?",
+          "Lewis Hamilton et Michael Schumacher partagent le record de sept titres mondiaux, Hamilton étant devant aux victoires après avoir dépassé les 91 succès de Schumacher. Ferrari mène avec 16 titres constructeurs et le Royaume-Uni compte le plus de champions du monde."
+        ],
+        [
+          "Où se court le Grand Prix de Monaco et que reçoit le vainqueur ?",
+          "Il se dispute sur le Circuit de Monaco, un tracé urbain qui serpente à travers Monte-Carlo, dans la principauté de Monaco. Le vainqueur reçoit la Coupe du Prince Rainier III, nommée en l'honneur de l'ancien prince."
+        ]
+      ],
+      "title": "Quiz Formule 1 — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur la Formule 1 : drapeau à damier, pole position, DRS, le rouge Ferrari, le trophée de Monaco et les records de Lewis Hamilton."
+    },
+    "zh": {
+      "eyebrow": "赛车测验",
+      "crumb": "一级方程式",
+      "h1": "F1 测验",
+      "intro": [
+        "在一级方程式里，几条小规则就能决定整个下午：尾翼上的一片襟翼打开，一面旗落下，比赛随之改变。这份测验讲的正是这些机制与它们背后的历史——方格旗意味着什么，DRS 到底指什么，以及发车格上的杆位是什么。",
+        "题目把比赛流程与这项运动的颜色和地理混在一起。在 F1 的图表里，红色标记杆位；同时红色也是意大利的国家赛车色“rosso corsa”，法拉利等车队身披此色。摩纳哥大奖赛在穿过蒙特卡洛的街道赛道上举行，冠军捧走的是兰尼埃三世亲王杯。",
+        "纪录类题目稍绕一点，因为两位车手共享一项成就。刘易斯·汉密尔顿与迈克尔·舒马赫各拿过七次世界冠军，汉密尔顿在分站胜场上领先——他超越了舒马赫的 91 胜——而法拉利以 16 个车队冠军领跑。英国培养出的世界车手冠军最多。每题都附解析，答案在下方，无需账号即可重玩。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目围绕这项运动的三个侧面聚拢：信号与流程、颜色与地点，以及纪录册。信号包括结束比赛的方格旗、带红色标记的杆位，还有 DRS——阻力减少系统，在指定区域打开尾翼襟翼，帮助超车。",
+        "颜色与地点涵盖 rosso corsa，即法拉利等意大利车队传统使用的红色，以及摩纳哥——这个公国的大奖赛穿过蒙特卡洛，颁发兰尼埃三世亲王杯。纪录题则比较车手榜与车队榜，汉密尔顿、舒马赫和法拉利站在榜首位置。"
+      ],
+      "covers": [
+        "比赛信号：方格旗终止一场比赛或时段，杆位是发车格第一的位置，以红色标示",
+        "DRS：阻力减少系统，可在指定区域打开尾翼的可动襟翼，帮助超车",
+        "颜色：rosso corsa，法拉利等意大利车队传统的国家赛车色",
+        "摩纳哥：穿过蒙特卡洛的街道赛道，摩纳哥大奖赛的举办地，奖杯为兰尼埃三世亲王杯",
+        "纪录：英国的世界冠军车手、汉密尔顿与舒马赫各七冠、汉密尔顿的胜场纪录，以及法拉利的 16 个车队冠军"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "DRS 是什么意思，有什么用？",
+          "DRS 是 Drag Reduction System（阻力减少系统）的缩写：车手可在指定区域打开尾翼上的可动襟翼，从而减少空气阻力，帮助超车。"
+        ],
+        [
+          "什么是杆位？",
+          "杆位是发车格的第一个位置，授予排位赛中跑出最快圈速的车手。在 F1 的图表里，杆位传统上用红色表示。"
+        ],
+        [
+          "F1 的纪录由谁保持？",
+          "刘易斯·汉密尔顿与迈克尔·舒马赫各拥有七次世界冠军，汉密尔顿在分站胜场上领先，超越了舒马赫的 91 胜。法拉利以 16 个车队冠军居首，英国则是产出世界车手冠军最多的国家。"
+        ],
+        [
+          "摩纳哥大奖赛在哪里举行，冠军获得什么？",
+          "比赛在摩纳哥公国蒙特卡洛的摩纳哥街道赛道上进行。冠军获得兰尼埃三世亲王杯，以这位前亲王的名字命名。"
+        ]
+      ],
+      "title": "F1 测验 — {n} 道题附答案",
+      "desc": "{n} 道一级方程式知识题：方格旗、杆位、DRS、法拉利红、摩纳哥奖杯与汉密尔顿的纪录，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "モータースポーツクイズ",
+      "crumb": "フォーミュラ1",
+      "h1": "F1クイズ",
+      "intro": [
+        "F1は、小さなルールが午後まるごとを決めるスポーツです。リアウイングのフラップが開き、旗が振られ、レースが変わる。このクイズはその仕組みと、そこにまつわる歴史を扱います。チェッカーフラッグが何を意味するのか、DRSは何の略か、そしてグリッド上のポールポジションとは何か。",
+        "問題は、レースの進行と、このスポーツの色や地理を混ぜ合わせます。F1のグラフィックでは赤がポールポジションを示し、同時に赤はイタリアの伝統的なナショナルカラー「ロッソ・コルサ」でもあり、フェラーリなどのチームがまといます。モナコグランプリはモンテカルロを貫く市街地コースで行われ、勝者はクープ・デュ・プランス・レーニエ3世を手にします。",
+        "記録の問題は少しやっかいです。二人のドライバーが一つの記録を分け合っているからです。ルイス・ハミルトンとミハエル・シューマッハーはそれぞれ7度の世界王者で、勝利数ではハミルトンが上回り、シューマッハーの91勝を超えました。一方、フェラーリは16度のコンストラクターズ王者でトップ。世界ドライバーズチャンピオンを最も多く輩出したのはイギリスです。全問に解説があり、解答一覧は下にあります。アカウントなしで何度でも遊べます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はスポーツの三つの側面に集まります。合図と手順、色と場所、そして記録帳です。合図にはレースを終えるチェッカーフラッグ、赤で示されるポールポジション、そして指定区間でリアウイングのフラップを開いて追い越しを助けるDRS（ドラッグ・リダクション・システム）が含まれます。",
+        "色と場所では、フェラーリなどイタリアのチームがまとう赤「ロッソ・コルサ」と、モンテカルロを抜けるグランプリがクープ・デュ・プランス・レーニエ3世を授けるモナコ公国を取り上げます。記録の問題はドライバーとコンストラクターの一覧を比べ、ハミルトン、シューマッハー、フェラーリが頂点に立っています。"
+      ],
+      "covers": [
+        "レースの合図：チェッカーフラッグはセッションを終え、ポールポジションはグリッドの最初の位置で赤く示される",
+        "DRS：ドラッグ・リダクション・システム、指定区間で使う可動式のリアウイングのフラップで追い越しを助ける",
+        "色：フェラーリなどイタリアのチームが伝統的に使うナショナルカラー、ロッソ・コルサ",
+        "モナコ：モンテカルロを走る市街地コース、モナコグランプリの開催地で、トロフィーはクープ・デュ・プランス・レーニエ3世",
+        "記録：英国出身の世界王者、ハミルトンとシューマッハーの各7度、ハミルトンの勝利数記録、フェラーリの16度のコンストラクターズ王者"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "DRSとは何の略で、どんな役割がありますか？",
+          "DRSはドラッグ・リダクション・システムの略で、リアウイングの可動式フラップです。指定区間で開くと空気抵抗が減り、追い越しがしやすくなります。"
+        ],
+        [
+          "ポールポジションとは何ですか？",
+          "グリッドの最初の位置で、予選で最速タイムを出したドライバーに与えられます。F1のグラフィックでは伝統的に赤で表されます。"
+        ],
+        [
+          "F1の記録を保持しているのは誰ですか？",
+          "ルイス・ハミルトンとミハエル・シューマッハーが7度の世界王者という記録を分け合い、ハミルトンはシューマッハーの91勝を超えて勝利数で上回ります。フェラーリは16度のコンストラクターズ王者で最多、世界王者を最も多く輩出した国はイギリスです。"
+        ],
+        [
+          "モナコグランプリはどこで行われ、勝者には何が贈られますか？",
+          "モナコ公国のモンテカルロを蛇行する市街地コース、モナコ・サーキットで争われます。勝者には、かつての公の名にちなむクープ・デュ・プランス・レーニエ3世が贈られます。"
+        ]
+      ],
+      "title": "F1クイズ — {n}問・解答付き",
+      "desc": "チェッカーフラッグ、ポールポジション、DRS、フェラーリの赤、モナコのトロフィー、ハミルトンの記録までF1の{n}問。すべて解説付き。"
+    }
+  }
+}

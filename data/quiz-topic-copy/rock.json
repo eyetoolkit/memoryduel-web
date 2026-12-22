@@ -1,0 +1,263 @@
+{
+  "slug": "rock",
+  "copy": {
+    "en": {
+      "eyebrow": "Music quiz",
+      "crumb": "Rock legends",
+      "h1": "Rock Legends Quiz",
+      "intro": [
+        "Rock history is usually told through a handful of names — and this quiz asks which ones belong together. You will match Bono to U2, 'Stairway to Heaven' to Led Zeppelin, 'Smells Like Teen Spirit' to Nirvana, and Freddie Mercury to the band he fronted, Queen. The questions mix song titles, album titles, line-ups and years, so recognising a name is only the first step.",
+        "Other questions move from the studio to the stage and to the players themselves. Jimi Hendrix appears twice — for his Fender Stratocaster and for the electric 'Star-Spangled Banner' at Woodstock in 1969 — while David Bowie's Ziggy Stardust persona represents glam rock. One question asks you to place four landmark albums in order: Abbey Road (1969), The Dark Side of the Moon (1973), Thriller (1982) and Nevermind (1991).",
+        "Each answer comes with a short explanation, and the full answer key sits below the game. No account, no timer and no limit on retries: play once for a score and again to take in the details. Whether you grew up with these records or found them later, the quiz is built to be replayed, and every wrong answer doubles as a music-history footnote."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "Fifteen questions are spread across British rock, American grunge and the guitar heroes who defined the sound. Some ask you to identify a band from its members, others from a single song, album or year, so the quiz tests both recognition and recall.",
+        "The set returns to a few artists from different angles — Queen, for example, appears through a song, a member list and its frontman — so that a lucky guess on one question does not carry the whole page."
+      ],
+      "covers": [
+        "U2 and Bono, plus The Beatles, Led Zeppelin and Queen — British bands with unmistakable frontmen",
+        "Landmark songs: 'Stairway to Heaven', 'Bohemian Rhapsody' and 'Smells Like Teen Spirit'",
+        "Line-ups: Queen's Mercury, May, Taylor and Deacon, and Pink Floyd's Waters, Mason and Barrett",
+        "Guitar heroes: Jimi Hendrix, his Fender Stratocaster and Woodstock 1969",
+        "Albums and years: Abbey Road, The Dark Side of the Moon, Thriller, Nevermind and Please Please Me (1963)"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Does this quiz focus on one band?",
+          "No. It moves between U2, Led Zeppelin, Queen, Nirvana, The Beatles, Pink Floyd, David Bowie and solo players such as Jimi Hendrix and Freddie Mercury, so the questions compare several careers rather than one discography."
+        ],
+        [
+          "Do I need to know exact release years?",
+          "Only for a couple of questions. Most ask you to identify a band, a song or a member, while the year questions use famous records such as Please Please Me in 1963 and the four-album chronology that ends with Nevermind in 1991."
+        ],
+        [
+          "Why do Queen and Jimi Hendrix appear more than once?",
+          "Because the same artist can be tested from several directions. Queen comes up through 'Bohemian Rhapsody', its four members and its frontman; Hendrix appears through his Fender Stratocaster and his Woodstock performance of 'The Star-Spangled Banner'."
+        ],
+        [
+          "Are the questions different every time?",
+          "The order of the options is fixed so results stay consistent, but you can replay as often as you like. The answer key below each question shows the correct choice and a one-line explanation."
+        ]
+      ],
+      "title": "Rock Legends Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on rock legends: Led Zeppelin, Queen, Nirvana, The Beatles and more, from songs to line-ups. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Musik-Quiz",
+      "crumb": "Rock-Legenden",
+      "h1": "Quiz über Rock-Legenden",
+      "intro": [
+        "Die Rockgeschichte erzählt man meist über ein paar große Namen — und dieses Quiz fragt, welche Namen zusammengehören. Sie ordnen Bono U2 zu, „Stairway to Heaven“ Led Zeppelin, „Smells Like Teen Spirit“ Nirvana und Freddie Mercury der Band, der er vorstand, Queen. Die Fragen mischen Songtitel, Albumtitel, Besetzungen und Jahre, sodass das Erkennen eines Namens nur der erste Schritt ist.",
+        "Andere Fragen führen vom Studio auf die Bühne und zu den Musikern selbst. Jimi Hendrix taucht zweimal auf — mit seiner Fender Stratocaster und mit der elektrischen Version der „Star-Spangled Banner“ in Woodstock 1969 —, während David Bowies Kunstfigur Ziggy Stardust für Glam Rock steht. Eine Frage verlangt, vier wegweisende Alben in die richtige Reihenfolge zu bringen: Abbey Road (1969), The Dark Side of the Moon (1973), Thriller (1982) und Nevermind (1991).",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Quiz. Kein Konto, keine Uhr und keine Begrenzung der Versuche: einmal spielen für den Punktestand, noch einmal für die Details. Ob Sie mit diesen Platten aufgewachsen sind oder sie später entdeckt haben — das Quiz ist zum Wiederholen gedacht, und jede falsche Antwort ist zugleich eine Fußnote der Musikgeschichte."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die fünfzehn Fragen verteilen sich auf britischen Rock, amerikanischen Grunge und die Gitarristen, die den Klang geprägt haben. Manche verlangen, eine Band über ihre Mitglieder zu erkennen, andere über einen einzigen Song, ein Album oder ein Jahr — geprüft werden also Wiedererkennen und Erinnern zugleich.",
+        "Mehrere Fragen kehren zu denselben Künstlern zurück, allerdings aus verschiedenen Blickwinkeln — Queen etwa erscheint über einen Song, eine Mitgliederliste und den Sänger —, damit ein glücklicher Treffer nicht für die ganze Seite reicht."
+      ],
+      "covers": [
+        "U2 und Bono sowie The Beatles, Led Zeppelin und Queen — britische Bands mit unverwechselbaren Sängern",
+        "Wegweisende Songs: „Stairway to Heaven“, „Bohemian Rhapsody“ und „Smells Like Teen Spirit“",
+        "Besetzungen: Mercury, May, Taylor und Deacon bei Queen; Waters, Mason und Barrett bei Pink Floyd",
+        "Gitarrenhelden: Jimi Hendrix, seine Fender Stratocaster und Woodstock 1969",
+        "Alben und Jahre: Abbey Road, The Dark Side of the Moon, Thriller, Nevermind und Please Please Me (1963)"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Konzentriert sich das Quiz auf eine einzige Band?",
+          "Nein. Es wechselt zwischen U2, Led Zeppelin, Queen, Nirvana, The Beatles, Pink Floyd, David Bowie sowie Solisten wie Jimi Hendrix und Freddie Mercury und vergleicht damit mehrere Karrieren statt einer Diskografie."
+        ],
+        [
+          "Muss ich die genauen Erscheinungsjahre kennen?",
+          "Nur bei ein paar Fragen. Die meisten verlangen, eine Band, einen Song oder ein Mitglied zu erkennen; die Jahresfragen betreffen berühmte Platten wie Please Please Me von 1963 und die Chronologie von vier Alben, die mit Nevermind (1991) endet."
+        ],
+        [
+          "Warum kommen Queen und Jimi Hendrix mehrfach vor?",
+          "Weil sich derselbe Künstler aus mehreren Richtungen prüfen lässt. Queen erscheint über „Bohemian Rhapsody“, die vier Mitglieder und den Sänger; Hendrix über seine Fender Stratocaster und seinen „Star-Spangled Banner“ in Woodstock."
+        ],
+        [
+          "Wechseln die Fragen bei jedem Spiel?",
+          "Die Reihenfolge der Optionen ist fest, damit die Ergebnisse gleich bleiben, aber Sie können so oft wiederholen, wie Sie möchten. Der Lösungsschlüssel unter jeder Frage nennt die richtige Wahl und eine einzeilige Erklärung."
+        ]
+      ],
+      "title": "Quiz über Rock-Legenden — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Rock-Legenden: Led Zeppelin, Queen, Nirvana, The Beatles und mehr, von Songs bis zu Besetzungen. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de música",
+      "crumb": "Leyendas del rock",
+      "h1": "Quiz sobre leyendas del rock",
+      "intro": [
+        "La historia del rock suele contarse con unos pocos nombres propios, y este quiz pregunta cuáles van juntos. Relacionarás a Bono con U2, «Stairway to Heaven» con Led Zeppelin, «Smells Like Teen Spirit» con Nirvana y a Freddie Mercury con la banda que lideraba, Queen. Las preguntas mezclan canciones, discos, formaciones y años, así que reconocer un nombre es solo el primer paso.",
+        "Otras preguntas pasan del estudio al escenario y a los propios músicos. Jimi Hendrix aparece dos veces —por su Fender Stratocaster y por su «Star-Spangled Banner» eléctrico en Woodstock en 1969—, mientras que el alter ego Ziggy Stardust de David Bowie representa el glam rock. Una pregunta pide ordenar cuatro discos clave: Abbey Road (1969), The Dark Side of the Moon (1973), Thriller (1982) y Nevermind (1991).",
+        "Cada respuesta va acompañada de una breve explicación y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para los detalles. Tanto si creciste con estos discos como si los descubriste después, el quiz está hecho para repetirse, y cada fallo funciona como una nota al pie de la historia de la música."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las quince preguntas se reparten entre el rock británico, el grunge estadounidense y los guitarristas que definieron el sonido. Unas piden identificar una banda por sus miembros; otras, por una canción, un disco o un año, de modo que se ponen a prueba tanto el reconocimiento como la memoria.",
+        "El conjunto vuelve a algunos artistas desde ángulos distintos —Queen, por ejemplo, aparece a través de una canción, de la lista de sus miembros y de su vocalista— para que un acierto afortunado no baste para resolver toda la página."
+      ],
+      "covers": [
+        "U2 y Bono, además de The Beatles, Led Zeppelin y Queen — bandas británicas con vocalistas inconfundibles",
+        "Éxitos emblemáticos: «Stairway to Heaven», «Bohemian Rhapsody» y «Smells Like Teen Spirit»",
+        "Formaciones: Mercury, May, Taylor y Deacon en Queen; Waters, Mason y Barrett en Pink Floyd",
+        "Guitarristas: Jimi Hendrix, su Fender Stratocaster y Woodstock 1969",
+        "Discos y años: Abbey Road, The Dark Side of the Moon, Thriller, Nevermind y Please Please Me (1963)"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El quiz se centra en una sola banda?",
+          "No. Pasa por U2, Led Zeppelin, Queen, Nirvana, The Beatles, Pink Floyd, David Bowie y solistas como Jimi Hendrix y Freddie Mercury, así que compara varias carreras en lugar de una discografía."
+        ],
+        [
+          "¿Hace falta saberse los años exactos de publicación?",
+          "Solo en un par de preguntas. La mayoría pide identificar una banda, una canción o un miembro, y las preguntas de año usan discos famosos como Please Please Me (1963) y la cronología de cuatro álbumes que termina con Nevermind (1991)."
+        ],
+        [
+          "¿Por qué aparecen varias veces Queen y Jimi Hendrix?",
+          "Porque un mismo artista se puede preguntar desde varios lados. Queen surge a través de «Bohemian Rhapsody», de sus cuatro miembros y de su vocalista; Hendrix, a través de su Fender Stratocaster y de su «Star-Spangled Banner» en Woodstock."
+        ],
+        [
+          "¿Cambian las preguntas en cada partida?",
+          "El orden de las opciones es fijo para que los resultados sean consistentes, pero puedes repetir el quiz tantas veces como quieras. Debajo de cada pregunta, el solucionario indica la opción correcta y una explicación de una línea."
+        ]
+      ],
+      "title": "Quiz sobre leyendas del rock — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre leyendas del rock: Led Zeppelin, Queen, Nirvana, The Beatles y más, de canciones a formaciones. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz musique",
+      "crumb": "Légendes du rock",
+      "h1": "Quiz sur les légendes du rock",
+      "intro": [
+        "L'histoire du rock se raconte souvent à travers quelques noms, et ce quiz demande lesquels vont ensemble. Vous associerez Bono à U2, « Stairway to Heaven » à Led Zeppelin, « Smells Like Teen Spirit » à Nirvana et Freddie Mercury au groupe qu'il menait, Queen. Les questions mêlent titres de chansons, d'albums, compositions et années : reconnaître un nom n'est que la première étape.",
+        "D'autres questions passent du studio à la scène et aux musiciens eux-mêmes. Jimi Hendrix apparaît deux fois — pour sa Fender Stratocaster et pour son « Star-Spangled Banner » électrique à Woodstock en 1969 —, tandis que le personnage Ziggy Stardust de David Bowie incarne le glam rock. Une question demande de classer quatre albums marquants : Abbey Road (1969), The Dark Side of the Moon (1973), Thriller (1982) et Nevermind (1991).",
+        "Chaque réponse s'accompagne d'une courte explication, et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite de tentatives : jouez une fois pour le score, une autre pour les détails. Que vous ayez grandi avec ces disques ou que vous les ayez découverts plus tard, le quiz est conçu pour être rejoué, et chaque erreur vaut une note de bas de page dans l'histoire de la musique."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les quinze questions se répartissent entre rock britannique, grunge américain et guitaristes qui ont façonné le son. Certaines demandent d'identifier un groupe par ses membres, d'autres par une chanson, un album ou une année : la reconnaissance et la mémoire sont donc testées ensemble.",
+        "L'ensemble revient sur quelques artistes sous plusieurs angles — Queen, par exemple, apparaît à travers une chanson, la liste de ses membres et son chanteur — pour qu'une bonne réponse de chance ne suffise pas à résoudre toute la page."
+      ],
+      "covers": [
+        "U2 et Bono, mais aussi The Beatles, Led Zeppelin et Queen — des groupes britanniques aux chanteurs reconnaissables",
+        "Tubes emblématiques : « Stairway to Heaven », « Bohemian Rhapsody » et « Smells Like Teen Spirit »",
+        "Compositions : Mercury, May, Taylor et Deacon dans Queen ; Waters, Mason et Barrett dans Pink Floyd",
+        "Guitaristes : Jimi Hendrix, sa Fender Stratocaster et Woodstock 1969",
+        "Albums et années : Abbey Road, The Dark Side of the Moon, Thriller, Nevermind et Please Please Me (1963)"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Le quiz porte-t-il sur un seul groupe ?",
+          "Non. Il passe par U2, Led Zeppelin, Queen, Nirvana, The Beatles, Pink Floyd, David Bowie et des interprètes comme Jimi Hendrix ou Freddie Mercury ; il compare donc plusieurs carrières plutôt qu'une discographie."
+        ],
+        [
+          "Faut-il connaître les années exactes de sortie ?",
+          "Seulement pour deux questions. La plupart demandent d'identifier un groupe, une chanson ou un membre, et les questions d'année portent sur des disques célèbres comme Please Please Me (1963) et la chronologie de quatre albums qui se termine par Nevermind (1991)."
+        ],
+        [
+          "Pourquoi Queen et Jimi Hendrix reviennent-ils plusieurs fois ?",
+          "Parce qu'un même artiste peut être interrogé sous plusieurs aspects. Queen apparaît via « Bohemian Rhapsody », ses quatre membres et son chanteur ; Hendrix, via sa Fender Stratocaster et son « Star-Spangled Banner » à Woodstock."
+        ],
+        [
+          "Les questions changent-elles à chaque partie ?",
+          "L'ordre des options est fixe pour que les résultats restent cohérents, mais vous pouvez rejouer autant que vous voulez. Sous chaque question, le corrigé indique la bonne option et une explication d'une ligne."
+        ]
+      ],
+      "title": "Quiz sur les légendes du rock — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les légendes du rock : Led Zeppelin, Queen, Nirvana, The Beatles et plus, des chansons aux compositions. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "音乐测验",
+      "crumb": "摇滚传奇",
+      "h1": "摇滚传奇测验",
+      "intro": [
+        "摇滚史通常由几个名字串起来，这份测验要问的是：哪些名字属于同一件事。你会把 Bono 对到 U2，把《Stairway to Heaven》对到 Led Zeppelin，把《Smells Like Teen Spirit》对到 Nirvana，把 Freddie Mercury 对到他领衔的 Queen。题目混排了歌名、专辑名、成员名单和年份，认出名字只是第一步。",
+        "另一些题从录音室走向舞台，也走向乐手本人。Jimi Hendrix 出现两次——一次考他的 Fender Stratocaster，一次考他 1969 年在 Woodstock 用电吉他演奏的《Star-Spangled Banner》；David Bowie 的 Ziggy Stardust 造型则代表华丽摇滚。还有一题要求把四张里程碑专辑按时间排序：Abbey Road（1969）、The Dark Side of the Moon（1973）、Thriller（1982）和 Nevermind（1991）。",
+        "每道题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试：答一次看分数，再答一次看细节。无论你是听着这些唱片长大，还是后来才认识它们，这份测验都适合反复玩；每答错一次，也等于补上一条音乐史脚注。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "十五道题分布在英国摇滚、美国垃圾摇滚和定义音色的吉他手之间。有的题靠成员名单认乐队，有的靠一首歌、一张专辑或一个年份，因此既考识别，也考记忆。",
+        "整组题会从不同角度回到同几位音乐人——例如 Queen 通过一首歌、一份成员名单和主唱出现三次——这样单靠运气猜对一题，并不能带完整页。"
+      ],
+      "covers": [
+        "U2 与 Bono，以及 The Beatles、Led Zeppelin、Queen——主唱辨识度极高的英国乐队",
+        "代表歌曲：《Stairway to Heaven》《Bohemian Rhapsody》《Smells Like Teen Spirit》",
+        "阵容：Queen 的 Mercury、May、Taylor、Deacon；Pink Floyd 的 Waters、Mason、Barrett",
+        "吉他手：Jimi Hendrix、他的 Fender Stratocaster 与 1969 年 Woodstock",
+        "专辑与年份：Abbey Road、The Dark Side of the Moon、Thriller、Nevermind 与 Please Please Me（1963）"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只聚焦一支乐队吗？",
+          "不是。题目在 U2、Led Zeppelin、Queen、Nirvana、The Beatles、Pink Floyd、David Bowie，以及 Jimi Hendrix、Freddie Mercury 等音乐人之间切换，比较的是多段职业生涯，而不是单一唱片目录。"
+        ],
+        [
+          "需要记住准确的发行年份吗？",
+          "只有两道题涉及。大多数题考的是认出乐队、歌曲或成员；年份题用的都是名盘，如 1963 年的 Please Please Me，以及以 1991 年 Nevermind 收尾的四张专辑时间线。"
+        ],
+        [
+          "为什么 Queen 和 Jimi Hendrix 会出现多次？",
+          "因为同一位音乐人可以从多个侧面来考。Queen 通过《Bohemian Rhapsody》、四位成员和主唱出现；Hendrix 则通过他的 Fender Stratocaster 和 Woodstock 上的《Star-Spangled Banner》出现。"
+        ],
+        [
+          "每次玩的题目会变吗？",
+          "选项顺序固定，以保证结果一致，但你可以想玩多少次就玩多少次。每题下方的答案区会标出正确选项和一行解析。"
+        ]
+      ],
+      "title": "摇滚传奇测验 — {n} 道题附答案",
+      "desc": "{n} 道摇滚传奇题：U2、Queen、Nirvana、The Beatles 等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "音楽クイズ",
+      "crumb": "ロックの伝説",
+      "h1": "ロックの伝説クイズ",
+      "intro": [
+        "ロックの歴史は、たいてい数人の名前で語られます。このクイズが問うのは、どの名前とどの名前が結びつくかです。ボノをU2に、『Stairway to Heaven』をレッド・ツェッペリンに、『Smells Like Teen Spirit』をニルヴァーナに、フレディ・マーキュリーを彼が率いたクイーンに結びつけます。曲名、アルバム名、メンバー、年が混ざるので、名前を覚えているだけでは足りません。",
+        "ほかの問題は、スタジオからステージへ、そして演奏家そのものへと目を向けます。ジミ・ヘンドリックスは二度登場します。フェンダー・ストラトキャスターと、1969年のウッドストックで電気ギターで奏でた『Star-Spangled Banner』です。デヴィッド・ボウイのジギー・スターダストはグラムロックの象徴として出てきます。四枚の重要アルバムを年代順に並べる問題もあります。Abbey Road（1969）、The Dark Side of the Moon（1973）、Thriller（1982）、Nevermind（1991）です。",
+        "解答にはそれぞれ短い解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、挑戦回数の制限もありません。一度目は得点のために、二度目は細部のために。これらのレコードとともに育った人も、後から出会った人も、何度でも楽しめる構成です。間違えた一問は、音楽史の脚注を一つ増やすことにもなります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "十五問は、英国ロック、アメリカのグランジ、そして音を形づくったギタリストに分かれています。メンバーからバンドを当てる問題もあれば、一曲、一枚、一年から当てる問題もあり、認識力と記憶力の両方が試されます。",
+        "同じアーティストを別の角度から何度も問う構成です。たとえばクイーンは、曲、メンバー一覧、リード・ヴォーカルの三方向から登場するので、一問の当たりだけではページ全体を解けません。"
+      ],
+      "covers": [
+        "U2とボノ、そしてビートルズ、レッド・ツェッペリン、クイーン——ヴォーカルが明確な英国のバンド",
+        "代表曲：『Stairway to Heaven』『Bohemian Rhapsody』『Smells Like Teen Spirit』",
+        "メンバー：クイーンのマーキュリー、メイ、テイラー、ディーコン。ピンク・フロイドのウォーターズ、メイソン、バレット",
+        "ギタリスト：ジミ・ヘンドリックス、フェンダー・ストラトキャスター、1969年のウッドストック",
+        "アルバムと年：Abbey Road、The Dark Side of the Moon、Thriller、Nevermind、Please Please Me（1963）"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "一つのバンドだけを扱うクイズですか？",
+          "いいえ。U2、レッド・ツェッペリン、クイーン、ニルヴァーナ、ビートルズ、ピンク・フロイド、デヴィッド・ボウイ、そしてジミ・ヘンドリックスやフレディ・マーキュリーへと移り、複数のキャリアを比べます。"
+        ],
+        [
+          "発表年を正確に覚える必要がありますか？",
+          "必要なのは二問ほどです。多くはバンド、曲、メンバーを答える問題で、年の問題も Please Please Me（1963）や、Nevermind（1991）で終わる四枚のアルバムの順序など、有名な盤だけを使っています。"
+        ],
+        [
+          "なぜクイーンとジミ・ヘンドリックスが複数回出るのですか？",
+          "同じアーティストを複数の側面から問うためです。クイーンは『Bohemian Rhapsody』、四人のメンバー、リード・ヴォーカルとして登場し、ヘンドリックスはフェンダー・ストラトキャスターとウッドストックの『Star-Spangled Banner』で登場します。"
+        ],
+        [
+          "遊ぶたびに問題は変わりますか？",
+          "選択肢の順は結果を一定にするため固定ですが、何度でも挑戦できます。各問題の下の解答に、正しい選択肢と一行の解説が示されます。"
+        ]
+      ],
+      "title": "ロックの伝説クイズ — {n}問・解答付き",
+      "desc": "U2、クイーン、ニルヴァーナ、ビートルズなどロックの伝説を問う{n}問。すべて解説付き。"
+    }
+  }
+}

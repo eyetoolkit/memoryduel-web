@@ -1,0 +1,263 @@
+{
+  "slug": "everyday-facts",
+  "copy": {
+    "en": {
+      "eyebrow": "Trivia quiz",
+      "crumb": "Everyday facts",
+      "h1": "Everyday Facts Quiz",
+      "intro": [
+        "This is a quiz for the things you half-know. How many bones are in an adult human body? Which organ can regrow part of itself? How many hearts does an octopus have, and how much of Earth's water is actually fresh? None of it needs specialist training — it is the kind of knowledge that drifts in from school, documentaries and a hundred conversations.",
+        "The questions range from the planet to the desk. You will count the seven continents and the seven colours of a rainbow, name the gas that makes up about 78 per cent of the air, and say which country produces roughly a third of the world's coffee. Then there are the objects: ballpoint pens, at an estimated 100 billion a year, and Play-Doh, first sold in the 1930s as a wallpaper cleaner.",
+        "Every answer comes with a short explanation — why an octopus needs three hearts, why the liver can be partly removed and still regrow, why two is the only even prime number. No sign-up, no timer, and you can replay as often as you like; the full answer key below the game is there whenever you want to check a fact or win an argument."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The set is deliberately mixed: body, planet, animals, language, geography and everyday technology. Some questions are pure recall — 206 bones, seven colours, nitrogen at about 78 per cent — while others ask you to reason from a clue, such as the wallpaper cleaner that became a toy.",
+        "Numbers recur across the quiz, and several questions are about scale: about 2.5 per cent of Earth's water is fresh, and less than 1 per cent is easily accessible; China keeps one official time zone across five geographic ones; an octopus pumps blood with three hearts."
+      ],
+      "covers": [
+        "The human body: 206 adult bones, a liver that regenerates, and about 7,500 steps a day",
+        "Earth and its atmosphere: seven continents, 78 per cent nitrogen, and only about 2.5 per cent fresh water",
+        "Animals and colour: an octopus's three hearts, the parrot's gift for speech, and the rainbow's seven colours",
+        "Language and production: English as the most spoken language, Brazil and coffee, and 100 billion ballpoint pens a year",
+        "Odd origins and numbers: Play-Doh as a 1930s wallpaper cleaner, China's single time zone, and two as the only even prime"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to be good at science?",
+          "No. The questions are general knowledge rather than exam science: the number of continents, the number of bones, the gas that dominates the air. Every answer is explained in a line, so a wrong guess is still a short lesson."
+        ],
+        [
+          "Why is Play-Doh in a general knowledge quiz?",
+          "Because its history is a good story. Play-Doh was originally marketed in the 1930s as a wallpaper cleaner, and only later was it repurposed as a children's toy after teachers noticed its educational value."
+        ],
+        [
+          "Are the numbers exact?",
+          "Where the source question gives a figure, the quiz sticks to it: 206 bones in an adult, about 7,500 steps a day, three hearts for an octopus, roughly 2.5 per cent of Earth's water fresh. Some are averages or estimates, and the explanations say so."
+        ],
+        [
+          "Can I play more than once?",
+          "Yes — no account and no timer. The question set stays the same so the explanations remain accurate, and the answer key below the game lists the correct option for every question."
+        ]
+      ],
+      "title": "Everyday Facts Quiz — {n} General Knowledge Questions with Answers",
+      "desc": "A {n}-question general knowledge quiz: the human body, planet Earth, animals, language and the objects on your desk. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Allgemeinwissen-Quiz",
+      "crumb": "Alltagswissen",
+      "h1": "Alltagswissen-Quiz",
+      "intro": [
+        "Dies ist ein Quiz für Dinge, die man halb weiß. Wie viele Knochen hat ein erwachsener Mensch? Welches Organ kann einen Teil von sich nachbilden? Wie viele Herzen hat ein Oktopus, und wie viel des Wassers auf der Erde ist wirklich Süßwasser? Nichts davon verlangt Fachwissen — es ist die Art Kenntnis, die aus Schule, Dokumentationen und hundert Gesprächen herüberweht.",
+        "Die Fragen reichen vom Planeten bis zum Schreibtisch. Sie zählen sieben Kontinente und sieben Farben des Regenbogens, nennen das Gas, das rund 78 Prozent der Luft ausmacht, und sagen, welches Land etwa ein Drittel des Kaffees der Welt produziert. Dann kommen die Dinge: Kugelschreiber, geschätzt 100 Milliarden pro Jahr, und Play-Doh, das in den 1930er-Jahren zuerst als Tapetenreiniger verkauft wurde.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung — warum ein Oktopus drei Herzen braucht, warum man einen Teil der Leber entfernen kann und sie trotzdem nachwächst, warum zwei die einzige gerade Primzahl ist. Ohne Anmeldung, ohne Uhr, so oft Sie möchten; der vollständige Lösungsschlüssel unter dem Spiel hilft, wenn Sie eine Zahl prüfen wollen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Das Set ist bewusst gemischt: Körper, Planet, Tiere, Sprache, Geografie und Alltagstechnik. Manche Fragen sind reines Abrufen — 206 Knochen, sieben Farben, Stickstoff mit etwa 78 Prozent —, andere verlangen eine Schlussfolgerung, etwa beim Tapetenreiniger, der zum Spielzeug wurde.",
+        "Zahlen ziehen sich durch das Quiz, und viele Fragen handeln von Größenordnungen: Nur etwa 2,5 Prozent des Wassers der Erde sind Süßwasser, und weniger als 1 Prozent ist leicht zugänglich; China hält über fünf geografische Zeitzonen hinweg eine einzige offizielle Uhrzeit; ein Oktopus pumpt Blut mit drei Herzen."
+      ],
+      "covers": [
+        "Der menschliche Körper: 206 Knochen beim Erwachsenen, eine nachwachsende Leber und rund 7.500 Schritte am Tag",
+        "Erde und Atmosphäre: sieben Kontinente, 78 Prozent Stickstoff und nur etwa 2,5 Prozent Süßwasser",
+        "Tiere und Farbe: drei Herzen beim Oktopus, die Sprachbegabung des Papageis und die sieben Farben des Regenbogens",
+        "Sprache und Produktion: Englisch als meistgesprochene Sprache, Brasilien und der Kaffee, 100 Milliarden Kugelschreiber pro Jahr",
+        "Kuriose Ursprünge und Zahlen: Play-Doh als Tapetenreiniger der 1930er, Chinas eine Zeitzone und die Zwei als einzige gerade Primzahl"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich in Naturwissenschaft gut sein?",
+          "Nein. Die Fragen sind Allgemeinwissen, keine Prüfungsaufgaben: die Zahl der Kontinente, die Zahl der Knochen, das Gas, das die Luft dominiert. Jede Antwort wird in einer Zeile erklärt, sodass auch ein falscher Tipp eine kleine Lektion bleibt."
+        ],
+        [
+          "Warum steckt Play-Doh in einem Allgemeinwissen-Quiz?",
+          "Weil seine Geschichte gut erzählt ist. Play-Doh wurde in den 1930er-Jahren ursprünglich als Tapetenreiniger vermarktet und erst später zum Kinderspielzeug umfunktioniert, nachdem Lehrkräfte den pädagogischen Wert bemerkt hatten."
+        ],
+        [
+          "Sind die Zahlen exakt?",
+          "Wo die Frage eine Zahl nennt, bleibt das Quiz bei ihr: 206 Knochen beim Erwachsenen, rund 7.500 Schritte am Tag, drei Herzen beim Oktopus, etwa 2,5 Prozent Süßwasser. Manche Werte sind Durchschnitte oder Schätzungen, und die Erklärungen sagen das."
+        ],
+        [
+          "Kann ich mehrfach spielen?",
+          "Ja — ohne Konto und ohne Uhr. Die Fragen bleiben gleich, damit die Erklärungen stimmen, und der Lösungsschlüssel unter dem Spiel nennt zu jeder Frage die richtige Option."
+        ]
+      ],
+      "title": "Alltagswissen-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Allgemeinwissen: Körper, Erde, Tiere, Sprache und Dinge aus dem Alltag. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de cultura general",
+      "crumb": "Datos cotidianos",
+      "h1": "Quiz de datos cotidianos",
+      "intro": [
+        "Este es un quiz para esas cosas que se saben a medias. ¿Cuántos huesos tiene un adulto? ¿Qué órgano puede regenerar parte de sí mismo? ¿Cuántos corazones tiene un pulpo y cuánta del agua de la Tierra es realmente dulce? Nada de esto exige formación especializada: es el tipo de saber que llega de la escuela, de los documentales y de cien conversaciones.",
+        "Las preguntas van del planeta al escritorio. Contarás los siete continentes y los siete colores del arcoíris, nombrarás el gas que compone cerca del 78 por ciento del aire y dirás qué país produce alrededor de un tercio del café del mundo. Luego están los objetos: los bolígrafos, unos 100.000 millones al año, y el Play-Doh, vendido en los años treinta como limpiador de papel pintado.",
+        "Cada respuesta trae una explicación breve: por qué un pulpo necesita tres corazones, por qué se puede extirpar parte del hígado y este vuelve a crecer, por qué el dos es el único número primo par. Sin registro, sin cronómetro y con repeticiones ilimitadas; el solucionario completo bajo el juego está ahí para comprobar un dato o ganar una discusión."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "El conjunto está mezclado a propósito: cuerpo, planeta, animales, idioma, geografía y tecnología cotidiana. Unas preguntas son puro recuerdo —206 huesos, siete colores, nitrógeno con cerca del 78 por ciento— y otras piden razonar a partir de una pista, como el limpiador de papel pintado que acabó siendo un juguete.",
+        "Los números se repiten a lo largo del quiz y muchas preguntas tratan de escalas: solo cerca del 2,5 por ciento del agua de la Tierra es dulce y menos del 1 por ciento es fácilmente accesible; China mantiene una única hora oficial en cinco husos geográficos; un pulpo bombea sangre con tres corazones."
+      ],
+      "covers": [
+        "El cuerpo humano: 206 huesos en el adulto, un hígado que se regenera y unos 7.500 pasos al día",
+        "La Tierra y su atmósfera: siete continentes, 78 por ciento de nitrógeno y solo un 2,5 por ciento de agua dulce",
+        "Animales y color: los tres corazones del pulpo, la facilidad del loro para hablar y los siete colores del arcoíris",
+        "Idioma y producción: el inglés como lengua más hablada, Brasil y el café, y 100.000 millones de bolígrafos al año",
+        "Orígenes curiosos y números: el Play-Doh como limpiador de papel pintado en los años treinta, el huso único de China y el dos como único primo par"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta saber mucha ciencia?",
+          "No. Son preguntas de cultura general, no de examen: el número de continentes, el de huesos, el gas que domina el aire. Cada respuesta se explica en una línea, así que un fallo sigue siendo una pequeña lección."
+        ],
+        [
+          "¿Por qué aparece el Play-Doh en un quiz de cultura general?",
+          "Porque su historia se cuenta bien. El Play-Doh se comercializó en los años treinta como limpiador de papel pintado y solo después se reutilizó como juguete infantil, cuando los docentes vieron su valor educativo."
+        ],
+        [
+          "¿Las cifras son exactas?",
+          "Cuando la pregunta da un número, el quiz lo respeta: 206 huesos en un adulto, unos 7.500 pasos al día, tres corazones en un pulpo, cerca del 2,5 por ciento de agua dulce. Algunos son promedios o estimaciones, y las explicaciones lo indican."
+        ],
+        [
+          "¿Puedo jugar más de una vez?",
+          "Sí, sin cuenta y sin cronómetro. Las preguntas no cambian para que las explicaciones sigan siendo correctas, y el solucionario bajo el juego indica la opción correcta en cada una."
+        ]
+      ],
+      "title": "Quiz de datos cotidianos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de cultura general: el cuerpo, la Tierra, los animales, el idioma y los objetos de cada día. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz culture générale",
+      "crumb": "Faits du quotidien",
+      "h1": "Quiz des faits du quotidien",
+      "intro": [
+        "C'est un quiz pour les choses qu'on sait à moitié. Combien d'os compte le corps d'un adulte ? Quel organe peut reconstituer une partie de lui-même ? Combien de cœurs a une pieuvre, et quelle part de l'eau de la Terre est vraiment douce ? Rien de tout cela n'exige de formation spécialisée : c'est le savoir qui arrive de l'école, des documentaires et de cent conversations.",
+        "Les questions vont de la planète au bureau. Vous compterez les sept continents et les sept couleurs de l'arc-en-ciel, nommerez le gaz qui représente environ 78 pour cent de l'air et direz quel pays produit près d'un tiers du café mondial. Puis viennent les objets : les stylos à bille, environ 100 milliards par an, et le Play-Doh, d'abord vendu dans les années 1930 comme produit pour nettoyer les papiers peints.",
+        "Chaque réponse s'accompagne d'une courte explication : pourquoi une pieuvre a besoin de trois cœurs, pourquoi on peut retirer une partie du foie et qu'il repousse, pourquoi deux est le seul nombre premier pair. Sans inscription, sans chronomètre, autant de parties que vous voulez ; le corrigé complet sous le jeu est là pour vérifier un chiffre ou trancher une discussion."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "L'ensemble est volontairement mélangé : corps, planète, animaux, langue, géographie et technologie du quotidien. Certaines questions sont du simple rappel — 206 os, sept couleurs, azote à environ 78 pour cent — et d'autres demandent de raisonner à partir d'un indice, comme ce nettoyant pour papiers peints devenu jouet.",
+        "Les nombres reviennent partout et plusieurs questions parlent d'échelle : environ 2,5 pour cent de l'eau de la Terre est douce et moins de 1 pour cent est facilement accessible ; la Chine garde une seule heure officielle sur cinq fuseaux géographiques ; une pieuvre fait circuler le sang avec trois cœurs."
+      ],
+      "covers": [
+        "Le corps humain : 206 os chez l'adulte, un foie qui se régénère et environ 7 500 pas par jour",
+        "La Terre et son atmosphère : sept continents, 78 pour cent d'azote et seulement 2,5 pour cent d'eau douce",
+        "Animaux et couleur : les trois cœurs de la pieuvre, le don du perroquet pour la parole et les sept couleurs de l'arc-en-ciel",
+        "Langue et production : l'anglais langue la plus parlée, le Brésil et le café, 100 milliards de stylos à bille par an",
+        "Origines curieuses et nombres : le Play-Doh nettoyant pour papiers peints dans les années 1930, le fuseau unique de la Chine et deux comme seul premier pair"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il être fort en sciences ?",
+          "Non. Ce sont des questions de culture générale, pas d'examen : le nombre de continents, celui des os, le gaz qui domine l'air. Chaque réponse est expliquée en une ligne, si bien qu'une erreur reste une petite leçon."
+        ],
+        [
+          "Pourquoi le Play-Doh dans un quiz de culture générale ?",
+          "Parce que son histoire est belle. Le Play-Doh a d'abord été commercialisé dans les années 1930 comme nettoyant pour papiers peints, puis transformé en jouet d'enfants après que des enseignants en ont vu la valeur éducative."
+        ],
+        [
+          "Les chiffres sont-ils exacts ?",
+          "Quand la question donne un chiffre, le quiz s'y tient : 206 os chez l'adulte, environ 7 500 pas par jour, trois cœurs pour une pieuvre, près de 2,5 pour cent d'eau douce. Certains sont des moyennes ou des estimations, et les explications le précisent."
+        ],
+        [
+          "Puis-je jouer plusieurs fois ?",
+          "Oui, sans compte et sans chronomètre. La série de questions ne change pas, pour que les explications restent justes, et le corrigé sous le jeu donne la bonne option pour chacune."
+        ]
+      ],
+      "title": "Quiz des faits du quotidien — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions de culture générale : le corps, la Terre, les animaux, la langue et les objets de tous les jours. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "常识测验",
+      "crumb": "生活常识",
+      "h1": "生活常识测验",
+      "intro": [
+        "这是一份考“半懂不懂”的测验。成年人的身体有多少块骨头？哪个器官切掉一部分还能长回来？章鱼有几颗心脏，地球上的水又有多少是淡水？这些都不需要专业训练——它们是从课堂、纪录片和无数次闲聊里飘进来的知识。",
+        "题目从行星一直问到书桌。你要数出七大洲和彩虹的七种颜色，说出约占空气 78% 的气体，还要答出哪个国家生产了全球大约三分之一的咖啡。然后是那些物件：每年约 1,000 亿支的圆珠笔，以及上世纪 30 年代最初当作壁纸清洁剂出售的橡皮泥（Play-Doh）。",
+        "每题都带一段简短解释——章鱼为什么需要三颗心脏，肝脏为什么切掉一部分还能再生，为什么 2 是唯一的偶素数。不用注册，没有计时，想玩几次都行；游戏下方的完整答案随时可以帮你核对一个数字，或赢下一场争论。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目的搭配是刻意的：身体、行星、动物、语言、地理与日常科技。有些题纯靠记忆——206 块骨头、七种颜色、约占 78% 的氮气——有些则要先读懂线索再推理，比如那款从壁纸清洁剂变成玩具的东西。",
+        "数字在整套题里反复出现，不少题考的是“量级”：地球上的水只有约 2.5% 是淡水，其中不到 1% 容易取用；中国横跨五个地理时区却只用一个官方时间；章鱼靠三颗心脏泵血。"
+      ],
+      "covers": [
+        "人体：成年人 206 块骨头、能再生的肝脏，以及每天约 7,500 步",
+        "地球与大气：七大洲、78% 的氮气，以及仅约 2.5% 的淡水",
+        "动物与颜色：章鱼的三颗心脏、鹦鹉学舌的本领，以及彩虹的七种颜色",
+        "语言与产量：英语是使用人数最多的语言、巴西与咖啡，以及每年 1,000 亿支圆珠笔",
+        "奇特的来历与数字：30 年代当壁纸清洁剂的橡皮泥、中国的单一时间，以及唯一的偶素数 2"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要科学很厉害吗？",
+          "不需要。这些都是常识题，不是考试题：大洲的数量、骨头的数量、占空气主导的气体。每题都有一行解释，所以答错也算补了一课。"
+        ],
+        [
+          "常识测验里为什么会有橡皮泥？",
+          "因为它的来历很有意思。橡皮泥（Play-Doh）在 20 世纪 30 年代最初是作为壁纸清洁剂推销的，后来老师发现了它的教学价值，才被改作儿童玩具。"
+        ],
+        [
+          "这些数字准确吗？",
+          "只要题目给出了数字，测验就照它来：成年人 206 块骨头、每天约 7,500 步、章鱼三颗心脏、淡水约占 2.5%。其中有些是平均值或估算，解析里会说明。"
+        ],
+        [
+          "可以玩不止一次吗？",
+          "可以——不用账号，也没有计时。题目固定不变，这样解析才能保持准确；游戏下方的答案会列出每道题的正确选项。"
+        ]
+      ],
+      "title": "生活常识测验 — {n} 道题附答案",
+      "desc": "{n} 道常识题：人体、地球、动物、语言与身边物件，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "雑学クイズ",
+      "crumb": "身近な雑学",
+      "h1": "身近な雑学クイズ",
+      "intro": [
+        "これは「半分だけ知っている」もののためのクイズです。大人の体には骨が何本あるか。切り取られても一部が再生する臓器はどれか。タコの心臓はいくつで、地球の水のうち真水はどれくらいか。どれも専門知識は要りません。学校やドキュメンタリー、数えきれない会話から流れ込んできた知識ばかりです。",
+        "出題は惑星から机の上まで及びます。七つの大陸と虹の七色を数え、空気の約78パーセントを占める気体を答え、世界のコーヒーのおよそ三分の一を生産する国を当てます。さらに道具の問題もあります。年間およそ1000億本のボールペン、そして1930年代にまず壁紙クリーナーとして売られたプレイ・ドーです。",
+        "どの解答にも短い解説がつきます。タコになぜ三つの心臓が必要か、肝臓の一部を取り除いてもなぜ再生するのか、なぜ2が唯一の偶数の素数なのか。登録不要、タイマーなし、何度でも挑戦できます。ゲームの下の完全な解答一覧は、数字を確かめたいときや言い争いを決着させたいときに役立ちます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "構成はわざと混ぜています。体、惑星、動物、言語、地理、そして身の回りの技術です。単純な記憶を問う問題——206本の骨、七色、約78パーセントの窒素——もあれば、手がかりから考える問題もあります。壁紙クリーナーがおもちゃに変わった話のように。",
+        "数字はクイズ全体に繰り返し現れ、多くの問題は規模の感覚を問います。地球の水のうち真水は約2.5パーセント、使いやすいものは1パーセント未満。中国は五つの地理的なタイムゾーンにわたり公式には一つの時刻だけを使う。タコは三つの心臓で血液を送ります。"
+      ],
+      "covers": [
+        "人体：大人の骨206本、再生する肝臓、そして1日約7,500歩",
+        "地球と大気：七つの大陸、78パーセントの窒素、そしてわずか約2.5パーセントの真水",
+        "動物と色：タコの三つの心臓、オウムの言葉まね、虹の七色",
+        "言語と生産：最も話者の多い英語、ブラジルとコーヒー、年間1000億本のボールペン",
+        "奇妙な由来と数字：1930年代に壁紙クリーナーだったプレイ・ドー、中国の単一タイムゾーン、唯一の偶数の素数2"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "理科が得意でないといけませんか？",
+          "いいえ。試験向けの科学ではなく常識の問題です。大陸の数、骨の数、空気の大半を占める気体。どの解答にも一行の解説がつくので、間違えても小さな学びになります。"
+        ],
+        [
+          "なぜ雑学クイズにプレイ・ドーが出るのですか？",
+          "その来歴が面白いからです。プレイ・ドーは1930年代にまず壁紙クリーナーとして売られ、教員が教育的な価値に気づいたあとで、子どものおもちゃとして使われるようになりました。"
+        ],
+        [
+          "数字は正確ですか？",
+          "問題が数値を示している場合は、クイズもそれに従います。大人の骨206本、1日約7,500歩、タコの心臓三つ、真水約2.5パーセント。平均値や推定値のものもあり、解説でそう示しています。"
+        ],
+        [
+          "何度も遊べますか？",
+          "はい。アカウント不要、タイマーなしです。解説が正確であり続けるよう問題は毎回同じで、ゲームの下の解答一覧に各問の正しい選択肢が示されます。"
+        ]
+      ],
+      "title": "身近な雑学クイズ — {n}問・解答付き",
+      "desc": "人体、地球、動物、言語、身の回りの道具など、雑学{n}問。すべて解説つき。"
+    }
+  }
+}

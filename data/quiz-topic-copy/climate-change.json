@@ -1,0 +1,263 @@
+{
+  "slug": "climate-change",
+  "copy": {
+    "en": {
+      "eyebrow": "Climate quiz",
+      "crumb": "Climate change",
+      "h1": "Climate Change Quiz",
+      "intro": [
+        "Climate change is not a single story about hotter summers; it is a system of moving carbon, heat and water. This fifteen-question quiz looks at the machinery behind the headlines: carbon dioxide and methane as greenhouse gases, the burning of fossil fuels, the albedo effect of bright ice, the warming that bleaches coral reefs and thaws permafrost, and the slow acidification of the oceans. Each question asks for a cause, a mechanism or a name for something that is often described only loosely.",
+        "Several questions circle the same process from different sides. Two ask why coral reefs bleach, and both point to rising sea temperatures and the algae corals expel under stress. Two more deal with carbon stored in cold soils: boreal forests hold much of it in soil organic matter, and thawing permafrost lets microbes release methane in a feedback loop. Elsewhere you meet the Amazon's reputed share of oxygen, ocean acidification and species shifting toward cooler latitudes.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. There is no sign-up, no timer and no limit on retries: play once for a score, then again to check the difference between a gas, an effect and a feedback loop. You do not need a science degree — the questions give clear clues, and the explanations spell out the mechanism behind each answer."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions range from household culprits to planetary feedbacks. You meet carbon dioxide as the main greenhouse gas from human activity, methane from agriculture and fossil fuel use, and the distinction between a long-term rise in average temperature and the daily weather.",
+        "A second thread follows consequences: coral bleaching caused by warmer seas, ocean acidification from absorbed carbon dioxide, and species migrating toward higher ground or cooler latitudes. Several items test the same process twice, so that a cause and its visible result are both understood."
+      ],
+      "covers": [
+        "Carbon dioxide, methane and the burning of fossil fuels as drivers of modern warming",
+        "Global warming since the pre-industrial period and the albedo effect of reflecting sunlight",
+        "Coral bleaching and its expelled algae; ocean acidification from absorbed carbon dioxide",
+        "The Amazon's carbon sink and oxygen share; boreal soil carbon and the permafrost methane feedback",
+        "Species migration and range shifts toward cooler latitudes and higher altitudes"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is carbon dioxide the only greenhouse gas in the quiz?",
+          "No. Carbon dioxide is treated as the main gas from human activity, but methane also appears as a potent greenhouse gas released by agriculture and fossil fuel use. A separate question touches on methane from thawing permafrost, where it creates a feedback loop."
+        ],
+        [
+          "What is the albedo effect?",
+          "Albedo is a measure of how much sunlight a surface reflects. Bright surfaces such as ice and snow have high albedo and reflect light back, which cools the planet, while dark surfaces such as oceans and forests absorb more of it."
+        ],
+        [
+          "Why are there two questions about coral bleaching?",
+          "Because the same mechanism can be asked from two directions: what causes it and what the phenomenon is called. Both explanations describe corals expelling the symbiotic algae that live in their tissues when sea temperatures rise."
+        ],
+        [
+          "Do I need to remember statistics?",
+          "Only a few figures are asked about, and they are explained in context. The quiz mentions that the ocean absorbs about a quarter of human-produced carbon dioxide and that the Amazon is estimated to produce about 6% of the world's oxygen, while absorbing far more carbon as a sink."
+        ]
+      ],
+      "title": "Climate Change Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question climate change quiz: greenhouse gases, albedo, coral bleaching, permafrost and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Klimaquiz",
+      "crumb": "Klimawandel",
+      "h1": "Quiz zum Klimawandel",
+      "intro": [
+        "Der Klimawandel ist nicht bloß die Geschichte von heißeren Sommern; er ist ein System aus bewegtem Kohlenstoff, Wärme und Wasser. Dieses Quiz mit fünfzehn Fragen betrachtet die Maschinerie hinter den Schlagzeilen: Kohlendioxid und Methan als Treibhausgase, das Verbrennen fossiler Brennstoffe, den Albedo-Effekt hellen Eises, die Erwärmung, die Korallenriffe bleicht und Permafrost auftaut, und die langsame Versauerung der Ozeane. Jede Frage verlangt eine Ursache, einen Mechanismus oder einen Namen für etwas, das oft nur vage beschrieben wird.",
+        "Mehrere Fragen kreisen denselben Vorgang von verschiedenen Seiten ein. Zwei fragen, warum Korallenriffe bleichen, und beide verweisen auf steigende Meerestemperaturen und die Algen, die Korallen unter Stress ausstoßen. Zwei weitere behandeln Kohlenstoff in kalten Böden: Boreale Wälder speichern viel davon in organischer Bodensubstanz, und auftauender Permafrost lässt Mikroben Methan in einer Rückkopplung freisetzen. Anderswo begegnen Ihnen der Sauerstoffanteil des Amazonas, die Ozeanversauerung und Arten, die in kühlere Breiten wandern.",
+        "Zu jeder Antwort gehört eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche: einmal spielen für den Punktestand, noch einmal, um den Unterschied zwischen einem Gas, einem Effekt und einer Rückkopplung zu prüfen. Ein naturwissenschaftliches Studium brauchen Sie nicht — die Fragen geben klare Hinweise, und die Erklärungen führen den Mechanismus jeder Antwort aus."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen reichen von alltäglichen Verursachern bis zu planetaren Rückkopplungen. Sie begegnen Kohlendioxid als wichtigstem Treibhausgas menschlicher Herkunft, Methan aus Landwirtschaft und Nutzung fossiler Brennstoffe und der Unterscheidung zwischen langfristigem Temperaturanstieg und täglichem Wetter.",
+        "Ein zweiter Faden folgt den Folgen: Korallenbleiche durch wärmere Meere, Ozeanversauerung durch aufgenommenes Kohlendioxid und Arten, die in höhere Lagen oder kühlere Breiten wandern. Mehrere Aufgaben prüfen denselben Vorgang zweimal, damit Ursache und sichtbares Ergebnis beide verstanden werden."
+      ],
+      "covers": [
+        "Kohlendioxid, Methan und das Verbrennen fossiler Brennstoffe als Treiber der heutigen Erwärmung",
+        "Die Erwärmung seit der vorindustriellen Zeit und der Albedo-Effekt durch zurückgeworfenes Sonnenlicht",
+        "Korallenbleiche und ausgestoßene Algen; Ozeanversauerung durch aufgenommenes Kohlendioxid",
+        "Die Kohlenstoffsenke und der Sauerstoffanteil des Amazonas; Bodenkohlenstoff borealer Wälder und die Permafrost-Methan-Rückkopplung",
+        "Artenwanderung und Arealverschiebungen in kühlere Breiten und größere Höhen"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist Kohlendioxid das einzige Treibhausgas im Quiz?",
+          "Nein. Kohlendioxid gilt als wichtigstes Gas menschlicher Herkunft, doch auch Methan kommt als starkes Treibhausgas vor, das aus Landwirtschaft und Nutzung fossiler Brennstoffe freigesetzt wird. Eine weitere Frage behandelt Methan aus auftauendem Permafrost, wo es eine Rückkopplung erzeugt."
+        ],
+        [
+          "Was ist der Albedo-Effekt?",
+          "Albedo misst, wie viel Sonnenlicht eine Oberfläche zurückwirft. Helle Flächen wie Eis und Schnee haben eine hohe Albedo und reflektieren das Licht, was den Planeten kühlt, während dunkle Flächen wie Meere und Wälder mehr davon aufnehmen."
+        ],
+        [
+          "Warum gibt es zwei Fragen zur Korallenbleiche?",
+          "Weil sich derselbe Mechanismus aus zwei Richtungen abfragen lässt: was sie verursacht und wie das Phänomen heißt. Beide Erklärungen beschreiben, wie Korallen die symbiotischen Algen ausstoßen, die in ihren Geweben leben, wenn die Meerestemperaturen steigen."
+        ],
+        [
+          "Muss ich Zahlenwerte auswendig kennen?",
+          "Nur wenige Zahlen werden abgefragt, und sie werden im Zusammenhang erklärt. Das Quiz nennt, dass die Meere etwa ein Viertel des vom Menschen produzierten Kohlendioxids aufnehmen und dass der Amazonas auf rund 6 % des weltweiten Sauerstoffs geschätzt wird, zugleich aber weit mehr Kohlenstoff als Senke bindet."
+        ]
+      ],
+      "title": "Quiz zum Klimawandel — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Klimawandel: Treibhausgase, Albedo, Korallenbleiche, Permafrost und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz del clima",
+      "crumb": "Cambio climático",
+      "h1": "Quiz sobre el cambio climático",
+      "intro": [
+        "El cambio climático no es solo la historia de veranos más calurosos; es un sistema de carbono, calor y agua en movimiento. Este quiz de quince preguntas mira la maquinaria que hay detrás de los titulares: el dióxido de carbono y el metano como gases de efecto invernadero, la quema de combustibles fósiles, el efecto albedo del hielo brillante, el calentamiento que blanquea los arrecifes y descongela el permafrost, y la lenta acidificación de los océanos. Cada pregunta pide una causa, un mecanismo o el nombre de algo que a menudo se describe solo a grandes rasgos.",
+        "Varias preguntas rodean el mismo proceso desde distintos lados. Dos preguntan por qué se blanquean los arrecifes de coral, y ambas señalan el aumento de la temperatura del mar y las algas que el coral expulsa bajo estrés. Otras dos tratan el carbono guardado en suelos fríos: los bosques boreales almacenan mucho en la materia orgánica del suelo, y el permafrost que se descongela deja que los microbios liberen metano en un bucle de retroalimentación. En otros puntos aparecen el oxígeno atribuido al Amazonas, la acidificación oceánica y las especies que se desplazan hacia latitudes más frías.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está debajo del juego. Sin registro, sin cronómetro y sin límite de intentos: juega una vez para ver tu puntuación y otra para comprobar la diferencia entre un gas, un efecto y un bucle de retroalimentación. No hace falta una carrera científica: las preguntas dan pistas claras y las explicaciones detallan el mecanismo de cada respuesta."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van de los culpables cotidianos a los bucles planetarios. Aparecen el dióxido de carbono como principal gas de efecto invernadero de origen humano, el metano de la agricultura y los combustibles fósiles, y la diferencia entre una subida prolongada de la temperatura media y el tiempo de cada día.",
+        "Un segundo hilo sigue las consecuencias: el blanqueo de corales por mares más cálidos, la acidificación del océano por el dióxido de carbono absorbido y las especies que migran hacia mayor altitud o latitudes más frías. Varias preguntas examinan el mismo proceso dos veces, para que se entiendan la causa y su resultado visible."
+      ],
+      "covers": [
+        "Dióxido de carbono, metano y la quema de combustibles fósiles como motores del calentamiento actual",
+        "El calentamiento desde la época preindustrial y el efecto albedo de reflejar la luz solar",
+        "El blanqueo de corales y las algas expulsadas; la acidificación oceánica por el dióxido de carbono absorbido",
+        "El sumidero de carbono y la cuota de oxígeno del Amazonas; el carbono del suelo boreal y la retroalimentación del metano del permafrost",
+        "La migración de especies y los desplazamientos de área hacia latitudes más frías y mayores altitudes"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El dióxido de carbono es el único gas de efecto invernadero del quiz?",
+          "No. El dióxido de carbono se presenta como el principal gas de origen humano, pero el metano también aparece como un potente gas de efecto invernadero liberado por la agricultura y los combustibles fósiles. Otra pregunta trata el metano del permafrost que se descongela, donde forma un bucle de retroalimentación."
+        ],
+        [
+          "¿Qué es el efecto albedo?",
+          "El albedo mide cuánta luz solar refleja una superficie. Las superficies claras como el hielo y la nieve tienen un albedo alto y devuelven la luz, lo que enfría el planeta, mientras las oscuras como océanos y bosques absorben más."
+        ],
+        [
+          "¿Por qué hay dos preguntas sobre el blanqueo de corales?",
+          "Porque el mismo mecanismo puede preguntarse en dos direcciones: qué lo causa y cómo se llama el fenómeno. Ambas explicaciones describen cómo los corales expulsan las algas simbióticas que viven en sus tejidos cuando sube la temperatura del mar."
+        ],
+        [
+          "¿Hay que saberse cifras?",
+          "Solo se preguntan unas pocas, y se explican en su contexto. El quiz menciona que el océano absorbe alrededor de la cuarta parte del dióxido de carbono producido por el ser humano y que se estima que el Amazonas produce cerca del 6 % del oxígeno mundial, aunque absorbe mucho más carbono como sumidero."
+        ]
+      ],
+      "title": "Quiz sobre el cambio climático — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre cambio climático: gases de efecto invernadero, albedo, blanqueo de corales, permafrost y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz climat",
+      "crumb": "Changement climatique",
+      "h1": "Quiz sur le changement climatique",
+      "intro": [
+        "Le changement climatique n'est pas seulement l'histoire d'étés plus chauds ; c'est un système de carbone, de chaleur et d'eau en mouvement. Ce quiz de quinze questions examine la mécanique derrière les gros titres : le dioxyde de carbone et le méthane comme gaz à effet de serre, la combustion des énergies fossiles, l'effet albédo de la glace claire, le réchauffement qui blanchit les coraux et dégèle le permafrost, et l'acidification lente des océans. Chaque question demande une cause, un mécanisme ou le nom d'un phénomène souvent décrit vaguement.",
+        "Plusieurs questions tournent autour du même processus sous différents angles. Deux demandent pourquoi les récifs coralliens blanchissent, et toutes deux pointent la hausse de la température de la mer et les algues que le corail expulse sous stress. Deux autres portent sur le carbone des sols froids : les forêts boréales en stockent beaucoup dans la matière organique du sol, et le permafrost qui dégèle laisse les microbes libérer du méthane dans une boucle de rétroaction. Ailleurs apparaissent la part d'oxygène prêtée à l'Amazonie, l'acidification des océans et les espèces qui migrent vers des latitudes plus froides.",
+        "Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Sans inscription, sans chronomètre et sans limite d'essais : jouez une fois pour le score, puis une seconde pour vérifier la différence entre un gaz, un effet et une boucle de rétroaction. Nul besoin d'un diplôme scientifique : les questions donnent des indices clairs et les explications détaillent le mécanisme de chaque réponse."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont des responsables quotidiens aux boucles planétaires. Vous croisez le dioxyde de carbone comme principal gaz à effet de serre d'origine humaine, le méthane de l'agriculture et des énergies fossiles, et la différence entre une hausse durable de la température moyenne et le temps qu'il fait chaque jour.",
+        "Un second fil suit les conséquences : blanchissement des coraux par des mers plus chaudes, acidification des océans par le dioxyde de carbone absorbé, et espèces qui migrent vers l'altitude ou des latitudes plus froides. Plusieurs questions examinent deux fois le même processus, afin que la cause et son résultat visible soient tous deux compris."
+      ],
+      "covers": [
+        "Le dioxyde de carbone, le méthane et la combustion des énergies fossiles comme moteurs du réchauffement actuel",
+        "Le réchauffement depuis l'époque préindustrielle et l'effet albédo de la réflexion de la lumière solaire",
+        "Le blanchissement des coraux et les algues expulsées ; l'acidification des océans par le dioxyde de carbone absorbé",
+        "Le puits de carbone et la part d'oxygène de l'Amazonie ; le carbone des sols boréaux et la rétroaction du méthane du permafrost",
+        "La migration des espèces et les déplacements d'aire vers des latitudes plus froides et de plus hautes altitudes"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Le dioxyde de carbone est-il le seul gaz à effet de serre du quiz ?",
+          "Non. Le dioxyde de carbone est présenté comme le principal gaz d'origine humaine, mais le méthane figure aussi comme un puissant gaz à effet de serre libéré par l'agriculture et les énergies fossiles. Une autre question traite du méthane du permafrost qui dégèle, où il forme une boucle de rétroaction."
+        ],
+        [
+          "Qu'est-ce que l'effet albédo ?",
+          "L'albédo mesure la part de lumière solaire qu'une surface réfléchit. Les surfaces claires comme la glace et la neige ont un albédo élevé et renvoient la lumière, ce qui rafraîchit la planète, tandis que les surfaces sombres comme les océans et les forêts en absorbent davantage."
+        ],
+        [
+          "Pourquoi y a-t-il deux questions sur le blanchissement des coraux ?",
+          "Parce qu'un même mécanisme peut être interrogé dans deux directions : ce qui le cause et comment se nomme le phénomène. Les deux explications décrivent comment les coraux expulsent les algues symbiotiques logées dans leurs tissus lorsque la température de la mer monte."
+        ],
+        [
+          "Faut-il retenir des chiffres ?",
+          "Seuls quelques chiffres sont demandés, et ils sont expliqués en contexte. Le quiz indique que l'océan absorbe environ un quart du dioxyde de carbone produit par l'homme et que l'Amazonie produirait près de 6 % de l'oxygène mondial, tout en stockant bien plus de carbone comme puits."
+        ]
+      ],
+      "title": "Quiz sur le changement climatique — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le changement climatique : gaz à effet de serre, albédo, blanchissement des coraux, permafrost et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "气候测验",
+      "crumb": "气候变化",
+      "h1": "气候变化测验",
+      "intro": [
+        "气候变化不只是更热夏天的故事；它是一个碳、热与水不断流动的系统。这份十五题测验审视头条背后的机制：作为温室气体的二氧化碳与甲烷、化石燃料的燃烧、明亮冰面的反照率效应、使珊瑚礁白化并让永久冻土融化的变暖，以及海洋缓慢的酸化。每道题都要求说出一个原因、一种机制，或某个常被笼统描述的現象的名字。",
+        "有几道题从不同侧面围绕同一过程。两道题问珊瑚礁为何白化，答案都指向海水升温以及珊瑚在压力下排出的藻类。另有两题讲寒冷土壤中的碳：北方针叶林把大量碳存于土壤有机质，而融化的永久冻土让微生物以反馈循环释放甲烷。别处还会遇到亚马逊所谓供氧比例、海洋酸化，以及向更冷纬度迁移的物种。",
+        "每题都附简短解析，完整答案就在游戏下方。无需注册、没有计时、不限重试：先玩一遍看分数，再玩一遍辨清气体、效应与反馈循环的区别。你不需要科学学位——题目给出清晰线索，解析会讲明每个答案背后的机制。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从日常排放源延伸到行星尺度的反馈。你会遇到作为人类活动主要温室气体的二氧化碳、来自农业与化石燃料的甲烷，以及平均气温长期上升与每日天气之间的区别。",
+        "第二条线索追踪后果：海水变暖导致珊瑚白化、被吸收的二氧化碳造成海洋酸化，以及向更高海拔或更冷纬度迁移的物种。有几道题两次考同一过程，让原因与可见结果都得到理解。"
+      ],
+      "covers": [
+        "二氧化碳、甲烷与化石燃料燃烧作为现代变暖的驱动因素",
+        "工业化前时期以来的全球变暖，以及反射阳光的反照率效应",
+        "珊瑚白化与被排出的藻类；吸收二氧化碳导致的海洋酸化",
+        "亚马逊的碳汇与供氧比例；北方森林土壤碳与永久冻土甲烷反馈",
+        "物种向更冷纬度与更高海拔迁移、分布区移动"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "二氧化碳是测验里唯一的温室气体吗？",
+          "不是。二氧化碳被视为人类活动产生的主要气体，但甲烷也作为强效温室气体出现，由农业与化石燃料使用排放。另一道题讲永久冻土融化释放的甲烷，那里会形成反馈循环。"
+        ],
+        [
+          "什么是反照率效应？",
+          "反照率衡量地表反射多少阳光。冰和雪这类明亮表面反照率高，会把光反射回去，使地球降温；海洋和森林这类深色表面则吸收更多。"
+        ],
+        [
+          "为什么有两道关于珊瑚白化的题？",
+          "因为同一机制可以从两个方向来问：什么导致它，以及这种现象叫什么。两道解析都说明，当海水升温时，珊瑚会排出共生在组织里的藻类。"
+        ],
+        [
+          "需要记住数字吗？",
+          "只问少数几个，而且都会结合语境解释。测验提到海洋吸收人类产生的二氧化碳约四分之一，亚马逊估计产生全球约6%的氧气，同时作为碳汇吸收的碳要多得多。"
+        ]
+      ],
+      "title": "气候变化测验 — {n} 道题附答案",
+      "desc": "{n} 道气候变化题：温室气体、反照率、珊瑚白化、永久冻土等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "気候クイズ",
+      "crumb": "気候変動",
+      "h1": "気候変動クイズ",
+      "intro": [
+        "気候変動は、夏が暑くなるだけの話ではありません。炭素、熱、水が動き続けるシステムの話です。この十五問のクイズは、見出しの背後にある仕組みを見つめます。温室効果ガスとしての二酸化炭素とメタン、化石燃料の燃焼、明るい氷のアルベド効果、サンゴ礁を白化させ永久凍土を融かす温暖化、そして海のゆっくりした酸性化です。各問題は、原因、仕組み、あるいは漠然と語られがちな現象の名前を求めます。",
+        "同じ過程を別の側面から囲い込む問題もいくつかあります。サンゴ礁がなぜ白化するかを問う問題が二つあり、どちらも海水温の上昇と、ストレスを受けたサンゴが藻類を排出することを指していました。寒い土地の炭素を扱う問題も二つ。北方林は土壌有機物に多くを蓄え、永久凍土が融けると微生物がフィードバックループの中でメタンを放出します。ほかにも、アマゾンに言われる酸素の割合、海洋酸性化、より冷たい緯度へ移動する種が登場します。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。登録不要、タイマーなし、再挑戦も無制限。一度目は点数を確かめ、二度目は気体・効果・フィードバックループの違いを確かめるために。理系の学位は要りません。問題は明確な手がかりを示し、解説はそれぞれの答えの背後にある仕組みを説明します。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は身近な排出源から地球規模のフィードバックまで及びます。人間活動による主な温室効果ガスとしての二酸化炭素、農業や化石燃料から出るメタン、そして平均気温の長期的な上昇と日々の天気の違いが登場します。",
+        "もう一つの軸は結果を追います。暖かい海によるサンゴの白化、吸収された二酸化炭素による海洋酸性化、より高い標高や冷たい緯度へ移る種です。同じ過程を二度問う問題もあり、原因と目に見える結果の両方を理解できるようにしています。"
+      ],
+      "covers": [
+        "現代の温暖化を進める二酸化炭素、メタン、化石燃料の燃焼",
+        "産業革命前からの地球温暖化と、太陽光を反射するアルベド効果",
+        "サンゴの白化と排出される藻類、吸収された二酸化炭素による海洋酸性化",
+        "アマゾンの炭素吸収と酸素の割合、北方林の土壌炭素、永久凍土のメタン・フィードバック",
+        "より冷たい緯度や高い標高へ向かう種の移動と分布域の変化"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "二酸化炭素はクイズに出る唯一の温室効果ガスですか？",
+          "いいえ。二酸化炭素は人間活動による主要なガスとして扱われますが、メタンも農業や化石燃料の使用から出る強い温室効果ガスとして登場します。融ける永久凍土からのメタンを扱う問題もあり、そこではフィードバックループが生じます。"
+        ],
+        [
+          "アルベド効果とは何ですか？",
+          "アルベドは地表が太陽光をどれだけ反射するかを表す指標です。氷や雪のような明るい面はアルベドが高く光を反射して地球を冷やし、海や森のような暗い面はより多くを吸収します。"
+        ],
+        [
+          "なぜサンゴの白化に関する問題が二つあるのですか？",
+          "同じ仕組みを二つの方向から問えるからです。原因は何か、その現象は何と呼ばれるか。どちらの解説も、海水温が上がるとサンゴが組織の中に共生する藻類を排出することを説明しています。"
+        ],
+        [
+          "数値を覚える必要がありますか？",
+          "問われる数値はわずかで、文脈の中で説明されます。クイズでは、海が人間の出す二酸化炭素の約四分の一を吸収すること、アマゾンが世界の酸素の約6パーセントを生むと推定される一方、炭素吸収源としてはるかに多くを蓄えることが述べられています。"
+        ]
+      ],
+      "title": "気候変動クイズ — {n}問・解答付き",
+      "desc": "温室効果ガス、アルベド、サンゴの白化、永久凍土など気候変動の{n}問。すべて解説付き。"
+    }
+  }
+}

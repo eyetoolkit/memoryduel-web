@@ -1,0 +1,263 @@
+{
+  "slug": "climate",
+  "copy": {
+    "en": {
+      "eyebrow": "Science quiz",
+      "crumb": "Climate",
+      "h1": "Climate Quiz",
+      "intro": [
+        "Climate science is a set of connections: a gas traps heat, an ocean absorbs carbon, ice reflects sunlight, a forest releases what it stored. This quiz follows those connections through fifteen questions, from the greenhouse effect and the tundra biome to evaporation, El Niño and the circulation that moves heat around the planet. It asks for names, causes and consequences, and treats each one as a link in the same system.",
+        "Several questions test the difference between a gas and its source: carbon dioxide from burning fossil fuels, methane from agriculture, landfills and ruminant digestion. Others look at water and ice: coral bleaching when seas warm, ocean acidification as CO2 dissolves, and the albedo effect that makes bright ice cool the planet while dark surfaces absorb heat. Deforestation appears as the reverse of a carbon sink.",
+        "Every answer is followed by a short explanation, and the complete key sits below the quiz. No sign-up, no timer and no limit on attempts — take it once to see where the gaps are, then again to fix them. You do not need a science degree: the questions are written in plain language and the explanations give the reasoning behind each answer."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between the atmosphere, the ocean and the land. You will be asked which gas warms the atmosphere, which forest is called the lungs of the Earth, what happens to coral when water heats up, and what drives the ocean's global conveyor belt — each answer tied to a physical process rather than a slogan.",
+        "A second thread is cause and effect. Methane is traced to agriculture and ruminants, deforestation to released carbon, acidification to dissolved CO2, and global warming to the long-term rise in average temperature. The quiz keeps asking where a phenomenon comes from and what it changes."
+      ],
+      "covers": [
+        "Greenhouse gases: carbon dioxide trapping heat, and methane from agriculture, landfills and ruminants",
+        "Oceans and climate: El Niño warming, coral bleaching and ocean acidification",
+        "Water and heat: evaporation and the thermohaline circulation driven by temperature and salinity",
+        "Land and carbon: deforestation releasing stored CO2, and tropical rainforest as the lungs of the Earth, producing about 20% of the world's oxygen",
+        "Ice, reflection and biomes: the albedo effect and the cold, dry, treeless tundra"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "What is the main greenhouse gas from human activity?",
+          "Carbon dioxide, above all from burning fossil fuels, which is the largest contributor to human-driven greenhouse gas emissions. Methane is also a potent greenhouse gas, released by agriculture, landfills and the digestion of ruminants such as cattle and sheep."
+        ],
+        [
+          "Why does coral turn white?",
+          "When water temperatures rise, corals expel the symbiotic algae that live in their tissues. They lose their colour and turn white — that is coral bleaching, and increased water temperature is its primary cause."
+        ],
+        [
+          "What drives the ocean conveyor belt?",
+          "Thermohaline circulation, which depends on density differences caused by water temperature and salinity. Cold, salty water sinks, warmer water rises, and the movement carries water through the world's oceans."
+        ],
+        [
+          "How does deforestation contribute to warming?",
+          "Trees absorb carbon dioxide as they grow. When forests are cleared or burned, that stored carbon returns to the atmosphere and raises greenhouse gas levels. Tropical rainforests store a great deal of it and produce about 20% of the world's oxygen."
+        ]
+      ],
+      "title": "Climate Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question climate quiz on greenhouse gases, El Niño, coral bleaching, ocean acidification, albedo and the tundra. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Wissensquiz",
+      "crumb": "Klima",
+      "h1": "Klima-Quiz",
+      "intro": [
+        "Klimawissenschaft besteht aus Zusammenhängen: Ein Gas hält Wärme, ein Ozean nimmt Kohlenstoff auf, Eis wirft Sonnenlicht zurück, ein Wald gibt frei, was er gespeichert hat. Dieses Quiz folgt diesen Verbindungen in fünfzehn Fragen, vom Treibhauseffekt und der Tundra bis zur Verdunstung, zu El Niño und der Zirkulation, die Wärme um den Planeten transportiert. Gefragt wird nach Namen, Ursachen und Folgen — und jede Frage ist ein Glied im selben System.",
+        "Mehrere Fragen prüfen den Unterschied zwischen einem Gas und seiner Quelle: Kohlendioxid aus verbrannten fossilen Brennstoffen, Methan aus Landwirtschaft, Deponien und der Verdauung von Wiederkäuern. Andere befassen sich mit Wasser und Eis: Korallenbleiche bei wärmeren Meeren, Ozeanversauerung durch gelöstes CO2 und der Albedo-Effekt, bei dem helles Eis den Planeten kühlt, während dunkle Flächen Wärme aufnehmen. Entwaldung erscheint als Umkehrung einer Kohlenstoffsenke.",
+        "Auf jede Antwort folgt eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Quiz. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche — einmal spielen, um die Lücken zu sehen, dann noch einmal, um sie zu schließen. Ein naturwissenschaftliches Studium brauchen Sie nicht: Die Fragen sind in klarer Sprache formuliert, und die Erklärungen liefern die Begründung."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wechseln zwischen Atmosphäre, Ozean und Land. Gefragt wird, welches Gas die Atmosphäre erwärmt, welcher Wald als Lunge der Erde gilt, was mit Korallen bei steigender Wassertemperatur geschieht und was das globale Förderband der Ozeane antreibt — jede Antwort hängt an einem physikalischen Prozess, nicht an einer Parole.",
+        "Ein zweiter Faden ist Ursache und Wirkung. Methan wird auf Landwirtschaft und Wiederkäuer zurückgeführt, Entwaldung auf freigesetzten Kohlenstoff, Versauerung auf gelöstes CO2 und die globale Erwärmung auf den langfristigen Anstieg der Durchschnittstemperatur. Das Quiz fragt immer wieder, woher ein Phänomen kommt und was es verändert."
+      ],
+      "covers": [
+        "Treibhausgase: CO2, das Wärme bindet, und Methan aus Landwirtschaft, Deponien und Wiederkäuern",
+        "Ozeane und Klima: El Niño, Korallenbleiche und Ozeanversauerung",
+        "Wasser und Wärme: Verdunstung und die thermohaline Zirkulation, angetrieben durch Temperatur und Salzgehalt",
+        "Land und Kohlenstoff: Entwaldung setzt gespeichertes CO2 frei, tropischer Regenwald als Lunge der Erde (rund 20 Prozent des Sauerstoffs)",
+        "Eis, Reflexion und Biome: Albedo-Effekt und die kalte, trockene, baumlose Tundra"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Welches Treibhausgas stammt vor allem aus menschlicher Tätigkeit?",
+          "Kohlendioxid. Es entsteht vor allem bei der Verbrennung fossiler Brennstoffe und ist der größte Beitrag zu den vom Menschen verursachten Emissionen. Auch Methan ist ein starkes Treibhausgas, das aus Landwirtschaft, Deponien und der Verdauung von Wiederkäuern stammt."
+        ],
+        [
+          "Warum werden Korallen weiß?",
+          "Steigt die Wassertemperatur, stoßen Korallen ihre symbiotischen Algen aus, die in ihrem Gewebe leben. Dadurch verlieren sie ihre Farbe und werden weiß — das ist die Korallenbleiche, deren Hauptursache die erhöhte Wassertemperatur ist."
+        ],
+        [
+          "Was treibt das globale Förderband der Ozeane an?",
+          "Die thermohaline Zirkulation. Sie entsteht durch Dichteunterschiede, die von der Wassertemperatur und dem Salzgehalt abhängen: Kaltes, salziges Wasser sinkt ab, wärmeres Wasser steigt auf, und so bewegt sich Wasser durch alle Ozeane."
+        ],
+        [
+          "Wie trägt Entwaldung zur Erwärmung bei?",
+          "Bäume nehmen beim Wachsen Kohlendioxid auf. Werden Wälder gerodet oder verbrannt, gelangt dieser gespeicherte Kohlenstoff zurück in die Atmosphäre und erhöht die Konzentration der Treibhausgase. Der tropische Regenwald speichert besonders viel davon und produziert etwa 20 Prozent des weltweiten Sauerstoffs."
+        ]
+      ],
+      "title": "Klima-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Klima-Quiz mit {n} Fragen zu Treibhausgasen, El Niño, Korallenbleiche, Ozeanversauerung, Albedo und Tundra. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de ciencia",
+      "crumb": "Clima",
+      "h1": "Quiz del clima",
+      "intro": [
+        "La ciencia del clima es un conjunto de conexiones: un gas retiene calor, un océano absorbe carbono, el hielo refleja la luz del sol, un bosque libera lo que había guardado. Este quiz sigue esas conexiones en quince preguntas, del efecto invernadero y la tundra a la evaporación, El Niño y la circulación que mueve el calor por el planeta. Pide nombres, causas y consecuencias, y trata cada una como un eslabón del mismo sistema.",
+        "Varias preguntas distinguen entre un gas y su fuente: dióxido de carbono por quemar combustibles fósiles, metano de la agricultura, los vertederos y la digestión de los rumiantes. Otras miran el agua y el hielo: el blanqueamiento del coral cuando sube la temperatura del mar, la acidificación oceánica al disolverse el CO2 y el efecto albedo, que hace que el hielo claro enfríe el planeta mientras las superficies oscuras absorben calor. La deforestación aparece como lo contrario de un sumidero de carbono.",
+        "Cada respuesta va seguida de una explicación breve y el solucionario completo está debajo del quiz. Sin registro, sin cronómetro y sin límite de intentos: hazlo una vez para ver dónde están los huecos y otra para cerrarlos. No hace falta un título en ciencias: las preguntas están escritas en lenguaje claro y las explicaciones dan el razonamiento."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se mueven entre la atmósfera, el océano y la tierra. Te preguntarán qué gas calienta la atmósfera, qué bosque recibe el nombre de pulmón de la Tierra, qué les ocurre a los corales cuando sube la temperatura del agua y qué impulsa la cinta transportadora de los océanos; cada respuesta se apoya en un proceso físico y no en una consigna.",
+        "Un segundo hilo es causa y efecto. El metano se remonta a la agricultura y los rumiantes, la deforestación al carbono liberado, la acidificación al CO2 disuelto y el calentamiento global al aumento a largo plazo de la temperatura media. El quiz insiste en preguntar de dónde viene un fenómeno y qué cambia."
+      ],
+      "covers": [
+        "Gases de efecto invernadero: el CO2 que atrapa calor y el metano de la agricultura, los vertederos y los rumiantes",
+        "Océanos y clima: El Niño, el blanqueamiento del coral y la acidificación oceánica",
+        "Agua y calor: la evaporación y la circulación termohalina, impulsada por la temperatura y la salinidad",
+        "Tierra y carbono: la deforestación libera CO2 almacenado y la selva tropical es el pulmón de la Tierra (alrededor del 20 % del oxígeno)",
+        "Hielo, reflexión y biomas: el efecto albedo y la tundra, fría, seca y sin árboles"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Cuál es el principal gas de efecto invernadero de la actividad humana?",
+          "El dióxido de carbono, sobre todo por la quema de combustibles fósiles, que es la mayor contribución a las emisiones provocadas por el ser humano. El metano también es un gas potente y procede de la agricultura, los vertederos y la digestión de los rumiantes."
+        ],
+        [
+          "¿Por qué se blanquea el coral?",
+          "Cuando aumenta la temperatura del agua, los corales expulsan las algas simbióticas que viven en sus tejidos. Pierden así su color y se vuelven blancos: es el blanqueamiento del coral, cuya causa principal es el aumento de la temperatura del agua."
+        ],
+        [
+          "¿Qué impulsa la cinta transportadora de los océanos?",
+          "La circulación termohalina, que depende de diferencias de densidad causadas por la temperatura y la salinidad del agua. El agua fría y salada se hunde, la más cálida asciende y el agua se desplaza por todos los océanos."
+        ],
+        [
+          "¿Cómo contribuye la deforestación al calentamiento?",
+          "Los árboles absorben dióxido de carbono al crecer. Cuando los bosques se talan o se queman, ese carbono almacenado vuelve a la atmósfera y aumenta los gases de efecto invernadero. La selva tropical almacena gran cantidad y produce cerca del 20 % del oxígeno mundial."
+        ]
+      ],
+      "title": "Quiz del clima — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre gases de efecto invernadero, El Niño, acidificación del océano, albedo y tundra. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz science",
+      "crumb": "Climat",
+      "h1": "Quiz sur le climat",
+      "intro": [
+        "La science du climat est un ensemble de liens : un gaz retient la chaleur, un océan absorbe le carbone, la glace renvoie la lumière du soleil, une forêt libère ce qu’elle a stocké. Ce quiz suit ces liens en quinze questions, de l’effet de serre et de la toundra à l’évaporation, à El Niño et à la circulation qui déplace la chaleur autour de la planète. Il demande des noms, des causes et des conséquences, et traite chacune comme un maillon du même système.",
+        "Plusieurs questions distinguent un gaz de sa source : le dioxyde de carbone issu de la combustion des énergies fossiles, le méthane de l’agriculture, des décharges et de la digestion des ruminants. D’autres portent sur l’eau et la glace : le blanchissement des coraux quand la mer se réchauffe, l’acidification des océans quand le CO2 se dissout et l’effet d’albédo, qui fait que la glace claire rafraîchit la planète tandis que les surfaces sombres absorbent la chaleur. La déforestation apparaît comme l’inverse d’un puits de carbone.",
+        "Chaque réponse est suivie d’une courte explication, et le corrigé complet se trouve sous le quiz. Pas d’inscription, pas de chronomètre, pas de limite de tentatives : faites-le une fois pour repérer les lacunes, puis une autre pour les combler. Nul besoin d’un diplôme scientifique : les questions sont rédigées simplement et les explications donnent le raisonnement."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions passent de l’atmosphère à l’océan et à la terre. On vous demandera quel gaz réchauffe l’atmosphère, quelle forêt mérite le nom de poumon de la Terre, ce qui arrive aux coraux quand l’eau se réchauffe et ce qui entraîne le tapis roulant des océans ; chaque réponse s’appuie sur un processus physique, pas sur un slogan.",
+        "Un second fil est celui de la cause et de l’effet. Le méthane est rattaché à l’agriculture et aux ruminants, la déforestation au carbone libéré, l’acidification au CO2 dissous et le réchauffement planétaire à la hausse à long terme de la température moyenne. Le quiz ne cesse de demander d’où vient un phénomène et ce qu’il change."
+      ],
+      "covers": [
+        "Gaz à effet de serre : le CO2 qui piège la chaleur et le méthane de l’agriculture, des décharges et des ruminants",
+        "Océans et climat : El Niño, le blanchissement des coraux et l’acidification des océans",
+        "Eau et chaleur : l’évaporation et la circulation thermohaline, entraînée par la température et la salinité",
+        "Terre et carbone : la déforestation libère du CO2 stocké et la forêt tropicale est le poumon de la Terre (environ 20 % de l’oxygène)",
+        "Glace, réflexion et biomes : l’effet d’albédo et la toundra, froide, sèche et sans arbres"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Quel est le principal gaz à effet de serre d’origine humaine ?",
+          "Le dioxyde de carbone, surtout issu de la combustion des énergies fossiles, qui constitue la plus grande part des émissions humaines. Le méthane est aussi un gaz puissant, provenant de l’agriculture, des décharges et de la digestion des ruminants."
+        ],
+        [
+          "Pourquoi les coraux blanchissent-ils ?",
+          "Quand la température de l’eau monte, les coraux expulsent les algues symbiotiques qui vivent dans leurs tissus. Ils perdent alors leur couleur et deviennent blancs : c’est le blanchissement des coraux, dont la cause principale est la hausse de la température de l’eau."
+        ],
+        [
+          "Qu’est-ce qui entraîne le tapis roulant des océans ?",
+          "La circulation thermohaline, qui repose sur des différences de densité liées à la température et à la salinité de l’eau. L’eau froide et salée plonge, l’eau plus chaude remonte, et l’eau circule ainsi dans tous les océans."
+        ],
+        [
+          "Comment la déforestation contribue-t-elle au réchauffement ?",
+          "Les arbres absorbent du dioxyde de carbone en poussant. Quand les forêts sont coupées ou brûlées, ce carbone stocké retourne dans l’atmosphère et augmente les gaz à effet de serre. La forêt tropicale en stocke beaucoup et produit environ 20 % de l’oxygène mondial."
+        ]
+      ],
+      "title": "Quiz sur le climat — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les gaz à effet de serre, El Niño, l’acidification des océans, l’albédo et la toundra. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "科学测验",
+      "crumb": "气候",
+      "h1": "气候测验",
+      "intro": [
+        "气候科学是一张由联系组成的网：气体留住热量，海洋吸收碳，冰面反射阳光，森林释放它储存的东西。这份测验用十五道题沿着这些联系走一遍，从温室效应与苔原带，到蒸发、厄尔尼诺，以及让热量在星球间流动的环流。题目问的是名称、成因与后果，并把每一个都当作同一系统里的一环。",
+        "有几道题区分气体与它的来源：燃烧化石燃料产生的二氧化碳，以及来自农业、垃圾填埋场和反刍动物消化的甲烷。另一些题关注水与冰：海水变暖导致珊瑚白化，二氧化碳溶解造成海洋酸化，还有反照率效应——明亮的冰面让地球降温，深色表面则吸收热量。毁林则被呈现为碳汇的反面。",
+        "每道答案后都有简短解析，完整答案就在测验下方。无需注册、没有计时、不限尝试次数——先做一遍看看漏洞在哪，再做一遍把它们补上。你不需要科学学位：题目用平实的语言写成，解析会给出每个答案背后的推理。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在大气、海洋与陆地之间切换：哪种气体让大气变暖、哪片森林被称为地球之肺、水温升高时珊瑚会怎样、又是什么驱动全球海洋输送带——每个答案都落在具体的物理过程上，而不是口号。",
+        "第二条线索是因果。甲烷追溯到农业与反刍动物，毁林追溯到被释放的碳，酸化追溯到溶解的二氧化碳，全球变暖追溯到平均气温的长期上升。测验反复追问一个现象从哪里来、又会改变什么。"
+      ],
+      "covers": [
+        "温室气体：留住热量的二氧化碳，以及来自农业、垃圾填埋场和反刍动物的甲烷",
+        "海洋与气候：厄尔尼诺、珊瑚白化与海洋酸化",
+        "水与热量：蒸发，以及由温度和盐度驱动的温盐环流",
+        "陆地与碳：毁林释放储存的二氧化碳，热带雨林被称为地球之肺（约产生全球 20% 的氧气）",
+        "冰、反射与生物群系：反照率效应，以及寒冷、干燥、无树的苔原带"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "人类活动产生的主要温室气体是什么？",
+          "二氧化碳，主要来自燃烧化石燃料，是人类排放的最大来源。甲烷也是强效温室气体，来自农业、垃圾填埋场和反刍动物的消化过程。"
+        ],
+        [
+          "珊瑚为什么会白化？",
+          "海水温度升高时，珊瑚会排出生活在组织里的共生藻类，因而失去颜色、变成白色。这就是珊瑚白化，其主要原因是水温上升。"
+        ],
+        [
+          "是什么驱动全球海洋输送带？",
+          "温盐环流。它由海水密度差异驱动，而密度取决于温度和盐度：寒冷高盐的水下沉，较暖的水上升，海水由此在世界各大洋之间流动。"
+        ],
+        [
+          "毁林怎样加剧变暖？",
+          "树木生长时会吸收二氧化碳。森林被砍伐或焚烧时，这些储存的碳重新进入大气，推高温室气体浓度。热带雨林储存的碳尤其多，并产生全球约 20% 的氧气。"
+        ]
+      ],
+      "title": "气候测验 — {n} 道题附答案",
+      "desc": "{n} 道气候题：温室气体、厄尔尼诺、珊瑚白化、海洋酸化、反照率与苔原带，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "サイエンスクイズ",
+      "crumb": "気候",
+      "h1": "気候クイズ",
+      "intro": [
+        "気候科学はつながりの集まりです。気体が熱を閉じ込め、海が炭素を吸収し、氷が太陽光を反射し、森が蓄えたものを手放す。このクイズは15問でそのつながりをたどります。温室効果とツンドラのバイオームから、蒸発、エルニーニョ、そして熱を惑星全体に運ぶ循環まで。名前、原因、結果を問い、それぞれを同じシステムの一つの環として扱います。",
+        "いくつかの問題は、気体とその発生源の違いを確かめます。化石燃料の燃焼による二酸化炭素、農業や埋立地、反芻動物の消化から出るメタンです。別の問題は水と氷に注目します。海水温の上昇で起きるサンゴの白化、二酸化炭素が溶けて進む海洋酸性化、そして明るい氷が地球を冷やし暗い面が熱を吸収するアルベド効果です。森林破壊は炭素吸収源の逆として登場します。",
+        "すべての解答には短い解説が付き、完全な解答一覧はクイズの下にあります。登録不要、タイマーなし、挑戦回数の制限もありません。まず一度解いて穴を見つけ、もう一度解いて埋めてください。科学の学位は必要ありません。問題はわかりやすい言葉で書かれ、解説がそれぞれの答えの理由を示します。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は大気、海、陸の間を行き来します。どの気体が大気を暖めるのか、どの森が地球の肺と呼ばれるのか、水温が上がるとサンゴに何が起きるのか、何が海のベルトコンベアを動かすのかを尋ね、どの答えもスローガンではなく物理的な過程に結びついています。",
+        "もう一つの軸は原因と結果です。メタンは農業と反芻動物に、森林破壊は放出された炭素に、酸性化は溶けた二酸化炭素に、地球温暖化は平均気温の長期的な上昇に結びつけられます。クイズは現象がどこから来て何を変えるのかを繰り返し問います。"
+      ],
+      "covers": [
+        "温室効果ガス：熱を閉じ込める二酸化炭素と、農業・埋立地・反芻動物から出るメタン",
+        "海と気候：エルニーニョ、サンゴの白化、海洋酸性化",
+        "水と熱：蒸発と、水温と塩分によって駆動される熱塩循環",
+        "陸と炭素：森林破壊が蓄えられた二酸化炭素を放出し、熱帯雨林は地球の肺と呼ばれる（世界の酸素の約20%を生産）",
+        "氷・反射・バイオーム：アルベド効果と、寒く乾燥し樹木のないツンドラ"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "人間活動による主な温室効果ガスは何ですか？",
+          "二酸化炭素です。化石燃料の燃焼が最大の発生源で、人為的な排出の最も大きな割合を占めます。メタンも強力な温室効果ガスで、農業、埋立地、反芻動物の消化から生じます。"
+        ],
+        [
+          "サンゴはなぜ白くなるのですか？",
+          "水温が上がると、サンゴは組織の中に共生する藻類を体外へ放出します。そのため色を失って白くなります。これがサンゴの白化で、主な原因は水温の上昇です。"
+        ],
+        [
+          "海のベルトコンベアを動かすものは？",
+          "熱塩循環です。水温と塩分による密度の違いが駆動力になります。冷たく塩分の多い水が沈み、暖かい水が上がり、その循環によって水が世界中の海を移動します。"
+        ],
+        [
+          "森林破壊はなぜ温暖化を進めるのですか？",
+          "木は成長するときに二酸化炭素を吸収します。森林が伐採されたり燃やされたりすると、蓄えられていた炭素が大気に戻り、温室効果ガスの濃度が上がります。熱帯雨林は特に多くを蓄え、世界の酸素の約20%を生み出しています。"
+        ]
+      ],
+      "title": "気候クイズ — {n}問・解答付き",
+      "desc": "温室効果ガス、エルニーニョ、サンゴの白化、海洋酸性化、アルベド、ツンドラなど{n}問の気候クイズ。すべて解説付き。"
+    }
+  }
+}

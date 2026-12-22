@@ -1,0 +1,263 @@
+{
+  "slug": "ancient-history",
+  "copy": {
+    "en": {
+      "eyebrow": "History quiz",
+      "crumb": "Ancient history",
+      "h1": "Ancient History Quiz",
+      "intro": [
+        "History that has had several thousand years to be misremembered is the hardest kind to keep straight. This quiz puts the map back under the names: Mohenjo-daro and the Indus Valley, the pyramids of Giza, the Hanging Gardens, the Code of Hammurabi, and the modern countries that now sit on top of them. Fifteen questions on the ancient world, from the Indus to the Andes, and nothing that needs a timeline memorised in advance.",
+        "Routes and rulers come next: the Silk Road linking China with Central Asia and the Middle East, the Inca road system running more than 30,000 kilometres through the mountains, and Hannibal taking his elephants over the Alps in 218 BC. Rome supplies a civil-war year, 69 AD, with four emperors in a single year, and an edict of 313 CE that legalised Christianity.",
+        "Each answer carries a short note explaining why, and the full key is printed below the game. There is nothing to sign up for, no clock and no limit on replays: play once for the score, then again for the details — Qin Shi Huang's date of 221 BCE, the Sumerians and cuneiform around 3400 BCE. Two or three subjects recur in different shapes, which is how the quiz checks that you know the map as well as the name."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions are spread across four great river-and-mountain worlds — Mesopotamia, the Indus, the Nile and the Andes — plus the Mediterranean that connected them. Some ask for a place, some for a civilisation, some for a date, so a single correct name rarely carries you through the whole set.",
+        "Three items circle the Silk Road from different sides: what it connected, which era it was busiest in, and simply what it was called. Around them sit the returns that make the ancient world feel like one map rather than a list — Sumerian writing, Qin unification, Greek philosophy, Roman law."
+      ],
+      "covers": [
+        "Indus Valley: Mohenjo-daro in modern Pakistan and the Harappan cities along the rivers of India and Pakistan",
+        "Egypt and Babylon: the pyramids of Giza, the Hanging Gardens, and Hammurabi's code from around 1754 BC",
+        "The Silk Road: China to Central Asia and the Middle East, most active from about the 2nd century BCE to the 15th century CE",
+        "Rome and its neighbours: the Year of the Four Emperors in 69 AD, the Edict of Milan in 313 CE, Hannibal crossing the Alps in 218 BC",
+        "Foundations: Sumerian cuneiform around 3400 BCE, Qin Shi Huang's unified China in 221 BCE, Greek philosophy, Inca roads"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to memorise dates?",
+          "Not really. A handful of dates do appear as answers — 69 AD for the Year of the Four Emperors, 313 CE for the Edict of Milan, 221 BCE for Qin Shi Huang — but most questions ask for a place, a people or a name. The dates are clues you can use, not a syllabus to recite."
+        ],
+        [
+          "Why does the Silk Road appear three times?",
+          "Because it can be approached in three ways: by the regions it joined (China, Central Asia, the Middle East), by the era in which it was busiest, and by its name alone. Each version checks a different kind of recall, and together they make the point that the road was a network, not a single track."
+        ],
+        [
+          "Which modern countries do the ancient sites belong to?",
+          "Mohenjo-daro lies in present-day Pakistan, the wider Indus Valley civilisation flourished in Pakistan and north-west India, and the Hanging Gardens of Babylon stood in what is now Iraq. The Giza pyramids belong to Egypt, and the Inca road network to the Andean region of South America."
+        ],
+        [
+          "Is this quiz only about Europe?",
+          "No. Mesopotamia, the Indus, China and the Andes all get their own questions, alongside Greece and Rome. The mix is deliberate: cuneiform writing, the first unification of China and Inca engineering sit beside the Edict of Milan and the four emperors of 69 AD."
+        ]
+      ],
+      "title": "Ancient History Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question ancient history quiz: Mohenjo-daro, the pyramids of Giza, the Silk Road, Hammurabi, Hannibal and Qin Shi Huang. Explained."
+    },
+    "de": {
+      "eyebrow": "Geschichts-Quiz",
+      "crumb": "Alte Geschichte",
+      "h1": "Quiz zur alten Geschichte",
+      "intro": [
+        "Geschichte, die mehrere tausend Jahre Zeit hatte, falsch erinnert zu werden, ist die schwerste Art, sie geradezuhalten. Dieses Quiz legt die Landkarte wieder unter die Namen: Mohenjo-daro und das Indus-Tal, die Pyramiden von Gizeh, die Hängenden Gärten, der Kodex Hammurabi — und die modernen Staaten, die heute darüber liegen. Fünfzehn Fragen zur alten Welt, vom Indus bis zu den Anden, und nichts, wofür man vorher eine Zeitleiste auswendig lernen müsste.",
+        "Dann kommen Wege und Herrscher: die Seidenstraße, die China mit Zentralasien und dem Nahen Osten verband; das Inka-Straßennetz von mehr als 30.000 Kilometern durch die Berge; Hannibal, der 218 v. Chr. mit Elefanten über die Alpen zog. Rom liefert ein Bürgerkriegsjahr, 69 n. Chr., mit vier Kaisern in einem einzigen Jahr, und ein Edikt von 313 n. Chr., das das Christentum legalisierte.",
+        "Jede Antwort trägt eine kurze Erklärung, und der vollständige Schlüssel steht unter dem Spiel. Es gibt nichts anzumelden, keine Uhr und kein Limit beim Wiederholen: einmal spielen für den Punktestand, noch einmal für die Einzelheiten — Qin Shihuang und das Jahr 221 v. Chr., die Sumerer und die Keilschrift um 3400 v. Chr. Zwei oder drei Themen kehren in anderer Gestalt wieder; so prüft das Quiz, ob Sie die Karte kennen und nicht nur den Namen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen verteilen sich auf vier große Welten von Strom und Gebirge — Mesopotamien, Indus, Nil und Anden — dazu das Mittelmeer, das sie verband. Manche verlangen einen Ort, manche eine Hochkultur, manche ein Datum; ein einziger richtiger Name trägt also selten durch den ganzen Satz.",
+        "Drei Punkte umkreisen die Seidenstraße von verschiedenen Seiten: was sie verband, in welcher Epoche sie am meisten befahren war und wie sie schlicht hieß. Drumherum stehen die Wiederbegegnungen, die aus der alten Welt eine Karte statt einer Liste machen — sumerische Schrift, die chinesische Reichseinigung, griechische Philosophie, römisches Recht."
+      ],
+      "covers": [
+        "Indus-Tal: Mohenjo-daro im heutigen Pakistan und die Harappa-Städte an den Flüssen Indiens und Pakistans",
+        "Ägypten und Babylon: die Pyramiden von Gizeh, die Hängenden Gärten und Hammurabis Kodex von etwa 1754 v. Chr.",
+        "Die Seidenstraße: von China nach Zentralasien und in den Nahen Osten, am aktivsten vom 2. Jahrhundert v. Chr. bis ins 15. Jahrhundert",
+        "Rom und seine Nachbarn: das Vier-Kaiser-Jahr 69 n. Chr., das Edikt von Mailand 313 n. Chr., Hannibals Alpenüberquerung 218 v. Chr.",
+        "Grundlagen: sumerische Keilschrift um 3400 v. Chr., Qin Shihuangs geeintes China 221 v. Chr., griechische Philosophie, Inka-Straßen"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich Daten auswendig lernen?",
+          "Nicht wirklich. Ein paar Jahre kommen als Antwort vor – 69 n. Chr. für das Vier-Kaiser-Jahr, 313 n. Chr. für das Edikt von Mailand, 221 v. Chr. für Qin Shihuang –, aber die meisten Fragen wollen einen Ort, ein Volk oder einen Namen. Die Daten sind Hinweise, kein Stoff zum Hersagen."
+        ],
+        [
+          "Warum kommt die Seidenstraße dreimal vor?",
+          "Weil man sich ihr auf drei Wegen nähern kann: über die Regionen, die sie verband (China, Zentralasien, Naher Osten), über die Epoche ihrer größten Nutzung und über ihren Namen allein. Jede Fassung prüft eine andere Art von Erinnerung, und zusammen zeigen sie, dass die Straße ein Netz war und kein einzelner Weg."
+        ],
+        [
+          "Zu welchen modernen Staaten gehören die alten Stätten?",
+          "Mohenjo-daro liegt im heutigen Pakistan, die Indus-Kultur blühte in Pakistan und Nordwestindien, und die Hängenden Gärten von Babylon standen im heutigen Irak. Die Pyramiden von Gizeh gehören zu Ägypten, das Inka-Straßennetz zur Andenregion Südamerikas."
+        ],
+        [
+          "Geht es hier nur um Europa?",
+          "Nein. Mesopotamien, der Indus, China und die Anden bekommen eigene Fragen, neben Griechenland und Rom. Die Mischung ist Absicht: Keilschrift, die erste Einigung Chinas und die Ingenieurskunst der Inka stehen neben dem Edikt von Mailand und den vier Kaisern des Jahres 69."
+        ]
+      ],
+      "title": "Quiz zur alten Geschichte — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur alten Geschichte: Mohenjo-daro, Pyramiden von Gizeh, Seidenstraße, Hammurabi, Hannibal. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de historia",
+      "crumb": "Historia antigua",
+      "h1": "Quiz de historia antigua",
+      "intro": [
+        "La historia que ha tenido varios milenios para ser recordada mal es la más difícil de enderezar. Este quiz vuelve a poner el mapa debajo de los nombres: Mohenjo-daro y el valle del Indo, las pirámides de Giza, los Jardines Colgantes, el Código de Hammurabi, y los países actuales que hoy se sientan encima. Quince preguntas sobre el mundo antiguo, del Indo a los Andes, y nada que exija empollarse antes una línea de tiempo.",
+        "Luego vienen rutas y gobernantes: la Ruta de la Seda que unía China con Asia Central y Oriente Próximo, la red de caminos inca de más de 30.000 kilómetros por la cordillera, y Aníbal cruzando los Alpes con elefantes en el 218 a. C. Roma aporta un año de guerra civil, el 69 d. C., con cuatro emperadores en un solo año, y un edicto del 313 d. C. que legalizó el cristianismo.",
+        "Cada respuesta lleva una nota breve que explica por qué, y el solucionario completo se imprime bajo el juego. No hay que registrarse, no hay reloj ni límite de repeticiones: juega una vez por la puntuación y otra por los detalles: Qin Shi Huang y el año 221 a. C., los sumerios y la escritura cuneiforme hacia el 3400 a. C. Dos o tres temas reaparecen con otra forma, y así el quiz comprueba que sabes el mapa y no solo el nombre."
+      ],
+      "coversTitle": "Qué temas trata este quiz",
+      "coversProse": [
+        "Las preguntas se reparten por cuatro grandes mundos de río y montaña —Mesopotamia, el Indo, el Nilo y los Andes— más el Mediterráneo que los unió. Unas piden un lugar, otras una civilización, otras una fecha, así que un solo nombre correcto rara vez basta para todo el conjunto.",
+        "Tres preguntas rodean la Ruta de la Seda desde lados distintos: qué conectaba, en qué época estuvo más activa y cómo se llamaba sin más. Alrededor quedan los reencuentros que convierten el mundo antiguo en un mapa y no en una lista: la escritura sumeria, la unificación de China, la filosofía griega, el derecho romano."
+      ],
+      "covers": [
+        "Valle del Indo: Mohenjo-daro en el actual Pakistán y las ciudades harappanes junto a los ríos de India y Pakistán",
+        "Egipto y Babilonia: las pirámides de Giza, los Jardines Colgantes y el código de Hammurabi, hacia el 1754 a. C.",
+        "La Ruta de la Seda: de China a Asia Central y Oriente Próximo, activa sobre todo entre el siglo II a. C. y el XV",
+        "Roma y sus vecinos: el año de los cuatro emperadores (69 d. C.), el Edicto de Milán (313 d. C.), Aníbal en los Alpes (218 a. C.)",
+        "Cimientos: la escritura cuneiforme sumeria hacia el 3400 a. C., la China unificada de Qin Shi Huang en 221 a. C., filosofía griega, caminos incas"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hay que memorizar fechas?",
+          "En realidad no. Unas pocas fechas aparecen como respuesta —69 d. C. para el año de los cuatro emperadores, 313 d. C. para el Edicto de Milán, 221 a. C. para Qin Shi Huang—, pero la mayoría pide un lugar, un pueblo o un nombre. Las fechas son pistas que puedes usar, no un temario que recitar."
+        ],
+        [
+          "¿Por qué aparece tres veces la Ruta de la Seda?",
+          "Porque admite tres enfoques: las regiones que unió (China, Asia Central, Oriente Próximo), la época en que estuvo más transitada y su nombre a secas. Cada versión comprueba un tipo distinto de memoria, y juntas subrayan que era una red y no un solo camino."
+        ],
+        [
+          "¿A qué países actuales pertenecen los yacimientos?",
+          "Mohenjo-daro está en el actual Pakistán, la civilización del Indo floreció en Pakistán y el noroeste de India, y los Jardines Colgantes de Babilonia se alzaban en el actual Irak. Las pirámides de Giza pertenecen a Egipto y la red de caminos inca a la región andina de Sudamérica."
+        ],
+        [
+          "¿Este quiz solo trata de Europa?",
+          "No. Mesopotamia, el Indo, China y los Andes tienen preguntas propias, junto a Grecia y Roma. La mezcla es deliberada: la escritura cuneiforme, la primera unificación de China y la ingeniería inca conviven con el Edicto de Milán y los cuatro emperadores del año 69."
+        ]
+      ],
+      "title": "Quiz de historia antigua — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de historia antigua: Mohenjo-daro, pirámides de Giza, Ruta de la Seda, Hammurabi, Aníbal. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz d'histoire",
+      "crumb": "Histoire ancienne",
+      "h1": "Quiz d'histoire ancienne",
+      "intro": [
+        "Une histoire qui a eu plusieurs millénaires pour être mal retenue est la plus difficile à remettre d'aplomb. Ce quiz replace la carte sous les noms : Mohenjo-daro et la vallée de l'Indus, les pyramides de Gizeh, les Jardins suspendus, le code de Hammurabi, et les pays actuels qui se trouvent aujourd'hui par-dessus. Quinze questions sur le monde antique, de l'Indus aux Andes, et rien qui exige de réciter d'avance une chronologie.",
+        "Viennent ensuite les routes et les souverains : la Route de la soie reliant la Chine à l'Asie centrale et au Moyen-Orient, le réseau de routes inca long de plus de 30 000 kilomètres à travers la cordillère, et Hannibal franchissant les Alpes avec des éléphants en 218 av. J.-C. Rome fournit une année de guerre civile, 69 apr. J.-C., avec quatre empereurs en une seule année, et un édit de 313 apr. J.-C. qui légalisa le christianisme.",
+        "Chaque réponse est accompagnée d'une note courte qui explique pourquoi, et le corrigé complet figure sous le jeu. Rien à créer comme compte, pas de chronomètre, pas de limite : jouez une fois pour le score, puis encore pour les détails — Qin Shi Huang et l'année 221 av. J.-C., les Sumériens et l'écriture cunéiforme vers 3400 av. J.-C. Deux ou trois sujets reviennent sous une autre forme : le quiz vérifie ainsi que vous connaissez la carte autant que le nom."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions se répartissent entre quatre grands mondes de fleuve et de montagne — la Mésopotamie, l'Indus, le Nil et les Andes — plus la Méditerranée qui les reliait. Les unes demandent un lieu, d'autres une civilisation, d'autres une date : un seul nom juste ne suffit donc presque jamais pour tout l'ensemble.",
+        "Trois questions entourent la Route de la soie par des côtés différents : ce qu'elle reliait, l'époque où elle fut la plus fréquentée, et son nom tout simplement. Autour se trouvent les retrouvailles qui font du monde antique une carte plutôt qu'une liste : l'écriture sumérienne, l'unification de la Chine, la philosophie grecque, le droit romain."
+      ],
+      "covers": [
+        "Vallée de l'Indus : Mohenjo-daro dans l'actuel Pakistan et les villes harappéennes le long des fleuves indiens et pakistanais",
+        "Égypte et Babylone : les pyramides de Gizeh, les Jardins suspendus et le code de Hammurabi, vers 1754 av. J.-C.",
+        "La Route de la soie : de la Chine à l'Asie centrale et au Moyen-Orient, surtout active du IIe siècle av. J.-C. au XVe siècle",
+        "Rome et ses voisins : l'année des quatre empereurs en 69 apr. J.-C., l'édit de Milan en 313, Hannibal franchissant les Alpes en 218 av. J.-C.",
+        "Fondations : l'écriture cunéiforme sumérienne vers 3400 av. J.-C., la Chine unifiée de Qin Shi Huang en 221 av. J.-C., la philosophie grecque, les routes incas"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il apprendre des dates par cœur ?",
+          "Pas vraiment. Quelques dates servent de réponses — 69 apr. J.-C. pour l'année des quatre empereurs, 313 pour l'édit de Milan, 221 av. J.-C. pour Qin Shi Huang —, mais la plupart des questions demandent un lieu, un peuple ou un nom. Les dates sont des indices à utiliser, pas un programme à réciter."
+        ],
+        [
+          "Pourquoi la Route de la soie revient-elle trois fois ?",
+          "Parce qu'on peut l'aborder de trois façons : par les régions qu'elle reliait (Chine, Asie centrale, Moyen-Orient), par l'époque où elle était la plus fréquentée et par son seul nom. Chaque version teste un type de mémoire différent et, ensemble, elles rappellent que c'était un réseau et non une piste unique."
+        ],
+        [
+          "À quels pays actuels appartiennent les sites ?",
+          "Mohenjo-daro se trouve dans l'actuel Pakistan, la civilisation de l'Indus a prospéré au Pakistan et dans le nord-ouest de l'Inde, et les Jardins suspendus de Babylone s'élevaient dans l'actuel Irak. Les pyramides de Gizeh appartiennent à l'Égypte et le réseau inca à la région andine d'Amérique du Sud."
+        ],
+        [
+          "Ce quiz ne parle-t-il que de l'Europe ?",
+          "Non. La Mésopotamie, l'Indus, la Chine et les Andes ont leurs propres questions, à côté de la Grèce et de Rome. Le mélange est voulu : l'écriture cunéiforme, la première unification de la Chine et l'ingénierie inca côtoient l'édit de Milan et les quatre empereurs de l'an 69."
+        ]
+      ],
+      "title": "Quiz d'histoire ancienne — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions d'histoire ancienne : Mohenjo-daro, pyramides de Gizeh, Route de la soie, Hammurabi, Hannibal. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "历史测验",
+      "crumb": "古代史",
+      "h1": "古代史测验",
+      "intro": [
+        "一段有数千年时间被记错的历史，最难摆正。这份测验把地图重新垫回名字下面：摩亨佐-达罗与印度河流域、吉萨金字塔、空中花园、汉谟拉比法典，以及今天压在这些遗址上面的现代国家。十五道题，从印度河到安第斯山，不需要事先背年表。",
+        "接下来是道路与君主：把中国与中亚、中东连起来的丝绸之路；绵延三万公里、穿过群山的印加道路网；公元前218年带着战象翻越阿尔卑斯山的汉尼拔。罗马则贡献了一个内战之年——公元69年，一年之内四易皇帝——以及公元313年使基督教合法化的敕令。",
+        "每道答案都附一句简短说明，完整答案印在游戏下方。不用注册，没有计时，重玩不限次数：先答一遍看分数，再答一遍记细节——秦始皇与公元前221年，苏美尔人与约公元前3400年的楔形文字。有两三个主题会换一副样子再出现，这样考的是你认不认得地图，而不只是名字。"
+      ],
+      "coversTitle": "本测验涵盖什么",
+      "coversProse": [
+        "题目分布在四个大河大山的世界里——两河流域、印度河、尼罗河与安第斯——再加上把它们连在一起的地中海。有的问地点，有的问文明，有的问年份，所以单靠一个正确的名字，很少能撑完整套题。",
+        "有三道题从不同侧面围着丝绸之路转：它连接了哪些地方、它在哪个时代最繁忙、以及它本身叫什么。环绕其间的，是那些让古代世界连成一张地图而非一份清单的呼应——苏美尔的文字、中国的统一、希腊的哲学、罗马的法律。"
+      ],
+      "covers": [
+        "印度河流域：今巴基斯坦境内的摩亨佐-达罗，以及分布在印巴河流两岸的哈拉帕城市",
+        "埃及与巴比伦：吉萨金字塔、空中花园，以及约公元前1754年的汉谟拉比法典",
+        "丝绸之路：从中国通往中亚与中东，最活跃的时期约为公元前2世纪至公元15世纪",
+        "罗马与邻邦：公元69年的四帝之年、公元313年的米兰敕令、公元前218年翻越阿尔卑斯山的汉尼拔",
+        "源头与开创：约公元前3400年的苏美尔楔形文字、公元前221年秦始皇统一中国、希腊哲学、印加道路"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要背年份吗？",
+          "其实不必。确实有少数年份直接作为答案出现——四帝之年的公元69年、米兰敕令的公元313年、秦始皇的公元前221年——但大多数题目问的是地点、族群或人名。年份是给你用的线索，不是要背的提纲。"
+        ],
+        [
+          "为什么丝绸之路出现了三次？",
+          "因为可以从三个方向靠近它：它连接的区域（中国、中亚、中东）、它最繁忙的时代，以及单问它的名字。每种问法考的是不同的记忆，合起来正好说明这条路是一张网，而不是一条道。"
+        ],
+        [
+          "这些遗址属于哪些现代国家？",
+          "摩亨佐-达罗在今巴基斯坦境内，印度河文明昌盛于巴基斯坦与印度西北部，巴比伦空中花园则立在今天的伊拉克。吉萨金字塔属于埃及，印加道路网属于南美洲的安第斯地区。"
+        ],
+        [
+          "这份测验只讲欧洲吗？",
+          "不是。两河、印度河、中国与安第斯都有各自独立的题目，与希腊、罗马并列。这种搭配是刻意的：楔形文字、中国的首次统一、印加的工程，和米兰敕令、公元69年的四位皇帝摆在一起。"
+        ]
+      ],
+      "title": "古代史测验 — {n} 道题附答案",
+      "desc": "{n} 道古代史题：摩亨佐-达罗、吉萨金字塔、丝绸之路、汉谟拉比法典、汉尼拔，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "歴史クイズ",
+      "crumb": "古代史",
+      "h1": "古代史クイズ",
+      "intro": [
+        "何千年もかけて誤って覚えられてきた歴史は、いちばん直しにくい歴史です。このクイズは、名前の下にもう一度地図を敷き直します。モヘンジョ・ダロとインダス川流域、ギザのピラミッド、空中庭園、ハンムラビ法典、そして今日その上に乗っている現代の国々。インダスからアンデスまで、古代世界の十五問です。年表を先に暗記する必要はありません。",
+        "次は道と支配者です。中国を中央アジアや中東と結んだシルクロード、山脈を越えて三万キロ以上に及ぶインカの道、紀元前二一八年に象とともにアルプスを越えたハンニバル。ローマからは内戦の年、西暦六九年——わずか一年で四人の皇帝が入れ替わりました——と、キリスト教を合法化した西暦三一三年の勅令が出てきます。",
+        "どの解答にも短い説明がつき、完全な解答一覧はゲームの下に印刷されています。登録も、時間制限も、再挑戦の上限もありません。まずは点数、次は細部のために。始皇帝と紀元前二二一年、シュメール人と紀元前三四〇〇年ごろの楔形文字。いくつかの主題は姿を変えて再び現れます。名前だけでなく地図を知っているかを見るためです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は、川と山に育まれた四つの世界——メソポタミア、インダス、ナイル、アンデス——に加え、それらを結んだ地中海にまたがります。場所を尋ねるもの、文明を尋ねるもの、年を尋ねるものが混じるので、正しい名前を一つ知っているだけでは全体を渡れません。",
+        "三つの問題が、シルクロードを別の側から取り囲みます。何と何を結んでいたか、どの時代に最も活発だったか、そして単に何と呼ばれたか。その周りには、古代世界を一覧ではなく一つの地図にする応答が並びます。シュメールの文字、中国の統一、ギリシャ哲学、ローマ法です。"
+      ],
+      "covers": [
+        "インダス川流域：現在のパキスタンにあるモヘンジョ・ダロと、インド・パキスタンの河沿いに栄えたハラッパーの都市",
+        "エジプトとバビロン：ギザのピラミッド、空中庭園、紀元前一七五四年ごろのハンムラビ法典",
+        "シルクロード：中国から中央アジア、中東へ。紀元前二世紀から十五世紀にかけて最も活発",
+        "ローマと周辺：西暦六九年の四皇帝の年、三一三年のミラノ勅令、紀元前二一八年にアルプスを越えたハンニバル",
+        "基礎となるもの：紀元前三四〇〇年ごろのシュメール楔形文字、紀元前二二一年の秦の統一、ギリシャ哲学、インカの道"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "年号を暗記する必要がありますか？",
+          "実は不要です。四皇帝の年の西暦六九年、ミラノ勅令の三一三年、始皇帝の紀元前二二一年など、年が答えになる問題も少しありますが、多くは場所、民族、人名を尋ねます。年は使える手がかりであって、暗唱する範囲ではありません。"
+        ],
+        [
+          "なぜシルクロードが三度も出てくるのですか？",
+          "三方向から近づけるからです。結んだ地域（中国、中央アジア、中東）、最も使われた時代、そしてその名そのもの。それぞれ別の記憶を試し、合わせてみると、この道が一本の道ではなく網の目だったことが伝わります。"
+        ],
+        [
+          "遺跡は今のどの国にあるのですか？",
+          "モヘンジョ・ダロは現在のパキスタンにあり、インダス文明はパキスタンとインド北西部で栄え、バビロンの空中庭園は現在のイラクに立っていました。ギザのピラミッドはエジプトに、インカの道は南米アンデス地方に属します。"
+        ],
+        [
+          "ヨーロッパだけのクイズですか？",
+          "いいえ。メソポタミア、インダス、中国、アンデスにもそれぞれ問題があり、ギリシャやローマと並びます。この取り合わせは意図的で、楔形文字、中国の最初の統一、インカの土木技術が、ミラノ勅令や西暦六九年の四人の皇帝の隣に置かれています。"
+        ]
+      ],
+      "title": "古代史クイズ — {n}問・解答付き",
+      "desc": "モヘンジョ・ダロ、ギザのピラミッド、シルクロード、ハンムラビ法典、ハンニバルなど{n}問。すべて解説つき。"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "dota-2",
+  "copy": {
+    "en": {
+      "title": "Dota 2 Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question Dota 2 quiz: The International, record prize pools, Heroes, Team Spirit, OG and esports vocabulary. Every answer explained.",
+      "eyebrow": "Esports quiz",
+      "crumb": "Dota 2",
+      "h1": "Dota 2 Quiz",
+      "intro": [
+        "Dota 2 began as a mod and grew into one of the strangest spectacles in sport: five players on each side, a glowing Ancient to defend, and a tournament whose prize pool is paid for by the community. This quiz walks through the game's language — Hero, MOBA, Ancient — and the vocabulary fans use when a match goes wrong, such as throwing, smurfing and griefing.",
+        "The International is the centre of gravity. It travels to different host cities each year, awards the Aegis of Champions, and in 2021 offered a prize pool above $40 million raised through the Battle Pass. You will also meet the champions who shaped it: Natus Vincere and Dendi at the first event in 2011, Team Spirit's run in Bucharest, and OG's captain N0tail winning back-to-back titles in 2018 and 2019.",
+        "Every question is multiple choice and every answer is explained in a line, with the full key below the game. No account is needed and nothing is timed, so you can play for the score and come back to read why. Whether you have watched The International for years or are meeting Dota 2 for the first time, the questions are written to be reasoned out."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions run from the genre and the character you control to the tournament that defines the scene. Some are about how a match works — two teams of five, one Hero each, an Ancient to destroy — and others about the people and purses that made the game famous.",
+        "Several questions return to The International from different directions: its name, its rotating host cities, its trophy and its prize pool. That repetition is deliberate, because a word can be recognised long before its history is understood."
+      ],
+      "covers": [
+        "The International: Dota 2's annual world championship, held in rotating host cities and awarding the Aegis of Champions",
+        "Prize money: The International 2021 and its prize pool above $40 million, crowdfunded through the game's Battle Pass",
+        "Game basics: the MOBA genre, the Hero you control, 5v5 matches with ten players and the enemy Ancient",
+        "Champions: Natus Vincere with Dendi in 2011 in Cologne, Team Spirit at TI 2021 in Bucharest, and N0tail's OG winning in 2018 and 2019",
+        "Esports vocabulary: throwing, smurfing, boosting and griefing, and why Dota 2 has been among the most-watched titles"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need to play Dota 2 to enjoy this quiz?",
+          "No. The questions cover the game's rules, its championship and the teams that won it, so a general interest in esports is enough. Each answer comes with a short explanation that fills in the context."
+        ],
+        [
+          "What exactly is The International?",
+          "It is Dota 2's annual world championship, organized by Valve. It moves between host cities, awards the Aegis of Champions, and is known for prize pools funded by the community through the Battle Pass, including more than $40 million in 2021."
+        ],
+        [
+          "How many players are in a standard Dota 2 match?",
+          "Ten — two teams of five. Each player controls one Hero, and the team that destroys the opposing Ancient wins."
+        ],
+        [
+          "Are the questions different each time I play?",
+          "No. The order is fixed so the quiz stays reproducible, but you can replay it as often as you like and the answer key below explains each choice."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Dota-2-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Dota-2-Quiz mit {n} Fragen: The International, Rekordpreisgelder, Helden, Team Spirit und OG. Jede Antwort wird erklärt.",
+      "eyebrow": "Esport-Quiz",
+      "crumb": "Dota 2",
+      "h1": "Dota-2-Quiz",
+      "intro": [
+        "Dota 2 begann als Mod und wurde zu einem der seltsamsten Schauspiele des Sports: fünf Spieler pro Seite, ein leuchtendes Ancient, das verteidigt werden muss, und ein Turnier, dessen Preispool die Community selbst bezahlt. Dieses Quiz führt durch die Sprache des Spiels — Held, MOBA, Ancient — und durch jene Begriffe, die Fans nutzen, wenn eine Partie schiefgeht: Throwing, Smurfing und Griefing.",
+        "Im Mittelpunkt steht The International. Das Turnier reist jedes Jahr in andere Gaststädte, verleiht das Aegis of Champions und bot 2021 einen Preispool von über 40 Millionen Dollar, finanziert über den Battle Pass. Dazu kommen die Sieger, die es prägten: Natus Vincere mit Dendi beim ersten Turnier 2011, Team Spirit in Bukarest und OG unter Kapitän N0tail mit zwei Titeln 2018 und 2019.",
+        "Jede Frage ist eine Multiple-Choice-Frage, jede Antwort wird in einem Satz erklärt, und der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Zeit — einmal spielen für die Punktzahl, dann zurückkehren und nachlesen. Ob Sie The International seit Jahren verfolgen oder Dota 2 zum ersten Mal begegnen: Die Fragen sind zum Herleiten gedacht."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen reichen vom Genre und der Spielfigur bis zum Turnier, das die Szene bestimmt. Manche behandeln, wie eine Partie funktioniert — zwei Teams zu fünf, je ein Held, ein zu zerstörendes Ancient —, andere die Personen und Preisgelder, die das Spiel berühmt machten.",
+        "Mehrere Fragen kehren aus verschiedenen Richtungen zu The International zurück: Name, wechselnde Gaststädte, Trophäe und Preispool. Diese Wiederholung ist Absicht, denn ein Wort erkennt man oft lange, bevor man seine Geschichte versteht."
+      ],
+      "covers": [
+        "The International: die jährliche Weltmeisterschaft von Dota 2, mit wechselnden Gaststädten und dem Aegis of Champions als Trophäe",
+        "Preisgelder: The International 2021 mit einem Pool von über 40 Millionen Dollar, über den Battle Pass von der Community finanziert",
+        "Spielgrundlagen: das Genre MOBA, der Hero, den Sie steuern, 5-gegen-5 mit zehn Spielern und das gegnerische Ancient",
+        "Sieger: Natus Vincere mit Dendi 2011 in Köln, Team Spirit bei TI 2021 in Bukarest und N0tails OG mit Titeln 2018 und 2019",
+        "Esport-Begriffe: Throwing, Smurfing, Boosting und Griefing — und warum Dota 2 zu den meistgesehenen Titeln zählt"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich Dota 2 selbst spielen, um mitzumachen?",
+          "Nein. Die Fragen behandeln Regeln, Meisterschaft und Siegerteams, ein allgemeines Interesse am Esport reicht. Jede Antwort enthält eine kurze Erklärung, die den Zusammenhang liefert."
+        ],
+        [
+          "Was genau ist The International?",
+          "Es ist die jährliche Weltmeisterschaft von Dota 2, organisiert von Valve. Sie wechselt die Gaststadt, vergibt das Aegis of Champions und ist für community-finanzierte Preispools bekannt, 2021 über 40 Millionen Dollar."
+        ],
+        [
+          "Wie viele Spieler treten in einer normalen Dota-2-Partie an?",
+          "Zehn, in zwei Teams zu je fünf. Jeder steuert einen Helden, und das Team, das das gegnerische Ancient zerstört, gewinnt."
+        ],
+        [
+          "Sind die Fragen bei jedem Durchlauf anders?",
+          "Nein. Die Reihenfolge ist fest, damit das Quiz reproduzierbar bleibt; Sie können es aber beliebig oft wiederholen. Der Lösungsschlüssel unter dem Spiel erklärt jede Antwort."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de Dota 2 — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre Dota 2: The International, premios récord, héroes, Team Spirit y OG. Cada respuesta, explicada.",
+      "eyebrow": "Quiz de esports",
+      "crumb": "Dota 2",
+      "h1": "Quiz de Dota 2",
+      "intro": [
+        "Dota 2 nació como un mod y creció hasta convertirse en uno de los espectáculos más extraños del deporte: cinco jugadores por bando, un Ancient que defender y un torneo cuyo premio lo paga la propia comunidad. Este quiz recorre el idioma del juego —héroe, MOBA, Ancient— y el vocabulario que usan los aficionados cuando la partida se tuerce: throwing, smurfing y griefing.",
+        "En el centro está The International. El torneo viaja cada año a una ciudad distinta, entrega el Aegis of Champions y en 2021 ofreció un premio superior a 40 millones de dólares, recaudado con el Battle Pass. También aparecen quienes lo marcaron: Natus Vincere con Dendi en la primera edición de 2011, Team Spirit en Bucarest y OG, capitaneado por N0tail, con títulos consecutivos en 2018 y 2019.",
+        "Todas las preguntas son de opción múltiple, cada respuesta lleva una explicación de una línea y el solucionario completo está bajo el juego. Sin cuenta y sin reloj: juega una vez por la puntuación y vuelve para leer el porqué. Tanto si sigues The International desde hace años como si te acercas a Dota 2 por primera vez, las preguntas están hechas para razonarlas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van del género y el personaje que controlas hasta el torneo que define la escena. Unas tratan cómo funciona una partida —dos equipos de cinco, un héroe por jugador, un Ancient que destruir— y otras, las personas y los premios que hicieron famoso el juego.",
+        "Varias preguntas vuelven a The International desde ángulos distintos: su nombre, sus ciudades anfitrionas rotativas, su trofeo y su premio. La repetición es intencionada, porque una palabra se reconoce mucho antes de entender su historia."
+      ],
+      "covers": [
+        "The International: el campeonato mundial anual de Dota 2, con ciudades anfitrionas rotativas y el Aegis of Champions como trofeo",
+        "Premios: The International 2021 y su pozo superior a 40 millones de dólares, financiado por la comunidad mediante el Battle Pass",
+        "Lo básico del juego: el género MOBA, el héroe que controlas, partidas 5 contra 5 con diez jugadores y el Ancient enemigo",
+        "Campeones: Natus Vincere con Dendi en 2011 en Colonia, Team Spirit en TI 2021 en Bucarest y el OG de N0tail en 2018 y 2019",
+        "Vocabulario de esports: throwing, smurfing, boosting y griefing, y por qué Dota 2 ha sido uno de los títulos más vistos"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Hace falta jugar a Dota 2 para hacer el quiz?",
+          "No. Las preguntas tratan reglas, torneo y equipos ganadores, así que basta un interés general por los esports. Cada respuesta incluye una explicación breve que da el contexto."
+        ],
+        [
+          "¿Qué es exactamente The International?",
+          "Es el campeonato mundial anual de Dota 2, organizado por Valve. Cambia de ciudad cada año, entrega el Aegis of Champions y es conocido por sus premios financiados por la comunidad, como los más de 40 millones de dólares de 2021."
+        ],
+        [
+          "¿Cuántos jugadores participan en una partida normal de Dota 2?",
+          "Diez, en dos equipos de cinco. Cada jugador controla un héroe y gana el equipo que destruye el Ancient rival."
+        ],
+        [
+          "¿Cambian las preguntas cada partida?",
+          "No. El orden es fijo para que el quiz sea reproducible, pero puedes repetirlo cuantas veces quieras. El solucionario de abajo explica cada respuesta."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz sur Dota 2 — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur Dota 2 : The International, prize pools record, héros, Team Spirit et OG. Chaque réponse est expliquée.",
+      "eyebrow": "Quiz esport",
+      "crumb": "Dota 2",
+      "h1": "Quiz sur Dota 2",
+      "intro": [
+        "Dota 2 est né d'un mod et devenu l'un des spectacles les plus étranges du sport : cinq joueurs par camp, un Ancient à défendre et un tournoi dont la cagnotte est payée par la communauté. Ce quiz parcourt la langue du jeu — héros, MOBA, Ancient — et le vocabulaire des fans quand la partie dérape : throwing, smurfing et griefing.",
+        "Au centre se trouve The International. Le tournoi change de ville hôte chaque année, remet l'Aegis of Champions et offrait en 2021 une cagnotte supérieure à 40 millions de dollars, financée via le Battle Pass. On y croise aussi ceux qui l'ont marqué : Natus Vincere avec Dendi à la première édition en 2011, Team Spirit à Bucarest et OG, capitaine N0tail, sacré deux années de suite en 2018 et 2019.",
+        "Chaque question est à choix multiples, chaque réponse est suivie d'une explication d'une ligne et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre : jouez une fois pour le score, revenez ensuite pour le pourquoi. Que vous suiviez The International depuis des années ou découvriez Dota 2, les questions sont faites pour être raisonnées."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont du genre et du personnage que l'on contrôle au tournoi qui définit la scène. Certaines portent sur le déroulement d'une partie — deux équipes de cinq, un héros chacun, un Ancient à détruire —, d'autres sur les personnes et les cagnottes qui ont rendu le jeu célèbre.",
+        "Plusieurs questions reviennent à The International par des chemins différents : son nom, ses villes hôtes successives, son trophée et sa cagnotte. Cette répétition est volontaire, car on reconnaît un mot bien avant d'en comprendre l'histoire."
+      ],
+      "covers": [
+        "The International : le championnat du monde annuel de Dota 2, en villes hôtes tournantes, qui remet l'Aegis of Champions",
+        "Cagnottes : The International 2021 et sa cagnotte de plus de 40 millions de dollars, financée par la communauté via le Battle Pass",
+        "Bases du jeu : le genre MOBA, le héros que l'on contrôle, des parties en 5 contre 5 à dix joueurs et l'Ancient adverse",
+        "Champions : Natus Vincere avec Dendi en 2011 à Cologne, Team Spirit au TI 2021 à Bucarest et OG avec N0tail en 2018 et 2019",
+        "Vocabulaire de l'esport : throwing, smurfing, boosting et griefing, et pourquoi Dota 2 reste l'un des titres les plus regardés"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il jouer à Dota 2 pour faire ce quiz ?",
+          "Non. Les questions portent sur les règles, le tournoi et les équipes vainqueures ; un intérêt général pour l'esport suffit. Chaque réponse est accompagnée d'une courte explication qui donne le contexte."
+        ],
+        [
+          "Qu'est-ce que The International exactement ?",
+          "C'est le championnat du monde annuel de Dota 2, organisé par Valve. Il change de ville hôte chaque année, décerne l'Aegis of Champions et est connu pour ses cagnottes financées par la communauté, dont plus de 40 millions de dollars en 2021."
+        ],
+        [
+          "Combien de joueurs participent à une partie standard de Dota 2 ?",
+          "Dix, répartis en deux équipes de cinq. Chaque joueur contrôle un héros, et l'équipe qui détruit l'Ancient adverse l'emporte."
+        ],
+        [
+          "Les questions changent-elles à chaque partie ?",
+          "Non. L'ordre est fixe pour que le quiz reste reproductible, mais vous pouvez le rejouer autant que vous voulez. Le corrigé sous le jeu explique chaque réponse."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "Dota 2 测验 — {n} 道题附答案",
+      "desc": "{n} 道 Dota 2 知识题：国际邀请赛、天价奖金池、英雄、Team Spirit 与 OG 等，每题附解析。",
+      "eyebrow": "电竞测验",
+      "crumb": "Dota 2",
+      "h1": "Dota 2 测验",
+      "intro": [
+        "Dota 2 从一张自定义地图长成了体育界最奇特的景观之一：双方各五名玩家、一座要守住的遗迹（Ancient），以及一场由社区自己掏钱的锦标赛。这份测验带你走过游戏的语言——英雄、MOBA、遗迹——也走过比赛打崩时玩家嘴里的词：throwing、smurfing 与 griefing。",
+        "核心是国际邀请赛（The International）。它每年换一座城市举办，颁发冠军之盾（Aegis of Champions），2021 年的奖金池超过 4000 万美元，靠勇士令状由玩家众筹。题目里还有塑造了这项赛事的人：2011 年首届在科隆夺冠的 Natus Vincere 与 Dendi、布加勒斯特的 Team Spirit，以及由 N0tail 带队、2018 与 2019 连续两年捧盾的 OG。",
+        "每道题都是选择题，每个答案后都有一行解析，完整答案就在游戏下方。无需账号、不计时，第一遍看分数，回头再看原因。无论你追了多年国际邀请赛，还是第一次认识 Dota 2，这些题都可以一步步推出来。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从游戏类型和你操控的角色，一路延伸到定义这项运动的锦标赛。有些考对局怎么打——两支五人队伍、每人一个英雄、摧毁敌方遗迹；有些考让游戏出名的选手与奖金。",
+        "有几道题从不同角度回到国际邀请赛：名字、轮换的举办城市、奖杯和奖金池。这种重复是有意为之，因为认出一个词，往往远早于理解它的历史。"
+      ],
+      "covers": [
+        "国际邀请赛：Dota 2 年度世界锦标赛，轮流在不同城市举办，奖杯为冠军之盾",
+        "奖金池：2021 年国际邀请赛奖金超过 4000 万美元，通过游戏内勇士令状由社区众筹",
+        "游戏基础：MOBA 类型、你操控的英雄、十人参与的 5 对 5 对局，以及敌方的遗迹",
+        "冠军队伍：2011 年科隆的 Natus Vincere 与 Dendi、2021 年布加勒斯特的 Team Spirit，以及 2018、2019 两连冠的 N0tail 与 OG",
+        "电竞词汇：throwing、smurfing、boosting、griefing，以及 Dota 2 为何长期位居观赛热度前列"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "必须玩过 Dota 2 才能做这份测验吗？",
+          "不必。题目考的是规则、赛事与夺冠队伍，对电竞有一般兴趣就够。每个答案都附一段简短解析，把背景补上。"
+        ],
+        [
+          "国际邀请赛究竟是什么？",
+          "它是 Dota 2 的年度世界锦标赛，由 Valve 主办。它每年更换举办城市，颁发冠军之盾，并以社区众筹的奖金池闻名，2021 年超过 4000 万美元。"
+        ],
+        [
+          "一场标准 Dota 2 对局有多少名玩家？",
+          "十名，两支队伍各五人。每名玩家操控一名英雄，摧毁对方遗迹的一方获胜。"
+        ],
+        [
+          "每次玩的题目会变吗？",
+          "不变。顺序固定，以保证测验可复现，但你可以想重玩多少次就重玩多少次。游戏下方的答案会解释每个选项。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "Dota 2クイズ — {n}問・解答付き",
+      "desc": "Dota 2の{n}問クイズ。The International、巨額の賞金、ヒーロー、Team SpiritやOGまで、全問解説付き。",
+      "eyebrow": "eスポーツクイズ",
+      "crumb": "Dota 2",
+      "h1": "Dota 2クイズ",
+      "intro": [
+        "Dota 2はMODから始まり、スポーツの中でも最も奇妙な見せ物の一つへと育ちました。片側五人、守るべき光るAncient、そして賞金をコミュニティ自身が払う大会。このクイズは、ヒーロー、MOBA、Ancientといったゲームの言葉と、試合が崩れたときにファンが使う言葉——throwing、smurfing、griefing——を巡ります。",
+        "中心にあるのはThe Internationalです。大会は毎年異なる都市を訪れ、Aegis of Championsを授け、2021年にはBattle Passを通じて集めた4,000万ドル超の賞金を用意しました。それを形づくった勝者たちも登場します。2011年にケルンで初代王者になったNatus VincereとDendi、ブカレストのTeam Spirit、そしてN0tailが率いて2018年と2019年に連覇したOGです。",
+        "問題はすべて選択式で、どの解答にも一行の解説が付き、完全な解答一覧はゲームの下にあります。アカウント不要、時間制限なし。一度目は得点のために、戻ってから理由を読んでください。何年もThe Internationalを見てきた人も、初めてDota 2に触れる人も、考えて答えにたどり着けるように書かれています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はジャンルや操作するキャラクターから、シーンを定義する大会まで広がります。試合の仕組み——五人の二チーム、一人につき一体のヒーロー、破壊すべきAncient——を問うものもあれば、ゲームを有名にした人物や賞金を扱うものもあります。",
+        "いくつかの問題は、名称、開催地の巡り方、トロフィー、賞金プールと、違う角度からThe Internationalに戻ります。言葉は歴史を理解するずっと前に見分けられるようになるため、この反復は意図的です。"
+      ],
+      "covers": [
+        "The International：毎年開催されるDota 2の世界選手権。開催都市を変えながら、Aegis of Championsを授ける",
+        "賞金：2021年のThe Internationalと4,000万ドル超の賞金プール。ゲーム内のBattle Passによるコミュニティ資金",
+        "ゲームの基本：MOBAというジャンル、操作するヒーロー、10人で戦う5対5、そして相手のAncient",
+        "王者たち：2011年にケルンで優勝したNatus VincereとDendi、2021年にブカレストで勝ったTeam Spirit、2018年と2019年に連覇したN0tailのOG",
+        "eスポーツの語彙：throwing、smurfing、boosting、griefing。そしてDota 2が長く視聴数上位にあり続ける理由"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "Dota 2をプレイしないと解けませんか？",
+          "いいえ。ルール、大会、優勝チームが題材なので、eスポーツへの一般的な関心で十分です。どの解答にも短い解説が付き、背景を補います。"
+        ],
+        [
+          "The Internationalとは何ですか？",
+          "Valveが主催するDota 2の年次世界選手権です。毎年開催都市を変え、Aegis of Championsを授与します。コミュニティが資金を出す賞金で知られ、2021年は4,000万ドルを超えました。"
+        ],
+        [
+          "標準的なDota 2の試合には何人が参加しますか？",
+          "10人で、5人ずつの2チームです。各プレイヤーが1体のヒーローを操作し、相手のAncientを破壊したチームが勝ちます。"
+        ],
+        [
+          "遊ぶたびに問題は変わりますか？",
+          "いいえ。結果を再現できるよう順番は固定ですが、何度でも繰り返せます。ゲームの下の解答一覧が各選択肢を説明します。"
+        ]
+      ]
+    }
+  }
+}

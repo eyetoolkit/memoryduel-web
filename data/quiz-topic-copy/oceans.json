@@ -1,0 +1,263 @@
+{
+  "slug": "oceans",
+  "copy": {
+    "en": {
+      "eyebrow": "Nature quiz",
+      "crumb": "Oceans",
+      "h1": "Oceans Quiz",
+      "intro": [
+        "The ocean is the largest living system on the planet, and it behaves like one: it absorbs carbon dioxide, produces oxygen, moves heat in a slow global conveyor, and shapes the coastlines of every continent. This quiz asks fifteen questions about that system, from the Pacific's size and the Indian Ocean's position between Africa and Australia to the saltier, stranger corners of the Atlantic.",
+        "Several questions test the chemistry and biology of seawater: acidification as more CO2 dissolves, coral bleaching when temperatures rise, phytoplankton producing roughly half of Earth's oxygen, and dolphins as air-breathing mammals rather than fish. Others are geography: the Great Barrier Reef, South Africa's two oceans, the Sargasso Sea with no coastline, the Amazon's mouth, and the rocky shore where land meets water.",
+        "Every answer comes with a short explanation, and the full key sits below the quiz. No sign-up, no timer, no limit on attempts — play once for a score, then again to connect the global conveyor to the reef and the shoreline. You do not need a marine biology course, only curiosity about the water that covers most of the planet."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions alternate between map knowledge and process knowledge. One asks which ocean is largest, another which country touches both the Atlantic and the Indian, a third where the Amazon ends; then the quiz turns to how seawater changes when CO2 dissolves and why warm water makes coral expel its algae.",
+        "A third strand is the unfamiliar: phytoplankton as the source of about half our oxygen, the rocky shore as an intertidal ecosystem, and the Sargasso Sea, bounded by currents rather than land. The quiz treats the ocean as both a place on the map and a system that is actively changing."
+      ],
+      "covers": [
+        "Geography: the Pacific as the largest and deepest ocean; the Indian Ocean between Africa and Australia; South Africa on both the Atlantic and Indian oceans; the Amazon emptying into the Atlantic",
+        "Chemistry: acidification from CO2 absorption (about 30% of released CO2), lower pH from carbonic acid, and the ocean as a carbon sink",
+        "Life: phytoplankton producing roughly half of Earth's oxygen; dolphins as mammals; the Great Barrier Reef stretching over 2,300 km",
+        "Change: coral bleaching from rising sea temperatures, and the thermohaline circulation driven by temperature and salinity",
+        "Coasts and odd seas: the rocky shore as an intertidal ecosystem and the Sargasso Sea with no coastline"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why is the ocean becoming more acidic?",
+          "Because dissolved CO2 reacts with seawater to form carbonic acid, which lowers the pH. The oceans absorb about 30% of the CO2 released into the atmosphere, and that extra carbon pushes acidification further."
+        ],
+        [
+          "Which ocean is the largest, and which lies between Africa and Australia?",
+          "The Pacific is the largest and deepest ocean: it covers about 63 million square miles, more than all the landmasses combined. Between the east coast of Africa and the west coast of Australia lies the Indian Ocean."
+        ],
+        [
+          "What causes coral bleaching, and which reef is the largest?",
+          "Rising sea temperatures make corals expel their symbiotic algae, turning them white. The world's largest coral reef system is Australia's Great Barrier Reef, stretching more than 2,300 km."
+        ],
+        [
+          "Is there really a sea with no coastline?",
+          "Yes — the Sargasso Sea in the North Atlantic. It is bounded by ocean currents rather than land, making it the only sea without a coastline."
+        ]
+      ],
+      "title": "Oceans Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question ocean quiz on the Pacific, ocean acidification, coral bleaching, the Sargasso Sea, phytoplankton and the Great Barrier Reef."
+    },
+    "de": {
+      "eyebrow": "Natur-Quiz",
+      "crumb": "Ozeane",
+      "h1": "Ozean-Quiz",
+      "intro": [
+        "Der Ozean ist das größte lebende System des Planeten, und er verhält sich auch so: Er nimmt Kohlendioxid auf, produziert Sauerstoff, bewegt Wärme in einem langsamen globalen Förderband und formt die Küsten aller Kontinente. Dieses Quiz stellt fünfzehn Fragen zu diesem System, von der Größe des Pazifiks und der Lage des Indischen Ozeans zwischen Afrika und Australien bis zu den salzigeren, seltsameren Winkeln des Atlantiks.",
+        "Mehrere Fragen prüfen Chemie und Biologie des Meerwassers: Versauerung, wenn mehr CO2 sich löst, Korallenbleiche bei steigenden Temperaturen, Phytoplankton, das etwa die Hälfte des Sauerstoffs der Erde produziert, und Delfine als luftatmende Säugetiere und nicht als Fische. Andere sind Geografie: das Great Barrier Reef, Südafrikas zwei Ozeane, die Sargassosee ohne Küste und die Mündung des Amazonas.",
+        "Zu jeder Antwort gibt es eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Quiz. Keine Anmeldung, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, dann noch einmal, um das globale Förderband mit Riff und Küste zu verbinden. Sie brauchen kein Studium der Meeresbiologie, nur Neugier auf das Wasser, das den größten Teil des Planeten bedeckt."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wechseln zwischen Kartenwissen und Prozesswissen. Eine fragt nach dem größten Ozean, eine andere nach dem Land, das an Atlantik und Indischem Ozean liegt, eine dritte nach der Mündung des Amazonas; dann wendet sich das Quiz der Frage zu, wie Meerwasser sich verändert, wenn CO2 sich löst, und warum warmes Wasser Korallen ihre Algen ausstoßen lässt.",
+        "Ein dritter Strang ist das Unvertraute: Phytoplankton als Quelle von etwa der Hälfte unseres Sauerstoffs, die Felsküste als Gezeitenökosystem und die Sargassosee, die von Strömungen statt von Land begrenzt wird. Das Quiz behandelt den Ozean sowohl als Ort auf der Karte als auch als ein System im Wandel."
+      ],
+      "covers": [
+        "Geografie: der größte und tiefste Pazifik; der Indische Ozean zwischen Afrika und Australien; Südafrika an Atlantik und Indischem Ozean; der Amazonas mündet in den Atlantik",
+        "Chemie: Ozeanversauerung durch CO2-Aufnahme (etwa 30 Prozent des freigesetzten CO2), gesenkter pH-Wert durch Kohlensäure; der Ozean als Kohlenstoffsenke",
+        "Leben: Phytoplankton produziert rund die Hälfte des Sauerstoffs der Erde; Delfine sind Säugetiere; das Great Barrier Reef ist mit über 2.300 km das größte Korallenriffsystem",
+        "Wandel: Korallenbleiche durch steigende Meerestemperaturen; die thermohaline Zirkulation, angetrieben von Temperatur und Salzgehalt",
+        "Küsten und merkwürdige Meere: die Felsküste als Gezeitenzone; die Sargassosee ohne Küstenlinie"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum versauern die Ozeane?",
+          "Weil gelöstes CO2 mit Meerwasser reagiert und Kohlensäure bildet, die den pH-Wert senkt. Die Ozeane nehmen etwa 30 Prozent des in die Atmosphäre freigesetzten CO2 auf, und mit dem zusätzlichen Kohlendioxid steigt die Versauerung."
+        ],
+        [
+          "Welcher Ozean ist der größte, und welcher liegt zwischen Afrika und Australien?",
+          "Der Pazifik ist der größte und tiefste Ozean; er bedeckt rund 63 Millionen Quadratmeilen und damit mehr Fläche als alle Landmassen zusammen. Zwischen der Ostküste Afrikas und der Westküste Australiens liegt der Indische Ozean."
+        ],
+        [
+          "Was lässt Korallen bleichen, und welches Riff ist das größte?",
+          "Steigende Meerestemperaturen bringen Korallen dazu, ihre symbiotischen Algen auszustoßen, wodurch sie weiß werden. Das größte Korallenriffsystem der Welt ist das Great Barrier Reef vor Australien mit einer Länge von über 2.300 Kilometern."
+        ],
+        [
+          "Gibt es wirklich ein Meer ohne Küste?",
+          "Ja, die Sargassosee im Nordatlantik. Sie wird nicht von Land, sondern von Meeresströmungen begrenzt und ist damit das einzige Meer ohne Küstenlinie."
+        ]
+      ],
+      "title": "Ozean-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein Ozean-Quiz mit {n} Fragen zu Pazifik, Ozeanversauerung, Korallenbleiche, Sargassosee, Phytoplankton und Great Barrier Reef."
+    },
+    "es": {
+      "eyebrow": "Quiz de naturaleza",
+      "crumb": "Océanos",
+      "h1": "Quiz de los océanos",
+      "intro": [
+        "El océano es el mayor sistema vivo del planeta y se comporta como tal: absorbe dióxido de carbono, produce oxígeno, mueve el calor en una lenta cinta transportadora global y da forma a las costas de todos los continentes. Este quiz hace quince preguntas sobre ese sistema, desde el tamaño del Pacífico y la posición del Índico entre África y Australia hasta los rincones más salados y extraños del Atlántico.",
+        "Varias preguntas examinan la química y la biología del agua de mar: la acidificación cuando se disuelve más CO2, el blanqueamiento del coral cuando sube la temperatura, el fitoplancton que produce cerca de la mitad del oxígeno de la Tierra y los delfines como mamíferos que respiran aire y no como peces. Otras son de geografía: la Gran Barrera de Coral, los dos océanos de Sudáfrica, el mar de los Sargazos sin costa y la desembocadura del Amazonas.",
+        "Cada respuesta incluye una explicación breve y el solucionario completo está debajo del quiz. Sin registro, sin cronómetro y sin límite de intentos: juega una vez por la puntuación y otra para unir la cinta transportadora con el arrecife y la costa. No necesitas un curso de biología marina, solo curiosidad por el agua que cubre la mayor parte del planeta."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas alternan entre conocimiento del mapa y conocimiento de procesos. Una pregunta cuál es el océano más grande, otra qué país toca el Atlántico y el Índico, otra dónde termina el Amazonas; después el quiz pasa a cómo cambia el agua de mar cuando se disuelve CO2 y por qué el agua caliente hace que el coral expulse sus algas.",
+        "Un tercer hilo es lo menos familiar: el fitoplancton como fuente de cerca de la mitad de nuestro oxígeno, la costa rocosa como ecosistema intermareal y el mar de los Sargazos, delimitado por corrientes y no por tierra. El quiz trata el océano a la vez como lugar del mapa y como sistema que está cambiando."
+      ],
+      "covers": [
+        "Geografía: el Pacífico, el más grande y profundo; el Índico entre África y Australia; Sudáfrica entre el Atlántico y el Índico; el Amazonas desemboca en el Atlántico",
+        "Química: acidificación por la absorción de CO2 (cerca del 30 % del CO2 liberado), descenso del pH por el ácido carbónico; el océano como sumidero de carbono",
+        "Vida: el fitoplancton produce cerca de la mitad del oxígeno de la Tierra; los delfines son mamíferos; la Gran Barrera de Coral supera los 2.300 km",
+        "Cambio: blanqueamiento del coral por el aumento de la temperatura del mar; la circulación termohalina, impulsada por temperatura y salinidad",
+        "Costas y mares raros: la costa rocosa como ecosistema intermareal; el mar de los Sargazos, sin línea de costa"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué se acidifican los océanos?",
+          "Porque el CO2 disuelto reacciona con el agua de mar y forma ácido carbónico, que baja el pH. Los océanos absorben cerca del 30 % del CO2 liberado a la atmósfera, y ese carbono extra aumenta la acidificación."
+        ],
+        [
+          "¿Cuál es el océano más grande y cuál queda entre África y Australia?",
+          "El Pacífico es el océano más grande y profundo: cubre unos 63 millones de millas cuadradas, más superficie que todas las tierras juntas. Entre la costa oriental de África y la occidental de Australia está el océano Índico."
+        ],
+        [
+          "¿Qué provoca el blanqueamiento del coral y cuál es el arrecife más grande?",
+          "El aumento de la temperatura del mar hace que los corales expulsen sus algas simbióticas y se vuelvan blancos. El mayor sistema de arrecifes del mundo es la Gran Barrera de Coral, frente a Australia, con más de 2.300 km."
+        ],
+        [
+          "¿Existe un mar sin costa?",
+          "Sí, el mar de los Sargazos, en el Atlántico Norte. Está delimitado por corrientes marinas y no por tierra, y es el único mar sin línea de costa."
+        ]
+      ],
+      "title": "Quiz de los océanos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre el Pacífico, la acidificación oceánica, el blanqueamiento del coral, el mar de los Sargazos y la Gran Barrera de Coral."
+    },
+    "fr": {
+      "eyebrow": "Quiz nature",
+      "crumb": "Océans",
+      "h1": "Quiz sur les océans",
+      "intro": [
+        "L’océan est le plus grand système vivant de la planète, et il se comporte comme tel : il absorbe le dioxyde de carbone, produit de l’oxygène, déplace la chaleur dans un lent tapis roulant mondial et façonne les côtes de tous les continents. Ce quiz pose quinze questions sur ce système, de la taille du Pacifique et de la position de l’océan Indien entre l’Afrique et l’Australie aux coins plus salés et plus étranges de l’Atlantique.",
+        "Plusieurs questions portent sur la chimie et la biologie de l’eau de mer : l’acidification quand davantage de CO2 se dissout, le blanchissement des coraux quand la température monte, le phytoplancton qui produit environ la moitié de l’oxygène de la Terre et les dauphins, mammifères qui respirent l’air et non poissons. D’autres relèvent de la géographie : la Grande Barrière de corail, les deux océans de l’Afrique du Sud, la mer des Sargasses sans côte et l’embouchure de l’Amazone.",
+        "Chaque réponse s’accompagne d’une courte explication et le corrigé complet se trouve sous le quiz. Pas d’inscription, pas de chronomètre, pas de limite de tentatives : jouez une fois pour le score, puis une autre pour relier le tapis roulant mondial au récif et au littoral. Nul besoin d’un cours de biologie marine, seulement de curiosité pour l’eau qui couvre la plus grande partie de la planète."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions alternent entre la connaissance de la carte et celle des processus. L’une demande quel océan est le plus grand, une autre quel pays touche l’Atlantique et l’Indien, une troisième où se termine l’Amazone ; le quiz passe ensuite à la façon dont l’eau de mer change quand le CO2 s’y dissout et à la raison pour laquelle l’eau chaude fait expulser leurs algues aux coraux.",
+        "Un troisième fil est ce qui est moins familier : le phytoplancton comme source de près de la moitié de notre oxygène, la côte rocheuse comme écosystème intertidal et la mer des Sargasses, délimitée par des courants et non par la terre. Le quiz traite l’océan à la fois comme un lieu sur la carte et comme un système en pleine transformation."
+      ],
+      "covers": [
+        "Géographie : le Pacifique, le plus grand et le plus profond ; l’océan Indien entre l’Afrique et l’Australie ; l’Afrique du Sud entre l’Atlantique et l’Indien ; l’Amazone se jette dans l’Atlantique",
+        "Chimie : acidification par l’absorption de CO2 (environ 30 % du CO2 libéré), baisse du pH due à l’acide carbonique ; l’océan comme puits de carbone",
+        "Vie : le phytoplancton produit près de la moitié de l’oxygène de la Terre ; les dauphins sont des mammifères ; la Grande Barrière de corail dépasse 2 300 km",
+        "Changement : blanchissement des coraux par la hausse de la température de la mer ; la circulation thermohaline, entraînée par la température et la salinité",
+        "Littoraux et mers étranges : la côte rocheuse comme écosystème intertidal ; la mer des Sargasses, sans ligne de côte"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi les océans s’acidifient-ils ?",
+          "Parce que le CO2 dissous réagit avec l’eau de mer et forme de l’acide carbonique, ce qui fait baisser le pH. Les océans absorbent environ 30 % du CO2 libéré dans l’atmosphère, et ce carbone supplémentaire accentue l’acidification."
+        ],
+        [
+          "Quel est le plus grand océan et lequel se trouve entre l’Afrique et l’Australie ?",
+          "Le Pacifique est le plus grand et le plus profond : il couvre environ 63 millions de milles carrés, plus que toutes les terres émergées réunies. Entre la côte est de l’Afrique et la côte ouest de l’Australie se trouve l’océan Indien."
+        ],
+        [
+          "Qu’est-ce qui fait blanchir les coraux et quel est le plus grand récif ?",
+          "La hausse de la température de la mer pousse les coraux à expulser leurs algues symbiotiques, ce qui les blanchit. Le plus grand système de récifs du monde est la Grande Barrière de corail, au large de l’Australie, longue de plus de 2 300 km."
+        ],
+        [
+          "Existe-t-il une mer sans côte ?",
+          "Oui, la mer des Sargasses, dans l’Atlantique Nord. Elle est délimitée par des courants marins et non par la terre : c’est la seule mer sans ligne de côte."
+        ]
+      ],
+      "title": "Quiz sur les océans — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le Pacifique, l’acidification des océans, le blanchissement des coraux, la mer des Sargasses et la Grande Barrière de corail."
+    },
+    "zh": {
+      "eyebrow": "自然测验",
+      "crumb": "海洋",
+      "h1": "海洋测验",
+      "intro": [
+        "海洋是地球上最大的生命系统，它的运作也像一个系统：吸收二氧化碳、制造氧气、用一条缓慢的全球输送带搬运热量，并塑造着每一块大陆的海岸线。这份测验围绕这个系统提出十五个问题，从太平洋的面积、印度洋在非洲与澳大利亚之间的位置，到错落在大西洋里更咸、更奇特的角落。",
+        "有几道题考察海水的化学与生物：更多二氧化碳溶解带来的酸化、水温上升引发的珊瑚白化、制造地球约一半氧气的浮游植物，以及靠呼吸空气哺乳的哺乳动物——海豚，而不是鱼。另一些题考地理：大堡礁、南非的两大洋、没有海岸线的马尾藻海，以及亚马逊河的入海口。",
+        "每道答案都附简短解析，完整答案就在测验下方。无需注册、没有计时、不限重试——先玩一遍看分数，再玩一遍把全球输送带与礁石、海岸联系起来。你不需要海洋生物学的课程，只需要对覆盖地球大部分表面的水保持好奇。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在地图知识与过程知识之间交替：一道问哪个海洋最大，一道问哪个国家同时临大西洋与印度洋，一道问亚马逊河在哪里入海；随后测验转向二氧化碳溶解后海水如何变化，以及暖水为何让珊瑚排出藻类。",
+        "第三条线索是那些不太熟悉的事物：浮游植物制造了我们约一半的氧气，岩石海岸是潮间带生态系统，马尾藻海的边界是洋流而不是陆地。测验既把海洋当作地图上的地点，也把它当作一个正在变化的系统。"
+      ],
+      "covers": [
+        "地理：太平洋最大也最深；印度洋在非洲与澳大利亚之间；南非同时濒临大西洋与印度洋；亚马逊河注入大西洋",
+        "化学：吸收二氧化碳导致酸化（约占排放二氧化碳的 30%），碳酸使 pH 值下降；海洋作为碳汇",
+        "生命：浮游植物制造地球约一半的氧气；海豚是哺乳动物；大堡礁绵延 2300 多公里，是世界最大珊瑚礁系统",
+        "变化：海水升温导致珊瑚白化；由温度与盐度驱动的温盐环流",
+        "海岸与奇特的海洋：岩石海岸是潮间带生态系统；马尾藻海没有海岸线"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "海洋为什么会酸化？",
+          "溶解的二氧化碳与海水反应生成碳酸，使 pH 值下降。海洋吸收了排放到大气中的二氧化碳约 30%，这些额外的碳进一步加剧了酸化。"
+        ],
+        [
+          "最大的海洋是哪一个，哪一个位于非洲与澳大利亚之间？",
+          "太平洋是最大也最深的海洋，面积约 6300 万平方英里，超过所有陆地面积的总和。非洲东海岸与澳大利亚西海岸之间是印度洋。"
+        ],
+        [
+          "珊瑚白化是什么造成的，最大的珊瑚礁是哪一个？",
+          "海水温度上升使珊瑚排出共生藻类，因而变白。世界最大的珊瑚礁系统是澳大利亚近海的大堡礁，绵延 2300 多公里。"
+        ],
+        [
+          "真的有没岸线的海吗？",
+          "有，北大西洋的马尾藻海。它的边界是洋流而不是陆地，因而是唯一没有海岸线的海。"
+        ]
+      ],
+      "title": "海洋测验 — {n} 道题附答案",
+      "desc": "{n} 道海洋题：太平洋、海洋酸化、珊瑚白化、马尾藻海、浮游植物与大堡礁，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "ネイチャークイズ",
+      "crumb": "海洋",
+      "h1": "海のクイズ",
+      "intro": [
+        "海は地球上で最大の生命システムであり、そのように振る舞います。二酸化炭素を吸収し、酸素を作り、ゆっくりとした地球規模のベルトで熱を運び、すべての大陸の海岸線を形づくります。このクイズはそのシステムについて15問を出します。太平洋の広さ、アフリカとオーストラリアの間にあるインド洋の位置から、大西洋のより塩辛く奇妙な隅々まで。",
+        "いくつかの問題は海水の化学と生物を確かめます。二酸化炭素が溶けることで進む酸性化、水温上昇によるサンゴの白化、地球の酸素の約半分を作る植物プランクトン、そして魚ではなく空気で呼吸する哺乳類であるイルカです。ほかは地理です。グレートバリアリーフ、南アフリカの二つの海、海岸線を持たないサルガッソー海、アマゾン川の河口。",
+        "すべての解答に短い解説が付き、完全な解答一覧はクイズの下にあります。登録不要、タイマーなし、挑戦回数の制限もありません。まず一度解いて点数を見て、もう一度解いて地球規模のベルトをサンゴ礁や海岸と結びつけてください。海洋生物学の講義は要りません。地球の大部分を覆う水への好奇心だけで十分です。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は地図の知識と過程の知識を交互に問います。どの海が最大かを尋ね、大西洋とインド洋の両方に接する国を尋ね、アマゾン川がどこで終わるかを尋ねたあと、二酸化炭素が溶けたときに海水がどう変わるのか、なぜ暖かい水がサンゴに藻類を排出させるのかへ進みます。",
+        "第三の軸は馴染みの薄いものです。私たちの酸素の約半分を作る植物プランクトン、潮間帯の生態系である岩礁海岸、そして陸地ではなく海流に囲まれたサルガッソー海。クイズは海を地図上の場所としても、変化し続けるシステムとしても扱います。"
+      ],
+      "covers": [
+        "地理：最大かつ最深の太平洋、アフリカとオーストラリアの間のインド洋、大西洋とインド洋に面する南アフリカ、大西洋に注ぐアマゾン川",
+        "化学：二酸化炭素の吸収による酸性化（放出された二酸化炭素の約30%）、炭酸によるpHの低下、炭素吸収源としての海",
+        "生命：植物プランクトンが地球の酸素の約半分を生産、イルカは哺乳類、全長2,300km超のグレートバリアリーフ",
+        "変化：水温上昇によるサンゴの白化、水温と塩分で駆動される熱塩循環",
+        "海岸と不思議な海：潮間帯の生態系である岩礁海岸、海岸線を持たないサルガッソー海"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "海はなぜ酸性化するのですか？",
+          "溶けた二酸化炭素が海水と反応して炭酸をつくり、pHを下げるからです。海は大気に放出された二酸化炭素の約30%を吸収しており、その余分な炭素が酸性化を強めます。"
+        ],
+        [
+          "最大の海はどれで、アフリカとオーストラリアの間にあるのはどの海ですか？",
+          "太平洋が最大かつ最深で、約6,300万平方マイルを覆い、全陸地を合わせた面積より広いです。アフリカ東岸とオーストラリア西岸の間にあるのはインド洋です。"
+        ],
+        [
+          "サンゴの白化を起こすものは何で、最大のサンゴ礁はどれですか？",
+          "水温の上昇により、サンゴが共生藻類を排出して白くなるのが白化です。世界最大のサンゴ礁システムはオーストラリア沖のグレートバリアリーフで、2,300km以上にわたって続きます。"
+        ],
+        [
+          "海岸線のない海は本当にありますか？",
+          "あります。北大西洋のサルガッソー海です。陸地ではなく海流によって囲まれているため、海岸線を持たない唯一の海とされています。"
+        ]
+      ],
+      "title": "海のクイズ — {n}問・解答付き",
+      "desc": "太平洋、海洋酸性化、サンゴの白化、サルガッソー海、植物プランクトン、グレートバリアリーフなど{n}問の海クイズ。すべて解説付き。"
+    }
+  }
+}

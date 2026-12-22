@@ -1,0 +1,263 @@
+{
+  "slug": "islam",
+  "copy": {
+    "en": {
+      "eyebrow": "Religion quiz",
+      "crumb": "Islam",
+      "h1": "Islam Quiz",
+      "intro": [
+        "Islam is built on practices as much as on beliefs, and this quiz asks about both. You will meet Ramadan, the ninth month of the Islamic lunar calendar, when Muslims fast from dawn to sunset; the Hajj, the pilgrimage to Mecca that every Muslim who is able is expected to make at least once; and the Quran, the book revered as a revelation from God. Fifteen questions, each with a clear answer.",
+        "Some questions test names, others test meaning. You will match Eid al-Fitr to the end of Ramadan and Eid al-Adha to the story of Ibrahim (Abraham), willing to sacrifice his son before a ram was provided instead. Elsewhere the quiz asks about the Five Pillars — Shahada, Salat, Zakat, Sawm and Hajj — and about Tawhid, the absolute oneness of God. One question travels to the Mevlevi Order, whose sema is known as the whirling dervishes.",
+        "There is no account to create and no timer running, so you can think each question through. Every answer comes with a short explanation, and the full answer key sits below the game if you want to check a point or settle an argument. Replay as often as you like: the point is not the score but remembering which observance belongs to which month, and why."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between calendar, book and daily practice. They ask when the Islamic lunar year begins, what Muslims hold about God, and how a month of fasting is framed — from the pre-dawn meal that starts the day to the festival that closes the month.",
+        "Several questions approach the same idea from two directions, a term and its definition, so Ramadan, the Hajj and Tawhid are each tested both as a name and as a meaning. One final question steps outside the mosque into a Sufi tradition of music and spinning."
+      ],
+      "covers": [
+        "Ramadan, the ninth month, and Sahur, the meal eaten before sunrise",
+        "Eid al-Fitr as the close of Ramadan and Eid al-Adha as Ibrahim's test of faith",
+        "The Hajj to Mecca and its place among the Five Pillars — Shahada, Salat, Zakat, Sawm, Hajj",
+        "The Quran and Muharram, the start of the Islamic lunar year",
+        "Tawhid, the oneness of God, and the Mevlevi sema of the whirling dervishes"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about Ramadan?",
+          "No. Ramadan appears in several questions, but the quiz also covers Eid al-Fitr and Eid al-Adha, the Hajj to Mecca, the Quran, the month of Muharram, the Five Pillars, the concept of Tawhid and the Mevlevi Sufi tradition. The aim is a rounded picture of practice and belief, not a single holiday."
+        ],
+        [
+          "Do I need to know Arabic terms?",
+          "No. Terms such as Sahur, Tawhid or Muharram are explained by the question itself — Sahur as the meal before sunrise, Tawhid as the oneness of God — so you can reason your way to the answer even if the word is new to you."
+        ],
+        [
+          "What are the Five Pillars mentioned in the quiz?",
+          "Shahada (the declaration of faith), Salat (prayer), Zakat (almsgiving), Sawm (fasting) and Hajj (the pilgrimage to Mecca). The quiz asks which religion observes them and which of them is itself a pilgrimage."
+        ],
+        [
+          "Can I retake the quiz?",
+          "Yes, as often as you like and with no account needed. Every answer is explained, and the answer key below the game shows the correct option so you can review the ones you missed."
+        ]
+      ],
+      "title": "Islam Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on Islam: Ramadan, Eid al-Fitr, Eid al-Adha, the Hajj to Mecca, the Quran and the Five Pillars. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Religionsquiz",
+      "crumb": "Islam",
+      "h1": "Islam-Quiz",
+      "intro": [
+        "Der Islam besteht ebenso sehr aus gelebter Praxis wie aus Glaubenssätzen, und dieses Quiz fragt nach beidem. Begegnen werden Ihnen der Ramadan, der neunte Monat des islamischen Mondkalenders, in dem Musliminnen und Muslime von der Morgendämmerung bis zum Sonnenuntergang fasten; die Haddsch, die Pilgerfahrt nach Mekka, zu der jeder Muslim, der dazu imstande ist, mindestens einmal im Leben verpflichtet ist; und der Koran, das Buch, das als Offenbarung Gottes gilt. Fünfzehn Fragen, jede mit klarer Antwort.",
+        "Manche Fragen prüfen Namen, andere die Bedeutung. Sie ordnen Eid al-Fitr dem Ende des Ramadan zu und Eid al-Adha der Geschichte Ibrahims (Abraham), der bereit war, seinen Sohn zu opfern, bevor stattdessen ein Widder kam. An anderer Stelle geht es um die fünf Säulen — Shahada, Salat, Zakat, Sawm und Hajj — und um Tawhid, die absolute Einheit Gottes. Eine Frage führt zum Mevlevi-Orden, dessen Sema als Tanz der Derwische bekannt ist.",
+        "Kein Konto, keine laufende Uhr — Sie können jede Frage in Ruhe durchdenken. Zu jeder Antwort gibt es eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel, falls Sie etwas nachprüfen möchten. Spielen Sie so oft Sie wollen: Es geht nicht um die Punktzahl, sondern darum, sich zu merken, welche Übung zu welchem Monat gehört — und warum."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wechseln zwischen Kalender, Buch und täglicher Praxis. Gefragt wird, wann das islamische Mondjahr beginnt, was Muslims über Gott glauben und wie ein Fastenmonat gerahmt ist — von der Mahlzeit vor Sonnenaufgang bis zum Fest, das den Monat beschließt.",
+        "Mehrere Fragen nähern sich derselben Idee aus zwei Richtungen, dem Begriff und seiner Definition, sodass Ramadan, Haddsch und Tawhid jeweils als Name und als Bedeutung geprüft werden. Eine letzte Frage führt hinaus aus der Moschee in eine sufische Tradition von Musik und Drehung."
+      ],
+      "covers": [
+        "Ramadan, der neunte Monat, und Sahur, die Mahlzeit vor Sonnenaufgang",
+        "Eid al-Fitr als Ende des Ramadan und Eid al-Adha als Glaubensprüfung Ibrahims",
+        "Die Haddsch nach Mekka und ihr Platz unter den fünf Säulen — Shahada, Salat, Zakat, Sawm, Hajj",
+        "Der Koran und Muharram, der Beginn des islamischen Mondjahres",
+        "Tawhid, die Einheit Gottes, und das Sema der tanzenden Derwische"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es in diesem Quiz nur um den Ramadan?",
+          "Nein. Der Ramadan kommt in mehreren Fragen vor, doch behandelt werden auch Eid al-Fitr und Eid al-Adha, die Haddsch nach Mekka, der Koran, der Monat Muharram, die fünf Säulen, der Begriff Tawhid und die mevlevitische Sufi-Tradition. Es geht um ein vollständiges Bild von Praxis und Glauben, nicht um ein einziges Fest."
+        ],
+        [
+          "Muss ich arabische Begriffe kennen?",
+          "Nein. Begriffe wie Sahur, Tawhid oder Muharram werden in der Frage selbst erklärt — Sahur als Mahlzeit vor Sonnenaufgang, Tawhid als Einheit Gottes —, sodass Sie die Antwort auch dann ableiten können, wenn Ihnen das Wort neu ist."
+        ],
+        [
+          "Welche sind die im Quiz genannten fünf Säulen?",
+          "Shahada (Glaubensbekenntnis), Salat (Gebet), Zakat (Almosen), Sawm (Fasten) und Hajj (Pilgerfahrt nach Mekka). Das Quiz fragt, welche Religion sie befolgt und welche von ihnen selbst eine Pilgerreise ist."
+        ],
+        [
+          "Kann ich das Quiz wiederholen?",
+          "Ja, so oft Sie möchten und ohne Konto. Jede Antwort wird erklärt, und der Lösungsschlüssel unter dem Spiel zeigt die richtige Option, damit Sie Ihre Fehler nachschauen können."
+        ]
+      ],
+      "title": "Islam-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zum Islam: Ramadan, Eid al-Fitr, Eid al-Adha, die Haddsch nach Mekka, der Koran und die fünf Säulen. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de religión",
+      "crumb": "Islam",
+      "h1": "Quiz sobre el islam",
+      "intro": [
+        "El islam se sostiene tanto en prácticas como en creencias, y este quiz pregunta por ambas. Aparecerán el Ramadán, noveno mes del calendario lunar islámico, cuando los musulmanes ayunan desde el alba hasta el atardecer; la peregrinación a La Meca, que todo musulmán que pueda debe realizar al menos una vez en la vida; y el Corán, el libro que se considera una revelación de Dios. Quince preguntas, cada una con una respuesta clara.",
+        "Algunas preguntas van por el nombre y otras por el sentido. Asociarás el Eid al-Fitr con el final del Ramadán y el Eid al-Adha con la historia de Ibrahim (Abraham), dispuesto a sacrificar a su hijo antes de que se ofreciera un carnero en su lugar. También se pregunta por los cinco pilares —Shahada, Salat, Zakat, Sawm y Hajj— y por el Tawhid, la unicidad absoluta de Dios. Una pregunta lleva hasta la orden Mevlevi, cuyo sema se conoce como los derviches giróvagos.",
+        "No hay que crear cuenta ni corre el reloj, así que puedes pensar cada pregunta con calma. Cada respuesta trae una explicación breve y el solucionario completo está bajo el juego por si quieres comprobar un dato. Repite las veces que quieras: lo importante no es la puntuación, sino recordar qué práctica pertenece a qué mes y por qué."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se mueven entre el calendario, el libro y la práctica diaria. Preguntan cuándo empieza el año lunar islámico, qué sostienen los musulmanes sobre Dios y cómo se enmarca un mes de ayuno: desde la comida anterior al amanecer hasta la fiesta que cierra el mes.",
+        "Varias preguntas abordan la misma idea desde dos ángulos, el término y su definición, de modo que el Ramadán, el Hajj y el Tawhid se examinan como nombre y como significado. Una última pregunta sale de la mezquita hacia una tradición sufí de música y giro."
+      ],
+      "covers": [
+        "El Ramadán, el noveno mes, y el sahur, la comida anterior al amanecer",
+        "El Eid al-Fitr como final del Ramadán y el Eid al-Adha como prueba de fe de Ibrahim",
+        "La peregrinación a La Meca y su lugar entre los cinco pilares: Shahada, Salat, Zakat, Sawm y Hajj",
+        "El Corán y Muharram, el comienzo del año lunar islámico",
+        "El Tawhid, la unicidad de Dios, y el sema de los derviches Mevlevi"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Este quiz trata solo del Ramadán?",
+          "No. El Ramadán aparece en varias preguntas, pero también se abordan el Eid al-Fitr y el Eid al-Adha, la peregrinación a La Meca, el Corán, el mes de Muharram, los cinco pilares, el concepto de Tawhid y la tradición sufí Mevlevi. La idea es ofrecer una visión completa de prácticas y creencias, no de una sola fiesta."
+        ],
+        [
+          "¿Necesito saber términos en árabe?",
+          "No. Términos como sahur, Tawhid o Muharram vienen explicados en la propia pregunta —el sahur como la comida anterior al amanecer, el Tawhid como la unicidad de Dios—, así que puedes deducir la respuesta aunque la palabra sea nueva para ti."
+        ],
+        [
+          "¿Cuáles son los cinco pilares que menciona el quiz?",
+          "Shahada (profesión de fe), Salat (oración), Zakat (limosna), Sawm (ayuno) y Hajj (peregrinación a La Meca). El quiz pregunta qué religión los observa y cuál de ellos es en sí mismo una peregrinación."
+        ],
+        [
+          "¿Puedo repetir el quiz?",
+          "Sí, tantas veces como quieras y sin crear cuenta. Cada respuesta está explicada y el solucionario que aparece bajo el juego muestra la opción correcta para que repases los fallos."
+        ]
+      ],
+      "title": "Quiz sobre el islam — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre el islam: Ramadán, Eid al-Fitr, Eid al-Adha, la peregrinación a La Meca, el Corán y los cinco pilares. Cada respuesta, explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz religion",
+      "crumb": "Islam",
+      "h1": "Quiz sur l'islam",
+      "intro": [
+        "L'islam repose autant sur des pratiques que sur des croyances, et ce quiz interroge les deux. Vous y croiserez le ramadan, neuvième mois du calendrier lunaire musulman, où les fidèles jeûnent de l'aube au coucher du soleil ; le hajj, le pèlerinage à La Mecque que tout musulman en capacité doit accomplir au moins une fois ; et le Coran, livre tenu pour une révélation de Dieu. Quinze questions, chacune avec une réponse claire.",
+        "Certaines questions portent sur les noms, d'autres sur le sens. Vous relierez l'Eid al-Fitr à la fin du ramadan et l'Eid al-Adha au récit d'Ibrahim (Abraham), prêt à sacrifier son fils avant qu'un bélier ne soit offert à sa place. Ailleurs, le quiz porte sur les cinq piliers — Shahada, Salat, Zakat, Sawm et Hajj — et sur le tawhid, l'unicité absolue de Dieu. Une question mène à l'ordre Mevlevi, dont le sema est connu comme celui des derviches tourneurs.",
+        "Aucun compte à créer, aucun chronomètre : chaque question mérite d'être réfléchie. Chaque réponse s'accompagne d'une courte explication, et le corrigé complet se trouve sous le jeu si vous voulez vérifier un point. Rejouez autant que vous voulez : le but n'est pas le score, mais de retenir quelle pratique appartient à quel mois, et pourquoi."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions passent du calendrier au livre et à la pratique quotidienne. Elles demandent quand commence l'année lunaire musulmane, ce que les musulmans croient de Dieu et comment un mois de jeûne est encadré — du repas d'avant l'aube à la fête qui clôt le mois.",
+        "Plusieurs questions abordent la même idée sous deux angles, le terme et sa définition : le ramadan, le hajj et le tawhid sont ainsi testés comme nom et comme sens. Une dernière question quitte la mosquée pour une tradition soufie de musique et de rotation."
+      ],
+      "covers": [
+        "Le ramadan, neuvième mois, et le sahur, le repas pris avant l'aube",
+        "L'Eid al-Fitr comme fin du ramadan et l'Eid al-Adha comme épreuve de foi d'Ibrahim",
+        "Le pèlerinage à La Mecque et sa place parmi les cinq piliers : Shahada, Salat, Zakat, Sawm, Hajj",
+        "Le Coran et Muharram, le début de l'année lunaire musulmane",
+        "Le tawhid, l'unicité de Dieu, et le sema des derviches Mevlevi"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz porte-t-il uniquement sur le ramadan ?",
+          "Non. Le ramadan revient dans plusieurs questions, mais le quiz aborde aussi l'Eid al-Fitr et l'Eid al-Adha, le pèlerinage à La Mecque, le Coran, le mois de Muharram, les cinq piliers, la notion de tawhid et la tradition soufie Mevlevi. L'objectif est de donner une vue complète des pratiques et des croyances, pas d'une seule fête."
+        ],
+        [
+          "Faut-il connaître des termes arabes ?",
+          "Non. Des mots comme sahur, tawhid ou Muharram sont expliqués dans la question elle-même — le sahur comme le repas d'avant l'aube, le tawhid comme l'unicité de Dieu —, de sorte que vous pouvez trouver la réponse même si le terme vous est inconnu."
+        ],
+        [
+          "Quels sont les cinq piliers évoqués par le quiz ?",
+          "La shahada (profession de foi), la salat (prière), la zakat (aumône), le sawm (jeûne) et le hajj (pèlerinage à La Mecque). Le quiz demande quelle religion les observe et lequel d'entre eux est un pèlerinage."
+        ],
+        [
+          "Puis-je refaire le quiz ?",
+          "Oui, autant de fois que vous le souhaitez et sans créer de compte. Chaque réponse est expliquée et le corrigé sous le jeu indique la bonne option pour revoir vos erreurs."
+        ]
+      ],
+      "title": "Quiz sur l'islam — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur l'islam : ramadan, Eid al-Fitr, Eid al-Adha, pèlerinage à La Mecque, Coran et cinq piliers. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "宗教测验",
+      "crumb": "伊斯兰教",
+      "h1": "伊斯兰教测验",
+      "intro": [
+        "伊斯兰教既是一套信仰，也是一套身体力行的功课，这份测验两者都问。你会遇到斋月——伊斯兰教历九月，穆斯林在这个月从黎明到日落封斋；朝觐——每个力所能及的穆斯林一生至少应去麦加一次；还有《古兰经》——被视为真主启示的经典。十五道题，每题都有清楚的答案。",
+        "有些题考名称，有些题考含义。你要把开斋节对上斋月的结束，把宰牲节对上易卜拉欣（亚伯拉罕）的故事——他甘愿献出自己的儿子，后来真主让他以一头公羊代替。另有题目问五功——念、礼、课、斋、朝——以及认主独一（Tawhid）的信念，还有日出前的那顿饭“封斋饭”（Sahur）。最后一道题走出清真寺，来到梅夫列维教团，他们的旋转舞仪式被称为“旋转托钵僧”。",
+        "无需注册账号，也没有计时器，每道题都可以慢慢想。每题都附简短解析，完整答案就在下方，想核对哪一点都行。想玩几次就玩几次：重要的不是分数，而是记住哪项功课属于哪个月，以及为什么。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在历法、经典与日常功课之间穿行：伊斯兰教历的新年从哪一天开始，穆斯林如何看待真主，一个斋月如何从日出前的那顿饭一直铺展到月底的节日。",
+        "有几道题从两个角度考同一个概念——名称与定义——于是斋月、朝觐与认主独一都各被考了两次：一次当名词，一次当含义。最后一道题离开清真寺，走进以音乐与旋转为特色的苏菲传统。"
+      ],
+      "covers": [
+        "斋月——伊斯兰教历第九月，以及日出前的封斋饭（Sahur）",
+        "开斋节标志斋月结束；宰牲节纪念易卜拉欣的信仰考验",
+        "麦加朝觐，以及它在五功中的位置：念、礼、课、斋、朝",
+        "《古兰经》与穆哈兰姆月——伊斯兰教历新年的开端",
+        "认主独一（Tawhid）与梅夫列维教团的旋转舞仪式"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只考斋月吗？",
+          "不是。斋月出现在好几道题里，但测验也涉及开斋节与宰牲节、麦加朝觐、《古兰经》、穆哈兰姆月、五功、认主独一的概念，以及梅夫列维苏菲教团。目的是呈现伊斯兰教功课与信仰的整体面貌，而不是某一个节日。"
+        ],
+        [
+          "我需要懂阿拉伯语词汇吗？",
+          "不需要。像 Sahur、Tawhid、Muharram 这样的词，题目本身就作了解释——Sahur 是日出前的那顿饭，Tawhid 指真主的独一——即使第一次见到这个词，你也能推出答案。"
+        ],
+        [
+          "测验提到的五功是哪五项？",
+          "念（Shahada，作证词）、礼（Salat，礼拜）、课（Zakat，天课）、斋（Sawm，斋戒）、朝（Hajj，朝觐麦加）。测验会问哪种宗教奉行这五项，以及其中哪一项本身就是朝觐。"
+        ],
+        [
+          "可以重复做吗？",
+          "可以，想做几次都行，也不用注册。每题都有解析，游戏下方的完整答案会给出正确选项，方便你回看错题。"
+        ]
+      ],
+      "title": "伊斯兰教测验 — {n} 道题附答案",
+      "desc": "{n} 道伊斯兰教题：斋月、开斋节、宰牲节、麦加朝觐、《古兰经》与五功，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "宗教クイズ",
+      "crumb": "イスラム教",
+      "h1": "イスラム教クイズ",
+      "intro": [
+        "イスラム教は信仰であると同時に、日々の行いの体系でもあります。このクイズはその両方を問います。イスラム暦の第九月で、ムスリムが夜明けから日没まで断食するラマダン。能力のあるムスリムが生涯に一度は行うべきメッカへの巡礼ハッジ。そして神の啓示と信じられるクルアーン。十五の問いに、それぞれ明確な答えがあります。",
+        "名前を問う問題もあれば、意味を問う問題もあります。イード・アル・フィトルはラマダンの終わりに、イード・アル・アドハーはイブラーヒーム（アブラハム）の物語に結びつけます。息子を捧げようとした彼の代わりに雄羊が与えられた、あの話です。五行（シャハーダ、サラート、ザカート、サウム、ハッジ）や、神の絶対的な唯一性を説くタウヒードを問う問題もあります。メヴレヴィー教団のセマー（旋回舞踏）を尋ねる一問もあるのです。",
+        "アカウント不要、タイマーなし。一問ずつ落ち着いて考えられます。どの解答にも短い解説がつき、完全な解答一覧はゲームの下にあります。何度でも遊んでください。大切なのは得点ではなく、どの行いがどの月に属するのか、なぜなのかを覚えることです。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は暦、聖典、日々の行いの間を行き来します。イスラム暦の年始はいつか、ムスリムは神をどう捉えるか、断食の月が夜明け前の食事から月末の祭りまでどう挟まれているかを尋ねます。",
+        "同じ観念を二つの角度から問う問題もいくつかあります。名称と定義です。ラマダン、ハッジ、タウヒードは、どれも名前としても意味としても試されます。最後の一問はモスクを離れ、音楽と旋回のスーフィー伝統へと向かいます。"
+      ],
+      "covers": [
+        "ラマダン（第九月）と、夜明け前の食事サフール",
+        "ラマダンの終わりを告げるイード・アル・フィトル、イブラーヒームの信仰の試練を記念するイード・アル・アドハー",
+        "メッカへの巡礼ハッジと、五行（シャハーダ、サラート、ザカート、サウム、ハッジ）の中での位置",
+        "クルアーンと、イスラム暦の年始ムハッラム",
+        "神の唯一性タウヒードと、メヴレヴィー教団のセマー"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ラマダンだけを扱うクイズですか？",
+          "いいえ。ラマダンは複数の問題に登場しますが、イード・アル・フィトルとイード・アル・アドハー、メッカへの巡礼、クルアーン、ムハッラム月、五行、タウヒードの概念、メヴレヴィー教団のスーフィー伝統も扱います。一つの祭りではなく、行いと信仰の全体像を伝えるのが狙いです。"
+        ],
+        [
+          "アラビア語の用語を知っている必要がありますか？",
+          "いいえ。サフール、タウヒード、ムハッラムといった語は問題文中で説明されています。サフールは夜明け前の食事、タウヒードは神の唯一性として示されるので、初めて見る語でも答えを導けます。"
+        ],
+        [
+          "クイズに出てくる五行とは何ですか？",
+          "シャハーダ（信仰告白）、サラート（礼拝）、ザカート（喜捨）、サウム（断食）、ハッジ（メッカ巡礼）です。クイズは、どの宗教がそれらを守るのか、そのうちどれが巡礼なのかを尋ねます。"
+        ],
+        [
+          "何度でも挑戦できますか？",
+          "はい。アカウント不要で、何度でも遊べます。すべての解答に解説がつき、ゲームの下の解答一覧に正しい選択肢が示されるので、間違えた問題を見直せます。"
+        ]
+      ],
+      "title": "イスラム教クイズ — {n}問・解答付き",
+      "desc": "ラマダン、イード・アル・フィトル、イード・アル・アドハー、メッカへの巡礼、クルアーン、五行など{n}問。すべて解説つき。"
+    }
+  }
+}

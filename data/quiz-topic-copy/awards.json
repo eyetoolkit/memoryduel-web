@@ -1,0 +1,263 @@
+{
+  "slug": "awards",
+  "copy": {
+    "en": {
+      "eyebrow": "Prizes and awards quiz",
+      "crumb": "Awards",
+      "h1": "Awards Quiz",
+      "intro": [
+        "Prizes are a shortcut to a century of argument about who deserved what. This quiz follows that argument from the Oscar to the Palme d'Or, from a gold medal to a Nobel: the first animated feature to win, the first woman to take a Nobel, the first non-English film to win Best Picture, the actor with four statuettes on the shelf. Fifteen questions on who won what, and occasionally on who should have.",
+        "The answers travel between film, sport and science. Shrek takes the first Best Animated Feature Oscar in 2002; Parasite, directed by Bong Joon-ho, wins the Palme d'Or in 2019 and then Best Picture in 2020; Marie Curie is the first woman to win a Nobel, in Physics and later in Chemistry. Along the way you meet the Jules Rimet Trophy, the gold medal of a major competition, and the nickname everyone uses for the Academy Awards.",
+        "Each answer carries a short explanation and the full key is printed below the game. No account, no timer, no limit on repeats: play once for the score, then again for the names you were unsure of — Helen Mirren as Elizabeth II, Halle Berry, Marlon Brando, Anthony Hopkins, Katharine Hepburn. Several of these people are asked about from two directions, sometimes the film and sometimes the performance inside it."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The set is built around firsts and records: the first animated feature to win an Oscar, the first woman with a Nobel, the first non-English Best Picture, the most acting Oscars. Those are the facts that get repeated at dinner tables, so the questions test whether you can attach the right name and the right year to each one.",
+        "Film takes up about half the quiz, but the rest deliberately steps outside the cinema: a football trophy, an Olympic-style medal, a scientist with two Nobels. Several items overlap, so the same title can be asked once as a director's film, once as a record-breaker and once as a prize winner."
+      ],
+      "covers": [
+        "Oscar milestones: Shrek as the first Best Animated Feature in 2002, Parasite as Best Picture in 2020, Katharine Hepburn's four acting Oscars",
+        "Best Picture and its leading roles: Forrest Gump (1994), Marlon Brando in The Godfather, Anthony Hopkins in The Silence of the Lambs",
+        "Acting prizes and nominations: Halle Berry in Monster's Ball, Helen Mirren in The Queen, Adam Driver's two 2020 nominations",
+        "Prizes beyond film: Marie Curie's Nobel Prizes, the Jules Rimet Trophy, and the gold medal of a major competition",
+        "The ceremony itself: the 'Oscars' nickname, Bong Joon-ho, and Parasite's Palme d'Or-to-Best-Picture double"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Does this quiz only cover the Oscars?",
+          "No. The Academy Awards dominate, but the set also includes the Palme d'Or at Cannes, the Nobel Prize, the FIFA World Cup trophy and the medal colours of major international sport. Shrek, Parasite, Marie Curie and the Jules Rimet Trophy all sit in the same quiz on purpose."
+        ],
+        [
+          "Why is the Jules Rimet Trophy the answer about the World Cup?",
+          "Because the question asks about the original trophy rather than the one used today. The Jules Rimet Trophy was the cup awarded from 1930 to 1970; the current FIFA World Cup trophy is a different object. The question and its explanation make that distinction clear."
+        ],
+        [
+          "Why does Parasite appear so many times?",
+          "Because it is the rare film that won on several fronts: Bong Joon-ho directed it, it took the Palme d'Or at Cannes in 2019, and it became the first non-English-language film to win the Academy Award for Best Picture in 2020. The quiz comes at it from the director, the award and the double."
+        ],
+        [
+          "Which record does Katharine Hepburn hold?",
+          "She has won more Academy Awards for acting than anyone else, four in total. The question lists her as the record holder for acting Oscars, which is why her name keeps appearing whenever the quiz asks about Academy history."
+        ]
+      ],
+      "title": "Awards Quiz — {n} Questions with Answers",
+      "desc": "An {n}-question quiz on awards: Oscar firsts, Best Picture winners, Nobel firsts, the Jules Rimet Trophy and gold medals. Answers explained."
+    },
+    "de": {
+      "eyebrow": "Preis-Quiz",
+      "crumb": "Auszeichnungen",
+      "h1": "Quiz über Auszeichnungen",
+      "intro": [
+        "Preise sind eine Abkürzung zu einem Jahrhundert Streit darüber, wer was verdient hätte. Dieses Quiz folgt diesem Streit vom Oscar zur Goldenen Palme, von der Goldmedaille zum Nobelpreis: der erste Animationsfilm, der gewann, die erste Frau mit einem Nobelpreis, der erste nicht-englischsprachige Film mit dem Preis für den besten Film, der Schauspieler mit vier Statuetten im Regal. Fünfzehn Fragen dazu, wer was gewann — und gelegentlich, wer es verdient hätte.",
+        "Die Antworten pendeln zwischen Film, Sport und Wissenschaft. Shrek holt 2002 den ersten Oscar für den besten Animationsfilm; Parasite unter der Regie von Bong Joon-ho gewinnt 2019 die Goldene Palme und 2020 den Preis für den besten Film; Marie Curie ist die erste Frau mit einem Nobelpreis, erst in Physik, später in Chemie. Nebenbei begegnen Ihnen der Jules-Rimet-Pokal, die Goldmedaille eines großen Wettbewerbs und der Spitzname, den alle für die Academy Awards benutzen.",
+        "Jede Antwort hat eine kurze Erklärung, und der vollständige Schlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung: einmal spielen für den Punktestand, noch einmal für die Namen, bei denen Sie unsicher waren — Helen Mirren als Elisabeth II., Halle Berry, Marlon Brando, Anthony Hopkins, Katharine Hepburn. Mehrere dieser Namen werden aus zwei Richtungen gefragt, einmal über den Film und einmal über die Rolle darin."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Der Satz dreht sich um Premieren und Rekorde: der erste Animationsfilm mit Oscar, die erste Frau mit Nobelpreis, der erste nicht-englischsprachige Preis für den besten Film, die meisten Schauspiel-Oscars. Das sind die Fakten, die man bei Tisch weitererzählt; die Fragen prüfen, ob Sie zu jedem den richtigen Namen und das richtige Jahr zur Hand haben.",
+        "Der Film nimmt etwa die Hälfte ein, doch der Rest geht bewusst vor die Kinotür: ein Fußballpokal, eine Medaille großen Formats, eine Wissenschaftlerin mit zwei Nobelpreisen. Mehrere Punkte überschneiden sich, sodass ein Titel einmal als Regiearbeit, einmal als Rekord und einmal als Preisgewinner gefragt werden kann."
+      ],
+      "covers": [
+        "Oscar-Meilensteine: Shrek als erster bester Animationsfilm 2002, Parasite als bester Film 2020, Katharine Hepburns vier Darsteller-Oscars",
+        "Bester Film und seine Hauptrollen: Forrest Gump (1994), Marlon Brando in Der Pate, Anthony Hopkins in Das Schweigen der Lämmer",
+        "Darstellerpreise und Nominierungen: Halle Berry in Monster's Ball, Helen Mirren in The Queen, Adam Drivers zwei Nominierungen 2020",
+        "Preise außerhalb des Films: Marie Curies Nobelpreise, der Jules-Rimet-Pokal und die Goldmedaille eines großen Wettbewerbs",
+        "Die Zeremonie selbst: der Spitzname „Oscars“, Bong Joon-ho und Parasites Doppelschlag von der Goldenen Palme zum besten Film"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es hier nur um die Oscars?",
+          "Nein. Die Academy Awards stehen im Mittelpunkt, aber der Satz enthält auch die Goldene Palme von Cannes, den Nobelpreis, den FIFA-Weltmeisterpokal und die Medaillenfarben im großen Sport. Shrek, Parasite, Marie Curie und der Jules-Rimet-Pokal sitzen mit Absicht im selben Quiz."
+        ],
+        [
+          "Warum ist der Jules-Rimet-Pokal die Antwort zur Weltmeisterschaft?",
+          "Weil die Frage nach der ursprünglichen Trophäe fragt und nicht nach der heute verwendeten. Der Jules-Rimet-Pokal wurde von 1930 bis 1970 vergeben; der aktuelle FIFA-Weltmeisterschaftspokal ist ein anderes Objekt. Frage und Erklärung machen diesen Unterschied ausdrücklich."
+        ],
+        [
+          "Warum kommt Parasite so oft vor?",
+          "Weil der Film selten an mehreren Fronten gleichzeitig gewann: Bong Joon-ho führte Regie, 2019 gab es die Goldene Palme in Cannes, 2020 wurde er als erster nicht-englischsprachiger Film mit dem Oscar für den besten Film ausgezeichnet. Das Quiz nähert sich über den Regisseur, den Preis und das Doppel."
+        ],
+        [
+          "Welchen Rekord hält Katharine Hepburn?",
+          "Sie hat mehr Oscars für darstellerische Leistungen gewonnen als jede andere Person, insgesamt vier. Die Frage führt sie als Rekordhalterin bei den Schauspiel-Oscars, deshalb taucht ihr Name immer wieder auf, sobald das Quiz nach der Oscar-Geschichte fragt."
+        ]
+      ],
+      "title": "Quiz über Auszeichnungen — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Preisen: Oscar-Premieren, beste Filme, Nobelpreis-Premieren, Jules-Rimet-Pokal und Goldmedaillen. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de premios",
+      "crumb": "Premios",
+      "h1": "Quiz sobre premios",
+      "intro": [
+        "Los premios son un atajo hacia un siglo de discusión sobre quién merecía qué. Este quiz sigue esa discusión del Óscar a la Palma de Oro, de la medalla de oro al Nobel: la primera película animada en ganar, la primera mujer con un Nobel, la primera película en otro idioma en llevarse el premio a mejor película, el actor con cuatro estatuillas en la estantería. Quince preguntas sobre quién ganó qué y, de vez en cuando, sobre quién lo merecía.",
+        "Las respuestas van del cine a la ciencia pasando por el deporte. Shrek se lleva en 2002 el primer Óscar a mejor película animada; Parasite, dirigida por Bong Joon-ho, gana la Palma de Oro en 2019 y luego el Óscar a mejor película en 2020; Marie Curie es la primera mujer con un Nobel, primero en Física y después en Química. Por el camino aparecen el trofeo Jules Rimet, la medalla de oro de una gran competición y el apodo que todo el mundo usa para los Premios de la Academia.",
+        "Cada respuesta lleva una explicación breve y el solucionario completo se imprime bajo el juego. Sin cuenta, sin cronómetro y sin límite de repeticiones: juega una vez por la puntuación y otra por los nombres que te dejaron dudas: Helen Mirren como Isabel II, Halle Berry, Marlon Brando, Anthony Hopkins, Katharine Hepburn. A varios de ellos se llega desde dos direcciones, a veces por la película y a veces por la interpretación que contiene."
+      ],
+      "coversTitle": "Qué temas trata este quiz",
+      "coversProse": [
+        "El conjunto gira en torno a primeras veces y récords: la primera película animada con Óscar, la primera mujer con Nobel, la primera película no anglófona en ganar el premio grande, más Óscars de actuación que nadie. Son los datos que se repiten en la sobremesa, así que las preguntas comprueban si sabes pegarle a cada uno su nombre y su año.",
+        "El cine ocupa más o menos la mitad, pero el resto sale a propósito fuera de la sala: un trofeo de fútbol, una medalla de primer nivel, una científica con dos Nobel. Varios puntos se solapan, de modo que un mismo título puede preguntarse como película de un director, como récord y como premiada."
+      ],
+      "covers": [
+        "Hitos del Óscar: Shrek como primer mejor filme animado en 2002, Parasite como mejor película en 2020, los cuatro Óscars de actuación de Katharine Hepburn",
+        "Mejor película y sus protagonistas: Forrest Gump (1994), Marlon Brando en El padrino, Anthony Hopkins en El silencio de los corderos",
+        "Premios y candidaturas de actuación: Halle Berry en Monster's Ball, Helen Mirren en The Queen, las dos candidaturas de Adam Driver en 2020",
+        "Premios fuera del cine: los Nobel de Marie Curie, el trofeo Jules Rimet y la medalla de oro de una gran competición",
+        "La ceremonia: el apodo «Óscar», Bong Joon-ho y el doblete de Parasite de la Palma de Oro a mejor película"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Solo trata de los Óscar?",
+          "No. Los Premios de la Academia mandan, pero el conjunto incluye también la Palma de Oro de Cannes, el Nobel, el trofeo de la Copa del Mundo de la FIFA y los colores de las medallas en el gran deporte. Shrek, Parasite, Marie Curie y el trofeo Jules Rimet están en el mismo quiz a propósito."
+        ],
+        [
+          "¿Por qué el trofeo Jules Rimet es la respuesta sobre el Mundial?",
+          "Porque la pregunta se refiere al trofeo original y no al que se usa hoy. El Jules Rimet se entregó de 1930 a 1970; el trofeo actual de la Copa del Mundo es otro objeto. La pregunta y su explicación dejan clara esa diferencia."
+        ],
+        [
+          "¿Por qué aparece tantas veces Parasite?",
+          "Porque es de las pocas películas que ganaron en varios frentes a la vez: la dirigió Bong Joon-ho, se llevó la Palma de Oro en Cannes en 2019 y en 2020 fue la primera película en lengua no inglesa en ganar el Óscar a mejor película. El quiz se acerca a ella por el director, por el premio y por el doblete."
+        ],
+        [
+          "¿Qué récord tiene Katharine Hepburn?",
+          "Ha ganado más Óscars de interpretación que nadie, cuatro en total. La pregunta la presenta como la plusmarquista en premios de actuación, y por eso su nombre reaparece cada vez que el quiz mira atrás en la historia de los Óscar."
+        ]
+      ],
+      "title": "Quiz sobre premios — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre premios: primeras veces en los Óscar, mejor película, Nobel, trofeo Jules Rimet y medallas de oro."
+    },
+    "fr": {
+      "eyebrow": "Quiz récompenses",
+      "crumb": "Récompenses",
+      "h1": "Quiz sur les récompenses",
+      "intro": [
+        "Les prix sont un raccourci vers un siècle de débats sur ce que chacun méritait. Ce quiz suit ce débat de l'Oscar à la Palme d'or, de la médaille d'or au Nobel : le premier film d'animation à gagner, la première femme à recevoir un Nobel, le premier film non anglophone à décrocher le prix du meilleur film, l'acteur qui aligne quatre statuettes sur son étagère. Quinze questions sur qui a gagné quoi et, parfois, sur qui l'aurait mérité.",
+        "Les réponses passent du cinéma à la science en traversant le sport. Shrek remporte en 2002 le premier Oscar du meilleur film d'animation ; Parasite, réalisé par Bong Joon-ho, gagne la Palme d'or en 2019 puis l'Oscar du meilleur film en 2020 ; Marie Curie est la première femme à recevoir un Nobel, en physique puis en chimie. Au passage apparaissent le trophée Jules Rimet, la médaille d'or d'une grande compétition et le surnom que tout le monde donne aux Academy Awards.",
+        "Chaque réponse est accompagnée d'une explication courte et le corrigé complet est imprimé sous le jeu. Pas de compte, pas de chronomètre, pas de limite : jouez une fois pour le score, puis encore pour les noms qui vous ont fait hésiter — Helen Mirren en Élisabeth II, Halle Berry, Marlon Brando, Anthony Hopkins, Katharine Hepburn. Plusieurs de ces noms sont interrogés sous deux angles, tantôt par le film, tantôt par le rôle qu'il contient."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "L'ensemble tourne autour des premières fois et des records : le premier film d'animation oscarisé, la première femme nobélisée, le premier film non anglophone sacré meilleur film, le plus grand nombre d'Oscars d'interprétation. Ce sont les faits que l'on ressort à table ; les questions vérifient si vous savez accrocher à chacun le bon nom et la bonne année.",
+        "Le cinéma occupe environ la moitié, mais le reste sort volontairement de la salle : un trophée de football, une médaille de premier plan, une scientifique aux deux Nobel. Plusieurs points se recoupent, si bien qu'un même titre peut être demandé comme film d'un réalisateur, comme record et comme lauréat."
+      ],
+      "covers": [
+        "Jalons des Oscars : Shrek premier meilleur film d'animation en 2002, Parasite meilleur film en 2020, les quatre Oscars d'interprétation de Katharine Hepburn",
+        "Meilleur film et ses rôles principaux : Forrest Gump (1994), Marlon Brando dans Le Parrain, Anthony Hopkins dans Le Silence des agneaux",
+        "Prix et nominations d'interprétation : Halle Berry dans Monster's Ball, Helen Mirren dans The Queen, les deux nominations d'Adam Driver en 2020",
+        "Les prix hors cinéma : les Nobel de Marie Curie, le trophée Jules Rimet et la médaille d'or d'une grande compétition",
+        "La cérémonie elle-même : le surnom « Oscars », Bong Joon-ho et le doublé de Parasite, de la Palme d'or au meilleur film"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz ne parle-t-il que des Oscars ?",
+          "Non. Les Academy Awards dominent, mais l'ensemble comprend aussi la Palme d'or de Cannes, le prix Nobel, le trophée de la Coupe du monde de la FIFA et les couleurs des médailles du grand sport. Shrek, Parasite, Marie Curie et le trophée Jules Rimet cohabitent à dessein dans le même quiz."
+        ],
+        [
+          "Pourquoi le trophée Jules Rimet est-il la réponse sur la Coupe du monde ?",
+          "Parce que la question porte sur la coupe d'origine et non sur celle d'aujourd'hui. Le trophée Jules Rimet a été remis de 1930 à 1970 ; le trophée actuel de la Coupe du monde est un autre objet. La question et son explication rendent cette distinction explicite."
+        ],
+        [
+          "Pourquoi Parasite revient-il tant de fois ?",
+          "Parce que c'est l'un des rares films à avoir gagné sur plusieurs fronts : Bong Joon-ho le réalise, il remporte la Palme d'or à Cannes en 2019 et devient en 2020 le premier film non anglophone sacré meilleur film aux Oscars. Le quiz l'aborde par le réalisateur, par le prix et par le doublé."
+        ],
+        [
+          "Quel record détient Katharine Hepburn ?",
+          "Elle a remporté plus d'Oscars d'interprétation que quiconque, quatre en tout. La question la présente comme la détentrice du record dans cette catégorie, et c'est pourquoi son nom revient dès que le quiz interroge l'histoire des Oscars."
+        ]
+      ],
+      "title": "Quiz sur les récompenses — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les prix : premières fois aux Oscars, meilleur film, Nobel, trophée Jules Rimet et médailles d'or."
+    },
+    "zh": {
+      "eyebrow": "奖项测验",
+      "crumb": "奖项",
+      "h1": "奖项测验",
+      "intro": [
+        "奖项是一枚捷径，通向长达一个世纪的争论：谁才配得上什么。这份测验沿着这场争论走下去，从奥斯卡到金棕榈，从金牌到诺贝尔奖：第一部拿下动画长片奖的电影，第一位获得诺贝尔奖的女性，第一部拿到最佳影片的非英语电影，架子上摆着四座小金人的演员。十五道题，问谁得了什么，偶尔也问谁本该得。",
+        "答案在电影、体育与科学之间来回。2002年，《怪物史莱克》拿下第一个奥斯卡动画长片奖；奉俊昊执导的《寄生虫》2019年先得金棕榈，2020年再得最佳影片；玛丽·居里是第一位获得诺贝尔奖的女性，先是物理学，后是化学。路上还会遇到儒勒·里梅杯、大型赛事颁发的那枚金牌，以及所有人给奥斯卡用的那个绰号。",
+        "每道答案都附一句简短说明，完整答案印在游戏下方。无需账号，不计时，重玩不限：先答一遍看分数，再答一遍把那几个拿不准的名字记牢——海伦·米伦演的伊丽莎白二世、哈莉·贝瑞、马龙·白兰度、安东尼·霍普金斯、凯瑟琳·赫本。其中有几个人会被从两个方向问到，有时问电影，有时问电影里的那次表演。"
+      ],
+      "coversTitle": "本测验涵盖什么",
+      "coversProse": [
+        "整套题围着「第一次」和纪录打转：第一部拿下奥斯卡的动画长片、第一位获得诺贝尔奖的女性、第一部赢得最佳影片的非英语电影、表演类奥斯卡最多的人。这些都是饭桌上会被反复提起的事实，题目考的就是你能不能把名字和年份都挂对。",
+        "电影大约占了一半，其余部分则有意走出影院：一座足球奖杯、一枚顶级赛事的奖牌、一位拿了两座诺贝尔奖的科学家。有几处知识点彼此重叠，因此同一个片名可能被问三次：作为导演的作品、作为破纪录者、作为获奖者。"
+      ],
+      "covers": [
+        "奥斯卡里程碑：2002年《怪物史莱克》首个动画长片奖、2020年《寄生虫》最佳影片、凯瑟琳·赫本的四座表演奖",
+        "最佳影片与其中的主角：1994年《阿甘正传》、《教父》里的马龙·白兰度、《沉默的羔羊》里的安东尼·霍普金斯",
+        "表演奖与提名：哈莉·贝瑞《死囚之舞》、海伦·米伦《女王》、亚当·德赖弗2020年的两项提名",
+        "电影之外的奖：玛丽·居里的诺贝尔奖、儒勒·里梅杯、大型赛事的金牌",
+        "典礼本身：奥斯卡这个绰号、奉俊昊，以及《寄生虫》从金棕榈到最佳影片的双料"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "只考奥斯卡吗？",
+          "不是。学院奖占了主位，但整套题里还有戛纳的金棕榈、诺贝尔奖、国际足联世界杯奖杯，以及大项赛事上那三种颜色的奖牌。史莱克、寄生虫、居里夫人与儒勒·里梅杯被有意放进同一份测验。"
+        ],
+        [
+          "为什么世界杯那道题的答案是儒勒·里梅杯？",
+          "因为题目问的是最初的那座奖杯，而不是今天用的这一座。儒勒·里梅杯在1930年至1970年间颁发；现在的国际足联世界杯奖杯是另一件器物。题目与解析都把这一区别讲清楚了。"
+        ],
+        [
+          "为什么《寄生虫》出现了那么多次？",
+          "因为它是少有的几条战线同时得手的电影：导演是奉俊昊，2019年在戛纳拿下金棕榈，2020年又成为第一部赢得奥斯卡最佳影片的非英语电影。测验分别从导演、奖项和双料三个入口靠近它。"
+        ],
+        [
+          "凯瑟琳·赫本保持着什么纪录？",
+          "她赢得的表演类奥斯卡比任何人都多，共四座。题目把她列为表演奖的纪录保持者，所以每逢测验回头看奥斯卡历史，她的名字总会再出现一次。"
+        ]
+      ],
+      "title": "奖项测验 — {n} 道题附答案",
+      "desc": "{n} 道奖项题：奥斯卡的第一次、最佳影片、诺贝尔奖、儒勒·里梅杯与金牌，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "賞のクイズ",
+      "crumb": "賞",
+      "h1": "賞クイズ",
+      "intro": [
+        "賞は、誰が何に値したかをめぐる一世紀の議論への近道です。このクイズはその議論を辿ります。アカデミー賞からパルム・ドールへ、金メダルからノーベル賞へ。初めて賞を取った長編アニメ、初めてノーベル賞を受けた女性、初めて非英語で作品賞を取った映画、棚に四つの像を並べる俳優。誰が何を得たか、そして時には誰が得るべきだったかを問う十五問です。",
+        "答えは映画、スポーツ、科学のあいだを行き来します。二〇〇二年、《シュレック》が初の長編アニメ賞を取る。ポン・ジュノ監督の《パラサイト》は二〇一九年にパルム・ドール、二〇二〇年に作品賞。マリー・キュリーは初の女性ノーベル賞受賞者で、物理学、のちに化学でした。途中でジュール・リメ杯、大きな大会の金メダル、そしてアカデミー賞を誰もが呼ぶあの愛称も登場します。",
+        "どの解答にも短い説明がつき、完全な解答一覧はゲームの下に印刷されています。アカウント不要、時間制限なし、回数も無制限。まず点数、次は迷った名前のために——エリザベス二世を演じたヘレン・ミレン、ハル・ベリー、マーロン・ブランド、アンソニー・ホプキンス、キャサリン・ヘプバーン。何人かは二つの方向から問われ、映画そのものを問うこともあれば、その中の演技を問うこともあります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "全体は初物と記録を軸に組まれています。初のアニメ映画賞、初の女性ノーベル賞、初の非英語作品賞、そして演技部門で最多のオスカー。食卓で繰り返し語られる事実ばかりです。だから問題は、それぞれに正しい名前と年を結びつけられるかを見ます。",
+        "映画がおよそ半分を占めますが、残りはわざと映画館の外へ出ます。サッカーのトロフィー、大舞台のメダル、ノーベル賞を二つ持つ科学者。いくつかの項目は重なっているので、同じ題名が監督の作品として、記録として、受賞作として三度問われることもあります。"
+      ],
+      "covers": [
+        "オスカーの節目：二〇〇二年に初の長編アニメ賞を得た《シュレック》、二〇二〇年の《パラサイト》、キャサリン・ヘプバーンの四つの演技賞",
+        "作品賞とその主役：《フォレスト・ガンプ》（1994）、《ゴッドファーザー》のマーロン・ブランド、《羊たちの沈黙》のアンソニー・ホプキンス",
+        "演技の賞とノミネート：《チョコレート》のハル・ベリー、《クイーン》のヘレン・ミレン、二〇二〇年のアダム・ドライヴァーの二部門",
+        "映画の外の賞：マリー・キュリーのノーベル賞、ジュール・リメ杯、大きな大会の金メダル",
+        "授賞式そのもの：「オスカー」という愛称、ポン・ジュノ、《パラサイト》のパルム・ドールから作品賞までの二冠"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "アカデミー賞だけのクイズですか？",
+          "いいえ。アカデミー賞が中心ですが、カンヌのパルム・ドール、ノーベル賞、FIFAワールドカップのトロフィー、大きな大会のメダルの色も入っています。シュレック、パラサイト、キュリー、ジュール・リメ杯が同じクイズに並ぶのは意図的です。"
+        ],
+        [
+          "なぜワールドカップの答えがジュール・リメ杯なのですか？",
+          "問われているのは今のトロフィーではなく最初のそれだからです。ジュール・リメ杯は一九三〇年から一九七〇年まで贈られました。現在のFIFAワールドカップトロフィーは別の器です。問題と解説はその違いをはっきり示しています。"
+        ],
+        [
+          "なぜ《パラサイト》が何度も出てくるのですか？",
+          "いくつもの戦線で同時に勝ったまれな映画だからです。監督はポン・ジュノ、二〇一九年にカンヌでパルム・ドール、二〇二〇年には非英語として初めてオスカーの作品賞を取りました。クイズは監督、賞、二冠という三つの入口から近づきます。"
+        ],
+        [
+          "キャサリン・ヘプバーンはどんな記録を持っていますか？",
+          "演技部門のオスカーを誰よりも多く、全部で四つ獲っています。問題は彼女を演技賞の記録保持者として挙げており、だからアカデミー賞の歴史を振り返るたびに彼女の名前がまた登場します。"
+        ]
+      ],
+      "title": "賞クイズ — {n}問・解答付き",
+      "desc": "オスカーの初、作品賞、ノーベル賞、ジュール・リメ杯、金メダルなど{n}問。すべて解説つき。"
+    }
+  }
+}
