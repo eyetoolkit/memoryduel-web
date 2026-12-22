@@ -1,3 +1,11 @@
+# ── P0 知识对决裸父路径收敛（2026-12-22）──────────────────────────
+# /games/knowledge-duel/ 历史上只有 lobby 子页，裸父路径无静态文件 → 404。
+# 巡查脚本按旧 slug 探 /games/knowledge-duel/ 长期误判为未上线，
+# 老链接/手输地址也会落 404。统一 301 到唯一主推 lobby。
+# 精确路径（不带 * / :splat），不误伤 /games/knowledge-duel/lobby/。
+/games/knowledge-duel   /games/knowledge-duel/lobby/ 301
+/games/knowledge-duel/  /games/knowledge-duel/lobby/ 301
+
 # MemoryDuel 全站收敛 · 2026-11-04
 # 7 款游戏已于 2026-10-31 软下线（首页与导航撤卡），本轮改为真下线：
 # 旧链接 / 搜索引擎收录一律 301 到唯一主推的知识对决大厅，不再留可玩的空房间。
