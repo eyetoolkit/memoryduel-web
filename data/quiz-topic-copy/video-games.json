@@ -1,0 +1,263 @@
+{
+  "slug": "video-games",
+  "copy": {
+    "en": {
+      "eyebrow": "Gaming quiz",
+      "crumb": "Video games",
+      "h1": "Video Games Quiz",
+      "intro": [
+        "Video games have their own kind of trivia — the names behind the characters, the studios behind the names, and the odd record that gets repeated at every quiz night. This collection of fifteen questions moves from Nintendo's Kyoto headquarters to the first game played in space, and asks the details that fans actually argue about: who carries the rings, who gets invaded, and which title really holds the sales record.",
+        "A few questions circle the same franchises from different sides. Link appears both as the hero who rescues Zelda and as the name you have to recall; Fortnite shows up once for its building mechanic and once for its battle royale mode. That is deliberate — recognising a franchise and remembering a specific fact are two separate things. Elsewhere you will meet Sonic, Minecraft's enormous sales, Roblox's Robux, Sephiroth, PlatinumGames, Dark Souls and Sekiro.",
+        "Some entries are history in disguise: Tetris on a shuttle, a 2019 Game of the Year, a studio founded in 2006. Every answer comes with a short explanation and the full answer key sits below the game, so whether you play for a score or for the stories behind the answers, there is something to take away."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions lean on famous franchises, but they aim at the detail rather than the obvious answer — the company, the genre, the exact term a game uses for something, rather than just the title everyone knows.",
+        "A handful of questions are about records and history: the best-selling game, a title played in orbit, and a developer founded by a named designer. They give the quiz a timeline as well as a list of names."
+      ],
+      "covers": [
+        "Nintendo and its characters: Link, Princess Zelda and The Legend of Zelda",
+        "Fortnite twice: harvesting to build, and the hundred-player battle royale",
+        "Sega's Sonic and his rings, plus the best-selling game, Minecraft",
+        "Studios and designers: Nintendo in Kyoto and Hideki Kamiya's PlatinumGames",
+        "Genres and darker corners: Breath of the Wild, Robux, Sephiroth, Dark Souls and Sekiro"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I have to be a gamer to enjoy this?",
+          "No. The questions are written for a general audience and each one carries enough context to be answerable by recognition or reasoning. Long-time players will find the details more familiar, but the explanations make it fair for everyone else."
+        ],
+        [
+          "Why do some franchises appear more than once?",
+          "Because a franchise can be known for several different facts. The Legend of Zelda is both a character question (Link saving Zelda) and a protagonist question; Fortnite is both a building game and a battle royale. Testing both sides makes the quiz less about one trivia fact and more about real familiarity."
+        ],
+        [
+          "Which question is the odd one out?",
+          "The Tetris question. It asks about the first video game played in outer space — a Game Boy taken aboard a space shuttle in 1993. It is a piece of history rather than a detail about a genre or studio."
+        ],
+        [
+          "Are the answers up to date?",
+          "The quiz sticks to stable, well-established facts — founding studios, long-standing characters, famous sales records and award wins — rather than rankings that change every month. The answer key explains each one so you can see the reasoning even if you disagree with the wording."
+        ]
+      ],
+      "title": "Video Games Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on video games: Zelda, Fortnite, Minecraft, Sonic, Sekiro and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Spiele-Quiz",
+      "crumb": "Videospiele",
+      "h1": "Videospiele-Quiz",
+      "intro": [
+        "Videospiele haben ihre eigene Art von Wissenswertem — die Namen hinter den Figuren, die Studios hinter den Namen und den seltsamen Rekord, der auf jeder Quizrunde wiederholt wird. Diese Sammlung aus fünfzehn Fragen reicht von Nintendos Zentrale in Kyoto bis zum ersten Spiel im Weltall und fragt genau die Details, über die Fans wirklich streiten: wer trägt die Ringe, wer wird überfallen, und welcher Titel hält tatsächlich den Verkaufsrekord.",
+        "Einige Fragen kreisen um dieselben Marken aus verschiedenen Blickwinkeln. Link taucht sowohl als Held auf, der Zelda rettet, als auch als Name, den man sich merken muss; Fortnite erscheint einmal wegen der Baumechanik und einmal wegen des Battle-Royale-Modus. Das ist Absicht — eine Marke zu erkennen und eine konkrete Tatsache zu erinnern sind zwei verschiedene Dinge. Daneben begegnen Sie Sonic, Minecrafts enormen Verkaufszahlen, Roblox' Robux, Sephiroth, PlatinumGames, Dark Souls und Sekiro.",
+        "Manche Einträge sind getarnte Geschichte: Tetris auf einem Raumschiff, ein Game of the Year aus dem Jahr 2019, ein 2006 gegründetes Studio. Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel — ob Sie um Punkte spielen oder um die Geschichten hinter den Antworten, es bleibt etwas hängen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen stützen sich auf bekannte Marken, zielen aber aufs Detail statt auf die offensichtliche Antwort — auf das Studio, das Genre, den exakten Begriff, den ein Spiel verwendet, statt nur auf den Titel, den jeder kennt.",
+        "Ein paar Fragen handeln von Rekorden und Geschichte: das meistverkaufte Spiel, ein Titel im Orbit und ein Entwicklerstudio, das von einem namentlich genannten Designer gegründet wurde. Sie geben dem Quiz eine Zeitachse sowie eine Liste von Namen."
+      ],
+      "covers": [
+        "Nintendo und seine Figuren: Link, Prinzessin Zelda und The Legend of Zelda",
+        "Fortnite doppelt: Sammeln zum Bauen und der Battle-Royale-Modus mit hundert Spielern",
+        "Segas Sonic und seine Ringe, dazu das meistverkaufte Spiel, Minecraft",
+        "Studios und Designer: Nintendo in Kyoto und Hideki Kamiyas PlatinumGames",
+        "Genres und dunkle Ecken: Breath of the Wild, Robux, Sephiroth, Dark Souls und Sekiro"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Muss ich Spieler sein, um Spaß zu haben?",
+          "Nein. Die Fragen sind für ein allgemeines Publikum formuliert und enthalten genug Kontext, um durch Wiedererkennen oder Schlussfolgern beantwortbar zu sein. Langjährige Spieler kennen die Details besser, aber die Erklärungen machen es für alle anderen fair."
+        ],
+        [
+          "Warum tauchen manche Marken mehrfach auf?",
+          "Weil eine Marke für mehrere verschiedene Tatsachen bekannt sein kann. The Legend of Zelda ist sowohl eine Figurenfrage (Link rettet Zelda) als auch eine Frage zum Protagonisten; Fortnite ist sowohl ein Bauspiel als auch Battle Royale. Beide Seiten zu prüfen macht das Quiz weniger zu einer einzelnen Wissensfrage und mehr zu echter Vertrautheit."
+        ],
+        [
+          "Welche Frage ist die Außenseiterin?",
+          "Die Tetris-Frage. Sie fragt nach dem ersten Videospiel im Weltall — einem Game Boy, der 1993 mit einem Raumschiff ins All flog. Das ist ein Stück Geschichte statt eines Details über ein Genre oder Studio."
+        ],
+        [
+          "Sind die Antworten aktuell?",
+          "Das Quiz bleibt bei stabilen, gut belegten Fakten — gegründete Studios, langjährige Figuren, berühmte Verkaufsrekorde und Auszeichnungen — statt bei Ranglisten, die sich monatlich ändern. Der Lösungsschlüssel erklärt alles, damit Sie die Begründung sehen, auch wenn Sie anderer Meinung sind."
+        ]
+      ],
+      "title": "Videospiele-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Videospielen: Zelda, Fortnite, Minecraft, Sonic, Sekiro und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de videojuegos",
+      "crumb": "Videojuegos",
+      "h1": "Quiz sobre videojuegos",
+      "intro": [
+        "Los videojuegos tienen su propio tipo de datos curiosos —los nombres detrás de los personajes, los estudios detrás de los nombres y el récord extraño que se repite en cada noche de quiz—. Esta colección de quince preguntas va desde la sede de Nintendo en Kioto hasta el primer juego jugado en el espacio, y pregunta los detalles que los fans discuten de verdad: quién lleva los anillos, quién es invadido y qué título sostiene realmente el récord de ventas.",
+        "Algunas preguntas giran en torno a las mismas franquicias desde lados distintos. Link aparece tanto como el héroe que rescata a Zelda como el nombre que hay que recordar; Fortnite aparece una vez por su mecánica de construcción y otra por su modo battle royale. Es deliberado: reconocer una franquicia y recordar un dato concreto son dos cosas diferentes. Por el camino encontrarás a Sonic, las enormes ventas de Minecraft, los Robux de Roblox, Sephiroth, PlatinumGames, Dark Souls y Sekiro.",
+        "Algunas entradas son historia disfrazada: Tetris en una lanzadera, un Game of the Year de 2019, un estudio fundado en 2006. Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego, tanto si juegas por puntuar como por las historias detrás de las respuestas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se apoyan en franquicias famosas, pero apuntan al detalle antes que a la respuesta obvia —al estudio, al género, al término exacto que usa un juego, no solo al título que todos conocen—.",
+        "Unas pocas preguntas tratan de récords e historia: el juego más vendido, un título jugado en órbita y un desarrollador fundado por un diseñador con nombre. Dan al quiz una línea de tiempo además de una lista de nombres."
+      ],
+      "covers": [
+        "Nintendo y sus personajes: Link, la princesa Zelda y The Legend of Zelda",
+        "Fortnite dos veces: recoger para construir y el battle royale de cien jugadores",
+        "Sonic de Sega y sus anillos, más el juego más vendido, Minecraft",
+        "Estudios y diseñadores: Nintendo en Kioto y PlatinumGames de Hideki Kamiya",
+        "Géneros y rincones oscuros: Breath of the Wild, Robux, Sephiroth, Dark Souls y Sekiro"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Tengo que ser jugador para disfrutarlo?",
+          "No. Las preguntas están redactadas para un público general y cada una tiene suficiente contexto para responderse por reconocimiento o deducción. Los jugadores habituales encontrarán más familiares los detalles, pero las explicaciones lo hacen justo para los demás."
+        ],
+        [
+          "¿Por qué aparecen algunas franquicias más de una vez?",
+          "Porque una franquicia puede ser conocida por varios datos distintos. The Legend of Zelda es tanto una pregunta de personaje (Link rescata a Zelda) como una pregunta sobre el protagonista; Fortnite es tanto un juego de construcción como un battle royale. Probar ambos lados hace que el quiz sea menos un dato suelto y más un conocimiento real."
+        ],
+        [
+          "¿Cuál es la pregunta rara?",
+          "La de Tetris. Pregunta por el primer videojuego jugado en el espacio exterior —una Game Boy llevada a bordo de una lanzadera en 1993—. Es un pedazo de historia, no un detalle sobre un género o un estudio."
+        ],
+        [
+          "¿Están actualizadas las respuestas?",
+          "El quiz se queda con hechos estables y bien documentados —estudios fundados, personajes de larga trayectoria, récords de ventas famosos y premios—, no con clasificaciones que cambian cada mes. El solucionario lo explica todo para que veas el razonamiento aunque no estés de acuerdo con la redacción."
+        ]
+      ],
+      "title": "Quiz sobre videojuegos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre videojuegos: Zelda, Fortnite, Minecraft, Sonic, Sekiro y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de jeux vidéo",
+      "crumb": "Jeux vidéo",
+      "h1": "Quiz sur les jeux vidéo",
+      "intro": [
+        "Les jeux vidéo ont leur genre de curiosités — les noms derrière les personnages, les studios derrière les noms, et le drôle de record répété à chaque soirée quiz. Cette série de quinze questions va du siège de Nintendo à Kyoto au premier jeu joué dans l'espace, et demande les détails que les fans débattent vraiment : qui porte les anneaux, qui se fait envahir, et quel titre détient réellement le record de ventes.",
+        "Certaines questions tournent autour des mêmes franchises sous des angles différents. Link apparaît à la fois comme le héros qui sauve Zelda et comme le nom à retrouver ; Fortnite survient une fois pour sa mécanique de construction et une fois pour son mode battle royale. C'est volontaire — reconnaître une franchise et se souvenir d'un fait précis sont deux choses distinctes. En chemin, vous croiserez Sonic, les ventes énormes de Minecraft, les Robux de Roblox, Sephiroth, PlatinumGames, Dark Souls et Sekiro.",
+        "Certaines entrées sont de l'histoire déguisée : Tetris à bord d'une navette, un Game of the Year de 2019, un studio fondé en 2006. Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu — que vous jouiez pour le score ou pour les histoires derrière les réponses, il y a toujours quelque chose à retenir."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions s'appuient sur des franchises célèbres, mais visent le détail plutôt que la réponse évidente — le studio, le genre, le terme exact qu'un jeu emploie, pas seulement le titre que tout le monde connaît.",
+        "Quelques questions portent sur des records et de l'histoire : le jeu le plus vendu, un titre joué en orbite et un développeur fondé par un designer nommément cité. Elles donnent au quiz une chronologie autant qu'une liste de noms."
+      ],
+      "covers": [
+        "Nintendo et ses personnages : Link, la princesse Zelda et The Legend of Zelda",
+        "Fortnite en deux fois : récolter pour construire et le battle royale à cent joueurs",
+        "Sonic de Sega et ses anneaux, plus le jeu le plus vendu, Minecraft",
+        "Studios et designers : Nintendo à Kyoto et PlatinumGames de Hideki Kamiya",
+        "Genres et coins sombres : Breath of the Wild, Robux, Sephiroth, Dark Souls et Sekiro"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il être joueur pour apprécier ce quiz ?",
+          "Non. Les questions sont écrites pour un public général et chacune contient assez de contexte pour être résolue par reconnaissance ou déduction. Les joueurs chevronnés trouveront les détails plus familiers, mais les explications le rendent juste pour les autres."
+        ],
+        [
+          "Pourquoi certaines franchises apparaissent-elles plusieurs fois ?",
+          "Parce qu'une franchise peut être connue pour plusieurs faits distincts. The Legend of Zelda est à la fois une question de personnage (Link sauve Zelda) et une question sur le protagoniste ; Fortnite est à la fois un jeu de construction et un battle royale. Tester les deux faces rend le quiz moins dépendant d'un seul fait et plus proche d'une vraie connaissance."
+        ],
+        [
+          "Quelle est la question insolite ?",
+          "Celle sur Tetris. Elle demande quel a été le premier jeu vidéo joué dans l'espace — une Game Boy emportée à bord d'une navette en 1993. C'est un morceau d'histoire plutôt qu'un détail sur un genre ou un studio."
+        ],
+        [
+          "Les réponses sont-elles à jour ?",
+          "Le quiz s'en tient à des faits stables et bien établis — studios fondés, personnages de longue date, records de vente célèbres et prix — plutôt qu'à des classements qui changent chaque mois. Le corrigé explique chaque réponse pour que vous suiviez le raisonnement, même en désaccord avec la formulation."
+        ]
+      ],
+      "title": "Quiz sur les jeux vidéo — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les jeux vidéo : Zelda, Fortnite, Minecraft, Sonic, Sekiro et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "游戏测验",
+      "crumb": "电子游戏",
+      "h1": "电子游戏测验",
+      "intro": [
+        "电子游戏有自己的一类冷知识——角色背后的名字、名字背后的工作室，以及每个问答之夜都会被重复的那条古怪纪录。这十五道题从任天堂的京都总部一路走到太空里玩的第一款游戏，问的正是玩家们真正会争的细节：谁带着戒指、谁会被入侵、哪款作品才真正握着销量纪录。",
+        "有几道题从不同侧面绕着同一批 IP 打转。林克既是救出塞尔达的英雄，又是你要回忆的那个名字；堡垒之夜一次考建造机制，一次考大逃杀模式。这是故意的——认出一个系列和记住一个具体事实，是两回事。沿路你还会遇到索尼克、Minecraft 惊人的销量、Roblox 的 Robux、萨菲罗斯、白金工作室、黑暗之魂和只狼。",
+        "有些条目是伪装成冷知识的史实：航天飞机上的俄罗斯方块、2019 年的年度游戏、一家 2006 年成立的工作室。每题都附简短解析，完整答案就在下方——无论你是为分数而玩，还是为答案背后的故事，都能带走点什么。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目倚仗知名 IP，但瞄准的是细节而非人人皆知的答案——工作室、类型、某款游戏对某样东西的确切叫法，而不只是那个谁都听过的标题。",
+        "少数题目关于纪录与历史：销量最高的游戏、在轨道上玩过的作品、由某位设计师创立的开发工作室。它们给这份测验添了一条时间线，而不只是一串名字。"
+      ],
+      "covers": [
+        "任天堂及其角色：林克、塞尔达公主与塞尔达传说",
+        "堡垒之夜两道题：采集素材来建造，以及百人大逃杀",
+        "世嘉的索尼克与金环，加上销量最高的游戏 Minecraft",
+        "工作室与设计师：京都的任天堂与神谷英树的白金工作室",
+        "类型与暗黑角落：旷野之息、Robux、萨菲罗斯、黑暗之魂与只狼"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "不是玩家也能玩得开心吗？",
+          "可以。题目面向普通读者，每道都有足够上下文，靠再认或推理就能作答。老玩家会更熟悉那些细节，但解析让其他人也能公平参与。"
+        ],
+        [
+          "为什么有些系列出现不止一次？",
+          "因为一个系列可能因多个不同事实而知名。塞尔达传说既是角色题（林克救塞尔达）又是主角题；堡垒之夜既是建造游戏又是大逃杀。两面都考，让这份测验少一点单一冷知识，多一点真正的熟悉度。"
+        ],
+        [
+          "哪道题最另类？",
+          "俄罗斯方块那道。它问的是在太空里玩的第一款电子游戏——1993 年被带上航天飞机的一台 Game Boy。那是历史片段，而不是关于某个类型或工作室的细节。"
+        ],
+        [
+          "答案是最新的吗？",
+          "测验只保留稳定、有据可查的事实——成立的工作室、长盛的角色、著名的销量纪录和获奖记录——而不是每月都在变的排名。解析把每道题讲清楚，即便你不同意措辞，也能看到推理过程。"
+        ]
+      ],
+      "title": "电子游戏测验 — {n} 道题附答案",
+      "desc": "{n} 道电子游戏题：塞尔达、堡垒之夜、Minecraft、索尼克、只狼等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "ゲームクイズ",
+      "crumb": "ゲーム",
+      "h1": "ゲームクイズ",
+      "intro": [
+        "ゲームにはゲームなりのトリビアがあります。キャラクターの背後にある名前、名前の背後にあるスタジオ、そしてクイズの夜ごとに繰り返される妙な記録。この十五問は、任天堂の京都本社から宇宙で最初に遊ばれたゲームまでを巡り、ファンが本当に議論する細部を問います。指輪を持つのは誰か、襲われるのは誰か、売上記録を本当に握っているのはどの作品か。",
+        "同じシリーズを別の角度から問う問題もあります。リンクはゼルダを救う勇者として現れ、また思い出すべき名前として現れます。フォートナイトは建造の仕組みとバトルロイヤルモードで一度ずつ登場します。シリーズを認識することと具体的な事実を覚えることは別だからです。道中にはソニック、マイクラの膨大な売上、ロブロックスの Robux、セフィロス、プラチナゲームズ、ダークソウル、セキロが待っています。",
+        "歴史に化けた項目もあります。シャトルに積まれたテトリス、2019 年のゲーム・オブ・ザ・イヤー、2006 年に設立されたスタジオ。すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。得点のためでも、答えの背後にある物語のためでも、何かを持ち帰れます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は有名なシリーズに支えられつつ、誰もが知るタイトル名ではなく、スタジオやジャンル、ゲームが使う正確な用語といった細部を狙います。",
+        "記録と歴史を扱う問題も少数あります。最も売れたゲーム、軌道上で遊ばれた作品、名前の挙がったデザイナーが設立した開発スタジオ。クイズに年表と名前のリストの両方を与えます。"
+      ],
+      "covers": [
+        "任天堂とそのキャラクター：リンク、ゼルダ姫、ゼルダの伝説",
+        "フォートナイト二度：集めて建造、百人バトルロイヤル",
+        "セガのソニックと金のリング、そして最多売上ゲームのマイクラ",
+        "スタジオとデザイナー：京都の任天堂と神谷英樹のプラチナゲームズ",
+        "ジャンルと闇の隅：ブレス オブ ザ ワイルド、Robux、セフィロス、ダークソウル、セキロ"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ゲーマーでなくても楽しめますか？",
+          "はい。問題は一般向けに書かれ、どれも認識か推論で答えられる十分な文脈を含みます。長く遊ぶ人ほど細部に馴染みがありますが、解説があるので他の人にも公平です。"
+        ],
+        [
+          "なぜ同じシリーズが複数回出るのですか？",
+          "一つのシリーズが複数の異なる事実で知られているからです。ゼルダの伝説はキャラクター問題（リンクがゼルダを救う）でも主人公問題でもあり、フォートナイトは建造ゲームでもバトルロイヤルでもあります。両面を問うことで、単一のトリビアではなく本当の馴染みを測ります。"
+        ],
+        [
+          "変わった問題はどれですか？",
+          "テトリスの問題です。宇宙で最初に遊ばれたゲーム、つまり 1993 年にシャトルに積まれたゲームボーイについて問います。ジャンルやスタジオの細部ではなく、歴史の一コマです。"
+        ],
+        [
+          "答えは最新ですか？",
+          "毎月変わる順位ではなく、設立されたスタジオ、長く続くキャラクター、有名な売上記録、受賞歴といった安定した事実に絞っています。解答一覧がすべて説明するので、表現に同意しなくても理由が分かります。"
+        ]
+      ],
+      "title": "ゲームクイズ — {n}問・解答付き",
+      "desc": "ゼルダ、フォートナイト、マイクラ、ソニック、セキロなど{n}問。すべて解説つき。"
+    }
+  }
+}

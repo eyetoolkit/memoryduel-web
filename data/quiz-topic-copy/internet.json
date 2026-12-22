@@ -1,0 +1,263 @@
+{
+  "slug": "internet",
+  "copy": {
+    "en": {
+      "eyebrow": "Technology quiz",
+      "crumb": "The internet",
+      "h1": "Internet Basics Quiz",
+      "intro": [
+        "The internet is a stack of small agreements wearing familiar names. You type a word into a search box, click a link that starts with www, and trust that the little padlock means something — without ever seeing the machinery. This quiz opens that machinery through fifteen plain questions: what the acronyms stand for, which tool does which job, and how the web learned to carry words and pictures at all.",
+        "Some questions are everyday — recognising a search engine, knowing what Wi-Fi does, spotting the .html at the end of an address. Others reach one layer down: DNS turning a name into numbers, an ISP selling you the connection, HTTPS encrypting the traffic, and Python running code on the server. A short history thread runs through Mosaic, the browser that made the web visual, and TCP/IP, the pair of protocols Vint Cerf and Bob Kahn gave the world.",
+        "One question is about safety rather than vocabulary: an email that pretends to be your bank. Every answer carries a short explanation and the full answer key sits below the game, so you can use this as a quick check or as a first map of how the whole thing fits together."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions separate the things you touch from the things working underneath. Browsers, search engines and file types are the visible layer; DNS, TCP/IP, HTTP and HTTPS are the agreements that make that layer possible.",
+        "A few questions look at people and history — who co-founded Facebook, who designed TCP/IP, which browser first made the web easy to see — because the internet is also a story of decisions made by named individuals."
+      ],
+      "covers": [
+        "Search engines versus browsers: Google Search, Firefox and Chrome",
+        "The acronyms: HTTP, HTTPS, www, DNS and ISP, spelled out",
+        "Addresses and files: what .html means and how DNS finds a site",
+        "Under the hood: Wi-Fi, Python on the server and the TCP/IP protocols",
+        "History and safety: Mosaic, Vint Cerf and Bob Kahn, and a phishing email"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz technical?",
+          "Only lightly. It assumes no programming background. The questions ask what common terms mean and which tool does which job — the kind of thing any regular web user can pick up. The explanations give just enough detail to make the answer stick."
+        ],
+        [
+          "What is the difference between the web and the internet?",
+          "The internet is the network of networks that connects machines; the web is one service running on it, made of pages linked by hypertext. HTTP is the protocol the web uses to move those pages, while TCP/IP is the lower-level pair that carries all internet traffic, including email and more."
+        ],
+        [
+          "Why does HTTPS matter?",
+          "The S stands for secure: the connection between your browser and the site is encrypted, so someone watching the network cannot read or alter what you send. It matters most on pages where you type passwords or payment details — which is exactly what the phishing question plays on."
+        ],
+        [
+          "Do I need to know who Mosaic or TCP/IP were?",
+          "No. Those questions are included to give the quiz a bit of history. Mosaic was an early browser that showed images and text together, making the web popular in the early 1990s; TCP/IP is the fundamental protocol suite designed by Vint Cerf and Bob Kahn. Both are explained in the answer key."
+        ]
+      ],
+      "title": "Internet Basics Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on how the internet works: HTTP, DNS, HTTPS, Wi-Fi, ISP and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Technik-Quiz",
+      "crumb": "Das Internet",
+      "h1": "Internet-Grundlagen-Quiz",
+      "intro": [
+        "Das Internet ist ein Stapel kleiner Abmachungen unter vertrauten Namen. Sie tippen ein Wort in ein Suchfeld, klicken auf einen Link mit www und vertrauen darauf, dass das kleine Schloss etwas bedeutet — ohne je die Maschinerie dahinter zu sehen. Dieses Quiz öffnet diese Maschinerie durch fünfzehn einfache Fragen: wofür die Abkürzungen stehen, welches Werkzeug welche Aufgabe erledigt und wie das Web überhaupt Wörter und Bilder transportieren lernte.",
+        "Manche Fragen sind alltäglich — eine Suchmaschine erkennen, wissen, was Wi-Fi tut, das .html am Ende einer Adresse finden. Andere greifen eine Schicht tiefer: DNS, das einen Namen in Zahlen übersetzt, ein ISP, der Ihnen die Verbindung verkauft, HTTPS, das den Datenverkehr verschlüsselt, und Python, das Code auf dem Server ausführt. Ein kurzer historischer Faden zieht sich durch Mosaic, den Browser, der das Web visuell machte, und TCP/IP, das Protokollpaar, das Vint Cerf und Bob Kahn der Welt gaben.",
+        "Eine Frage betrifft Sicherheit statt Vokabeln: eine E-Mail, die als Ihre Bank auftritt. Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel — als schnelle Kontrolle oder als erste Landkarte des großen Ganzen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen trennen das, was Sie berühren, von dem, was darunter arbeitet. Browser, Suchmaschinen und Dateitypen sind die sichtbare Schicht; DNS, TCP/IP, HTTP und HTTPS sind die Abmachungen, die diese Schicht erst möglich machen.",
+        "Einige Fragen blicken auf Menschen und Geschichte — wer Facebook mitgründete, wer TCP/IP entwarf, welcher Browser das Web zuerst sichtbar machte —, denn das Internet ist auch eine Geschichte von Entscheidungen einzelner Personen."
+      ],
+      "covers": [
+        "Suchmaschinen gegen Browser: Google Search, Firefox und Chrome",
+        "Die Abkürzungen: HTTP, HTTPS, www, DNS und ISP aufgelöst",
+        "Adressen und Dateien: was .html bedeutet und wie DNS eine Seite findet",
+        "Unter der Haube: Wi-Fi, Python auf dem Server und die TCP/IP-Protokolle",
+        "Geschichte und Sicherheit: Mosaic, Vint Cerf und Bob Kahn, eine Phishing-E-Mail"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist dieses Quiz technisch?",
+          "Nur leicht. Es setzt keine Programmierkenntnisse voraus. Die Fragen erfragen, was gängige Begriffe bedeuten und welches Werkzeug welche Aufgabe erledigt — Dinge, die jeder regelmäßige Nutzer aufnehmen kann. Die Erklärungen liefern gerade genug Detail, damit die Antwort hängen bleibt."
+        ],
+        [
+          "Was ist der Unterschied zwischen Web und Internet?",
+          "Das Internet ist das Netz aus Netzen, das Maschinen verbindet; das Web ist ein darauf laufender Dienst aus Seiten, die durch Hypertext verknüpft sind. HTTP ist das Protokoll, mit dem das Web diese Seiten bewegt, während TCP/IP das niedrigere Protokollpaar ist, das den gesamten Internetverkehr trägt."
+        ],
+        [
+          "Warum ist HTTPS wichtig?",
+          "Das S steht für sicher: die Verbindung zwischen Browser und Seite ist verschlüsselt, sodass jemand im Netzwerk weder lesen noch verändern kann, was Sie senden. Am wichtigsten ist es auf Seiten, auf denen Sie Passwörter oder Zahlungsdaten eingeben — genau darauf spielt die Phishing-Frage an."
+        ],
+        [
+          "Muss ich wissen, wer Mosaic oder TCP/IP waren?",
+          "Nein. Diese Fragen geben dem Quiz etwas Geschichte. Mosaic war ein früher Browser, der Bilder und Text zusammen zeigte und das Web Anfang der 1990er populär machte; TCP/IP ist das grundlegende Protokollbündel von Vint Cerf und Bob Kahn. Beides steht im Lösungsschlüssel."
+        ]
+      ],
+      "title": "Internet-Grundlagen-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz darüber, wie das Internet funktioniert: HTTP, DNS, HTTPS, Wi-Fi, ISP und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de tecnología",
+      "crumb": "Internet",
+      "h1": "Quiz de conceptos básicos de internet",
+      "intro": [
+        "Internet es una pila de pequeños acuerdos con nombres familiares. Escribes una palabra en un buscador, haces clic en un enlace que empieza por www y confías en que el candadito significa algo —sin ver nunca la maquinaria de debajo—. Este quiz abre esa maquinaria con quince preguntas sencillas: qué significan las siglas, qué herramienta hace cada trabajo y cómo la web aprendió a transportar palabras e imágenes.",
+        "Algunas preguntas son cotidianas —reconocer un buscador, saber qué hace el Wi-Fi, encontrar el .html al final de una dirección—. Otras bajan un nivel: DNS convirtiendo un nombre en números, un ISP vendiéndote la conexión, HTTPS cifrando el tráfico y Python ejecutando código en el servidor. Un breve hilo histórico recorre Mosaic, el navegador que hizo visual la web, y TCP/IP, el par de protocolos que Vint Cerf y Bob Kahn dieron al mundo.",
+        "Una pregunta trata de seguridad, no de vocabulario: un correo que se hace pasar por tu banco. Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego, para usarlo como repaso rápido o como primer mapa de cómo encaja todo."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas separan lo que tocas de lo que trabaja por debajo. Navegadores, buscadores y tipos de archivo son la capa visible; DNS, TCP/IP, HTTP y HTTPS son los acuerdos que hacen posible esa capa.",
+        "Algunas preguntas miran a personas y a la historia —quién cofundó Facebook, quién diseñó TCP/IP, qué navegador hizo visible la web por primera vez—, porque internet también es una historia de decisiones tomadas por personas concretas."
+      ],
+      "covers": [
+        "Buscadores frente a navegadores: Google Search, Firefox y Chrome",
+        "Las siglas: HTTP, HTTPS, www, DNS e ISP, explicadas",
+        "Direcciones y archivos: qué significa .html y cómo DNS encuentra un sitio",
+        "Bajo el capó: Wi-Fi, Python en el servidor y los protocolos TCP/IP",
+        "Historia y seguridad: Mosaic, Vint Cerf y Bob Kahn, y un correo de phishing"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Es técnico este quiz?",
+          "Solo un poco. No requiere conocimientos de programación. Las preguntas piden qué significan los términos habituales y qué herramienta hace cada trabajo —algo que cualquier usuario asiduo puede asimilar—. Las explicaciones dan el detalle justo para que la respuesta se quede."
+        ],
+        [
+          "¿Qué diferencia hay entre la web e internet?",
+          "Internet es la red de redes que conecta máquinas; la web es un servicio que corre sobre ella, formado por páginas enlazadas con hipervínculos. HTTP es el protocolo que la web usa para mover esas páginas, mientras que TCP/IP es el par de protocolos de nivel inferior que lleva todo el tráfico de internet."
+        ],
+        [
+          "¿Por qué importa HTTPS?",
+          "La S significa seguro: la conexión entre tu navegador y el sitio está cifrada, así que alguien en la red no puede leer ni modificar lo que envías. Importa sobre todo en páginas donde escribes contraseñas o datos de pago —justo lo que explota la pregunta de phishing."
+        ],
+        [
+          "¿Necesito saber quiénes fueron Mosaic o TCP/IP?",
+          "No. Esas preguntas dan algo de contexto histórico. Mosaic fue un navegador temprano que mostraba imágenes y texto juntos y popularizó la web a principios de los 90; TCP/IP es el conjunto de protocolos fundamentales diseñado por Vint Cerf y Bob Kahn. Ambos se explican en el solucionario."
+        ]
+      ],
+      "title": "Quiz de conceptos básicos de internet — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre cómo funciona internet: HTTP, DNS, HTTPS, Wi-Fi, ISP y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz technologique",
+      "crumb": "Internet",
+      "h1": "Quiz sur les bases d'internet",
+      "intro": [
+        "Internet est une pile de petits accords sous des noms familiers. Vous tapez un mot dans une barre de recherche, cliquez sur un lien qui commence par www et faites confiance au petit cadenas —sans jamais voir la machine dessous—. Ce quiz ouvre cette machine avec quinze questions simples : ce que signifient les sigles, quel outil fait quoi, et comment le web a appris à transporter mots et images.",
+        "Certaines questions sont quotidiennes —reconnaître un moteur de recherche, savoir ce que fait le Wi-Fi, repérer le .html à la fin d'une adresse—. D'autres descendent d'un cran : DNS qui transforme un nom en chiffres, un FAI qui vous vend la connexion, HTTPS qui chiffre le trafic et Python qui exécute du code sur le serveur. Un fil historique court à travers Mosaic, le navigateur qui a rendu le web visuel, et TCP/IP, la paire de protocoles que Vint Cerf et Bob Kahn ont donnée au monde.",
+        "Une question porte sur la sécurité plutôt que sur le vocabulaire : un courriel qui se fait passer pour votre banque. Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu — pour une vérification rapide ou une première carte de l'ensemble."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions séparent ce que vous touchez de ce qui travaille dessous. Navigateurs, moteurs de recherche et types de fichiers forment la couche visible ; DNS, TCP/IP, HTTP et HTTPS sont les accords qui rendent cette couche possible.",
+        "Quelques questions regardent les personnes et l'histoire —qui a cofondé Facebook, qui a conçu TCP/IP, quel navigateur a rendu le web visible pour la première fois—, car internet est aussi une histoire de décisions prises par des individus nommément."
+      ],
+      "covers": [
+        "Moteurs de recherche contre navigateurs : Google Search, Firefox et Chrome",
+        "Les sigles : HTTP, HTTPS, www, DNS et ISP, décryptés",
+        "Adresses et fichiers : que signifie .html et comment DNS trouve un site",
+        "Sous le capot : Wi-Fi, Python sur le serveur et les protocoles TCP/IP",
+        "Histoire et sécurité : Mosaic, Vint Cerf et Bob Kahn, un courriel de phishing"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz est-il technique ?",
+          "Un peu seulement. Aucune base de programmation n'est requise. Les questions demandent ce que signifient les termes courants et quel outil fait quoi —de quoi tout utilisateur régulier peut s'emparer—. Les explications donnent juste assez de détail pour que la réponse reste."
+        ],
+        [
+          "Quelle différence entre le web et internet ?",
+          "Internet est le réseau de réseaux qui relie les machines ; le web est un service qui tourne dessus, fait de pages reliées par des hyperliens. HTTP est le protocole que le web utilise pour déplacer ces pages, tandis que TCP/IP est la paire de protocoles de niveau inférieur qui transporte tout le trafic d'internet."
+        ],
+        [
+          "Pourquoi HTTPS compte-t-il ?",
+          "Le S signifie secure : la connexion entre votre navigateur et le site est chiffrée, donc quelqu'un sur le réseau ne peut ni lire ni modifier ce que vous envoyez. Cela compte surtout sur les pages où vous saisissez mots de passe ou données de paiement —exactement ce que joue la question sur le phishing."
+        ],
+        [
+          "Dois-je savoir qui étaient Mosaic ou TCP/IP ?",
+          "Non. Ces questions apportent un peu d'histoire. Mosaic était un navigateur précoce qui affichait images et texte ensemble, rendant le web populaire au début des années 1990 ; TCP/IP est la suite de protocoles fondamentale conçue par Vint Cerf et Bob Kahn. Les deux sont expliqués dans le corrigé."
+        ]
+      ],
+      "title": "Quiz sur les bases d’internet — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le fonctionnement d’internet : HTTP, DNS, HTTPS, Wi-Fi, FAI et plus. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "科技测验",
+      "crumb": "互联网",
+      "h1": "互联网基础测验",
+      "intro": [
+        "互联网是一叠披着熟悉名字的小小约定。你在搜索框里敲下一个词，点开一个以 www 开头的链接，相信那个小锁意味着什么——却从没看见底下的机械。这份测验用十五道朴素的问题掀开那套机械：缩写代表什么、哪个工具干哪件事，以及网络究竟是怎么学会承载文字和图片的。",
+        "有些问题很日常——认出搜索引擎、知道 Wi-Fi 做什么、看见网址末尾的 .html。另一些往下探一层：DNS 把名字变成数字，ISP 把连接卖给你，HTTPS 加密流量，Python 在服务器上跑代码。还有一条简短的历史线穿过 Mosaic——那个让网络变得可视的浏览器——以及 TCP/IP，文特·瑟夫与鲍勃·卡恩送给世界的一对协议。",
+        "有一道题讲的不是词汇而是安全：一封冒充你银行的邮件。每题都附简短解析，完整答案就在下方——当作快速自检，或当作理解这整套东西如何拼起来的第一张地图。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目把你能摸到的东西和在底下工作的东西分开。浏览器、搜索引擎和文件类型是可见的一层；DNS、TCP/IP、HTTP 与 HTTPS 则是让那层得以成立的约定。",
+        "有几道题看向人与历史——谁联合创立了 Facebook、谁设计了 TCP/IP、哪个浏览器最先让网络可见——因为互联网也是一连串由具体人物做出的决定。"
+      ],
+      "covers": [
+        "搜索引擎对浏览器：Google Search、Firefox 与 Chrome",
+        "缩写释义：HTTP、HTTPS、www、DNS 与 ISP",
+        "地址与文件：.html 是什么意思、DNS 如何找到网站",
+        "底层机制：Wi-Fi、服务器上的 Python 与 TCP/IP 协议",
+        "历史与安全：Mosaic、文特·瑟夫与鲍勃·卡恩、一封钓鱼邮件"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这个测验很技术吗？",
+          "只会一点点。不要求编程背景。题目问的是常见术语的含义、哪个工具干哪件事——普通网民都能掌握。解析给出恰好的细节，让答案记得住。"
+        ],
+        [
+          "万维网和互联网有什么区别？",
+          "互联网是连接各种机器的网络之网；万维网是跑在上面的一种服务，由超文本链接起来的页面构成。HTTP 是万维网用来搬运这些页面的协议，而 TCP/IP 是承载全部互联网流量的更底层协议对。"
+        ],
+        [
+          "HTTPS 为什么重要？",
+          "S 代表安全：浏览器与网站之间的连接被加密，网络上偷看的人无法读取或篡改你发送的内容。在你输入密码或支付信息的页面上最重要——钓鱼那道题正是利用这一点。"
+        ],
+        [
+          "我需要知道 Mosaic 或 TCP/IP 是谁吗？",
+          "不需要。这两道题只为添点历史。Mosaic 是早期浏览器，把图像和文字放在一起显示，让万维网在九十年代初流行起来；TCP/IP 是文特·瑟夫与鲍勃·卡恩设计的基础协议套件。答案里都有解释。"
+        ]
+      ],
+      "title": "互联网基础测验 — {n} 道题附答案",
+      "desc": "{n} 道互联网基础题：HTTP、DNS、HTTPS、Wi-Fi、ISP 等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "技術クイズ",
+      "crumb": "インターネット",
+      "h1": "インターネット基礎クイズ",
+      "intro": [
+        "インターネットとは、見慣れた名前をまとった小さな取り決めの積み重ねです。検索欄に言葉を打ち、www で始まるリンクをクリックし、小さな鍵が何かを意味すると信じます。その裏の仕組みを見たことはありません。このクイズは十五の素朴な問いでその仕組みを開きます。略語の意味、どの道具がどの仕事をするのか、そして web がどうやって言葉と画像を運ぶようになったのか。",
+        "日常的な問題もあります。検索エンジンを見分ける、Wi-Fi の役割を知る、アドレスの末尾の .html に気づく。一段深く掘る問題もあります。名前を数字に変える DNS、接続を売る ISP、通信を暗号化する HTTPS、サーバーでコードを動かす Python。歴史の短い糸が、web を視覚的にしたブラウザ Mosaic と、ヴィント・サーフとボブ・カーンが世界に贈ったプロトコルの組 TCP/IP を通ります。",
+        "一問は語彙ではなく安全についてです。あなたの銀行を装ったメールです。すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。素早い確認としても、全体がどう組み合うかの最初の地図としても使えます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は、あなたが触れるものとその下で動くものを分けます。ブラウザ、検索エンジン、ファイルの種類が見える層です。DNS、TCP/IP、HTTP、HTTPS はその層を可能にする取り決めです。",
+        "人と歴史に目を向ける問題もいくつかあります。Facebook の共同創設者、TCP/IP の設計者、最初に web を見えるようにしたブラウザ。インターネットもまた、名前のある人々の決定の物語だからです。"
+      ],
+      "covers": [
+        "検索エンジン対ブラウザ：Google Search、Firefox、Chrome",
+        "略語を読み解く：HTTP、HTTPS、www、DNS、ISP",
+        "アドレスとファイル：.html の意味、DNS がサイトを見つける仕組み",
+        "内部の仕組み：Wi-Fi、サーバーの Python、TCP/IP プロトコル",
+        "歴史と安全：Mosaic、ヴィント・サーフとボブ・カーン、フィッシングメール"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "これは技術的なクイズですか？",
+          "少しだけです。プログラミングの知識は不要です。一般的な用語の意味と、どの道具がどの仕事をするかを問うだけなので、普段 web を使う方なら誰でも取り組めます。解説は答えが定着するのに十分な詳細を与えます。"
+        ],
+        [
+          "web とインターネットはどう違うのですか？",
+          "インターネットは機械をつなぐネットワークの網です。web はその上で動くサービスで、ハイパーテキストで結ばれたページから成ります。HTTP は web がページを運ぶプロトコル、TCP/IP はインターネットの全通信を運ぶより低い層のプロトコル組です。"
+        ],
+        [
+          "HTTPS はなぜ重要ですか？",
+          "S は secure（安全）の意味です。ブラウザとサイトの接続が暗号化されるため、ネットワークを傍受しても送った内容を読んだり書き換えたりできません。パスワードや支払い情報を入力するページで特に重要で、フィッシングの問題がまさにそれを突きます。"
+        ],
+        [
+          "Mosaic や TCP/IP が誰なのか知る必要はありますか？",
+          "いいえ。これらの問題は歴史を少し添えるためのものです。Mosaic は画像と文字を一緒に表示した初期のブラウザで、1990 年代初頭に web を普及させました。TCP/IP はヴィント・サーフとボブ・カーンが設計した基本プロトコル群です。どちらも解答一覧で説明しています。"
+        ]
+      ],
+      "title": "インターネット基礎クイズ — {n}問・解答付き",
+      "desc": "HTTP、DNS、HTTPS、Wi-Fi、ISP などインターネットの仕組み{n}問。すべて解説つき。"
+    }
+  }
+}
