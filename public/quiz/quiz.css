@@ -608,3 +608,56 @@ html[data-theme="dark"] .qz-btn:hover {
   box-shadow: 0 4px 0 #26236B, 0 12px 26px rgba(0, 0, 0, 0.45);
 }
 html[data-theme="dark"] .qz-result .big { color: var(--brand-text, #A5B4FC); }
+
+/* ── P1-3 分类聚合页：导语 / 样题 / FAQ 排版（2026-12-22）──────────── */
+.qz-prose {
+  margin: 14px 0 0;
+  font-size: 15px;
+  line-height: 1.72;
+  color: var(--text-muted, #5b6b7f);
+}
+.qz-prose + .qz-prose { margin-top: 10px; }
+.qz-prose strong { color: var(--text, #0f172a); font-weight: 650; }
+
+.qz-samples { margin: 22px 0 0; }
+.qz-sample-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.qz-sample {
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 10px;
+  background: var(--surface, #fff);
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--text-muted, #5b6b7f);
+}
+.qz-sample a { color: var(--brand-600, #4F46E5); font-weight: 600; text-decoration: none; }
+.qz-sample a:hover { text-decoration: underline; }
+.qz-sample strong { color: var(--text, #0f172a); }
+
+.qz-faq-item { margin-top: 14px; }
+.qz-faq-item:first-child { margin-top: 10px; }
+.qz-faq-item h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--text, #0f172a);
+}
+.qz-faq-item p {
+  margin: 6px 0 0;
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: var(--text-muted, #5b6b7f);
+}
+
+html[data-theme="dark"] .qz-sample {
+  border-color: var(--border-strong, #3A3C5A);
+  background: var(--surface-dark, #1a1b2e);
+}
+html[data-theme="dark"] .qz-prose strong,
+html[data-theme="dark"] .qz-faq-item h3,
+html[data-theme="dark"] .qz-sample strong { color: var(--text, #e7e9f5); }
