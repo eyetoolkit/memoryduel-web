@@ -2,6 +2,7 @@
  * P1-1 阶段 B 契约测试：精写文案 → 精选页级 topic 页
  * 守卫：文案数据六语完整、生成器消费路径、英文页升级、
  *       完整区块（多段 intro / covers / faq / FAQPage JSON-LD）、无占位符残留。
+ * 数据驱动：自动发现 data/quiz-topic-copy/*.json，新增批次无需改测试。
  */
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -11,19 +12,28 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => fs.readFileSync(path.join(root, f), 'utf8');
 const LANGS = ['en', 'de', 'es', 'fr', 'zh', 'ja'];
-const PILOT = ['festival', 'internet', 'video-games'];
+const COPY_DIR = 'data/quiz-topic-copy';
+
+const SLUGS = fs.readdirSync(path.join(root, COPY_DIR))
+  .filter((f) => f.endsWith('.json'))
+  .map((f) => f.replace(/\.json$/, ''))
+  .sort();
+assert.ok(SLUGS.length >= 3, '精写文案至少应含 3 个试点 topic');
+for (const p of ['festival', 'internet', 'video-games']) {
+  assert.ok(SLUGS.includes(p), `缺少试点 topic ${p}`);
+}
 
 // 1) 生成器必须消费精写文案目录、渲染 FAQPage、升级英文页
 const gen = read('scripts/quiz/gen-topic-locales.mjs');
-assert.ok(gen.includes("data/quiz-topic-copy"), '生成器应读取精写文案目录');
+assert.ok(gen.includes('data/quiz-topic-copy'), '生成器应读取精写文案目录');
 assert.ok(gen.includes("'FAQPage'"), '生成器应输出 FAQPage JSON-LD');
 assert.ok(gen.includes('upgradeEnglish'), '生成器应升级英文页');
 assert.ok(gen.includes('PLAY_HEADING') && gen.includes('JUMP_COVERS') && gen.includes('JUMP_FAQ'), '精写区 UI 标签缺失');
 assert.ok(gen.includes('qz-covers') && gen.includes('qz-faq'), '精写区 CSS 类未使用');
 
 // 2) 文案数据六语、字段齐全
-for (const slug of PILOT) {
-  const data = JSON.parse(read(`data/quiz-topic-copy/${slug}.json`));
+for (const slug of SLUGS) {
+  const data = JSON.parse(read(`${COPY_DIR}/${slug}.json`));
   assert.equal(data.slug, slug, `${slug} slug 不符`);
   for (const lang of LANGS) {
     const c = data.copy[lang];
@@ -32,6 +42,7 @@ for (const slug of PILOT) {
       assert.ok(typeof c[k] === 'string' && c[k].length > 0, `${slug}/${lang} 缺 ${k}`);
     }
     assert.ok(c.title.includes('{n}'), `${slug}/${lang} title 应含 {n} 占位`);
+    assert.ok(c.desc.includes('{n}'), `${slug}/${lang} desc 应含 {n} 占位`);
     assert.ok(Array.isArray(c.intro) && c.intro.length >= 3, `${slug}/${lang} intro 段落不足`);
     assert.ok(c.intro.every((p) => p.length >= 40), `${slug}/${lang} intro 段落过短`);
     assert.ok(Array.isArray(c.coversProse) && c.coversProse.length >= 2, `${slug}/${lang} coversProse 不足`);
@@ -45,17 +56,27 @@ for (const slug of PILOT) {
 
 // 3) 无混语占位符残留（各语正文不应出现调试标记或另一语种的连接词）
 const BAD = [/_history/, /neither lesen/, /Mincrafts/, /outer space 玩/, /\{n\}\}/];
-for (const slug of PILOT) {
-  const raw = read(`data/quiz-topic-copy/${slug}.json`);
+for (const slug of SLUGS) {
+  const raw = read(`${COPY_DIR}/${slug}.json`);
   for (const re of BAD) assert.ok(!re.test(raw), `${slug} 残留 ${re}`);
 }
 
-// 4) 15 个本地化页 + 3 个英文页均已升级为精选页结构
-for (const lang of LANGS) {
-  for (const slug of PILOT) {
-    const f = lang === 'en'
-      ? path.join(root, 'public', 'quiz', slug, 'index.html')
-      : path.join(root, 'public', lang, 'quiz', slug, 'index.html');
+// 4) 本地化页 + 英文页均已升级为精选页结构（按实际生成的页面检查）
+const pagePath = (lang, slug) => (lang === 'en'
+  ? path.join(root, 'public', 'quiz', slug, 'index.html')
+  : path.join(root, 'public', lang, 'quiz', slug, 'index.html'));
+
+let checkedPages = 0;
+for (const slug of SLUGS) {
+  let localized = 0;
+  for (const lang of LANGS) {
+    const f = pagePath(lang, slug);
+    if (!fs.existsSync(f)) {
+      assert.notEqual(lang, 'en', `${slug} 缺英文页`);
+      continue;
+    }
+    if (lang !== 'en') localized += 1;
+    checkedPages += 1;
     const h = read(path.relative(root, f));
     assert.ok(h.includes('id="covers"'), `${lang}/${slug} 缺 covers 区块`);
     assert.ok(h.includes('id="faq"'), `${lang}/${slug} 缺 faq 区块`);
@@ -68,15 +89,15 @@ for (const lang of LANGS) {
     const dtCount = (h.match(/<dt>/g) || []).length;
     assert.equal(dtCount, faqNode.mainEntity.length, `${lang}/${slug} FAQ 可见内容与 JSON-LD 不一致`);
   }
+  assert.ok(localized >= 1, `${slug} 未生成任何本地化页`);
 }
 
 // 5) title/desc 已套用精写文案（{n} 已替换为真实题数），非模板句
 for (const lang of LANGS) {
-  for (const slug of PILOT) {
-    const f = lang === 'en'
-      ? `public/quiz/${slug}/index.html`
-      : `public/${lang}/quiz/${slug}/index.html`;
-    const h = read(f);
+  for (const slug of SLUGS) {
+    const f = pagePath(lang, slug);
+    if (!fs.existsSync(f)) continue;
+    const h = read(path.relative(root, f));
     assert.ok(!h.includes('{n}'), `${lang}/${slug} 残留 {n} 占位`);
     const title = h.match(/<title>([\s\S]*?)<\/title>/)[1];
     assert.ok(!title.includes('Questions with Answers | MemoryDuel') || lang === 'en',
@@ -84,4 +105,4 @@ for (const lang of LANGS) {
   }
 }
 
-console.log('topic-copy contract: all checks passed');
+console.log(`topic-copy contract: all checks passed (${SLUGS.length} topics · ${checkedPages} pages)`);

@@ -1,0 +1,263 @@
+{
+  "slug": "actors",
+  "copy": {
+    "en": {
+      "eyebrow": "Film quiz",
+      "crumb": "Famous actors",
+      "h1": "Film Actors Quiz",
+      "intro": [
+        "This quiz is about the people behind some of cinema's most recognisable roles. Across the questions you will meet Johnny Depp as Jack Sparrow, Harrison Ford as the hero of Indiana Jones, and Tom Hanks carrying Forrest Gump. They are household names, but the questions ask for specifics: which actor, which film, which character. It is recognition with a purpose, not just a list of famous faces.",
+        "The questions move between film and television, and between character and performer. Two sit inside Titanic: Kate Winslet plays the lead alongside Leonardo DiCaprio, who is Jack Dawson. Others step into franchises — Robert Downey Jr. as Iron Man and Tony Stark, Alan Rickman as Severus Snape in Harry Potter, Peter Dinklage as Tyrion Lannister in Game of Thrones, and Heath Ledger as the Joker in The Dark Knight. Katniss Everdeen, meanwhile, belongs to The Hunger Games.",
+        "A few questions shift from roles to records. Meryl Streep appears twice: she won Best Actress for The Iron Lady in 2011 and holds the record for the most Academy Award nominations, as of 2024. Peter O'Toole is asked about the most nominations without a win. Every answer comes with a short explanation, the full key sits below the game, and there is no account, no timer and no limit on retries — play once to score, again to learn."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions spread across blockbusters, prestige dramas and long-running franchises. You will move from pirate adventures and romantic epics to superhero films, fantasy series and television, meeting the performers who give those roles their weight.",
+        "Some items ask for the actor behind a character, others for the film or series a character belongs to, and a small group turns to Academy Award records. Recognising a face and naming a role turn out to be different skills."
+      ],
+      "covers": [
+        "Iconic leading roles: Johnny Depp as Jack Sparrow, Harrison Ford in Indiana Jones and Tom Hanks in Forrest Gump",
+        "Titanic and its pair of leads — Kate Winslet and Leonardo DiCaprio as Jack Dawson",
+        "Franchise performers: Robert Downey Jr. as Iron Man, Alan Rickman as Snape, Peter Dinklage as Tyrion and Heath Ledger as the Joker",
+        "Characters and their worlds: Katniss Everdeen in The Hunger Games, Matt Damon in The Martian and Arnold Schwarzenegger as the Terminator",
+        "Academy Award records: Meryl Streep — Best Actress for The Iron Lady and most nominations — and Peter O'Toole's nominations without a win"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz about only one film?",
+          "No. It ranges across many films and series — Forrest Gump, Titanic, Indiana Jones, The Hunger Games, Harry Potter, Game of Thrones, The Dark Knight and The Martian all appear."
+        ],
+        [
+          "Do the questions ask for actors or characters?",
+          "Both. Some give you a character and ask for the performer, such as Jack Sparrow or Tyrion Lannister; others give you a film and ask who starred in it. One asks which series Katniss Everdeen comes from."
+        ],
+        [
+          "Do I need to know the cast by heart?",
+          "No. Every question is written in plain English with short options, and each answer comes with a one-line explanation. The complete answer key sits below the game, so you can replay as often as you like."
+        ],
+        [
+          "Why do Meryl Streep and Peter O'Toole appear?",
+          "They come up through Academy Award records: Streep won Best Actress for The Iron Lady and holds the most nominations as of 2024, while O'Toole is asked about the most nominations without ever winning."
+        ]
+      ],
+      "title": "Film Actors Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on famous actors: Johnny Depp, Meryl Streep, Leonardo DiCaprio and more. From blockbusters to award records, every answer explained."
+    },
+    "de": {
+      "eyebrow": "Film-Quiz",
+      "crumb": "Berühmte Schauspieler",
+      "h1": "Schauspieler-Quiz",
+      "intro": [
+        "Dieses Quiz handelt von den Menschen hinter einigen der bekanntesten Rollen im Kino. In den Fragen begegnen Sie Johnny Depp als Jack Sparrow, Harrison Ford als Held von Indiana Jones und Tom Hanks in Forrest Gump. Es sind Namen, die jeder kennt, doch die Fragen verlangen Genaues: welcher Schauspieler, welcher Film, welche Figur. Wiedererkennen ist hier mit einer Aufgabe verbunden, nicht bloß eine Liste berühmter Gesichter.",
+        "Die Fragen wechseln zwischen Film und Fernsehen sowie zwischen Figur und Darsteller. Zwei spielen in Titanic: Kate Winslet übernimmt die Hauptrolle an der Seite von Leonardo DiCaprio, der Jack Dawson verkörpert. Andere führen in Filmreihen — Robert Downey Jr. als Iron Man und Tony Stark, Alan Rickman als Severus Snape in Harry Potter, Peter Dinklage als Tyrion Lannister in Game of Thrones und Heath Ledger als Joker in The Dark Knight. Katniss Everdeen wiederum gehört zu The Hunger Games.",
+        "Ein paar Fragen wechseln von Rollen zu Rekorden. Meryl Streep taucht zweimal auf: Sie gewann 2011 den Oscar als beste Schauspielerin für The Iron Lady und hält mit Stand 2024 die meisten Oscar-Nominierungen. Peter O'Toole wird nach den meisten Nominierungen ohne Sieg gefragt. Jede Antwort kommt mit einer kurzen Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel, und es gibt kein Konto, keine Uhr und keine Begrenzung der Versuche — einmal spielen zum Punktestand, noch einmal zum Lernen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen verteilen sich auf Blockbuster, anspruchsvolle Dramen und lang laufende Filmreihen. Sie bewegen sich von Piratenabenteuern und romantischen Epen zu Superheldenfilmen, Fantasyserien und Fernsehen und treffen auf die Darsteller, die diesen Rollen Gewicht verleihen.",
+        "Manche Fragen verlangen den Schauspieler hinter einer Figur, andere den Film oder die Reihe, zu der eine Figur gehört, und eine kleine Gruppe dreht sich um Oscar-Rekorde. Ein Gesicht wiederzuerkennen und eine Rolle zu benennen sind offenbar zwei verschiedene Fähigkeiten."
+      ],
+      "covers": [
+        "Bekannte Hauptrollen: Johnny Depp als Jack Sparrow, Harrison Ford in Indiana Jones und Tom Hanks in Forrest Gump",
+        "Titanic und seine beiden Hauptdarsteller — Kate Winslet und Leonardo DiCaprio als Jack Dawson",
+        "Darsteller in Filmreihen: Robert Downey Jr. als Iron Man, Alan Rickman als Snape, Peter Dinklage als Tyrion und Heath Ledger als Joker",
+        "Figuren und ihre Welten: Katniss Everdeen in The Hunger Games, Matt Damon in The Martian und Arnold Schwarzenegger als Terminator",
+        "Oscar-Rekorde: Meryl Streep — beste Schauspielerin für The Iron Lady und die meisten Nominierungen — sowie Peter O'Tooles Nominierungen ohne Sieg"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist dies ein Quiz über nur einen Film?",
+          "Nein. Es reicht über viele Filme und Serien — Forrest Gump, Titanic, Indiana Jones, The Hunger Games, Harry Potter, Game of Thrones, The Dark Knight und The Martian kommen alle vor."
+        ],
+        [
+          "Fragen die Aufgaben nach Schauspielern oder nach Figuren?",
+          "Nach beidem. Manche nennen eine Figur und fragen nach dem Darsteller, etwa Jack Sparrow oder Tyrion Lannister; andere nennen einen Film und fragen, wer darin spielte. Eine fragt, aus welcher Reihe Katniss Everdeen stammt."
+        ],
+        [
+          "Muss ich die Besetzung auswendig kennen?",
+          "Nein. Jede Frage ist in klarem Deutsch formuliert und hat kurze Optionen, und jede Antwort wird mit einer Zeile erklärt. Der vollständige Lösungsschlüssel steht unter dem Spiel, sodass Sie beliebig oft wiederholen können."
+        ],
+        [
+          "Warum tauchen Meryl Streep und Peter O'Toole auf?",
+          "Wegen Oscar-Rekorden: Streep gewann 2011 als beste Schauspielerin für The Iron Lady und hält mit Stand 2024 die meisten Nominierungen, während O'Toole nach den meisten Nominierungen ohne Sieg gefragt wird."
+        ]
+      ],
+      "title": "Schauspieler-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu berühmten Schauspielern: Johnny Depp, Meryl Streep, Leonardo DiCaprio und mehr. Von Blockbustern bis zu Oscar-Rekorden, jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de cine",
+      "crumb": "Actores famosos",
+      "h1": "Quiz sobre actores",
+      "intro": [
+        "Este quiz trata de las personas detrás de algunos de los papeles más reconocibles del cine. A lo largo de las preguntas encontrarás a Johnny Depp como Jack Sparrow, a Harrison Ford como el héroe de Indiana Jones y a Tom Hanks protagonizando Forrest Gump. Son nombres que todo el mundo conoce, pero las preguntas piden precisión: qué actor, qué película, qué personaje. Reconocer un rostro aquí tiene un propósito, no es solo una lista de caras famosas.",
+        "Las preguntas se mueven entre cine y televisión, y entre personaje e intérprete. Dos transcurren en Titanic: Kate Winslet interpreta el papel principal junto a Leonardo DiCaprio, que es Jack Dawson. Otras entran en franquicias —Robert Downey Jr. como Iron Man y Tony Stark, Alan Rickman como Severus Snape en Harry Potter, Peter Dinklage como Tyrion Lannister en Game of Thrones y Heath Ledger como el Joker en The Dark Knight—. Katniss Everdeen, por su parte, pertenece a The Hunger Games.",
+        "Algunas preguntas pasan de los papeles a los récords. Meryl Streep aparece dos veces: ganó el Óscar a mejor actriz por The Iron Lady en 2011 y ostenta el mayor número de nominaciones, hasta 2024. Peter O'Toole es preguntado por las nominaciones más numerosas sin una victoria. Cada respuesta incluye una breve explicación y el solucionario completo está bajo el juego; sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para aprender."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se reparten entre taquillazos, dramas de prestigio y franquicias de larga duración. Pasarás de aventuras de piratas y épicas románticas a películas de superhéroes, series de fantasía y televisión, encontrando a los intérpretes que dan peso a esos papeles.",
+        "Algunas piden el actor detrás de un personaje, otras la película o serie a la que pertenece un personaje, y un pequeño grupo se centra en récords de los Óscar. Reconocer una cara y nombrar un papel resultan ser habilidades distintas."
+      ],
+      "covers": [
+        "Papeles principales conocidos: Johnny Depp como Jack Sparrow, Harrison Ford en Indiana Jones y Tom Hanks en Forrest Gump",
+        "Titanic y sus dos protagonistas — Kate Winslet y Leonardo DiCaprio como Jack Dawson",
+        "Intérpretes de franquicias: Robert Downey Jr. como Iron Man, Alan Rickman como Snape, Peter Dinklage como Tyrion y Heath Ledger como el Joker",
+        "Personajes y sus mundos: Katniss Everdeen en The Hunger Games, Matt Damon en The Martian y Arnold Schwarzenegger como el Terminator",
+        "Récords de los Óscar: Meryl Streep — mejor actriz por The Iron Lady y más nominaciones — y las nominaciones de Peter O'Toole sin victoria"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Es un quiz sobre una sola película?",
+          "No. Abarca muchas películas y series — Forrest Gump, Titanic, Indiana Jones, The Hunger Games, Harry Potter, Game of Thrones, The Dark Knight y The Martian aparecen todas."
+        ],
+        [
+          "¿Piden las preguntas actores o personajes?",
+          "Ambas cosas. Algunas dan un personaje y piden el intérprete, como Jack Sparrow o Tyrion Lannister; otras dan una película y preguntan quién la protagonizó. Una pregunta pide la serie de la que procede Katniss Everdeen."
+        ],
+        [
+          "¿Necesito conocer el reparto de memoria?",
+          "No. Cada pregunta está redactada en español claro y con opciones breves, y cada respuesta se explica con una línea. El solucionario completo está bajo el juego, así que puedes repetirlo cuantas veces quieras."
+        ],
+        [
+          "¿Por qué aparecen Meryl Streep y Peter O'Toole?",
+          "Por récords de los Óscar: Streep ganó a mejor actriz por The Iron Lady y ostenta más nominaciones hasta 2024, mientras que a O'Toole se le pregunta por las nominaciones más numerosas sin ganar."
+        ]
+      ],
+      "title": "Quiz de actores — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre actores famosos: Johnny Depp, Meryl Streep, Leonardo DiCaprio y más. De blockbusters a récords de Óscar, cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz cinéma",
+      "crumb": "Acteurs célèbres",
+      "h1": "Quiz sur les acteurs",
+      "intro": [
+        "Ce quiz porte sur les personnes derrière certains des rôles les plus reconnaissables du cinéma. Au fil des questions, vous croiserez Johnny Depp en Jack Sparrow, Harrison Ford en héros d'Indiana Jones et Tom Hanks dans Forrest Gump. Ce sont des noms que tout le monde connaît, mais les questions demandent de la précision : quel acteur, quel film, quel personnage. Reconnaître un visage sert ici à quelque chose, ce n'est pas seulement une liste de célébrités.",
+        "Les questions passent du cinéma à la télévision, et du personnage à l'interprète. Deux se déroulent dans Titanic : Kate Winslet y tient le rôle principal aux côtés de Leonardo DiCaprio, qui joue Jack Dawson. D'autres entrent dans des franchises — Robert Downey Jr. en Iron Man et Tony Stark, Alan Rickman en Severus Snape dans Harry Potter, Peter Dinklage en Tyrion Lannister dans Game of Thrones et Heath Ledger en Joker dans The Dark Knight. Katniss Everdeen, elle, appartient à The Hunger Games.",
+        "Quelques questions vont des rôles aux records. Meryl Streep apparaît deux fois : elle a remporté l'Oscar de la meilleure actrice pour The Iron Lady en 2011 et détient le plus grand nombre de nominations, jusqu'en 2024. Peter O'Toole est interrogé sur les nominations les plus nombreuses sans victoire. Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite de tentatives — jouez une fois pour marquer, encore une pour apprendre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions se répartissent entre blockbusters, drames de prestige et franchises de longue durée. Vous passerez des aventures de pirates et des épopées romantiques aux films de super-héros, aux séries fantastiques et à la télévision, en rencontrant les interprètes qui donnent leur poids à ces rôles.",
+        "Certaines demandent l'acteur derrière un personnage, d'autres le film ou la série auquel un personnage appartient, et un petit groupe porte sur les records d'Oscar. Reconnaître un visage et nommer un rôle sont finalement deux compétences différentes."
+      ],
+      "covers": [
+        "Rôles principaux célèbres : Johnny Depp en Jack Sparrow, Harrison Ford dans Indiana Jones et Tom Hanks dans Forrest Gump",
+        "Titanic et ses deux interprètes principaux — Kate Winslet et Leonardo DiCaprio en Jack Dawson",
+        "Interprètes de franchises : Robert Downey Jr. en Iron Man, Alan Rickman en Snape, Peter Dinklage en Tyrion et Heath Ledger en Joker",
+        "Personnages et leurs univers : Katniss Everdeen dans The Hunger Games, Matt Damon dans The Martian et Arnold Schwarzenegger en Terminator",
+        "Records d'Oscar : Meryl Streep — meilleure actrice pour The Iron Lady et le plus de nominations — et les nominations de Peter O'Toole sans victoire"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Est-ce un quiz sur un seul film ?",
+          "Non. Il couvre de nombreux films et séries — Forrest Gump, Titanic, Indiana Jones, The Hunger Games, Harry Potter, Game of Thrones, The Dark Knight et The Martian figurent tous."
+        ],
+        [
+          "Les questions portent-elles sur les acteurs ou les personnages ?",
+          "Sur les deux. Certaines donnent un personnage et demandent l'interprète, comme Jack Sparrow ou Tyrion Lannister ; d'autres donnent un film et demandent qui l'a joué. Une question cherche la série d'où vient Katniss Everdeen."
+        ],
+        [
+          "Dois-je connaître la distribution par cœur ?",
+          "Non. Chaque question est rédigée en français clair avec des options courtes, et chaque réponse est expliquée en une ligne. Le corrigé complet se trouve sous le jeu : vous pouvez le rejouer autant de fois que vous le souhaitez."
+        ],
+        [
+          "Pourquoi Meryl Streep et Peter O'Toole apparaissent-ils ?",
+          "À cause de records d'Oscar : Streep a gagné la meilleure actrice pour The Iron Lady et détient le plus de nominations jusqu'en 2024, tandis qu'on demande à O'Toole le plus de nominations sans jamais gagner."
+        ]
+      ],
+      "title": "Quiz sur les acteurs — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les acteurs célèbres : Johnny Depp, Meryl Streep, Leonardo DiCaprio et plus. Des blockbusters aux records d'Oscar, chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "影视测验",
+      "crumb": "著名演员",
+      "h1": "影视演员测验",
+      "intro": [
+        "这份测验问的是一些最令人难忘的银幕角色背后的演员。题目里你会遇到饰演杰克·斯派罗的约翰尼·德普、扮演印第安纳·琼斯那位英雄的哈里森·福特，以及主演《阿甘正传》的汤姆·汉克斯。这些名字人人耳熟，但题目要的是细节：哪位演员、哪部电影、哪个角色。认出一张脸在这里是有目的的，而不只是列一串名人。",
+        "题目在电影与电视之间、角色与演员之间来回切换。有两道出自《泰坦尼克号》：凯特·温斯莱特与莱昂纳多·迪卡普里奥搭档担任主演，后者饰演杰克·道森。另一些走进系列电影——罗伯特·唐尼饰演钢铁侠与托尼·斯塔克，艾伦·里克曼在《哈利·波特》中饰演斯内普，彼得·丁克拉奇在《权力的游戏》中饰演提利昂·兰尼斯特，希斯·莱杰在《黑暗骑士》中饰演小丑。凯特尼斯·伊夫狄恩则属于《饥饿游戏》。",
+        "有几道题从角色转向纪录。梅丽尔·斯特里普出现两次：她凭《铁娘子》在2011年赢得最佳女主角奖，并且截至2024年保持最多奥斯卡提名纪录。彼得·奥图尔被问的是从未获奖却提名最多的纪录。每题都附简短解析，完整答案就在下方；无需账号、没有计时、不限重试——答一遍求分数，再答一遍求弄懂。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目分布在卖座大片、严肃剧情片与长盛不衰的系列作品之间。你会从海盗冒险与浪漫史诗走到超级英雄电影、奇幻剧集与电视荧屏，遇见那些赋予角色分量的演员。",
+        "有些题要你说出角色背后的演员，有些要你说出角色属于哪部电影或哪部剧集，还有一小部分聚焦奥斯卡纪录。认出一张脸与叫出一个角色，原来是两种不同的本领。"
+      ],
+      "covers": [
+        "经典主角：饰演杰克·斯派罗的约翰尼·德普、《印第安纳·琼斯》的哈里森·福特与《阿甘正传》的汤姆·汉克斯",
+        "《泰坦尼克号》与两位主演——凯特·温斯莱特，以及饰演杰克·道森的莱昂纳多·迪卡普里奥",
+        "系列片演员：钢铁侠罗伯特·唐尼、斯内普艾伦·里克曼、提利昂彼得·丁克拉奇与小丑希斯·莱杰",
+        "角色与其世界：《饥饿游戏》的凯特尼斯·伊夫狄恩、《火星救援》的马特·达蒙与终结者阿诺德·施瓦辛格",
+        "奥斯卡纪录：梅丽尔·斯特里普——《铁娘子》最佳女主角及最多提名，以及彼得·奥图尔无获奖的提名纪录"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这是关于某一部电影的测验吗？",
+          "不是。它涵盖许多电影与剧集——《阿甘正传》《泰坦尼克号》《印第安纳·琼斯》《饥饿游戏》《哈利·波特》《权力的游戏》《黑暗骑士》和《火星救援》都有涉及。"
+        ],
+        [
+          "题目问的是演员还是角色？",
+          "两者都有。有些给出角色让你说演员，比如杰克·斯派罗或提利昂·兰尼斯特；有些给出电影问谁主演。还有一道问凯特尼斯·伊夫狄恩出自哪部系列。"
+        ],
+        [
+          "我需要把演员表背下来吗？",
+          "不需要。每道题都用清晰的中文写成，选项简短，每题还附一行解析。完整答案就在下方，你想玩几次都可以。"
+        ],
+        [
+          "为什么会有梅丽尔·斯特里普和彼得·奥图尔？",
+          "因为奥斯卡纪录：斯特里普凭《铁娘子》拿下最佳女主角，并且截至2024年提名最多；奥图尔被问的则是从未获奖却提名最多的纪录。"
+        ]
+      ],
+      "title": "影视演员测验 — {n} 道题附答案",
+      "desc": "{n} 道著名演员题：约翰尼·德普、梅丽尔·斯特里普、莱昂纳多·迪卡普里奥等，从大片到奥斯卡纪录，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "映画クイズ",
+      "crumb": "有名な俳優",
+      "h1": "映画俳優クイズ",
+      "intro": [
+        "このクイズは、映画の最も印象的な役の裏側にいる人々についてです。問題を進めると、ジャックスパロウを演じるジョニー・デップ、インディアナ・ジョーンズの英雄を演じるハリソン・フォード、『フォレスト・ガンプ』の主役を務めるトム・ハンクスに出会います。誰もが知る名前ですが、問題は詳細を尋ねます。どの俳優、どの映画、どの役か。顔を認識することは、ここでは単なる有名人の一覧ではなく、意味を持つ作業です。",
+        "問題は映画とテレビの間を、そして役と俳優の間を行き来します。二問は『タイタニック』を舞台にします。ケイト・ウィンスレットが主役を務め、レオナルド・ディカプリオがジャック・ドーソンを演じます。ほかはシリーズ作品に入り込みます。アイアンマンことトニー・スタークのロバート・ダウニー・ジュニア、『ハリー・ポッター』のスネイプ役アラン・リックマン、『ゲーム・オブ・スローンズ』のティリオン・ラニスター役ピーター・ディンクレイジ、『ダークナイト』のジョーカー役ヒース・レジャーです。カットニス・エヴァディーンは『ハンガー・ゲーム』の出身です。",
+        "役から記録へ移る問題も少数あります。メリル・ストリープは二度登場します。2011年に『アイアン・レディ』で最優秀女優賞を獲得し、2024年時点で最多のアカデミー賞ノミネートを保持しています。ピーター・オトゥールには、受賞なしで最多ノミネートとなった記録が問われます。すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦回数の制限もなし。一度目は得点を、二度目は理解を求めて。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は超大作、重厚なドラマ、長く続くシリーズに広がっています。海賊の冒険とロマンチックな叙事詩から、スーパーヒーロー映画、ファンタジーシリーズ、テレビの世界へと進み、その役に重みを与える俳優たちに出会います。",
+        "ある問題は役の裏の俳優を尋ね、別の問題は役がどの映画やドラマに属するかを尋ねます。少数はアカデミー賞の記録に焦点を当てます。顔を認識することと役を言い当てることは、異なる種類の力なのです。"
+      ],
+      "covers": [
+        "印象的な主役：ジャックスパロウのジョニー・デップ、インディアナ・ジョーンズのハリソン・フォード、フォレスト・ガンプのトム・ハンクス",
+        "タイタニックと二人の主役 — ケイト・ウィンスレット、ジャック・ドーソン役のレオナルド・ディカプリオ",
+        "シリーズ作品の俳優：アイアンマンのロバート・ダウニー・ジュニア、スネイプのアラン・リックマン、ティリオンのピーター・ディンクレイジ、ジョーカーのヒース・レジャー",
+        "役とその世界：ハンガー・ゲームのカットニス・エヴァディーン、火星救援のマット・デイモン、ターミネーターのアーノルド・シュワルツェネッガー",
+        "アカデミー賞記録：アイアン・レディの最優秀女優賞と最多ノミネートを持つメリル・ストリープ、受賞なき最多ノミネートのピーター・オトゥール"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "これは一つの映画だけを扱うクイズですか？",
+          "違います。フォレスト・ガンプ、タイタニック、インディアナ・ジョーンズ、ハンガー・ゲーム、ハリー・ポッター、ゲーム・オブ・スローンズ、ダークナイト、火星救援など、多くの映画とドラマに及びます。"
+        ],
+        [
+          "問題は俳優を尋ねますか、それとも役を尋ねますか？",
+          "両方です。ジャックスパロウやティリオン・ラニスターのように役を挙げて俳優を尋ねるものもあれば、映画を挙げて誰が主演したかを尋ねるものもあります。カットニス・エヴァディーンの出身シリーズを尋ねる問題もあります。"
+        ],
+        [
+          "キャストを暗記する必要がありますか？",
+          "いいえ。すべて平易な日本語で書かれ、選択肢も短く、各解答には一行の解説がつきます。完全な解答一覧はゲームの下にあるので、何度でも繰り返し遊べます。"
+        ],
+        [
+          "なぜメリル・ストリープとピーター・オトゥールが登場するのですか？",
+          "アカデミー賞の記録のためです。ストリープはアイアン・レディで最優秀女優賞を獲得し、2024年時点で最多ノミネートを保持します。オトゥールには受賞なしで最多ノミネートの記録が問われます。"
+        ]
+      ],
+      "title": "映画俳優クイズ — {n}問・解答付き",
+      "desc": "ジョニー・デップ、メリル・ストリープ、レオナルド・ディカプリオなど{n}問。超大作からアカデミー賞記録まで、すべて解説つき。"
+    }
+  }
+}

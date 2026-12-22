@@ -1,0 +1,263 @@
+{
+  "slug": "painters",
+  "copy": {
+    "en": {
+      "eyebrow": "Art quiz",
+      "crumb": "Painters",
+      "h1": "Famous Painters Quiz",
+      "intro": [
+        "A painting can outlive the room it was made for and become an image everyone recognises before they know the artist's name. This quiz works with fifteen such images and the people who made them, from Van Gogh's Starry Night to Rembrandt's The Night Watch and Warhol's Campbell's Soup Cans.",
+        "Pablo Picasso is the recurring figure: his birthplace in Spain, his Blue and Rose periods, Cubism co-founded with the French artist Georges Braque, and the Guernica mural about the bombing of a Basque town. Around him the quiz sets Leonardo da Vinci's Mona Lisa and Michelangelo's Sistine Chapel ceiling, Salvador Dalí's melting clocks in The Persistence of Memory and Edvard Munch's The Scream. It also reaches beyond the easel to Alexander Calder's hanging mobiles, including Clouds and Black and White.",
+        "Every answer comes with a short explanation, and the complete answer key waits below the game. No account, no timer, no limit on retries — play once for the score, then again to remember which hand made which image. You do not need a museum visit first: titles, styles and a few strong stories are enough."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move from Renaissance frescoes and the Dutch Golden Age to Surrealism, Cubism and Pop Art, so the fifteen items span more than four centuries of European and American art.",
+        "Picasso is tested from several sides — where he was born, what he painted in two periods, whom he founded Cubism with and what Guernica depicts — while other questions ask you to name the work rather than the artist."
+      ],
+      "covers": [
+        "Van Gogh and Munch: Starry Night, asked twice, and the screaming figure of The Scream",
+        "Picasso and Cubism: born in Spain, the Blue and Rose periods, Cubism co-founded with Georges Braque, and the Guernica mural",
+        "Renaissance masters: Leonardo da Vinci's Mona Lisa and Michelangelo's ceiling of the Sistine Chapel",
+        "Surrealism and the Dutch Golden Age: Dalí's The Persistence of Memory with its melting clocks and Rembrandt's The Night Watch",
+        "Modern and Pop: Alexander Calder's mobiles Clouds and Black and White, and Andy Warhol's Campbell's Soup Cans"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why is Starry Night asked twice?",
+          "Two separate questions point to the same canvas by Vincent van Gogh, one asking who painted it and one phrasing it the other way round. Both are recognition checks, and both answers are the same."
+        ],
+        [
+          "How many questions are about Picasso?",
+          "Several, but each tests a different fact: his birth country Spain, his Blue and Rose periods, Cubism with Georges Braque, and Guernica, which depicts the bombing of a Basque town."
+        ],
+        [
+          "Do I need to know art movements in detail?",
+          "No. The quiz names the movements it needs: Cubism for Picasso and Braque, Surrealism for Dalí's melting clocks, and Pop Art for Warhol's Campbell's Soup Cans."
+        ],
+        [
+          "Is every question about a painter?",
+          "Nearly all, but one asks about Alexander Calder, known for mobile sculptures such as Clouds and Black and White, and another asks which country Picasso was born in rather than a title."
+        ]
+      ],
+      "title": "Famous Painters Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on famous painters: Van Gogh, Picasso, Leonardo, Dalí, Michelangelo, Warhol and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Kunstquiz",
+      "crumb": "Maler",
+      "h1": "Quiz über berühmte Maler",
+      "intro": [
+        "Ein Gemälde kann den Raum überdauern, für den es entstand, und zu einem Bild werden, das jeder erkennt, bevor er den Namen des Künstlers kennt. Dieses Quiz arbeitet mit fünfzehn solchen Bildern und ihren Schöpfern, von Van Goghs Sternennacht bis zu Rembrandts Nachtwache und Warhols Campbell's-Suppendosen.",
+        "Pablo Picasso ist die wiederkehrende Figur: sein Geburtsland Spanien, seine blaue und seine rosa Periode, der mit dem französischen Künstler Georges Braque gegründete Kubismus und das Wandbild Guernica über die Bombardierung einer baskischen Stadt. Um ihn herum stehen Leonardos Mona Lisa und Michelangelos Decke der Sixtinischen Kapelle, Salvador Dalís schmelzende Uhren in Die Beständigkeit der Erinnerung und Edvard Munchs Der Schrei. Das Quiz geht auch über die Staffelei hinaus zu Alexander Calders hängenden Mobiles, darunter Clouds und Black and White.",
+        "Jede Antwort wird kurz erklärt, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal, um sich zu merken, welche Hand welches Bild schuf. Ein Museumsbesuch ist nicht nötig: Titel, Stile und ein paar starke Geschichten reichen."
+      ],
+      "coversTitle": "Das deckt dieses Quiz ab",
+      "coversProse": [
+        "Die Fragen bewegen sich von Renaissance-Fresken und dem Goldenen Zeitalter der Niederlande zum Surrealismus, Kubismus und zur Pop Art, sodass die fünfzehn Werke mehr als vier Jahrhunderte europäischer und amerikanischer Kunst umspannen.",
+        "Picasso wird von mehreren Seiten geprüft — wo er geboren wurde, was er in zwei Perioden malte, mit wem er den Kubismus gründete und was Guernica zeigt —, während andere Fragen nach dem Werk statt nach dem Künstler fragen."
+      ],
+      "covers": [
+        "Van Gogh und Munch: die Sternennacht, nach der zweimal gefragt wird, und die schreiende Figur in Der Schrei",
+        "Picasso und der Kubismus: geboren in Spanien, blaue und rosa Periode, der mit Georges Braque gegründete Kubismus und das Wandbild Guernica",
+        "Meister der Renaissance: Leonardos Mona Lisa und Michelangelos Decke der Sixtinischen Kapelle",
+        "Surrealismus und Goldenes Zeitalter: Dalís Die Beständigkeit der Erinnerung mit den schmelzenden Uhren und Rembrandts Nachtwache",
+        "Moderne und Pop: Alexander Calders Mobiles Clouds und Black and White sowie Andy Warhols Campbell's-Suppendosen"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum wird nach der Sternennacht zweimal gefragt?",
+          "Zwei verschiedene Fragen zielen auf dasselbe Bild von Vincent van Gogh, einmal nach dem Maler, einmal umgekehrt formuliert. Beide prüfen das Wiedererkennen, und beide Antworten sind gleich."
+        ],
+        [
+          "Wie viele Fragen handeln von Picasso?",
+          "Mehrere, aber jede prüft eine andere Tatsache: sein Geburtsland Spanien, seine blaue und rosa Periode, den Kubismus mit Georges Braque und Guernica, das die Bombardierung einer baskischen Stadt zeigt."
+        ],
+        [
+          "Muss ich die Kunstbewegungen im Detail kennen?",
+          "Nein. Das Quiz nennt die benötigten Strömungen selbst: Kubismus für Picasso und Braque, Surrealismus für Dalís schmelzende Uhren und Pop Art für Warhols Campbell's-Suppendosen."
+        ],
+        [
+          "Geht jede Frage über einen Maler?",
+          "Fast alle, aber eine fragt nach Alexander Calder, bekannt für Mobile-Skulpturen wie Clouds und Black and White, und eine andere fragt nach Picassos Geburtsland statt nach einem Werktitel."
+        ]
+      ],
+      "title": "Quiz über berühmte Maler — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu berühmten Malern: Van Gogh, Picasso, Leonardo, Dalí, Michelangelo, Warhol und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de arte",
+      "crumb": "Pintores",
+      "h1": "Quiz de pintores famosos",
+      "intro": [
+        "Un cuadro puede sobrevivir a la sala para la que se pintó y convertirse en una imagen que todos reconocen antes de saber el nombre del artista. Este quiz trabaja con quince imágenes así y con quienes las crearon, desde La noche estrellada de Van Gogh hasta La ronda de noche de Rembrandt y las latas de sopa Campbell de Warhol.",
+        "Pablo Picasso es la figura recurrente: su país natal, España; sus periodos azul y rosa; el cubismo fundado junto al artista francés Georges Braque, y el mural Guernica sobre el bombardeo de una villa vasca. A su alrededor aparecen la Mona Lisa de Leonardo y el techo de la Capilla Sixtina de Miguel Ángel, los relojes derretidos de La persistencia de la memoria de Salvador Dalí y El grito de Edvard Munch. El quiz también sale del caballete hacia los móviles colgantes de Alexander Calder, entre ellos Clouds y Black and White.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para recordar qué mano hizo qué imagen. No hace falta visitar un museo antes: bastan títulos, estilos y unas cuantas historias potentes."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van de los frescos del Renacimiento y el Siglo de Oro neerlandés al surrealismo, el cubismo y el arte pop, así que las quince obras abarcan más de cuatro siglos de arte europeo y estadounidense.",
+        "Picasso se examina desde varios lados —dónde nació, qué pintó en dos periodos, con quién fundó el cubismo y qué representa Guernica—, mientras otras preguntas piden el título de la obra en lugar del artista."
+      ],
+      "covers": [
+        "Van Gogh y Munch: La noche estrellada, preguntada dos veces, y la figura que grita en El grito",
+        "Picasso y el cubismo: nacido en España, los periodos azul y rosa, el cubismo fundado con Georges Braque y el mural Guernica",
+        "Maestros del Renacimiento: la Mona Lisa de Leonardo y el techo de la Capilla Sixtina de Miguel Ángel",
+        "Surrealismo y Siglo de Oro neerlandés: los relojes derretidos de La persistencia de la memoria de Dalí y La ronda de noche de Rembrandt",
+        "Modernidad y pop: los móviles Clouds y Black and White de Alexander Calder y las latas de sopa Campbell de Andy Warhol"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué se pregunta dos veces por La noche estrellada?",
+          "Dos preguntas distintas apuntan al mismo cuadro de Vincent van Gogh, una por el pintor y otra formulada al revés. Ambas comprueban el reconocimiento y las dos respuestas son la misma."
+        ],
+        [
+          "¿Cuántas preguntas tratan sobre Picasso?",
+          "Varias, pero cada una examina un dato distinto: su país natal España, sus periodos azul y rosa, el cubismo con Georges Braque y Guernica, que representa el bombardeo de una villa vasca."
+        ],
+        [
+          "¿Hay que conocer los movimientos artísticos en detalle?",
+          "No. El quiz nombra los que necesita: cubismo para Picasso y Braque, surrealismo para los relojes derretidos de Dalí y arte pop para las latas de sopa Campbell de Warhol."
+        ],
+        [
+          "¿Todas las preguntas son sobre pintores?",
+          "Casi todas, pero una pregunta por Alexander Calder, conocido por esculturas móviles como Clouds y Black and White, y otra pregunta por el país natal de Picasso en lugar de un título."
+        ]
+      ],
+      "title": "Quiz de pintores famosos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre pintores famosos: Van Gogh, Picasso, Leonardo, Dalí, Miguel Ángel, Warhol y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz d'art",
+      "crumb": "Peintres",
+      "h1": "Quiz sur les peintres célèbres",
+      "intro": [
+        "Un tableau peut survivre à la salle pour laquelle il a été peint et devenir une image que tout le monde reconnaît avant de connaître le nom de l'artiste. Ce quiz travaille avec quinze images de ce genre et ceux qui les ont créées, de La Nuit étoilée de Van Gogh à La Ronde de nuit de Rembrandt et aux boîtes de soupe Campbell de Warhol.",
+        "Pablo Picasso est la figure récurrente : son pays natal, l'Espagne ; ses périodes bleue et rose ; le cubisme fondé avec l'artiste français Georges Braque, et la fresque Guernica sur le bombardement d'une ville basque. Autour de lui se placent La Joconde de Léonard et le plafond de la chapelle Sixtine de Michel-Ange, les montres molles de La Persistance de la mémoire de Salvador Dalí et Le Cri d'Edvard Munch. Le quiz sort aussi du chevalet vers les mobiles suspendus d'Alexander Calder, dont Clouds et Black and White.",
+        "Chaque réponse s'accompagne d'une courte explication, et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais — jouez une fois pour le score, puis encore pour retenir quelle main a fait quelle image. Nul besoin d'avoir visité un musée : les titres, les styles et quelques histoires fortes suffisent."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont des fresques de la Renaissance et du Siècle d'or néerlandais au surréalisme, au cubisme et au pop art, si bien que les quinze œuvres couvrent plus de quatre siècles d'art européen et américain.",
+        "Picasso est examiné sous plusieurs angles — son lieu de naissance, ce qu'il a peint dans deux périodes, avec qui il a fondé le cubisme et ce que représente Guernica —, tandis que d'autres questions demandent le titre de l'œuvre plutôt que l'artiste."
+      ],
+      "covers": [
+        "Van Gogh et Munch : La Nuit étoilée, demandée deux fois, et la figure qui crie dans Le Cri",
+        "Picasso et le cubisme : né en Espagne, périodes bleue et rose, cubisme fondé avec Georges Braque et la fresque Guernica",
+        "Maîtres de la Renaissance : La Joconde de Léonard et le plafond de la chapelle Sixtine de Michel-Ange",
+        "Surréalisme et Siècle d'or néerlandais : les montres molles de La Persistance de la mémoire de Dalí et La Ronde de nuit de Rembrandt",
+        "Moderne et pop : les mobiles Clouds et Black and White d'Alexander Calder et les boîtes de soupe Campbell d'Andy Warhol"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi La Nuit étoilée est-elle demandée deux fois ?",
+          "Deux questions distinctes visent la même toile de Vincent van Gogh, l'une demandant le peintre et l'autre formulée dans l'autre sens. Toutes deux vérifient la reconnaissance, et la réponse est la même."
+        ],
+        [
+          "Combien de questions portent sur Picasso ?",
+          "Plusieurs, mais chacune teste un fait différent : son pays natal l'Espagne, ses périodes bleue et rose, le cubisme avec Georges Braque et Guernica, qui représente le bombardement d'une ville basque."
+        ],
+        [
+          "Faut-il connaître les mouvements artistiques en détail ?",
+          "Non. Le quiz nomme ceux dont il a besoin : le cubisme pour Picasso et Braque, le surréalisme pour les montres molles de Dalí et le pop art pour les boîtes de soupe Campbell de Warhol."
+        ],
+        [
+          "Toutes les questions portent-elles sur des peintres ?",
+          "Presque toutes, mais l'une porte sur Alexander Calder, connu pour ses sculptures mobiles comme Clouds et Black and White, et une autre demande le pays natal de Picasso plutôt qu'un titre."
+        ]
+      ],
+      "title": "Quiz sur les peintres célèbres — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les peintres célèbres : Van Gogh, Picasso, Léonard, Dalí, Michel-Ange, Warhol et d'autres. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "艺术测验",
+      "crumb": "画家",
+      "h1": "名画家测验",
+      "intro": [
+        "一幅画可以比它为之而画的房间活得更久，成为人们还不知道画家名字就先认出的图像。这份测验用十五幅这样的图像和创作它们的人出题，从梵高的《星月夜》到伦勃朗的《夜巡》和沃霍尔的《坎贝尔汤罐头》。",
+        "毕加索是反复出现的主角：出生地西班牙、蓝色与玫瑰时期、与法国画家乔治·布拉克共同创立的立体主义，以及描绘巴斯克小镇被轰炸的壁画《格尔尼卡》。他周围有达·芬奇的《蒙娜丽莎》和米开朗基罗的西斯廷教堂天顶画，达利《记忆的永恒》里融化的钟，以及蒙克的《呐喊》。测验还走出画架，考到亚历山大·考尔德的悬挂动态雕塑，包括《云》和《黑白》。",
+        "每道题都附简短解析，完整答案就在游戏下方。无需账号、没有计时、不限重试——答一遍看分数，再答一遍记住哪只手画了哪幅画。不必先逛美术馆：画名、风格和几个有力的故事就够了。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从文艺复兴壁画和荷兰黄金时代走向超现实主义、立体主义与波普艺术，十五件作品横跨四百多年的欧洲与美国艺术。",
+        "毕加索从几个侧面被考察——出生地、两个时期画了什么、与谁共创立体主义，以及《格尔尼卡》描绘了什么——而其他题目要你答出作品名而不是画家。"
+      ],
+      "covers": [
+        "梵高与蒙克：问了两遍的《星月夜》，以及《呐喊》里尖叫的身影",
+        "毕加索与立体主义：生于西班牙、蓝色与玫瑰时期、与乔治·布拉克共创立体主义，以及壁画《格尔尼卡》",
+        "文艺复兴大师：达·芬奇的《蒙娜丽莎》与米开朗基罗的西斯廷教堂天顶画",
+        "超现实主义与荷兰黄金时代：达利《记忆的永恒》里融化的钟，以及伦勃朗的《夜巡》",
+        "现代与波普：亚历山大·考尔德的动态雕塑《云》与《黑白》，以及安迪·沃霍尔的《坎贝尔汤罐头》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "为什么《星月夜》问了两遍？",
+          "两道不同的题都指向梵高的同一幅画，一道问谁画的，另一道反过来说。两题都在考识别，答案也相同。"
+        ],
+        [
+          "有多少道题关于毕加索？",
+          "好几道，但每道考一个不同的事实：出生国西班牙、蓝色与玫瑰时期、与乔治·布拉克的立体主义，以及描绘巴斯克小镇被轰炸的《格尔尼卡》。"
+        ],
+        [
+          "需要详细了解艺术流派吗？",
+          "不需要。测验自己会点出需要的流派：毕加索与布拉克的立体主义、达利融化钟表的超现实主义、沃霍尔汤罐头的波普艺术。"
+        ],
+        [
+          "每道题都是关于画家的吗？",
+          "几乎都是，但有一道问的是以《云》《黑白》等动态雕塑闻名的亚历山大·考尔德，还有一道问的是毕加索的出生国而不是画名。"
+        ]
+      ],
+      "title": "名画家测验 — {n} 道题附答案",
+      "desc": "{n} 道名画家题：梵高、毕加索、达·芬奇、达利、米开朗基罗、沃霍尔等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "美術クイズ",
+      "crumb": "画家",
+      "h1": "有名画家クイズ",
+      "intro": [
+        "絵画は、描かれた部屋より長く生き残り、画家の名を知る前にだれもが認める一枚になることがあります。このクイズは十五のそんな作品と描いた人を扱います。ゴッホの『星月夜』からレンブラントの『夜警』、ウォーホルの『キャンベル・スープの缶』まで。",
+        "繰り返し登場するのはパブロ・ピカソです。生まれた国スペイン、青の時代とバラ色の時代、フランスの画家ジョルジュ・ブラックとともに築いたキュビスム、そしてバスクの町の爆撃を描いた壁画『ゲルニカ』。その周りにレオナルドの『モナ・リザ』とミケランジェロのシスティーナ礼拝堂天井画、サルバドール・ダリの『記憶の固執』の溶ける時計、エドヴァルド・ムンクの『叫び』が並びます。イーゼルを離れ、アレクサンダー・カルダーの吊り下げモビール『雲』『白と黒』も登場します。",
+        "すべての答えに短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限もなし。一度目は得点を、二度目はどの手がどの絵を描いたかを覚えるために。美術館に行ったことがなくても大丈夫です。作品名、様式、いくつかの強い物語で足ります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はルネサンスの壁画やオランダ黄金時代からシュルレアリスム、キュビスム、ポップアートへと進み、十五の作品はヨーロッパとアメリカの四世紀を超える美術に及びます。",
+        "ピカソは複数の側面から問われます。生まれた場所、二つの時代に描いたもの、だれとキュビスムを築いたか、そして『ゲルニカ』が何を描くか。一方で画家ではなく作品名を答える問題もあります。"
+      ],
+      "covers": [
+        "ゴッホとムンク：二度問われる『星月夜』、そして『叫び』で叫ぶ人物",
+        "ピカソとキュビスム：スペイン生まれ、青の時代とバラ色の時代、ジョルジュ・ブラックと築いたキュビスム、壁画『ゲルニカ』",
+        "ルネサンスの巨匠：レオナルドの『モナ・リザ』とミケランジェロのシスティーナ礼拝堂天井画",
+        "シュルレアリスムとオランダ黄金時代：ダリ『記憶の固執』の溶ける時計と、レンブラントの『夜警』",
+        "近代とポップ：アレクサンダー・カルダーのモビール『雲』『白と黒』、アンディ・ウォーホルの『キャンベル・スープの缶』"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "なぜ『星月夜』が二度も問われるのですか？",
+          "別々の二問が同じゴッホの作品を指しているからです。一方は描いた人を尋ね、もう一方は逆の言い方で尋ねます。どちらも認識を確かめる問題で、答えは同じです。"
+        ],
+        [
+          "ピカソに関する問題はいくつありますか？",
+          "いくつかありますが、それぞれ別の事実を問います。生まれた国スペイン、青の時代とバラ色の時代、ジョルジュ・ブラックとのキュビスム、そしてバスクの町の爆撃を描いた『ゲルニカ』です。"
+        ],
+        [
+          "美術運動を詳しく知っている必要がありますか？",
+          "いいえ。必要な様式はクイズが名指しします。ピカソとブラックのキュビスム、ダリの溶ける時計のシュルレアリスム、ウォーホルのスープ缶のポップアートです。"
+        ],
+        [
+          "すべての問いは画家についてですか？",
+          "ほとんどはそうですが、一つは『雲』『白と黒』などのモビール彫刻で知られるアレクサンダー・カルダーを問い、別の一つは作品名ではなくピカソの生まれた国を尋ねます。"
+        ]
+      ],
+      "title": "有名画家クイズ — {n}問・解答付き",
+      "desc": "ゴッホ、ピカソ、レオナルド、ダリ、ミケランジェロ、ウォーホルなど、有名画家の{n}問。すべて解説付き。"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "rivers",
+  "copy": {
+    "en": {
+      "title": "Rivers Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question rivers quiz: the Nile, Amazon, Mekong, Danube, Ganges, Congo and Lake Baikal, plus borders, deltas and basins. Every answer explained.",
+      "eyebrow": "Rivers quiz",
+      "crumb": "World rivers",
+      "h1": "World Rivers Quiz",
+      "intro": [
+        "Rivers decide where cities rise, where borders fall and where religions take root. This quiz follows fifteen questions across the world's great waterways, starting with the Nile: the longest river in the world, flowing through the Sahara Desert to the Mediterranean, central to ancient Egyptian civilisation, passing through eleven countries, and given a source in Tanzania by one question. It also names the Mekong, with Vientiane on its banks, and the Congo, whose mouth lies in the Republic of the Congo.",
+        "South America and North America follow: the Paraná as the second-longest river in South America after the Amazon; the Amazon with the largest drainage basin, the greatest average discharge and the longest river system when its tributaries are counted; and the Rio Grande, which forms part of the border between the United States and Mexico before entering the Gulf of Mexico.",
+        "The final group turns to South Asia and Europe: the Ganges, sacred in Hinduism and flowing mainly through India; the Ganges, Indus and Brahmaputra all draining into the Bay of Bengal; Lake Baikal as the world's deepest lake; and the Danube, the European river known as the Blue Danube. Every answer comes with a short explanation and the full key sits below the game. No account, no timer, no limit on retries."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "Three questions circle the Nile from different sides — its length and desert course, its role in Egyptian civilisation and the countries it crosses — showing that one river can be tested through geography, history and hydrology.",
+        "The Amazon is treated the same way: it is not the longest single river, but it holds the largest drainage basin, the greatest average discharge and the longest river system when tributaries are added. One question leaves rivers entirely to ask about the world's deepest lake, Lake Baikal."
+      ],
+      "covers": [
+        "The Nile: longest river, flowing through the Sahara to the Mediterranean, central to ancient Egypt, eleven countries and a source in Tanzania",
+        "South America: the Paraná as second-longest after the Amazon, and the Amazon's basin, discharge and tributary system",
+        "Asia: the Mekong and Vientiane, the Ganges in Hinduism and India, and the Bay of Bengal outlet",
+        "Africa and North America: the Congo's mouth in the Republic of the Congo and the Rio Grande on the US-Mexico border",
+        "Europe and lakes: the Danube, the Blue Danube, and Lake Baikal as the deepest lake"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is the Amazon or the Nile the longest river?",
+          "The quiz treats the Nile as the longest river in the world. The Amazon appears with other records: the Paraná is named as the second-longest river in South America after the Amazon, while the Amazon itself holds the largest drainage basin, the greatest average discharge and the longest river system by combined tributary length."
+        ],
+        [
+          "How many countries does the Nile flow through?",
+          "The quiz gives eleven, including Egypt, Sudan and Uganda, and names Tanzania as the African country where the Nile has its source."
+        ],
+        [
+          "Why is a lake in a rivers quiz?",
+          "Because one question steps off the riverbank to ask for the world's deepest lake, and the answer is Lake Baikal. The rest of the quiz stays with rivers, including the Mekong, Congo, Paraná, Amazon, Rio Grande, Ganges, Indus, Brahmaputra, Danube and Nile."
+        ],
+        [
+          "Which rivers drain into the Bay of Bengal?",
+          "The Ganges, the Indus and the Brahmaputra, according to one question. The Ganges is also described as sacred in Hinduism and as flowing primarily through India."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Flüsse-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Flüssen: Nil, Amazonas, Mekong, Donau, Ganges, Kongo und Baikalsee, dazu Grenzen, Deltas und Becken. Jede Antwort erklärt.",
+      "eyebrow": "Flüsse-Quiz",
+      "crumb": "Flüsse der Welt",
+      "h1": "Quiz zu den Flüssen der Welt",
+      "intro": [
+        "Flüsse entscheiden, wo Städte entstehen, wo Grenzen fallen und wo Religionen Wurzeln schlagen. Dieses Quiz folgt fünfzehn Fragen über die großen Wasserwege der Welt und beginnt mit dem Nil: der längste Fluss der Welt, der durch die Sahara ins Mittelmeer fließt, zentral für die altägyptische Zivilisation steht, elf Länder durchquert und in einer Frage mit einer Quelle in Tansania verbunden wird. Genannt werden auch der Mekong mit Vientiane an seinen Ufern und der Kongo, dessen Mündung in der Republik Kongo liegt.",
+        "Südamerika und Nordamerika folgen: der Paraná als zweitlängster Fluss Südamerikas nach dem Amazonas; der Amazonas mit dem größten Einzugsgebiet, der größten mittleren Wasserführung und dem längsten Flusssystem, wenn man die Nebenflüsse mitzählt; und der Rio Grande, der einen Teil der Grenze zwischen den Vereinigten Staaten und Mexiko bildet und in den Golf von Mexiko mündet.",
+        "Die letzte Gruppe wendet sich Südasien und Europa zu: dem Ganges, heilig im Hinduismus und vor allem durch Indien fließend; dem Ganges, Indus und Brahmaputra, die alle in den Golf von Bengalen münden; dem Baikalsee als tiefstem See der Welt; und der Donau, dem europäischen Fluss, der als Blaue Donau bekannt ist. Jede Antwort kommt mit einer kurzen Erklärung, der Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Drei Fragen kreisen den Nil von verschiedenen Seiten ein — Länge und Wüstenlauf, Rolle in der ägyptischen Zivilisation und die Länder, die er durchquert — und zeigen, dass ein Fluss sich über Geografie, Geschichte und Hydrologie prüfen lässt.",
+        "Mit dem Amazonas wird ähnlich verfahren: Er ist nicht der längste einzelne Fluss, hält aber das größte Einzugsgebiet, die größte mittlere Wasserführung und, mit Nebenflüssen gezählt, das längste Flusssystem. Eine Frage verlässt ganz die Flüsse und fragt nach dem tiefsten See der Welt, dem Baikalsee."
+      ],
+      "covers": [
+        "Der Nil: längster Fluss, durch die Sahara ins Mittelmeer, zentral für das alte Ägypten, elf Länder und eine Quelle in Tansania",
+        "Südamerika: der Paraná als zweitlängster nach dem Amazonas sowie Einzugsgebiet, Wasserführung und Nebenflusssystem des Amazonas",
+        "Asien: der Mekong mit Vientiane, der Ganges im Hinduismus und in Indien sowie die Mündung in den Golf von Bengalen",
+        "Afrika und Nordamerika: die Mündung des Kongo in der Republik Kongo und der Rio Grande an der Grenze zwischen den USA und Mexiko",
+        "Europa und Seen: die Donau, die Blaue Donau, und der Baikalsee als tiefster See"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist der Amazonas oder der Nil der längste Fluss?",
+          "Das Quiz behandelt den Nil als längsten Fluss der Welt. Der Amazonas erscheint mit anderen Rekorden: Als zweitlängster Fluss Südamerikas nach dem Amazonas wird der Paraná genannt, während der Amazonas selbst für das größte Einzugsgebiet, die größte mittlere Wasserführung und das längste Flusssystem mit Nebenflüssen steht."
+        ],
+        [
+          "Durch wie viele Länder fließt der Nil?",
+          "Das Quiz nennt elf, darunter Ägypten, Sudan und Uganda, und nennt Tansania als das afrikanische Land, in dem der Nil entspringt."
+        ],
+        [
+          "Warum kommt ein See in einem Fluss-Quiz vor?",
+          "Weil eine Frage vom Flussufer abschweift und nach dem tiefsten See der Welt fragt; die Antwort ist der Baikalsee. Der Rest des Quiz bleibt bei Flüssen, darunter Mekong, Kongo, Paraná, Amazonas, Rio Grande, Ganges, Indus, Brahmaputra, Donau und Nil."
+        ],
+        [
+          "Welche Flüsse münden in den Golf von Bengalen?",
+          "Laut einer Frage der Ganges, der Indus und der Brahmaputra. Der Ganges wird zudem als heilig im Hinduismus beschrieben und fließt vor allem durch Indien."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de ríos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre ríos: el Nilo, Amazonas, Mekong, Danubio, Ganges, Congo y el lago Baikal. Cada respuesta, explicada.",
+      "eyebrow": "Quiz de ríos",
+      "crumb": "Ríos del mundo",
+      "h1": "Quiz de los ríos del mundo",
+      "intro": [
+        "Los ríos deciden dónde surgen las ciudades, dónde caen las fronteras y dónde echan raíces las religiones. Este quiz sigue quince preguntas por las grandes corrientes del mundo y empieza por el Nilo: el río más largo del mundo, que atraviesa el Sáhara hasta el Mediterráneo, fue central para la antigua civilización egipcia, pasa por once países y en una pregunta tiene su fuente en Tanzania. También nombra el Mekong, con Vientián en sus orillas, y el Congo, cuya desembocadura está en la República del Congo.",
+        "Siguen Sudamérica y Norteamérica: el Paraná como segundo río más largo de Sudamérica después del Amazonas; el Amazonas con la mayor cuenca, el mayor caudal medio y el sistema fluvial más largo si se cuentan sus afluentes; y el Río Grande, que forma parte de la frontera entre Estados Unidos y México antes de entrar en el golfo de México.",
+        "El último grupo mira al sur de Asia y Europa: el Ganges, sagrado en el hinduismo y que corre principalmente por India; el Ganges, el Indo y el Brahmaputra, que desembocan todos en el golfo de Bengala; el lago Baikal como el lago más profundo del mundo; y el Danubio, el río europeo conocido como el Danubio Azul. Cada respuesta incluye una explicación breve y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Tres preguntas rodean el Nilo desde lados distintos —su longitud y curso por el desierto, su papel en la civilización egipcia y los países que cruza—, y muestran que un río se puede examinar desde la geografía, la historia y la hidrología.",
+        "Con el Amazonas se hace algo parecido: no es el río más largo, pero tiene la mayor cuenca, el mayor caudal medio y el sistema fluvial más largo al sumar sus afluentes. Una pregunta deja por completo los ríos para preguntar por el lago más profundo del mundo, el Baikal."
+      ],
+      "covers": [
+        "El Nilo: río más largo, del Sáhara al Mediterráneo, central para el antiguo Egipto, once países y una fuente en Tanzania",
+        "Sudamérica: el Paraná como segundo más largo después del Amazonas, y la cuenca, el caudal y los afluentes del Amazonas",
+        "Asia: el Mekong y Vientián, el Ganges en el hinduismo y en India, y la desembocadura en el golfo de Bengala",
+        "África y Norteamérica: la desembocadura del Congo en la República del Congo y el Río Grande en la frontera entre Estados Unidos y México",
+        "Europa y lagos: el Danubio, el Danubio Azul, y el lago Baikal como lago más profundo"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Cuál es el río más largo, el Amazonas o el Nilo?",
+          "El quiz presenta al Nilo como el río más largo del mundo. El Amazonas aparece con otros récords: el Paraná se nombra como el segundo río más largo de Sudamérica después del Amazonas, mientras que el Amazonas tiene la mayor cuenca, el mayor caudal medio y el sistema fluvial más largo contando sus afluentes."
+        ],
+        [
+          "¿Por cuántos países pasa el Nilo?",
+          "El quiz indica once, entre ellos Egipto, Sudán y Uganda, y nombra Tanzania como el país africano donde nace el Nilo."
+        ],
+        [
+          "¿Por qué hay un lago en un quiz de ríos?",
+          "Porque una pregunta se aparta de la orilla para pedir el lago más profundo del mundo, y la respuesta es el lago Baikal. El resto del quiz sigue con ríos, como el Mekong, Congo, Paraná, Amazonas, Río Grande, Ganges, Indo, Brahmaputra, Danubio y Nilo."
+        ],
+        [
+          "¿Qué ríos desembocan en el golfo de Bengala?",
+          "Según una pregunta, el Ganges, el Indo y el Brahmaputra. El Ganges también se describe como sagrado en el hinduismo y como río que corre principalmente por India."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz fleuves — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les fleuves : le Nil, l'Amazone, le Mékong, le Danube, le Gange, le Congo et le lac Baïkal. Chaque réponse expliquée.",
+      "eyebrow": "Quiz fleuves",
+      "crumb": "Fleuves du monde",
+      "h1": "Quiz sur les fleuves du monde",
+      "intro": [
+        "Les fleuves décident où naissent les villes, où tombent les frontières et où les religions prennent racine. Ce quiz suit quinze questions le long des grands cours d'eau du monde et commence par le Nil : fleuve le plus long du monde, qui traverse le Sahara jusqu'à la Méditerranée, fut central pour la civilisation égyptienne antique, passe par onze pays et, dans une question, prend sa source en Tanzanie. Il nomme aussi le Mékong, avec Vientiane sur ses rives, et le Congo, dont l'embouchure se trouve en République du Congo.",
+        "L'Amérique du Sud et l'Amérique du Nord suivent : le Paraná comme deuxième plus long fleuve d'Amérique du Sud après l'Amazone ; l'Amazone avec le plus grand bassin versant, le plus fort débit moyen et le plus long système fluvial si l'on compte ses affluents ; et le Rio Grande, qui forme une partie de la frontière entre les États-Unis et le Mexique avant de se jeter dans le golfe du Mexique.",
+        "Le dernier groupe se tourne vers l'Asie du Sud et l'Europe : le Gange, sacré dans l'hindouisme et coulant principalement en Inde ; le Gange, l'Indus et le Brahmapoutre, qui se jettent tous dans le golfe du Bengale ; le lac Baïkal comme lac le plus profond du monde ; et le Danube, le fleuve européen connu comme le Beau Danube bleu. Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Trois questions entourent le Nil sous des angles différents — sa longueur et son parcours dans le désert, son rôle dans la civilisation égyptienne et les pays qu'il traverse — et montrent qu'un fleuve s'examine par la géographie, l'histoire et l'hydrologie.",
+        "On procède de même avec l'Amazone : il n'est pas le fleuve le plus long, mais il détient le plus grand bassin versant, le plus fort débit moyen et, affluents compris, le plus long système fluvial. Une question quitte tout à fait les fleuves pour demander le lac le plus profond du monde, le Baïkal."
+      ],
+      "covers": [
+        "Le Nil : fleuve le plus long, du Sahara à la Méditerranée, central pour l'Égypte antique, onze pays et une source en Tanzanie",
+        "Amérique du Sud : le Paraná deuxième plus long après l'Amazone, et le bassin, le débit et les affluents de l'Amazone",
+        "Asie : le Mékong et Vientiane, le Gange dans l'hindouisme et en Inde, et l'embouchure dans le golfe du Bengale",
+        "Afrique et Amérique du Nord : l'embouchure du Congo en République du Congo et le Rio Grande à la frontière entre les États-Unis et le Mexique",
+        "Europe et lacs : le Danube, le Beau Danube bleu, et le lac Baïkal comme lac le plus profond"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Le Nil ou l'Amazone : lequel est le plus long ?",
+          "Le quiz présente le Nil comme le fleuve le plus long du monde. L'Amazone apparaît avec d'autres records : le Paraná est nommé deuxième plus long fleuve d'Amérique du Sud après l'Amazone, tandis que l'Amazone détient le plus grand bassin versant, le plus fort débit moyen et le plus long système fluvial en comptant ses affluents."
+        ],
+        [
+          "Combien de pays le Nil traverse-t-il ?",
+          "Le quiz en cite onze, dont l'Égypte, le Soudan et l'Ouganda, et nomme la Tanzanie comme le pays africain où le Nil prend sa source."
+        ],
+        [
+          "Pourquoi un lac dans un quiz sur les fleuves ?",
+          "Parce qu'une question quitte la berge pour demander le lac le plus profond du monde, et la réponse est le lac Baïkal. Le reste du quiz reste sur les fleuves, dont le Mékong, le Congo, le Paraná, l'Amazone, le Rio Grande, le Gange, l'Indus, le Brahmapoutre, le Danube et le Nil."
+        ],
+        [
+          "Quels fleuves se jettent dans le golfe du Bengale ?",
+          "Selon une question, le Gange, l'Indus et le Brahmapoutre. Le Gange est aussi décrit comme sacré dans l'hindouisme et coulant principalement en Inde."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "河流测验 — {n} 道题附答案",
+      "desc": "{n} 道河流题：尼罗河、亚马孙河、湄公河、多瑙河、恒河、刚果河与贝加尔湖，每题附解析。",
+      "eyebrow": "河流测验",
+      "crumb": "世界河流",
+      "h1": "世界河流测验",
+      "intro": [
+        "河流决定城市在哪里兴起、边界在哪里落下、宗教在哪里扎根。这份测验用十五道题沿世界大河而行，从尼罗河开始：它是世界最长的河流，穿过撒哈拉沙漠流入地中海，是古埃及文明的中心，流经十一个国家，其中一题说它的源头在坦桑尼亚。题目还提到岸上有万象的湄公河，以及入海口位于刚果共和国的刚果河。",
+        "接着是南美洲与北美洲：巴拉那河是亚马孙河之后南美洲第二长的河；亚马孙河拥有最大的流域、最大的平均流量，把支流也算进去则是最长的水系；格兰德河则构成美国与墨西哥边界的一部分，最后注入墨西哥湾。",
+        "最后一组转向南亚与欧洲：恒河在印度教中神圣，主要流经印度；恒河、印度河与布拉马普特拉河都注入孟加拉湾；贝加尔湖是世界最深的湖；多瑙河则是欧洲那条被称为“蓝色多瑙河”的河。每题都有简短解析，完整答案就在游戏下方。无需账号、没有计时、不限重试。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "三道题从不同侧面围绕尼罗河——长度与沙漠中的流向、在埃及文明中的角色、流经的国家——说明一条河可以从地理、历史和水文三个角度来考。",
+        "亚马孙河也得到类似处理：它不是最长的单条河流，却拥有最大的流域、最大的平均流量，加上支流后还是最长的水系。有一题完全离开河流，去问世界最深的湖——贝加尔湖。"
+      ],
+      "covers": [
+        "尼罗河：世界最长河流，穿过撒哈拉注入地中海，古埃及文明的中心，流经十一国，源头在坦桑尼亚",
+        "南美洲：巴拉那河是亚马孙河之后第二长的河，以及亚马孙河的流域、流量与支流系统",
+        "亚洲：湄公河与万象、恒河与印度教和印度，以及注入孟加拉湾",
+        "非洲与北美洲：刚果河入海口在刚果共和国，格兰德河位于美墨边界",
+        "欧洲与湖泊：多瑙河、蓝色多瑙河，以及作为最深湖泊的贝加尔湖"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "最长河流是亚马孙河还是尼罗河？",
+          "测验把尼罗河列为世界最长河流。亚马孙河则以其他纪录出现：巴拉那河被点名为亚马孙河之后南美洲第二长的河，而亚马孙河本身以最大流域、最大平均流量和把支流计入后的最长水系著称。"
+        ],
+        [
+          "尼罗河流经多少个国家？",
+          "测验给出十一个，包括埃及、苏丹和乌干达，并说尼罗河的源头在非洲国家坦桑尼亚。"
+        ],
+        [
+          "为什么河流测验里会有湖？",
+          "因为有一道题离开河岸，问世界最深的湖，答案是贝加尔湖。其余题目仍然是河流，包括湄公河、刚果河、巴拉那河、亚马孙河、格兰德河、恒河、印度河、布拉马普特拉河、多瑙河和尼罗河。"
+        ],
+        [
+          "哪些河流注入孟加拉湾？",
+          "按其中一题，是恒河、印度河和布拉马普特拉河。恒河还被描述为在印度教中神圣，主要流经印度。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "川クイズ — {n}問・解答付き",
+      "desc": "ナイル川、アマゾン川、メコン川、ドナウ川、ガンジス川、コンゴ川、バイカル湖などを扱う{n}問の川クイズ。すべて解説つき。",
+      "eyebrow": "川クイズ",
+      "crumb": "世界の川",
+      "h1": "世界の川クイズ",
+      "intro": [
+        "川は都市がどこに生まれ、国境がどこに引かれ、宗教がどこに根を下ろすかを決めます。このクイズは世界の大きな流れを十五問でたどり、ナイル川から始めます。世界最長の川で、サハラ砂漠を抜けて地中海へ注ぎ、古代エジプト文明の中心であり、十一の国を通り、ある問題では源がタンザニアにあるとされています。岸にビエンチャンのあるメコン川や、河口がコンゴ共和国にあるコンゴ川も登場します。",
+        "続いて南アメリカと北アメリカです。アマゾン川に次ぐ南アメリカ第二の長さの川としてパラナ川、最大の流域面積、最大の平均流量、支流を合わせると最長の河川系を持つアマゾン川、そしてアメリカ合衆国とメキシコの国境の一部を成し、メキシコ湾に注ぐリオグランデ川です。",
+        "最後の組は南アジアとヨーロッパへ向きます。ヒンドゥー教で聖なる川とされ、主にインドを流れるガンジス川。ガンジス川、インダス川、ブラマプトラ川はいずれもベンガル湾に注ぎます。世界で最も深い湖としてのバイカル湖。そして「青きドナウ」で知られるヨーロッパの川、ドナウ川です。どの答えにも短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、何度でも再挑戦できます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "三つの問題がナイル川を別の側面から取り囲みます。長さと砂漠を抜ける流路、エジプト文明での役割、通過する国々で、一つの川を地理、歴史、水文から問えることを示します。",
+        "アマゾン川も同様です。単独の最長の川ではありませんが、最大の流域面積、最大の平均流量、そして支流を合わせた最長の河川系を持っています。一問だけ川を離れ、世界で最も深い湖バイカル湖を尋ねます。"
+      ],
+      "covers": [
+        "ナイル川：最長の川、サハラを抜けて地中海へ、古代エジプトの中心、十一の国、タンザニアの源",
+        "南アメリカ：アマゾン川に次ぐ第二の長さのパラナ川、アマゾン川の流域・流量・支流系",
+        "アジア：メコン川とビエンチャン、ヒンドゥー教とインドのガンジス川、ベンガル湾への注ぎ口",
+        "アフリカと北アメリカ：コンゴ共和国にあるコンゴ川の河口、アメリカ合衆国とメキシコの国境のリオグランデ川",
+        "ヨーロッパと湖：ドナウ川、青きドナウ、最深の湖であるバイカル湖"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "最長の川はアマゾン川とナイル川のどちらですか？",
+          "クイズはナイル川を世界最長の川として扱います。アマゾン川は別の記録で登場します。パラナ川はアマゾン川に次ぐ南アメリカ第二の長さの川として名が挙がり、アマゾン川自身は最大の流域面積、最大の平均流量、支流を含めた最長の河川系で知られます。"
+        ],
+        [
+          "ナイル川はどれだけの国を通りますか？",
+          "クイズはエジプト、スーダン、ウガンダを含む十一の国を挙げ、ナイル川の源があるアフリカの国としてタンザニアを名指しします。"
+        ],
+        [
+          "なぜ川のクイズに湖が出るのですか？",
+          "一つの問題が川岸を離れ、世界で最も深い湖を尋ねるからです。答えはバイカル湖です。残りの問題は川のままで、メコン川、コンゴ川、パラナ川、アマゾン川、リオグランデ川、ガンジス川、インダス川、ブラマプトラ川、ドナウ川、ナイル川が登場します。"
+        ],
+        [
+          "どの川がベンガル湾に注ぎますか？",
+          "一つの問題によれば、ガンジス川、インダス川、ブラマプトラ川です。ガンジス川はヒンドゥー教で聖なる川とされ、主にインドを流れるとも説明されています。"
+        ]
+      ]
+    }
+  }
+}

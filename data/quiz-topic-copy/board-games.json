@@ -1,0 +1,263 @@
+{
+  "slug": "board-games",
+  "copy": {
+    "en": {
+      "eyebrow": "Board game quiz",
+      "crumb": "Board games",
+      "h1": "Board Games Quiz",
+      "intro": [
+        "Board games reward two different kinds of knowledge: knowing the rules and knowing the small facts that surround them. This quiz mixes both across fifteen questions on Monopoly, chess, Go, Risk, Scrabble, Mahjong and a trading card game. You will be asked for colours, square counts, piece names and objectives — the sort of detail that is obvious once you see it and surprisingly easy to forget under pressure.",
+        "Monopoly gives up several answers: the prison space is Jail, Boardwalk and Park Place are Dark Blue, and passing Go earns Money. Chess questions run from the two-move Fool's mate to the Queen — the most powerful piece, able to move any number of squares in any direction but not to jump — through the Fork and the Ruy López opening. Go asks about the black stones of the first player and a goal of surrounding territory.",
+        "The remaining questions stretch the field: Risk is about conquering territories and eliminating opponents, a Scrabble board has 225 squares, a standard Mahjong competition set has 144 tiles, and Wizards of the Coast launched Magic: The Gathering in 1993. Every answer includes a short explanation and the full key sits below the game. No account, no timer, no limit on retries — play once for a score, then again to learn."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions are weighted towards games with long histories and simple, checkable facts. Monopoly and chess appear most often, but Go, Risk, Scrabble and Mahjong each get their own moment, so the quiz does not become a test of one title.",
+        "Several questions circle back to the same game from a different direction — a colour, then a rule, then a name. That is deliberate: recognising a board detail and explaining what it does are two separate skills."
+      ],
+      "covers": [
+        "Monopoly: Jail as the prison space, Dark Blue Boardwalk and Park Place, and Money collected when passing Go",
+        "Chess: the two-move Fool's mate, the Queen as most powerful piece, the Fork and the Ruy López opening",
+        "Go: the first player's black stones, a two-player grid and scoring by surrounding territory",
+        "Risk's goal of conquering territories, Scrabble's 225 squares and Mahjong's 144 tiles",
+        "Wizards of the Coast and the 1993 launch of Magic: The Gathering"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this only a chess quiz?",
+          "No. Chess supplies several questions, but Monopoly, Go, Risk, Scrabble, Mahjong and Magic: The Gathering all appear. The answers cover colours, tile counts, openings and objectives rather than one game's rules."
+        ],
+        [
+          "Do I need to be a strong player?",
+          "No. The questions ask for fixed facts — how many squares are on a Scrabble board, what colour Boardwalk is, which chess piece moves in any direction. You do not have to win a game to answer them."
+        ],
+        [
+          "Why do some games come up more than once?",
+          "Because a single game can support several different facts. Monopoly gives a prison space, a colour and a Go-square rule; chess gives a mating pattern, a piece, a tactic and an opening."
+        ],
+        [
+          "Which answer is the most powerful chess piece?",
+          "The Queen. It can move any number of squares in any direction, but it cannot jump over other pieces. The quiz also asks for the two-move win called Fool's mate."
+        ]
+      ],
+      "title": "Board Games Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on board games: Monopoly, chess, Go, Risk, Scrabble, Mahjong and Magic: The Gathering. Every answer comes with an explanation."
+    },
+    "de": {
+      "eyebrow": "Brettspiel-Quiz",
+      "crumb": "Brettspiele",
+      "h1": "Quiz über Brettspiele",
+      "intro": [
+        "Brettspiele belohnen zwei Arten von Wissen: die Regeln zu kennen und die kleinen Fakten darum herum. Dieses Quiz mischt beides in fünfzehn Fragen zu Monopoly, Schach, Go, Risk, Scrabble, Mahjong und einem Sammelkartenspiel. Gefragt werden Farben, Feldzahlen, Figurennamen und Zielsetzungen — Details, die selbstverständlich wirken, sobald man sie sieht, und die man unter Druck erstaunlich leicht vergisst.",
+        "Monopoly liefert gleich mehrere Antworten: Das Gefängnis heißt Jail, Boardwalk und Park Place sind Dunkelblau, und wer über Go zieht, kassiert Geld. Schachfragen reichen vom Narrenmatt in zwei Zügen über die Dame — die stärkste Figur, die sich in jede Richtung beliebig weit bewegen, aber nicht springen darf — bis zur Gabel und zur Ruy-López-Eröffnung. Bei Go geht es um die schwarzen Steine des ersten Spielers und darum, Gebiet zu umzingeln.",
+        "Die restlichen Fragen weiten das Feld: Risk zielt darauf ab, Gebiete zu erobern und Gegner auszuschalten, ein Scrabble-Brett hat 225 Felder, ein übliches Mahjong-Set für Wettbewerbe hat 144 Steine, und Wizards of the Coast brachte 1993 Magic: The Gathering heraus. Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal zum Lernen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen liegen schwerpunktmäßig bei Spielen mit langer Geschichte und prüfbaren Fakten. Monopoly und Schach kommen am häufigsten vor, aber auch Go, Risk, Scrabble und Mahjong haben ihren Auftritt, sodass es nicht auf einen einzigen Titel hinausläuft.",
+        "Mehrere Fragen kehren zum selben Spiel zurück, aber aus anderer Richtung — erst eine Farbe, dann eine Regel, dann ein Name. Das ist absichtlich so: ein Detail auf dem Brett zu erkennen und seine Wirkung zu erklären sind zwei verschiedene Fähigkeiten."
+      ],
+      "covers": [
+        "Monopoly: Jail als Gefängnisfeld, Dunkelblau für Boardwalk und Park Place sowie Geld beim Ziehen über Go",
+        "Schach: Narrenmatt in zwei Zügen, die Dame als stärkste Figur, die Gabel und die Ruy-López-Eröffnung",
+        "Go: die schwarzen Steine des ersten Spielers, ein Gitter für zwei Spieler und Punkte durch Umzingeln von Gebiet",
+        "Risks Ziel, Gebiete zu erobern und Gegner auszuschalten, Scrabbles 225 Felder und Mahjongs 144 Steine",
+        "Wizards of the Coast und der Start von Magic: The Gathering im Jahr 1993"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist dies nur ein Schachquiz?",
+          "Nein. Schach liefert mehrere Fragen, aber auch Monopoly, Go, Risk, Scrabble, Mahjong und Magic: The Gathering kommen vor. Die Antworten betreffen Farben, Steinzahlen, Eröffnungen und Zielsetzungen statt der Regeln eines einzigen Spiels."
+        ],
+        [
+          "Muss ich ein starker Spieler sein?",
+          "Nein. Gefragt werden feste Fakten — wie viele Felder ein Scrabble-Brett hat, welche Farbe Boardwalk trägt und welche Figur sich in jede Richtung bewegen darf. Gewinnen musst du dafür nicht."
+        ],
+        [
+          "Warum kommen manche Spiele mehrfach vor?",
+          "Weil ein einziges Spiel mehrere Fakten hergibt. Monopoly liefert ein Gefängnisfeld, eine Farbe und die Regel für das Go-Feld; Schach liefert ein Mattmuster, eine Figur, eine Taktik und eine Eröffnung."
+        ],
+        [
+          "Welche Schachfigur ist die stärkste?",
+          "Die Dame. Sie kann sich in jede Richtung beliebig weit bewegen, darf aber nicht über andere Figuren springen. Außerdem fragt das Quiz nach dem Zwei-Züge-Sieg namens Narrenmatt."
+        ]
+      ],
+      "title": "Brettspiel-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Brettspielen: Monopoly, Schach, Go, Risk, Scrabble, Mahjong und Magic: The Gathering. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de juegos de mesa",
+      "crumb": "Juegos de mesa",
+      "h1": "Quiz sobre juegos de mesa",
+      "intro": [
+        "Los juegos de mesa premian dos tipos de conocimiento: conocer las reglas y conocer los pequeños datos que las rodean. Este quiz mezcla ambos en quince preguntas sobre Monopoly, ajedrez, Go, Risk, Scrabble, Mahjong y un juego de cartas coleccionables. Pregunta por colores, número de casillas, nombres de piezas y objetivos — detalles obvios en cuanto los ves y sorprendentemente fáciles de olvidar bajo presión.",
+        "Monopoly entrega varias respuestas: la cárcel se llama Jail, Boardwalk y Park Place son Azul Oscuro y quien pasa por Go cobra Dinero. Las preguntas de ajedrez van desde el mate del principiante en dos jugadas hasta la dama —la pieza más poderosa, que se mueve cualquier número de casillas en cualquier dirección sin saltar—, siguen con el tenedor y la apertura Ruy López. Go pregunta por las piedras negras del primer jugador y por el objetivo de rodear territorio.",
+        "El resto de las preguntas amplía el campo: Risk consiste en conquistar territorios y eliminar adversarios, un tablero de Scrabble tiene 225 casillas, un set estándar de Mahjong para competiciones tiene 144 fichas y Wizards of the Coast lanzó Magic: The Gathering en 1993. Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para aprender."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se concentran en juegos con larga historia y datos comprobables. Monopoly y el ajedrez aparecen más a menudo, pero también Go, Risk, Scrabble y Mahjong tienen su momento, así que no se reduce a un solo título.",
+        "Varias preguntas vuelven al mismo juego desde otro ángulo —primero un color, después una regla, luego un nombre—. Es deliberado: reconocer un detalle del tablero y explicar para qué sirve son dos habilidades distintas."
+      ],
+      "covers": [
+        "Monopoly: Jail como casilla de la cárcel, Azul Oscuro para Boardwalk y Park Place, y Dinero al pasar por Go",
+        "Ajedrez: mate del principiante en dos jugadas, la dama como pieza más poderosa, el tenedor y la apertura Ruy López",
+        "Go: las piedras negras del primer jugador, un tablero de dos personas y puntos por rodear territorio",
+        "El objetivo de Risk de conquistar territorios y eliminar adversarios, las 225 casillas de Scrabble y las 144 fichas de Mahjong",
+        "Wizards of the Coast y el lanzamiento de Magic: The Gathering en 1993"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Es solo un quiz de ajedrez?",
+          "No. El ajedrez aporta varias preguntas, pero también aparecen Monopoly, Go, Risk, Scrabble, Mahjong y Magic: The Gathering. Las respuestas cubren colores, recuentos de fichas, aperturas y objetivos, no las reglas de un solo juego."
+        ],
+        [
+          "¿Necesito ser un buen jugador?",
+          "No. Se preguntan datos fijos —cuántas casillas tiene un tablero de Scrabble, qué color es Boardwalk o qué pieza se mueve en cualquier dirección—. Para responder no hace falta ganar una partida."
+        ],
+        [
+          "¿Por qué algunos juegos aparecen varias veces?",
+          "Porque un solo juego da para varios datos. Monopoly ofrece una casilla de cárcel, un color y la regla de pasar por Go; el ajedrez ofrece un patrón de mate, una pieza, una táctica y una apertura."
+        ],
+        [
+          "¿Cuál es la pieza más poderosa del ajedrez?",
+          "La dama. Puede moverse cualquier número de casillas en cualquier dirección, pero no puede saltar sobre otras piezas. El quiz también pregunta por la victoria en dos jugadas llamada mate del principiante."
+        ]
+      ],
+      "title": "Quiz sobre juegos de mesa — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre juegos de mesa: Monopoly, ajedrez, Go, Risk, Scrabble, Mahjong y Magic: The Gathering. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de jeux de société",
+      "crumb": "Jeux de société",
+      "h1": "Quiz sur les jeux de société",
+      "intro": [
+        "Les jeux de société récompensent deux sortes de savoir : connaître les règles et connaître les petits faits qui les entourent. Ce quiz mêle les deux en quinze questions sur Monopoly, les échecs, le Go, Risk, Scrabble, Mahjong et un jeu de cartes à collectionner. Il demande des couleurs, des nombres de cases, des noms de pièces et des objectifs — des détails évidents dès qu'on les voit, et étonnamment faciles à oublier sous pression.",
+        "Monopoly fournit plusieurs réponses : la prison s'appelle Jail, Boardwalk et Park Place sont Bleu Foncé, et qui passe par Go encaisse de l'argent. Les questions d'échecs vont du mat du fou en deux coups à la dame —la pièce la plus puissante, qui se déplace d'autant de cases qu'elle veut dans n'importe quelle direction sans sauter—, puis à la fourchette et à l'ouverture Ruy López. Le Go interroge sur les pierres noires du premier joueur et sur l'objectif d'encercler un territoire.",
+        "Les autres questions élargissent le champ : Risk vise à conquérir des territoires et à éliminer les adversaires, un plateau de Scrabble compte 225 cases, un jeu standard de Mahjong pour compétitions en compte 144 et Wizards of the Coast a lancé Magic: The Gathering en 1993. Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite de tentatives — jouez une fois pour marquer, puis encore une pour apprendre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions portent surtout sur des jeux à longue histoire et à faits vérifiables. Monopoly et les échecs reviennent le plus souvent, mais le Go, Risk, Scrabble et Mahjong ont aussi leur moment, pour que le quiz ne se résume pas à un seul titre.",
+        "Plusieurs questions reviennent au même jeu sous un autre angle — d'abord une couleur, puis une règle, puis un nom. C'est volontaire : repérer un détail du plateau et expliquer son rôle sont deux compétences différentes."
+      ],
+      "covers": [
+        "Monopoly : Jail comme case de prison, Bleu Foncé pour Boardwalk et Park Place, et de l'argent perçu en passant par Go",
+        "Échecs : mat du fou en deux coups, la dame comme pièce la plus puissante, la fourchette et l'ouverture Ruy López",
+        "Go : les pierres noires du premier joueur, une grille à deux joueurs et des points par encerclement de territoire",
+        "L'objectif de Risk — conquérir des territoires et éliminer les adversaires —, les 225 cases de Scrabble et les 144 tuiles de Mahjong",
+        "Wizards of the Coast et le lancement de Magic: The Gathering en 1993"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Est-ce uniquement un quiz sur les échecs ?",
+          "Non. Les échecs fournissent plusieurs questions, mais Monopoly, le Go, Risk, Scrabble, Mahjong et Magic: The Gathering figurent aussi. Les réponses portent sur des couleurs, des décomptes de tuiles, des ouvertures et des objectifs, pas sur les règles d'un seul jeu."
+        ],
+        [
+          "Dois-je être un bon joueur ?",
+          "Non. On demande des faits fixes — le nombre de cases d'un plateau de Scrabble, la couleur de Boardwalk ou la pièce qui se déplace dans n'importe quelle direction. Pas besoin de gagner une partie pour répondre."
+        ],
+        [
+          "Pourquoi certains jeux reviennent-ils plusieurs fois ?",
+          "Parce qu'un seul jeu donne lieu à plusieurs faits. Monopoly offre une case de prison, une couleur et la règle de la case Go ; les échecs offrent un mat, une pièce, une tactique et une ouverture."
+        ],
+        [
+          "Quelle est la pièce la plus puissante aux échecs ?",
+          "La dame. Elle peut se déplacer d'autant de cases qu'elle le souhaite dans n'importe quelle direction, mais elle ne peut pas sauter par-dessus les autres pièces. Le quiz demande aussi le mat en deux coups appelé mat du fou."
+        ]
+      ],
+      "title": "Quiz sur les jeux de société — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les jeux de société : Monopoly, échecs, Go, Risk, Scrabble, Mahjong et Magic: The Gathering. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "桌游测验",
+      "crumb": "桌面游戏",
+      "h1": "桌面游戏测验",
+      "intro": [
+        "桌游考验两种知识：懂规则，以及懂规则周围那些细碎的事实。这份测验把两者揉进十五道题，涉及大富翁、国际象棋、围棋、风险、拼字游戏、麻将和一款集换式卡牌游戏。题目问的是颜色、格子数、棋子名称和目标——这些细节一旦看到就显而易见，却在紧张时出人意料地容易忘。",
+        "大富翁一口气给出好几个答案：监狱格就是监狱，棋盘大道与公园广场属于深蓝色，经过起点时领取金钱。国际象棋的题从两步将死的愚人杀，到后——最强的一方，可朝任意方向走任意格，但不能越子——再到叉击与西班牙开局。围棋则问先手用的黑子，以及围地得分的目标。",
+        "其余题目把范围再放宽：风险的目标是征服领土、消灭对手，拼字游戏棋盘有225格，国际比赛常用的麻将牌组有144张，威世智在1993年推出了《万智牌》。每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——答一遍求分数，再答一遍求弄懂。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目集中在历史悠久、事实可核对的游戏上。大富翁与国际象棋出现得最频繁，但围棋、风险、拼字游戏和麻将也各有登场，不会变成对单一游戏的考查。",
+        "有几道题从不同角度回到同一款游戏——先问颜色，再问规则，然后问名称。这是有意为之：认出棋盘上的细节，和说清它的作用，是两种不同的本事。"
+      ],
+      "covers": [
+        "大富翁：监狱格、棋盘大道与公园广场的深蓝色，以及经过起点领取金钱",
+        "国际象棋：两步将死的愚人杀、最强的后、叉击与西班牙开局",
+        "围棋：先手的黑子、两人对弈的棋盘，以及围地得分的目标",
+        "风险的征服领土与消灭对手、拼字游戏的225格和麻将的144张牌",
+        "威世智与1993年推出的《万智牌》"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这只是关于国际象棋的测验吗？",
+          "不是。国际象棋贡献了好几道题，但大富翁、围棋、风险、拼字游戏、麻将和《万智牌》也都有出现。答案覆盖颜色、牌张数量、开局和目标，而非某一款游戏的规则。"
+        ],
+        [
+          "我得是高手才能答吗？",
+          "不用。题目问的都是固定事实——拼字游戏棋盘有多少格、棋盘大道是什么颜色、哪枚棋子能朝任意方向移动。答这些不需要赢下一局。"
+        ],
+        [
+          "为什么有些游戏会出现多次？",
+          "因为同一款游戏能带出好几个事实。大富翁有监狱格、颜色和经过起点的规则；国际象棋有将死模式、棋子、战术和开局。"
+        ],
+        [
+          "国际象棋里最强的棋子是哪一个？",
+          "是后。它能朝任意方向走任意格，但不能越过其他棋子。测验里还问到那个两步取胜的愚人杀。"
+        ]
+      ],
+      "title": "桌面游戏测验 — {n} 道题附答案",
+      "desc": "{n} 道桌游题：大富翁、国际象棋、围棋、风险、拼字游戏、麻将与《万智牌》，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "ボードゲームクイズ",
+      "crumb": "ボードゲーム",
+      "h1": "ボードゲームクイズ",
+      "intro": [
+        "ボードゲームで問われる知識は二種類あります。ルールを知ることと、その周りにある小さな事実を知ることです。このクイズは十五問でその両方を混ぜ、モノポリー、チェス、囲碁、リスク、スクラブル、マージャン、そしてトレーディングカードゲームを扱います。色やマスの数、駒の名前、目的を尋ねます。見れば当たり前の詳細なのに、緊張すると驚くほど忘れやすいものです。",
+        "モノポリーからはいくつも答えが出ます。刑務所のマスはジェイル、ボードウォークとパークプレイスは濃紺、ゴーを通るとお金を受け取ります。チェスの問題は二手で詰むフールズメイトから、どの方向へも好きなだけ進めるが他の駒を飛び越えられない最強のクイーン、フォーク、そしてルイ・ロペス開局まで及びます。囲碁では先手の黒石と、陣地を囲んで得点する目的が問われます。",
+        "残りの問題で視野は広がります。リスクは領土を制圧して相手を淘汰するゲーム、スクラブルの盤面は二百二十五マス、国際大会で使われる標準のマージャンは百四十四枚、そしてウィザーズ・オブ・ザ・コーストが一九九三年にマジック・ザ・ギャザリングを発売しました。すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦回数の制限もなし。一度目は得点を、二度目は理解を求めて。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は長い歴史を持ち、事実が確認しやすいゲームに集中しています。モノポリーとチェスが最も多く登場しますが、囲碁、リスク、スクラブル、マージャンにもそれぞれ出番があり、一つの題目に収まりません。",
+        "同じゲームに別の角度から戻る問題もあります。まず色、次にルール、それから名前です。盤面の詳細を見つけることと、その働きを説明することは、異なる二つの力だからです。"
+      ],
+      "covers": [
+        "モノポリー：刑務所のマスはジェイル、ボードウォークとパークプレイスは濃紺、ゴーを通るとお金を受け取る",
+        "チェス：二手で詰むフールズメイト、最強のクイーン、フォーク、ルイ・ロペス開局",
+        "囲碁：先手の黒石、二人で囲む盤面、陣地を囲んで得点する目的",
+        "リスクの領土制圧と相手の淘汰、スクラブルの二百二十五マス、マージャンの百四十四枚",
+        "ウィザーズ・オブ・ザ・コーストと一九九三年のマジック・ザ・ギャザリング発売"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "これはチェスだけのクイズですか？",
+          "違います。チェスから複数の問題が出ますが、モノポリー、囲碁、リスク、スクラブル、マージャン、マジック・ザ・ギャザリングも登場します。色や枚数、開局、目的が問われ、一つのゲームのルールだけではありません。"
+        ],
+        [
+          "腕前が優れていないと答えられませんか？",
+          "いいえ。尋ねるのは決まった事実だけです。スクラブルの盤面に何マスあるか、ボードウォークは何色か、どの駒がどの方向にも動けるかといった程度で、対局に勝つ必要はありません。"
+        ],
+        [
+          "同じゲームが何度も出るのはなぜですか？",
+          "一つのゲームから複数の事実が取れるからです。モノポリーには刑務所のマス、色、ゴーを通る規則があり、チェスには詰みの形、駒、戦術、開局があります。"
+        ],
+        [
+          "チェスで最強の駒は何ですか？",
+          "クイーンです。どの方向へも好きなだけ動けますが、他の駒を飛び越えることはできません。クイズでは二手で勝つフールズメイトについても問われます。"
+        ]
+      ],
+      "title": "ボードゲームクイズ — {n}問・解答付き",
+      "desc": "モノポリー、チェス、囲碁、リスク、スクラブル、マージャン、マジック・ザ・ギャザリングなど{n}問。すべて解説つき。"
+    }
+  }
+}

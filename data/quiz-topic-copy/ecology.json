@@ -1,0 +1,263 @@
+{
+  "slug": "ecology",
+  "copy": {
+    "en": {
+      "eyebrow": "Science quiz",
+      "crumb": "Ecology",
+      "h1": "Ecology Quiz",
+      "intro": [
+        "Ecology is the study of who lives where, who eats whom, and what happens to the leftovers. This quiz turns fifteen of its core ideas into questions, from the gas plants pull out of the air during photosynthesis to the tundra's mosses, lichens and dwarf shrubs, and asks you to put the right term on each process.",
+        "The questions range from the very small — mycorrhizal networks, nicknamed the Wood Wide Web — to the very large: why tropical rainforests receive the most annual rainfall, and how a population's carrying capacity sets a ceiling on its size. Three questions circle the nitrogen cycle, asking about nitrogen fixation, the root nodules of legumes and the movement of nitrogen through atmosphere, soil and living things. Others test everyday terms: a hedgehog is not a habitat, a herbivore eats only plants, and decomposers break down dead organic matter.",
+        "Each answer is followed by a short explanation, and the complete answer key sits below the game. No account, no timer, no limit on retries — play once for the score, then again to make the vocabulary stick. Even if you have not opened a textbook since school, the questions are built so you can reason your way to the answer."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move through the levels of ecology — individual organisms, populations, communities and whole biomes — rather than staying on one scale. You will meet a biotic factor in a single ecosystem and, a few questions later, the rainfall pattern of an entire tropical forest.",
+        "Several terms are tested from more than one side: photosynthesis appears both as a process and as the question of which gas plants absorb, and the nitrogen cycle is approached through bacteria, legumes and the cycle's name itself."
+      ],
+      "covers": [
+        "Ecosystem basics: plants as a biotic factor, hedgehogs as animals rather than habitats, and decomposers breaking down dead organic matter",
+        "How plants live: photosynthesis using sunlight and absorbing carbon dioxide, plus herbivores that eat only plants",
+        "Biomes and climate: tropical rainforests with the most annual rainfall, and the cold, dry tundra of mosses, lichens and dwarf shrubs",
+        "The nitrogen cycle: nitrogen fixation, nitrogen-fixing bacteria in legume root nodules, and the movement of nitrogen through air, soil and life",
+        "Populations and interactions: colonization of new areas, carrying capacity, parasitism, and the mycorrhizal Wood Wide Web"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why are there three questions about nitrogen?",
+          "Because the nitrogen cycle is tested at three levels: the name of the process that makes atmospheric nitrogen usable (nitrogen fixation), the bacteria in legume root nodules, and the name of the whole cycle that carries nitrogen through the atmosphere, soil and living organisms."
+        ],
+        [
+          "Do I need to memorise definitions word for word?",
+          "No. The options are short and the explanations restate the key idea. Terms such as herbivore, colonization, carrying capacity and parasitism each point to one clear, everyday meaning."
+        ],
+        [
+          "Is the hedgehog question about a real habitat?",
+          "It is an odd-one-out question: the answer key names the hedgehog because it is an animal, not a type of habitat. The other options are habitat types, so the question tests whether you can spot the category mistake."
+        ],
+        [
+          "Is this quiz suitable for school revision?",
+          "Yes. The fifteen questions cover standard ecology vocabulary — biotic factors, photosynthesis, decomposers, biomes, the nitrogen cycle and population limits — in plain language, with an explanation for every answer."
+        ]
+      ],
+      "title": "Ecology Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on ecology: photosynthesis, decomposers, the nitrogen cycle, tundra and tropical rainforest biomes. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Wissenschaftsquiz",
+      "crumb": "Ökologie",
+      "h1": "Ökologie-Quiz",
+      "intro": [
+        "Ökologie untersucht, wer wo lebt, wer wen frisst und was mit den Resten geschieht. Dieses Quiz verwandelt fünfzehn ihrer Kernbegriffe in Fragen, vom Gas, das Pflanzen bei der Photosynthese aus der Luft holen, bis zu den Moosen, Flechten und Zwergsträuchern der Tundra, und verlangt den richtigen Begriff für jeden Vorgang.",
+        "Die Fragen reichen vom ganz Kleinen — Mykorrhiza-Netzwerke, im Waldbau auch Wood Wide Web genannt — bis zum ganz Großen: warum tropische Regenwälder den meisten Jahresniederschlag erhalten und wie die Tragfähigkeit einer Population eine Obergrenze setzt. Drei Fragen kreisen um den Stickstoffkreislauf: Stickstofffixierung, die Wurzelknöllchen der Hülsenfrüchte und den Weg des Stickstoffs durch Atmosphäre, Boden und Lebewesen. Andere prüfen Alltagsbegriffe: Ein Igel ist kein Lebensraumtyp, ein Pflanzenfresser frisst nur Pflanzen, und Zersetzer bauen tote organische Substanz ab.",
+        "Auf jede Antwort folgt eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal, damit die Begriffe sitzen. Auch wer seit der Schulzeit kein Lehrbuch mehr aufgeschlagen hat, kann sich die Antworten durch Nachdenken erschließen."
+      ],
+      "coversTitle": "Das deckt dieses Quiz ab",
+      "coversProse": [
+        "Die Fragen bewegen sich durch die Ebenen der Ökologie — einzelne Lebewesen, Populationen, Lebensgemeinschaften und ganze Biome — statt auf einer Größenordnung zu bleiben. Sie begegnen einem biotischen Faktor in einem einzelnen Ökosystem und wenige Fragen später dem Niederschlagsmuster eines ganzen tropischen Waldes.",
+        "Mehrere Begriffe werden von mehr als einer Seite geprüft: Photosynthese erscheint als Vorgang und als Frage nach dem aufgenommenen Gas, und der Stickstoffkreislauf wird über Bakterien, Hülsenfrüchte und seinen eigenen Namen erschlossen."
+      ],
+      "covers": [
+        "Grundlagen des Ökosystems: Pflanzen als biotischer Faktor, der Igel als Tier statt als Lebensraumtyp und Zersetzer, die tote organische Substanz abbauen",
+        "Wie Pflanzen leben: Photosynthese mit Sonnenlicht und aufgenommenem Kohlendioxid, dazu Pflanzenfresser, die nur Pflanzen fressen",
+        "Biome und Klima: tropische Regenwälder mit dem meisten Jahresniederschlag und die kalte, trockene Tundra aus Moosen, Flechten und Zwergsträuchern",
+        "Der Stickstoffkreislauf: Stickstofffixierung, stickstoffbindende Bakterien in Wurzelknöllchen von Hülsenfrüchten und der Weg des Stickstoffs durch Luft, Boden und Lebewesen",
+        "Populationen und Wechselwirkungen: Kolonisierung neuer Gebiete, Tragfähigkeit, Parasitismus und das mykorrhizale Wood Wide Web"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum gibt es drei Fragen zum Stickstoff?",
+          "Weil der Stickstoffkreislauf auf drei Ebenen geprüft wird: der Name des Vorgangs, der Luftstickstoff nutzbar macht (Stickstofffixierung), die Bakterien in den Wurzelknöllchen von Hülsenfrüchten und der Name des gesamten Kreislaufs, der Stickstoff durch Atmosphäre, Boden und Organismen führt."
+        ],
+        [
+          "Muss ich Definitionen wortwörtlich auswendig lernen?",
+          "Nein. Die Optionen sind kurz und die Erklärungen wiederholen den Kern. Begriffe wie Pflanzenfresser, Kolonisierung, Tragfähigkeit und Parasitismus verweisen jeweils auf eine klare Alltagsbedeutung."
+        ],
+        [
+          "Geht es bei der Igel-Frage um einen echten Lebensraum?",
+          "Es ist eine Frage nach dem Fremden in der Reihe: Der Lösungsschlüssel nennt den Igel, weil er ein Tier und kein Lebensraumtyp ist. Die anderen Optionen sind Lebensraumtypen, gesucht wird also der Kategorienfehler."
+        ],
+        [
+          "Eignet sich das Quiz für die Schulwiederholung?",
+          "Ja. Die fünfzehn Fragen decken gängiges Ökologie-Vokabular ab — biotische Faktoren, Photosynthese, Zersetzer, Biome, Stickstoffkreislauf und Populationsgrenzen — in klarer Sprache und mit Erklärung zu jeder Antwort."
+        ]
+      ],
+      "title": "Ökologie-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Ökologie: Photosynthese, Zersetzer, Stickstoffkreislauf, Tundra und tropischer Regenwald. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de ciencia",
+      "crumb": "Ecología",
+      "h1": "Quiz de ecología",
+      "intro": [
+        "La ecología estudia quién vive dónde, quién se come a quién y qué pasa con los restos. Este quiz convierte quince de sus ideas centrales en preguntas, desde el gas que las plantas toman del aire durante la fotosíntesis hasta los musgos, líquenes y arbustos enanos de la tundra, y te pide el término correcto para cada proceso.",
+        "Las preguntas van de lo más pequeño —las redes micorrícicas, apodadas Wood Wide Web— a lo más grande: por qué la selva tropical recibe más lluvia anual y cómo la capacidad de carga fija un techo al tamaño de una población. Tres preguntas giran en torno al ciclo del nitrógeno: la fijación del nitrógeno, los nódulos radicales de las leguminosas y el recorrido del nitrógeno por la atmósfera, el suelo y los seres vivos. Otras prueban términos cotidianos: un erizo no es un tipo de hábitat, un herbívoro solo come plantas y los descomponedores degradan la materia orgánica muerta.",
+        "Cada respuesta lleva una breve explicación y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para fijar el vocabulario. Aunque no hayas abierto un libro de texto desde el colegio, las preguntas están planteadas para que llegues a la respuesta razonando."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas recorren los niveles de la ecología —organismos, poblaciones, comunidades y biomas completos— en lugar de quedarse en una escala. Te encontrarás con un factor biótico en un solo ecosistema y, unas preguntas después, con el régimen de lluvias de toda una selva tropical.",
+        "Varios términos se examinan desde más de un lado: la fotosíntesis aparece como proceso y como pregunta sobre el gas absorbido, y el ciclo del nitrógeno se aborda a través de bacterias, leguminosas y su propio nombre."
+      ],
+      "covers": [
+        "Bases del ecosistema: las plantas como factor biótico, el erizo como animal y no como hábitat y los descomponedores que degradan materia orgánica muerta",
+        "Cómo viven las plantas: fotosíntesis con luz solar y absorción de dióxido de carbono, además de los herbívoros que solo comen plantas",
+        "Biomas y clima: la selva tropical con más lluvia anual y la tundra fría y seca de musgos, líquenes y arbustos enanos",
+        "El ciclo del nitrógeno: fijación del nitrógeno, bacterias fijadoras en los nódulos de las leguminosas y el paso del nitrógeno por aire, suelo y seres vivos",
+        "Poblaciones e interacciones: colonización de nuevas zonas, capacidad de carga, parasitismo y la red micorrícica Wood Wide Web"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué hay tres preguntas sobre el nitrógeno?",
+          "Porque el ciclo del nitrógeno se examina en tres niveles: el nombre del proceso que hace utilizable el nitrógeno atmosférico (fijación del nitrógeno), las bacterias de los nódulos radicales de las leguminosas y el nombre del ciclo completo que lleva el nitrógeno por la atmósfera, el suelo y los organismos."
+        ],
+        [
+          "¿Hay que memorizar definiciones palabra por palabra?",
+          "No. Las opciones son breves y las explicaciones reformulan la idea clave. Términos como herbívoro, colonización, capacidad de carga y parasitismo remiten a un significado claro y cotidiano."
+        ],
+        [
+          "¿La pregunta del erizo trata de un hábitat real?",
+          "Es una pregunta de cuál sobra: el solucionario nombra al erizo porque es un animal y no un tipo de hábitat. Las demás opciones son tipos de hábitat, así que se busca detectar el error de categoría."
+        ],
+        [
+          "¿Sirve este quiz para repasar en el instituto?",
+          "Sí. Las quince preguntas cubren vocabulario estándar de ecología —factores bióticos, fotosíntesis, descomponedores, biomas, ciclo del nitrógeno y límites de población— en lenguaje claro y con explicación para cada respuesta."
+        ]
+      ],
+      "title": "Quiz de ecología — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre ecología: fotosíntesis, descomponedores, ciclo del nitrógeno, tundra y selva tropical. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de sciences",
+      "crumb": "Écologie",
+      "h1": "Quiz d'écologie",
+      "intro": [
+        "L'écologie étudie qui vit où, qui mange qui et ce que deviennent les restes. Ce quiz transforme quinze de ses notions clés en questions, du gaz que les plantes prennent dans l'air pendant la photosynthèse aux mousses, lichens et arbustes nains de la toundra, et vous demande le bon terme pour chaque processus.",
+        "Les questions vont du plus petit — les réseaux mycorhiziens, surnommés Wood Wide Web — au plus grand : pourquoi la forêt tropicale reçoit le plus de pluie annuelle et comment la capacité de charge fixe un plafond à la taille d'une population. Trois questions tournent autour du cycle de l'azote : la fixation de l'azote, les nodosités des racines des légumineuses et le trajet de l'azote dans l'atmosphère, le sol et les êtres vivants. D'autres portent sur des termes courants : le hérisson n'est pas un type d'habitat, un herbivore ne mange que des plantes et les décomposeurs dégradent la matière organique morte.",
+        "Chaque réponse est suivie d'une courte explication, et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais — jouez une fois pour le score, puis une autre pour retenir le vocabulaire. Même sans avoir ouvert un manuel depuis l'école, les questions sont construites pour que vous raisonniez jusqu'à la réponse."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions parcourent les niveaux de l'écologie — organismes, populations, communautés et biomes entiers — au lieu de rester à une seule échelle. Vous croiserez un facteur biotique dans un seul écosystème puis, quelques questions plus loin, le régime de pluie de toute une forêt tropicale.",
+        "Plusieurs termes sont examinés sous plus d'un angle : la photosynthèse apparaît comme processus et comme question sur le gaz absorbé, et le cycle de l'azote est abordé par les bactéries, les légumineuses et son nom même."
+      ],
+      "covers": [
+        "Bases de l'écosystème : les plantes comme facteur biotique, le hérisson comme animal et non comme habitat, et les décomposeurs qui dégradent la matière organique morte",
+        "La vie des plantes : la photosynthèse avec la lumière du soleil et l'absorption de dioxyde de carbone, plus les herbivores qui ne mangent que des plantes",
+        "Biomes et climat : la forêt tropicale la plus arrosée de l'année et la toundra froide et sèche de mousses, lichens et arbustes nains",
+        "Le cycle de l'azote : la fixation de l'azote, les bactéries fixatrices dans les nodosités des légumineuses et le passage de l'azote dans l'air, le sol et les organismes",
+        "Populations et interactions : la colonisation de nouveaux milieux, la capacité de charge, le parasitisme et le réseau mycorhizien Wood Wide Web"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi y a-t-il trois questions sur l'azote ?",
+          "Parce que le cycle de l'azote est examiné à trois niveaux : le nom du processus qui rend l'azote atmosphérique utilisable (la fixation de l'azote), les bactéries des nodosités des légumineuses et le nom du cycle complet qui fait circuler l'azote dans l'atmosphère, le sol et les organismes."
+        ],
+        [
+          "Faut-il apprendre les définitions mot pour mot ?",
+          "Non. Les options sont courtes et les explications reformulent l'idée clé. Des termes comme herbivore, colonisation, capacité de charge et parasitisme renvoient chacun à un sens clair et courant."
+        ],
+        [
+          "La question du hérisson parle-t-elle d'un vrai habitat ?",
+          "C'est une question sur l'intrus : le corrigé nomme le hérisson parce que c'est un animal et non un type d'habitat. Les autres options sont des habitats, il s'agit donc de repérer l'erreur de catégorie."
+        ],
+        [
+          "Ce quiz convient-il aux révisions scolaires ?",
+          "Oui. Les quinze questions couvrent le vocabulaire habituel de l'écologie — facteurs biotiques, photosynthèse, décomposeurs, biomes, cycle de l'azote et limites de population — en langage clair, avec une explication pour chaque réponse."
+        ]
+      ],
+      "title": "Quiz d'écologie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur l'écologie : photosynthèse, décomposeurs, cycle de l'azote, toundra et forêt tropicale. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "科学测验",
+      "crumb": "生态学",
+      "h1": "生态学测验",
+      "intro": [
+        "生态学研究谁住在哪里、谁吃谁，以及残骸最后去了哪儿。这份测验把十五个核心概念做成题目：从植物光合作用时从空气中吸收的气体，到苔原上的苔藓、地衣与矮灌木，请你在每个过程旁填上正确的术语。",
+        "题目跨度很大，小到菌根网络——林业里常被叫作“森林广域网”（Wood Wide Web）——大到为什么热带雨林年降雨最多，以及环境容纳量如何给种群规模设上限。有三道题围绕氮循环：固氮作用、豆科植物根瘤里的固氮细菌，以及氮在大气、土壤与生物之间的流动。另一些考日常词：刺猬不是栖息地类型，食草动物只吃植物，分解者负责分解死亡的有机物。",
+        "每题后面都有简短解析，完整答案就在游戏下方。无需账号、没有计时、不限重试——答一遍看分数，再答一遍把词汇记牢。就算毕业后再没翻过课本，这些题也设计成可以靠推理找到答案。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目穿行在生态学的不同层次之间——个体、种群、群落与整个生物群系——而不是停在一个尺度上。你会先在一个生态系统里遇到生物因素，几道题之后又面对整片热带雨林的降雨格局。",
+        "有几个术语从不止一个侧面被考察：光合作用既是过程题，也是问植物吸收哪种气体；氮循环则通过细菌、豆科植物以及这个循环本身的名字来切入。"
+      ],
+      "covers": [
+        "生态系统基础：植物是生物因素，刺猬是动物而不是栖息地类型，分解者分解死亡有机物",
+        "植物如何生活：光合作用利用阳光并吸收二氧化碳，以及只吃植物的食草动物",
+        "生物群系与气候：年降雨最多的热带雨林，以及由苔藓、地衣和矮灌木构成的寒冷干燥苔原",
+        "氮循环：固氮作用、豆科植物根瘤中的固氮细菌，以及氮在空气、土壤与生物间的流动",
+        "种群与生态关系：殖民新区域、环境容纳量、寄生，以及菌根“森林广域网”"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "为什么有三道题考氮？",
+          "因为氮循环从三个层面被考察：把大气氮变成可用形式的这个过程叫什么（固氮作用）、豆科植物根瘤里的固氮细菌，以及让氮在大气、土壤和生物之间循环的整个循环名称。"
+        ],
+        [
+          "需要逐字背定义吗？",
+          "不需要。选项都很短，解析会重述核心意思。食草动物、殖民、环境容纳量、寄生等术语都指向清晰的日常含义。"
+        ],
+        [
+          "刺猬那道题是在考真实的栖息地吗？",
+          "这是一道找异类题：答案键给出刺猬，因为它是动物，不是栖息地类型。其余选项都是栖息地类型，所以考的是能否看出类别错误。"
+        ],
+        [
+          "这份测验适合用来复习功课吗？",
+          "适合。十五道题用平实语言覆盖标准生态学词汇——生物因素、光合作用、分解者、生物群系、氮循环和种群上限——每题都附解析。"
+        ]
+      ],
+      "title": "生态学测验 — {n} 道题附答案",
+      "desc": "{n} 道生态学题：光合作用、分解者、氮循环、苔原与热带雨林，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "理科クイズ",
+      "crumb": "生態学",
+      "h1": "生態学クイズ",
+      "intro": [
+        "生態学は、だれがどこに住み、だれがだれを食べ、残りものがどうなるかを調べる学問です。このクイズはその基本概念十五を問題にしました。光合成のとき植物が空気から取り入れる気体から、ツンドラのコケや地衣類、矮小低木まで、それぞれの過程に正しい用語を当てはめます。",
+        "問題の幅は広く、菌根ネットワーク——林業では「ウッド・ワイド・ウェブ」と呼ばれることもあります——のような小さなものから、熱帯雨林が年間降水量で最も多い理由や、環境収容力が個体群の大きさに上限を設ける仕組みまで含みます。窒素循環に関する問題は三問あり、窒素固定、マメ科植物の根粒にすむ窒素固定菌、そして窒素が大気・土壌・生物の間を巡る流れを尋ねます。日常的な言葉を問う問題もあります。ハリネズミは生息地の種類ではなく、草食動物は植物だけを食べ、分解者は死んだ有機物を分解します。",
+        "すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限もなし。一度目は得点を、二度目は用語を身につけるために。学校以来教科書を開いていなくても、考えて答えにたどり着けるように作られています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は生態学の階層——個体、個体群、群集、そしてバイオーム全体——を渡り歩き、一つの尺度にとどまりません。ある生態系の生物要因に出会った数問後には、熱帯林全体の降水の傾向を扱います。",
+        "いくつかの用語は複数の側面から問われます。光合成は過程としても、取り込む気体を尋ねる問題としても登場し、窒素循環は細菌、マメ科植物、そして循環そのものの名を通じて迫ります。"
+      ],
+      "covers": [
+        "生態系の基本：生物要因としての植物、生息地の種類ではなく動物であるハリネズミ、死んだ有機物を分解する分解者",
+        "植物の暮らし：太陽光を使い二酸化炭素を取り込む光合成、そして植物だけを食べる草食動物",
+        "バイオームと気候：年間降水量が最も多い熱帯雨林、コケ・地衣類・矮小低木からなる寒冷乾燥のツンドラ",
+        "窒素循環：窒素固定、マメ科植物の根粒にすむ窒素固定菌、窒素が大気・土壌・生物を巡る流れ",
+        "個体群と相互作用：新しい地域への定着、環境収容力、寄生、菌根の「ウッド・ワイド・ウェブ」"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "なぜ窒素の問題が三つあるのですか？",
+          "窒素循環を三つの段階で問うているからです。大気中の窒素を利用できる形に変える過程の名前（窒素固定）、マメ科植物の根粒にすむ窒素固定菌、そして窒素を大気・土壌・生物の間で巡らせる循環全体の名前です。"
+        ],
+        [
+          "定義を一語一句覚える必要がありますか？",
+          "いいえ。選択肢は短く、解説が要点を言い直します。草食動物、定着、環境収容力、寄生といった用語は、どれもわかりやすい日常的な意味に対応しています。"
+        ],
+        [
+          "ハリネズミの問題は実際の生息地についてですか？",
+          "仲間外れを選ぶ問題です。解答一覧がハリネズミを挙げるのは、生息地の種類ではなく動物だからです。ほかの選択肢は生息地の種類なので、分類の誤りを見抜けるかが問われます。"
+        ],
+        [
+          "学校の復習に使えますか？",
+          "はい。十五問は生物要因、光合成、分解者、バイオーム、窒素循環、個体群の上限といった標準的な生態学の語彙を平易な言葉で扱い、すべての解答に解説がつきます。"
+        ]
+      ],
+      "title": "生態学クイズ — {n}問・解答付き",
+      "desc": "光合成、分解者、窒素循環、ツンドラ、熱帯雨林など、生態学の{n}問。すべて解説付き。"
+    }
+  }
+}

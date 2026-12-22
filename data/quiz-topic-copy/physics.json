@@ -1,0 +1,263 @@
+{
+  "slug": "physics",
+  "copy": {
+    "en": {
+      "title": "Physics Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question physics quiz: boiling point, Newton's laws, gravity, relativity, the Higgs boson and more. Every answer explained.",
+      "eyebrow": "Science quiz",
+      "crumb": "Physics",
+      "h1": "Physics Quiz",
+      "intro": [
+        "Physics is the study of how matter, energy, force and time behave, and most of its biggest ideas can be tested with a simple question. This quiz moves from the kitchen to the particle collider: the boiling point of water at sea level, the SI unit of force, the state of matter that keeps its volume but takes the shape of its container, and the energy stored in food.",
+        "It then climbs into modern theory: Einstein and general relativity, centripetal acceleration, Newton's second law doubling both force and acceleration, Heisenberg's uncertainty principle, gluons and the strong nuclear force, the Higgs boson discovered in 2012, refraction, and the Pauli exclusion principle.",
+        "Every question comes with a short explanation and the full answer key sits below the game. No account, no timer, no limit on replays: play once for a score, then again to see why each answer is right. Whether you are revising for class or simply curious about how the universe holds together, the questions start easy and finish with quantum mechanics."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "You start with everyday thermodynamics and mechanics — boiling water, units of force, states of matter, gravity and chemical energy stored in food — before moving on to motion and light: evaporation, circular motion, Newton's second law and refraction.",
+        "The second half turns to twentieth-century physics: Einstein's general relativity, Heisenberg's uncertainty principle, the strong force and its gluon, the Higgs boson found in 2012, and the Pauli exclusion principle that keeps fermions apart."
+      ],
+      "covers": [
+        "Boiling point of water at sea level and the liquid-to-gas change called evaporation",
+        "The newton as the SI unit of force, gravity pulling objects toward Earth's centre, and chemical energy in food",
+        "States of matter, including a liquid that keeps its volume but takes the shape of its container",
+        "Motion and light: centripetal acceleration, Newton's second law and refraction",
+        "Twentieth-century physics: general relativity, Heisenberg's uncertainty principle, gluons, the Higgs boson and the Pauli exclusion principle"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need advanced maths to answer these questions?",
+          "No. Every question tests a concept or a name rather than a calculation. The only numerical answers are the boiling point of water at sea level, 100°C, and the doubling of acceleration when net force doubles at constant mass."
+        ],
+        [
+          "Are the answers based on school-level physics?",
+          "Mostly yes, with a few from modern physics. States of matter, gravity, energy, evaporation and refraction sit alongside general relativity, the Higgs boson, gluons and the Pauli exclusion principle."
+        ],
+        [
+          "Why do two questions ask about the boiling point of water?",
+          "Because the quiz checks the same fact in two forms: one asks directly for the boiling point at sea level, and another asks at what temperature water boils under standard sea-level pressure. Both answers are 100°C, so they reinforce the same reference point."
+        ],
+        [
+          "Is the quiz suitable for revision?",
+          "Yes. Each question includes a short explanation and the complete answer key sits below the game. With no account and no timer, you can replay it as often as you like."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Physik-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Physik: Siedepunkt, newtonsche Gesetze, Gravitation, Relativitätstheorie, Higgs-Boson und mehr. Jede Antwort erklärt.",
+      "eyebrow": "Physik-Quiz",
+      "crumb": "Physik",
+      "h1": "Physik-Quiz",
+      "intro": [
+        "Physik untersucht, wie sich Materie, Energie, Kraft und Zeit verhalten, und viele ihrer größten Ideen lassen sich mit einer einzigen einfachen Frage prüfen. Dieses Quiz führt von der Küche bis zum Teilchenbeschleuniger: der Siedepunkt von Wasser auf Meereshöhe, die SI-Einheit der Kraft, der Aggregatzustand, der sein Volumen behält, aber die Form des Gefäßes annimmt, und die Energie, die in Nahrung steckt.",
+        "Dann geht es hinauf in die moderne Theorie: Einstein und die allgemeine Relativitätstheorie, die Zentripetalbeschleunigung, das zweite Newtonsche Gesetz mit doppelter Kraft und doppelter Beschleunigung, die Heisenbergsche Unschärferelation, Gluonen und die starke Kernkraft, das 2012 entdeckte Higgs-Boson, die Brechung des Lichts und das Pauli-Prinzip.",
+        "Jede Frage hat eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung beim Wiederholen: einmal spielen für den Punktestand, dann noch einmal, um zu sehen, warum jede Antwort stimmt. Ob Sie für die Schule lernen oder einfach wissen wollen, wie das Universum zusammenhält, die Fragen beginnen leicht und enden bei der Quantenmechanik."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Sie beginnen mit alltäglicher Wärmelehre und Mechanik — kochendes Wasser, Krafteinheiten, Aggregatzustände, Gravitation und chemische Energie in Nahrung — und gehen dann zu Bewegung und Licht über: Verdampfung, Kreisbewegung, das zweite Newtonsche Gesetz und Brechung.",
+        "Die zweite Hälfte wendet sich der Physik des zwanzigsten Jahrhunderts zu: Einsteins allgemeiner Relativitätstheorie, der Heisenbergschen Unschärferelation, der starken Kraft mit ihrem Gluon, dem 2012 gefundenen Higgs-Boson und dem Pauli-Prinzip, das Fermionen auseinanderhält."
+      ],
+      "covers": [
+        "Siedepunkt von Wasser auf Meereshöhe und der Übergang von flüssig zu gasförmig, die Verdampfung",
+        "Das Newton als SI-Einheit der Kraft, die Gravitation als Anziehung zum Erdmittelpunkt und chemische Energie in Nahrung",
+        "Aggregatzustände, darunter eine Flüssigkeit, die ihr Volumen behält, aber die Form des Gefäßes annimmt",
+        "Bewegung und Licht: Zentripetalbeschleunigung, das zweite Newtonsche Gesetz und die Brechung",
+        "Physik des zwanzigsten Jahrhunderts: allgemeine Relativitätstheorie, Heisenbergsche Unschärferelation, Gluonen, Higgs-Boson und Pauli-Prinzip"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Brauche ich fortgeschrittene Mathematik für diese Fragen?",
+          "Nein. Jede Frage prüft ein Konzept oder einen Namen, keine Rechnung. Die einzigen Zahlenantworten sind der Siedepunkt von Wasser auf Meereshöhe, 100 °C, und die Verdopplung der Beschleunigung, wenn sich die Nettokraft bei gleicher Masse verdoppelt."
+        ],
+        [
+          "Stammen die Fragen aus dem Schulstoff?",
+          "Überwiegend ja, mit einigen aus der modernen Physik. Aggregatzustände, Gravitation, Energie, Verdampfung und Brechung stehen neben allgemeiner Relativitätstheorie, Higgs-Boson, Gluonen und Pauli-Prinzip."
+        ],
+        [
+          "Warum fragen zwei Fragen nach dem Siedepunkt von Wasser?",
+          "Weil das Quiz dieselbe Tatsache in zwei Formen prüft: einmal direkt nach dem Siedepunkt auf Meereshöhe, einmal nach der Temperatur, bei der Wasser unter normalem Meereshöhendruck siedet. Beide Antworten lauten 100 °C und festigen denselben Bezugswert."
+        ],
+        [
+          "Eignet sich das Quiz zum Wiederholen?",
+          "Ja. Zu jeder Frage gibt es eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Ohne Konto und ohne Zeitlimit können Sie so oft wiederholen, wie Sie möchten."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de física — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre física: punto de ebullición, leyes de Newton, gravedad, relatividad, bosón de Higgs y más. Cada respuesta, explicada.",
+      "eyebrow": "Quiz de ciencia",
+      "crumb": "Física",
+      "h1": "Quiz de física",
+      "intro": [
+        "La física estudia cómo se comportan la materia, la energía, la fuerza y el tiempo, y muchas de sus ideas más importantes se pueden comprobar con una pregunta sencilla. Este quiz va de la cocina al acelerador de partículas: el punto de ebullición del agua a nivel del mar, la unidad de fuerza del SI, el estado de la materia que conserva su volumen pero adopta la forma del recipiente y la energía almacenada en la comida.",
+        "Después sube a la teoría moderna: Einstein y la relatividad general, la aceleración centrípeta, la segunda ley de Newton cuando al duplicarse la fuerza se duplica la aceleración, el principio de incertidumbre de Heisenberg, los gluones y la fuerza nuclear fuerte, el bosón de Higgs descubierto en 2012, la refracción de la luz y el principio de exclusión de Pauli.",
+        "Cada pregunta incluye una explicación breve y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para entender por qué cada respuesta es correcta. Tanto si repasas para clase como si solo tienes curiosidad por cómo se sostiene el universo, las preguntas empiezan fáciles y terminan en la mecánica cuántica."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Empiezas con termodinámica y mecánica cotidianas —agua hirviendo, unidades de fuerza, estados de la materia, gravedad y energía química de los alimentos— y luego pasas al movimiento y la luz que los explican: evaporación, movimiento circular, la segunda ley de Newton y la refracción.",
+        "La segunda mitad se acerca a la física del siglo veinte: la relatividad general de Einstein, el principio de incertidumbre de Heisenberg, la fuerza fuerte con su gluón, el bosón de Higgs hallado en 2012 y el principio de exclusión de Pauli que mantiene separados a los fermiones."
+      ],
+      "covers": [
+        "Punto de ebullición del agua al nivel del mar y el paso de líquido a gas llamado evaporación",
+        "El newton como unidad de fuerza del SI, la gravedad que atrae hacia el centro de la Tierra y la energía química de los alimentos",
+        "Estados de la materia, incluido un líquido que conserva su volumen pero adopta la forma del recipiente",
+        "Movimiento y luz: aceleración centrípeta, segunda ley de Newton y refracción",
+        "Física del siglo veinte: relatividad general, principio de incertidumbre de Heisenberg, gluones, bosón de Higgs y principio de exclusión de Pauli"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Necesito matemáticas avanzadas para responder?",
+          "No. Cada pregunta evalúa un concepto o un nombre, no un cálculo. Las únicas respuestas numéricas son el punto de ebullición del agua al nivel del mar, 100 °C, y la duplicación de la aceleración cuando la fuerza neta se duplica con la misma masa."
+        ],
+        [
+          "¿Son preguntas de nivel escolar?",
+          "En su mayoría sí, con algunas de física moderna. Los estados de la materia, la gravedad, la energía, la evaporación y la refracción conviven con la relatividad general, el bosón de Higgs, los gluones y el principio de exclusión de Pauli."
+        ],
+        [
+          "¿Por qué hay dos preguntas sobre el punto de ebullición del agua?",
+          "Porque el quiz comprueba el mismo dato de dos formas: una pregunta directamente por el punto de ebullición al nivel del mar y otra por la temperatura a la que hierve el agua a la presión estándar al nivel del mar. Ambas respuestas son 100 °C."
+        ],
+        [
+          "¿Sirve para repasar?",
+          "Sí. Cada pregunta trae una explicación breve y el solucionario completo está debajo del juego. Sin cuenta y sin cronómetro, puedes repetirlo tantas veces como quieras."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz de physique — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur la physique : point d'ébullition, lois de Newton, gravité, relativité, boson de Higgs et plus. Chaque réponse expliquée.",
+      "eyebrow": "Quiz de science",
+      "crumb": "Physique",
+      "h1": "Quiz de physique",
+      "intro": [
+        "La physique étudie le comportement de la matière, de l'énergie, des forces et du temps, et beaucoup de ses grandes idées se vérifient par une simple question. Ce quiz part de la cuisine pour aller au collisionneur de particules : le point d'ébullition de l'eau au niveau de la mer, l'unité de force du SI, l'état de la matière qui garde son volume mais prend la forme du récipient et l'énergie stockée dans les aliments.",
+        "Puis il monte vers la théorie moderne : Einstein et la relativité générale, l'accélération centripète, la deuxième loi de Newton où doubler la force double l'accélération, le principe d'incertitude de Heisenberg, les gluons et l'interaction forte, le boson de Higgs découvert en 2012, la réfraction de la lumière et le principe d'exclusion de Pauli.",
+        "Chaque question s'accompagne d'une courte explication et le corrigé complet figure sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour comprendre pourquoi chaque réponse est juste. Que vous révisiez pour un cours ou que vous soyez simplement curieux de savoir comment l'univers tient ensemble, les questions commencent facilement et finissent par la mécanique quantique."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Vous commencez par la thermodynamique et la mécanique du quotidien — eau qui bout, unités de force, états de la matière, gravité et énergie chimique des aliments — avant de passer au mouvement et à la lumière qui les expliquent : évaporation, mouvement circulaire, deuxième loi de Newton et réfraction.",
+        "La seconde moitié aborde la physique du vingtième siècle : la relativité générale d'Einstein, le principe d'incertitude de Heisenberg, l'interaction forte et son gluon, le boson de Higgs découvert en 2012 et le principe d'exclusion de Pauli qui tient les fermions à distance."
+      ],
+      "covers": [
+        "Point d'ébullition de l'eau au niveau de la mer et passage du liquide au gaz appelé évaporation",
+        "Le newton comme unité de force du SI, la gravité qui attire vers le centre de la Terre et l'énergie chimique des aliments",
+        "États de la matière, dont un liquide qui garde son volume mais prend la forme du récipient",
+        "Mouvement et lumière : accélération centripète, deuxième loi de Newton et réfraction",
+        "Physique du vingtième siècle : relativité générale, principe d'incertitude de Heisenberg, gluons, boson de Higgs et principe d'exclusion de Pauli"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il des mathématiques avancées ?",
+          "Non. Chaque question porte sur un concept ou un nom, pas sur un calcul. Les seules réponses chiffrées sont le point d'ébullition de l'eau au niveau de la mer, 100 °C, et le doublement de l'accélération quand la force nette double à masse constante."
+        ],
+        [
+          "Les questions sont-elles de niveau scolaire ?",
+          "Surtout oui, avec quelques notions de physique moderne. Les états de la matière, la gravité, l'énergie, l'évaporation et la réfraction côtoient la relativité générale, le boson de Higgs, les gluons et le principe d'exclusion de Pauli."
+        ],
+        [
+          "Pourquoi deux questions sur le point d'ébullition de l'eau ?",
+          "Parce que le quiz vérifie le même fait sous deux formes : l'une demande directement le point d'ébullition au niveau de la mer, l'autre la température à laquelle l'eau bout à pression standard au niveau de la mer. Les deux réponses sont 100 °C."
+        ],
+        [
+          "Ce quiz convient-il aux révisions ?",
+          "Oui. Chaque question s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Sans compte ni chronomètre, vous pouvez le rejouer autant que vous voulez."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "物理测验 — {n} 道题附答案",
+      "desc": "{n} 道物理题：沸点、牛顿定律、重力、相对论、希格斯玻色子等，每题附解析。",
+      "eyebrow": "科学测验",
+      "crumb": "物理",
+      "h1": "物理测验",
+      "intro": [
+        "物理研究物质、能量、力与时间如何运作，而它许多最重要的思想，都能用一道简单的问题检验。这份测验从厨房一路走到粒子对撞机：海平面水的沸点、国际单位制的力的单位、保持体积却随容器改变形状的物质状态，以及储存在食物里的能量。",
+        "随后进入现代理论：爱因斯坦与广义相对论、向心加速度、牛顿第二定律中力翻倍时加速度也翻倍、海森堡不确定性原理、胶子与强核力、2012年发现的希格斯玻色子、光的折射，以及泡利不相容原理。",
+        "每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重玩：答一遍看分数，再答一遍弄懂每个答案为何正确。无论你是为课堂复习，还是单纯好奇宇宙如何维系在一起，题目都从容易处开始，最后落在量子力学上。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "开头是日常热学与力学——沸腾的水、力的单位、物质状态、重力与食物中的化学能——随后转入解释它们的运动与光：蒸发、圆周运动、牛顿第二定律和折射。",
+        "后半部分走向二十世纪物理：爱因斯坦的广义相对论、海森堡不确定性原理、带胶子的强核力、2012年发现的希格斯玻色子，以及让费米子彼此分开的泡利不相容原理。"
+      ],
+      "covers": [
+        "海平面水的沸点，以及从液态变为气态的蒸发过程",
+        "国际单位制的力的单位牛顿、把物体拉向地心的重力，以及食物中的化学能",
+        "物质状态，包括保持体积却随容器改变形状的液体",
+        "运动与光：向心加速度、牛顿第二定律与折射",
+        "二十世纪物理：广义相对论、海森堡不确定性原理、胶子、希格斯玻色子与泡利不相容原理"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "答题需要高等数学吗？",
+          "不需要。每题考的是概念或名称，不是计算。唯一的数值答案是海平面水的沸点100°C，以及质量不变时合力翻倍、加速度也翻倍。"
+        ],
+        [
+          "题目属于中学物理水平吗？",
+          "大体是，也涉及一些现代物理。物质状态、重力、能量、蒸发和折射之外，还有广义相对论、希格斯玻色子、胶子和泡利不相容原理。"
+        ],
+        [
+          "为什么有两道题都问水的沸点？",
+          "因为测验用两种问法考同一个事实：一道直接问海平面水的沸点，另一道问标准海平面气压下水在什么温度沸腾。两题答案都是100°C，互相印证同一个基准。"
+        ],
+        [
+          "适合用来复习吗？",
+          "适合。每题都有简短解析，完整答案就在游戏下方。无需账号、没有计时，想重玩多少次都可以。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "物理学クイズ — {n}問・解答付き",
+      "desc": "沸点、ニュートンの法則、重力、相対性理論、ヒッグス粒子など、{n}問の物理クイズ。すべて解説つき。",
+      "eyebrow": "科学クイズ",
+      "crumb": "物理学",
+      "h1": "物理学クイズ",
+      "intro": [
+        "物理学は、物質・エネルギー・力・時間がどう振る舞うかを研究する学問で、その大切な考えの多くは、たった一つの簡単な問いで確かめられます。このクイズは台所から粒子加速器まで進みます。海面での水の沸点、SIにおける力の単位、体積は保つが容器の形に合わせて変わる物質の状態、そして食べ物に蓄えられたエネルギーです。",
+        "その先は現代理論へ。アインシュタインと一般相対性理論、向心加速度、力を二倍にすると加速度も二倍になるニュートンの第二法則、ハイゼンベルクの不確定性原理、グルーオンと強い核力、2012年に発見されたヒッグス粒子、光の屈折、パウリの排他原理が登場します。",
+        "どの問題にも短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、何度でも挑戦できます。一度目は得点のために、二度目はなぜその答えが正しいのかを知るために。授業の復習でも、宇宙がなぜ成り立つのか純粋に知りたいだけでも、問題は易しいところから始まり、量子力学で終わります。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "最初は身近な熱学と力学です。沸騰する水、力の単位、物質の状態、重力、食べ物の化学エネルギーを取り上げ、そのあとそれらを説明する運動と光へ進みます。蒸発、円運動、ニュートンの第二法則、屈折です。",
+        "後半は二十世紀の物理学へ。アインシュタインの一般相対性理論、ハイゼンベルクの不確定性原理、グルーオンを伴う強い力、2012年に見つかったヒッグス粒子、そしてフェルミオンを互いに遠ざけるパウリの排他原理です。"
+      ],
+      "covers": [
+        "海面での水の沸点と、液体から気体へ変わる蒸発",
+        "SIにおける力の単位ニュートン、物体を地球の中心へ引く重力、食べ物に蓄えられた化学エネルギー",
+        "物質の状態。体積を保ちながら容器の形に変わる液体を含む",
+        "運動と光：向心加速度、ニュートンの第二法則、屈折",
+        "二十世紀の物理学：一般相対性理論、ハイゼンベルクの不確定性原理、グルーオン、ヒッグス粒子、パウリの排他原理"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "答えるのに高度な数学は必要ですか？",
+          "いいえ。どの問題も計算ではなく、概念や名前を問います。数値の答えは、海面での水の沸点100°Cと、質量が一定のまま合力が二倍になると加速度も二倍になることだけです。"
+        ],
+        [
+          "学校で学ぶ物理の範囲ですか？",
+          "ほとんどはそうで、現代物理学の問題も少しあります。物質の状態、重力、エネルギー、蒸発、屈折に加え、一般相対性理論、ヒッグス粒子、グルーオン、パウリの排他原理も扱います。"
+        ],
+        [
+          "なぜ水の沸点を問う問題が二つあるのですか？",
+          "同じ事実を二通りの聞き方で確かめているからです。一つは海面での沸点を直接尋ね、もう一つは標準的な海面気圧の下で水が沸く温度を尋ねます。どちらも答えは100°Cです。"
+        ],
+        [
+          "復習に向いていますか？",
+          "はい。各問題に短い解説があり、完全な解答一覧はゲームの下にあります。アカウント不要、時間制限なしで、何度でも繰り返せます。"
+        ]
+      ]
+    }
+  }
+}

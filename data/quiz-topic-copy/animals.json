@@ -1,0 +1,263 @@
+{
+  "slug": "animals",
+  "copy": {
+    "en": {
+      "title": "Animal Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question animal quiz: blue whales, tigers, giant pandas, peregrine falcons, tadpoles and evolution. Every answer explained.",
+      "eyebrow": "Animal quiz",
+      "crumb": "Animal kingdom",
+      "h1": "Animal Kingdom Quiz",
+      "intro": [
+        "The animal kingdom is full of records, transformations and quiet adaptations, and this quiz samples all three. It starts with the familiar: bees collecting nectar from flowers to make honey, the blue whale as the largest animal alive and the heaviest animal ever to have lived, the tiger as the largest big cat, the giant panda with its black-and-white coat and bamboo diet, and a young frog called a tadpole.",
+        "Other questions test the vocabulary of biology: crepuscular animals active mainly at twilight, the peregrine falcon as the fastest bird when diving and the fastest animal in a dive at over 240 mph, the rabbit as a primary consumer, reptiles as ectotherms, the frog undergoing metamorphosis, evolution driven by natural selection, the ground squirrel as a true hibernator whose body temperature drops close to freezing, and a species at risk of extinction called endangered.",
+        "Every question has a short explanation and the full answer key sits below the game. No account, no timer, no limit on retries — play once to score, then again to learn why a frog is not born as a frog. Two answers return on purpose: the blue whale holds both the living-size and all-time-weight records, and the peregrine falcon is the fastest both as a diving bird and as an animal in a dive."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between record-book facts — largest, heaviest, fastest — and the terms biologists use to describe how animals live, feed and change.",
+        "Two pairs of questions reinforce each other: the blue whale is asked about once as the largest animal currently living and once as the heaviest animal ever, while the peregrine falcon appears as the fastest diving bird and again as the fastest animal in a dive. Other items contrast similar ideas, such as ectotherms that rely on their surroundings and a ground squirrel that truly hibernates."
+      ],
+      "covers": [
+        "Size records: the blue whale as largest living animal and heaviest ever, and the tiger as largest big cat",
+        "Food and feeding: bees collecting nectar, the giant panda eating bamboo and the rabbit as a primary consumer",
+        "Life cycles and classification: tadpoles, frog metamorphosis, reptiles as ectotherms and the crepuscular habit",
+        "Speed: the peregrine falcon as fastest diving bird and fastest animal in a dive, at over 240 mph",
+        "Evolution and survival: natural selection, the hibernating ground squirrel and endangered species"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is the blue whale the largest animal ever or just the largest alive?",
+          "The quiz separates the two claims. One question asks for the largest animal currently living on Earth; another asks for the heaviest animal that has ever lived. Both times the answer is the blue whale."
+        ],
+        [
+          "Why does the peregrine falcon appear twice?",
+          "Because two questions approach its speed differently: one asks which bird is the fastest when diving, at over 240 mph, and another asks for the fastest animal in the world in a dive. Both answers are the peregrine falcon."
+        ],
+        [
+          "Do I need to know scientific names?",
+          "No. The quiz uses common English names and terms such as tadpole, ectotherm, crepuscular and endangered. Each is explained in the answer note, so you can learn the word while checking your choice."
+        ],
+        [
+          "Which questions are about animals that change their bodies?",
+          "Two cover metamorphosis and life cycles: a young frog is called a tadpole, and the frog is the animal known for undergoing metamorphosis. Evolution is there too, described as genetic change over generations driven by natural selection."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Tier-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Tierwelt: Blauwal, Tiger, Großer Panda, Wanderfalke, Kaulquappe und Evolution. Jede Antwort erklärt.",
+      "eyebrow": "Tier-Quiz",
+      "crumb": "Tierwelt",
+      "h1": "Quiz über die Tierwelt",
+      "intro": [
+        "Die Tierwelt ist voller Rekorde, Verwandlungen und stiller Anpassungen, und dieses Quiz kostet von allen dreien etwas. Es beginnt mit Vertrautem: Bienen, die Nektar von Blüten sammeln, um Honig zu machen; der Blauwal als größtes lebendes Tier und als schwerstes Tier, das je gelebt hat; der Tiger als größte Großkatze; der Große Panda mit seinem schwarzweißen Fell und seiner Bambuskost; und der junge Frosch, der Kaulquappe heißt.",
+        "Andere Fragen prüfen biologisches Vokabular: dämmerungsaktive Tiere, die vor allem in der Dämmerung unterwegs sind; der Wanderfalke als schnellster Vogel im Sturzflug und schnellstes Tier im Sturzflug mit über 240 Meilen pro Stunde; das Kaninchen als Primärkonsument; Reptilien als Ektothermen; der Frosch mit seiner Metamorphose; Evolution durch natürliche Selektion; das Erdhörnchen als echter Winterschläfer, dessen Körpertemperatur fast bis zum Gefrierpunkt sinkt; und eine vom Aussterben bedrohte Art.",
+        "Jede Frage hat eine kurze Erklärung, und der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, dann noch einmal, um zu lernen, warum ein Frosch nicht als Frosch geboren wird. Zwei Antworten kehren absichtlich zurück: Der Blauwal hält den Rekord als größtes lebendes und als schwerstes Tier aller Zeiten, und der Wanderfalke ist der schnellste Vogel im Sturzflug und das schnellste Tier im Sturzflug."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wechseln zwischen Rekordbuchwissen — größtes, schwerstes, schnellstes — und den Begriffen, mit denen Biologen beschreiben, wie Tiere leben, fressen und sich verändern.",
+        "Zwei Fragepaare verstärken sich gegenseitig: Der Blauwal wird einmal als größtes derzeit lebendes Tier und einmal als schwerstes Tier aller Zeiten gefragt, der Wanderfalke einmal als schnellster Vogel im Sturzflug und noch einmal als schnellstes Tier im Sturzflug. Andere Punkte stellen ähnliche Ideen gegenüber, etwa Ektothermen, die auf ihre Umgebung angewiesen sind, und ein Erdhörnchen, das tatsächlich Winterschlaf hält."
+      ],
+      "covers": [
+        "Größenrekorde: der Blauwal als größtes lebendes und schwerstes Tier aller Zeiten, der Tiger als größte Großkatze",
+        "Nahrung: Bienen sammeln Nektar, der Große Panda frisst Bambus, das Kaninchen ist Primärkonsument",
+        "Lebenszyklen und Einordnung: Kaulquappen, Froschmetamorphose, Reptilien als Ektothermen und dämmerungsaktives Verhalten",
+        "Geschwindigkeit: der Wanderfalke als schnellster Vogel im Sturzflug und schnellstes Tier im Sturzflug, über 240 Meilen pro Stunde",
+        "Evolution und Überleben: natürliche Selektion, das winterschlafende Erdhörnchen und bedrohte Arten"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Ist der Blauwal das größte Tier aller Zeiten oder nur das größte lebende?",
+          "Das Quiz trennt die beiden Aussagen. Eine Frage sucht das größte derzeit auf der Erde lebende Tier, eine andere das schwerste Tier, das je gelebt hat. Beide Male lautet die Antwort Blauwal."
+        ],
+        [
+          "Warum kommt der Wanderfalke zweimal vor?",
+          "Weil zwei Fragen seine Geschwindigkeit verschieden angehen: Welcher Vogel ist im Sturzflug am schnellsten, mit über 240 Meilen pro Stunde? Und welches Tier ist im Sturzflug weltweit am schnellsten? Beide Antworten lauten Wanderfalke."
+        ],
+        [
+          "Muss ich wissenschaftliche Namen kennen?",
+          "Nein. Das Quiz verwendet geläufige Namen und Begriffe wie Kaulquappe, Ektotherm, dämmerungsaktiv und vom Aussterben bedroht. Jeder wird in der Lösung erklärt, sodass Sie das Wort beim Prüfen der Antwort lernen."
+        ],
+        [
+          "Welche Fragen drehen sich um Tiere, die sich verwandeln?",
+          "Zwei behandeln Metamorphose und Lebenszyklen: Ein junger Frosch heißt Kaulquappe, und der Frosch ist das Tier, das für seine Metamorphose bekannt ist. Auch die Evolution kommt vor, beschrieben als genetische Veränderung über Generationen durch natürliche Selektion."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de animales — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre animales: ballena azul, tigre, panda gigante, halcón peregrino, renacuajos y evolución. Cada respuesta, explicada.",
+      "eyebrow": "Quiz de animales",
+      "crumb": "Reino animal",
+      "h1": "Quiz del reino animal",
+      "intro": [
+        "El reino animal está lleno de récords, transformaciones y adaptaciones silenciosas, y este quiz toma un poco de los tres. Empieza por lo familiar: las abejas que recogen néctar de las flores para hacer miel, la ballena azul como el animal vivo más grande y el más pesado que jamás haya vivido, el tigre como el mayor de los grandes felinos, el panda gigante con su pelaje blanco y negro y su dieta de bambú, y la rana joven llamada renacuajo.",
+        "Otras preguntas ponen a prueba el vocabulario de la biología: animales crepusculares activos sobre todo al anochecer y al amanecer, el halcón peregrino como ave más rápida en picado y animal más rápido en picado a más de 240 millas por hora, el conejo como consumidor primario, los reptiles como ectotermos, la rana con su metamorfosis, la evolución impulsada por la selección natural, la ardilla terrestre como verdadera hibernadora cuya temperatura corporal baja casi hasta la congelación, y una especie en riesgo de extinción llamada amenazada.",
+        "Cada pregunta tiene una explicación breve y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para entender por qué una rana no nace siendo rana. Dos respuestas vuelven a propósito: la ballena azul tiene a la vez el récord del animal vivo más grande y del más pesado de todos los tiempos, y el halcón peregrino es el más rápido como ave en picado y como animal en picado."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas alternan entre datos de libro de récords —el más grande, el más pesado, el más rápido— y los términos con que los biólogos describen cómo viven, comen y cambian los animales.",
+        "Dos parejas de preguntas se refuerzan: la ballena azul se pregunta una vez como el animal vivo más grande y otra como el más pesado de todos los tiempos, mientras que el halcón peregrino aparece como ave más rápida en picado y de nuevo como animal más rápido en picado. Otros puntos contraponen ideas parecidas, como los ectotermos que dependen de su entorno y una ardilla terrestre que hiberna de verdad."
+      ],
+      "covers": [
+        "Récords de tamaño: la ballena azul como animal vivo más grande y más pesado de la historia, y el tigre como mayor gran felino",
+        "Alimentación: abejas que recogen néctar, el panda gigante que come bambú y el conejo como consumidor primario",
+        "Ciclos de vida y clasificación: renacuajos, metamorfosis de la rana, reptiles ectotermos y hábitos crepusculares",
+        "Velocidad: el halcón peregrino como ave más rápida en picado y animal más rápido en picado, a más de 240 millas por hora",
+        "Evolución y supervivencia: selección natural, la ardilla terrestre que hiberna y las especies amenazadas"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿La ballena azul es el animal más grande de todos los tiempos o solo el más grande vivo?",
+          "El quiz separa las dos afirmaciones. Una pregunta pide el animal más grande que vive actualmente en la Tierra; otra pide el más pesado que jamás ha vivido. En ambos casos la respuesta es la ballena azul."
+        ],
+        [
+          "¿Por qué aparece dos veces el halcón peregrino?",
+          "Porque dos preguntas abordan su velocidad de forma distinta: cuál es el ave más rápida en picado, a más de 240 millas por hora, y cuál es el animal más rápido del mundo en picado. Las dos respuestas son el halcón peregrino."
+        ],
+        [
+          "¿Necesito saber nombres científicos?",
+          "No. El quiz usa nombres comunes y términos como renacuajo, ectotermo, crepuscular y amenazado. Todos se explican en la nota de la respuesta, así que puedes aprender la palabra al comprobar tu elección."
+        ],
+        [
+          "¿Qué preguntas tratan de animales que se transforman?",
+          "Dos cubren la metamorfosis y los ciclos de vida: la rana joven se llama renacuajo y la rana es el animal conocido por su metamorfosis. También está la evolución, descrita como cambio genético entre generaciones impulsado por la selección natural."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz animaux — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les animaux : baleine bleue, tigre, panda géant, faucon pèlerin, têtards et évolution. Chaque réponse expliquée.",
+      "eyebrow": "Quiz animaux",
+      "crumb": "Règne animal",
+      "h1": "Quiz sur le règne animal",
+      "intro": [
+        "Le règne animal regorge de records, de transformations et d'adaptations discrètes, et ce quiz goûte un peu aux trois. Il commence par le familier : les abeilles qui récoltent le nectar des fleurs pour faire du miel, la baleine bleue comme plus grand animal vivant et animal le plus lourd ayant jamais vécu, le tigre comme plus grand félin, le panda géant avec sa robe noire et blanche et son régime de bambou, et le petit de la grenouille, appelé têtard.",
+        "D'autres questions testent le vocabulaire de la biologie : animaux crépusculaires actifs surtout à l'aube et au crépuscule, le faucon pèlerin comme oiseau le plus rapide en piqué et animal le plus rapide en piqué à plus de 240 miles par heure, le lapin comme consommateur primaire, les reptiles comme ectothermes, la grenouille qui subit une métamorphose, l'évolution guidée par la sélection naturelle, l'écureuil terrestre comme véritable hibernant dont la température corporelle descend presque jusqu'au gel, et une espèce menacée d'extinction.",
+        "Chaque question s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour le score, puis encore pour comprendre pourquoi une grenouille ne naît pas grenouille. Deux réponses reviennent volontairement : la baleine bleue détient à la fois le record du plus grand animal vivant et du plus lourd de tous les temps, et le faucon pèlerin est le plus rapide comme oiseau en piqué et comme animal en piqué."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions alternent entre faits de livre des records — le plus grand, le plus lourd, le plus rapide — et les termes dont les biologistes se servent pour décrire comment les animaux vivent, mangent et changent.",
+        "Deux paires de questions se renforcent : la baleine bleue est interrogée une fois comme plus grand animal actuellement vivant et une fois comme plus lourd de tous les temps, tandis que le faucon pèlerin apparaît comme oiseau le plus rapide en piqué puis de nouveau comme animal le plus rapide en piqué. D'autres points opposent des idées proches, comme les ectothermes qui dépendent de leur milieu et un écureuil terrestre qui hiberne vraiment."
+      ],
+      "covers": [
+        "Records de taille : la baleine bleue comme plus grand animal vivant et plus lourd de tous les temps, le tigre comme plus grand félin",
+        "Alimentation : abeilles récoltant le nectar, panda géant mangeant du bambou et lapin comme consommateur primaire",
+        "Cycles de vie et classification : têtards, métamorphose de la grenouille, reptiles ectothermes et habitudes crépusculaires",
+        "Vitesse : le faucon pèlerin comme oiseau le plus rapide en piqué et animal le plus rapide en piqué, à plus de 240 miles par heure",
+        "Évolution et survie : sélection naturelle, l'écureuil terrestre qui hiberne et les espèces menacées"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "La baleine bleue est-elle le plus grand animal de tous les temps ou seulement le plus grand vivant ?",
+          "Le quiz sépare les deux affirmations. Une question demande le plus grand animal vivant actuellement sur Terre ; une autre demande le plus lourd ayant jamais vécu. Dans les deux cas, la réponse est la baleine bleue."
+        ],
+        [
+          "Pourquoi le faucon pèlerin apparaît-il deux fois ?",
+          "Parce que deux questions abordent sa vitesse différemment : quel oiseau est le plus rapide en piqué, à plus de 240 miles par heure, et quel animal est le plus rapide du monde en piqué. Les deux réponses sont le faucon pèlerin."
+        ],
+        [
+          "Faut-il connaître les noms scientifiques ?",
+          "Non. Le quiz utilise des noms courants et des termes comme têtard, ectotherme, crépusculaire et menacé. Chacun est expliqué dans la note de réponse, donc vous apprenez le mot en vérifiant votre choix."
+        ],
+        [
+          "Quelles questions portent sur des animaux qui se transforment ?",
+          "Deux traitent de la métamorphose et des cycles de vie : le petit de la grenouille s'appelle têtard, et la grenouille est l'animal connu pour subir une métamorphose. L'évolution est aussi présente, décrite comme un changement génétique au fil des générations guidé par la sélection naturelle."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "动物测验 — {n} 道题附答案",
+      "desc": "{n} 道动物题：蓝鲸、老虎、大熊猫、游隼、蝌蚪与进化，每题附解析。",
+      "eyebrow": "动物测验",
+      "crumb": "动物王国",
+      "h1": "动物王国测验",
+      "intro": [
+        "动物王国满是纪录、蜕变与不声不响的适应，这份测验三类都取了一点。它从熟悉的事物开始：蜜蜂从花中采集花蜜酿蜜，蓝鲸是现存最大的动物，也是有史以来最重的动物，老虎是体型最大的大型猫科动物，大熊猫披着黑白毛色、以竹子为食，还有幼蛙被称为蝌蚪。",
+        "其他题目考的是生物学的词汇：主要在晨昏活动的动物称为晨昏性动物，游隼俯冲时是最快的鸟，也是俯冲最快的动物，时速超过240英里；兔子是初级消费者；爬行动物是变温动物；青蛙会经历变态；进化由自然选择驱动；地松鼠是真正会冬眠的动物，体温会降到接近冰点；面临灭绝风险的物种称为濒危物种。",
+        "每题都有简短解析，完整答案就在游戏下方。无需账号、没有计时、不限重试——先答一遍看分数，再答一遍弄懂青蛙为什么不是生来就是青蛙。有两道答案故意重复：蓝鲸同时保持现存最大动物和史上最重动物的纪录，游隼既是最快的俯冲鸟类，也是俯冲最快的动物。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在纪录册式的事实——最大、最重、最快——与生物学家描述动物如何生活、进食和变化的术语之间来回切换。",
+        "有两对题目彼此呼应：蓝鲸一次被问作现存最大的动物，一次被问作史上最重的动物；游隼一次作为最快的俯冲鸟类出现，又一次作为俯冲最快的动物出现。其他题目把相近的概念放在一起对比，比如依赖环境的变温动物，和真正会冬眠的地松鼠。"
+      ],
+      "covers": [
+        "体型纪录：蓝鲸是现存最大动物、也是史上最重动物；老虎是最大的大型猫科动物",
+        "食物与取食：蜜蜂采集花蜜、大熊猫吃竹子、兔子是初级消费者",
+        "生命周期与分类：蝌蚪、青蛙变态、爬行动物为变温动物、晨昏性习性",
+        "速度：游隼是最快的俯冲鸟类，也是俯冲最快的动物，时速超过240英里",
+        "进化与生存：自然选择、会冬眠的地松鼠与濒危物种"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "蓝鲸是史上最大动物，还是只是现存最大？",
+          "测验把两种说法分开。一道题问地球上现存最大的动物，另一道问有史以来最重的动物。两次的答案都是蓝鲸。"
+        ],
+        [
+          "为什么游隼出现两次？",
+          "因为两道题从不同角度考它的速度：一道问哪种鸟俯冲时最快，时速超过240英里；另一道问世界上俯冲最快的动物是什么。两个答案都是游隼。"
+        ],
+        [
+          "需要知道学名吗？",
+          "不需要。测验使用常见名称和蝌蚪、变温动物、晨昏性、濒危等术语。每个词都在答案解析中说明，所以核对选项时就能顺便学会。"
+        ],
+        [
+          "哪些题讲会改变身体的动物？",
+          "有两道讲变态和生命周期：幼蛙叫蝌蚪，而青蛙是以变态闻名的动物。进化也在题中，被描述为在自然选择驱动下、世代之间基因组成的变化。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "動物クイズ — {n}問・解答付き",
+      "desc": "シロナガスクジラ、トラ、ジャイアントパンダ、ハヤブサ、オタマジャクシ、進化などを扱う{n}問の動物クイズ。すべて解説つき。",
+      "eyebrow": "動物クイズ",
+      "crumb": "動物界",
+      "h1": "動物界クイズ",
+      "intro": [
+        "動物界は記録と変身と静かな適応に満ちており、このクイズはその三つを少しずつ味わいます。身近なところから始めます。花から蜜を集めて蜂蜜を作るミツバチ、現存する最大の動物であり史上最も重い動物でもあるシロナガスクジラ、最大の大型ネコ科動物であるトラ、白黒の毛並みで竹を食べるジャイアントパンダ、そして子ガエルであるオタマジャクシです。",
+        "ほかの問題では生物学の言葉を確かめます。主に夕暮れや明け方に活動する薄明性の動物、急降下する鳥として最も速く、急降下する動物としても時速240マイルを超えるハヤブサ、一次消費者であるウサギ、外温動物である爬虫類、変態を行うカエル、自然選択によって進む進化、体温が氷点近くまで下がる本格的な冬眠を行うジリス、そして絶滅の危機にある絶滅危惧種です。",
+        "すべての問題に短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、何度でも再挑戦できます。一度目は得点のために、二度目はカエルがなぜカエルとして生まれないのかを知るために。二つの答えは意図的に繰り返されます。シロナガスクジラは現存最大と史上最重の両方の記録を持ち、ハヤブサは急降下する鳥としても急降下する動物としても最速です。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は記録集のような事実——最大、最重、最速——と、動物がどう暮らし、食べ、変わるかを表す生物学の用語との間を行き来します。",
+        "二組の質問が互いを補います。シロナガスクジラは現存最大の動物として一度、史上最も重い動物としてもう一度問われ、ハヤブサは急降下する鳥として、そして急降下する動物として再び登場します。ほかの項目では、環境に頼る外温動物と、本当に冬眠するジリスのように似た考えを対比させます。"
+      ],
+      "covers": [
+        "大きさの記録：現存最大かつ史上最重のシロナガスクジラ、最大の大型ネコ科動物であるトラ",
+        "食べ物と摂食：蜜を集めるミツバチ、竹を食べるジャイアントパンダ、一次消費者であるウサギ",
+        "生活環と分類：オタマジャクシ、カエルの変態、外温動物の爬虫類、薄明性の習性",
+        "速さ：急降下する鳥としても急降下する動物としても最速のハヤブサ、時速240マイル超",
+        "進化と生存：自然選択、冬眠するジリス、絶滅危惧種"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "シロナガスクジラは史上最大の動物ですか、それとも現存最大ですか？",
+          "クイズは二つの主張を分けています。一つは地球に現在すむ最大の動物を、もう一つは史上最も重い動物を尋ねます。どちらも答えはシロナガスクジラです。"
+        ],
+        [
+          "なぜハヤブサが二回出てくるのですか？",
+          "二つの問題が速さを別の角度から問うからです。一つは急降下する鳥で最速なのはどれか、時速240マイル超という問い、もう一つは急降下する動物として世界一速いのはどれかという問いです。どちらもハヤブサです。"
+        ],
+        [
+          "学名を覚える必要はありますか？",
+          "いいえ。クイズは一般的な名前と、オタマジャクシ、外温動物、薄明性、絶滅危惧といった用語を使います。いずれも解答の解説で説明されるので、選択を確かめながら言葉を学べます。"
+        ],
+        [
+          "体が変化する動物についての問題はどれですか？",
+          "二問が変態と生活環を扱います。子ガエルはオタマジャクシと呼ばれ、カエルは変態で知られる動物です。進化も登場し、自然選択によって世代を超えて遺伝的な構成が変わることとして説明されます。"
+        ]
+      ]
+    }
+  }
+}

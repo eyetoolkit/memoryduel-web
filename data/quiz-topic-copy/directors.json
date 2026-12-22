@@ -1,0 +1,263 @@
+{
+  "slug": "directors",
+  "copy": {
+    "en": {
+      "eyebrow": "Film quiz",
+      "crumb": "Film directors",
+      "h1": "Film Directors Quiz",
+      "intro": [
+        "A director is the person who decides what a film looks like, how long a silence lasts and which name ends up above the title. This quiz travels through fifteen questions about the people behind the camera, from Alfred Hitchcock's Psycho to Akira Kurosawa's Seven Samurai, and asks you to connect films, franchises and careers to the right name.",
+        "Some questions work forwards — who directed Titanic, Inception, Pulp Fiction — and others work backwards, describing a film and asking you to name it, as with Steven Spielberg's 1975 Jaws or Quentin Tarantino's interwoven Los Angeles stories. Animation gets its own corner: Finding Nemo points to Andrew Stanton, while Spirited Away belongs to Studio Ghibli. Elsewhere you will find Peter Jackson's Lord of the Rings, Francis Ford Coppola's The Godfather, and the Oscar record of Alejandro G. Iñárritu.",
+        "Every answer comes with a short explanation, and the full answer key waits below the game. No account, no timer, no limit on retries — play once for the score, then again to remember who made what. Whether you watch blockbusters, animation or world cinema, several questions here will ask you to place a familiar title next to the right filmmaker."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions mix franchises, 1990s auteurs and classic Hollywood, then step outside English-language cinema. You will be asked for the director of a film, the film behind a director and the studio behind an animated feature.",
+        "Several names return in different forms — Tarantino through two questions about Pulp Fiction, Spielberg through Jaws and Schindler's List — so the quiz rewards knowing a filmography rather than a single trivia fact."
+      ],
+      "covers": [
+        "Blockbusters and franchises: the Harry Potter question points to Chris Columbus, Peter Jackson's Lord of the Rings and Spielberg's Jaws (1975)",
+        "1990s and 2000s hits: James Cameron's Titanic, Christopher Nolan's Inception and Quentin Tarantino's Pulp Fiction",
+        "Classics: Hitchcock's Psycho (1960), Coppola's The Godfather (1972) and Spielberg's Schindler's List (1993)",
+        "Animation: Andrew Stanton's Finding Nemo and Studio Ghibli's Spirited Away",
+        "World cinema and awards: Kurosawa's Seven Samurai, Rashomon and Ikiru, Kieślowski's Three Colors trilogy, and Iñárritu's consecutive Best Director Oscars"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about Hollywood directors?",
+          "No. It also covers Japanese cinema (Akira Kurosawa and Studio Ghibli), Polish cinema (Krzysztof Kieślowski's Three Colors trilogy), Mexican director Alejandro G. Iñárritu and New Zealand's Peter Jackson."
+        ],
+        [
+          "Why do Pulp Fiction and Spielberg appear more than once?",
+          "Because the quiz tests a filmography from different directions: one question asks who directed Pulp Fiction, another asks which 1994 Tarantino film tells interwoven Los Angeles stories. Spielberg appears through Jaws and Schindler's List."
+        ],
+        [
+          "Do I need to remember exact release years?",
+          "The years are given in the question as clues — 1960 for Psycho, 1975 for Jaws, 1994 for Pulp Fiction, 2001 to 2011 for the Harry Potter films — so you can place a title in its era before choosing."
+        ],
+        [
+          "Are all questions of the 'who directed this film?' kind?",
+          "Most are, but not all. Some start from the director and ask for the film or studio: Spielberg's 1975 summer blockbuster is Jaws, Tarantino's interwoven Los Angeles film is Pulp Fiction, and Spirited Away was produced by Studio Ghibli."
+        ]
+      ],
+      "title": "Film Directors Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on film directors: Spielberg, Tarantino, Nolan, Kurosawa and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Filmquiz",
+      "crumb": "Filmregisseure",
+      "h1": "Quiz über Filmregisseure",
+      "intro": [
+        "Der Regisseur ist der Mensch, der entscheidet, wie ein Film aussieht, wie lange eine Stille dauert und welcher Name am Ende über dem Titel steht. Dieses Quiz stellt fünfzehn Fragen über die Leute hinter der Kamera, von Alfred Hitchcocks Psycho bis zu Akira Kurosawas Sieben Samurai, und verlangt, Filme, Reihen und Karrieren dem richtigen Namen zuzuordnen.",
+        "Manche Fragen laufen vorwärts — wer führte bei Titanic, Inception, Pulp Fiction Regie —, andere rückwärts: Ein Film wird beschrieben, und Sie sollen ihn benennen, etwa Steven Spielbergs Jaws von 1975 oder Quentin Tarantinos verschachtelte Geschichten aus Los Angeles. Auch Animation hat ihren Platz: Finding Nemo verweist auf Andrew Stanton, Chihiros Reise ins Zauberland auf Studio Ghibli. Dazu kommen Peter Jacksons Der Herr der Ringe, Francis Ford Coppolas Der Pate und der Oscar-Rekord von Alejandro G. Iñárritu.",
+        "Jede Antwort wird kurz erklärt, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal, um sich zu merken, wer was gedreht hat. Ob Blockbuster, Animation oder Weltkino: Mehrere Fragen bringen einen bekannten Titel mit dem richtigen Filmemacher zusammen."
+      ],
+      "coversTitle": "Das deckt dieses Quiz ab",
+      "coversProse": [
+        "Die Fragen mischen Blockbuster-Reihen, Autorenfilme der Neunziger und klassisches Hollywood und gehen dann über das englischsprachige Kino hinaus. Gefragt wird nach dem Regisseur eines Films, nach dem Film hinter einem Regisseur und nach dem Studio hinter einem Animationsfilm.",
+        "Mehrere Namen kehren in anderer Form wieder — Tarantino über zwei Fragen zu Pulp Fiction, Spielberg über Jaws und Schindlers Liste —, belohnt wird also die Kenntnis einer Filmografie statt eines einzelnen Fakts."
+      ],
+      "covers": [
+        "Blockbuster und Reihen: die Harry-Potter-Frage führt zu Chris Columbus, Peter Jacksons Der Herr der Ringe und Spielbergs Jaws (1975)",
+        "Erfolge der 1990er und 2000er: James Camerons Titanic, Christopher Nolans Inception und Quentin Tarantinos Pulp Fiction",
+        "Klassiker: Hitchcocks Psycho (1960), Coppolas Der Pate (1972) und Spielbergs Schindlers Liste (1993)",
+        "Animation: Andrew Stantons Finding Nemo und Studio Ghiblis Chihiros Reise ins Zauberland",
+        "Weltkino und Preise: Kurosawas Sieben Samurai, Rashomon und Ikiru, Kieślowskis Dreifarben-Trilogie und Iñárritus aufeinanderfolgende Regie-Oscars"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es hier nur um Hollywood-Regisseure?",
+          "Nein. Das Quiz umfasst auch das japanische Kino (Akira Kurosawa und Studio Ghibli), das polnische Kino (Krzysztof Kieślowskis Dreifarben-Trilogie), den mexikanischen Regisseur Alejandro G. Iñárritu und den Neuseeländer Peter Jackson."
+        ],
+        [
+          "Warum kommen Pulp Fiction und Spielberg mehrfach vor?",
+          "Weil das Quiz eine Filmografie aus verschiedenen Richtungen prüft: Einmal wird gefragt, wer bei Pulp Fiction Regie führte, ein anderes Mal, welcher Tarantino-Film von 1994 verschachtelte Geschichten aus Los Angeles erzählt. Spielberg erscheint über Jaws und Schindlers Liste."
+        ],
+        [
+          "Muss ich die genauen Erscheinungsjahre kennen?",
+          "Die Jahre stehen als Hinweis in der Frage — 1960 für Psycho, 1975 für Jaws, 1994 für Pulp Fiction, 2001 bis 2011 für die Harry-Potter-Filme —, sodass Sie einen Titel zeitlich einordnen können, bevor Sie wählen."
+        ],
+        [
+          "Sind alle Fragen nach dem Muster 'Wer führte Regie?'",
+          "Die meisten, aber nicht alle. Manche gehen vom Regisseur aus und fragen nach Film oder Studio: Spielbergs Sommer-Blockbuster von 1975 ist Jaws, Tarantinos verschachtelter Film aus Los Angeles ist Pulp Fiction, und Chihiros Reise ins Zauberland entstand bei Studio Ghibli."
+        ]
+      ],
+      "title": "Quiz über Filmregisseure — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Filmregisseuren: Spielberg, Tarantino, Nolan, Kurosawa und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de cine",
+      "crumb": "Directores de cine",
+      "h1": "Quiz sobre directores de cine",
+      "intro": [
+        "El director es quien decide cómo se ve una película, cuánto dura un silencio y qué nombre aparece al final sobre el título. Este quiz reúne quince preguntas sobre quienes están detrás de la cámara, desde Psicosis de Alfred Hitchcock hasta Los siete samuráis de Akira Kurosawa, y te pide relacionar películas, sagas y carreras con el nombre correcto.",
+        "Algunas preguntas van hacia adelante —quién dirigió Titanic, Inception, Pulp Fiction— y otras hacia atrás, describen una película y piden su título, como Jaws de Steven Spielberg (1975) o las historias entrelazadas de Quentin Tarantino en Los Ángeles. La animación tiene su espacio: Buscando a Nemo remite a Andrew Stanton y El viaje de Chihiro a Studio Ghibli. También aparecen El señor de los anillos de Peter Jackson, El padrino de Francis Ford Coppola y el récord de premios de Alejandro G. Iñárritu.",
+        "Cada respuesta incluye una breve explicación y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para recordar quién hizo qué. Veas lo que veas —grandes estrenos, animación o cine de autor—, varias preguntas te pedirán colocar un título conocido junto al cineasta correcto."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas mezclan franquicias, autores de los noventa y cine clásico de Hollywood, y luego salen del cine en inglés. Te preguntarán por el director de una película, por la película detrás de un director y por el estudio detrás de una película animada.",
+        "Varios nombres regresan de otra forma —Tarantino con dos preguntas sobre Pulp Fiction, Spielberg con Jaws y La lista de Schindler—, así que el quiz premia conocer una filmografía y no un dato aislado."
+      ],
+      "covers": [
+        "Franquicias y grandes estrenos: la pregunta de Harry Potter apunta a Chris Columbus, El señor de los anillos de Peter Jackson y Jaws de Spielberg (1975)",
+        "Éxitos de los noventa y dos mil: Titanic de James Cameron, Inception de Christopher Nolan y Pulp Fiction de Quentin Tarantino",
+        "Clásicos: Psicosis de Hitchcock (1960), El padrino de Coppola (1972) y La lista de Schindler de Spielberg (1993)",
+        "Animación: Buscando a Nemo de Andrew Stanton y El viaje de Chihiro de Studio Ghibli",
+        "Cine del mundo y premios: Los siete samuráis, Rashomon e Ikiru de Kurosawa, la trilogía Tres colores de Kieślowski y los Óscar consecutivos de Iñárritu"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Es un quiz solo sobre directores de Hollywood?",
+          "No. También cubre cine japonés (Akira Kurosawa y Studio Ghibli), cine polaco (la trilogía Tres colores de Krzysztof Kieślowski), al director mexicano Alejandro G. Iñárritu y al neozelandés Peter Jackson."
+        ],
+        [
+          "¿Por qué aparecen Pulp Fiction y Spielberg más de una vez?",
+          "Porque el quiz examina una filmografía desde direcciones distintas: una pregunta pide quién dirigió Pulp Fiction y otra pregunta cuál película de Tarantino de 1994 narra historias entrelazadas en Los Ángeles. Spielberg aparece con Jaws y La lista de Schindler."
+        ],
+        [
+          "¿Hace falta recordar los años exactos de estreno?",
+          "Los años aparecen en el enunciado como pista —1960 para Psicosis, 1975 para Jaws, 1994 para Pulp Fiction, 2001 a 2011 para las películas de Harry Potter—, así puedes situar el título en su época antes de elegir."
+        ],
+        [
+          "¿Todas las preguntas empiezan con '¿Quién dirigió?'",
+          "La mayoría, pero no todas. Algunas parten del director y piden la película o el estudio: el éxito de verano de Spielberg de 1975 es Jaws, la película de Tarantino con historias entrelazadas es Pulp Fiction y El viaje de Chihiro fue producida por Studio Ghibli."
+        ]
+      ],
+      "title": "Quiz sobre directores de cine — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre directores de cine: Spielberg, Tarantino, Nolan, Kurosawa y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz cinéma",
+      "crumb": "Réalisateurs",
+      "h1": "Quiz sur les réalisateurs",
+      "intro": [
+        "Le réalisateur est celui qui décide de l'allure d'un film, de la durée d'un silence et du nom qui s'affiche au-dessus du titre. Ce quiz pose quinze questions sur ces gens derrière la caméra, du Psychose d'Alfred Hitchcock aux Sept Samouraïs d'Akira Kurosawa, et vous demande d'associer films, sagas et carrières au bon nom.",
+        "Certaines questions vont dans un sens — qui a réalisé Titanic, Inception, Pulp Fiction — et d'autres dans l'autre : on décrit un film et vous devez le nommer, comme Jaws de Steven Spielberg en 1975 ou les récits entrelacés de Quentin Tarantino à Los Angeles. L'animation a sa place : Finding Nemo renvoie à Andrew Stanton, et Spirited Away au studio Ghibli. On croise aussi Le Seigneur des anneaux de Peter Jackson, Le Parrain de Francis Ford Coppola et le record d'Oscars d'Alejandro G. Iñárritu.",
+        "Chaque réponse est accompagnée d'une courte explication, et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais — jouez une fois pour le score, puis encore pour retenir qui a fait quoi. Que vous aimiez les blockbusters, l'animation ou le cinéma d'auteur, plusieurs questions vous feront rapprocher un titre familier du bon cinéaste."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions mêlent sagas, auteurs des années 1990 et cinéma classique hollywoodien, puis sortent du cinéma anglophone. On vous demande le réalisateur d'un film, le film derrière un réalisateur et le studio derrière un long métrage d'animation.",
+        "Plusieurs noms reviennent sous d'autres formes — Tarantino avec deux questions sur Pulp Fiction, Spielberg avec Jaws et La Liste de Schindler — : le quiz récompense la connaissance d'une filmographie plutôt qu'un fait isolé."
+      ],
+      "covers": [
+        "Sagas et succès : la question Harry Potter mène à Chris Columbus, Le Seigneur des anneaux de Peter Jackson et Jaws de Spielberg (1975)",
+        "Succès des années 1990 et 2000 : Titanic de James Cameron, Inception de Christopher Nolan et Pulp Fiction de Quentin Tarantino",
+        "Classiques : Psychose d'Hitchcock (1960), Le Parrain de Coppola (1972) et La Liste de Schindler de Spielberg (1993)",
+        "Animation : Finding Nemo d'Andrew Stanton et Spirited Away du studio Ghibli",
+        "Cinéma du monde et récompenses : Les Sept Samouraïs, Rashomon et Vivre de Kurosawa, la trilogie Trois couleurs de Kieślowski et les Oscars consécutifs d'Iñárritu"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Est-ce un quiz uniquement sur les réalisateurs hollywoodiens ?",
+          "Non. Il couvre aussi le cinéma japonais (Akira Kurosawa et le studio Ghibli), le cinéma polonais (la trilogie Trois couleurs de Krzysztof Kieślowski), le réalisateur mexicain Alejandro G. Iñárritu et le Néo-Zélandais Peter Jackson."
+        ],
+        [
+          "Pourquoi Pulp Fiction et Spielberg reviennent-ils plusieurs fois ?",
+          "Parce que le quiz interroge une filmographie sous plusieurs angles : une question demande qui a réalisé Pulp Fiction, une autre quel film de Tarantino de 1994 raconte des histoires entrelacées à Los Angeles. Spielberg apparaît avec Jaws et La Liste de Schindler."
+        ],
+        [
+          "Faut-il connaître les années de sortie exactes ?",
+          "Les années sont données dans l'énoncé comme indices — 1960 pour Psychose, 1975 pour Jaws, 1994 pour Pulp Fiction, 2001-2011 pour les films Harry Potter — pour situer le titre dans son époque avant de choisir."
+        ],
+        [
+          "Toutes les questions commencent-elles par « Qui a réalisé ? »",
+          "La plupart, mais pas toutes. Certaines partent du réalisateur pour demander le film ou le studio : le blockbuster estival de Spielberg en 1975 est Jaws, le film de Tarantino aux récits entrelacés est Pulp Fiction, et Spirited Away a été produit par le studio Ghibli."
+        ]
+      ],
+      "title": "Quiz sur les réalisateurs — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les réalisateurs : Spielberg, Tarantino, Nolan, Kurosawa et d'autres. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "电影测验",
+      "crumb": "电影导演",
+      "h1": "电影导演测验",
+      "intro": [
+        "导演决定一部电影长什么样、一段沉默持续多久，以及片名上方最终出现谁的名字。这份测验用十五道题考镜头后的人，从希区柯克的《惊魂记》到黑泽明的《七武士》，请你把电影、系列与导演生涯对到正确的名字上。",
+        "有些题顺着问——谁执导了《泰坦尼克号》《盗梦空间》《低俗小说》；有些题反过来，先描述一部电影再让你说出片名，比如斯皮尔伯格 1975 年的《大白鲨》，或昆汀·塔伦蒂诺交织在洛杉矶的几段故事。动画也单独占一角：《海底总动员》对应安德鲁·斯坦顿，《千与千寻》属于吉卜力工作室。此外还有彼得·杰克逊的《指环王》、科波拉的《教父》，以及伊纳里图连续两年拿下奥斯卡最佳导演的纪录。",
+        "每道题都附简短解析，完整答案就在游戏下方。无需账号、没有计时、不限重试——答一遍看分数，再答一遍记住谁拍了什么。无论你常看大片、动画还是艺术电影，这里都有几道题会让你把熟悉的片名和正确的导演配上。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目混合了系列大片、九十年代作者导演和经典好莱坞，随后又走出英语电影。测验会问一部片的导演、一位导演名下的作品，以及一部动画长片背后的制作公司。",
+        "有几个名字以不同形式反复出现——塔伦蒂诺通过两道《低俗小说》的题、斯皮尔伯格通过《大白鲨》和《辛德勒的名单》——所以它考的是对一份作品履历的了解，而不是孤立的冷知识。"
+      ],
+      "covers": [
+        "系列与大片：哈利·波特那道题的答案是克里斯·哥伦布，还有彼得·杰克逊的《指环王》和斯皮尔伯格的《大白鲨》（1975）",
+        "九十年代与两千年代热门：詹姆斯·卡梅隆的《泰坦尼克号》、克里斯托弗·诺兰的《盗梦空间》和昆汀·塔伦蒂诺的《低俗小说》",
+        "经典之作：希区柯克的《惊魂记》（1960）、科波拉的《教父》（1972）和斯皮尔伯格的《辛德勒的名单》（1993）",
+        "动画：《海底总动员》的安德鲁·斯坦顿与吉卜力工作室的《千与千寻》",
+        "世界电影与奖项：黑泽明的《七武士》《罗生门》《生之欲》，基耶斯洛夫斯基的《蓝白红》三部曲，以及伊纳里图连庄最佳导演"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这只是好莱坞导演的测验吗？",
+          "不是。它还涉及日本电影（黑泽明与吉卜力工作室）、波兰电影（基耶斯洛夫斯基的《蓝白红》三部曲）、墨西哥导演亚历杭德罗·冈萨雷斯·伊纳里图和来自新西兰的彼得·杰克逊。"
+        ],
+        [
+          "为什么《低俗小说》和斯皮尔伯格会出现不止一次？",
+          "因为测验从不同方向考察同一份作品履历：一道题问谁执导了《低俗小说》，另一道题问塔伦蒂诺 1994 年哪部电影讲洛杉矶交织的故事。斯皮尔伯格则通过《大白鲨》和《辛德勒的名单》出现。"
+        ],
+        [
+          "需要记住确切的上映年份吗？",
+          "年份在题干里当作线索给出——1960 年的《惊魂记》、1975 年的《大白鲨》、1994 年的《低俗小说》、2001 至 2011 年的哈利·波特电影——方便你先判断年代再选答案。"
+        ],
+        [
+          "所有题目都是问“谁执导”吗？",
+          "大部分是，但不全是。有些从导演出发问片名或制片方：斯皮尔伯格 1975 年的暑期大片是《大白鲨》，塔伦蒂诺交织叙事的那部是《低俗小说》，而《千与千寻》出自吉卜力工作室。"
+        ]
+      ],
+      "title": "电影导演测验 — {n} 道题附答案",
+      "desc": "{n} 道电影导演题：斯皮尔伯格、塔伦蒂诺、诺兰、黑泽明等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "映画クイズ",
+      "crumb": "映画監督",
+      "h1": "映画監督クイズ",
+      "intro": [
+        "監督は、映画がどんな見た目になるか、沈黙がどれだけ続くか、そしてタイトルの上に最後にどの名前が載るかを決める人です。このクイズは、アルフレッド・ヒッチコックの『サイコ』から黒澤明の『七人の侍』まで、カメラの後ろにいる人々に関する十五問を出し、作品やシリーズ、経歴を正しい名前に結びつけてもらいます。",
+        "前から問う問題もあれば、後ろから問う問題もあります。『タイタニック』『インセプション』『パルプ・フィクション』の監督は誰かと尋ねる一方、作品を説明して題名を答えさせるものもあり、スティーヴン・スピルバーグの1975年の『ジョーズ』や、クエンティン・タランティーノがロサンゼルスで絡み合わせた物語がそれです。アニメーションにも枠があります。『ファインディング・ニモ』はアンドリュー・スタントン、『千と千尋の神隠し』はスタジオジブリです。ほかにピーター・ジャクソンの『ロード・オブ・ザ・リング』、フランシス・フォード・コッポラの『ゴッドファーザー』、アレハンドロ・G・イニャリトゥのオスカー記録も登場します。",
+        "すべての答えに短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限もなし。一度目は得点を、二度目は誰が何を撮ったかを覚えるために。大作でもアニメーションでも作家の映画でも、よく知る作品と正しい監督を結びつける問題がいくつも並んでいます。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はシリーズ大作、1990年代の作家たち、古典ハリウッドを混ぜ、さらに英語圏の映画の外へも踏み出します。ある映画の監督、ある監督の作品、そしてアニメ映画の制作会社を尋ねます。",
+        "いくつかの名前は形を変えて再登場します。タランティーノは『パルプ・フィクション』に関する二問で、スピルバーグは『ジョーズ』と『シンドラーのリスト』で出てきます。つまり一つの雑学ではなく、作品歴の知識が問われます。"
+      ],
+      "covers": [
+        "シリーズと大作：ハリー・ポッターの問いの答えはクリス・コロンバス、ピーター・ジャクソンの『ロード・オブ・ザ・リング』、スピルバーグの『ジョーズ』（1975）",
+        "1990年代と2000年代のヒット：ジェームズ・キャメロンの『タイタニック』、クリストファー・ノーランの『インセプション』、タランティーノの『パルプ・フィクション』",
+        "古典：ヒッチコックの『サイコ』（1960）、コッポラの『ゴッドファーザー』（1972）、スピルバーグの『シンドラーのリスト』（1993）",
+        "アニメーション：アンドリュー・スタントンの『ファインディング・ニモ』とスタジオジブリの『千と千尋の神隠し』",
+        "世界の映画と賞：黒澤明の『七人の侍』『羅生門』『生きる』、キェシロフスキの『トリコロール』三部作、イニャリトゥの監督賞連続受賞"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "ハリウッドの監督だけのクイズですか？",
+          "いいえ。日本映画（黒澤明とスタジオジブリ）、ポーランド映画（クシシュトフ・キェシロフスキの『トリコロール』三部作）、メキシコの監督アレハンドロ・G・イニャリトゥ、ニュージーランドのピーター・ジャクソンも扱います。"
+        ],
+        [
+          "なぜ『パルプ・フィクション』とスピルバーグが何度も出るのですか？",
+          "同じ監督の作品歴を別の方向から問うているからです。ある問題は『パルプ・フィクション』の監督を尋ね、別の問題はタランティーノの1994年の作品のうちロサンゼルスの物語を交錯させるのはどれかを尋ねます。スピルバーグは『ジョーズ』と『シンドラーのリスト』で登場します。"
+        ],
+        [
+          "公開年を正確に覚える必要はありますか？",
+          "年は手がかりとして問題文に示されます。1960年の『サイコ』、1975年の『ジョーズ』、1994年の『パルプ・フィクション』、2001〜2011年のハリー・ポッター作品というように、選ぶ前に時代を思い出せます。"
+        ],
+        [
+          "すべて『誰が監督したか』を問う問題ですか？",
+          "ほとんどはそうですが、すべてではありません。監督から出発して作品やスタジオを尋ねるものもあります。スピルバーグの1975年の夏の大ヒットは『ジョーズ』、タランティーノの交錯する物語は『パルプ・フィクション』、『千と千尋の神隠し』はスタジオジブリの制作です。"
+        ]
+      ],
+      "title": "映画監督クイズ — {n}問・解答付き",
+      "desc": "スピルバーグ、タランティーノ、ノーラン、黒澤明など、映画監督の{n}問。すべて解説付き。"
+    }
+  }
+}

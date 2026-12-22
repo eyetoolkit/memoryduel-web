@@ -1,0 +1,263 @@
+{
+  "slug": "hardware",
+  "copy": {
+    "en": {
+      "eyebrow": "Hardware quiz",
+      "crumb": "Computer hardware",
+      "h1": "Computer Hardware Quiz",
+      "intro": [
+        "Hardware quizzes often stop at the acronyms, but this one asks what each part actually does. Fifteen questions cover the CPU and its Arithmetic Logic Unit, the GPU, SSD storage, routers, input devices and a few technologies you carry in your pocket. You will be asked what forwards packets between networks, which component renders a display, and what the letters CPU stand for — basic questions with precise answers.",
+        "Some questions are about names and history: Intel produced the first commercial microprocessor, the 4004, in 1971; Qualcomm makes the Snapdragon series; ENIAC was the first general-purpose electronic digital computer and was completed in 1945. Others are about ideas rather than parts — Moore's Law, the observation that transistor counts roughly double every two years, and superposition, the quantum idea that qubits can occupy several states at once.",
+        "The everyday questions are just as specific: a mouse is an input device, Bluetooth links headphones and keyboards over short distances, and USB-C lets one port handle both charging and data transfer. SSD storage appears twice, once for having no moving parts and once for keeping data without power. Every answer comes with a short explanation and the full key sits below the game. No account, no timer, no limit on retries — play once to score, then again to learn."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions split between the parts inside a machine and the connections around it. Processing and storage get the most attention, but peripherals, wireless standards and a couple of historical milestones keep the set from being a list of acronyms.",
+        "Two questions look at the same component from different sides — SSD storage is asked about once for speed and once for keeping data without power. That pattern runs through the quiz: a name, then the reason it matters."
+      ],
+      "covers": [
+        "CPU as the Central Processing Unit and the 'brain' of a computer, with the ALU handling arithmetic",
+        "GPU rendering visual output and SSD storage with no moving parts that retains data without power",
+        "Router forwarding data packets between networks, mouse as an input device, USB-C and Bluetooth",
+        "Intel's 4004 microprocessor in 1971 and Qualcomm's Snapdragon processors",
+        "Moore's Law on doubling transistor counts, quantum superposition and ENIAC completed in 1945"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Do I need an engineering background?",
+          "No. The questions ask for common definitions — what CPU stands for, which device is an input device, what a router does. Each answer is explained in one line, and the full key is below the game."
+        ],
+        [
+          "Is this quiz only about desktop computers?",
+          "No. It includes USB-C and Bluetooth as used in modern smartphones, Snapdragon processors from Qualcomm, and the history of ENIAC and the Intel 4004 alongside the usual internal components."
+        ],
+        [
+          "Why does SSD storage appear twice?",
+          "Because two different facts are being tested: an SSD is faster since it has no moving parts, and it is non-volatile, meaning it keeps data even without power. Both answers are SSD."
+        ],
+        [
+          "What does Moore's Law say in this quiz?",
+          "It refers to the observation that the number of transistors on chips roughly doubles every two years. It is one of three idea-based questions, alongside quantum superposition and the 1945 completion of ENIAC."
+        ]
+      ],
+      "title": "Computer Hardware Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on computer hardware: CPU, GPU, SSD, routers, Bluetooth, USB-C, Moore's Law and ENIAC. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Hardware-Quiz",
+      "crumb": "Computer-Hardware",
+      "h1": "Quiz über Computer-Hardware",
+      "intro": [
+        "Hardware-Quizze bleiben oft bei den Abkürzungen stehen; dieses hier fragt, was jedes Teil tatsächlich tut. Fünfzehn Fragen behandeln die CPU und ihre arithmetische Logikeinheit, die GPU, SSD-Speicher, Router, Eingabegeräte und einige Technologien, die du bei dir trägst. Gefragt wird, was Datenpakete zwischen Netzen weiterleitet, welche Komponente ein Display ansteuert und wofür die Buchstaben CPU stehen — einfache Fragen mit präzisen Antworten.",
+        "Manche Fragen betreffen Namen und Geschichte: Intel stellte 1971 den ersten handelsüblichen Mikroprozessor her, den 4004; Qualcomm fertigt die Snapdragon-Reihe; ENIAC war der erste universelle elektronische Digitalrechner und wurde 1945 fertiggestellt. Andere Fragen handeln von Ideen statt von Bauteilen — vom Mooreschen Gesetz, demzufolge die Zahl der Transistoren auf Chips etwa alle zwei Jahre doppelt so groß wird, und von der Superposition, der quantenmechanischen Vorstellung, dass Qubits mehrere Zustände gleichzeitig einnehmen können.",
+        "Die alltäglichen Fragen sind ebenso konkret: Eine Maus ist ein Eingabegerät, Bluetooth verbindet Kopfhörer und Tastaturen über kurze Distanzen, und USB-C erlaubt einem einzigen Anschluss sowohl Laden als auch Datenübertragung. SSD-Speicher taucht zweimal auf, einmal wegen der fehlenden beweglichen Teile und einmal wegen der Datenspeicherung ohne Strom. Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal zum Lernen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen teilen sich zwischen den Bauteilen im Gerät und den Verbindungen darum herum. Prozessieren und Speichern bekommen die meiste Aufmerksamkeit, doch Peripherie, Funkstandards und ein paar historische Meilensteine verhindern, dass es bei einer Liste von Abkürzungen bleibt.",
+        "Zwei Fragen betrachten dieselbe Komponente von verschiedenen Seiten: SSD-Speicher wird einmal nach der Geschwindigkeit und einmal nach dem Erhalten von Daten ohne Strom gefragt. Dieses Muster zieht sich durch das Quiz — erst ein Name, dann der Grund, warum er zählt."
+      ],
+      "covers": [
+        "CPU als Central Processing Unit und ‚Gehirn' des Computers, mit der arithmetischen Logikeinheit für Rechenoperationen",
+        "GPU für die Bildausgabe und SSD-Speicher ohne bewegliche Teile, der Daten auch ohne Strom behält",
+        "Router, der Datenpakete zwischen Netzen weiterleitet, Maus als Eingabegerät, USB-C und Bluetooth",
+        "Intels 4004-Mikroprozessor von 1971 und Qualcomms Snapdragon-Prozessoren",
+        "Mooresches Gesetz zur Verdopplung der Transistoren, quantenmechanische Superposition und ENIAC von 1945"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Brauche ich technischen Hintergrund?",
+          "Nein. Gefragt werden allgemeine Begriffe — wofür CPU steht, welches Gerät ein Eingabegerät ist, was ein Router tut. Jede Antwort wird in einer Zeile erklärt, der vollständige Lösungsschlüssel steht unter dem Spiel."
+        ],
+        [
+          "Geht es nur um Desktop-Computer?",
+          "Nein. Das Quiz umfasst USB-C und Bluetooth, wie sie in modernen Smartphones vorkommen, Snapdragon-Prozessoren von Qualcomm sowie die Geschichte von ENIAC und dem Intel 4004 neben den üblichen Bauteilen."
+        ],
+        [
+          "Warum taucht SSD-Speicher zweimal auf?",
+          "Weil zwei verschiedene Fakten geprüft werden: Eine SSD ist schneller, weil sie keine beweglichen Teile hat, und sie ist nichtflüchtig, behält also Daten auch ohne Strom. Beide Antworten lauten SSD."
+        ],
+        [
+          "Was besagt in diesem Quiz das Mooresche Gesetz?",
+          "Es beschreibt die Beobachtung, dass die Zahl der Transistoren auf Chips etwa alle zwei Jahre doppelt so groß wird. Es gehört zu den drei ideenbasierten Fragen, zusammen mit der Superposition und der Fertigstellung von ENIAC im Jahr 1945."
+        ]
+      ],
+      "title": "Computer-Hardware-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Computer-Hardware: CPU, GPU, SSD, Router, Bluetooth, USB-C, Mooresches Gesetz und ENIAC. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de hardware",
+      "crumb": "Hardware informático",
+      "h1": "Quiz sobre hardware informático",
+      "intro": [
+        "Los quizzes de hardware suelen quedarse en las siglas; este pregunta qué hace realmente cada pieza. Quince preguntas cubren la CPU y su Unidad Aritmético-Lógica, la GPU, el almacenamiento SSD, los routers, los dispositivos de entrada y algunas tecnologías que llevas encima. Pregunta qué reenvía paquetes entre redes, qué componente genera la imagen en una pantalla y qué significan las letras CPU: cuestiones básicas con respuestas precisas.",
+        "Algunas preguntas se refieren a nombres y a historia: Intel fabricó en 1971 el primer microprocesador comercial, el 4004; Qualcomm produce la serie Snapdragon; ENIAC fue el primer ordenador digital electrónico de propósito general y se completó en 1945. Otras tratan de ideas más que de piezas —la ley de Moore, la observación de que el número de transistores en los chips se duplica aproximadamente cada dos años, y la superposición, la noción cuántica de que los qubits pueden estar en varios estados a la vez.",
+        "Las preguntas cotidianas son igual de concretas: un ratón es un dispositivo de entrada, Bluetooth conecta auriculares y teclados a corta distancia, y USB-C permite que un solo puerto sirva para cargar y transferir datos. El almacenamiento SSD aparece dos veces, una por no tener piezas móviles y otra por conservar los datos sin corriente. Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para aprender."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se reparten entre las piezas del interior del equipo y las conexiones que lo rodean. El procesamiento y el almacenamiento reciben más atención, pero la periferia, los estándares inalámbricos y algunos hitos históricos evitan que sea una lista de siglas.",
+        "Dos preguntas miran el mismo componente desde lados distintos: el almacenamiento SSD se pregunta una vez por la velocidad y otra por conservar datos sin corriente. El patrón se repite en todo el quiz: primero un nombre, después el motivo por el que importa."
+      ],
+      "covers": [
+        "CPU como Central Processing Unit y «cerebro» del ordenador, con la Unidad Aritmético-Lógica para las operaciones",
+        "GPU para generar la imagen en pantalla y almacenamiento SSD sin piezas móviles que conserva datos sin corriente",
+        "Router que reenvía paquetes entre redes, ratón como dispositivo de entrada, USB-C y Bluetooth",
+        "El microprocesador 4004 de Intel en 1971 y los procesadores Snapdragon de Qualcomm",
+        "La ley de Moore sobre la duplicación de transistores, la superposición cuántica y ENIAC completado en 1945"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Necesito conocimientos de ingeniería?",
+          "No. Se preguntan definiciones comunes —qué significa CPU, qué dispositivo es de entrada, qué hace un router—. Cada respuesta se explica en una línea y el solucionario completo está bajo el juego."
+        ],
+        [
+          "¿Trata solo de ordenadores de escritorio?",
+          "No. Incluye USB-C y Bluetooth tal como se usan en los smartphones actuales, los procesadores Snapdragon de Qualcomm y la historia de ENIAC y del Intel 4004 junto a los componentes habituales."
+        ],
+        [
+          "¿Por qué aparece dos veces el almacenamiento SSD?",
+          "Porque se comprueban dos datos distintos: una SSD es más rápida al no tener piezas móviles, y es no volátil, es decir, conserva los datos incluso sin corriente. Ambas respuestas son SSD."
+        ],
+        [
+          "¿Qué dice en este quiz la ley de Moore?",
+          "Describe la observación de que el número de transistores en los chips se duplica aproximadamente cada dos años. Es una de las tres preguntas conceptuales, junto con la superposición cuántica y la finalización de ENIAC en 1945."
+        ]
+      ],
+      "title": "Quiz sobre hardware informático — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre hardware informático: CPU, GPU, SSD, routers, Bluetooth, USB-C, ley de Moore y ENIAC. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de matériel",
+      "crumb": "Matériel informatique",
+      "h1": "Quiz sur le matériel informatique",
+      "intro": [
+        "Les quiz de matériel s'arrêtent souvent aux sigles; celui-ci demande ce que fait réellement chaque composant. Quinze questions couvrent le processeur et son unité arithmétique et logique, le GPU, le stockage SSD, les routeurs, les périphériques d'entrée et quelques technologies que vous portez sur vous. On demande ce qui achemine les paquets entre réseaux, quel composant produit l'image à l'écran et que signifient les lettres CPU — des questions simples aux réponses précises.",
+        "Certaines questions portent sur des noms et sur l'histoire : Intel a fabriqué en 1971 le premier microprocesseur commercial, le 4004; Qualcomm produit la gamme Snapdragon; ENIAC a été le premier ordinateur numérique électronique à usage général et a été achevé en 1945. D'autres portent sur des idées plutôt que sur des pièces — la loi de Moore, l'observation que le nombre de transistors sur les puces double à peu près tous les deux ans, et la superposition, la notion quantique selon laquelle les qubits peuvent occuper plusieurs états à la fois.",
+        "Les questions courantes sont tout aussi précises : une souris est un périphérique d'entrée, Bluetooth relie casques et claviers sur de courtes distances, et l'USB-C permet à un seul port de charger et de transférer des données. Le stockage SSD apparaît deux fois, une fois pour l'absence de pièces mobiles et une fois pour la conservation des données sans courant. Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite de tentatives — jouez une fois pour marquer, puis encore une pour apprendre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions se partagent entre les composants de la machine et les connexions autour d'elle. Le calcul et le stockage attirent le plus d'attention, mais les périphériques, les normes sans fil et quelques jalons historiques évitent que ce soit une simple liste de sigles.",
+        "Deux questions regardent le même composant sous des angles différents : le stockage SSD est interrogé une fois sur la vitesse et une fois sur la conservation des données sans courant. Ce schéma traverse le quiz — d'abord un nom, puis la raison pour laquelle il compte."
+      ],
+      "covers": [
+        "CPU comme Central Processing Unit et «cerveau» de l'ordinateur, avec l'unité arithmétique et logique pour les calculs",
+        "GPU pour produire l'image à l'écran et stockage SSD sans pièces mobiles qui conserve les données sans courant",
+        "Routeur qui achemine les paquets entre réseaux, souris comme périphérique d'entrée, USB-C et Bluetooth",
+        "Le microprocesseur 4004 d'Intel en 1971 et les processeurs Snapdragon de Qualcomm",
+        "La loi de Moore sur le doublement des transistors, la superposition quantique et ENIAC achevé en 1945"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Faut-il des connaissances en ingénierie ?",
+          "Non. On demande des définitions courantes — que signifie CPU, quel appareil est un périphérique d'entrée, que fait un routeur. Chaque réponse est expliquée en une ligne et le corrigé complet se trouve sous le jeu."
+        ],
+        [
+          "Ne concerne-t-il que les ordinateurs de bureau ?",
+          "Non. Il inclut l'USB-C et Bluetooth tels qu'on les utilise dans les smartphones actuels, les processeurs Snapdragon de Qualcomm et l'histoire d'ENIAC et du 4004 d'Intel, à côté des composants habituels."
+        ],
+        [
+          "Pourquoi le stockage SSD apparaît-il deux fois ?",
+          "Parce que deux faits différents sont testés : un SSD est plus rapide puisqu'il n'a pas de pièces mobiles, et il est non volatile, donc il conserve les données même sans courant. Les deux réponses sont SSD."
+        ],
+        [
+          "Que dit la loi de Moore dans ce quiz ?",
+          "Elle décrit l'observation que le nombre de transistors sur les puces double à peu près tous les deux ans. C'est l'une des trois questions conceptuelles, avec la superposition quantique et l'achèvement d'ENIAC en 1945."
+        ]
+      ],
+      "title": "Quiz sur le matériel informatique — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur le matériel informatique : CPU, GPU, SSD, routeur, Bluetooth, USB-C, loi de Moore et ENIAC. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "硬件测验",
+      "crumb": "计算机硬件",
+      "h1": "计算机硬件测验",
+      "intro": [
+        "硬件测验常常停在缩写上，这一份却要问每个部件到底做什么。十五道题覆盖中央处理器与其中的算术逻辑单元、图形处理器、固态硬盘、路由器、输入设备，以及几项你随身带着的技术。题目会问：什么在网络之间转发数据包、哪个部件负责画面输出、CPU 代表什么——都是基础问题，答案却要求准确。",
+        "有些题考的是名称与历史：英特尔在1971年造出第一款商用微处理器4004；高通生产骁龙系列处理器；埃尼阿克是首台通用电子数字计算机，1945年完成。另一些题考的是概念而非部件——摩尔定律，即芯片上的晶体管数量大约每两年翻一番；还有量子叠加，指量子比特可以同时处于多个状态。",
+        "日常类题目同样具体：鼠标是输入设备，蓝牙在短距离内连接耳机与键盘，USB-C 让一个接口同时承担充电和数据传输。固态硬盘出现两次，一次问它为何因没有活动部件而更快，一次问它为何断电后仍能保留数据。每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——答一遍求分数，再答一遍求弄懂。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目分布在机器内部的部件与周围的连接两端。运算与存储最受关注，但外设、无线标准以及几个历史里程碑，让这套题不至于变成缩写列表。",
+        "有两道题从不同侧面看同一个部件：固态硬盘一次问速度，一次问断电后保留数据。这种安排贯穿全卷——先问名称，再问它为何重要。"
+      ],
+      "covers": [
+        "中央处理器（CPU）被称作计算机的大脑，其中的算术逻辑单元负责加减乘除等运算",
+        "图形处理器负责画面输出，固态硬盘没有活动部件、断电后仍能保留数据",
+        "路由器在网络之间转发数据包，鼠标是输入设备，USB-C 与蓝牙",
+        "1971年英特尔的4004微处理器与高通的骁龙处理器",
+        "摩尔定律的晶体管数量翻番、量子叠加，以及1945年完成的埃尼阿克"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "需要工程背景才能答吗？",
+          "不需要。题目问的都是常见定义——CPU 代表什么、哪一种是输入设备、路由器做什么。每题都有一行解析，完整答案就在下方。"
+        ],
+        [
+          "只考台式计算机吗？",
+          "不是。题目还包括现代智能手机上的 USB-C 与蓝牙、高通的骁龙处理器，以及埃尼阿克与英特尔4004的历史，与常见部件并列出现。"
+        ],
+        [
+          "为什么固态硬盘出现两次？",
+          "因为要考两个不同的事实：固态硬盘没有活动部件所以更快，而且它属于非易失性存储，断电后仍保留数据。两题的答案都是固态硬盘。"
+        ],
+        [
+          "在这份测验里摩尔定律指什么？",
+          "它描述的是芯片上的晶体管数量大约每两年翻一番。它与量子叠加、1945年埃尼阿克完工一起，属于三道概念题。"
+        ]
+      ],
+      "title": "计算机硬件测验 — {n} 道题附答案",
+      "desc": "{n} 道硬件题：中央处理器、图形处理器、固态硬盘、路由器、蓝牙、USB-C、摩尔定律与埃尼阿克，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "ハードウェアクイズ",
+      "crumb": "コンピューターのハードウェア",
+      "h1": "コンピューターハードウェアクイズ",
+      "intro": [
+        "ハードウェアのクイズは略語で終わりがちですが、このクイズは各部分が実際に何をするかを尋ねます。十五問で中央処理装置とその演算装置、グラフィックプロセッサ、ソリッドステートドライブ、ルーター、入力装置、そして携帯している技術を扱います。どの装置がネットワーク間でパケットを転送するか、どの部品が画面の表示を担うか、中央処理装置の正式名称は何か。基礎的でありながら答えが正確な問題です。",
+        "名称と歴史を問う問題もあります。インテルが一九七一年に最初の商用マイクロプロセッサである四〇〇四を製造したこと、クアルコムがスナップドラゴン系列を手がけること、エニアックが最初の汎用電子デジタルコンピューターとして一九四五年に完成したことです。部品ではなく概念を問う問題もあります。チップ上のトランジスタ数がおよそ二年ごとに倍増するという観測であるムーアの法則と、量子ビットが複数の状態を同時に取りうるという重ね合わせです。",
+        "身近な問題も同じように具体的です。マウスは入力装置、ブルートゥースは短距離でヘッドホンやキーボードを接続し、USB-C は一つの端子で充電とデータ転送の両方を可能にします。ソリッドステートドライブは二度登場し、一度は可動部品がないため速いという点、もう一度は電源がなくてもデータを保持するという点が問われます。すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦回数の制限もなし。一度目は得点を、二度目は理解を求めて。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は装置の内部にある部品と、その周囲の接続に分かれます。演算と記憶に最も多くの紙幅が割かれますが、周辺機器、無線規格、いくつかの歴史的な節目のおかげで、略語の羅列にはなりません。",
+        "同じ部品を別の側面から見る問題も二つあります。ソリッドステートドライブは速度と、電源なしでのデータ保持について問われます。名前を尋ね、次にその意味を問う形が全体を通じて続きます。"
+      ],
+      "covers": [
+        "中央処理装置はコンピューターの脳と呼ばれ、その中の演算装置が計算を担う",
+        "グラフィックプロセッサによる画面表示と、可動部品がなく電源なしでもデータを保持するソリッドステートドライブ",
+        "ネットワーク間でパケットを転送するルーター、入力装置としてのマウス、USB-C とブルートゥース",
+        "一九七一年のインテル四〇〇四マイクロプロセッサとクアルコムのスナップドラゴン",
+        "トランジスタ数が倍増するというムーアの法則、量子の重ね合わせ、一九四五年のエニアック完成"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "工学分野の知識は必要ですか？",
+          "いいえ。尋ねるのは一般的な定義だけです。中央処理装置の正式名称、どの装置が入力装置か、ルーターは何をするかといった内容で、答えは一行で解説されます。"
+        ],
+        [
+          "据え置き型のパソコンだけが対象ですか？",
+          "違います。現代のスマートフォンで使われる USB-C やブルートゥース、クアルコムのスナップドラゴン、そしてエニアックやインテル四〇〇四の歴史も、基本的な部品と並んで登場します。"
+        ],
+        [
+          "ソリッドステートドライブが二回出るのはなぜですか？",
+          "二つの別々の事実を問うからです。可動部品がないため速いことと、不揮発性で電源がなくてもデータを保持することです。どちらも答えはソリッドステートドライブです。"
+        ],
+        [
+          "このクイズでのムーアの法則とは何ですか？",
+          "チップ上のトランジスタ数がおよそ二年ごとに倍増するという観測を指します。量子の重ね合わせや一九四五年のエニアック完成と並ぶ、三つの概念問題の一つです。"
+        ]
+      ],
+      "title": "コンピューターハードウェアクイズ — {n}問・解答付き",
+      "desc": "中央処理装置、グラフィックプロセッサ、ソリッドステートドライブ、ルーター、ブルートゥース、USB-C、ムーアの法則、エニアックなど{n}問。すべて解説つき。"
+    }
+  }
+}

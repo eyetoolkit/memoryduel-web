@@ -1,0 +1,263 @@
+{
+  "slug": "biology",
+  "copy": {
+    "en": {
+      "eyebrow": "Biology quiz",
+      "crumb": "Biology",
+      "h1": "Biology Quiz",
+      "intro": [
+        "Biology is the study of how living things work, and this quiz stays close to concrete facts rather than grand theories. Across the questions you will meet the cheetah, the fastest land animal, and the hummingbird, which can fly backwards. Another asks what happens when an animal sheds its outer layer of skin. These are small observations about the living world, but each one has a precise answer worth knowing.",
+        "A large block turns to the human body. The questions cover a heart with four chambers, the cerebellum as the part of the brain that controls balance and coordination, and the liver as the largest internal organ. They also ask about hemoglobin and its job of transporting oxygen, and about the jaw — the masseter — described here as the strongest muscle relative to its size.",
+        "The rest moves down to plants, cells and genes. Photosynthesis appears from two angles: plants turning sunlight into chemical energy, and plants using sunlight to make glucose from carbon dioxide and water. You will also meet the autotroph, which makes its own food from sunlight, the mitochondria as the cell's powerhouse, and DNA, along with the enzyme helicase that unwinds its double helix. Every answer includes a short explanation, and there is no account, no timer and no limit on retries."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions range widely across the living world: whole animals first, then human anatomy and physiology, then plants, cells and molecules. That spread means you can arrive through an interest in wildlife or in the human body and still find familiar ground.",
+        "A few ideas come back from different directions. Photosynthesis is asked twice, once for chemical energy and once for glucose, while DNA is approached through its full name, its role in carrying genetic information and the enzyme that unwinds it."
+      ],
+      "covers": [
+        "Animal facts: the cheetah as fastest land animal, the hummingbird that flies backwards, and molting",
+        "Human body: a four-chambered heart, the cerebellum for balance, the liver as largest internal organ, hemoglobin carrying oxygen and the jaw's masseter",
+        "Plant life: photosynthesis turning sunlight into chemical energy and building glucose from carbon dioxide and water, plus the autotroph",
+        "Cell energy: mitochondria as the powerhouse of the cell, producing most of its ATP",
+        "Genetics: DNA standing for Deoxyribonucleic Acid and carrying genetic information, with helicase unwinding the double helix"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about the human body?",
+          "No. It covers animals such as the cheetah and hummingbird, human anatomy, plant processes like photosynthesis, cell structures like mitochondria and genetics through DNA. It is a broad tour of biology, not one system."
+        ],
+        [
+          "Why does photosynthesis come up twice?",
+          "Because the two questions look at it from different sides. One asks for the process by which plants turn sunlight into chemical energy; the other describes carbon dioxide and water becoming glucose using sunlight. Both answers are photosynthesis."
+        ],
+        [
+          "What genetics do the questions cover?",
+          "They ask what DNA stands for — Deoxyribonucleic Acid — note that DNA carries genetic information in most organisms, and name helicase as the enzyme that unwinds the double helix during replication."
+        ],
+        [
+          "Do I need a science background?",
+          "No. Every question is written in plain English with short options, and each answer comes with a one-line explanation. The full answer key sits below the game, and you can replay as often as you like."
+        ]
+      ],
+      "title": "Biology Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question biology quiz: the cheetah, the human heart, photosynthesis, DNA and mitochondria. Every answer explained, no sign-up needed."
+    },
+    "de": {
+      "eyebrow": "Biologie-Quiz",
+      "crumb": "Biologie",
+      "h1": "Biologie-Quiz",
+      "intro": [
+        "Biologie untersucht, wie Lebewesen funktionieren, und dieses Quiz bleibt dicht an konkreten Tatsachen statt an großen Theorien. In den Fragen begegnen Sie dem Geparden, dem schnellsten Landtier, und dem Kolibri, der rückwärts fliegen kann. Eine weitere Frage handelt davon, was passiert, wenn ein Tier seine äußere Hautschicht abwirft. Es sind kleine Beobachtungen über die lebende Welt, doch jede hat eine genaue Antwort, die zu kennen lohnt.",
+        "Ein großer Teil wendet sich dem menschlichen Körper zu. Die Fragen behandeln ein Herz mit vier Kammern, das Kleinhirn als jenen Teil des Gehirns, der Gleichgewicht und Koordination steuert, und die Leber als größtes inneres Organ. Gefragt wird auch nach Hämoglobin und seiner Aufgabe, Sauerstoff zu transportieren, sowie nach dem Kiefer — dem Kaumuskel —, der hier als stärkster Muskel im Verhältnis zu seiner Größe beschrieben wird.",
+        "Der Rest führt hinab zu Pflanzen, Zellen und Genen. Die Fotosynthese erscheint aus zwei Blickwinkeln: Pflanzen, die Sonnenlicht in chemische Energie umwandeln, und Pflanzen, die mit Sonnenlicht aus Kohlendioxid und Wasser Glukose herstellen. Sie treffen ferner auf den Autotrophen, der seine Nahrung selbst aus Sonnenlicht herstellt, auf die Mitochondrien als Kraftwerk der Zelle sowie auf die DNA und das Enzym Helikase, das ihre Doppelhelix entwindet. Jede Antwort hat eine kurze Erklärung; es gibt kein Konto, keine Uhr und keine Begrenzung der Versuche."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen durchqueren die lebende Welt in weitem Bogen: zuerst ganze Tiere, dann menschliche Anatomie und Physiologie, danach Pflanzen, Zellen und Moleküle. Diese Streuung bedeutet, dass Sie mit Interesse an Tierwelt oder am menschlichen Körper kommen und trotzdem vertrauten Boden finden.",
+        "Einige Ideen kehren aus verschiedenen Richtungen wieder. Die Fotosynthese wird zweimal gefragt, einmal nach chemischer Energie, einmal nach Glukose; die DNA erscheint über ihren vollständigen Namen, ihre Rolle als Trägerin genetischer Information und das Enzym, das sie entwindet."
+      ],
+      "covers": [
+        "Tiertatsachen: der Geparde als schnellstes Landtier, der Kolibri, der rückwärts fliegt, und die Häutung",
+        "Menschlicher Körper: ein Herz mit vier Kammern, das Kleinhirn für das Gleichgewicht, die Leber als größtes inneres Organ, Hämoglobin beim Sauerstofftransport und der Kaumuskel des Kiefers",
+        "Pflanzenwelt: Fotosynthese als Umwandlung von Sonnenlicht in chemische Energie und als Aufbau von Glukose aus Kohlendioxid und Wasser, dazu der Autotroph",
+        "Zellenergie: Mitochondrien als Kraftwerk der Zelle, das den Großteil ihres ATP erzeugt",
+        "Genetik: DNA als Abkürzung für Desoxyribonukleinsäure und Trägerin genetischer Information, mit der Helikase, die die Doppelhelix entwindet"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es in diesem Quiz nur um den menschlichen Körper?",
+          "Nein. Es behandelt Tiere wie Gepard und Kolibri, menschliche Anatomie, Pflanzenvorgänge wie die Fotosynthese, Zellstrukturen wie Mitochondrien und Genetik über die DNA. Es ist ein weiter Rundgang durch die Biologie, kein einzelnes System."
+        ],
+        [
+          "Warum taucht die Fotosynthese zweimal auf?",
+          "Weil die beiden Fragen sie von verschiedenen Seiten betrachten. Die eine fragt nach dem Vorgang, durch den Pflanzen Sonnenlicht in chemische Energie umwandeln; die andere beschreibt, wie aus Kohlendioxid und Wasser mit Licht Glukose entsteht. Beide Antworten lauten Fotosynthese."
+        ],
+        [
+          "Welche Genetik kommt in den Fragen vor?",
+          "Es wird gefragt, wofür DNA steht — Desoxyribonukleinsäure —, dass DNA bei den meisten Organismen genetische Information trägt, und dass Helikase das Enzym ist, das die Doppelhelix bei der Replikation entwindet."
+        ],
+        [
+          "Brauche ich naturwissenschaftliche Vorkenntnisse?",
+          "Nein. Jede Frage ist in klarem Deutsch formuliert und hat kurze Optionen, und jede Antwort wird mit einer Zeile erklärt. Der vollständige Lösungsschlüssel steht unter dem Spiel, und Sie können beliebig oft wiederholen."
+        ]
+      ],
+      "title": "Biologie-Quiz — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Biologie: Gepard, menschliches Herz, Fotosynthese, DNA und Mitochondrien. Jede Antwort erklärt, ohne Anmeldung."
+    },
+    "es": {
+      "eyebrow": "Quiz de biología",
+      "crumb": "Biología",
+      "h1": "Quiz de biología",
+      "intro": [
+        "La biología estudia cómo funcionan los seres vivos, y este quiz se mantiene cerca de los hechos concretos antes que de las grandes teorías. En las preguntas encontrarás al guepardo, el animal terrestre más rápido, y al colibrí, que puede volar hacia atrás. Otra pregunta trata de lo que ocurre cuando un animal se desprende de su capa externa de piel. Son pequeñas observaciones sobre el mundo vivo, pero cada una tiene una respuesta precisa que vale la pena conocer.",
+        "Un bloque amplio se vuelve hacia el cuerpo humano. Las preguntas cubren un corazón de cuatro cámaras, el cerebelo como la parte del cerebro que controla el equilibrio y la coordinación, y el hígado como el órgano interno más grande. También preguntan por la hemoglobina y su función de transportar oxígeno, y por la mandíbula —el masetero—, descrita aquí como el músculo más fuerte en relación con su tamaño.",
+        "El resto baja a las plantas, las células y los genes. La fotosíntesis aparece desde dos ángulos: plantas que convierten la luz solar en energía química, y plantas que usan la luz para fabricar glucosa a partir de dióxido de carbono y agua. También encontrarás al autótrofo, que elabora su propio alimento con luz solar, a las mitocondrias como central energética de la célula, y al ADN junto a la enzima helicasa, que desenrolla su doble hélice. Cada respuesta incluye una explicación breve, sin cuenta, sin cronómetro y sin límite de intentos."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas recorren el mundo vivo en un arco amplio: primero animales enteros, después anatomía y fisiología humanas, y luego plantas, células y moléculas. Esa variedad permite llegar con interés por la fauna o por el cuerpo humano y encontrar siempre terreno conocido.",
+        "Algunas ideas vuelven desde distintas direcciones. La fotosíntesis se pregunta dos veces, una por energía química y otra por glucosa, mientras que el ADN se aborda mediante su nombre completo, su papel como portador de información genética y la enzima que lo desenrolla."
+      ],
+      "covers": [
+        "Datos animales: el guepardo como animal terrestre más rápido, el colibrí que vuela hacia atrás y la muda",
+        "Cuerpo humano: un corazón de cuatro cámaras, el cerebelo para el equilibrio, el hígado como órgano interno más grande, la hemoglobina transportando oxígeno y el masetero de la mandíbula",
+        "Vida vegetal: la fotosíntesis convirtiendo luz solar en energía química y fabricando glucosa a partir de dióxido de carbono y agua, más el autótrofo",
+        "Energía celular: las mitocondrias como central de la célula, que producen la mayor parte de su ATP",
+        "Genética: el ADN como ácido desoxirribonucléico y portador de información genética, con la helicasa desenrollando la doble hélice"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Es un quiz solo sobre el cuerpo humano?",
+          "No. Cubre animales como el guepardo y el colibrí, anatomía humana, procesos vegetales como la fotosíntesis, estructuras celulares como las mitocondrias y genética a través del ADN. Es un recorrido amplio por la biología, no un solo sistema."
+        ],
+        [
+          "¿Por qué aparece dos veces la fotosíntesis?",
+          "Porque las dos preguntas la miran desde lados distintos. Una pide el proceso por el que las plantas convierten la luz solar en energía química; la otra describe cómo el dióxido de carbono y el agua se vuelven glucosa con luz. Ambas respuestas son la fotosíntesis."
+        ],
+        [
+          "¿Qué genética incluyen las preguntas?",
+          "Preguntan qué significa ADN —ácido desoxirribonucléico—, señalan que el ADN porta información genética en la mayoría de los organismos y nombran a la helicasa como la enzima que desenrolla la doble hélice durante la replicación."
+        ],
+        [
+          "¿Necesito conocimientos de ciencias?",
+          "No. Cada pregunta está redactada en español claro con opciones breves, y cada respuesta se explica con una línea. El solucionario completo está bajo el juego y puedes repetirlo cuantas veces quieras."
+        ]
+      ],
+      "title": "Quiz de biología — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas de biología: el guepardo, el corazón humano, la fotosíntesis, el ADN y las mitocondrias. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz biologie",
+      "crumb": "Biologie",
+      "h1": "Quiz de biologie",
+      "intro": [
+        "La biologie étudie le fonctionnement des êtres vivants, et ce quiz reste près des faits concrets plutôt que des grandes théories. Au fil des questions, vous rencontrerez le guépard, l'animal terrestre le plus rapide, et le colibri, capable de voler en arrière. Une autre question porte sur ce qui se passe lorsqu'un animal perd sa couche externe de peau. Ce sont de petites observations sur le monde vivant, mais chacune a une réponse précise qu'il vaut la peine de connaître.",
+        "Un large bloc se tourne vers le corps humain. Les questions couvrent un cœur à quatre cavités, le cervelet comme partie du cerveau qui contrôle l'équilibre et la coordination, et le foie comme plus grand organe interne. Elles portent aussi sur l'hémoglobine et son rôle de transport de l'oxygène, et sur la mâchoire — le masséter — décrite ici comme le muscle le plus fort par rapport à sa taille.",
+        "Le reste descend vers les plantes, les cellules et les gènes. La photosynthèse apparaît sous deux angles : des plantes qui transforment la lumière solaire en énergie chimique, et des plantes qui utilisent la lumière pour fabriquer du glucose à partir de dioxyde de carbone et d'eau. Vous croiserez aussi l'autotrophe, qui fabrique sa propre nourriture grâce au soleil, les mitochondries comme centrale énergétique de la cellule, et l'ADN avec l'enzyme hélicase qui déroule sa double hélice. Chaque réponse s'accompagne d'une courte explication, sans compte, sans chronomètre et sans limite de tentatives."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions parcourent le monde vivant en un large arc : d'abord des animaux entiers, puis l'anatomie et la physiologie humaines, puis les plantes, les cellules et les molécules. Cette variété permet d'arriver avec un intérêt pour la faune ou pour le corps humain et de trouver toujours un terrain familier.",
+        "Certaines idées reviennent depuis des angles différents. La photosynthèse est interrogée deux fois, une pour l'énergie chimique et une pour le glucose, tandis que l'ADN est abordé par son nom complet, son rôle de porteur d'information génétique et l'enzyme qui le déroule."
+      ],
+      "covers": [
+        "Faits animaliers : le guépard, animal terrestre le plus rapide, le colibri qui vole en arrière et la mue",
+        "Corps humain : un cœur à quatre cavités, le cervelet pour l'équilibre, le foie comme plus grand organe interne, l'hémoglobine transportant l'oxygène et le masséter de la mâchoire",
+        "Vie végétale : la photosynthèse transformant la lumière solaire en énergie chimique et fabriquant du glucose à partir de dioxyde de carbone et d'eau, plus l'autotrophe",
+        "Énergie cellulaire : les mitochondries comme centrale de la cellule, produisant l'essentiel de son ATP",
+        "Génétique : l'ADN signifiant acide désoxyribonucléique et portant l'information génétique, avec l'hélicase qui déroule la double hélice"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Est-ce un quiz uniquement sur le corps humain ?",
+          "Non. Il couvre des animaux comme le guépard et le colibri, l'anatomie humaine, des processus végétaux comme la photosynthèse, des structures cellulaires comme les mitochondries et la génétique via l'ADN. C'est un large tour de biologie, pas un seul système."
+        ],
+        [
+          "Pourquoi la photosynthèse apparaît-elle deux fois ?",
+          "Parce que les deux questions la regardent sous des angles différents. L'une demande le processus par lequel les plantes transforment la lumière solaire en énergie chimique ; l'autre décrit comment le dioxyde de carbone et l'eau deviennent du glucose avec la lumière. Les deux réponses sont la photosynthèse."
+        ],
+        [
+          "Quelle génétique est abordée ?",
+          "On demande ce que signifie l'ADN — acide désoxyribonucléique —, on rappelle que l'ADN porte l'information génétique chez la plupart des organismes, et on nomme l'hélicase comme l'enzyme qui déroule la double hélice lors de la réplication."
+        ],
+        [
+          "Faut-il des connaissances scientifiques ?",
+          "Non. Chaque question est rédigée en français clair avec des options courtes, et chaque réponse est expliquée en une ligne. Le corrigé complet se trouve sous le jeu et vous pouvez le rejouer autant de fois que vous le souhaitez."
+        ]
+      ],
+      "title": "Quiz de biologie — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions de biologie : le guépard, le cœur humain, la photosynthèse, l'ADN et les mitochondries. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "生物测验",
+      "crumb": "生物",
+      "h1": "生物测验",
+      "intro": [
+        "生物学研究生物如何运作，这份测验贴近具体事实，而不是空谈宏大理论。题目里你会遇到猎豹——跑得最快的陆地动物——以及能倒着飞的蜂鸟。还有一道问的是动物蜕去外层皮肤的过程。这些都是对生物界的小小观察，但每一个都有确切而值得知道的答案。",
+        "很大一部分题目转向人体。它们涉及有四个腔室的心脏、作为大脑中掌管平衡与协调部分的小脑，以及作为最大内脏器官的肝脏。题目还问到血红蛋白及其运输氧气的功能，以及下颌——咬肌——在这里被描述为相对于自身尺寸最强的肌肉。",
+        "其余题目下沉到植物、细胞与基因。光合作用从两个角度出现：植物把阳光转化为化学能，以及植物利用阳光把二氧化碳和水制造成葡萄糖。你还会见到靠阳光自制食物的自养生物、作为细胞能量工厂的线粒体，以及 DNA 和把它的双螺旋解开的解旋酶。每题都附简短解析；无需账号、没有计时、不限重试。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在生物界广泛铺开：先是完整的动物，接着是人体解剖与生理，然后是植物、细胞与分子。这样的分布意味着，你无论是出于对野生动物的兴趣还是对人体本身的兴趣而来，都能找到熟悉的范围。",
+        "有些概念从不同方向反复出现。光合作用被问了两次，一次关于化学能，一次关于葡萄糖；DNA 则通过全名、携带遗传信息的作用，以及解开它的酶来考查。"
+      ],
+      "covers": [
+        "动物事实：跑得最快的陆地动物猎豹、能倒飞的蜂鸟与蜕皮",
+        "人体：四腔心脏、主司平衡的小脑、最大的内脏器官肝脏、运输氧气的血红蛋白与下颌咬肌",
+        "植物生命：把阳光转化为化学能、用二氧化碳和水制造葡萄糖的光合作用，以及自养生物",
+        "细胞能量：作为细胞能量工厂、产生大部分 ATP 的线粒体",
+        "遗传学：DNA 即脱氧核糖核酸、携带遗传信息，以及解开双螺旋的解旋酶"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这是只关于人体的测验吗？",
+          "不是。它涵盖猎豹和蜂鸟等动物、人体解剖、光合作用等植物过程、线粒体等细胞结构，以及通过 DNA 涉及的遗传学。这是一次广泛的生物巡览，而非单一系统。"
+        ],
+        [
+          "为什么光合作用出现两次？",
+          "因为两道题从不同侧面考查它。一道问植物把阳光转化为化学能的过程；另一道描述二氧化碳和水如何在阳光下变成葡萄糖。两题答案都是光合作用。"
+        ],
+        [
+          "题目涉及哪些遗传学内容？",
+          "它们问 DNA 的全称是脱氧核糖核酸，指出 DNA 在大多数生物中携带遗传信息，并点名解旋酶是在复制时解开双螺旋的酶。"
+        ],
+        [
+          "我需要理科基础吗？",
+          "不需要。每道题都用清晰的中文写成，选项简短，每题附一行解析。完整答案就在下方，你想玩几次都可以。"
+        ]
+      ],
+      "title": "生物测验 — {n} 道题附答案",
+      "desc": "{n} 道生物题：猎豹、心脏、光合作用、DNA 与线粒体等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "生物クイズ",
+      "crumb": "生物",
+      "h1": "生物クイズ",
+      "intro": [
+        "生物学は生き物がどう働くかを調べる学問です。このクイズは大きな理論ではなく、具体的な事実に近くにとどまります。問題を進めると、最も速い陸上動物であるチーターと、後ろ向きに飛べるハチドリに出会います。別の問題は、動物が外側の皮膚を脱ぎ捨てるときに何が起こるかを扱います。これらは生きる世界への小さな観察ですが、どれも知る価値のある明確な答えを持っています。",
+        "大きなブロックは人間の身体に向かいます。問題は四つの部屋を持つ心臓、平衡と協調を司る脳の部分としての小脳、そして最大の内臓である肝臓を扱います。また、酸素を運ぶ役割を持つヘモグロビンや、ここでは大きさに対して最も強い筋肉と説明されるあごの咬筋についても問われます。",
+        "残りは植物、細胞、遺伝へと下っていきます。光合成は二つの角度から現れます。太陽光を化学エネルギーに変える植物と、太陽光を使って二酸化炭素と水からグルコースを作る植物です。さらに、太陽光だけで自らの食料を作る独立栄養生物、細胞の発電所と呼ばれるミトコンドリア、そして DNA とその二重らせんをほどく酵素ヘリカーゼにも出会います。すべての解答に短い解説がつき、アカウント不要、タイマーなし、再挑戦回数の制限もありません。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は生きる世界を広く巡ります。まず動物全体、次に人間の解剖と生理、それから植物、細胞、分子へと進みます。野生生物への関心から来ても、人体への関心から来ても、見慣れた場所を見つけられる構成です。",
+        "いくつかの考えは別の方向から繰り返し現れます。光合成は化学エネルギーとグルコースの二度問われ、DNA は完全な名称、遺伝情報を運ぶ役割、そしてそれをほどく酵素を通して扱われます。"
+      ],
+      "covers": [
+        "動物の事実：最も速い陸上動物のチーター、後ろ向きに飛ぶハチドリ、脱皮",
+        "人間の身体：四つの部屋を持つ心臓、平衡を司る小脳、最大の内臓の肝臓、酸素を運ぶヘモグロビン、あごの咬筋",
+        "植物の世界：太陽光を化学エネルギーに変え、二酸化炭素と水からグルコースを作る光合成と、独立栄養生物",
+        "細胞のエネルギー：細胞の発電所として大部分の ATP を生み出すミトコンドリア",
+        "遺伝：DNA がデオキシリボ核酸を意味し遺伝情報を運ぶこと、二重らせんをほどくヘリカーゼ"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "これは人間の身体だけを扱うクイズですか？",
+          "違います。チーターやハチドリなどの動物、人間の解剖、光合成のような植物の過程、ミトコンドリアのような細胞構造、DNA を通した遺伝を扱います。生物全般の広い巡りで、一つのシステムだけではありません。"
+        ],
+        [
+          "なぜ光合成は二度出てくるのですか？",
+          "二つの問題が別の側面から見るからです。一方は植物が太陽光を化学エネルギーに変える過程を尋ね、もう一方は二酸化炭素と水が光でグルコースになる様子を説明します。どちらの答えも光合成です。"
+        ],
+        [
+          "どんな遺伝の内容が含まれますか？",
+          "DNA の意味がデオキシリボ核酸であること、DNA が大半の生物で遺伝情報を運ぶこと、そしてヘリカーゼが複製の際に二重らせんをほどく酵素であることが問われます。"
+        ],
+        [
+          "理科の知識は必要ですか？",
+          "いいえ。すべて平易な日本語で書かれ、選択肢も短く、各解答には一行の解説がつきます。完全な解答一覧はゲームの下にあり、何度でも繰り返し遊べます。"
+        ]
+      ],
+      "title": "生物クイズ — {n}問・解答付き",
+      "desc": "チーター、人間の心臓、光合成、DNA、ミトコンドリアなど{n}問。すべて解説つき。"
+    }
+  }
+}

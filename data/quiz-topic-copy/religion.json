@@ -1,0 +1,263 @@
+{
+  "slug": "religion",
+  "copy": {
+    "en": {
+      "eyebrow": "Religion quiz",
+      "crumb": "World religions",
+      "h1": "World Religions Quiz",
+      "intro": [
+        "Religion quizzes tend to fall back on the same handful of names, so this one spreads wider than most. Across fifteen questions you will meet Christmas and Lent, Holi and Diwali, Passover and Yom Kippur, and ask the small clarifying questions: which tradition does this belong to, what does it commemorate, and what actually happens during it. The answers reach into Christianity, Buddhism, Hinduism, Judaism, Islam and Taoism.",
+        "Some questions test origins and founders: Buddhism traced to Siddhartha Gautama, the Buddha, and the idea of karma within the cycle of rebirth; Islam and its Five Pillars; Taoism arriving from China with its emphasis on harmony and the yin-yang symbol. Others test a date or a detail — Christmas on December 25 and the start of the Christian liturgical year, the forty days of Lent before Easter, Martin Luther's Ninety-five Theses in 1517.",
+        "The festival questions are the most colourful: Holi as the spring festival of coloured powders in India, Diwali as the Festival of Lights marking light over darkness, Janmashtami celebrating the birth of Krishna, Passover recalling the exodus from Egypt with unleavened bread. Every answer comes with a short explanation and the full key is below the game. No account, no timer, no limit on retries — play to score, then play again to learn."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions move between traditions rather than sitting inside one of them. Christianity, Buddhism, Hinduism, Judaism, Islam and Taoism all appear, and the same tradition is often approached from two sides — a festival and the belief behind it.",
+        "A few questions ask for a founding figure or a historical date, while others ask what is eaten, thrown or read aloud. That mix keeps the quiz from being pure trivia: you need both recognition and a little understanding."
+      ],
+      "covers": [
+        "Christmas on December 25, the start of the Christian liturgical year, and the forty days of Lent before Easter",
+        "Buddhism: Siddhartha Gautama as the Buddha, karma and the cycle of rebirth",
+        "Hindu festivals — Holi with coloured powders in India, Diwali the Festival of Lights, and Janmashtami for Krishna's birth",
+        "Judaism: Passover and the exodus from Egypt with unleavened bread, plus Yom Kippur the Day of Atonement",
+        "Islam's Five Pillars, Taoism from China with yin-yang and harmony, and Luther's Ninety-five Theses in 1517"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Does this quiz focus on one religion?",
+          "No. It moves across Christianity, Buddhism, Hinduism, Judaism, Islam and Taoism. Several questions ask which tradition a festival belongs to, so comparing them is part of the point."
+        ],
+        [
+          "Do I need to know a sacred text by heart?",
+          "No. The questions ask for names, dates and simple descriptions — the Five Pillars, the forty days of Lent, or what Holi involves. Every answer is explained right after you choose."
+        ],
+        [
+          "Are there two questions about Christmas?",
+          "Yes. One asks which festival begins the Christian liturgical year and celebrates the birth of Jesus, the other which festival marks that birth on December 25. Both answers are Christmas."
+        ],
+        [
+          "Why is there a question about the year 1517?",
+          "Because the quiz includes one history question: the Protestant Reformation is generally dated to 1517, when Martin Luther posted his Ninety-five Theses. It is the only question that asks for a date."
+        ]
+      ],
+      "title": "Religion Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on world religions: Christmas, Holi, Diwali, Passover, Buddhism, Islam and Taoism. Every answer comes with a clear explanation."
+    },
+    "de": {
+      "eyebrow": "Religionsquiz",
+      "crumb": "Weltreligionen",
+      "h1": "Quiz über Weltreligionen",
+      "intro": [
+        "Religionsquizze greifen oft auf dieselben wenigen Namen zurück; dieses hier geht weiter. In fünfzehn Fragen begegnen dir Weihnachten und die Fastenzeit, Holi und Diwali, Pessach und Jom Kippur — und immer wieder die kleinen klärenden Fragen: Zu welcher Tradition gehört das, was wird gefeiert, was passiert dabei wirklich? Die Antworten reichen ins Christentum, in den Buddhismus, Hinduismus, Judentum, Islam und Taoismus.",
+        "Manche Fragen prüfen Ursprung und Gründer: den Buddhismus mit Siddhartha Gautama, dem Buddha, und das Karma im Kreislauf der Wiedergeburt; den Islam mit den fünf Säulen; den Taoismus, der aus China kommt und Harmonie sowie das Yin-Yang-Zeichen betont. Andere Fragen verlangen ein Datum oder ein Detail — Weihnachten am 25. Dezember und der Beginn des christlichen Kirchenjahrs, die vierzig Tage der Fastenzeit vor Ostern, Martin Luthers 95 Thesen im Jahr 1517.",
+        "Am farbenfrohesten sind die Fragen zu Festen: Holi als indisches Frühlingsfest mit Farbpulver, Diwali als Lichterfest und Sieg des Lichts über die Dunkelheit, Janmashtami zur Geburt Krishnas, Pessach als Erinnerung an den Auszug aus Ägypten mit ungesäuertem Brot. Jede Antwort hat eine kurze Erklärung, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal zum Lernen."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen wandern zwischen den Traditionen, statt in einer zu bleiben. Christentum, Buddhismus, Hinduismus, Judentum, Islam und Taoismus kommen alle vor, und oft wird dieselbe Tradition von zwei Seiten angegangen — über ein Fest und über den Glauben dahinter.",
+        "Einige Fragen verlangen eine Gründerfigur oder ein historisches Datum, andere fragen, was gegessen, geworfen oder vorgelesen wird. Diese Mischung verhindert reines Triviawissen: Man braucht sowohl Wiedererkennung als auch ein wenig Verständnis."
+      ],
+      "covers": [
+        "Weihnachten am 25. Dezember, der Beginn des christlichen Kirchenjahrs und die vierzig Tage der Fastenzeit vor Ostern",
+        "Buddhismus: Siddhartha Gautama als Buddha, Karma und der Kreislauf der Wiedergeburt",
+        "Hindu-Feste — Holi mit Farbpulver in Indien, Diwali als Lichterfest und Janmashtami zur Geburt Krishnas",
+        "Judentum: Pessach und der Auszug aus Ägypten mit ungesäuertem Brot sowie Jom Kippur, der Versöhnungstag",
+        "Die fünf Säulen des Islam, der Taoismus aus China mit Yin-Yang und Harmonie sowie Luthers 95 Thesen von 1517"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Konzentriert sich dieses Quiz auf eine einzige Religion?",
+          "Nein. Es zieht durch Christentum, Buddhismus, Hinduismus, Judentum, Islam und Taoismus. Mehrere Fragen fragen, zu welcher Tradition ein Fest gehört — der Vergleich ist also ausdrücklich beabsichtigt."
+        ],
+        [
+          "Muss ich einen heiligen Text auswendig kennen?",
+          "Nein. Gefragt werden Namen, Daten und einfache Beschreibungen — die fünf Säulen, die vierzig Tage der Fastenzeit oder worum es bei Holi geht. Jede Antwort wird direkt im Anschluss erklärt."
+        ],
+        [
+          "Gibt es zwei Fragen zu Weihnachten?",
+          "Ja. Die eine fragt, welches Fest das christliche Kirchenjahr beginnt und die Geburt Jesu feiert, die andere, welches Fest diese Geburt am 25. Dezember markiert. Beide Antworten lauten Weihnachten."
+        ],
+        [
+          "Warum kommt eine Frage zum Jahr 1517 vor?",
+          "Weil das Quiz auch eine Geschichtsfrage enthält: Die protestantische Reformation wird allgemein auf 1517 datiert, als Martin Luther seine 95 Thesen veröffentlichte. Es ist die einzige Frage nach einem Jahr."
+        ]
+      ],
+      "title": "Quiz über Weltreligionen — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu Weltreligionen: Weihnachten, Holi, Diwali, Pessach, Buddhismus, Islam und Taoismus. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de religión",
+      "crumb": "Religiones del mundo",
+      "h1": "Quiz sobre religiones del mundo",
+      "intro": [
+        "Los quizzes de religión suelen apoyarse en los mismos cuatro nombres; este va más allá. En quince preguntas te encontrarás con la Navidad y la Cuaresma, Holi y Diwali, Pésaj y Yom Kippur, y con las pequeñas preguntas aclaratorias: ¿a qué tradición pertenece esto, qué se conmemora, qué ocurre realmente? Las respuestas recorren el cristianismo, el budismo, el hinduismo, el judaísmo, el islam y el taoísmo.",
+        "Algunas preguntas comprueban el origen y los fundadores: el budismo remontado a Siddhartha Gautama, el Buda, y el karma dentro del ciclo del renacimiento; el islam y sus cinco pilares; el taoísmo llegado de China, con su énfasis en la armonía y el símbolo del yin y yang. Otras piden una fecha o un detalle: la Navidad el 25 de diciembre y el inicio del año litúrgico cristiano, los cuarenta días de Cuaresma antes de Pascua, las 95 tesis de Martín Lutero en 1517.",
+        "Las preguntas más coloridas son las de las fiestas: Holi como fiesta india de la primavera en que se lanzan polvos de color, Diwali como fiesta de las luces y triunfo de la luz sobre la oscuridad, Janmashtami por el nacimiento de Krishna y Pésaj como recuerdo del éxodo de Egipto con pan sin levadura. Cada respuesta incluye una explicación breve y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para puntuar y otra para aprender."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas se mueven entre tradiciones en lugar de quedarse en una sola. Aparecen el cristianismo, el budismo, el hinduismo, el judaísmo, el islam y el taoísmo, y a menudo se aborda una misma tradición desde dos lados: una fiesta y la creencia que hay detrás.",
+        "Algunas preguntas piden un fundador o una fecha histórica, mientras que otras preguntan qué se come, qué se lanza o qué se lee en voz alta. Esa mezcla evita que sea puro trivial: hacen falta tanto el reconocimiento como un poco de comprensión."
+      ],
+      "covers": [
+        "La Navidad el 25 de diciembre, el inicio del año litúrgico cristiano y los cuarenta días de Cuaresma antes de Pascua",
+        "Budismo: Siddhartha Gautama como el Buda, el karma y el ciclo del renacimiento",
+        "Fiestas hindúes — Holi con polvos de color en la India, Diwali, la fiesta de las luces, y Janmashtami por el nacimiento de Krishna",
+        "Judaísmo: Pésaj y el éxodo de Egipto con pan sin levadura, además de Yom Kippur, el Día de la Expiación",
+        "Los cinco pilares del islam, el taoísmo llegado de China con el yin y yang y la armonía, y las 95 tesis de Lutero en 1517"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Se centra este quiz en una sola religión?",
+          "No. Recorre el cristianismo, el budismo, el hinduismo, el judaísmo, el islam y el taoísmo. Varias preguntas piden identificar a qué tradición pertenece una fiesta, así que compararlas forma parte del objetivo."
+        ],
+        [
+          "¿Necesito saber algún texto sagrado de memoria?",
+          "No. Se preguntan nombres, fechas y descripciones sencillas —los cinco pilares, los cuarenta días de Cuaresma o en qué consiste Holi—. Cada respuesta se explica justo después de elegirla."
+        ],
+        [
+          "¿Hay dos preguntas sobre la Navidad?",
+          "Sí. Una se refiere a qué fiesta inicia el año litúrgico cristiano y celebra el nacimiento de Jesús; la otra, a qué fiesta marca ese nacimiento el 25 de diciembre. Ambas respuestas son la Navidad."
+        ],
+        [
+          "¿Por qué aparece una pregunta sobre el año 1517?",
+          "Porque el quiz incluye una pregunta de historia: la Reforma protestante se suele fechar en 1517, cuando Martín Lutero clavó sus 95 tesis. Es la única pregunta que pide un año."
+        ]
+      ],
+      "title": "Quiz sobre religiones del mundo — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre religiones del mundo: Navidad, Holi, Diwali, Pésaj, budismo, islam y taoísmo. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de religion",
+      "crumb": "Religions du monde",
+      "h1": "Quiz sur les religions du monde",
+      "intro": [
+        "Les quiz de religion retombent souvent sur les mêmes quelques noms; celui-ci va plus loin. En quinze questions, vous rencontrerez Noël et le Carême, Holi et Diwali, Pessah et Yom Kippour, et les petites questions éclaircissantes : à quelle tradition cela appartient-il, que commémore-t-on, que se passe-t-il vraiment ? Les réponses parcourent le christianisme, le bouddhisme, l'hindouisme, le judaïsme, l'islam et le taoïsme.",
+        "Certaines questions vérifient l'origine et les fondateurs : le bouddhisme ramené à Siddhartha Gautama, le Bouddha, et le karma dans le cycle de la renaissance; l'islam et ses cinq piliers; le taoïsme venu de Chine, avec son accent sur l'harmonie et le symbole du yin-yang. D'autres demandent une date ou un détail — Noël le 25 décembre et le début de l'année liturgique chrétienne, les quarante jours de Carême avant Pâques, les 95 thèses de Martin Luther en 1517.",
+        "Les questions les plus colorées portent sur les fêtes : Holi comme fête indienne du printemps où l'on lance des poudres colorées, Diwali comme fête des Lumières et triomphe de la lumière sur les ténèbres, Janmashtami pour la naissance de Krishna, et Pessah comme souvenir de l'Exode d'Égypte avec du pain sans levain. Chaque réponse s'accompagne d'une courte explication et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite de tentatives — jouez une fois pour marquer, puis encore une pour apprendre."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions circulent entre les traditions au lieu de rester dans une seule. Le christianisme, le bouddhisme, l'hindouisme, le judaïsme, l'islam et le taoïsme figurent tous, et une même tradition est souvent abordée par deux côtés — une fête et la croyance qui la sous-tend.",
+        "Certaines questions demandent un fondateur ou une date historique, d'autres ce qui se mange, se lance ou se lit à voix haute. Ce mélange évite la simple culture générale : il faut à la fois reconnaître et comprendre un peu."
+      ],
+      "covers": [
+        "Noël le 25 décembre, le début de l'année liturgique chrétienne et les quarante jours de Carême avant Pâques",
+        "Bouddhisme : Siddhartha Gautama comme Bouddha, le karma et le cycle de la renaissance",
+        "Fêtes hindoues — Holi et ses poudres colorées en Inde, Diwali la fête des Lumières, Janmashtami pour la naissance de Krishna",
+        "Judaïsme : Pessah et l'Exode d'Égypte avec du pain sans levain, ainsi que Yom Kippour, le Jour du Grand Pardon",
+        "Les cinq piliers de l'islam, le taoïsme venu de Chine avec le yin-yang et l'harmonie, et les 95 thèses de Luther en 1517"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Ce quiz se concentre-t-il sur une seule religion ?",
+          "Non. Il parcourt le christianisme, le bouddhisme, l'hindouisme, le judaïsme, l'islam et le taoïsme. Plusieurs questions demandent à quelle tradition appartient une fête : les comparer fait partie de l'intérêt."
+        ],
+        [
+          "Dois-je connaître un texte sacré par cœur ?",
+          "Non. On demande des noms, des dates et des descriptions simples — les cinq piliers, les quarante jours de Carême ou ce en quoi consiste Holi. Chaque réponse est expliquée juste après votre choix."
+        ],
+        [
+          "Y a-t-il deux questions sur Noël ?",
+          "Oui. L'une porte sur la fête qui ouvre l'année liturgique chrétienne et célèbre la naissance de Jésus, l'autre sur celle qui marque cette naissance le 25 décembre. Les deux réponses sont Noël."
+        ],
+        [
+          "Pourquoi y a-t-il une question sur l'année 1517 ?",
+          "Parce que le quiz contient une question d'histoire : la Réforme protestante est généralement datée de 1517, quand Martin Luther publia ses 95 thèses. C'est la seule question qui demande une année."
+        ]
+      ],
+      "title": "Quiz sur les religions du monde — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les religions du monde : Noël, Holi, Diwali, Pessah, bouddhisme, islam et taoïsme. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "宗教测验",
+      "crumb": "世界宗教",
+      "h1": "世界宗教测验",
+      "intro": [
+        "宗教测验总爱围绕那几个熟悉的名字打转，这一份却走得更宽。十五道题里，你会遇见圣诞节、大斋期、洒红节、排灯节、逾越节与赎罪日，并被问到那些小小的澄清问题：这属于哪个传统、纪念的是什么、节日期间究竟会发生什么。答案横跨基督教、佛教、印度教、犹太教、伊斯兰教与道教。",
+        "有些题考的是源头与创始者：佛教追溯到悉达多·乔达摩，也就是佛陀，以及轮回中的业力观念；伊斯兰教有其五功；道教自中国而来，强调与自然的和谐以及阴阳符号。另一些题要的是一个日期或一处细节——12月25日的圣诞节与基督教礼仪年的开端、复活节前四十天的大斋期、1517年马丁·路德张贴的九十五条论纲。",
+        "最有色彩的，是关于节日的题目：洒红节是印度迎接春天的节日，人们互相抛洒彩色粉末；排灯节是光明之节，象征光明战胜黑暗；奎师那诞辰节庆祝奎师那的出生；逾越节则纪念出埃及，节中食用无酵饼。每题都附简短解析，完整答案就在下方。无需账号、没有计时、不限重试——答一遍求分数，再答一遍求弄懂。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目在各大传统之间游走，而不是停留在一处。基督教、佛教、印度教、犹太教、伊斯兰教与道教都有涉及，而且常常从两个角度考同一传统——一个节日，以及它背后的信仰。",
+        "有的题要一位创始人或一个历史年份，有的题问的是吃什么、抛什么、念什么。这样的搭配让它不止于死记硬背：既要认得出，也要懂一点。"
+      ],
+      "covers": [
+        "12月25日的圣诞节、基督教礼仪年的开端，以及复活节前四十天的大斋期",
+        "佛教：悉达多·乔达摩即佛陀，业力与轮回的观念",
+        "印度教节日——洒红节与彩色粉末、光明之节排灯节、庆祝奎师那诞生的奎师那诞辰节",
+        "犹太教：逾越节与出埃及、食用无酵饼，以及赎罪日",
+        "伊斯兰教五功、源自中国并讲阴阳与和谐的道教，以及1517年路德的九十五条论纲"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这份测验只围绕一种宗教吗？",
+          "不是。它横跨基督教、佛教、印度教、犹太教、伊斯兰教与道教。有几道题要你判断某个节日属于哪个传统，所以比较本身就是题目的一部分。"
+        ],
+        [
+          "我需要熟记某部经典吗？",
+          "不需要。题目只问名称、日期和简单描述——比如五功、大斋期的四十天，或者洒红节做些什么。每题选完后都会立刻给出解析。"
+        ],
+        [
+          "有两道关于圣诞节的题吗？",
+          "有。一道问哪个节日开启基督教礼仪年并庆祝耶稣诞生，另一道问哪个节日在12月25日标记这一诞生。两题的答案都是圣诞节。"
+        ],
+        [
+          "为什么会出现一道关于1517年的题？",
+          "因为测验里有一道历史题：宗教改革通常被定在1517年，那年马丁·路德张贴了九十五条论纲。这是唯一一道要求填写年份的题。"
+        ]
+      ],
+      "title": "世界宗教测验 — {n} 道题附答案",
+      "desc": "{n} 道世界宗教题：圣诞节、洒红节、排灯节、逾越节、佛教、伊斯兰教、道教，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "宗教クイズ",
+      "crumb": "世界の宗教",
+      "h1": "世界の宗教クイズ",
+      "intro": [
+        "宗教のクイズはどうしても同じ名前が並びがちですが、これはもう少し広くありません。十五問を通して、クリスマスと四旬節、ホーリーとディワリ、ペサハとヨム・キップールに出会い、こんな小さな確認の問いを投げかけられます。どの伝統に属すのか、何を記念するのか、実際に何が行われるのか。答えはキリスト教、仏教、ヒンドゥー教、ユダヤ教、イスラム教、道教に広がっています。",
+        "起源や創始者を問う問題もあります。シッダールタ・ガウタマ、すなわち仏陀にさかのぼる仏教、輪廻のなかでのカルマの観念、イスラム教の五柱、そして中国から伝わり調和と陰陽の象徴を重んじる道教です。日付や細部を尋ねる問題もあります。十二月二十五日のクリスマスとキリスト教暦の始まり、復活祭前の四十日間の四旬節、一五一七年にマルティン・ルターが九十五条の論題を公表したことです。",
+        "いちばん色彩豊かなのは祭りに関する問題です。インドで春を迎え色の粉を投げ合うホーリー、光が闇に勝つことを象徴する光の祭りディワリ、クリシュナの誕生を祝うジャンマーシュタミー、そしてエジプトからの出エジプトを無酵パンとともに思い起こすペサハです。すべての解答に短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦回数の制限もなし。一度目は得点を、二度目は理解を求めて。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題は一つの伝統にとどまらず、その間を移動します。キリスト教、仏教、ヒンドゥー教、ユダヤ教、イスラム教、道教がすべて登場し、同じ伝統を祭りとその背景にある信仰という二つの側面から問うこともあります。",
+        "創始者や歴史的な年を尋ねる問題もあれば、何を食べ、何を投げ、何を読み上げるかを問う問題もあります。暗記だけでは片付かない組み合わせで、認識と少しの理解の両方が求められます。"
+      ],
+      "covers": [
+        "十二月二十五日のクリスマス、キリスト教暦の始まり、復活祭前の四十日間の四旬節",
+        "仏教：シッダールタ・ガウタマこと釈迦、カルマと輪廻の観念",
+        "ヒンドゥー教の祭り——色の粉を投げるホーリー、光の祭りディワリ、クリシュナの誕生を祝うジャンマーシュタミー",
+        "ユダヤ教：ペサハと出エジプト、無酵パン、そして贖罪の日ヨム・キップール",
+        "イスラム教の五柱、中国発で陰陽と調和を説く道教、一五一七年のルターの九十五条の論題"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "このクイズは一つの宗教だけを扱いますか？",
+          "違います。キリスト教、仏教、ヒンドゥー教、ユダヤ教、イスラム教、道教を横断します。どの伝統に属する祭りかを問う問題もあり、比べること自体が狙いです。"
+        ],
+        [
+          "聖典を暗記している必要がありますか？",
+          "いいえ。尋ねるのは名称、日付、簡単な説明だけです。五柱や四旬節の四十日、ホーリーで何をするかといった程度で、答えを選ぶとすぐ解説が示されます。"
+        ],
+        [
+          "クリスマスについて二問ありますか？",
+          "あります。キリスト教暦を開きイエスの誕生を祝う祭りを問う問題と、十二月二十五日にその誕生を記す祭りを問う問題があり、どちらも答えはクリスマスです。"
+        ],
+        [
+          "一五一七年という年が出てくるのはなぜですか？",
+          "歴史の問題が一問含まれるからです。宗教改革は一般に一五一七年、マルティン・ルターが九十五条の論題を公表した年とされます。年を尋ねる唯一の問題です。"
+        ]
+      ],
+      "title": "世界の宗教クイズ — {n}問・解答付き",
+      "desc": "クリスマス、ホーリー、ディワリ、ペサハ、仏教、イスラム教、道教など{n}問。すべて解説つき。"
+    }
+  }
+}

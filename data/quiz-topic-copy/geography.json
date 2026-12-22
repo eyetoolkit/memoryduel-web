@@ -1,0 +1,263 @@
+{
+  "slug": "geography",
+  "copy": {
+    "en": {
+      "title": "World Geography Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question geography quiz on deserts, time zones, oceans, rivers and rainforests, from Mesopotamia to the Ring of Fire. Every answer explained.",
+      "eyebrow": "Geography quiz",
+      "crumb": "World geography",
+      "h1": "World Geography Quiz",
+      "intro": [
+        "Geography is more than names on a map: it explains why deserts lie where they do, why one country keeps a single clock while another counts many, and why civilisations grow beside particular rivers. This quiz starts in the ancient world, with Mesopotamia between the Tigris and the Euphrates and the Roman capital in what is now Italy, then reaches Russia, the largest country by land area, and the Sahara in Africa.",
+        "Next come extremes and records: the Antarctic as the largest desert, the tundra biome of mosses and lichens, France holding the record for most time zones, Canada's long coastline, the Challenger Deep at 10,984 metres, and China using one official time zone. Other questions point to the Pacific Ring of Fire, the Rhine as the river crossing the most countries, the Amazon rainforest in Brazil, and the Atacama between Chile and Peru.",
+        "Each answer is explained in a short note, and the complete key sits below the game. No account, no timer and no limit on retries: play once for your score, then again to fit the pieces together. Some questions reward straight memory of a record; others ask you to reason about climate, borders or the movement of the Earth's crust. Oceania, the last continent to be widely colonised by European powers, appears too."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "Questions range from physical geography — deserts, biomes, ocean depth and seismic zones — to human and political geography: time zones, colonial history and the way rivers cross borders.",
+        "Several items pair a superlative with a reason: the Antarctic is the largest desert not because it is hot, but because a desert is defined by its lack of precipitation; the Ring of Fire follows the edges of the Pacific tectonic plate. The Atacama question adds a second detail, naming both countries it lies between and calling it the driest non-polar desert."
+      ],
+      "covers": [
+        "Ancient civilisations: Mesopotamia between the Tigris and Euphrates, and the Roman capital in modern Italy",
+        "Size and coastline records: Russia by land area, Canada's coastline and the Antarctic as the largest desert",
+        "Biomes and climate: the Sahara in Africa, tundra mosses and lichens, and the Amazon rainforest in Brazil",
+        "Oceans and extremes: the Challenger Deep at 10,984 m and the Pacific Ring of Fire",
+        "Borders and clocks: France's time-zone record, China's single time zone, Oceania and the Rhine crossing the most countries"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Is this quiz only about physical geography?",
+          "No. It mixes physical topics such as deserts, biomes, the deepest ocean point and the Ring of Fire with human geography: time zones, the last continent widely colonised by European powers, the Amazon rainforest's country and the river crossing the most countries."
+        ],
+        [
+          "Why is the Antarctic called the largest desert?",
+          "Because a desert is defined by very low precipitation rather than heat or sand. Antarctica receives very little rain or snow, which makes it the largest desert in the world by area, ahead of the Sahara."
+        ],
+        [
+          "Do I need an atlas to play?",
+          "No. Every question names the places it compares, and the options are short. If you know roughly where the Sahara, the Antarctic or the Pacific lie, you can reason most answers out; the answer key explains the rest."
+        ],
+        [
+          "Which records appear in the quiz?",
+          "Several: Russia as the largest country by land area, Canada with the longest coastline, France with the most time zones, China using one official time zone, the Antarctic as the largest desert and Challenger Deep as the deepest point at about 10,984 metres."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Quiz zur Weltgeografie — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zur Geografie: Wüsten, Zeitzonen, Ozeane, Flüsse und Regenwälder, von Mesopotamien bis zum Feuerring. Jede Antwort erklärt.",
+      "eyebrow": "Geografie-Quiz",
+      "crumb": "Weltgeografie",
+      "h1": "Quiz zur Weltgeografie",
+      "intro": [
+        "Geografie ist mehr als Namen auf einer Karte: Sie erklärt, warum Wüsten dort liegen, wo sie liegen, warum ein Land nur eine Uhrzeit führt, während ein anderes viele zählt, und warum Zivilisationen an bestimmten Flüssen entstehen. Dieses Quiz beginnt in der Antike, mit Mesopotamien zwischen Tigris und Euphrat und der römischen Hauptstadt im heutigen Italien, und führt dann nach Russland, dem größten Land nach Fläche, sowie in die Sahara in Afrika.",
+        "Danach kommen Extreme und Rekorde: die Antarktis als größte Wüste, die Tundra mit Moosen und Flechten, Frankreich mit dem Rekord der meisten Zeitzonen, Kanadas lange Küste, der Challengertief im Meer mit 10.984 Metern und China mit nur einer amtlichen Zeitzone. Weitere Fragen lenken den Blick auf den pazifischen Feuerring, den Rhein als Fluss durch die meisten Länder, den Amazonasregenwald in Brasilien und die Atacama zwischen Chile und Peru.",
+        "Jede Antwort wird in einer kurzen Notiz erklärt, und der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr und keine Begrenzung der Versuche: einmal spielen für den Punktestand, dann noch einmal, um die Teile zusammenzufügen. Manche Fragen verlangen schlicht das Erinnern eines Rekords; andere lassen Sie über Klima, Grenzen oder die Bewegungen der Erdkruste nachdenken. Auch Ozeanien, der letzte Kontinent, der weitgehend von europäischen Mächten kolonisiert wurde, kommt vor."
+      ],
+      "coversTitle": "Das behandelt dieses Quiz",
+      "coversProse": [
+        "Die Fragen reichen von physischer Geografie — Wüsten, Biome, Meerestiefe und Erdbebenzonen — bis zu Bevölkerungs- und politischer Geografie: Zeitzonen, Kolonialgeschichte und die Art, wie Flüsse Grenzen überschreiten.",
+        "Mehrere Punkte verbinden einen Superlativ mit einer Begründung: Die Antarktis ist die größte Wüste, nicht weil sie heiß ist, sondern weil eine Wüste durch ihren Niederschlagsmangel definiert wird; der Feuerring folgt den Rändern der pazifischen Platte. Die Atacama-Frage nennt zusätzlich beide Länder, zwischen denen sie liegt, und bezeichnet sie als trockenste Wüste außerhalb der Polarregionen."
+      ],
+      "covers": [
+        "Frühe Hochkulturen: Mesopotamien zwischen Tigris und Euphrat und die römische Hauptstadt im heutigen Italien",
+        "Rekorde zu Fläche und Küste: Russland nach Landfläche, Kanadas Küste und die Antarktis als größte Wüste",
+        "Biome und Klima: die Sahara in Afrika, Tundra mit Moosen und Flechten und der Amazonasregenwald in Brasilien",
+        "Ozeane und Extreme: das Challengertief mit 10.984 m und der pazifische Feuerring",
+        "Grenzen und Uhren: Frankreichs Zeitzonenrekord, Chinas eine Zeitzone, Ozeanien und der Rhein durch die meisten Länder"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Geht es hier nur um physische Geografie?",
+          "Nein. Physische Themen wie Wüsten, Biome, der tiefste Punkt des Ozeans und der Feuerring mischen sich mit Humangeografie: Zeitzonen, der letzte weitgehend von Europäern kolonisierte Kontinent, das Land des Amazonasregenwalds und der Fluss durch die meisten Länder."
+        ],
+        [
+          "Warum gilt die Antarktis als größte Wüste?",
+          "Weil eine Wüste durch sehr geringen Niederschlag definiert ist und nicht durch Hitze oder Sand. Die Antarktis erhält nur wenig Regen oder Schnee und ist damit nach Fläche die größte Wüste der Welt, noch vor der Sahara."
+        ],
+        [
+          "Brauche ich einen Atlas?",
+          "Nein. Jede Frage nennt die Orte, die sie vergleicht, und die Antworten sind kurz. Wer ungefähr weiß, wo die Sahara, die Antarktis oder der Pazifik liegen, kann die meisten Antworten herleiten; der Lösungsschlüssel erklärt den Rest."
+        ],
+        [
+          "Welche Rekorde kommen vor?",
+          "Mehrere: Russland als größtes Land nach Fläche, Kanada mit der längsten Küste, Frankreich mit den meisten Zeitzonen, China mit einer amtlichen Zeitzone, die Antarktis als größte Wüste und das Challengertief als tiefster Punkt mit rund 10.984 Metern."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Quiz de geografía mundial — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre geografía: desiertos, husos horarios, océanos, ríos y selvas, de Mesopotamia al Cinturón de Fuego. Cada respuesta, explicada.",
+      "eyebrow": "Quiz de geografía",
+      "crumb": "Geografía mundial",
+      "h1": "Quiz de geografía mundial",
+      "intro": [
+        "La geografía es más que nombres en un mapa: explica por qué los desiertos están donde están, por qué un país usa un solo reloj mientras otro cuenta muchos y por qué las civilizaciones crecen junto a ciertos ríos. Este quiz empieza en el mundo antiguo, con Mesopotamia entre el Tigris y el Éufrates y la capital romana en la actual Italia, y llega después a Rusia, el país más extenso por superficie, y al Sáhara en África.",
+        "Luego vienen extremos y récords: la Antártida como el mayor desierto, la tundra de musgos y líquenes, Francia con el récord de más husos horarios, la larga costa de Canadá, el abismo Challenger a 10.984 metros y China con una sola zona horaria oficial. Otras preguntas señalan el Cinturón de Fuego del Pacífico, el Rin como el río que atraviesa más países, la selva amazónica en Brasil y el Atacama entre Chile y Perú.",
+        "Cada respuesta se explica en una nota breve y el solucionario completo está debajo del juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para ver tu puntuación y otra para encajar las piezas. Algunas preguntas premian la memoria de un récord; otras piden razonar sobre clima, fronteras o el movimiento de la corteza terrestre. Oceanía, el último continente colonizado ampliamente por potencias europeas, también aparece."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas van de la geografía física —desiertos, biomas, profundidad oceánica y zonas sísmicas— a la geografía humana y política: husos horarios, historia colonial y la forma en que los ríos cruzan fronteras.",
+        "Varios puntos unen un superlativo con una razón: la Antártida es el mayor desierto no por ser calurosa, sino porque un desierto se define por su escasa precipitación; el Cinturón de Fuego sigue los bordes de la placa del Pacífico. La pregunta del Atacama añade un segundo dato: nombra los dos países entre los que se extiende y lo llama el desierto no polar más seco."
+      ],
+      "covers": [
+        "Civilizaciones antiguas: Mesopotamia entre el Tigris y el Éufrates y la capital romana en la Italia actual",
+        "Récords de superficie y costa: Rusia por extensión, la costa de Canadá y la Antártida como mayor desierto",
+        "Biomas y clima: el Sáhara en África, la tundra de musgos y líquenes y la selva amazónica en Brasil",
+        "Océanos y extremos: el abismo Challenger con 10.984 m y el Cinturón de Fuego del Pacífico",
+        "Fronteras y relojes: el récord de husos de Francia, la zona única de China, Oceanía y el Rin, el río de más países"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Es solo geografía física?",
+          "No. Mezcla temas físicos como desiertos, biomas, el punto más profundo del océano y el Cinturón de Fuego con geografía humana: husos horarios, el último continente colonizado ampliamente por europeos, el país de la selva amazónica y el río que cruza más países."
+        ],
+        [
+          "¿Por qué la Antártida es el mayor desierto?",
+          "Porque un desierto se define por sus escasas precipitaciones, no por el calor ni la arena. La Antártida recibe muy poca lluvia o nieve, así que es el mayor desierto del mundo por superficie, por delante del Sáhara."
+        ],
+        [
+          "¿Hace falta un atlas?",
+          "No. Cada pregunta nombra los lugares que compara y las opciones son breves. Si sabes más o menos dónde están el Sáhara, la Antártida o el Pacífico, puedes deducir casi todas; el solucionario explica el resto."
+        ],
+        [
+          "¿Qué récords aparecen?",
+          "Varios: Rusia como país más extenso, Canadá con la costa más larga, Francia con más husos horarios, China con una sola zona oficial, la Antártida como mayor desierto y el abismo Challenger como punto más profundo, a unos 10.984 metros."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Quiz de géographie mondiale — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions de géographie : déserts, fuseaux horaires, océans, fleuves et forêts, de la Mésopotamie à la ceinture de feu. Chaque réponse expliquée.",
+      "eyebrow": "Quiz de géographie",
+      "crumb": "Géographie mondiale",
+      "h1": "Quiz de géographie mondiale",
+      "intro": [
+        "La géographie est plus que des noms sur une carte : elle explique pourquoi les déserts se trouvent là où ils sont, pourquoi un pays garde une seule heure tandis qu'un autre en compte beaucoup, et pourquoi les civilisations grandissent près de certains fleuves. Ce quiz commence dans le monde antique, avec la Mésopotamie entre le Tigre et l'Euphrate et la capitale romaine dans l'Italie actuelle, puis rejoint la Russie, plus grand pays par superficie, et le Sahara en Afrique.",
+        "Viennent ensuite les extrêmes et les records : l'Antarctique comme plus grand désert, la toundra de mousses et de lichens, la France détentrice du record du nombre de fuseaux horaires, le long littoral du Canada, la fosse des Challenger à 10 984 mètres et la Chine avec un seul fuseau officiel. D'autres questions désignent la ceinture de feu du Pacifique, le Rhin comme fleuve traversant le plus de pays, la forêt amazonienne au Brésil et l'Atacama entre le Chili et le Pérou.",
+        "Chaque réponse est expliquée en une courte note, et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais : jouez une fois pour votre score, puis encore pour assembler les pièces. Certaines questions récompensent la mémoire d'un record, d'autres demandent de raisonner sur le climat, les frontières ou le mouvement de la croûte terrestre. L'Océanie, dernier continent largement colonisé par les puissances européennes, figure aussi au programme."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont de la géographie physique — déserts, biomes, profondeur océanique et zones sismiques — à la géographie humaine et politique : fuseaux horaires, histoire coloniale et façon dont les fleuves franchissent les frontières.",
+        "Plusieurs points associent un superlatif à une raison : l'Antarctique est le plus grand désert non parce qu'il fait chaud, mais parce qu'un désert se définit par son manque de précipitations ; la ceinture de feu suit les bords de la plaque pacifique. La question sur l'Atacama ajoute un second détail : elle nomme les deux pays entre lesquels il s'étend et le qualifie de désert non polaire le plus sec."
+      ],
+      "covers": [
+        "Civilisations antiques : la Mésopotamie entre le Tigre et l'Euphrate, et la capitale romaine dans l'Italie actuelle",
+        "Records de superficie et de littoral : la Russie par sa superficie, le littoral du Canada et l'Antarctique comme plus grand désert",
+        "Biomes et climat : le Sahara en Afrique, la toundra de mousses et de lichens et la forêt amazonienne au Brésil",
+        "Océans et extrêmes : la fosse des Challenger à 10 984 m et la ceinture de feu du Pacifique",
+        "Frontières et horloges : le record de fuseaux de la France, le fuseau unique de la Chine, l'Océanie et le Rhin, fleuve traversant le plus de pays"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "S'agit-il uniquement de géographie physique ?",
+          "Non. Le quiz mêle des thèmes physiques — déserts, biomes, point le plus profond de l'océan et ceinture de feu — à la géographie humaine : fuseaux horaires, dernier continent largement colonisé par les Européens, pays de la forêt amazonienne et fleuve traversant le plus de pays."
+        ],
+        [
+          "Pourquoi l'Antarctique est-il le plus grand désert ?",
+          "Parce qu'un désert se définit par de très faibles précipitations, et non par la chaleur ou le sable. L'Antarctique reçoit très peu de pluie ou de neige : c'est donc le plus grand désert du monde par sa superficie, devant le Sahara."
+        ],
+        [
+          "Faut-il un atlas pour jouer ?",
+          "Non. Chaque question nomme les lieux qu'elle compare et les options sont courtes. Si vous savez à peu près où se trouvent le Sahara, l'Antarctique ou le Pacifique, vous pouvez déduire la plupart des réponses ; le corrigé explique le reste."
+        ],
+        [
+          "Quels records apparaissent ?",
+          "Plusieurs : la Russie comme plus grand pays par superficie, le Canada avec le plus long littoral, la France avec le plus de fuseaux horaires, la Chine avec un seul fuseau officiel, l'Antarctique comme plus grand désert et la fosse des Challenger comme point le plus profond, à environ 10 984 mètres."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "世界地理测验 — {n} 道题附答案",
+      "desc": "{n} 道地理题：沙漠、时区、海洋、河流与雨林，从两河流域到环太平洋火山带，每题附解析。",
+      "eyebrow": "地理测验",
+      "crumb": "世界地理",
+      "h1": "世界地理测验",
+      "intro": [
+        "地理不只是地图上的名字：它解释沙漠为何分布在那里，为什么有的国家只用一个时钟而另一个要数很多个，以及文明为何在特定河流旁生长。这份测验从古代世界开始——底格里斯河与幼发拉底河之间的美索不达米亚，以及位于今日意大利的罗马都城——随后走到陆地面积最大的国家俄罗斯，还有非洲的撒哈拉。",
+        "接着是极值与世界纪录：南极洲是最大的沙漠，长满苔藓与地衣的苔原生物群系，法国保持着最多时区的纪录，加拿大有着漫长的海岸线，海洋最深处挑战者深渊深达10,984米，中国官方只使用一个时区。其他题目指向太平洋火山带、流经国家最多的莱茵河、巴西的亚马孙雨林，以及智利与秘鲁之间的阿塔卡马沙漠。",
+        "每题答案都有一小段解析，完整答案就在游戏下方。无需账号、没有计时、不限重试：先答一遍看分数，再答一遍把线索拼起来。有些题考的是对纪录的直接记忆，有些则要你从气候、边界或地壳运动去推理。欧洲列强最后才大规模殖民的大陆——大洋洲——也在题中。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从自然地理——沙漠、生物群系、海洋深度与地震带——延伸到人文与政治地理：时区、殖民历史，以及河流如何穿越国界。",
+        "有几处把“之最”和原因配在一起：南极洲是最大沙漠，不是因为它热，而是因为沙漠按降水稀少来定义；火山带沿着太平洋板块的边缘延伸。阿塔卡马那道题还多给一层信息：点明它位于智利与秘鲁之间，并称它是世界上最干燥的非极地沙漠。"
+      ],
+      "covers": [
+        "古代文明：底格里斯河与幼发拉底河之间的美索不达米亚，以及今日意大利的罗马都城",
+        "面积与海岸线纪录：陆地面积最大的俄罗斯、加拿大的海岸线，以及作为最大沙漠的南极洲",
+        "生物群系与气候：非洲的撒哈拉沙漠、苔藓与地衣覆盖的苔原、巴西的亚马孙雨林",
+        "海洋与极值：10,984米深的挑战者深渊与太平洋火山带",
+        "边界与时钟：法国的最多时区纪录、中国的单一官方时区、大洋洲，以及流经国家最多的莱茵河"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "这只是自然地理测验吗？",
+          "不是。它把沙漠、生物群系、海洋最深处和火山带等自然题材，与人文地理混在一起：时区、欧洲列强最后才大规模殖民的大陆、亚马孙雨林所在的国家，以及流经国家最多的河流。"
+        ],
+        [
+          "为什么南极洲被称为最大沙漠？",
+          "因为沙漠按降水极少来定义，而不是按炎热或沙丘。南极洲的降雨降雪非常少，所以按面积算是世界最大沙漠，排在撒哈拉之前。"
+        ],
+        [
+          "玩这个测验需要地图册吗？",
+          "不需要。每道题都点出它要比较的地点，选项也很短。只要大致知道撒哈拉、南极洲或太平洋在哪里，大多数答案都能推出来；其余由答案区解释。"
+        ],
+        [
+          "题里出现了哪些纪录？",
+          "有好几个：陆地面积最大的俄罗斯、海岸线最长的加拿大、时区最多的法国、官方只用同一时区的中国、作为最大沙漠的南极洲，以及深约10,984米的最深点挑战者深渊。"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "世界地理クイズ — {n}問・解答付き",
+      "desc": "砂漠、時間帯、海洋、川、熱帯雨林など、メソポタミアから環太平洋火山帯までを扱う{n}問の地理クイズ。すべて解説つき。",
+      "eyebrow": "地理クイズ",
+      "crumb": "世界地理",
+      "h1": "世界地理クイズ",
+      "intro": [
+        "地理とは地図上の地名にとどまらず、砂漠がなぜその場所にあるのか、ある国が一つの時刻だけを使い別の国が多くの時刻を数える理由、文明がなぜ特定の川のそばで育つのかを説明します。このクイズは古代世界から始まります。チグリス川とユーフラテス川の間のメソポタミア、現在のイタリアにあったローマの首都、そして陸地面積が最大の国ロシアとアフリカのサハラへ進みます。",
+        "次は極値と記録です。最大の砂漠としての南極大陸、コケと地衣類の広がるツンドラ、時間帯の数が最も多い記録を持つフランス、長い海岸線のカナダ、10,984メートルのチャレンジャー海淵、公式に一つの時間帯だけを使う中国。ほかに、環太平洋火山帯、最も多くの国を流れるライン川、ブラジルのアマゾン熱帯雨林、チリとペルーの間のアタカマ砂漠を問います。",
+        "答えにはそれぞれ短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、何度でも再挑戦できます。一度目は点数を、二度目は筋道をつなぐために。記録をそのまま覚えているかを問う問題もあれば、気候や国境、地殻の動きから考える問題もあります。ヨーロッパ列強が最後に広く植民地化した大陸、オセアニアも登場します。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "出題は自然地理——砂漠、生物群系、海の深さ、地震帯——から、人文・政治地理へと広がります。時間帯、植民地の歴史、川が国境を越える仕方です。",
+        "いくつかの項目は最上級とその理由を結びつけます。南極大陸が最大の砂漠なのは暑いからではなく、砂漠が降水の少なさで定義されるからです。火山帯は太平洋プレートの縁に沿って伸びます。アタカマの問題はさらに、チリとペルーの間に位置することと、極地以外で最も乾燥した砂漠であることを添えています。"
+      ],
+      "covers": [
+        "古代文明：チグリス川とユーフラテス川の間のメソポタミア、現在のイタリアのローマの首都",
+        "面積と海岸線の記録：陸地面積最大のロシア、カナダの海岸線、最大の砂漠である南極大陸",
+        "生物群系と気候：アフリカのサハラ砂漠、コケと地衣類のツンドラ、ブラジルのアマゾン熱帯雨林",
+        "海洋と極値：10,984メートルのチャレンジャー海淵と環太平洋火山帯",
+        "国境と時刻：フランスの時間帯記録、中国の単一の公式時間帯、オセアニア、最も多くの国を流れるライン川"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "自然地理だけのクイズですか？",
+          "いいえ。砂漠、生物群系、海の最深点、火山帯といった自然地理と、時間帯、ヨーロッパ列強が最後に広く植民地化した大陸、アマゾン熱帯雨林の国、最も多くの国を流れる川といった人文地理が混ざっています。"
+        ],
+        [
+          "南極大陸が最大の砂漠なのはなぜですか？",
+          "砂漠は暑さや砂ではなく、降水が極端に少ないことで定義されるからです。南極大陸は雨や雪がごく少なく、面積ではサハラを上回る世界最大の砂漠になります。"
+        ],
+        [
+          "地図帳は必要ですか？",
+          "いいえ。どの問題も比べる場所を明示し、選択肢も短いです。サハラ、南極大陸、太平洋がおよそどこにあるか知っていれば、ほとんどの答えを導けます。残りは解答一覧が説明します。"
+        ],
+        [
+          "どんな記録が出ますか？",
+          "陸地面積最大のロシア、最も長い海岸線のカナダ、最も多い時間帯のフランス、公式に一つの時間帯の中国、最大の砂漠である南極大陸、約10,984メートルの最深点であるチャレンジャー海淵などです。"
+        ]
+      ]
+    }
+  }
+}

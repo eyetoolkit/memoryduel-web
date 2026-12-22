@@ -1,0 +1,263 @@
+{
+  "slug": "composers",
+  "copy": {
+    "en": {
+      "eyebrow": "Classical music quiz",
+      "crumb": "Composers",
+      "h1": "Classical Composers Quiz",
+      "intro": [
+        "Classical music is a conversation across centuries, and the composers in this quiz are the voices that carried it. Fifteen questions ask you to connect famous works to the people who wrote them, from Für Elise and the Eroica symphony to The Rite of Spring and the Well-Tempered Clavier.",
+        "Beethoven returns again and again, for a piano piece, a symphony, his deafness and the four-note fate-knocking-at-the-door motif of his Fifth. Mozart appears through The Marriage of Figaro and the unfinished Requiem, while Bach's Well-Tempered Clavier stands for the Baroque era. Elsewhere you will meet Debussy's Clair de Lune, Grieg's In the Hall of the Mountain King, Tchaikovsky's three ballets, Stravinsky's riotous 1913 premiere, Vivaldi's nickname The Red Priest and Handel composing The Messiah after going blind.",
+        "Every answer comes with a short explanation, and the full answer key sits below the game. No account, no timer, no limit on retries — play once for the score, then again to link each title to its composer. You do not need to read music: the questions rely on titles, nicknames and a few famous life stories."
+      ],
+      "coversTitle": "What this quiz covers",
+      "coversProse": [
+        "The questions span the Baroque, Classical and Romantic eras and reach into the twentieth century, and they test composers through three kinds of clue: a title, a nickname and a biographical fact.",
+        "Beethoven is the thread running through the set, appearing in several questions about separate works and about his deafness. Mozart, Bach, Tchaikovsky, Debussy, Grieg, Stravinsky, Vivaldi and Handel each anchor one corner of the map."
+      ],
+      "covers": [
+        "Beethoven at every angle: Für Elise, the Eroica symphony, his deafness and the fate motif of Symphony No. 5",
+        "Mozart's stage and sacred music: The Marriage of Figaro and the unfinished Requiem in D minor, K. 626, left at his death in 1791",
+        "Piano and keyboard landmarks: Debussy's Clair de Lune and Bach's Well-Tempered Clavier, a cornerstone of the Baroque",
+        "Ballet and the stage: Tchaikovsky's Swan Lake, The Sleeping Beauty and The Nutcracker, plus Stravinsky's The Rite of Spring and its 1913 premiere riot",
+        "Nicknames and life stories: Vivaldi, The Red Priest with red hair and Summer from The Four Seasons, and Handel, blind while composing The Messiah"
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        [
+          "Why does Beethoven appear in so many questions?",
+          "Because the quiz tests him through separate works and facts: the piece known as Für Elise, the Eroica symphony, the Fifth Symphony's four-note fate motif, and the fact that he went deaf yet kept composing."
+        ],
+        [
+          "Is Für Elise a symphony?",
+          "The quiz asks only who composed the piece known as Für Elise, and the answer key gives Ludwig van Beethoven. The question is about the composer rather than the musical form."
+        ],
+        [
+          "Which composers in the quiz are not German or Austrian?",
+          "Several: Debussy was French, Grieg Norwegian, Tchaikovsky and Stravinsky Russian and Vivaldi Italian; Handel is the composer of The Messiah."
+        ],
+        [
+          "Do I need to read music to answer?",
+          "No. Every question works from a title, a nickname or a well-known fact, such as the 1913 premiere of The Rite of Spring or Mozart's death in 1791 leaving the Requiem unfinished."
+        ]
+      ],
+      "title": "Classical Composers Quiz — {n} Questions with Answers",
+      "desc": "A {n}-question quiz on classical composers: Beethoven, Mozart, Bach, Tchaikovsky, Debussy and more. Every answer explained."
+    },
+    "de": {
+      "eyebrow": "Klassikquiz",
+      "crumb": "Komponisten",
+      "h1": "Quiz über klassische Komponisten",
+      "intro": [
+        "Klassische Musik ist ein Gespräch über Jahrhunderte, und die Komponisten in diesem Quiz sind die Stimmen, die es getragen haben. Fünfzehn Fragen verbinden berühmte Werke mit den Menschen, die sie geschrieben haben, vom Klavierstück Für Elise und der Eroica bis zu Strawinskys Frühlingsopfer und Bachs Wohltemperiertem Klavier.",
+        "Beethoven kehrt immer wieder, für ein Klavierstück, eine Sinfonie, seine Taubheit und das viertönige Motiv, das Schicksal klopfe an die Tür, in der Fünften. Mozart erscheint mit Figaros Hochzeit und dem unvollendeten Requiem, während Bachs Wohltemperiertes Klavier für die Barockzeit steht. Dazu kommen Debussys Clair de Lune, Griegs In der Halle des Bergkönigs, Tschaikowskis drei Ballette, Strawinskys Premiere von 1913, Vivaldis Spitzname Der rote Priester und Händel, der den Messiah schrieb, nachdem er erblindet war.",
+        "Jede Antwort wird kurz erklärt, der vollständige Lösungsschlüssel steht unter dem Spiel. Kein Konto, keine Uhr, keine Begrenzung der Versuche — einmal spielen für den Punktestand, noch einmal, um jeden Titel seinem Komponisten zuzuordnen. Noten lesen müssen Sie nicht: Die Fragen stützen sich auf Titel, Spitznamen und einige berühmte Lebensgeschichten."
+      ],
+      "coversTitle": "Das deckt dieses Quiz ab",
+      "coversProse": [
+        "Die Fragen reichen von Barock und Klassik über Romantik bis ins zwanzigste Jahrhundert und prüfen Komponisten über drei Arten von Hinweisen: einen Titel, einen Spitznamen und eine biografische Tatsache.",
+        "Beethoven ist der Faden, der sich durch das Set zieht, mit mehreren Fragen zu einzelnen Werken und zu seiner Taubheit. Mozart, Bach, Tschaikowski, Debussy, Grieg, Strawinsky, Vivaldi und Händel verankern je eine Ecke der Landkarte."
+      ],
+      "covers": [
+        "Beethoven aus jedem Blickwinkel: Für Elise, die Eroica, seine Taubheit und das Schicksalsmotiv der Fünften Sinfonie",
+        "Mozarts Bühne und Kirchenmusik: Figaros Hochzeit und das unvollendete Requiem in d-Moll, K. 626, das bei seinem Tod 1791 liegen blieb",
+        "Klavier und Tastenmeilensteine: Debussys Clair de Lune und Bachs Wohltemperiertes Klavier, ein Eckpfeiler des Barock",
+        "Ballett und Bühne: Tschaikowskis Schwanensee, Dornröschen und Der Nussknacker sowie Strawinskys Frühlingsopfer und der Premieren-Skandal von 1913",
+        "Spitznamen und Lebensgeschichten: Vivaldi, Der rote Priester mit rotem Haar und dem Sommer aus den Vier Jahreszeiten, und Händel, der den Messiah im Zustand der Blindheit schrieb"
+      ],
+      "faqTitle": "Häufig gestellte Fragen",
+      "faq": [
+        [
+          "Warum kommt Beethoven in so vielen Fragen vor?",
+          "Weil das Quiz ihn über einzelne Werke und Fakten prüft: das Stück Für Elise, die Eroica, das viertönige Schicksalsmotiv der Fünften und die Tatsache, dass er ertaubte und dennoch weiter komponierte."
+        ],
+        [
+          "Ist Für Elise eine Sinfonie?",
+          "Das Quiz fragt nur, wer das Stück Für Elise komponiert hat, und der Lösungsschlüssel nennt Ludwig van Beethoven. Die Frage gilt dem Komponisten, nicht der musikalischen Form."
+        ],
+        [
+          "Welche Komponisten im Quiz sind nicht deutsch oder österreichisch?",
+          "Mehrere: Debussy war Franzose, Grieg Norweger, Tschaikowski und Strawinsky waren Russen, Vivaldi Italiener; Händel ist der Komponist des Messiah."
+        ],
+        [
+          "Muss ich Noten lesen können?",
+          "Nein. Jede Frage arbeitet mit einem Titel, einem Spitznamen oder einer bekannten Tatsache, etwa der Premiere des Frühlingsopfers 1913 oder Mozarts Tod 1791, der das Requiem unvollendet ließ."
+        ]
+      ],
+      "title": "Quiz über klassische Komponisten — {n} Fragen mit Antworten",
+      "desc": "Ein {n}-Fragen-Quiz zu klassischen Komponisten: Beethoven, Mozart, Bach, Tschaikowski, Debussy und mehr. Jede Antwort erklärt."
+    },
+    "es": {
+      "eyebrow": "Quiz de música clásica",
+      "crumb": "Compositores",
+      "h1": "Quiz de compositores clásicos",
+      "intro": [
+        "La música clásica es una conversación entre siglos, y los compositores de este quiz son las voces que la sostuvieron. Quince preguntas te piden unir obras famosas con quienes las escribieron, desde Para Elisa y la Eroica hasta La consagración de la primavera y El clave bien temperado.",
+        "Beethoven vuelve una y otra vez: por una pieza de piano, una sinfonía, su sordera y el motivo de cuatro notas en que el destino llama a la puerta de la Quinta. Mozart aparece con Las bodas de Fígaro y el Réquiem inacabado, mientras El clave bien temperado de Bach representa el Barroco. También están Clair de Lune de Debussy, En la gruta del rey de la montaña de Grieg, los tres ballets de Chaikovski, el estreno de 1913 de Stravinsky, el apodo El cura rojo de Vivaldi y Händel escribiendo El Mesías tras quedarse ciego.",
+        "Cada respuesta lleva una breve explicación y el solucionario completo está bajo el juego. Sin cuenta, sin cronómetro y sin límite de intentos: juega una vez para la puntuación y otra para asociar cada título con su compositor. No hace falta leer música: las preguntas se apoyan en títulos, apodos y unas cuantas historias de vida famosas."
+      ],
+      "coversTitle": "Qué cubre este quiz",
+      "coversProse": [
+        "Las preguntas abarcan el Barroco, el Clasicismo y el Romanticismo y llegan al siglo XX, y examinan a los compositores mediante tres tipos de pista: un título, un apodo y un hecho biográfico.",
+        "Beethoven es el hilo que recorre el conjunto, presente en varias preguntas sobre obras distintas y sobre su sordera. Mozart, Bach, Chaikovski, Debussy, Grieg, Stravinsky, Vivaldi y Händel anclan cada uno una esquina del mapa."
+      ],
+      "covers": [
+        "Beethoven desde todos los ángulos: Para Elisa, la Eroica, su sordera y el motivo del destino de la Quinta Sinfonía",
+        "El teatro y la música sacra de Mozart: Las bodas de Fígaro y el Réquiem en re menor, K. 626, inconcluso al morir en 1791",
+        "Hitos del piano y el teclado: Clair de Lune de Debussy y El clave bien temperado de Bach, pilar del Barroco",
+        "Ballet y escenario: El lago de los cisnes, La bella durmiente y El cascanueces de Chaikovski, además de La consagración de la primavera de Stravinsky y el escándalo de su estreno en 1913",
+        "Apodos y vidas: Vivaldi, El cura rojo de pelo rojizo y El verano de Las cuatro estaciones, y Händel, ciego mientras componía El Mesías"
+      ],
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿Por qué aparece Beethoven en tantas preguntas?",
+          "Porque el quiz lo evalúa mediante obras y hechos distintos: la pieza conocida como Para Elisa, la Eroica, el motivo de cuatro notas de la Quinta y el hecho de que, sordo, siguió componiendo."
+        ],
+        [
+          "¿Para Elisa es una sinfonía?",
+          "El quiz solo pregunta quién compuso la pieza conocida como Para Elisa, y el solucionario responde Ludwig van Beethoven. La pregunta se refiere al compositor, no a la forma musical."
+        ],
+        [
+          "¿Qué compositores del quiz no son alemanes ni austriacos?",
+          "Varios: Debussy era francés, Grieg noruego, Chaikovski y Stravinsky rusos y Vivaldi italiano; Händel es el compositor de El Mesías."
+        ],
+        [
+          "¿Hace falta saber leer música?",
+          "No. Todas las preguntas parten de un título, un apodo o un hecho conocido, como el estreno de La consagración de la primavera en 1913 o la muerte de Mozart en 1791 con el Réquiem sin terminar."
+        ]
+      ],
+      "title": "Quiz de compositores clásicos — {n} preguntas con respuestas",
+      "desc": "Un quiz de {n} preguntas sobre compositores clásicos: Beethoven, Mozart, Bach, Chaikovski, Debussy y más. Cada respuesta explicada."
+    },
+    "fr": {
+      "eyebrow": "Quiz de musique classique",
+      "crumb": "Compositeurs",
+      "h1": "Quiz sur les compositeurs classiques",
+      "intro": [
+        "La musique classique est une conversation qui traverse les siècles, et les compositeurs de ce quiz en sont les voix. Quinze questions vous demandent de relier des œuvres célèbres à ceux qui les ont écrites, de La Lettre à Élise et l'Eroica au Sacre du printemps et au Clavier bien tempéré.",
+        "Beethoven revient sans cesse : une pièce pour piano, une symphonie, sa surdité et le motif de quatre notes où le destin frappe à la porte de la Cinquième. Mozart apparaît avec Les Noces de Figaro et le Requiem inachevé, tandis que le Clavier bien tempéré de Bach incarne l'époque baroque. On croise aussi Clair de Lune de Debussy, Dans l'antre du roi de la montagne de Grieg, les trois ballets de Tchaïkovski, la création de 1913 de Stravinsky, le surnom de Vivaldi Le Prêtre roux et Haendel composant Le Messie après être devenu aveugle.",
+        "Chaque réponse s'accompagne d'une courte explication, et le corrigé complet se trouve sous le jeu. Pas de compte, pas de chronomètre, pas de limite d'essais — jouez une fois pour le score, puis encore pour associer chaque titre à son compositeur. Nul besoin de lire la musique : les questions s'appuient sur des titres, des surnoms et quelques destins célèbres."
+      ],
+      "coversTitle": "Ce que couvre ce quiz",
+      "coversProse": [
+        "Les questions vont du baroque au classicisme et au romantisme jusqu'au vingtième siècle, et elles interrogent les compositeurs par trois types d'indices : un titre, un surnom et un fait biographique.",
+        "Beethoven est le fil qui traverse l'ensemble, présent dans plusieurs questions sur des œuvres distinctes et sur sa surdité. Mozart, Bach, Tchaïkovski, Debussy, Grieg, Stravinsky, Vivaldi et Haendel ancrent chacun un coin de la carte."
+      ],
+      "covers": [
+        "Beethoven sous tous les angles : La Lettre à Élise, l'Eroica, sa surdité et le motif du destin de la Cinquième Symphonie",
+        "La scène et le sacré chez Mozart : Les Noces de Figaro et le Requiem en ré mineur, K. 626, laissé inachevé à sa mort en 1791",
+        "Jalons du piano et du clavier : Clair de Lune de Debussy et Le Clavier bien tempéré de Bach, pilier de l'ère baroque",
+        "Ballet et scène : Le Lac des cygnes, La Belle au bois dormant et Casse-Noisette de Tchaïkovski, ainsi que Le Sacre du printemps de Stravinsky et le scandale de sa création en 1913",
+        "Surnoms et vies : Vivaldi, Le Prêtre roux aux cheveux roux et L'Été des Quatre Saisons, et Haendel, aveugle au moment de composer Le Messie"
+      ],
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        [
+          "Pourquoi Beethoven apparaît-il dans autant de questions ?",
+          "Parce que le quiz l'interroge à travers des œuvres et des faits distincts : la pièce connue sous le nom de La Lettre à Élise, l'Eroica, le motif de quatre notes de la Cinquième et le fait qu'il ait continué à composer après être devenu sourd."
+        ],
+        [
+          "La Lettre à Élise est-elle une symphonie ?",
+          "Le quiz demande seulement qui a composé la pièce connue sous le nom de La Lettre à Élise, et le corrigé répond Ludwig van Beethoven. La question porte sur le compositeur, pas sur la forme musicale."
+        ],
+        [
+          "Quels compositeurs du quiz ne sont ni allemands ni autrichiens ?",
+          "Plusieurs : Debussy était français, Grieg norvégien, Tchaïkovski et Stravinsky russes et Vivaldi italien ; Haendel est le compositeur du Messie."
+        ],
+        [
+          "Faut-il savoir lire la musique ?",
+          "Non. Chaque question part d'un titre, d'un surnom ou d'un fait connu, comme la création du Sacre du printemps en 1913 ou la mort de Mozart en 1791 laissant le Requiem inachevé."
+        ]
+      ],
+      "title": "Quiz sur les compositeurs classiques — {n} questions avec réponses",
+      "desc": "Un quiz de {n} questions sur les compositeurs classiques : Beethoven, Mozart, Bach, Tchaïkovski, Debussy et d'autres. Chaque réponse expliquée."
+    },
+    "zh": {
+      "eyebrow": "古典音乐测验",
+      "crumb": "作曲家",
+      "h1": "古典作曲家测验",
+      "intro": [
+        "古典音乐是一场跨越几个世纪的对话，这份测验里的作曲家就是把它传下去的声音。十五道题请你把名作与写下它们的人对起来，从《致爱丽丝》和《英雄》到《春之祭》与《平均律键盘曲集》。",
+        "贝多芬反复出现：一首钢琴小曲、一部交响曲、他的失聪，以及第五交响曲里那四个音“命运在敲门”。莫扎特通过《费加罗的婚礼》和未完成的《安魂曲》登场，巴赫的《平均律键盘曲集》则代表巴洛克。此外还有德彪西的《月光》、格里格的《在山魔王的宫殿里》、柴可夫斯基的三部芭蕾、斯特拉文斯基 1913 年首演的骚动、维瓦尔第“红发神父”的绰号，以及失明后写出《弥赛亚》的亨德尔。",
+        "每道题都附简短解析，完整答案就在游戏下方。无需账号、没有计时、不限重试——答一遍看分数，再答一遍把作品和作曲家连起来。不用会读谱：题目靠的是曲名、绰号和几段著名的生平故事。"
+      ],
+      "coversTitle": "本测验涵盖内容",
+      "coversProse": [
+        "题目从巴洛克、古典主义、浪漫主义一直延伸到二十世纪，并通过三类线索考察作曲家：一个曲名、一个绰号和一件生平事实。",
+        "贝多芬是贯穿整套题的线索，出现在好几道关于不同作品以及他失聪的题目里。莫扎特、巴赫、柴可夫斯基、德彪西、格里格、斯特拉文斯基、维瓦尔第和亨德尔各自锚定地图的一角。"
+      ],
+      "covers": [
+        "多角度的贝多芬：《致爱丽丝》、《英雄交响曲》、他的失聪，以及第五交响曲的命运动机",
+        "莫扎特的舞台与宗教音乐：《费加罗的婚礼》和 1791 年他去世时仍未写完的 D 小调《安魂曲》（K. 626）",
+        "钢琴与键盘里程碑：德彪西的《月光》和巴赫的《平均律键盘曲集》，巴洛克时代的支柱",
+        "芭蕾与舞台：柴可夫斯基的《天鹅湖》《睡美人》《胡桃夹子》，以及斯特拉文斯基《春之祭》与 1913 年首演骚动",
+        "绰号与生平：红发的维瓦尔第“红发神父”与《四季》中的《夏》，以及失明时创作《弥赛亚》的亨德尔"
+      ],
+      "faqTitle": "常见问题",
+      "faq": [
+        [
+          "为什么贝多芬出现这么多道题？",
+          "因为测验通过不同作品和事实考察他：名为《致爱丽丝》的小曲、《英雄交响曲》、第五交响曲的四音命运动机，以及他失聪后仍继续作曲这件事。"
+        ],
+        [
+          "《致爱丽丝》是交响曲吗？",
+          "测验只问《致爱丽丝》这首曲子是谁写的，答案键给的是路德维希·范·贝多芬。这道题考的是作曲家，不是曲式。"
+        ],
+        [
+          "测验里哪些作曲家不是德国或奥地利人？",
+          "有几位：德彪西是法国人，格里格是挪威人，柴可夫斯基和斯特拉文斯基是俄国人，维瓦尔第是意大利人；亨德尔是《弥赛亚》的作曲家。"
+        ],
+        [
+          "答这些题需要会读乐谱吗？",
+          "不需要。每道题都从一个曲名、一个绰号或一件著名事实出发，比如 1913 年《春之祭》的首演，或 1791 年莫扎特去世时《安魂曲》尚未完成。"
+        ]
+      ],
+      "title": "古典作曲家测验 — {n} 道题附答案",
+      "desc": "{n} 道古典作曲家题：贝多芬、莫扎特、巴赫、柴可夫斯基、德彪西等，每题附解析。"
+    },
+    "ja": {
+      "eyebrow": "クラシック音楽クイズ",
+      "crumb": "作曲家",
+      "h1": "クラシック作曲家クイズ",
+      "intro": [
+        "クラシック音楽は世紀をまたぐ対話であり、このクイズに登場する作曲家はその声です。十五問を通じて、有名な作品を書いた人を結びつけます。『エリーゼのために』や『エロイカ』から、『春の祭典』や『平均律クラヴィーア曲集』まで。",
+        "ベートーヴェンは何度も戻ってきます。ピアノ曲、交響曲、耳の不自由、そして交響曲第五番の「運命は扉を叩く」四音の動機です。モーツァルトは『フィガロの結婚』と未完の『レクイエム』で登場し、バッハの『平均律クラヴィーア曲集』はバロックを代表します。ほかにドビュッシーの『月の光』、グリーグの『山の魔王の宮殿にて』、チャイコフスキーの三つのバレエ、ストラヴィンスキーの1913年初演、ヴィヴァルディのあだ名「赤毛の司祭」、そして失明後に『メサイア』を書いたヘンデルが並びます。",
+        "すべての答えに短い解説がつき、完全な解答一覧はゲームの下にあります。アカウント不要、タイマーなし、再挑戦の制限もなし。一度目は得点を、二度目は作品と作曲家を結びつけるために。楽譜を読めなくても大丈夫です。問題は曲名、あだ名、いくつかの有名な生涯の逸話に基づいています。"
+      ],
+      "coversTitle": "このクイズの出題範囲",
+      "coversProse": [
+        "問題はバロック、古典派、ロマン派から二十世紀まで及び、曲名、あだ名、伝記的な事実という三種類の手がかりで作曲家を問います。",
+        "ベートーヴェンは全体を貫く糸で、別々の作品や耳の不自由に関する複数の問題に現れます。モーツァルト、バッハ、チャイコフスキー、ドビュッシー、グリーグ、ストラヴィンスキー、ヴィヴァルディ、ヘンデルがそれぞれ地図の一角を担います。"
+      ],
+      "covers": [
+        "あらゆる角度からのベートーヴェン：『エリーゼのために』、『エロイカ』、耳の不自由、交響曲第五番の運命動機",
+        "モーツァルトの舞台と宗教音楽：『フィガロの結婚』と、1791年の死の時点で未完だったニ短調『レクイエム』K. 626",
+        "ピアノと鍵盤の節目：ドビュッシーの『月の光』と、バロックの柱であるバッハの『平均律クラヴィーア曲集』",
+        "バレエと舞台：チャイコフスキーの『白鳥の湖』『眠れる森の美女』『くるみ割り人形』、そしてストラヴィンスキーの『春の祭典』と1913年初演の騒動",
+        "あだ名と生涯：赤毛のヴィヴァルディ「赤毛の司祭」と『四季』の「夏」、失明しつつ『メサイア』を作曲したヘンデル"
+      ],
+      "faqTitle": "よくある質問",
+      "faq": [
+        [
+          "なぜベートーヴェンがこんなに多く出るのですか？",
+          "別々の作品と事実から彼を問うているからです。『エリーゼのために』として知られる曲、『エロイカ』、交響曲第五番の四音の運命動機、そして耳が不自由になっても作曲を続けたことです。"
+        ],
+        [
+          "『エリーゼのために』は交響曲ですか？",
+          "クイズは『エリーゼのために』として知られる曲を書いたのは誰かだけを尋ね、解答一覧はルートヴィヒ・ヴァン・ベートーヴェンとしています。問われているのは作曲家であり、曲の形式ではありません。"
+        ],
+        [
+          "クイズの作曲家でドイツ人・オーストリア人以外は誰ですか？",
+          "何人かいます。ドビュッシーはフランス人、グリーグはノルウェー人、チャイコフスキーとストラヴィンスキーはロシア人、ヴィヴァルディはイタリア人です。ヘンデルは『メサイア』の作曲家です。"
+        ],
+        [
+          "楽譜が読めないと答えられませんか？",
+          "いいえ。どの問題も曲名、あだ名、よく知られた事実から出発します。1913年の『春の祭典』初演や、1791年にモーツァルトが亡くなったとき『レクイエム』が未完だったことなどです。"
+        ]
+      ],
+      "title": "クラシック作曲家クイズ — {n}問・解答付き",
+      "desc": "ベートーヴェン、モーツァルト、バッハ、チャイコフスキー、ドビュッシーなど、クラシック作曲家の{n}問。すべて解説付き。"
+    }
+  }
+}
