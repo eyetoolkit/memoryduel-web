@@ -8,7 +8,7 @@
      - 不再向任何第三方（Google 等）发送事件或页面浏览。
    用法：<head> 内注入：
      <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
-     <script src="/shared/analytics.js?v=ph0-1" defer></script>
+     <script src="/shared/analytics.js?v=ph0-2" defer></script>
    ============================================================ */
 (function () {
   "use strict";
@@ -19,14 +19,25 @@
      returns a 1x1 GIF. No cookie, no third party, no client-side PII read.
      Only real browsers execute this, so uptime probes / curl / scanners are
      excluded. */
-  try {
-    if (!window.__duelUV) {
-      window.__duelUV = 1;
-      var uvPixel = new Image(1, 1);
-      uvPixel.referrerPolicy = "no-referrer";
-      uvPixel.src = "/__uv?t=" + Date.now();
-    }
-  } catch (e) { /* counting must never break the page */ }
+  /* 2026-12-23 P2-4: defer the /__uv pixel and consent banner to the browser's
+     idle window so neither competes with first-screen layout (TBT/LCP).
+     UV counting stays intact for real browsers; window.__duelAnalytics API
+     remains synchronous. */
+  function idle(fn) {
+    if (typeof window.requestIdleCallback === 'function') window.requestIdleCallback(fn, { timeout: 1500 });
+    else window.setTimeout(fn, 1);
+  }
+  function sendUV() {
+    try {
+      if (!window.__duelUV) {
+        window.__duelUV = 1;
+        var uvPixel = new Image(1, 1);
+        uvPixel.referrerPolicy = "no-referrer";
+        uvPixel.src = "/__uv?t=" + Date.now();
+      }
+    } catch (e) { /* counting must never break the page */ }
+  }
+  idle(sendUV);
 
   var KEY = "duel_consent";
   function lsGet() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
@@ -80,10 +91,10 @@
     else document.addEventListener("DOMContentLoaded", fn);
   }
 
-  ready(function () {
+  ready(function () { idle(function () {
     var c = lsGet();
     if (c === "granted") { removeBanner(); }
     else if (c === "denied") { removeBanner(); }
     else { showBanner(); }
-  });
+  }); });
 })();

@@ -362,7 +362,7 @@ function renderPage(t, qs, rel, copy) {
   <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">
-  <script src="/shared/analytics.js?v=ph0-1" defer></script>
+  <script src="/shared/analytics.js?v=ph0-2" defer></script>
 <link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
   <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
 </head>
@@ -492,7 +492,7 @@ ${items.map((t) => `      <li><a href="/quiz/${t.slug}/"><span data-quiz-label="
   <link rel="stylesheet" href="/css/search.css?v=se1">
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">
-  <script src="/shared/analytics.js?v=ph0-1" defer></script>
+  <script src="/shared/analytics.js?v=ph0-2" defer></script>
 <link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
   <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
 </head>

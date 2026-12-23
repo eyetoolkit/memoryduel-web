@@ -212,7 +212,7 @@ function renderCategory(cat, topics) {
 </main>
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
 <link rel="stylesheet" href="/css/consent-md.css?v=md1">
-<script src="/shared/analytics.js?v=ph0-1" defer></script>
+<script src="/shared/analytics.js?v=ph0-2" defer></script>
 </body>
 </html>
 `;
