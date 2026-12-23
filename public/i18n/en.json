@@ -1537,7 +1537,11 @@
     "board_empty": "Nobody on the board yet today — be the first.",
     "foot_duel": "duel",
     "foot_scoring": "scoring",
-    "foot_quizzes": "quizzes"
+    "foot_quizzes": "quizzes",
+    "countdown": "New set in",
+    "signup_title": "Save your streak &amp; rating",
+    "signup_desc": "Sign in to keep your streak and rating across devices.",
+    "signup_btn": "Sign in"
   },
   "lobby_ui": {
     "kicker": "Challenge",
@@ -1564,7 +1568,11 @@
     "network_error": "network error",
     "retry_hint": ". Please retry.",
     "tag_friend": "Duel a friend",
-    "tag_practice": "Warm-up"
+    "tag_practice": "Warm-up",
+    "fb_hint": "No opponent yet? Pick an option — no waiting:",
+    "fb_ai": "Play AI now",
+    "fb_create": "Duel a friend",
+    "fb_cancel": "Cancel matching"
   },
   "howto": {
     "back": "← Back to Home",
@@ -1659,5 +1667,19 @@
     "btn_duel": "Play a live duel",
     "btn_daily": "Today's challenge",
     "foot_daily": "daily challenge"
+  },
+  "play": {
+    "nav_board": "Leaderboard",
+    "title": "Choose your duel",
+    "sub": "Three ways to play. Tap a card and start in one step.",
+    "daily_t": "Daily challenge",
+    "daily_d": "Ten questions, one attempt, the same set for everyone. Server-scored, with a streak — new set at 00:00 UTC.",
+    "friend_t": "Duel a friend",
+    "friend_d": "Create a duel, get a 6-character code and share it with a friend. No login needed.",
+    "ai_d": "Ten questions, 15s each, against an AI rival. Warm up at your own pace.",
+    "eta": "~90 seconds",
+    "note": "No login, no install, no ads during duels. Ten questions, 15 seconds each.",
+    "daily_done": "Played today",
+    "daily_new": "New today"
   }
 }

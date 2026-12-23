@@ -1537,7 +1537,11 @@
     "board_empty": "Personne au classement aujourd'hui — soyez le premier.",
     "foot_duel": "duel",
     "foot_scoring": "score",
-    "foot_quizzes": "quiz"
+    "foot_quizzes": "quiz",
+    "countdown": "Nouveau jeu dans",
+    "signup_title": "Garde ta série &amp; ton classement",
+    "signup_desc": "Connecte-toi pour conserver ta série et ta valeur sur tous tes appareils.",
+    "signup_btn": "Se connecter"
   },
   "lobby_ui": {
     "kicker": "Défi",
@@ -1564,7 +1568,11 @@
     "network_error": "erreur réseau",
     "retry_hint": ". Veuillez réessayer.",
     "tag_friend": "Duel entre amis",
-    "tag_practice": "Échauffement"
+    "tag_practice": "Échauffement",
+    "fb_hint": "Pas encore d’adversaire ? Choisissez une option sans attendre :",
+    "fb_ai": "Jouer contre l’IA",
+    "fb_create": "Défier un ami",
+    "fb_cancel": "Annuler la recherche"
   },
   "howto": {
     "back": "← Retour à l'accueil",
@@ -1659,5 +1667,19 @@
     "btn_duel": "Jouer un duel en direct",
     "btn_daily": "Le défi du jour",
     "foot_daily": "défi du jour"
+  },
+  "play": {
+    "nav_board": "Classement",
+    "title": "Choisis ton duel",
+    "sub": "Trois façons de jouer. Touche une carte et commence en un pas.",
+    "daily_t": "Défi du jour",
+    "daily_d": "Dix questions, une seule tentative, le même jeu pour tout le monde. Noté côté serveur avec série — nouveau jeu à 00:00 UTC.",
+    "friend_t": "Défier un ami",
+    "friend_d": "Crée un duel, obtiens un code à 6 caractères et partage-le avec un ami. Sans connexion.",
+    "ai_d": "Dix questions, 15 s chacune, contre un adversaire IA. Échauffe-toi à ton rythme.",
+    "eta": "~90 secondes",
+    "note": "Sans inscription, sans installation, aucune pub pendant les duels. Dix questions, 15 secondes chacune.",
+    "daily_done": "Joué aujourd’hui",
+    "daily_new": "Nouveau aujourd’hui"
   }
 }

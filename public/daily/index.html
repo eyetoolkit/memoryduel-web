@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-site="memory">
 <head>
-  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:91,fallback:"en"};</script>
+  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:93,fallback:"en"};</script>
   <script src="/i18n/i18n.js?v=84"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -111,6 +111,13 @@
     background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;color:var(--text-muted)}
   .kd-chip b{color:var(--text);font-family:var(--kd-disp);font-weight:700}
   .kd-chip.hot{border-color:rgba(245,158,11,.5);background:var(--kd-amber-soft);color:#92400E}
+  /* W5-1：完成后引导注册（游客专属） */
+  .kd-signup{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:16px;padding:14px 16px;
+    border:1px solid var(--kd-indigo);background:var(--kd-indigo-soft);border-radius:14px}
+  .kd-signup>div{flex:1 1 220px;display:flex;flex-direction:column;gap:3px}
+  .kd-signup b{font-size:14px;color:var(--text)}
+  .kd-signup span{font-size:12.5px;color:var(--text-muted)}
+  .kd-signup .kd-btn{flex:0 0 auto;width:auto}
   html[data-theme="dark"] .kd-chip.hot{color:var(--kd-amber)}
 
   /* 金币（结果卡）：琥珀色点睛，与连胜 chip 同色系 */
@@ -285,6 +292,7 @@
     </span>
     <span class="kd-chip" id="kdRankChip" hidden><span data-i18n="daily.rank">Rank</span> <b id="kdRankTxt">—</b></span>
     <span class="kd-chip" id="kdPlayersChip"><span data-i18n="daily.players">Players</span> <b id="kdPlayersTxt">0</b></span>
+    <span class="kd-chip" id="kdCountdownChip"><span data-i18n="daily.countdown">New set in</span> <b id="kdCountdown">--:--:--</b></span>
   </div>
 
   <!-- ═══════ Intro ═══════ -->
@@ -352,6 +360,14 @@
       </button>
       <button class="kd-btn ghost" type="button" id="kdRetry" hidden data-i18n="daily.retry_submit">Retry submit</button>
       <a class="kd-btn ghost" href="/games/knowledge-duel/lobby/" id="kdDuelBtn" data-i18n="daily.duel">Play a duel</a>
+    </div>
+    <!-- W5-1：完局后引导注册（仅游客显示；登录可跨设备保存连胜与段位） -->
+    <div class="kd-signup" id="kdSignup" hidden>
+      <div>
+        <b data-i18n-html="daily.signup_title">Save your streak &amp; rating</b>
+        <span data-i18n="daily.signup_desc">Sign in to keep your streak and rating across devices.</span>
+      </div>
+      <a class="kd-btn sm" href="/membership/" id="kdSignupBtn" data-i18n="daily.signup_btn">Sign in</a>
     </div>
     <canvas id="kdCardCanvas" width="1200" height="630" hidden aria-hidden="true"></canvas>
     <p class="kd-note" id="kdNextNote"></p>
@@ -484,8 +500,26 @@
   }
   function clearDraft() { try { localStorage.removeItem(DRAFT_KEY); } catch (e) {} }
 
+  /* W5-1：UTC 00:00 倒计时（下一套题的真实刷新时刻，避免只写静态文案） */
+  function startCountdown() {
+    var el = $('kdCountdown');
+    if (!el) return;
+    function tick() {
+      var now = new Date();
+      var next = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1);
+      var left = Math.max(0, next - now.getTime());
+      var h = Math.floor(left / 3600000);
+      var m = Math.floor((left % 3600000) / 60000);
+      var sec = Math.floor((left % 60000) / 1000);
+      el.textContent = [h, m, sec].map(function (n) { return String(n).padStart(2, '0'); }).join(':');
+    }
+    tick();
+    setInterval(tick, 1000);
+  }
+
   /* ══════════ 引导 ══════════ */
   function boot() {
+    startCountdown();
     api('GET', '/api/md/kdaily/today').then(function (d) {
       S.date = d.date;
       S.no = dayNo(d.date);
@@ -674,6 +708,7 @@
         : K('net_err_saved', 'Network hiccup. Your answers are still saved in this browser — reload and submit again.');
       $('kdGrid').innerHTML = '';
       $('kdCoins').hidden = true;
+      if ($('kdSignup')) $('kdSignup').hidden = true;
       $('kdReviewWrap').hidden = true;
       $('kdShare').disabled = true;
       $('kdCard').disabled = true;
@@ -737,6 +772,8 @@
     $('kdCard').disabled = false;
     $('kdCardTxt').textContent = K('card', 'Share card');
     paintCoins(r);
+    var signup = $('kdSignup');
+    if (signup) signup.hidden = !r.coinsGuest;
     $('kdNextNote').textContent = r.replayed ? K('done_today', 'Already submitted today. See you tomorrow.')
       : K('next', 'New set at 00:00 UTC — come back to keep the streak.');
   }

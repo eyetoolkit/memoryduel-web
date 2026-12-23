@@ -1537,7 +1537,11 @@
     "board_empty": "Nadie en la tabla todavía hoy: sé el primero.",
     "foot_duel": "duelo",
     "foot_scoring": "puntuación",
-    "foot_quizzes": "cuestionarios"
+    "foot_quizzes": "cuestionarios",
+    "countdown": "Nuevo conjunto en",
+    "signup_title": "Guarda tu racha y valoración",
+    "signup_desc": "Inicia sesión para conservar tu racha y valoración en todos tus dispositivos.",
+    "signup_btn": "Iniciar sesión"
   },
   "lobby_ui": {
     "kicker": "Desafío",
@@ -1564,7 +1568,11 @@
     "network_error": "error de red",
     "retry_hint": ". Inténtalo de nuevo.",
     "tag_friend": "Duelo con un amigo",
-    "tag_practice": "Calentamiento"
+    "tag_practice": "Calentamiento",
+    "fb_hint": "¿Aún no hay rival? Elige una opción sin esperar:",
+    "fb_ai": "Jugar contra IA",
+    "fb_create": "Desafiar a un amigo",
+    "fb_cancel": "Cancelar búsqueda"
   },
   "howto": {
     "back": "← Volver al inicio",
@@ -1659,5 +1667,19 @@
     "btn_duel": "Jugar un duelo en vivo",
     "btn_daily": "El reto de hoy",
     "foot_daily": "reto diario"
+  },
+  "play": {
+    "nav_board": "Clasificación",
+    "title": "Elige tu duelo",
+    "sub": "Tres formas de jugar. Toca una tarjeta y empieza en un paso.",
+    "daily_t": "Desafío diario",
+    "daily_d": "Diez preguntas, un intento, el mismo conjunto para todos. Puntuado en servidor con racha — nuevo conjunto a las 00:00 UTC.",
+    "friend_t": "Desafiar a un amigo",
+    "friend_d": "Crea un duelo, obtén un código de 6 caracteres y compártelo con un amigo. Sin iniciar sesión.",
+    "ai_d": "Diez preguntas, 15 s cada una, contra un rival IA. Calienta a tu ritmo.",
+    "eta": "~90 segundos",
+    "note": "Sin registro, sin instalación, sin anuncios durante los duelos. Diez preguntas, 15 segundos cada una.",
+    "daily_done": "Jugado hoy",
+    "daily_new": "Nuevo hoy"
   }
 }

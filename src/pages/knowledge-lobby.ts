@@ -64,7 +64,7 @@ const W = window as unknown as {
   CategoryTiers?: CategoryTiersApi;
 };
 
-const POLL_MAX_MS = 90000; // 匹配最长等待，与 home.mjs POLL_MAX_MS 同值
+const POLL_MAX_MS = 15000; // W2-3：前端兜底上限（后端 8s 无人已自动 AI 兜底，正常不会走到这里）
 const ROOM_CODE_RE = /^[A-Z2-9]{6}$/; // 服务端房间码格式（A-Z + 2-9，剔 I/O/0/1）
 
 /* ─── 小工具 ─── */
@@ -372,11 +372,32 @@ function selectCat(card: HTMLElement): void {
 
 let matchCancelled = false;
 
+/* W2-3：匹配过程始终展示真实可选项，绝不让用户空等。
+   后端 /api/md/match/poll 8s 无人会自动 AI 兜底；这里给的是「不必等满 8s」的主动出口。
+   影子对手(W10-1) 与 生成战书(W3-1) 后端就绪前不挂死按钮。 */
+function showMatchFallback(show: boolean): void {
+  const fb = el<HTMLElement>('kbMatchFallback');
+  if (fb) fb.hidden = !show;
+  if (show) {
+    const ai = el<HTMLAnchorElement>('kbFbAi');
+    if (ai) ai.href = `${langPrefix()}/train.html?mode=ai&cat=${encodeURIComponent(selectedCat || 'general')}`;
+  }
+}
+
+function cancelMatch(): void {
+  matchCancelled = true;
+  showMatchFallback(false);
+  setStatus('', false);
+  const btn = el<HTMLButtonElement>('kbMatchBtn');
+  if (btn) delete btn.dataset.busy;
+}
+
 function startMatch(): void {
   const btn = el<HTMLButtonElement>('kbMatchBtn');
   if (!btn || btn.dataset.busy) return;
   btn.dataset.busy = '1';
   matchCancelled = false;
+  showMatchFallback(true);
   setStatus(tr('lobby_ui.status_matching', '⏳ Matching…'), true);
 
   getSession().then((s) =>
@@ -398,10 +419,12 @@ function startMatch(): void {
       })
       .catch((e: Error) => {
         setStatus('❌ ' + (e.message || tr('lobby_ui.status_match_failed', 'Match failed')), true);
+        showMatchFallback(true);
         delete btn.dataset.busy;
       })
   ).catch((e: Error) => {
     setStatus('❌ ' + (e.message || tr('lobby_ui.status_session_failed', 'Session failed')), true);
+    showMatchFallback(true);
     delete btn.dataset.busy;
   });
 }
@@ -411,6 +434,7 @@ function pollMatch(matchId: string, s: Sess, startedAt: number, attempt: number)
   if (matchCancelled) return;
   if (Date.now() - startedAt > POLL_MAX_MS) {
     setStatus(tr('lobby_ui.status_no_opponent', '⏰ No opponent right now — try vs AI or a private room.'), true);
+    showMatchFallback(true);
     if (btn) delete btn.dataset.busy;
     return;
   }
@@ -429,6 +453,7 @@ function pollMatch(matchId: string, s: Sess, startedAt: number, attempt: number)
     })
     .catch(() => {
       setStatus(tr('lobby_ui.status_conn_err', '❌ Connection error'), true);
+      showMatchFallback(true);
       if (btn) delete btn.dataset.busy;
     });
 }
@@ -437,6 +462,7 @@ function pollMatch(matchId: string, s: Sess, startedAt: number, attempt: number)
    此前 pollMatch() 只判 j.data.code，把 AI 兜底当成真人配对报「Matched!」，
    首页还写「水平相近的真人玩家」。现在必须明示，并给 1.4s 让玩家看到。 */
 function goToRoom(code: string, isAi: boolean, aiName: string): void {
+  showMatchFallback(false);
   const url = `${langPrefix()}/train?room=${encodeURIComponent(code)}&lang=${curLang()}&from=kd` + (isAi ? '&ai=1' : '');
   if (isAi) {
     setStatus('🤖 ' + tr('dl.match_ai_fallback', 'No players online — an AI rival has been arranged.')
@@ -787,6 +813,12 @@ function main(): void {
   });
 
   el<HTMLButtonElement>('kbMatchBtn')?.addEventListener('click', startMatch);
+  /* W2-3：匹配兜底三选一（AI 陪练是 <a> 直接跳转，这里只绑「约战好友」与「取消」） */
+  el<HTMLButtonElement>('kbFbCreate')?.addEventListener('click', () => {
+    cancelMatch();
+    createRoom();
+  });
+  el<HTMLButtonElement>('kbFbCancel')?.addEventListener('click', cancelMatch);
   el<HTMLButtonElement>('kbCreateBtn')?.addEventListener('click', createRoom);
   el<HTMLButtonElement>('kbJoinBtn')?.addEventListener('click', joinRoom);
 

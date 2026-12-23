@@ -1537,7 +1537,11 @@
     "board_empty": "今天榜单还没有人——来做第一个吧。",
     "foot_duel": "对战",
     "foot_scoring": "计分",
-    "foot_quizzes": "题库"
+    "foot_quizzes": "题库",
+    "countdown": "换题倒计时",
+    "signup_title": "保存连胜与段位",
+    "signup_desc": "登录即可跨设备保留连胜与段位。",
+    "signup_btn": "登录"
   },
   "lobby_ui": {
     "kicker": "挑战",
@@ -1564,7 +1568,11 @@
     "network_error": "网络错误",
     "retry_hint": "，请重试。",
     "tag_friend": "约好友对战",
-    "tag_practice": "热身"
+    "tag_practice": "热身",
+    "fb_hint": "暂时没有对手？选一个直接开玩，不用空等：",
+    "fb_ai": "立刻打 AI",
+    "fb_create": "好友约战",
+    "fb_cancel": "取消匹配"
   },
   "howto": {
     "back": "← 返回首页",
@@ -1659,5 +1667,19 @@
     "btn_duel": "来一场实时对决",
     "btn_daily": "今日挑战",
     "foot_daily": "每日挑战"
+  },
+  "play": {
+    "nav_board": "排行榜",
+    "title": "选一种对决",
+    "sub": "三种玩法，点一张卡一步开打。",
+    "daily_t": "每日挑战",
+    "daily_d": "10 题、只有一次机会、全球同题，服务端判分带连胜——每日 00:00 UTC 换新题。",
+    "friend_t": "和朋友打",
+    "friend_d": "创建对局，拿到 6 位房码发给朋友即可开打，免登录。",
+    "ai_d": "10 题、每题 15 秒，与 AI 对手对战，随时练手。",
+    "eta": "约 90 秒",
+    "note": "免登录、免安装、对局中无广告。10 题，15 秒一题。",
+    "daily_done": "今日已玩",
+    "daily_new": "今日新题"
   }
 }

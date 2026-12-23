@@ -93,6 +93,21 @@
   text-align:center;font-size:13.5px;font-weight:700;color:var(--orange-deep);
   margin:12px auto 0;max-width:36ch;min-height:18px;
 }
+/* W2-3：匹配兜底三选一（随时可改选，绝不空等） */
+.kb-match-fallback{
+  margin:14px auto 0;max-width:560px;text-align:center;
+  border:1px dashed var(--line);border-radius:14px;padding:12px 14px;background:var(--card);
+}
+.kb-match-fallback-h{display:block;font-size:12.5px;font-weight:700;color:var(--ink-2);margin-bottom:10px}
+.kb-match-fallback-acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.kb-fb-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  font:inherit;font-size:12.5px;font-weight:700;text-decoration:none;
+  padding:7px 14px;border-radius:999px;border:1px solid var(--md-brand);
+  background:var(--md-brand);color:var(--md-on-brand);cursor:pointer;
+}
+.kb-fb-btn:hover{filter:brightness(1.06)}
+.kb-fb-btn.is-ghost{background:transparent;color:var(--orange-deep)}
 
 /* ── 面板与标题 ── */
 .kb-panel{

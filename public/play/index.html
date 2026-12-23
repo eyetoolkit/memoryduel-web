@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-site="memory">
+<head>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:93,fallback:"en"};</script>
+<script src="/i18n/i18n.js?v=84"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#F4F5F9">
+<script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#12131F');}}catch(e){}})();</script>
+<title>Play — MemoryDuel</title>
+<meta name="description" content="Start a 90-second knowledge duel on MemoryDuel: daily challenge, duel a friend, or AI practice. Ten questions, no login needed.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.memoryduel.com/play/">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="stylesheet" href="/shared/tokens.css?v=v3">
+<link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+<link rel="stylesheet" href="/shared/align.css?v=1">
+<style>
+/* W2-2 合并大厅：3 张卡一步直达题面，走 tokens.css 中立色，暗色自动跟随 */
+body{margin:0;background:var(--bg,#F4F5F9);color:var(--text,#0f172a);font-family:var(--ui,system-ui,sans-serif)}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+.nav{display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:1px solid var(--border,#e2e8f0)}
+.nav a{color:inherit;text-decoration:none;font-weight:700}
+.nav .spacer{flex:1}
+h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
+.sub{color:var(--text-muted,#64748b);margin:0 0 24px;font-size:14px}
+.cards{display:grid;gap:14px}
+.card{display:block;background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:16px;
+  padding:20px 22px;text-decoration:none;color:inherit;transition:transform .12s,border-color .12s;position:relative}
+.card:hover{transform:translateY(-2px);border-color:var(--brand,#4F46E5)}
+.card.feat{border-color:var(--brand,#4F46E5);box-shadow:0 6px 24px rgba(79,70,229,.10)}
+.card-top{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.card-ico{width:40px;height:40px;border-radius:12px;background:var(--brand-soft,rgba(79,70,229,.10));
+  display:flex;align-items:center;justify-content:center;font-size:20px;flex:0 0 auto}
+.card h2{font-size:19px;margin:0;font-family:var(--disp,var(--ui,sans-serif))}
+.card p{margin:0 0 12px;font-size:13.5px;color:var(--text-muted,#64748b);line-height:1.5}
+.card-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tag{font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--border,#e2e8f0);
+  color:var(--text-muted,#64748b)}
+.tag.gold{color:var(--brand,#4F46E5);background:var(--brand-soft,rgba(79,70,229,.10));border-color:transparent}
+.tag.state{color:#b45309;background:rgba(245,158,11,.12);border-color:transparent}
+.arrow{position:absolute;right:20px;top:22px;font-size:18px;color:var(--brand,#4F46E5)}
+.note{margin-top:20px;font-size:12px;color:var(--text-muted,#64748b);line-height:1.6}
+@media(max-width:480px){.card{padding:16px 18px}.arrow{right:16px;top:18px}}
+</style>
+</head>
+<body>
+<header class="nav"><a href="/">MemoryDuel</a><span class="spacer"></span><a href="/leaderboard/" data-i18n="play.nav_board">Leaderboard</a></header>
+<main class="wrap">
+  <h1 data-i18n="play.title">Choose your duel</h1>
+  <p class="sub" data-i18n="play.sub">Three ways to play. Tap a card and start in one step.</p>
+  <div class="cards">
+    <!-- 01 · 每日挑战：今日已玩/未玩状态由 /api/md/kdaily/today 只读探测 -->
+    <a class="card feat" id="playDaily" href="/daily/">
+      <span class="arrow" aria-hidden="true">&rarr;</span>
+      <div class="card-top"><span class="card-ico" aria-hidden="true">📅</span><h2 data-i18n="play.daily_t">Daily challenge</h2></div>
+      <p data-i18n="play.daily_d">Ten questions, one attempt, the same set for everyone. Server-scored, with a streak — new set at 00:00 UTC.</p>
+      <div class="card-meta"><span class="tag gold" data-i18n="dl.tag_daily">One a day</span><span class="tag" data-i18n="play.eta">~90 seconds</span><span class="tag state" id="playDailyState" hidden></span></div>
+    </a>
+    <!-- 02 · 和朋友打：房间码约战（异步战书 W3-1 后端就绪后升级为默认） -->
+    <a class="card" id="playFriend" href="/games/knowledge-duel/lobby/">
+      <span class="arrow" aria-hidden="true">&rarr;</span>
+      <div class="card-top"><span class="card-ico" aria-hidden="true">🏠</span><h2 data-i18n="play.friend_t">Duel a friend</h2></div>
+      <p data-i18n="play.friend_d">Create a duel, get a 6-character code and share it with a friend. No login needed.</p>
+      <div class="card-meta"><span class="tag gold" data-i18n="lobby_ui.tag_friend">Duel a friend</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
+    </a>
+    <!-- 03 · AI 陪练：诚实标「练手用」，不写「不计段位」（后端 AI 局仍更新 rating） -->
+    <a class="card" id="playAi" href="/train.html?mode=ai&amp;cat=general">
+      <span class="arrow" aria-hidden="true">&rarr;</span>
+      <div class="card-top"><span class="card-ico" aria-hidden="true">🤖</span><h2 data-i18n="home_v2.tab_ai">🤖 AI practice</h2></div>
+      <p data-i18n="play.ai_d">Ten questions, 15s each, against an AI rival. Warm up at your own pace.</p>
+      <div class="card-meta"><span class="tag" data-i18n="lobby_ui.tag_practice">Warm-up</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
+    </a>
+  </div>
+  <p class="note" data-i18n="play.note">No login, no install, no ads during duels. Ten questions, 15 seconds each.</p>
+</main>
+<script src="/shared/analytics.js?v=ph0-2" defer></script>
+<script>
+/* W2-2：只读探测今日每日挑战是否已玩，给第一张卡挂「已玩 / 未玩」状态；失败静默降级。 */
+(function(){
+  var K=function(k,fb){return (window.i18n&&typeof window.i18n.t==='function')?(window.i18n.t(k,{},null,fb)||fb):fb;};
+  var badge=document.getElementById('playDailyState');
+  if(!badge)return;
+  fetch((window.API_BASE||'')+'/api/md/session',{method:'POST',headers:{'Accept':'application/json'},body:'{}'})
+    .then(function(r){return r.json();})
+    .then(function(s){
+      var d=s&&s.data;if(!d||!d.pid)throw new Error('no session');
+      return fetch((window.API_BASE||'')+'/api/md/kdaily/today',{
+        headers:{'Accept':'application/json','X-Player-ID':d.pid,'X-Player-Token':d.token}
+      }).then(function(r){return r.json();});
+    })
+    .then(function(j){
+      var d=j&&j.data;if(!d)return;
+      badge.hidden=false;
+      badge.textContent=d.played?K('play.daily_done','Played today'):K('play.daily_new','New today');
+    })
+    .catch(function(){/* 探测失败不挡开局 */});
+})();
+</script>
+<script src="/i18n/lang-switcher.js?v=40" defer></script>
+<script type="module" src="/shared/theme.js?v=1"></script>
+</body>
+</html>

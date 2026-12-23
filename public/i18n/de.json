@@ -1537,7 +1537,11 @@
     "board_empty": "Heute ist noch niemand in der Rangliste — sei der Erste.",
     "foot_duel": "Duell",
     "foot_scoring": "Punkte",
-    "foot_quizzes": "Quiz"
+    "foot_quizzes": "Quiz",
+    "countdown": "Neue Auswahl in",
+    "signup_title": "Serie &amp; Wertung sichern",
+    "signup_desc": "Melde dich an, um Serie und Wertung geräteübergreifend zu behalten.",
+    "signup_btn": "Anmelden"
   },
   "lobby_ui": {
     "kicker": "Herausforderung",
@@ -1564,7 +1568,11 @@
     "network_error": "Netzwerkfehler",
     "retry_hint": ". Bitte erneut versuchen.",
     "tag_friend": "Gegen Freund spielen",
-    "tag_practice": "Aufwärmen"
+    "tag_practice": "Aufwärmen",
+    "fb_hint": "Noch kein Gegner? Wähle eine Option — ohne Warten:",
+    "fb_ai": "Jetzt gegen KI",
+    "fb_create": "Freund herausfordern",
+    "fb_cancel": "Suche abbrechen"
   },
   "howto": {
     "back": "← Zurück zur Startseite",
@@ -1659,5 +1667,19 @@
     "btn_duel": "Live-Duell spielen",
     "btn_daily": "Heutige Challenge",
     "foot_daily": "Tages-Challenge"
+  },
+  "play": {
+    "nav_board": "Rangliste",
+    "title": "Wähle dein Duell",
+    "sub": "Drei Wege zu spielen. Tippe auf eine Karte und leg direkt los.",
+    "daily_t": "Tägliche Herausforderung",
+    "daily_d": "Zehn Fragen, ein Versuch, für alle dieselbe Auswahl. Serverseitig gewertet mit Serie — neue Auswahl um 00:00 UTC.",
+    "friend_t": "Gegen einen Freund",
+    "friend_d": "Erstelle ein Duell, erhalte einen 6-stelligen Code und teile ihn mit einem Freund. Ohne Anmeldung.",
+    "ai_d": "Zehn Fragen, 15 Sekunden pro Frage, gegen einen KI-Gegner. In deinem Tempo aufwärmen.",
+    "eta": "~90 Sekunden",
+    "note": "Ohne Anmeldung, ohne Installation, keine Werbung während des Duells. Zehn Fragen, 15 Sekunden pro Frage.",
+    "daily_done": "Heute gespielt",
+    "daily_new": "Heute neu"
   }
 }
