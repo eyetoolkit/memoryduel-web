@@ -185,6 +185,8 @@ function renderCategory(cat, topics) {
   <meta property="og:description" content="${cat.desc}">
   <link rel="alternate" hreflang="en" href="${SITE}/quiz/${cat.id}/">
   <link rel="alternate" hreflang="x-default" href="${SITE}/quiz/${cat.id}/">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/sora-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/space-grotesk-latin-700.woff2" crossorigin>
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
   <link rel="stylesheet" href="/quiz/quiz.css?v=qz4">
   <script type="application/ld+json">${JSON.stringify(jsonld)}</script>

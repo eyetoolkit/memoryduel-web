@@ -290,6 +290,8 @@ function render(src, lang, available, localizedSet) {
   <meta name="twitter:description" content="${esc(src.desc)}">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
 ${alternates}
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/sora-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/space-grotesk-latin-700.woff2" crossorigin>
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
   <link rel="stylesheet" href="/quiz/quiz.css?v=qz4">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ldGraph })}</script>

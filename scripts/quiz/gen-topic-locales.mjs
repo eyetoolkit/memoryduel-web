@@ -162,6 +162,8 @@ ${faq.map(([q, a]) => `      <dt>${esc(q)}</dt>\n      <dd>${esc(a)}</dd>`).join
   <meta name="twitter:description" content="${esc(desc)}">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
 ${alternates}
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/sora-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/space-grotesk-latin-700.woff2" crossorigin>
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
   <link rel="stylesheet" href="/quiz/quiz.css?v=qz4">
   <script type="application/ld+json">${JSON.stringify(ld)}</script>

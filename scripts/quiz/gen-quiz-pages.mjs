@@ -357,6 +357,8 @@ function renderPage(t, qs, rel, copy) {
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <link rel="alternate" hreflang="en" href="${url}">
   <link rel="alternate" hreflang="x-default" href="${url}">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/sora-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/space-grotesk-latin-700.woff2" crossorigin>
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
   <link rel="stylesheet" href="/quiz/quiz.css?v=qz4">
   <script type="application/ld+json">${JSON.stringify(ld)}</script>
