@@ -380,6 +380,7 @@ ${relItems}
 
 <script type="application/json" id="qz-data">${dataJson}</script>
 <script src="/quiz/quiz.js?v=qz2" defer></script>
+<script type="module" src="/quiz/topic-cta.mjs?v=1"></script>
 </body>
 </html>
 `;
