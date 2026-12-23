@@ -1681,5 +1681,31 @@
     "note": "登録不要・インストール不要・対戦中広告なし。10 問、各 15 秒。",
     "daily_done": "本日プレイ済み",
     "daily_new": "本日の新問題"
+  },
+  "challenge": {
+    "title": "ナレッジ対決",
+    "sub": "同じ10問・各15秒・ログイン不要",
+    "accept": "挑戦を受ける →",
+    "create": "挑戦状を送る",
+    "start": "10問の対決を始める",
+    "creator": "発起人",
+    "board": "ランキング",
+    "players": "{n}人が参加",
+    "your_score": "あなたのスコア",
+    "creator_score": "相手のスコア",
+    "win": "勝ち！",
+    "lose": "発起人の勝ち",
+    "tie": "引き分け",
+    "share_text": "結果をコピー",
+    "share_card": "カードを保存",
+    "share_done": "コピーしました",
+    "time": "{s}秒",
+    "loading": "読み込み中…",
+    "submitting": "送信中…",
+    "expired": "この挑戦状は期限切れです",
+    "net_err": "通信エラー、再試行してください",
+    "replayed": "この挑戦状は回答済みです",
+    "back": "← 結果に戻る",
+    "home": "MemoryDuel"
   }
 }

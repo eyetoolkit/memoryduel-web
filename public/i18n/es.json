@@ -1681,5 +1681,31 @@
     "note": "Sin registro, sin instalación, sin anuncios durante los duelos. Diez preguntas, 15 segundos cada una.",
     "daily_done": "Jugado hoy",
     "daily_new": "Nuevo hoy"
+  },
+  "challenge": {
+    "title": "Duelo de Conocimientos",
+    "sub": "Las mismas 10 preguntas, 15s cada una · Sin registro",
+    "accept": "Aceptar el reto →",
+    "create": "Enviar un reto",
+    "start": "Empezar el duelo de 10 preguntas",
+    "creator": "Creador",
+    "board": "Clasificación",
+    "players": "{n} jugadores",
+    "your_score": "Tu puntuación",
+    "creator_score": "Puntuación del reto",
+    "win": "¡Ganas!",
+    "lose": "Gana el creador",
+    "tie": "Empate",
+    "share_text": "Copiar resultado",
+    "share_card": "Descargar tarjeta",
+    "share_done": "¡Copiado!",
+    "time": "{s}s",
+    "loading": "Cargando…",
+    "submitting": "Enviando…",
+    "expired": "Este reto ha caducado",
+    "net_err": "Error de red, inténtalo de nuevo",
+    "replayed": "Ya respondiste este reto",
+    "back": "← Volver al informe",
+    "home": "MemoryDuel"
   }
 }

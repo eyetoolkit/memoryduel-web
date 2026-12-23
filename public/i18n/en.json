@@ -1681,5 +1681,31 @@
     "note": "No login, no install, no ads during duels. Ten questions, 15 seconds each.",
     "daily_done": "Played today",
     "daily_new": "New today"
+  },
+  "challenge": {
+    "title": "Knowledge Battle",
+    "sub": "Same 10 questions, 15s each · No login required",
+    "accept": "Accept the challenge →",
+    "create": "Send a challenge",
+    "start": "Start the 10-question duel",
+    "creator": "Creator",
+    "board": "Leaderboard",
+    "players": "{n} players",
+    "your_score": "Your score",
+    "creator_score": "Challenge score",
+    "win": "You win!",
+    "lose": "Creator wins",
+    "tie": "It’s a tie",
+    "share_text": "Copy result",
+    "share_card": "Download card",
+    "share_done": "Copied!",
+    "time": "{s}s",
+    "loading": "Loading…",
+    "submitting": "Submitting…",
+    "expired": "This challenge has expired",
+    "net_err": "Network error, please retry",
+    "replayed": "You already played this challenge",
+    "back": "← Back to report",
+    "home": "MemoryDuel"
   }
 }

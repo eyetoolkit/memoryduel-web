@@ -494,6 +494,12 @@ function bindShare(n: number, total: number, pct: number): void {
       : T('bd.share_copy_failed', undefined, 'Copy failed — please select and copy manually.'));
   });
 
+  /* W3-4：完局后「发起战书」→ 固化 10 题并跳 /r/<id> 公开战报页 */
+  $('bd-challenge')?.addEventListener('click', () => {
+    const ch = (window as any).MD_CHALLENGE;
+    if (ch && typeof ch.createChallengeAndGo === 'function') ch.createChallengeAndGo({ lang: document.documentElement.lang || 'en' });
+  });
+
   $('bd-share-card')?.addEventListener('click', async () => {
     const sc = (window as any).ShareCard;
     const cv = document.createElement('canvas');

@@ -1681,5 +1681,31 @@
     "note": "免登录、免安装、对局中无广告。10 题，15 秒一题。",
     "daily_done": "今日已玩",
     "daily_new": "今日新题"
+  },
+  "challenge": {
+    "title": "知识战书",
+    "sub": "同一套 10 题 · 每题 15 秒 · 免登录",
+    "accept": "接受挑战 →",
+    "create": "发起战书",
+    "start": "开始 10 题对决",
+    "creator": "发起人",
+    "board": "战报榜",
+    "players": "{n} 人已参与",
+    "your_score": "你的得分",
+    "creator_score": "挑战基准分",
+    "win": "你赢了！",
+    "lose": "发起人获胜",
+    "tie": "打平",
+    "share_text": "复制战绩",
+    "share_card": "下载战绩卡",
+    "share_done": "已复制！",
+    "time": "{s}秒",
+    "loading": "加载中…",
+    "submitting": "提交中…",
+    "expired": "战书已过期",
+    "net_err": "网络异常，请重试",
+    "replayed": "你已交过这份战书",
+    "back": "← 返回战报",
+    "home": "MemoryDuel"
   }
 }

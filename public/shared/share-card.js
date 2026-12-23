@@ -282,6 +282,17 @@ function drawBadge(ctx, x, y, badge, opts) {
   return w;
 }
 
+/* ─── 工具:归一化 10 格成绩卡（W3-3 异步战书）───
+   card.grid = [true,false,...]（逐题对错），card.gridText = '8/10'。
+   仅在传入 grid 时启用，存量调用方零改动。 */
+function normalizeGrid(card) {
+  if (!card || !Array.isArray(card.grid) || !card.grid.length) return null;
+  const cells = card.grid.slice(0, 10).map((v) => !!v);
+  while (cells.length < 10) cells.push(false);
+  const text = typeof card.gridText === 'string' ? card.gridText.trim() : '';
+  return { cells, text };
+}
+
 /* ─── 工具:绘制游戏图标(简易,左侧 logo 区)─── */
 function drawGameIcon(ctx, x, y, game, iconOverride) {
   const size = 80;
@@ -339,6 +350,34 @@ function drawMeta(ctx, x, y, lines, align) {
     ctx.fillText(lines[i], x, y + i * lineHeight);
   }
   ctx.textAlign = 'left';
+}
+
+/* ─── 工具:绘制 10 格成绩条（W3-3）─── */
+function drawGrid(ctx, card, topY) {
+  const g = normalizeGrid(card);
+  if (!g) return;
+  const cell = 34, gap = 8, n = g.cells.length;
+  const totalW = n * cell + (n - 1) * gap;
+  const x0 = (W - totalW) / 2;
+  for (let i = 0; i < n; i++) {
+    const x = x0 + i * (cell + gap);
+    ctx.fillStyle = g.cells[i] ? '#10B981' : '#EF4444';
+    roundRect(ctx, x, topY, cell, cell, 8);
+    ctx.fill();
+    ctx.font = `800 18px ${FONT_UI}`;
+    ctx.fillStyle = COLORS.white;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(g.cells[i] ? '✓' : '✕', x + cell / 2, topY + cell / 2 + 1);
+  }
+  ctx.textAlign = 'left';
+  if (g.text) {
+    ctx.font = `700 20px ${FONT_UI}`;
+    ctx.fillStyle = COLORS.textLight;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'top';
+    ctx.fillText(g.text, W / 2, topY + cell + 8);
+  }
 }
 
 function formatDuration(s, labels) {
@@ -474,10 +513,13 @@ function renderCard(canvas, card, site) {
   if (card.meta || card.metaLines) {
     const all = metaLinesOf(card);
     const metaY = subY + 26;
-    let n = Math.min(all.length, 4);
+    let n = Math.min(all.length, card.grid ? 1 : 4);
     while (n > 1 && metaY + ((n - 1) * 32 + 24) > ctaTop - 12) n--;
     drawMeta(ctx, W / 2, metaY, all.slice(0, n), 'center');
   }
+
+  /* ─── 10 格成绩条（W3-3 异步战书，仅 card.grid 时绘制）─── */
+  if (card.grid) drawGrid(ctx, card, ctaTop - 88);
 
   /* ─── 网址(白卡底部内) ───
      🔴 原先画在 H-32=598，落在白卡底边(560)之外，视觉上像「溢出」。 */
@@ -570,6 +612,7 @@ if (typeof module !== 'undefined' && module.exports) {
     renderCard, downloadCard, toDataURL, copyToClipboard, buildCardDataURL, toSVG,
     // 暴露给 Node 测试用的纯函数
     wrapText, formatDuration, drawBadge, normalizeBadge, drawGameIcon, drawMeta, roundRect,
+    normalizeGrid, drawGrid,
     labelsOf, fmtNum, DEFAULT_LABELS, FONT_UI,
     SITES, resolveSite, colorsFor, applyColors,
     COLORS, W, H,
@@ -631,7 +674,16 @@ function toSVG(card, site) {
   })()}
   <text x="600" y="300" font-size="56" font-weight="900" fill="${COLORS.text}" text-anchor="middle">${escapeXml(card.title || '')}</text>
   <text x="600" y="352" font-size="28" font-weight="500" fill="${COLORS.textLight}" text-anchor="middle">${escapeXml(card.subtitle || '')}</text>
-  <text x="600" y="420" font-size="24" font-weight="500" fill="${COLORS.textLight}" text-anchor="middle">${escapeXml(metaText)}</text>
+  ${(() => {
+    // W3-3：10 格成绩条（与 canvas 路径共用 normalizeGrid，PNG/SVG 一致）
+    const g = normalizeGrid(card);
+    if (!g) return `<text x="600" y="420" font-size="24" font-weight="500" fill="${COLORS.textLight}" text-anchor="middle">${escapeXml(metaText)}</text>`;
+    const cell = 34, gap = 8, n = g.cells.length, totalW = n * cell + (n - 1) * gap, x0 = (1200 - totalW) / 2;
+    const y = 372;
+    const rects = g.cells.map((ok, i) => `<rect x="${x0 + i * (cell + gap)}" y="${y}" width="${cell}" height="${cell}" rx="8" fill="${ok ? '#10B981' : '#EF4444'}"/>` +
+      `<text x="${x0 + i * (cell + gap) + cell / 2}" y="${y + cell / 2 + 7}" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">${ok ? '✓' : '✕'}</text>`).join('');
+    return rects + (g.text ? `<text x="600" y="${y + cell + 28}" font-size="20" font-weight="700" fill="${COLORS.textLight}" text-anchor="middle">${escapeXml(g.text)}</text>` : '');
+  })()}
   <text x="600" y="540" font-size="20" font-weight="500" fill="${COLORS.textLight}" text-anchor="middle">${escapeXml(card.url || S.host)}</text>
 </svg>`;
 }

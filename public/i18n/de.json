@@ -1681,5 +1681,31 @@
     "note": "Ohne Anmeldung, ohne Installation, keine Werbung während des Duells. Zehn Fragen, 15 Sekunden pro Frage.",
     "daily_done": "Heute gespielt",
     "daily_new": "Heute neu"
+  },
+  "challenge": {
+    "title": "Wissensduell",
+    "sub": "Dieselben 10 Fragen, 15s pro Frage · Ohne Anmeldung",
+    "accept": "Herausforderung annehmen →",
+    "create": "Herausforderung senden",
+    "start": "10-Fragen-Duell starten",
+    "creator": "Ersteller",
+    "board": "Rangliste",
+    "players": "{n} Spieler",
+    "your_score": "Dein Punktestand",
+    "creator_score": "Punktestand der Herausforderung",
+    "win": "Du gewinnst!",
+    "lose": "Ersteller gewinnt",
+    "tie": "Unentschieden",
+    "share_text": "Ergebnis kopieren",
+    "share_card": "Karte herunterladen",
+    "share_done": "Kopiert!",
+    "time": "{s}s",
+    "loading": "Lädt…",
+    "submitting": "Wird gesendet…",
+    "expired": "Diese Herausforderung ist abgelaufen",
+    "net_err": "Netzwerkfehler, bitte erneut versuchen",
+    "replayed": "Du hast diese Herausforderung bereits beantwortet",
+    "back": "← Zurück zum Bericht",
+    "home": "MemoryDuel"
   }
 }

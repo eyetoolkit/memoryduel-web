@@ -1,0 +1,94 @@
+/* ═══════════════════════════════════════════════════════════════
+   MemoryDuel · 异步战书 /r/<id> 战报落地页样式（W3–4）
+   由 Worker SSR 壳引入；沿用 tokens.css 品牌变量与 ui-kit.css 卡片风格。
+   ═══════════════════════════════════════════════════════════════ */
+body[data-challenge-id] {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 18px 64px;
+  color: var(--text, #111827);
+  font-family: var(--ui, system-ui, -apple-system, "PingFang SC", sans-serif);
+  background: var(--bg, #F9FAFB);
+}
+body[data-challenge-id] > h1,
+body[data-challenge-id] > p {
+  display: none; /* SSR 静态首屏仅供爬虫；浏览器由 #chRoot 接管 */
+}
+body[data-challenge-id].ch-nojs > h1,
+body[data-challenge-id].ch-nojs > p {
+  display: block; /* 脚本未加载时的优雅降级 */
+}
+.ch-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+.ch-brand {
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--brand-600, #4F46E5);
+  text-decoration: none;
+}
+.ch-card {
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #E5E7EB);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(17, 24, 39, .05);
+  margin-bottom: 16px;
+}
+.ch-h1 { font-size: 26px; font-weight: 800; margin: 0 0 8px; }
+.ch-sub { color: var(--text-muted, #6B7280); font-size: 15px; margin: 0 0 18px; line-height: 1.6; }
+.ch-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border-radius: 999px;
+  background: color-mix(in srgb, var(--brand-600, #4F46E5) 10%, #fff);
+  color: var(--brand-600, #4F46E5); font-size: 13px; font-weight: 700;
+  margin: 0 6px 12px 0;
+}
+.ch-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  border: 0; border-radius: 12px; padding: 13px 22px;
+  font: 700 15px var(--ui, system-ui, sans-serif);
+  background: var(--brand-600, #4F46E5); color: #fff;
+  cursor: pointer; text-decoration: none;
+}
+.ch-btn:hover { filter: brightness(1.06); }
+.ch-btn:disabled { opacity: .55; cursor: not-allowed; }
+.ch-btn.secondary {
+  background: transparent; color: var(--brand-600, #4F46E5);
+  border: 1px solid var(--border, #E5E7EB);
+}
+.ch-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.ch-progress { height: 6px; border-radius: 999px; background: var(--border, #E5E7EB); overflow: hidden; margin: 14px 0 20px; }
+.ch-progress > i { display: block; height: 100%; background: var(--brand-600, #4F46E5); transition: width .2s; }
+.ch-timer { font-variant-numeric: tabular-nums; font-weight: 800; color: var(--brand-600, #4F46E5); }
+.ch-q { font-size: 20px; font-weight: 700; margin: 0 0 18px; line-height: 1.5; }
+.ch-opts { display: grid; gap: 10px; }
+.ch-opt {
+  text-align: left; padding: 14px 16px; border-radius: 12px;
+  border: 1px solid var(--border, #E5E7EB); background: var(--surface, #fff);
+  font: 500 15px var(--ui, system-ui, sans-serif); color: inherit; cursor: pointer;
+}
+.ch-opt:hover { border-color: var(--brand-600, #4F46E5); background: color-mix(in srgb, var(--brand-600, #4F46E5) 5%, #fff); }
+.ch-grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 5px; margin: 16px 0; }
+.ch-cell {
+  aspect-ratio: 1; border-radius: 6px; display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 800; background: #F3F4F6; color: #9CA3AF;
+}
+.ch-cell.ok { background: #10B981; color: #fff; }
+.ch-cell.no { background: #EF4444; color: #fff; }
+.ch-versus {
+  display: flex; gap: 18px; align-items: center; justify-content: space-between;
+  padding: 16px; border-radius: 14px; background: color-mix(in srgb, var(--brand-600, #4F46E5) 7%, #fff);
+  margin: 16px 0;
+}
+.ch-vs-score { font-size: 30px; font-weight: 900; }
+.ch-vs-label { font-size: 12px; color: var(--text-muted, #6B7280); }
+.ch-board { width: 100%; border-collapse: collapse; font-size: 14px; }
+.ch-board th, .ch-board td { padding: 9px 10px; border-bottom: 1px solid var(--border, #E5E7EB); text-align: left; }
+.ch-board th { color: var(--text-muted, #6B7280); font-weight: 600; font-size: 12px; }
+.ch-board tr.me { background: color-mix(in srgb, var(--brand-600, #4F46E5) 8%, #fff); font-weight: 700; }
+.ch-err { color: #DC2626; font-size: 14px; margin-top: 12px; }
+.ch-foot { text-align: center; color: var(--text-muted, #6B7280); font-size: 12px; margin-top: 24px; }

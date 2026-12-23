@@ -3,7 +3,7 @@
 <head>
 <!-- md-theme:early -->
 <script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
-<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:93,fallback:"en"};</script>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:94,fallback:"en"};</script>
 <script>
   /* QW-1: knowledge-duel entry (from=kd) switches branding; canonical unchanged */
   (function(){
@@ -110,6 +110,7 @@
       <button class="bd-btn-prim" id="bd-replay" type="button" data-i18n="bd.play_again">Play again</button>
       <button class="bd-btn-ghost" id="bd-share-copy" type="button" data-i18n="bd.share_copy">Copy result & challenge link</button>
       <button class="bd-btn-ghost" id="bd-share-card" type="button" data-i18n="bd.share_card">Save result card</button>
+      <button class="bd-btn-ghost" id="bd-challenge" type="button" data-i18n="challenge.create">Send a challenge</button>
       <a class="bd-btn-ghost" href="/" data-i18n="bd.home">Return home</a>
     </div>
     <p class="bd-share-tip" id="bd-share-tip" role="status" aria-live="polite" hidden></p>
@@ -123,8 +124,9 @@
      battle.ts 只在 finish() 用 window.CategoryTiers，即使顺序反了也只是跳过段位，不会报错。 -->
 <script type="module" src="/js/category-tiers.mjs?v=1"></script>
 <!-- W0-5：复用三站共享分享卡引擎（普通 script 先于 module） -->
-<script src="/shared/share-card.js?v=2"></script>
+<script src="/shared/share-card.js?v=3"></script>
 <script type="module" src="/js/funnel-track.mjs?v=1"></script>
+<script type="module" src="/js/challenge-report.mjs?v=1"></script>
 <script type="module" src="/src/pages/battle.ts"></script>
 <!-- md-theme:module -->
 <script type="module" src="/shared/theme.js?v=1"></script>
