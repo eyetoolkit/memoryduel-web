@@ -23,7 +23,7 @@ const FUNNEL = read('public/js/home-funnel.mjs');
 test('W2-1: 首页含隐藏的真实计数容器与漏斗模块', () => {
   assert.ok(/<p class="ar-games-today" id="arGamesToday" hidden/.test(HOME),
     '#arGamesToday 必须默认 hidden（冷启动 0 时不留空态）');
-  assert.ok(HOME.includes('/js/home-funnel.mjs?v=1'), '首页未加载漏斗埋点模块');
+  assert.ok(/\/js\/home-funnel\.mjs\?v=\d+/.test(HOME), '首页未加载漏斗埋点模块');
   assert.ok(/id="startAiBtn"[^>]*data-track="start_duel"[^>]*data-entry="home_hero_ai"/.test(HOME),
     '主 CTA 缺少 start_duel 入口标记');
 });

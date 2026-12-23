@@ -51,21 +51,21 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
   <p class="sub" data-i18n="play.sub">Three ways to play. Tap a card and start in one step.</p>
   <div class="cards">
     <!-- 01 · 每日挑战：今日已玩/未玩状态由 /api/md/kdaily/today 只读探测 -->
-    <a class="card feat" id="playDaily" href="/daily/">
+    <a class="card feat" id="playDaily" href="/daily/" data-track="start_duel" data-entry="play_daily" data-mode="daily">
       <span class="arrow" aria-hidden="true">&rarr;</span>
       <div class="card-top"><span class="card-ico" aria-hidden="true">📅</span><h2 data-i18n="play.daily_t">Daily challenge</h2></div>
       <p data-i18n="play.daily_d">Ten questions, one attempt, the same set for everyone. Server-scored, with a streak — new set at 00:00 UTC.</p>
       <div class="card-meta"><span class="tag gold" data-i18n="dl.tag_daily">One a day</span><span class="tag" data-i18n="play.eta">~90 seconds</span><span class="tag state" id="playDailyState" hidden></span></div>
     </a>
     <!-- 02 · 和朋友打：房间码约战（异步战书 W3-1 后端就绪后升级为默认） -->
-    <a class="card" id="playFriend" href="/games/knowledge-duel/lobby/">
+    <a class="card" id="playFriend" href="/games/knowledge-duel/lobby/" data-track="start_duel" data-entry="play_friend" data-mode="create">
       <span class="arrow" aria-hidden="true">&rarr;</span>
       <div class="card-top"><span class="card-ico" aria-hidden="true">🏠</span><h2 data-i18n="play.friend_t">Duel a friend</h2></div>
       <p data-i18n="play.friend_d">Create a duel, get a 6-character code and share it with a friend. No login needed.</p>
       <div class="card-meta"><span class="tag gold" data-i18n="lobby_ui.tag_friend">Duel a friend</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
     </a>
     <!-- 03 · AI 陪练：诚实标「练手用」，不写「不计段位」（后端 AI 局仍更新 rating） -->
-    <a class="card" id="playAi" href="/train.html?mode=ai&amp;cat=general">
+    <a class="card" id="playAi" href="/train.html?mode=ai&amp;cat=general" data-track="start_duel" data-entry="play_ai" data-mode="ai">
       <span class="arrow" aria-hidden="true">&rarr;</span>
       <div class="card-top"><span class="card-ico" aria-hidden="true">🤖</span><h2 data-i18n="home_v2.tab_ai">🤖 AI practice</h2></div>
       <p data-i18n="play.ai_d">Ten questions, 15s each, against an AI rival. Warm up at your own pace.</p>
@@ -99,5 +99,6 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
 </script>
 <script src="/i18n/lang-switcher.js?v=40" defer></script>
 <script type="module" src="/shared/theme.js?v=1"></script>
+<script type="module" src="/js/home-funnel.mjs?v=2"></script>
 </body>
 </html>

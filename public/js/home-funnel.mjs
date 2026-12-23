@@ -1,22 +1,26 @@
 /* ═══════════════════════════════════════════════════════════════
-   MemoryDuel 首页漏斗埋点（W2-1，2026-12-23）
+   MemoryDuel 首页/开局漏斗埋点 + UTM 归因（W2-1 + W1-6，2026-12-23）
    ---------------------------------------------------------------------------
-   只做两件事，全部复用既有 POST /api/md/track（写 D1 events 表）：
-     1. visit       —— 首页加载一次，带 lang / path / ref / UTM
-     2. start_duel  —— 任意 [data-track="start_duel"] 首页 CTA 点击，
-                       带 entry / mode + 同一份来源维度
-   这样「主 CTA 点击率」= start_duel(entry=home_hero_ai) / visit，
-   可按语言与 UTM 渠道拆分（对接 W1-1 埋点 schema / W1-6 UTM 规范）。
+   全站入口共用（首页 / /play/ / /daily/），只走既有 POST /api/md/track：
+     1. visit       —— 页面加载一次，带 lang / path / ref / UTM
+     2. start_duel  —— 任意 [data-track="start_duel"] CTA 点击，带 entry / mode / UTM
+   UTM 规范对齐 v2 方案 §6.4 / §8 与 scripts/utm-link.mjs：
+     utm_source / utm_medium / utm_campaign（+ 可选 utm_content），
+     首次落地写入 sessionStorage（首触归因、关标签页即失效），
+     站内跳转到开局/每日页时沿用同一来源，串起「渠道 → 开局 → 完局」漏斗。
+     window.MD_UTM = { get, build, clear } 供其它页面脚本复用。
 
    🔴 三条红线（沿用 daily-teaser.mjs / search.js 的教训）：
-     1. 绝不在首页调 POST /api/md/session —— 首页流量最大，建会话会打爆
-        RL_LIMIT_SESSION_NEW=5/分钟，直接导致全网「建房失败」；
+     1. 绝不在首页调 POST /api/md/session —— 会打爆 RL_LIMIT_SESSION_NEW=5/分钟；
      2. 绝不阻塞跳转 —— sendBeacon / keepalive fetch，fire-and-forget；
      3. 任何异常都吞掉 —— 装饰性埋点，挂了不能影响 hero 与开局。
    ═══════════════════════════════════════════════════════════════ */
 
 (function initHomeFunnel() {
   const URL_TRACK = (window.API_BASE || '') + '/api/md/track';
+  const STORE_KEY = 'md_utm';
+  const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+  const FIELD_RE = /^[a-z0-9_-]{1,40}$/;
 
   function getLang() {
     try {
@@ -25,15 +29,46 @@
     return String(document.documentElement.lang || 'en').slice(0, 8);
   }
 
-  const qs = new URLSearchParams(location.search);
-  const base = { lang: getLang(), path: location.pathname };
-  for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) {
-    const v = qs.get(k);
-    if (v) base[k] = v.slice(0, 80);
+  function readUrlUtm() {
+    const qs = new URLSearchParams(location.search);
+    const out = {};
+    for (const k of UTM_KEYS) {
+      const v = qs.get(k);
+      if (v && FIELD_RE.test(v)) out[k] = v;
+    }
+    return out;
   }
+
+  /* 首触归因：本标签页已有来源则保留，不因站内跳转/二次点击覆盖 */
+  function getUtm() {
+    let saved = null;
+    try { saved = JSON.parse(sessionStorage.getItem(STORE_KEY) || 'null'); } catch (e) { /* ignore */ }
+    if (saved && typeof saved === 'object' && saved.utm_source) return saved;
+    const fromUrl = readUrlUtm();
+    if (fromUrl.utm_source) {
+      try { sessionStorage.setItem(STORE_KEY, JSON.stringify(fromUrl)); } catch (e) { /* ignore */ }
+      return fromUrl;
+    }
+    return {};
+  }
+
+  const utm = getUtm();
+  const base = Object.assign({ lang: getLang(), path: location.pathname }, utm);
   try {
     if (document.referrer) base.ref = new URL(document.referrer).host.slice(0, 80);
   } catch (e) { /* ignore */ }
+
+  /* 供站内其它脚本把已归因 UTM 透传到开局/分享链接 */
+  window.MD_UTM = {
+    get: getUtm,
+    build: function (path) {
+      const u = new URL(path || '/play/', location.href);
+      const cur = getUtm();
+      for (const k of UTM_KEYS) if (cur[k]) u.searchParams.set(k, cur[k]);
+      return u.pathname + u.search + u.hash;
+    },
+    clear: function () { try { sessionStorage.removeItem(STORE_KEY); } catch (e) { /* ignore */ } },
+  };
 
   function beacon(event, extra) {
     try {
@@ -72,7 +107,7 @@
     const a = t && t.closest ? t.closest('[data-track="start_duel"]') : null;
     if (!a) return;
     beacon('start_duel', {
-      entry: a.dataset.entry || 'home_unknown',
+      entry: a.dataset.entry || 'unknown',
       mode: a.dataset.mode || '',
     });
   }, true);
