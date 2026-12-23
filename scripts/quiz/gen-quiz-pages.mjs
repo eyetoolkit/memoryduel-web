@@ -358,7 +358,7 @@ function renderPage(t, qs, rel, copy) {
   <link rel="alternate" hreflang="en" href="${url}">
   <link rel="alternate" hreflang="x-default" href="${url}">
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
-  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz4">
   <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">
@@ -488,7 +488,7 @@ ${items.map((t) => `      <li><a href="/quiz/${t.slug}/"><span data-quiz-label="
   <meta property="og:image" content="${SITE}/og-default.jpg">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
-  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz4">
   <link rel="stylesheet" href="/css/search.css?v=se1">
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">

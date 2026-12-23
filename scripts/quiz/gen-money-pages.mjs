@@ -240,7 +240,7 @@ function render(spec, qs) {
   <link rel="alternate" hreflang="en" href="${url}">
   <link rel="alternate" hreflang="x-default" href="${url}">
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
-  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz4">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ldGraph })}</script>
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">

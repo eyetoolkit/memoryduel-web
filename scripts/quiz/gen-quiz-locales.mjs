@@ -291,7 +291,7 @@ function render(src, lang, available, localizedSet) {
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
 ${alternates}
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
-  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz4">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ldGraph })}</script>
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">

@@ -163,7 +163,7 @@ ${faq.map(([q, a]) => `      <dt>${esc(q)}</dt>\n      <dd>${esc(a)}</dd>`).join
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
 ${alternates}
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
-  <link rel="stylesheet" href="/quiz/quiz.css?v=qz3">
+  <link rel="stylesheet" href="/quiz/quiz.css?v=qz4">
   <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
   <link rel="stylesheet" href="/css/consent-md.css?v=md1">

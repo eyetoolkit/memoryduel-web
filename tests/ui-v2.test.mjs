@@ -112,13 +112,13 @@ test('ui-v3: 全部页面恰好 1 次 tokens?v=v3 + 1 次 ui-kit?v=v1，且顺�
   assert.deepEqual(bad, [], `页面引用异常：\n${bad.slice(0, 12).join('\n')}`);
 });
 
-test('ui-v3: quiz.css 版本统一 qz3，4 个题库生成器模板输出新引用', () => {
+test('ui-v3: quiz.css 版本统一 qz4，4 个题库生成器模板输出新引用', () => {
   const files = htmlFiles();
   const quizPages = files.filter((f) => /quiz\.css\?v=/.test(read(f)));
   assert.ok(quizPages.length >= 200, `引用 quiz.css 的页面只有 ${quizPages.length} 个`);
   const qz = new Set();
   for (const f of quizPages) for (const m of read(f).matchAll(/quiz\.css\?v=([a-z0-9]+)/g)) qz.add(m[1]);
-  assert.deepEqual([...qz], ['qz3'], `quiz.css 版本不统一：${[...qz].join(', ')}`);
+  assert.deepEqual([...qz], ['qz4'], `quiz.css 版本不统一：${[...qz].join(', ')}`);
 
   const gens = [
     'scripts/quiz/gen-quiz-pages.mjs',

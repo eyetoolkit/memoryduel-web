@@ -661,3 +661,10 @@ html[data-theme="dark"] .qz-sample {
 html[data-theme="dark"] .qz-prose strong,
 html[data-theme="dark"] .qz-faq-item h3,
 html[data-theme="dark"] .qz-sample strong { color: var(--text, #e7e9f5); }
+
+/* 2026-12-23 P2-4: reserve the initial quiz height so the deferred render()
+   does not push the answer key down (CLS 0.21–0.31 observed on mobile).
+   User-initiated answer expansion happens within 500ms of input and is
+   excluded from CLS by spec. */
+#qz-app { min-height: 360px; }
+@media (max-width: 560px) { #qz-app { min-height: 440px; } }
