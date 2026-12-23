@@ -1541,7 +1541,8 @@
     "countdown": "次回出題まで",
     "signup_title": "連続記録とレートを保存",
     "signup_desc": "ログインすると端末間で連続記録とレートを引き継げます。",
-    "signup_btn": "ログイン"
+    "signup_btn": "ログイン",
+    "foot_archive": "過去の回答"
   },
   "lobby_ui": {
     "kicker": "チャレンジ",

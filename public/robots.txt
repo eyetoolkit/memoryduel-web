@@ -51,3 +51,6 @@ AI: https://www.memoryduel.com/ai.txt
 
 # /quiz/ 主题题库页（2026-11-28 新增，独立 sitemap，不动主 sitemap）
 Sitemap: https://www.memoryduel.com/sitemap-quiz.xml
+
+# /daily/ 每日挑战归档页（2026-12-24 新增，独立 sitemap，不动主 sitemap）
+Sitemap: https://www.memoryduel.com/sitemap-daily.xml

@@ -1541,7 +1541,8 @@
     "countdown": "Nuevo conjunto en",
     "signup_title": "Guarda tu racha y valoración",
     "signup_desc": "Inicia sesión para conservar tu racha y valoración en todos tus dispositivos.",
-    "signup_btn": "Iniciar sesión"
+    "signup_btn": "Iniciar sesión",
+    "foot_archive": "respuestas"
   },
   "lobby_ui": {
     "kicker": "Desafío",

@@ -1541,7 +1541,8 @@
     "countdown": "New set in",
     "signup_title": "Save your streak &amp; rating",
     "signup_desc": "Sign in to keep your streak and rating across devices.",
-    "signup_btn": "Sign in"
+    "signup_btn": "Sign in",
+    "foot_archive": "past answers"
   },
   "lobby_ui": {
     "kicker": "Challenge",

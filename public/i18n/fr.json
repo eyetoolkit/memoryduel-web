@@ -1541,7 +1541,8 @@
     "countdown": "Nouveau jeu dans",
     "signup_title": "Garde ta série &amp; ton classement",
     "signup_desc": "Connecte-toi pour conserver ta série et ta valeur sur tous tes appareils.",
-    "signup_btn": "Se connecter"
+    "signup_btn": "Se connecter",
+    "foot_archive": "réponses passées"
   },
   "lobby_ui": {
     "kicker": "Défi",

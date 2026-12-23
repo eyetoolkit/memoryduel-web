@@ -1541,7 +1541,8 @@
     "countdown": "换题倒计时",
     "signup_title": "保存连胜与段位",
     "signup_desc": "登录即可跨设备保留连胜与段位。",
-    "signup_btn": "登录"
+    "signup_btn": "登录",
+    "foot_archive": "往期答案"
   },
   "lobby_ui": {
     "kicker": "挑战",

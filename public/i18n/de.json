@@ -1541,7 +1541,8 @@
     "countdown": "Neue Auswahl in",
     "signup_title": "Serie &amp; Wertung sichern",
     "signup_desc": "Melde dich an, um Serie und Wertung geräteübergreifend zu behalten.",
-    "signup_btn": "Anmelden"
+    "signup_btn": "Anmelden",
+    "foot_archive": "frühere Antworten"
   },
   "lobby_ui": {
     "kicker": "Herausforderung",

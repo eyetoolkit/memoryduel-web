@@ -66,6 +66,7 @@ if (VALIDATE) {
   const maps = [
     { file: 'sitemap.xml', path: resolve(distDir, 'sitemap.xml') },
     { file: 'sitemap-quiz.xml', path: resolve(distDir, 'sitemap-quiz.xml') },
+    { file: 'sitemap-daily.xml', path: resolve(distDir, 'sitemap-daily.xml') },
   ];
   // 这些路径由 _redirects / Worker 接管，或本来就是无文件的虚拟路由，不做产物校验。
   const SKIP = [
