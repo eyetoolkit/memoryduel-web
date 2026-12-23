@@ -118,13 +118,13 @@
     <div class="ar-hero-copy">
       <div class="ar-cta-stack">
         <!-- id=startAiBtn 复用 home.mjs bindAiStart()：一键直达 /train.html?cat=general&mode=ai -->
-        <button class="btn ar-btn-gold" id="startAiBtn" type="button" data-i18n="home_v3.cta_main">Start a duel — it's free</button>
+        <button class="btn ar-btn-gold" id="startAiBtn" type="button" data-track="start_duel" data-entry="home_hero_ai" data-mode="ai" data-i18n="home_v3.cta_main">Start a duel — it's free</button>
         <!-- 🔴 P1-13：原三模式区块的首张卡带 data-stage="live"，删区块后
              这里是首页唯一指向 /games/.../lobby/ 的游戏入口。
              scripts/filter-sitemap.mjs 靠这个标记判定「哪些游戏已上线」，
              标记丢了会把 knowledge-duel 从**生产 sitemap**里删掉
              （2026-11-24 构建门禁抓到：已移除未上线游戏: knowledge-duel）。 -->
-        <a class="ar-friend-link" href="/games/knowledge-duel/lobby/" data-stage="live" data-i18n="home_v3.cta_friend">Play a friend with a room code</a>
+        <a class="ar-friend-link" href="/games/knowledge-duel/lobby/" data-stage="live" data-track="start_duel" data-entry="home_hero_friend" data-mode="create" data-i18n="home_v3.cta_friend">Play a friend with a room code</a>
       </div>
       <p class="ar-micro" data-i18n="home_v3.cta_micro">No login · No install · No ads during duels</p>
       <div class="ar-stats">
@@ -216,9 +216,12 @@
   .qz-more summary::after{content:"\25BE";transition:transform .15s ease;display:inline-block}
   .qz-more[open] summary::after{transform:rotate(180deg)}
   .qz-more[open] .qz-entry{margin-top:10px}
+  /* W2-1：真实局数/参与计数（0 时隐藏，绝不留空态）。内联不碰三站共用皮肤。 */
+  .ar-games-today{margin:14px 0 0;font-size:13px;font-weight:600;color:var(--md-text-muted,var(--text-muted));display:inline-flex;align-items:center;gap:7px}
+  .ar-games-today::before{content:"";width:7px;height:7px;border-radius:50%;background:#22C55E;flex:0 0 auto}
 </style>
 <section class="ar-daily" id="daily" aria-label="Daily challenge">
-  <a class="ar-daily-in" href="/daily/" id="arDaily">
+  <a class="ar-daily-in" href="/daily/" id="arDaily" data-track="start_duel" data-entry="home_daily" data-mode="daily">
     <span class="ar-daily-ico" aria-hidden="true">
       <svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M9 15l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </span>
@@ -310,9 +313,13 @@
       <h2 data-i18n="home_v3.rank_title">The fastest minds on the board.</h2>
       <p class="ar-sec-sub" data-i18n="home_v3.rank_sub">Your rating climbs with every duel and follows you when you sign in. The board is all-time — there is no weekly reset.</p>
       <div class="ar-rank-copy-acts">
-        <a class="btn ar-btn-outline-dark" href="/train.html?cat=general&amp;mode=ai" data-i18n="home_v3.cta_main">Start a duel — it's free</a>
+        <a class="btn ar-btn-outline-dark" href="/train.html?cat=general&amp;mode=ai" data-track="start_duel" data-entry="home_rank_ai" data-mode="ai" data-i18n="home_v3.cta_main">Start a duel — it's free</a>
         <a class="btn ar-btn-outline-dark" href="/membership/" data-i18n="home_v2.scoring">How scoring works →</a>
       </div>
+      <!-- W2-1：真实参与计数（读 /api/md/kdaily/today 的 players；0 时由 daily-teaser.mjs 隐藏，不留空态）。
+           方案 §5.4 的「今天全球已进行 X 局」需 Worker 新建全局局数计数器，未就绪前不编造局数，
+           只展示现有端点可证实的「今日每日挑战参与人数」，故文案据实标注而非「X 局」。 -->
+      <p class="ar-games-today" id="arGamesToday" hidden aria-live="polite"></p>
     </div>
     <div class="ar-board">
       <div class="ar-board-head"><span data-i18n="home_v2.top_title">Top players</span><span data-i18n="home_v3.rank_score">Score</span></div>
@@ -335,7 +342,7 @@
   <div class="wrap ar-final-in">
     <h2 data-i18n-html="home_v3.final_title">Your first duel is<br>one tap away.</h2>
     <p data-i18n="home_v3.final_sub">Pick a category. Ten questions. Somebody wins.</p>
-    <a class="btn ar-btn-gold big" href="/train.html?cat=general&amp;mode=ai" data-i18n="home_v2.cta_start">Start a Duel</a>
+    <a class="btn ar-btn-gold big" href="/train.html?cat=general&amp;mode=ai" data-track="start_duel" data-entry="home_final_ai" data-mode="ai" data-i18n="home_v2.cta_start">Start a Duel</a>
     <p class="ar-micro light" data-i18n="home_v3.final_micro">No sign-up required · Works on any device</p>
   </div>
 </section>
@@ -371,6 +378,8 @@
 <script type="module" src="/js/eco-home.mjs?v=1"></script>
 <!-- 竞技场首屏交互：倒计时 / 选项反馈（不触碰对战引擎） -->
 <script type="module" src="/js/home-arena.mjs?v=1"></script>
+<!-- W2-1：首页漏斗埋点（visit + start_duel；只走现有 /api/md/track，不在首页建会话） -->
+<script type="module" src="/js/home-funnel.mjs?v=1"></script>
 <!-- 每日挑战条状态回填（今日已交卷 / 连胜 / 未开始） -->
 <script type="module" src="/js/daily-teaser.mjs?v=1"></script>
 <script src="/i18n/lang-switcher.js?v=40" defer></script>

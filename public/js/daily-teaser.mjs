@@ -42,6 +42,23 @@ function paint(st) {
   if (!cta || !sub) return;
   const zh = lang() === 'zh';
 
+  /* W2-1：真实参与计数。沿用同一份 /api/md/kdaily/today 的 players 字段，
+     不额外请求、不建会话；0（冷启动）或拿不到就彻底隐藏，绝不留空态。
+     文案据实为「今日每日挑战参与人数」，不冒充方案里的「全球已进行 X 局」。 */
+  const counter = document.getElementById('arGamesToday');
+  if (counter) {
+    const players = Number(st.players) || 0;
+    if (players > 0) {
+      counter.textContent = zh
+        ? `今天已有 ${players} 人挑战每日题`
+        : `${players} players took today\u2019s Daily Challenge`;
+      counter.hidden = false;
+    } else {
+      counter.textContent = '';
+      counter.hidden = true;
+    }
+  }
+
   /* 🔴 先摘 data-i18n：i18n.js 有 MutationObserver，看到 textContent 变化会在
      60ms 后重跑 applyToDOM，把这里渲染的「今天已交卷 · 128 分」覆盖回静态文案。
      摘掉属性 = 这段节点的文案从此归本模块管。 */
@@ -81,7 +98,11 @@ async function init() {
   try {
     const r = await fetch(API, { headers });
     const j = await r.json();
-    if (!j || !j.ok || !j.data) return;
+    if (!j || !j.ok || !j.data) {
+      const counter = document.getElementById('arGamesToday');
+      if (counter) counter.hidden = true;
+      return;
+    }
     const d = j.data;
     paint({
       played: !!d.played,
