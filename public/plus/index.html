@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-site="memory">
+<head>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:94,fallback:"en"};</script>
+<script src="/i18n/i18n.js?v=84"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#F4F5F9">
+<script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#12131F');}}catch(e){}})();</script>
+<title>Duel Plus (Preview) — MemoryDuel</title>
+<meta name="description" content="A preview of planned Duel Plus perks. Not on sale yet — no payment, no charge. Register your interest in the optional membership opening after month 6.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.memoryduel.com/plus/">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="stylesheet" href="/shared/tokens.css?v=v3">
+<link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+<link rel="stylesheet" href="/shared/align.css?v=1">
+<link rel="stylesheet" href="/css/plus.css?v=1">
+</head>
+<body>
+<header class="pl-nav">
+  <a class="pl-brand" href="/"><span class="mk" aria-hidden="true"></span>MemoryDuel</a>
+  <span class="pl-spacer"></span>
+  <a href="/play/" data-i18n="plus.nav_play">Play</a>
+  <a href="/leaderboard/" data-i18n="plus.nav_board">Leaderboard</a>
+</header>
+<main class="pl-wrap">
+  <div class="pl-banner" role="note" data-i18n="plus.banner">Pre-launch preview · No payment, no charge, no payment details collected</div>
+
+  <section class="pl-hero">
+    <p class="pl-eyebrow" data-i18n="plus.eyebrow">Duel Plus · planned for month 6+</p>
+    <h1 data-i18n="plus.title">More ways to play, when you're ready</h1>
+    <p class="pl-sub" data-i18n="plus.sub">MemoryDuel is free to play today. Duel Plus is a planned optional membership — not on sale yet, and we never charge before launch.</p>
+  </section>
+
+  <section class="pl-grid">
+    <article class="pl-card">
+      <span class="pl-tag" data-i18n="plus.free_tag">Available now</span>
+      <h2 data-i18n="plus.free_title">Free</h2>
+      <p class="pl-price" data-i18n="plus.free_price">$0</p>
+      <p class="pl-note" data-i18n="plus.free_note">Always free, forever.</p>
+      <ul class="pl-list">
+        <li data-i18n="plus.free_f1">90-second knowledge duels</li>
+        <li data-i18n="plus.free_f2">Daily challenge with streak</li>
+        <li data-i18n="plus.free_f3">Async friend challenges</li>
+        <li data-i18n="plus.free_f4">No ads during duels</li>
+      </ul>
+      <a class="pl-btn ghost" href="/play/" data-i18n="plus.free_cta">Start a free duel →</a>
+    </article>
+
+    <article class="pl-card plus">
+      <span class="pl-tag gold" data-i18n="plus.plus_tag">Planned · month 6+</span>
+      <h2 data-i18n="plus.plus_title">Duel Plus</h2>
+      <p class="pl-price" data-i18n="plus.plus_price">Not on sale</p>
+      <p class="pl-note" data-i18n="plus.plus_note">Planned perks, subject to backend delivery. We'll notify you before anything is charged.</p>
+      <ul class="pl-list perks">
+        <li><b data-i18n="plus.p1_t">Ad-free reading</b><span data-i18n="plus.p1_d">When content-page ads arrive after month 6, Plus removes them. Duels already have no ads.</span></li>
+        <li><b data-i18n="plus.p2_t">Streak freeze</b><span data-i18n="plus.p2_d">Keep your daily streak through a missed day (planned).</span></li>
+        <li><b data-i18n="plus.p3_t">History &amp; percentiles</b><span data-i18n="plus.p3_d">Past duels, rating trend and percentile ranking (planned).</span></li>
+        <li><b data-i18n="plus.p4_t">Weekly report</b><span data-i18n="plus.p4_d">A weekly summary of your duels, topics and streaks (planned).</span></li>
+        <li><b data-i18n="plus.p5_t">Badges</b><span data-i18n="plus.p5_d">Collectible milestone badges (planned).</span></li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="pl-form-card">
+    <h2 data-i18n="plus.form_title">Register your interest</h2>
+    <p class="pl-sub" data-i18n="plus.form_sub">One click is enough. Leave an email only if you want a note when Plus opens.</p>
+    <form id="plusIntentForm" novalidate>
+      <div class="pl-field">
+        <label for="plusEmail" data-i18n="plus.email_label">Email (optional)</label>
+        <input id="plusEmail" name="email" type="email" autocomplete="email" maxlength="160" placeholder="you@example.com" data-i18n-placeholder="plus.email_ph">
+      </div>
+      <div class="pl-field">
+        <label for="plusPerk" data-i18n="plus.perk_label">Which perk matters most? (optional)</label>
+        <select id="plusPerk" name="perk">
+          <option value="none" data-i18n="plus.perk_0">No preference</option>
+          <option value="ads" data-i18n="plus.p1_t">Ad-free reading</option>
+          <option value="streak" data-i18n="plus.p2_t">Streak freeze</option>
+          <option value="history" data-i18n="plus.p3_t">History &amp; percentiles</option>
+          <option value="weekly" data-i18n="plus.p4_t">Weekly report</option>
+          <option value="badges" data-i18n="plus.p5_t">Badges</option>
+        </select>
+      </div>
+      <div class="pl-field">
+        <label for="plusNote" data-i18n="plus.note_label">Anything else? (optional, 400 chars)</label>
+        <textarea id="plusNote" name="note" rows="2" maxlength="400" placeholder="Tell us what you'd like…" data-i18n-placeholder="plus.note_ph"></textarea>
+      </div>
+      <div class="pl-actions">
+        <button class="pl-btn primary" id="plusSubmit" type="submit" data-i18n="plus.submit">Count me in</button>
+        <span class="pl-msg" id="plusMsg" role="status" aria-live="polite" hidden></span>
+      </div>
+      <p class="pl-privacy" data-i18n="plus.privacy">Your email is stored only to notify you when Duel Plus opens. No payment, no marketing spam. Delete anytime by emailing us.</p>
+    </form>
+  </section>
+
+  <section class="pl-faq">
+    <h2 data-i18n="plus.faq_title">Questions</h2>
+    <details><summary data-i18n="plus.faq1_q">Do I have to pay now?</summary><p data-i18n="plus.faq1_a">No. Payment opens no earlier than month 6. Today every duel is free, and this page collects interest only.</p></details>
+    <details><summary data-i18n="plus.faq2_q">Will free players lose features?</summary><p data-i18n="plus.faq2_a">No. All current duels, the daily challenge and friend challenges stay free. Plus adds optional extras later.</p></details>
+    <details><summary data-i18n="plus.faq3_q">What does "no ads during duels" mean?</summary><p data-i18n="plus.faq3_a">There are no ads while you play. If we add a small number of content-page ads later, Plus will remove them.</p></details>
+  </section>
+
+  <p class="pl-foot" data-i18n="plus.foot">No payment · no charge · honest preview of a planned feature</p>
+</main>
+<script src="/shared/analytics.js?v=ph0-2" defer></script>
+<script type="module" src="/js/plus-intent.mjs?v=1"></script>
+<script src="/i18n/lang-switcher.js?v=40" defer></script>
+<script type="module" src="/shared/theme.js?v=1"></script>
+</body>
+</html>

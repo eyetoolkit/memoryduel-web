@@ -1,0 +1,56 @@
+/* W9-1 Duel Plus 定价预览页：走 tokens.css 中立色，暗色自动跟随；不改动任何共享层版本锁 */
+body{margin:0;background:var(--bg,#F4F5F9);color:var(--text,#0f172a);font-family:var(--ui,system-ui,sans-serif)}
+.pl-nav{display:flex;align-items:center;gap:16px;padding:14px 18px;border-bottom:1px solid var(--border,#e2e8f0);font-size:14px}
+.pl-nav a{color:inherit;text-decoration:none;font-weight:700}
+.pl-nav a:hover{color:var(--brand,#4F46E5)}
+.pl-brand{display:inline-flex;align-items:center;gap:8px;font-size:16px}
+.pl-brand .mk{width:18px;height:18px;border-radius:6px;background:var(--brand,#4F46E5);display:inline-block}
+.pl-spacer{flex:1}
+.pl-wrap{max-width:920px;margin:0 auto;padding:28px 18px 64px}
+.pl-banner{background:var(--brand-soft,rgba(79,70,229,.10));border:1px solid transparent;color:var(--brand,#4F46E5);
+  border-radius:12px;padding:11px 16px;font-size:13px;font-weight:700;text-align:center;margin-bottom:28px}
+.pl-hero{text-align:center;margin-bottom:30px}
+.pl-eyebrow{font-size:12px;font-weight:800;letter-spacing:.10em;text-transform:uppercase;color:var(--brand,#4F46E5);margin:0 0 10px}
+h1{font-size:34px;line-height:1.18;margin:0 0 12px;font-family:var(--disp,var(--ui,sans-serif))}
+h2{font-size:20px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
+.pl-sub{color:var(--text-muted,#64748b);font-size:14px;line-height:1.6;margin:0 auto;max-width:620px}
+.pl-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:26px}
+.pl-card{background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:18px;padding:22px}
+.pl-card.plus{border-color:var(--brand,#4F46E5);box-shadow:0 8px 28px rgba(79,70,229,.10)}
+.pl-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+  padding:4px 10px;border-radius:999px;border:1px solid var(--border,#e2e8f0);color:var(--text-muted,#64748b);margin-bottom:12px}
+.pl-tag.gold{color:var(--brand,#4F46E5);background:var(--brand-soft,rgba(79,70,229,.10));border-color:transparent}
+.pl-price{font-size:28px;font-weight:800;margin:8px 0 4px;font-family:var(--disp,var(--ui,sans-serif))}
+.pl-note{font-size:12.5px;color:var(--text-muted,#64748b);line-height:1.55;margin:0 0 16px}
+.pl-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:13.5px;line-height:1.45}
+.pl-list li{position:relative;padding-left:22px}
+.pl-list li:before{content:"✓";position:absolute;left:0;color:var(--brand,#4F46E5);font-weight:800}
+.pl-list.perks li{padding-left:22px;display:grid;gap:2px}
+.pl-list.perks b{font-size:14px}
+.pl-list.perks span{font-size:12.5px;color:var(--text-muted,#64748b)}
+.pl-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:12px;
+  padding:11px 20px;font:700 14px var(--ui,system-ui,sans-serif);cursor:pointer;text-decoration:none;transition:transform .12s}
+.pl-btn:hover{transform:translateY(-1px)}
+.pl-btn.primary{background:var(--brand,#4F46E5);border:1px solid transparent;color:#fff}
+.pl-btn.ghost{background:transparent;border:1px solid var(--brand,#4F46E5);color:var(--brand,#4F46E5);margin-top:18px}
+.pl-form-card,.pl-faq{background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:18px;padding:22px;margin-bottom:18px}
+.pl-form-card .pl-sub{margin:0 0 18px;max-width:none}
+.pl-field{display:grid;gap:6px;margin-bottom:14px}
+.pl-field label{font-size:12.5px;font-weight:700;color:var(--text,#0f172a)}
+.pl-field input,.pl-field select,.pl-field textarea{width:100%;box-sizing:border-box;border:1px solid var(--border,#e2e8f0);
+  border-radius:10px;background:var(--bg,#F4F5F9);color:var(--text,#0f172a);padding:10px 12px;
+  font:14px var(--ui,system-ui,sans-serif);resize:vertical}
+.pl-field input:focus,.pl-field select:focus,.pl-field textarea:focus{outline:2px solid var(--brand,#4F46E5);outline-offset:1px}
+.pl-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pl-msg{font-size:13px;font-weight:700}
+.pl-msg.ok{color:#0f9d58}
+.pl-msg.err{color:#d93025}
+.pl-privacy,.pl-foot{font-size:12px;color:var(--text-muted,#64748b);line-height:1.6;margin:14px 0 0}
+.pl-foot{text-align:center;margin:22px 0 0}
+.pl-faq details{border-top:1px solid var(--border,#e2e8f0);padding:12px 0}
+.pl-faq details:first-of-type{border-top:0}
+.pl-faq summary{cursor:pointer;font-size:14px;font-weight:700}
+.pl-faq details p{font-size:13px;color:var(--text-muted,#64748b);line-height:1.6;margin:8px 0 0}
+html[data-theme="dark"] .pl-banner{background:rgba(79,70,229,.16);color:#A5B4FC}
+html[data-theme="dark"] .pl-btn.primary{color:#fff}
+@media(max-width:700px){.pl-grid{grid-template-columns:1fr}h1{font-size:27px}.pl-wrap{padding:20px 14px 48px}}
