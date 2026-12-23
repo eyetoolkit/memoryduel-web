@@ -155,17 +155,16 @@ async function loadRank(): Promise<void> {
     list.setAttribute('aria-busy', 'false');
   };
 
-  /* 真实社区尚未形成时，榜单前 6 名往往全是 Player#### / 玩家#### 自动昵称
+  /* W0-3：真实社区尚未形成时，榜单前 6 名往往全是 Player#### / 玩家#### 自动昵称
      （rating 1000–1025、wins 0–1）。把这种名单放在首屏社会证明位反而伤信任，
-     改成「本周挑战目标」行动卡。有一个真实自定义昵称就照常显示榜单。 */
+     且 "Be the first on the board / board is quiet" 空榜文案属于冷启动反模式。
+     有一个真实自定义昵称就照常显示榜单；否则直接隐藏榜单与表头，不留空态文案。
+     真实「今天全球已打 X 局」计数待 W1-1 埋点上线后接入，无数据时保持隐藏。 */
   const isAutoName = (n: unknown) => /^(?:Player|玩家)[\s_-]?\d{3,6}$/.test(String(n || '').trim());
-  const showChallenge = () => {
-    const card = $('rankChallenge');
-    if (!card) return false;
+  const hideEmptyBoard = () => {
     list.hidden = true;
     list.innerHTML = '';
     list.setAttribute('aria-busy', 'false');
-    card.hidden = false;
     const head = document.querySelector<HTMLElement>('.ar-board-head');
     if (head) head.hidden = true;
     return true;
@@ -184,12 +183,14 @@ async function loadRank(): Promise<void> {
     const json = (await res.json()) as { ok?: boolean; data?: { list?: RankRow[] } };
     const rows = json.ok && Array.isArray(json.data?.list) ? json.data!.list!.slice(0, 6) : [];
 
-    if (!rows.length) {
-      if (showChallenge()) return;
-      empty('No ranked players yet — win your first duel to appear here.');
+    if (!rows.length || rows.every((p) => isAutoName(p.name))) {
+      hideEmptyBoard();
       return;
     }
-    if (rows.every((p) => isAutoName(p.name)) && showChallenge()) return;
+    // 有真实榜单时确保表头可见（可能被上一次 hideEmptyBoard 隐藏）
+    const head = document.querySelector<HTMLElement>('.ar-board-head');
+    if (head) head.hidden = false;
+    list.hidden = false;
 
     list.innerHTML = rows.map((p, i) => rowHtml(i, p)).join('');
     list.setAttribute('aria-busy', 'false');

@@ -320,6 +320,14 @@ body.battle-v2 {
   opacity: 1;
 }
 
+/* W0-5：复制战绩/分享卡反馈 */
+.bd-share-tip {
+  color: var(--bd-good);
+  font-size: 13px;
+  margin: 12px 0 0;
+  min-height: 18px;
+}
+
 /* === Responsive === */
 @media (max-width: 640px) {
   .bd-shell { margin: 16px auto; padding: 0 12px; }

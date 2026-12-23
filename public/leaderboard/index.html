@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-site="memory">
+<head>
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:91,fallback:"en"};</script>
+<script src="/i18n/i18n.js?v=84"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#F4F5F9">
+<script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#12131F');}}catch(e){}})();</script>
+<title>Leaderboard — MemoryDuel</title>
+<meta name="description" content="MemoryDuel rating leaderboard — Top 50 players by rating and your own rank.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.memoryduel.com/leaderboard/">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="stylesheet" href="/shared/tokens.css?v=v3">
+<link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+<link rel="stylesheet" href="/shared/align.css?v=1">
+<style>
+/* W0-6 最小排行榜：自包含，走 tokens.css 中立色，暗色自动跟随 */
+body{margin:0;background:var(--bg,#F4F5F9);color:var(--text,#0f172a);font-family:var(--ui,system-ui,sans-serif)}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+.nav{display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:1px solid var(--border,#e2e8f0)}
+.nav a{color:inherit;text-decoration:none;font-weight:700}
+.nav .spacer{flex:1}
+h1{font-size:28px;margin:0 0 6px}
+.sub{color:var(--text-muted,#64748b);margin:0 0 22px;font-size:14px}
+.me{background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:16px 18px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.me-k{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--text-muted,#64748b)}
+.me-v{font-size:20px;font-weight:800;color:var(--brand,#4F46E5)}
+table{width:100%;border-collapse:collapse;background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:14px;overflow:hidden}
+th,td{padding:11px 14px;text-align:left;font-size:14px;border-bottom:1px solid var(--border,#e2e8f0)}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--text-muted,#64748b);background:var(--bg,#F4F5F9)}
+tr:last-child td{border-bottom:0}
+td.no,td.rt,td.wn{font-variant-numeric:tabular-nums;font-weight:700}
+td.no{width:46px;color:var(--text-muted,#64748b)}
+tr.top1 td.no{color:#d97706}tr.top2 td.no{color:#8A94AC}tr.top3 td.no{color:#B3774C}
+td.rt{text-align:right}td.wn{text-align:right;color:var(--text-muted,#64748b)}
+.note{margin-top:18px;font-size:12px;color:var(--text-muted,#64748b);line-height:1.6}
+.state{padding:24px;text-align:center;color:var(--text-muted,#64748b)}
+</style>
+</head>
+<body>
+<header class="nav"><a href="/"><span class="mk"></span>MemoryDuel</a><span class="spacer"></span><a href="/games/knowledge-duel/lobby/">Play</a></header>
+<main class="wrap">
+  <h1 data-i18n="leaderboard.title">Leaderboard</h1>
+  <p class="sub" data-i18n="leaderboard.sub">Top 50 by rating · all-time board</p>
+  <div class="me"><span class="me-k" data-i18n="leaderboard.me">My rank</span><span class="me-v" id="lb-me">—</span></div>
+  <div id="lb-state" class="state" hidden></div>
+  <table id="lb-table" hidden>
+    <thead><tr><th>#</th><th data-i18n="leaderboard.player">Player</th><th style="text-align:right" data-i18n="leaderboard.rating">Rating</th><th style="text-align:right" data-i18n="leaderboard.wins">Wins</th></tr></thead>
+    <tbody id="lb-body"></tbody>
+  </table>
+  <p class="note" data-i18n="leaderboard.note">Weekly reset and country / language / friend tabs arrive in the next release.</p>
+</main>
+<script>
+/* W0-6：只读现有 /api/md/session + /api/md/rank + /api/md/me（401 需身份头）。
+   当前后端榜单为全时段总榜，故诚实标注为「Top 50 · all-time」，不虚报「本周」。 */
+(function(){
+  var K = function(k, fb){ return (window.i18n && typeof window.i18n.t==='function') ? (window.i18n.t(k,{},null,fb)||fb) : fb; };
+  var $ = function(id){ return document.getElementById(id); };
+  var esc = function(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); };
+  var state = function(msg){ var e=$('lb-state'); e.textContent=msg; e.hidden=false; $('lb-table').hidden=true; };
+
+  function session(){
+    try { var c=JSON.parse(localStorage.getItem('md_session')||'null'); if(c&&c.pid&&c.token) return Promise.resolve(c); } catch(e){}
+    return fetch('/api/md/session',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'})
+      .then(function(r){return r.json();}).then(function(j){ if(j&&j.ok&&j.data&&j.data.pid){try{localStorage.setItem('md_session',JSON.stringify(j.data));}catch(e){} return j.data;} return null; })
+      .catch(function(){return null;});
+  }
+
+  session().then(function(s){
+    if(!s) return state(K('leaderboard.err','Leaderboard unavailable right now.'));
+    var headers={'Accept':'application/json','X-Player-ID':s.pid,'X-Player-Token':s.token};
+    var lang=(document.documentElement.lang||'en').slice(0,2);
+    return Promise.all([
+      fetch('/api/md/rank?limit=50&lang='+encodeURIComponent(lang),{headers:headers}).then(function(r){return r.json();}),
+      fetch('/api/md/me',{headers:headers}).then(function(r){return r.json();})
+    ]).then(function(res){
+      var rk=res[0], me=res[1];
+      if(!rk||!rk.ok||!Array.isArray(rk.data&&rk.data.list)) return state(K('leaderboard.err','Leaderboard unavailable right now.'));
+      var rows=rk.data.list;
+      if(!rows.length) return state(K('leaderboard.empty','No ranked players yet.'));
+      $('lb-body').innerHTML=rows.map(function(p,i){
+        return '<tr class="'+(i<3?'top'+(i+1):'')+'"><td class="no">'+(i+1)+'</td><td>'+esc(p.name)+'</td><td class="rt">'+Number(p.rating||0)+'</td><td class="wn">'+Number(p.wins||0)+'</td></tr>';
+      }).join('');
+      $('lb-table').hidden=false;
+      var myRating=(me&&me.ok&&me.data)?Number(me.data.rating||0):null;
+      var idx=myRating==null?-1:rows.findIndex(function(p){return Number(p.rating||0)===myRating && p.name===(me.data&&me.data.name);});
+      $('lb-me').textContent=idx>=0 ? ('#'+(idx+1)) : (myRating==null?K('leaderboard.me_unranked','Not in Top 50 yet'):K('leaderboard.me_unranked','Not in Top 50 yet')+' · '+myRating);
+    });
+  }).catch(function(){ state(K('leaderboard.err','Leaderboard unavailable right now.')); });
+})();
+</script>
+<script type="module" src="/shared/theme.js?v=1"></script>
+</body>
+</html>

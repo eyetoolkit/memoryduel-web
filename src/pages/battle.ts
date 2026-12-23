@@ -439,6 +439,80 @@ function finish() {
       reviewEl.hidden = false;
     }
   }
+  bindShare(solvedCount, TOTAL, pct);
+}
+
+/* W0-5：结果页「复制战绩 + 挑战链接」与 PNG 分享卡（复用 /shared/share-card.js） */
+const CHALLENGE_URL = 'https://www.memoryduel.com/battle?ref=challenge';
+
+async function copyText(text: string): Promise<boolean> {
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch { /* 落 textarea 兜底 */ }
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand('copy');
+    ta.remove();
+    return ok;
+  } catch {
+    return false;
+  }
+}
+
+function bindShare(n: number, total: number, pct: number): void {
+  const tip = $<HTMLElement>('bd-share-tip');
+  const say = (msg: string) => {
+    if (!tip) return;
+    tip.textContent = msg;
+    tip.hidden = false;
+    setTimeout(() => { tip.hidden = true; }, 2600);
+  };
+  const shareText = T('bd.share_text',
+    { n, total, pct, url: CHALLENGE_URL },
+    `MemoryDuel · ${n}/${total} correct (${pct}%) · Can you beat me? ${CHALLENGE_URL}`);
+
+  $('bd-share-copy')?.addEventListener('click', async () => {
+    const ok = await copyText(shareText);
+    say(ok
+      ? T('bd.share_copied', undefined, 'Result & challenge link copied!')
+      : T('bd.share_copy_failed', undefined, 'Copy failed — please select and copy manually.'));
+  });
+
+  $('bd-share-card')?.addEventListener('click', async () => {
+    const sc = (window as any).ShareCard;
+    const cv = document.createElement('canvas');
+    if (sc && typeof sc.renderCard === 'function' && typeof sc.downloadCard === 'function') {
+      try {
+        sc.renderCard(cv, {
+          game: 'knowledge-duel',
+          icon: '🧠',
+          gameName: T('kd_battle.complete', undefined, 'Knowledge Battle'),
+          title: `${n} / ${total}`,
+          subtitle: T('bd.share_card_sub', undefined, 'MemoryDuel · Knowledge Battle'),
+          badge: { icon: '⚡', text: `${pct}%` },
+          cta: T('bd.share_card_cta', undefined, 'Can you beat my score?'),
+          metaLines: [T('bd.score', { n, total }, `${n} / ${total} correct`)],
+          url: 'www.memoryduel.com/battle?ref=challenge',
+        }, 'memory');
+        sc.downloadCard(cv, 'memoryduel-battle.png', 'memory');
+        say(T('bd.share_card_saved', undefined, 'Result card saved!'));
+        return;
+      } catch { /* 分享卡失败降级为文本复制 */ }
+    }
+    const ok = await copyText(shareText);
+    say(ok
+      ? T('bd.share_copied', undefined, 'Result & challenge link copied!')
+      : T('bd.share_copy_failed', undefined, 'Copy failed — please select and copy manually.'));
+  });
 }
 
 async function bootstrap() {

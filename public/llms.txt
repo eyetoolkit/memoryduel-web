@@ -13,17 +13,16 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - **知识对决（Knowledge Battle）** (`/games/knowledge-duel/lobby/`, 对战页 `/train`、`/battle`) — 10 题 × 15 秒；题型为四选一；按答对速度得 5–15 分，末题双倍；支持：
   - 对战 AI：可选 Easy / Normal / Hard 难度，影响评分变化；
   - 随机匹配：系统为真人玩家配对（`/api/md/match/join` → 轮询配对结果）；
-  - 房间码：创建 6 位房间码，好友或课堂成员加入，支持多人（教师端最多 8 人）；
+  - 房间码：创建 6 位房间码，好友加入同一局对战；
 - **每日挑战** (`/daily/`) — 全球同一套 10 题，每天一次机会，服务端判分并记录连胜；UTC 00:00 重置；登录用户可获得 15–60 金币；
-- **专题测验** (`/quiz/` 与 `/quiz/<slug>/`) — 174 个英文主题页，每页 15–24 道题，含答案键、逐题解析、覆盖范围、FAQ 与相关测验推荐；德语/西班牙语/法语/中文/日文另有 80 个本地化专题页（各 16 篇）与 5 个本地化题库索引（`/de/quiz/`、`/es/quiz/`、`/fr/quiz/`、`/zh/quiz/`、`/ja/quiz/`）；支持站内题干搜索 (`/search/`)；
-- **教师课堂** (`/teacher/`) — 教师创建课堂房间、生成加入链接或二维码，组织 1v1/多人知识对决。
+- **专题测验** (`/quiz/` 与 `/quiz/<slug>/`) — 174 个英文主题页，每页 15–24 道题，含答案键、逐题解析、覆盖范围、FAQ 与相关测验推荐；德语/西班牙语/法语/简体中文另有 105 个本地化专题页、日本語另有 95 个（共 515 个本地化专题页）与 5 个本地化题库索引（`/de/quiz/`、`/es/quiz/`、`/fr/quiz/`、`/zh/quiz/`、`/ja/quiz/`）；支持站内题干搜索 (`/search/`)；
 
 ## 题库与语言
 
 - 12 个分类：science、history、geography、sports、movies、tech、culture、general、games、music、nature、arts。
 - 题量（2026-12-19 实测 `/api/md/quiz/counts`）：English 68,271；简体中文 67,127；日本語 59,192；Deutsch 67,610；Español 67,127；Français 67,458（合计约 39.7 万道）。
 - 界面支持 6 种语言：English、简体中文、日本語、Deutsch、Español、Français。核心页面在 `zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 路径下有真实本地化版本（同路径后缀，如 `/zh/`、`/zh/daily/`、`/de/battle`），英文为默认语言、无前缀；6 个语言版本通过 hreflang + x-default 互链，`?lang=xx` 仍作为旧链接的客户端兼容参数保留。
-- 专题测验内容页：英文 174 篇；德语、西班牙语、法语、简体中文、日本語各 16 篇（`/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/`），同一主题的 6 个语言版本通过 hreflang 互相关联。
+- 专题测验内容页：英文 174 篇；德语、西班牙语、法语、简体中文各 105 篇、日本語 95 篇（共 515 篇本地化专题页，`/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/`），同一主题的 6 个语言版本通过 hreflang 互相关联。
 
 ## 账号、金币与隐私
 
@@ -44,9 +43,8 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - `/quiz/` — 174 个专题测验索引（`/zh/quiz/`、`/ja/quiz/`、`/de/quiz/`、`/es/quiz/`、`/fr/quiz/` 为本地化索引页）
 - `/quiz/<slug>/` — 专题测验（例：`/quiz/flags/`、`/quiz/geography/`、`/quiz/harry-potter/`）
 - `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/` — 本地化专题测验
-- `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/`（及其 `/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/membership/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/teacher/`、`/blog/memory-training-games/`）— 核心页的本地化版本
+- `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/`（及其 `/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/membership/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/blog/memory-training-games/`）— 核心页的本地化版本
 - `/search/` — 专题与题干搜索
-- `/teacher/` — 教师课堂控制台
 - `/membership/` — 金币、任务、邀请与排行榜中心（免费）
 - `/about/`、`/contact/`、`/privacy/`、`/terms/`
 - 历史页面：`/how-to-play/memory-match/`（现内容为知识对决玩法说明）、`/blog/memory-training-games/`

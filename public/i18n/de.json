@@ -694,9 +694,16 @@
     "reset_failed": "Reset Fehlgeschlagen"
   },
   "leaderboard": {
-    "unranked": "Nicht platziert",
-    "points": "Pkt",
-    "unavailable": "Rangliste nicht verfügbar"
+    "title": "Rangliste",
+    "sub": "Top 50 nach Wertung · Gesamtliste",
+    "me": "Mein Rang",
+    "me_unranked": "Noch nicht in den Top 50",
+    "rating": "Wertung",
+    "wins": "Siege",
+    "empty": "Noch keine gelisteten Spieler.",
+    "err": "Rangliste derzeit nicht verfügbar.",
+    "note": "Wöchentlicher Reset und Länder-/Sprach-/Freundes-Tabs folgen bald.",
+    "player": "Spieler"
   },
   "games": {
     "24": "24-Spiel",
@@ -860,7 +867,7 @@
     "preview_cat": "🔬 Wissenschaft · 15 s",
     "sec_battle_title": "Wähle dein Gefecht",
     "sec_battle_sub": "KI-Training ist immer bereit. Online-Match sucht echten Gegner.",
-    "tab_ai": "🤖 vs KI",
+    "tab_ai": "🤖 KI-Training",
     "tab_online": "🌐 Online",
     "cat_sel": "Wähle eine zum Starten",
     "start_duel": "⚔️ Duell starten",
@@ -896,7 +903,7 @@
     "step3_n": "Schritt 3",
     "step3_t": "Antworte zuerst zum Gewinnen",
     "step3_d": "Schlag die Uhr und deinen Rivalen. Steig auf, sammle Abzeichen.",
-    "footer_blurb": "Wissensduelle, 5 Minuten am Stück. Werbefrei und privat von Haus aus.",
+    "footer_blurb": "Wissensduelle, 5 Minuten am Stück. Keine Werbung während des Duells, privat von Haus aus.",
     "footer_copy": "© 2026 MemoryDuel · Entdecke die Duel-Familie",
     "features_nav": "Funktionen",
     "nav_play": "Spielen",
@@ -1319,7 +1326,7 @@
     "hero_sub": "Zehn Fragen, je fünfzehn Sekunden. Schnellere richtige Antworten bringen mehr Punkte — gegen eine KI oder einen echten Gegner.",
     "cta_main": "Duell starten — kostenlos",
     "cta_friend": "Mit Raumcode gegen Freunde spielen",
-    "cta_micro": "Kein Login · Keine Installation · Keine Werbung",
+    "cta_micro": "Kein Login · Keine Installation · Keine Werbung während des Duells",
     "stat_questions": "Fragen",
     "stat_languages": "Sprachen",
     "stat_perq": "pro Frage",
@@ -1406,7 +1413,15 @@
     "cls_assignment_closed": "Diese Aufgabe ist geschlossen — frag deine Lehrkraft.",
     "cls_not_accepted": "Nicht akzeptiert. Frag deine Lehrkraft.",
     "cls_net_error": "Netzwerkfehler — bitte erneut versuchen.",
-    "cls_skip": "Vorerst überspringen"
+    "cls_skip": "Vorerst überspringen",
+    "share_copy": "Ergebnis & Challenge-Link kopieren",
+    "share_card": "Ergebniskarte speichern",
+    "share_copied": "Ergebnis & Link kopiert!",
+    "share_copy_failed": "Kopieren fehlgeschlagen — bitte manuell kopieren.",
+    "share_text": "MemoryDuel · {n}/{total} richtig ({pct}%) · Kannst du mich schlagen? {url}",
+    "share_card_sub": "MemoryDuel · Wissensduell",
+    "share_card_cta": "Kannst du mein Ergebnis toppen?",
+    "share_card_saved": "Ergebniskarte gespeichert!"
   },
   "kd_battle": {
     "title": "MemoryDuel · Wissensduell",
@@ -1421,11 +1436,11 @@
   "seo": {
     "home": {
       "title": "MemoryDuel — Erst antworten. Gewinne das Duell.",
-      "desc": "1-gegen-1-Wissensduell zu Wissenschaft, Geschichte, Geografie, Sport, Filmen und mehr. Zehn Fragen, 15 Sekunden pro Frage, wer zuerst antwortet, punktet. Keine Anmeldung, keine Installation, keine Werbung."
+      "desc": "1-gegen-1-Wissensduell zu Wissenschaft, Geschichte, Geografie, Sport, Filmen und mehr. Zehn Fragen, 15 Sekunden pro Frage, wer zuerst antwortet, punktet. Keine Anmeldung, keine Installation, keine Werbung während des Duells."
     },
     "battle": {
       "title": "Wissensbattle · 10 Fragen, 15 Sekunden pro Frage · MemoryDuel",
-      "desc": "Kostenloses 1-gegen-1-Wissensbattle. Zehn Fragen, 15 Sekunden pro Frage, die erste richtige Antwort holt den Punkt. Wissenschaft, Geschichte, Geografie, Sport, Filme und mehr. Keine Anmeldung, keine Installation, keine Werbung."
+      "desc": "Kostenloses 1-gegen-1-Wissensduell. Zehn Fragen, 15 Sekunden pro Frage, die erste richtige Antwort bringt den Punkt. Wissenschaft, Geschichte, Geografie, Sport, Filme und mehr. Keine Anmeldung, keine Installation, keine Werbung während des Duells."
     },
     "daily": {
       "title": "Tägliche Herausforderung — MemoryDuel",
@@ -1547,7 +1562,9 @@
     "status_create_failed": "Raum konnte nicht erstellt werden: ",
     "note_suffix": " · 10 Fragen · je 15 s",
     "network_error": "Netzwerkfehler",
-    "retry_hint": ". Bitte erneut versuchen."
+    "retry_hint": ". Bitte erneut versuchen.",
+    "tag_friend": "Gegen Freund spielen",
+    "tag_practice": "Aufwärmen"
   },
   "howto": {
     "back": "← Zurück zur Startseite",

@@ -163,6 +163,7 @@ body.home-arena .ar-mode-cta:hover{border-color:var(--ar-you)}
 
 body.home-arena .ar-rank-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 body.home-arena .ar-rank-copy h2{font-family:var(--md-disp);font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.03em;color:var(--ink);margin:0}
+body.home-arena .ar-rank-copy-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 body.home-arena .ar-board{background:var(--md-surface);border:1px solid var(--md-line);border-radius:var(--md-r-card);padding:10px 22px 18px;box-shadow:var(--md-shadow-card)}
 body.home-arena .ar-board-head{display:flex;justify-content:space-between;font:700 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding:14px 4px 12px;border-bottom:1px solid var(--line)}
 /* 覆盖 home.css 的 .rank-list：真实榜单由 home.ts 写入 .rank-row */

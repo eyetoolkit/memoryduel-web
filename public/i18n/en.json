@@ -694,9 +694,16 @@
     "reset_failed": "Reset failed"
   },
   "leaderboard": {
-    "unranked": "Unranked",
-    "points": "pts",
-    "unavailable": "Leaderboard unavailable"
+    "title": "Leaderboard",
+    "sub": "Top 50 by rating · all-time board",
+    "me": "My rank",
+    "me_unranked": "Not in Top 50 yet",
+    "rating": "Rating",
+    "wins": "Wins",
+    "empty": "No ranked players yet.",
+    "err": "Leaderboard unavailable right now.",
+    "note": "Weekly reset and country / language / friend tabs arrive in the next release.",
+    "player": "Player"
   },
   "games": {
     "24": "24 Game",
@@ -860,7 +867,7 @@
     "preview_cat": "🔬 Science · 15s each",
     "sec_battle_title": "Choose your battle",
     "sec_battle_sub": "AI sparring is always ready. Online match looks for a real opponent.",
-    "tab_ai": "🤖 vs AI",
+    "tab_ai": "🤖 AI practice",
     "tab_online": "🌐 Online",
     "cat_sel": "Pick one to start",
     "start_duel": "⚔️ Start Duel",
@@ -896,7 +903,7 @@
     "step3_n": "Step 3",
     "step3_t": "Answer first to win",
     "step3_d": "Beat the clock and your rival. Climb the ladder, earn badges.",
-    "footer_blurb": "Knowledge battles, 5 minutes at a time. Ad-free and private by default.",
+    "footer_blurb": "Knowledge battles, 5 minutes at a time. No ads during duels, private by default.",
     "footer_copy": "© 2026 MemoryDuel · Explore the Duel family",
     "features_nav": "Features",
     "nav_play": "Play",
@@ -1319,7 +1326,7 @@
     "hero_sub": "Ten questions. Fifteen seconds each. Faster correct answers earn more points — against an AI or a real player.",
     "cta_main": "Start a duel — it's free",
     "cta_friend": "Play a friend with a room code",
-    "cta_micro": "No login · No install · No ads",
+    "cta_micro": "No login · No install · No ads during duels",
     "stat_questions": "questions",
     "stat_languages": "languages",
     "stat_perq": "per question",
@@ -1406,26 +1413,34 @@
     "cls_assignment_closed": "This assignment has closed — ask your teacher.",
     "cls_not_accepted": "Not accepted. Check with your teacher.",
     "cls_net_error": "Network error — try again.",
-    "cls_skip": "Skip for now"
+    "cls_skip": "Skip for now",
+    "share_copy": "Copy result & challenge link",
+    "share_card": "Save result card",
+    "share_copied": "Result & challenge link copied!",
+    "share_copy_failed": "Copy failed — please copy manually.",
+    "share_text": "MemoryDuel · {n}/{total} correct ({pct}%) · Can you beat me? {url}",
+    "share_card_sub": "MemoryDuel · Knowledge Battle",
+    "share_card_cta": "Can you beat my score?",
+    "share_card_saved": "Result card saved!"
   },
   "kd_battle": {
     "title": "MemoryDuel · Knowledge Duel",
     "complete": "Knowledge Duel complete",
-    "meta_desc": "Knowledge Duel — ten questions, 15 seconds each, answer first to score. Free to play, no login, no ads.",
+    "meta_desc": "Knowledge Duel — ten questions, 15 seconds each, answer first to score. Free to play, no login, no ads during duels.",
     "og_title": "🧠 MemoryDuel · Knowledge Duel",
-    "og_desc": "Knowledge Duel — ten questions, 15 seconds each, answer first to score. Free to play, no login, no ads.",
+    "og_desc": "Knowledge Duel — ten questions, 15 seconds each, answer first to score. Free to play, no login, no ads during duels.",
     "og_image_alt": "MemoryDuel Knowledge Duel",
     "twitter_title": "🧠 MemoryDuel · Knowledge Duel",
-    "twitter_desc": "Ten questions, 15 seconds each, answer first to score · Free, no login, no ads"
+    "twitter_desc": "Ten questions, 15 seconds each, answer first to score · Free, no login, no ads during duels"
   },
   "seo": {
     "home": {
       "title": "MemoryDuel — Answer first. Win the duel.",
-      "desc": "1v1 knowledge duel across science, history, geography, sports, movies and more. Ten questions, 15 seconds each, answer first to score. No login, no install, no ads."
+      "desc": "1v1 knowledge duel across science, history, geography, sports, movies and more. Ten questions, 15 seconds each, answer first to score. No login, no install, no ads during duels."
     },
     "battle": {
       "title": "Knowledge Battle · 10 Questions, 15 Seconds Each · MemoryDuel",
-      "desc": "Free 1v1 knowledge battle. Ten questions, 15 seconds each, first correct answer takes the point. Science, history, geography, sport, movies and more. No login, no install, no ads."
+      "desc": "Free 1v1 knowledge battle. Ten questions, 15 seconds each, first correct answer takes the point. Science, history, geography, sport, movies and more. No login, no install, no ads during duels."
     },
     "daily": {
       "title": "Daily Challenge — MemoryDuel",
@@ -1529,7 +1544,7 @@
     "h1_main": "Knowledge Battle",
     "blurb": "Ten questions, 15 seconds each. Answer first to take the point — against the AI, a matched player, or a friend on a room code.",
     "you": "You",
-    "rival": "Rival",
+    "rival": "Opponent",
     "ready": "Ready to play",
     "matching": "Matching…",
     "versus_aria": "You versus a rival",
@@ -1547,7 +1562,9 @@
     "status_create_failed": "Create room failed: ",
     "note_suffix": " · 10 questions · 15s each",
     "network_error": "network error",
-    "retry_hint": ". Please retry."
+    "retry_hint": ". Please retry.",
+    "tag_friend": "Duel a friend",
+    "tag_practice": "Warm-up"
   },
   "howto": {
     "back": "← Back to Home",

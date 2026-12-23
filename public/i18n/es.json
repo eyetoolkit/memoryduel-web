@@ -694,9 +694,16 @@
     "reset_failed": "Reset Fallido"
   },
   "leaderboard": {
-    "unranked": "Sin clasificar",
-    "points": "pts",
-    "unavailable": "Clasificación no disponible"
+    "title": "Clasificación",
+    "sub": "Top 50 por puntuación · tabla histórica",
+    "me": "Mi puesto",
+    "me_unranked": "Aún no en el Top 50",
+    "rating": "Puntuación",
+    "wins": "Victorias",
+    "empty": "Aún no hay jugadores clasificados.",
+    "err": "Clasificación no disponible ahora.",
+    "note": "Reinicio semanal y pestañas de país/idioma/amigos llegarán pronto.",
+    "player": "Jugador"
   },
   "games": {
     "24": "Juego del 24",
@@ -860,7 +867,7 @@
     "preview_cat": "🔬 Ciencia · 15 s",
     "sec_battle_title": "Elige tu batalla",
     "sec_battle_sub": "El entrenamiento con IA siempre está listo. La partida online busca rival real.",
-    "tab_ai": "🤖 vs IA",
+    "tab_ai": "🤖 Práctica vs IA",
     "tab_online": "🌐 En línea",
     "cat_sel": "Elige una para empezar",
     "start_duel": "⚔️ Iniciar duelo",
@@ -896,7 +903,7 @@
     "step3_n": "Paso 3",
     "step3_t": "Responde primero para ganar",
     "step3_d": "Vence el reloj y a tu rival. Sube y gana insignias.",
-    "footer_blurb": "Duelos de conocimiento, 5 minutos a la vez. Sin anuncios y privado por defecto.",
+    "footer_blurb": "Duelos de conocimiento, 5 minutos a la vez. Sin anuncios durante los duelos y privado por defecto.",
     "footer_copy": "© 2026 MemoryDuel · Explora la familia Duel",
     "features_nav": "Funciones",
     "nav_play": "Jugar",
@@ -1319,7 +1326,7 @@
     "hero_sub": "Diez preguntas, quince segundos cada una. Cuanto antes aciertes, más puntos — contra una IA o un rival real.",
     "cta_main": "Empieza un duelo — es gratis",
     "cta_friend": "Juega con un amigo con código de sala",
-    "cta_micro": "Sin login · Sin instalación · Sin anuncios",
+    "cta_micro": "Sin login · Sin instalación · Sin anuncios durante los duelos",
     "stat_questions": "preguntas",
     "stat_languages": "idiomas",
     "stat_perq": "por pregunta",
@@ -1406,7 +1413,15 @@
     "cls_assignment_closed": "Esta tarea está cerrada — consulta a tu docente.",
     "cls_not_accepted": "No aceptado. Consulta a tu docente.",
     "cls_net_error": "Error de red — inténtalo de nuevo.",
-    "cls_skip": "Omitir por ahora"
+    "cls_skip": "Omitir por ahora",
+    "share_copy": "Copiar resultado y enlace",
+    "share_card": "Guardar tarjeta",
+    "share_copied": "¡Resultado y enlace copiados!",
+    "share_copy_failed": "No se pudo copiar — cópialo manualmente.",
+    "share_text": "MemoryDuel · {n}/{total} aciertos ({pct}%) · ¿Puedes superarme? {url}",
+    "share_card_sub": "MemoryDuel · Duelo de conocimiento",
+    "share_card_cta": "¿Puedes superar mi puntuación?",
+    "share_card_saved": "¡Tarjeta guardada!"
   },
   "kd_battle": {
     "title": "MemoryDuel · Duelo de Conocimientos",
@@ -1421,11 +1436,11 @@
   "seo": {
     "home": {
       "title": "MemoryDuel — Responde primero. Gana el duelo.",
-      "desc": "Duelo de conocimiento 1 contra 1 sobre ciencia, historia, geografía, deportes, cine y mucho más. Diez preguntas, 15 segundos cada una; responde primero para puntuar. Sin registro, sin instalación, sin anuncios."
+      "desc": "Duelo de conocimiento 1 contra 1 sobre ciencia, historia, geografía, deportes, cine y mucho más. Diez preguntas, 15 segundos cada una; responde primero para puntuar. Sin registro, sin instalación, sin anuncios durante los duelos."
     },
     "battle": {
       "title": "Batalla de conocimiento · 10 preguntas, 15 segundos cada una · MemoryDuel",
-      "desc": "Batalla de conocimiento 1 contra 1 gratis. Diez preguntas, 15 segundos cada una; la primera respuesta correcta se lleva el punto. Ciencia, historia, geografía, deporte, cine y mucho más. Sin registro, sin instalación, sin anuncios."
+      "desc": "Duelo de conocimiento 1 contra 1 gratis. Diez preguntas, 15 segundos cada una; la primera respuesta correcta suma el punto. Ciencia, historia, geografía, deportes, cine y más. Sin registro, sin instalación, sin anuncios durante los duelos."
     },
     "daily": {
       "title": "Reto diario — MemoryDuel",
@@ -1547,7 +1562,9 @@
     "status_create_failed": "No se pudo crear la sala: ",
     "note_suffix": " · 10 preguntas · 15 s cada una",
     "network_error": "error de red",
-    "retry_hint": ". Inténtalo de nuevo."
+    "retry_hint": ". Inténtalo de nuevo.",
+    "tag_friend": "Duelo con un amigo",
+    "tag_practice": "Calentamiento"
   },
   "howto": {
     "back": "← Volver al inicio",

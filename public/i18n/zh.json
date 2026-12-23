@@ -694,9 +694,16 @@
     "reset_failed": "重置失败"
   },
   "leaderboard": {
-    "unranked": "未入榜",
-    "points": "分",
-    "unavailable": "排行榜暂不可用"
+    "title": "排行榜",
+    "sub": "按积分排名前 50 · 当前为历史总榜",
+    "me": "我的名次",
+    "me_unranked": "暂未进入前 50",
+    "rating": "积分",
+    "wins": "胜场",
+    "empty": "暂无上榜玩家。",
+    "err": "排行榜暂时不可用。",
+    "note": "周重置与国家 / 语言 / 好友分榜将在下一阶段上线。",
+    "player": "玩家"
   },
   "games": {
     "24": "24 点",
@@ -860,7 +867,7 @@
     "preview_cat": "🔬 科学 · 每题15秒",
     "sec_battle_title": "选择你的对战",
     "sec_battle_sub": "AI 陪练随时待命。在线匹配会寻找真实对手。",
-    "tab_ai": "🤖 对战 AI",
+    "tab_ai": "🤖 AI 陪练",
     "tab_online": "🌐 在线",
     "cat_sel": "选一个开始",
     "start_duel": "⚔️ 开始对决",
@@ -896,7 +903,7 @@
     "step3_n": "第 3 步",
     "step3_t": "抢先作答获胜",
     "step3_d": "战胜倒计时与对手。爬升天梯，赢取徽章。",
-    "footer_blurb": "知识对决，每次五分钟。默认无广告、保护隐私。",
+    "footer_blurb": "知识对决，每次五分钟。对局中无广告、保护隐私。",
     "footer_copy": "© 2026 MemoryDuel · 探索 Duel 家族",
     "features_nav": "功能",
     "nav_play": "开始",
@@ -1319,7 +1326,7 @@
     "hero_sub": "10 道题，每题 15 秒。答对得 10 分，答得越快加成越高——对手可以是 AI，也可以是真人。",
     "cta_main": "开始对决 —— 完全免费",
     "cta_friend": "用房号和朋友对战",
-    "cta_micro": "免登录 · 免安装 · 无广告",
+    "cta_micro": "免登录 · 免安装 · 对局中无广告",
     "stat_questions": "道题库",
     "stat_languages": "种语言",
     "stat_perq": "每题限时",
@@ -1406,7 +1413,15 @@
     "cls_assignment_closed": "该作业已截止——请咨询老师。",
     "cls_not_accepted": "未被接受，请与老师确认。",
     "cls_net_error": "网络错误——请重试。",
-    "cls_skip": "暂时跳过"
+    "cls_skip": "暂时跳过",
+    "share_copy": "复制战绩与挑战链接",
+    "share_card": "保存战绩卡",
+    "share_copied": "战绩与挑战链接已复制！",
+    "share_copy_failed": "复制失败，请手动复制。",
+    "share_text": "记忆对决 · 答对 {n}/{total} 题（{pct}%）· 来挑战我？{url}",
+    "share_card_sub": "记忆对决 · 知识对决",
+    "share_card_cta": "你能比我分高吗？",
+    "share_card_saved": "战绩卡已保存！"
   },
   "kd_battle": {
     "title": "MemoryDuel · 知识对决",
@@ -1421,11 +1436,11 @@
   "seo": {
     "home": {
       "title": "MemoryDuel — 抢先作答，赢下对决。",
-      "desc": "涵盖科学、历史、地理、体育、电影等主题的 1v1 知识对决。十道题，每题 15 秒，抢先答对得分。免登录、免安装、无广告。"
+      "desc": "涵盖科学、历史、地理、体育、电影等主题的 1v1 知识对决。十道题，每题 15 秒，抢先答对得分。免登录、免安装、对局中无广告。"
     },
     "battle": {
       "title": "知识对决 · 10 道题，每题 15 秒 · MemoryDuel",
-      "desc": "免费 1v1 知识对决。十道题，每题 15 秒，先答对者得分。科学、历史、地理、体育、电影等应有尽有。免登录、免安装、无广告。"
+      "desc": "免费 1v1 知识对决。十道题，每题 15 秒，先答对者得分。科学、历史、地理、体育、电影等应有尽有。免登录、免安装、对局中无广告。"
     },
     "daily": {
       "title": "每日挑战 — MemoryDuel",
@@ -1547,7 +1562,9 @@
     "status_create_failed": "创建房间失败：",
     "note_suffix": " · 10 道题 · 每题 15 秒",
     "network_error": "网络错误",
-    "retry_hint": "，请重试。"
+    "retry_hint": "，请重试。",
+    "tag_friend": "约好友对战",
+    "tag_practice": "热身"
   },
   "howto": {
     "back": "← 返回首页",
