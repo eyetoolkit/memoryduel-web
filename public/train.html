@@ -1043,6 +1043,15 @@
 
     function renderResult(r) {
       var outcome = r.outcome || 'draw';
+      /* W1-1：完局漏斗事件（训练/AI 对局主引擎） */
+      if (typeof window.MD_FUNNEL_TRACK === 'function') {
+        window.MD_FUNNEL_TRACK('finish_duel', {
+          surface: 'train', mode: B.practiceMode ? 'practice' : 'ai',
+          score: Number(r.youScore) || 0, total: (B.questions || []).length,
+          outcome: outcome,
+          duration_ms: (B.answers || []).reduce(function (a, x) { return a + (Number(x && x.ms) || 0); }, 0),
+        });
+      }
       var title = outcome === 'win' ? T('battle.you_win','🎉 You win!') :
                   outcome === 'lose' ? T('battle.you_lose','😔 You lose. Try again!') :
                   T('battle.draw','🤝 Draw!');
@@ -1662,5 +1671,6 @@
 <script src="/i18n/lang-switcher.js?v=40" defer></script>
 <!-- md-theme:module -->
 <script type="module" src="/shared/theme.js?v=1"></script>
+<script type="module" src="/js/funnel-track.mjs?v=1"></script>
 </body>
 </html>

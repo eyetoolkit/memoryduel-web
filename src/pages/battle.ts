@@ -439,6 +439,12 @@ function finish() {
       reviewEl.hidden = false;
     }
   }
+  /* W1-1：完局漏斗事件（复用 /api/md/track，不改 Worker schema） */
+  (window as any).MD_FUNNEL_TRACK?.('finish_duel', {
+    surface: 'battle', mode: roomCode ? 'room' : 'free',
+    score: solvedCount, total: TOTAL, correct: solvedCount,
+    duration_ms: elapsed, outcome, pct,
+  });
   bindShare(solvedCount, TOTAL, pct);
 }
 
@@ -482,6 +488,7 @@ function bindShare(n: number, total: number, pct: number): void {
 
   $('bd-share-copy')?.addEventListener('click', async () => {
     const ok = await copyText(shareText);
+    if (ok) (window as any).MD_FUNNEL_TRACK?.('share', { surface: 'battle', type: 'text' });
     say(ok
       ? T('bd.share_copied', undefined, 'Result & challenge link copied!')
       : T('bd.share_copy_failed', undefined, 'Copy failed — please select and copy manually.'));
@@ -504,6 +511,7 @@ function bindShare(n: number, total: number, pct: number): void {
           url: 'www.memoryduel.com/battle?ref=challenge',
         }, 'memory');
         sc.downloadCard(cv, 'memoryduel-battle.png', 'memory');
+        (window as any).MD_FUNNEL_TRACK?.('share', { surface: 'battle', type: 'card' });
         say(T('bd.share_card_saved', undefined, 'Result card saved!'));
         return;
       } catch { /* 分享卡失败降级为文本复制 */ }

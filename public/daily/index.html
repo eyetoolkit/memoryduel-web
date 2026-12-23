@@ -689,6 +689,17 @@
 
     var payload = { answers: S.answers.filter(Boolean), lang: lang };
     api('POST', '/api/md/kdaily/submit', payload).then(function (d) {
+      /* W1-1：每日完局漏斗事件（daily_done + finish_duel，复用 /api/md/track） */
+      if (typeof window.MD_FUNNEL_TRACK === 'function') {
+        window.MD_FUNNEL_TRACK('daily_done', {
+          score: Number(d.score) || 0, correct: Number(d.correct) || 0,
+          total: S.questions.length || 10, streak: Number(d.streak) || 0, ms: Number(d.ms) || 0,
+        });
+        window.MD_FUNNEL_TRACK('finish_duel', {
+          surface: 'daily', mode: 'daily', score: Number(d.score) || 0,
+          total: S.questions.length || 10, correct: Number(d.correct) || 0, duration_ms: Number(d.ms) || 0,
+        });
+      }
       clearDraft();
       S.result = d;
       S.streak = d.streak || 0;
@@ -858,6 +869,7 @@
       var cv = $('kdCardCanvas');
       window.ShareCard.renderCard(cv, buildShareCard(), 'memory');
       window.ShareCard.downloadCard(cv, 'memoryduel-daily-' + (S.no || 'today') + '.png', 'memory');
+      if (typeof window.MD_FUNNEL_TRACK === 'function') window.MD_FUNNEL_TRACK('share', { surface: 'daily', type: 'card' });
       $('kdCardTxt').textContent = K('card_done', 'Saved');
       setTimeout(function () { $('kdCardTxt').textContent = K('card', 'Share card'); }, 1800);
     } catch (e) { doShare(); }
@@ -866,6 +878,7 @@
   function doShare() {
     var text = shareText();
     var done = function () {
+      if (typeof window.MD_FUNNEL_TRACK === 'function') window.MD_FUNNEL_TRACK('share', { surface: 'daily', type: 'text' });
       $('kdShareTxt').textContent = K('share_done', 'Copied');
       setTimeout(function () { $('kdShareTxt').textContent = K('share', 'Share result'); }, 1800);
     };
@@ -966,6 +979,7 @@
 </script>
 <script src="/i18n/lang-switcher.js?v=40" defer></script>
 <script type="module" src="/shared/theme.js?v=1"></script>
+<script type="module" src="/js/funnel-track.mjs?v=1"></script>
 <script type="module" src="/js/home-funnel.mjs?v=2"></script>
 </body>
 </html>

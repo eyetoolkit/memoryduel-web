@@ -622,5 +622,21 @@
 <script src="/i18n/lang-switcher.js?v=40" defer></script>
 <!-- md-theme:module -->
 <script type="module" src="/shared/theme.js?v=1"></script>
+<script type="module" src="/js/funnel-track.mjs?v=1"></script>
+<!-- W1-1：注册成功事件（观察 auth-modal 的成功提示，不改共享 auth-modal.js） -->
+<script>
+(function () {
+  if (!window.MutationObserver) return;
+  var seen = false;
+  /* #auth-error 由 auth-modal.js 延迟挂载，故观察 body 子树而非该节点本身 */
+  new MutationObserver(function () {
+    if (seen) return;
+    var box = document.getElementById('auth-error');
+    if (!box || !/success|成功|verification email|激活/i.test(box.textContent || '')) return;
+    seen = true;
+    if (typeof window.MD_FUNNEL_TRACK === 'function') window.MD_FUNNEL_TRACK('signup', { surface: 'membership' });
+  }).observe(document.body, { childList: true, characterData: true, subtree: true });
+})();
+</script>
 </body>
 </html>
