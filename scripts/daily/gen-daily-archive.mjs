@@ -164,21 +164,41 @@ function renderDay(day, lang, allDays, todayStr) {
   const available = LANGS.filter((l) => day.sets[l]);
   const alternates = available.map((l) => [l, dayPath(l, date)]);
   alternates.push(['x-default', dayPath('en', date)]);
+  const stamp = date + 'T00:00:00Z';
+  const qaEntities = qs.map((q) => ({
+    '@type': 'Question',
+    name: q.q,
+    datePublished: stamp,
+    answerCount: 1,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: [q.options[q.correct_index], q.explain].filter(Boolean).join(' — '),
+      datePublished: stamp,
+    },
+  }));
   const ldGraph = [
     {
       '@type': 'FAQPage',
       name: u.titleDay(date),
       datePublished: date,
+      dateModified: stamp,
       inLanguage: HL[lang],
       url: ORIGIN + canonical,
-      mainEntity: qs.map((q) => ({
-        '@type': 'Question',
-        name: q.q,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: [q.options[q.correct_index], q.explain].filter(Boolean).join(' — '),
-        },
-      })),
+      isPartOf: { '@id': ORIGIN + '/#website' },
+      publisher: { '@id': ORIGIN + '/#organization' },
+      mainEntity: qaEntities,
+    },
+    {
+      '@type': 'QAPage',
+      '@id': ORIGIN + canonical + '#qa',
+      name: u.titleDay(date),
+      datePublished: stamp,
+      dateModified: stamp,
+      inLanguage: HL[lang],
+      url: ORIGIN + canonical,
+      isPartOf: { '@id': ORIGIN + '/#website' },
+      publisher: { '@id': ORIGIN + '/#organization' },
+      mainEntity: qaEntities,
     },
     {
       '@type': 'BreadcrumbList',

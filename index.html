@@ -46,6 +46,40 @@
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
   }
 </script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.memoryduel.com/#organization",
+        "name": "MemoryDuel",
+        "url": "https://www.memoryduel.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.memoryduel.com/assets/img/favicon.svg"
+        },
+        "description": "90-second knowledge duels, daily challenge and async friend challenges in 6 languages."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.memoryduel.com/#website",
+        "name": "MemoryDuel",
+        "url": "https://www.memoryduel.com/",
+        "inLanguage": ["en", "zh-CN", "ja", "es", "fr", "de"],
+        "publisher": { "@id": "https://www.memoryduel.com/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.memoryduel.com/search/?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+</script>
 <!-- 三站共享令牌：/shared/tokens.css (v3) 为真相源；home.css 只保留 --orange* 历史别名。 -->
   <link rel="stylesheet" href="/shared/tokens.css?v=v3">
   <link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
