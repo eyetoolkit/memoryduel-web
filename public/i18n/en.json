@@ -1769,7 +1769,15 @@
     "share_invite_reply": "I scored {score} on these exact 10 questions. Can you beat my score? Take my rematch:",
     "play_t": "Send a challenge link",
     "play_d": "Answer 10 questions now and get a link to send your friend. They answer whenever they want — no need to be online together.",
-    "play_tag": "No need to be online together"
+    "play_tag": "No need to be online together",
+    "bm_top_set": "Top {top}% of same-set players · beat {beat}% (#{rank}/{group})",
+    "bm_top_day": "Top {top}% of today's players · beat {beat}% (#{rank}/{group})",
+    "bm_card_set": "Top {top}% on this set · beat {beat}%",
+    "bm_card_day": "Top {top}% today · beat {beat}%",
+    "bm_count_set": "Beat {beaten} of {n} other players on this set",
+    "bm_count_day": "Beat {beaten} of {n} other players today",
+    "bm_none": "{correct}/{total} correct",
+    "bm_streak": " · 🔥 {streak}-day streak"
   },
   "plus": {
     "nav_play": "Play",

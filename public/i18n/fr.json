@@ -1769,7 +1769,15 @@
     "share_invite_reply": "J’ai marqué {score} sur exactement ces 10 questions. Peux-tu battre ce score ? Prends ma revanche :",
     "play_t": "Envoyer un lien de défi (asynchrone)",
     "play_d": "Réponds à 10 questions et obtiens un lien à envoyer à un ami. Il répond quand il veut — pas besoin d’être en ligne en même temps.",
-    "play_tag": "Pas besoin d’être en ligne ensemble"
+    "play_tag": "Pas besoin d’être en ligne ensemble",
+    "bm_top_set": "Top {top}% sur cette série · devance {beat}% (#{rank}/{group})",
+    "bm_top_day": "Top {top}% aujourd'hui · devance {beat}% (#{rank}/{group})",
+    "bm_card_set": "Top {top}% sur cette série · {beat}% devancés",
+    "bm_card_day": "Top {top}% du jour · {beat}% devancés",
+    "bm_count_set": "Devant {beaten} joueurs sur {n} sur cette série",
+    "bm_count_day": "Devant {beaten} joueurs sur {n} aujourd'hui",
+    "bm_none": "{correct}/{total} bonnes réponses",
+    "bm_streak": " · 🔥 série de {streak} j"
   },
   "plus": {
     "nav_play": "Jouer",

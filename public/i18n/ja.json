@@ -1769,7 +1769,15 @@
     "share_invite_reply": "まったく同じ10問で {score} 点を出したよ。超えられる？リベンジ受けてね：",
     "play_t": "挑戦リンクを送る（非同期）",
     "play_d": "今すぐ10問に答えてリンクを友達に送ろう。相手は好きな時に回答——同時にオンラインである必要はありません。",
-    "play_tag": "同時オンライン不要"
+    "play_tag": "同時オンライン不要",
+    "bm_top_set": "同じ問題セットのプレイヤーの {beat}% を超え Top {top}%（{rank}/{group} 位）",
+    "bm_top_day": "今日の挑戦者の {beat}% を超え Top {top}%（{rank}/{group} 位）",
+    "bm_card_set": "同一セット Top {top}% · {beat}% 超",
+    "bm_card_day": "本日 Top {top}% · {beat}% 超",
+    "bm_count_set": "同一セットで {n} 人中 {beaten} 人を突破",
+    "bm_count_day": "本日のほかの挑戦者 {n} 人中 {beaten} 人を突破",
+    "bm_none": "{total} 問中 {correct} 問正解",
+    "bm_streak": " · 🔥 {streak} 日連続"
   },
   "plus": {
     "nav_play": "プレイ",

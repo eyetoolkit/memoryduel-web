@@ -1769,7 +1769,15 @@
     "share_invite_reply": "同样这 10 题我拿了 {score} 分，你能赢我吗？来接受我的回敬战书：",
     "play_t": "发战书链接（异步约战）",
     "play_d": "你现在答 10 题并生成专属链接发给朋友，TA 有空随时作答——不用同时在线。",
-    "play_tag": "不用同时在线"
+    "play_tag": "不用同时在线",
+    "bm_top_set": "超过 {beat}% 同题挑战者 · Top {top}%（第 {rank}/{group} 名）",
+    "bm_top_day": "超过 {beat}% 今日挑战者 · Top {top}%（第 {rank}/{group} 名）",
+    "bm_card_set": "同题 Top {top}% · 超 {beat}%",
+    "bm_card_day": "今日 Top {top}% · 超 {beat}%",
+    "bm_count_set": "超过当前 {beaten}/{n} 名同题对手",
+    "bm_count_day": "超过当前 {beaten}/{n} 名今日对手",
+    "bm_none": "{correct}/{total} 题答对",
+    "bm_streak": " · 🔥 连胜 {streak} 天"
   },
   "plus": {
     "nav_play": "开始玩",

@@ -1769,7 +1769,15 @@
     "share_invite_reply": "Saqué {score} en exactamente estas 10 preguntas. ¿Puedes superar mi marca? Toma mi revancha:",
     "play_t": "Enviar enlace de desafío (asíncrono)",
     "play_d": "Responde 10 preguntas ahora y obtén un enlace para tu amigo. Lo responde cuando quiera: no necesitan estar en línea a la vez.",
-    "play_tag": "Sin coincidir en línea"
+    "play_tag": "Sin coincidir en línea",
+    "bm_top_set": "Top {top}% del mismo set · superas al {beat}% (#{rank}/{group})",
+    "bm_top_day": "Top {top}% de hoy · superas al {beat}% (#{rank}/{group})",
+    "bm_card_set": "Top {top}% en este set · {beat}% superado",
+    "bm_card_day": "Top {top}% hoy · {beat}% superado",
+    "bm_count_set": "Superas a {beaten} de {n} jugadores en este set",
+    "bm_count_day": "Superas a {beaten} de {n} jugadores hoy",
+    "bm_none": "{correct}/{total} aciertos",
+    "bm_streak": " · 🔥 racha de {streak} días"
   },
   "plus": {
     "nav_play": "Jugar",

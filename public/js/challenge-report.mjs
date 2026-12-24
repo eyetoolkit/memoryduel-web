@@ -12,6 +12,8 @@
      · /api/md/* 只认 X-Player-ID + X-Player-Token（不读 cookie）
    ═══════════════════════════════════════════════════════════════ */
 
+import { benchmarkLine, benchmarkCardLine, benchmarkBadge } from './share-benchmark.mjs?v=1';
+
 const SESSION_KEY = 'md_session';
 const API = '/api/md/challenge';
 const TOTAL = 10;
@@ -165,7 +167,8 @@ function shareCardData(id, res, questions) {
     gameName: t('challenge.title'),
     title: `${res.score} / ${(questions && questions.length) || TOTAL}`,
     subtitle: `${res.correct}/${res.total || TOTAL} correct · Knowledge Battle`,
-    badge: res.versus && res.versus.outcome === 'win' ? '🏆 ' + t('challenge.win') : null,
+    badge: benchmarkBadge(res.benchmark) || (res.versus && res.versus.outcome === 'win' ? '🏆 ' + t('challenge.win') : null),
+    ...(benchmarkCardLine(res.benchmark) ? { metaLines: [benchmarkCardLine(res.benchmark)] } : {}),
     grid,
     gridText: `${res.correct}/${res.total || TOTAL}`,
     cta: t('challenge.accept'),
@@ -180,10 +183,12 @@ function canonicalOrigin() {
   return 'https://www.memoryduel.com';
 }
 function shareText(id, res) {
-  return `${t('challenge.share_invite', { score: res.score })}\n${canonicalOrigin()}/r/${id}`;
+  const bm = benchmarkLine(res.benchmark);
+  return `${t('challenge.share_invite', { score: res.score })}${bm ? '\n' + bm : ''}\n${canonicalOrigin()}/r/${id}`;
 }
 function revengeShareText(url, res) {
-  return `${t('challenge.share_invite_reply', { score: res.score })}\n${url}`;
+  const bm = benchmarkLine(res.benchmark);
+  return `${t('challenge.share_invite_reply', { score: res.score })}${bm ? '\n' + bm : ''}\n${url}`;
 }
 
 /* ─── G1-1：一键回敬（服务端复制同 qids + 服务端判分的本人比分，幂等防刷）─── */
@@ -227,7 +232,7 @@ async function mount(id) {
 
   /* 已完成：直接渲染战报 */
   if (initial && Array.isArray(initial.marks) && initial.marks.length) {
-    renderReport(id, data, initial, questions, mePid);
+    renderReport(id, data, Object.assign({}, initial, { benchmark: initial.benchmark || data.benchmark || null }), questions, mePid);
     return;
   }
 
@@ -310,6 +315,7 @@ function renderReport(id, data, res, questions, mePid) {
       <h1 class="ch-h1">${res.score} <span style="font-size:16px;color:var(--text-muted,#6B7280);font-weight:600">/ ${res.total || TOTAL}</span></h1>
       <p class="ch-sub">${res.correct}/${res.total || TOTAL} correct${res.replayed ? ' · ' + esc(t('challenge.replayed')) : ''}</p>
       ${renderGrid(res.marks)}
+      ${benchmarkLine(res.benchmark) ? `<p id="chBenchmark" style="margin:12px 0 4px;font-weight:700;font-size:15px;color:var(--brand-600,#4F46E5)">🏆 ${esc(benchmarkLine(res.benchmark))}</p>` : ''}
       ${renderVersus(res.versus)}
       <div class="ch-rev-box" style="margin:20px 0 6px;padding:18px;border-radius:14px;border:2px solid var(--brand-600,#4F46E5);background:color-mix(in srgb, var(--brand-600,#4F46E5) 6%, transparent)">
         <span class="ch-chip">⚔️ ${esc(t('challenge.revenge_chip'))}</span>

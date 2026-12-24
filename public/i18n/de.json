@@ -1769,7 +1769,15 @@
     "share_invite_reply": "Ich habe bei genau diesen 10 Fragen {score} Punkte geholt. Schlägst du mich? Hier ist meine Revanche:",
     "play_t": "Duell-Link senden (asynchron)",
     "play_d": "Beantworte jetzt 10 Fragen und schick den Link an einen Freund. Der antwortet, wann immer er will – gleichzeitig online ist nicht nötig.",
-    "play_tag": "Nicht gleichzeitig online nötig"
+    "play_tag": "Nicht gleichzeitig online nötig",
+    "bm_top_set": "Top {top}% im selben Set · schlägt {beat}% (#{rank}/{group})",
+    "bm_top_day": "Top {top}% heute · schlägt {beat}% (#{rank}/{group})",
+    "bm_card_set": "Top {top}% im Set · {beat}% geschlagen",
+    "bm_card_day": "Top {top}% heute · {beat}% geschlagen",
+    "bm_count_set": "{beaten} von {n} anderen im selben Set geschlagen",
+    "bm_count_day": "{beaten} von {n} anderen heute geschlagen",
+    "bm_none": "{correct}/{total} richtig",
+    "bm_streak": " · 🔥 {streak}-Tage-Serie"
   },
   "plus": {
     "nav_play": "Spielen",

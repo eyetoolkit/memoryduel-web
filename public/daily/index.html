@@ -348,6 +348,7 @@
     </div>
 
     <div class="kd-grid" id="kdGrid" aria-hidden="true"></div>
+    <p id="kdBmLine" hidden style="text-align:center;margin:12px 0 4px;font-weight:700;font-size:15px;color:var(--kd-indigo)"></p>
 
     <div class="kd-actions">
       <button class="kd-btn" type="button" id="kdShare">
@@ -463,7 +464,7 @@
   var V = { intro: $('viewIntro'), play: $('viewPlay'), result: $('viewResult') };
   var S = {
     date: '', no: 1, questions: [], idx: 0, answers: [], timer: null, t0: 0, elapsed: 0,
-    busy: false, result: null, windowMs: 15000, streak: 0, players: 0, rank: null, pendingDraft: null
+    busy: false, result: null, windowMs: 15000, streak: 0, players: 0, rank: null, pendingDraft: null, benchmark: null
   };
   var DRAFT_KEY = 'md_kdaily_draft';
 
@@ -730,7 +731,17 @@
   }
 
   /* ══════════ 结果渲染 ══════════ */
+  function paintBenchmark() {
+    var el = $('kdBmLine');
+    if (!el) return;
+    var api = window.MD_BENCHMARK;
+    var line = (api && S.benchmark) ? api.benchmarkLine(S.benchmark) : '';
+    el.textContent = line ? ('🏆 ' + line) : '';
+    el.hidden = !line;
+  }
+  window.__paintKdBenchmark = paintBenchmark;
   function paintResult(r, full) {
+    S.benchmark = (full && full.benchmark) || (r && r.benchmark) || null;
     var total = (full && full.total) || S.questions.length || 10;
     var correct = r.correct || 0;
     var score = r.score || 0;
@@ -839,6 +850,7 @@
       + ' · ' + (r.score || 0) + ' ' + K('pts', 'pts')
       + (S.streak ? ' · 🔥' + S.streak : '') + '\n'
       + rows.join('\n') + '\n'
+      + ((window.MD_BENCHMARK && S.benchmark && window.MD_BENCHMARK.benchmarkLine(S.benchmark)) ? window.MD_BENCHMARK.benchmarkLine(S.benchmark) + '\n' : '')
       + 'https://www.memoryduel.com/daily/?ref=share';
   }
 
@@ -852,13 +864,16 @@
     if (S.streak > 0) lines.push('🔥 ' + S.streak + ' ' + K('streak_days', 'day streak'));
     lines.push('⭐ ' + score + ' ' + K('pts', 'pts'));
     if (S.no) lines.push('#' + S.no + (S.date ? ' · ' + S.date : ''));
+    var bmLine = (window.MD_BENCHMARK && S.benchmark) ? window.MD_BENCHMARK.benchmarkCardLine(S.benchmark) : '';
+    if (bmLine) lines.unshift(bmLine);
+    var bmBadge = (window.MD_BENCHMARK && S.benchmark) ? window.MD_BENCHMARK.benchmarkBadge(S.benchmark) : null;
     return {
       game: 'daily-challenge',
       icon: '🧠',
       gameName: K('card_game', 'Daily Challenge'),
       title: correct + ' / ' + total,
       subtitle: K('card_sub', 'MemoryDuel Daily'),
-      badge: S.streak > 0 ? { icon: '🔥', text: S.streak + ' ' + K('badge_streak', 'DAY STREAK') } : null,
+      badge: bmBadge || (S.streak > 0 ? { icon: '🔥', text: S.streak + ' ' + K('badge_streak', 'DAY STREAK') } : null),
       cta: K('card_cta', 'Same ten questions for everyone — can you beat your streak?'),
       metaLines: lines,
       url: 'www.memoryduel.com/daily/'
@@ -987,6 +1002,11 @@
 <script type="module" src="/shared/theme.js?v=1"></script>
 <script type="module" src="/js/funnel-track.mjs?v=1"></script>
 <script type="module" src="/js/home-funnel.mjs?v=2"></script>
+<script type="module" src="/js/share-benchmark.mjs?v=1"></script>
+<script type="module">
+  import '/js/share-benchmark.mjs?v=1';
+  if (window.__paintKdBenchmark) window.__paintKdBenchmark();
+</script>
 <script type="module" src="/js/challenge-report.mjs?v=1"></script>
 </body>
 </html>
