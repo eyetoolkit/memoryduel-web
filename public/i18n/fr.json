@@ -1375,7 +1375,8 @@
     "daily_cta": "Jouer aujourd'hui →",
     "qz_more": "Plus de sujets",
     "board_weekly_label": "Meilleurs de la semaine",
-    "board_alltime_label": "Classement par rating"
+    "board_alltime_label": "Classement par rating",
+    "cta_challenge": "Défier un ami (pas besoin d’être en ligne ensemble)"
   },
   "mm_privacy_40": "<strong>Comptage anonyme des visites</strong> : nous exploitons sous <code>/__uv</code> un compteur first-party sans cookie pour mesurer le nombre de navigateurs distincts qui visitent le site chaque jour. Notre serveur edge dérive un hachage journalier éphémère à partir de l'adresse IP de la requête, de l'agent utilisateur et de la date UTC, puis ne conserve que le nombre agrégé. Il ne dépose aucun cookie, ne lit aucune saisie de formulaire, n'utilise aucun service tiers et ne construit aucun profil inter-sites. Il s'agit de statistiques agrégées strictement anonymes, qui ne dépendent d'aucun choix de consentement.",
   "mm_privacy_41": "7a. Mise à jour COPPA 2025 (utilisateurs aux États-Unis)",
@@ -1713,7 +1714,7 @@
   "play": {
     "nav_board": "Classement",
     "title": "Choisis ton duel",
-    "sub": "Trois façons de jouer. Touche une carte et commence en un pas.",
+    "sub": "Quotidien, défi par lien (asynchrone), code salon en direct ou entraînement IA — un clic et c’est parti.",
     "daily_t": "Défi du jour",
     "daily_d": "Dix questions, une seule tentative, le même jeu pour tout le monde. Noté côté serveur avec série — nouveau jeu à 00:00 UTC.",
     "friend_t": "Défier un ami",
@@ -1724,7 +1725,10 @@
     "daily_done": "Joué aujourd’hui",
     "daily_new": "Nouveau aujourd’hui",
     "nav_quick": "Vue démarrage rapide",
-    "nav_full": "Lobby complet et codes"
+    "nav_full": "Lobby complet et codes",
+    "room_t": "Duel en direct avec un code de salon",
+    "room_d": "Les deux jouent en même temps. Crée un code à 6 caractères à partager, ou saisis celui d’un ami dans le lobby.",
+    "live_tag": "En même temps"
   },
   "challenge": {
     "title": "Duel de Connaissances",
@@ -1750,7 +1754,22 @@
     "net_err": "Erreur réseau, réessayez",
     "replayed": "Vous avez déjà répondu à ce défi",
     "back": "← Retour au rapport",
-    "home": "MemoryDuel"
+    "home": "MemoryDuel",
+    "revenge_chip": "Revanche · Les mêmes 10 questions",
+    "revenge_title": "Renvoie ton score à ton adversaire",
+    "revenge": "Lui répondre avec ces 10 questions",
+    "revenge_sub": "Génère ton propre lien de défi avec ton score, puis renvoie-le : à lui de te battre ! Valable 48 heures.",
+    "revenge_loading": "Création de ton lien de revanche…",
+    "revenge_ready": "Lien de revanche prêt ! Copie-le et envoie-le lui :",
+    "copy_link": "Copier le lien de défi",
+    "share_link": "Partager",
+    "open_link": "Ouvrir mon lien",
+    "result_required": "Termine d’abord ces 10 questions pour créer ton lien de revanche.",
+    "share_invite": "J’ai marqué {score} sur ces 10 questions — peux-tu me battre ? Relève le défi :",
+    "share_invite_reply": "J’ai marqué {score} sur exactement ces 10 questions. Peux-tu battre ce score ? Prends ma revanche :",
+    "play_t": "Envoyer un lien de défi (asynchrone)",
+    "play_d": "Réponds à 10 questions et obtiens un lien à envoyer à un ami. Il répond quand il veut — pas besoin d’être en ligne en même temps.",
+    "play_tag": "Pas besoin d’être en ligne ensemble"
   },
   "plus": {
     "nav_play": "Jouer",

@@ -1375,7 +1375,8 @@
     "daily_cta": "Play today →",
     "qz_more": "More topics",
     "board_weekly_label": "This week's leaders",
-    "board_alltime_label": "Top by rating"
+    "board_alltime_label": "Top by rating",
+    "cta_challenge": "Challenge a friend (no need to be online together)"
   },
   "mm_privacy_40": "<strong>Anonymous visit counting</strong>: we run a first-party, cookieless counter at <code>/__uv</code> to measure how many distinct browsers visit each day. Our edge server derives a short-lived daily hash from the request's IP address, user agent and the UTC date, then keeps only the aggregate count. It sets no cookies, reads no form input, uses no third-party service and does not build a cross-site profile. This is strictly anonymous aggregate statistics and does not depend on any consent choice.",
   "mm_privacy_41": "7a. COPPA 2025 Update (US users)",
@@ -1713,7 +1714,7 @@
   "play": {
     "nav_board": "Leaderboard",
     "title": "Choose your duel",
-    "sub": "Three ways to play. Tap a card and start in one step.",
+    "sub": "Daily set, async friend challenge, live room code, or AI warm-up — pick and play in one tap.",
     "daily_t": "Daily challenge",
     "daily_d": "Ten questions, one attempt, the same set for everyone. Server-scored, with a streak — new set at 00:00 UTC.",
     "friend_t": "Duel a friend",
@@ -1724,7 +1725,10 @@
     "daily_done": "Played today",
     "daily_new": "New today",
     "nav_quick": "Quick-start view",
-    "nav_full": "Full lobby & room codes"
+    "nav_full": "Full lobby & room codes",
+    "room_t": "Live duel with a room code",
+    "room_d": "Both play at the same time. Create a 6-character room code and share it, or enter a friend’s code in the lobby.",
+    "live_tag": "Same time online"
   },
   "challenge": {
     "title": "Knowledge Battle",
@@ -1750,7 +1754,22 @@
     "net_err": "Network error, please retry",
     "replayed": "You already played this challenge",
     "back": "← Back to report",
-    "home": "MemoryDuel"
+    "home": "MemoryDuel",
+    "revenge_chip": "Rematch · Same 10 questions",
+    "revenge_title": "Send your score back to them",
+    "revenge": "Challenge them back with these 10 questions",
+    "revenge_sub": "Get your own challenge link with your score on the card — send it back and see if they can beat you. Valid 48 hours.",
+    "revenge_loading": "Creating your rematch link…",
+    "revenge_ready": "Rematch link ready! Copy and send it back to them:",
+    "copy_link": "Copy challenge link",
+    "share_link": "Share",
+    "open_link": "Open my link",
+    "result_required": "Finish these 10 questions first to unlock your rematch link.",
+    "share_invite": "I scored {score} on these 10 questions — can you beat me? Take the challenge:",
+    "share_invite_reply": "I scored {score} on these exact 10 questions. Can you beat my score? Take my rematch:",
+    "play_t": "Send a challenge link",
+    "play_d": "Answer 10 questions now and get a link to send your friend. They answer whenever they want — no need to be online together.",
+    "play_tag": "No need to be online together"
   },
   "plus": {
     "nav_play": "Play",

@@ -41,10 +41,11 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
 .tag.state{color:#b45309;background:rgba(245,158,11,.12);border-color:transparent}
 .arrow{position:absolute;right:20px;top:22px;font-size:18px;color:var(--brand,#4F46E5)}
 .note{margin-top:20px;font-size:12px;color:var(--text-muted,#64748b);line-height:1.6}
-.ch-cta{margin-top:14px;text-align:center}
-.ch-cta button{background:transparent;border:1px dashed var(--brand,#4F46E5);color:var(--brand,#4F46E5);
-  border-radius:12px;padding:11px 18px;font:700 14px var(--ui,system-ui,sans-serif);cursor:pointer}
-.ch-cta button:hover{background:var(--brand-soft,rgba(79,70,229,.10))}
+.card-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:2px;
+  background:var(--brand,#4F46E5);color:#fff;border:0;border-radius:11px;padding:11px 18px;
+  font:700 14px var(--ui,system-ui,sans-serif);cursor:pointer;transition:filter .12s}
+.card-cta:hover{filter:brightness(1.08)}
+.card-cta:disabled{opacity:.6;cursor:wait}
 @media(max-width:480px){.card{padding:16px 18px}.arrow{right:16px;top:18px}}
 </style>
 </head>
@@ -52,7 +53,7 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
 <header class="nav"><a href="/">MemoryDuel</a><span class="spacer"></span><a href="/how-to-play/" data-i18n="home_v2.nav_how">How to play</a><a href="/leaderboard/" data-i18n="play.nav_board" style="margin-left:16px">Leaderboard</a></header>
 <main class="wrap">
   <h1 data-i18n="play.title">Choose your duel</h1>
-  <p class="sub" data-i18n="play.sub">Three ways to play. Tap a card and start in one step.</p>
+  <p class="sub" data-i18n="play.sub">Daily set, async friend challenge, live room code, or AI warm-up — pick and play in one tap.</p>
   <div class="cards">
     <!-- 01 · 每日挑战：今日已玩/未玩状态由 /api/md/kdaily/today 只读探测 -->
     <a class="card feat" id="playDaily" href="/daily/" data-track="start_duel" data-entry="play_daily" data-mode="daily">
@@ -61,12 +62,19 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
       <p data-i18n="play.daily_d">Ten questions, one attempt, the same set for everyone. Server-scored, with a streak — new set at 00:00 UTC.</p>
       <div class="card-meta"><span class="tag gold" data-i18n="dl.tag_daily">One a day</span><span class="tag" data-i18n="play.eta">~90 seconds</span><span class="tag state" id="playDailyState" hidden></span></div>
     </a>
-    <!-- 02 · 和朋友打：房间码约战（异步战书 W3-1 后端就绪后升级为默认） -->
+    <!-- 02 · G1-1 主推异步战书：发起固化 10 题 → 分享 /r/<id> 链接，朋友不用同时在线 -->
+    <div class="card feat" id="playChallengeCard">
+      <div class="card-top"><span class="card-ico" aria-hidden="true">⚔️</span><h2 data-i18n="challenge.play_t">Send a challenge link</h2></div>
+      <p data-i18n="challenge.play_d">Answer 10 questions now and get a link to send your friend. They answer whenever they want — no need to be online together.</p>
+      <div class="card-meta" style="margin-bottom:12px"><span class="tag gold" data-i18n="challenge.play_tag">No need to be online together</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
+      <div><button type="button" class="card-cta" data-challenge-create data-entry="play_challenge" data-track="start_duel" data-mode="async"><span data-i18n="challenge.create">Send a challenge</span> &rarr;</button></div>
+    </div>
+    <!-- 03 · 房码实时约战：与异步战书明确区分「双方同时在线」 -->
     <a class="card" id="playFriend" href="/games/knowledge-duel/lobby/" data-track="start_duel" data-entry="play_friend" data-mode="create">
       <span class="arrow" aria-hidden="true">&rarr;</span>
-      <div class="card-top"><span class="card-ico" aria-hidden="true">🏠</span><h2 data-i18n="play.friend_t">Duel a friend</h2></div>
-      <p data-i18n="play.friend_d">Create a duel, get a 6-character code and share it with a friend. No login needed.</p>
-      <div class="card-meta"><span class="tag gold" data-i18n="lobby_ui.tag_friend">Duel a friend</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
+      <div class="card-top"><span class="card-ico" aria-hidden="true">🏠</span><h2 data-i18n="play.room_t">Live duel with a room code</h2></div>
+      <p data-i18n="play.room_d">Both play at the same time. Create a 6-character room code and share it, or enter a friend’s code in the lobby.</p>
+      <div class="card-meta"><span class="tag" data-i18n="play.live_tag">Same time online</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
     </a>
     <!-- 03 · AI 陪练：G0-3 起后端已把 AI 局与排位 rating 隔离，如实标「练习不计段位」 -->
     <a class="card" id="playAi" href="/train.html?mode=ai&amp;cat=general" data-track="start_duel" data-entry="play_ai" data-mode="ai">
@@ -76,10 +84,6 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
       <div class="card-meta"><span class="tag" data-i18n="lobby_ui.tag_practice">Warm-up</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
     </a>
   </div>
-  <!-- W3-4：异步战书入口（发起后固化 10 题，生成 /r/<id> 公开战报链接） -->
-  <div class="ch-cta"><button type="button" data-challenge-create data-entry="play_challenge">
-    <span data-i18n="challenge.create">Send a challenge</span> &rarr;
-  </button></div>
   <p class="note"><a href="/games/knowledge-duel/lobby/" data-i18n="play.nav_full">Full lobby &amp; room codes</a></p>
   <p class="note" data-i18n="play.note">No login, no install, no ads during duels. Ten questions, 15 seconds each.</p>
 </main>

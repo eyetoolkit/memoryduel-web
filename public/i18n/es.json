@@ -1375,7 +1375,8 @@
     "daily_cta": "Juega hoy →",
     "qz_more": "Más temas",
     "board_weekly_label": "Líderes de la semana",
-    "board_alltime_label": "Ranking por rating"
+    "board_alltime_label": "Ranking por rating",
+    "cta_challenge": "Desafía a un amigo (no hace falta coincidir en línea)"
   },
   "mm_privacy_40": "<strong>Recuento anónimo de visitas</strong>: en <code>/__uv</code> ejecutamos un contador propio sin cookies para medir cuántos navegadores distintos visitan el sitio cada día. Nuestro servidor de borde deriva un hash diario efímero a partir de la dirección IP de la solicitud, el agente de usuario y la fecha UTC, y solo conserva el recuento agregado. No establece cookies, no lee datos de formularios, no usa servicios de terceros y no crea perfiles entre sitios. Se trata de estadísticas agregadas estrictamente anónimas que no dependen de ninguna elección de consentimiento.",
   "mm_privacy_41": "7a. Actualización COPPA 2025 (usuarios de EE. UU.)",
@@ -1713,7 +1714,7 @@
   "play": {
     "nav_board": "Clasificación",
     "title": "Elige tu duelo",
-    "sub": "Tres formas de jugar. Toca una tarjeta y empieza en un paso.",
+    "sub": "Diario, desafío asíncrono por enlace, sala en vivo con código o práctica con IA: un toque y a jugar.",
     "daily_t": "Desafío diario",
     "daily_d": "Diez preguntas, un intento, el mismo conjunto para todos. Puntuado en servidor con racha — nuevo conjunto a las 00:00 UTC.",
     "friend_t": "Desafiar a un amigo",
@@ -1724,7 +1725,10 @@
     "daily_done": "Jugado hoy",
     "daily_new": "Nuevo hoy",
     "nav_quick": "Vista rápida",
-    "nav_full": "Lobby completo y códigos"
+    "nav_full": "Lobby completo y códigos",
+    "room_t": "Duelo en vivo con código de sala",
+    "room_d": "Ambos juegan a la vez. Crea un código de 6 caracteres y compártelo, o introduce el de un amigo en el lobby.",
+    "live_tag": "A la vez en línea"
   },
   "challenge": {
     "title": "Duelo de Conocimientos",
@@ -1750,7 +1754,22 @@
     "net_err": "Error de red, inténtalo de nuevo",
     "replayed": "Ya respondiste este reto",
     "back": "← Volver al informe",
-    "home": "MemoryDuel"
+    "home": "MemoryDuel",
+    "revenge_chip": "Revancha · Las mismas 10 preguntas",
+    "revenge_title": "Devuélvele tu puntuación",
+    "revenge": "Responder con las mismas 10 preguntas",
+    "revenge_sub": "Genera tu propio enlace de desafío con tu puntuación y envíaselo: a ver si logra superarte. Válido 48 horas.",
+    "revenge_loading": "Creando tu enlace de revancha…",
+    "revenge_ready": "¡Enlace de revancha listo! Cópialo y envíaselo:",
+    "copy_link": "Copiar enlace de desafío",
+    "share_link": "Compartir",
+    "open_link": "Abrir mi enlace",
+    "result_required": "Termina primero estas 10 preguntas para crear tu enlace de revancha.",
+    "share_invite": "Saqué {score} en estas 10 preguntas, ¿puedes superarme? Acepta el desafío:",
+    "share_invite_reply": "Saqué {score} en exactamente estas 10 preguntas. ¿Puedes superar mi marca? Toma mi revancha:",
+    "play_t": "Enviar enlace de desafío (asíncrono)",
+    "play_d": "Responde 10 preguntas ahora y obtén un enlace para tu amigo. Lo responde cuando quiera: no necesitan estar en línea a la vez.",
+    "play_tag": "Sin coincidir en línea"
   },
   "plus": {
     "nav_play": "Jugar",

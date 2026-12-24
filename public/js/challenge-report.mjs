@@ -5,6 +5,7 @@
      · GET  /api/md/challenge/:id          读题面 + creator + 战报榜（免登录）
      · POST /api/md/challenge              发起新战书（匿名会话）
      · POST /api/md/challenge/:id/submit   交卷（服务端判分 + 逐题对比）
+     · POST /api/md/challenge/:id/revenge  一键回敬（G1-1）：同一套 10 题 + 本人已核验比分生成新战书链接
    🔴 红线：
      · 只在真正要发起/交卷时才 POST /api/md/session（绝不首屏就建会话）
      · 题面不含答案；判分只信服务端；同一战书同一人幂等
@@ -42,6 +43,19 @@ const EN = {
   'challenge.replayed': 'You already played this challenge',
   'challenge.back': '← Back to report',
   'challenge.home': 'MemoryDuel',
+  /* G1-1 战书 2.0 复仇循环 */
+  'challenge.revenge_chip': 'Rematch · Same 10 questions',
+  'challenge.revenge_title': 'Send your score back to them',
+  'challenge.revenge': 'Challenge them back with these 10 questions',
+  'challenge.revenge_sub': 'Get your own challenge link with your score on the card — send it back and see if they can beat you. Valid 48 hours.',
+  'challenge.revenge_loading': 'Creating your rematch link…',
+  'challenge.revenge_ready': 'Rematch link ready! Copy and send it back to them:',
+  'challenge.copy_link': 'Copy challenge link',
+  'challenge.share_link': 'Share',
+  'challenge.open_link': 'Open my link',
+  'challenge.result_required': 'Finish these 10 questions first to unlock your rematch link.',
+  'challenge.share_invite': 'I scored {score} on these 10 questions — can you beat me? Take the challenge:',
+  'challenge.share_invite_reply': 'I scored {score} on these exact 10 questions. Can you beat my score? Take my rematch:',
 };
 
 function t(key, vars) {
@@ -96,6 +110,7 @@ async function api(path, { method = 'GET', body, auth = false } = {}) {
   if (!r.ok) {
     const err = new Error((b && b.error && b.error.code) || ('HTTP_' + r.status));
     err.code = (b && b.error && b.error.code) || '';
+    err.msg = (b && b.error && b.error.msg) || '';
     throw err;
   }
   return b && b.data !== undefined ? b.data : b;
@@ -157,10 +172,27 @@ function shareCardData(id, res, questions) {
     url: `https://www.memoryduel.com/r/${id}`,
   };
 }
+/* 分享链接统一用规范域名（预览域/localhost 测试时生成的链接也可直接外发） */
+function canonicalOrigin() {
+  try {
+    if (/(^|\.)memoryduel\.com$/.test(location.host)) return location.origin;
+  } catch (_) { /* ignore */ }
+  return 'https://www.memoryduel.com';
+}
 function shareText(id, res) {
-  const vs = res.versus;
-  const tail = vs ? ` (vs ${vs.creator_score})` : '';
-  return `${t('challenge.title')}: ${res.score} pts · ${res.correct}/${res.total}${tail}\n${location.origin}/r/${id}`;
+  return `${t('challenge.share_invite', { score: res.score })}\n${canonicalOrigin()}/r/${id}`;
+}
+function revengeShareText(url, res) {
+  return `${t('challenge.share_invite_reply', { score: res.score })}\n${url}`;
+}
+
+/* ─── G1-1：一键回敬（服务端复制同 qids + 服务端判分的本人比分，幂等防刷）─── */
+export async function createRevengeLink(id) {
+  const d = await api(API + '/' + encodeURIComponent(id) + '/revenge', {
+    method: 'POST', auth: true, body: { lang: lang() },
+  });
+  if (!d || !d.id) throw new Error('no_id');
+  return d;
 }
 async function copyText(text) {
   try { await navigator.clipboard.writeText(text); return true; } catch (_) { return false; }
@@ -272,15 +304,25 @@ function runQuiz(id, questions, data, mePid, el) {
 
 function renderReport(id, data, res, questions, mePid) {
   const el = root();
-  const card = shareCardData(id, res, questions);
+  let activeShareId = id;
   el.innerHTML = header() + `<div class="ch-card">
       <span class="ch-chip">⚔️ ${esc(t('challenge.title'))}</span>
       <h1 class="ch-h1">${res.score} <span style="font-size:16px;color:var(--text-muted,#6B7280);font-weight:600">/ ${res.total || TOTAL}</span></h1>
       <p class="ch-sub">${res.correct}/${res.total || TOTAL} correct${res.replayed ? ' · ' + esc(t('challenge.replayed')) : ''}</p>
       ${renderGrid(res.marks)}
       ${renderVersus(res.versus)}
+      <div class="ch-rev-box" style="margin:20px 0 6px;padding:18px;border-radius:14px;border:2px solid var(--brand-600,#4F46E5);background:color-mix(in srgb, var(--brand-600,#4F46E5) 6%, transparent)">
+        <span class="ch-chip">⚔️ ${esc(t('challenge.revenge_chip'))}</span>
+        <h2 class="ch-h1" style="font-size:20px;margin-bottom:6px">${esc(t('challenge.revenge_title'))}</h2>
+        <p class="ch-sub" style="margin-bottom:12px">${esc(t('challenge.revenge_sub'))}</p>
+        <div class="ch-actions" style="margin-top:0">
+          <button type="button" class="ch-btn" id="chRevenge" data-challenge-revenge="${esc(id)}">${esc(t('challenge.revenge'))} →</button>
+        </div>
+        <div id="chRevOut" style="margin-top:14px" hidden></div>
+        <div id="chRevErr" class="ch-err" role="alert"></div>
+      </div>
       <div class="ch-actions">
-        <button class="ch-btn" id="chCopy">${esc(t('challenge.share_text'))}</button>
+        <button class="ch-btn secondary" id="chCopy">${esc(t('challenge.share_text'))}</button>
         <button class="ch-btn secondary" id="chCard">${esc(t('challenge.share_card'))}</button>
         <button class="ch-btn secondary" id="chNew">${esc(t('challenge.create'))}</button>
       </div>
@@ -295,7 +337,7 @@ function renderReport(id, data, res, questions, mePid) {
   });
   el.querySelector('#chCard').addEventListener('click', () => {
     try {
-      const url = window.ShareCard && window.ShareCard.buildCardDataURL(card);
+      const url = window.ShareCard && window.ShareCard.buildCardDataURL(shareCardData(activeShareId, res, questions));
       if (!url) throw new Error('no_card');
       const a = document.createElement('a');
       a.href = url;
@@ -305,6 +347,70 @@ function renderReport(id, data, res, questions, mePid) {
     } catch (_) { el.querySelector('#chTip').textContent = t('challenge.net_err'); }
   });
   el.querySelector('#chNew').addEventListener('click', () => createChallengeAndGo({ lang: lang() }));
+
+  /* G1-1：一键生成回敬链接（点击才建会话/请求；成功后原地展示链接与回发工具，不强制跳走） */
+  const revBtn = el.querySelector('#chRevenge');
+  revBtn.addEventListener('click', async () => {
+    if (revBtn.disabled) return;
+    const out = el.querySelector('#chRevOut');
+    const errEl = el.querySelector('#chRevErr');
+    errEl.textContent = '';
+    revBtn.disabled = true;
+    const origLabel = revBtn.textContent;
+    revBtn.textContent = t('challenge.revenge_loading');
+    track('challenge_revenge_click', { surface: 'challenge', challenge_id: id });
+    try {
+      const d = await createRevengeLink(id);
+      const path = '/r/' + encodeURIComponent(d.id);
+      const url = canonicalOrigin() + path;
+      out.hidden = false;
+      out.innerHTML = `
+        <p class="ch-sub" style="margin:0 0 8px;font-weight:700;color:var(--text,#111827)">${esc(t('challenge.revenge_ready'))}</p>
+        <input type="text" readonly class="ch-rev-input" id="chRevUrl" aria-label="Challenge link" value="${esc(url)}"
+          style="width:100%;box-sizing:border-box;padding:11px 12px;border-radius:10px;border:1px solid var(--border,#E5E7EB);font:600 14px system-ui,sans-serif;margin-bottom:10px;background:var(--surface,#fff);color:inherit">
+        <div class="ch-actions" style="margin-top:0">
+          <button type="button" class="ch-btn" id="chRevCopy">${esc(t('challenge.copy_link'))}</button>
+          <button type="button" class="ch-btn secondary" id="chRevText">${esc(t('challenge.share_text'))}</button>
+          ${typeof navigator.share === 'function' ? `<button type="button" class="ch-btn secondary" id="chRevShare">${esc(t('challenge.share_link'))}</button>` : ''}
+          <a class="ch-btn secondary" href="${esc(path)}">${esc(t('challenge.open_link'))}</a>
+        </div>`;
+      out.querySelector('#chRevUrl').addEventListener('focus', (ev) => { try { ev.target.select(); } catch (_) {} });
+      out.querySelector('#chRevCopy').addEventListener('click', async () => {
+        const ok = await copyText(url);
+        if (!ok) { const inp = out.querySelector('#chRevUrl'); inp.focus(); inp.select(); }
+        errEl.style.color = ok ? '#059669' : 'var(--text-muted,#6B7280)';
+        errEl.textContent = ok ? t('challenge.share_done') : url;
+        track('share', { surface: 'challenge', type: 'revenge_link', challenge_id: id, revenge_id: d.id, reused: !!d.reused });
+      });
+      out.querySelector('#chRevText').addEventListener('click', async () => {
+        const txt = revengeShareText(url, res);
+        const ok = await copyText(txt);
+        errEl.style.color = ok ? '#059669' : 'var(--text-muted,#6B7280)';
+        errEl.textContent = ok ? t('challenge.share_done') : txt;
+        track('share', { surface: 'challenge', type: 'revenge_text', challenge_id: id, revenge_id: d.id });
+      });
+      const shareBtn = out.querySelector('#chRevShare');
+      if (shareBtn) {
+        shareBtn.addEventListener('click', async () => {
+          try {
+            await navigator.share({ title: t('challenge.title'), text: t('challenge.share_invite_reply', { score: res.score }), url });
+            track('share', { surface: 'challenge', type: 'revenge_native', challenge_id: id, revenge_id: d.id });
+          } catch (_) { /* 用户取消系统分享 */ }
+        });
+      }
+      activeShareId = d.id; /* 生成回敬链接后，下载成绩卡也指向新链接 */
+      track('challenge_revenge_create', { surface: 'challenge', challenge_id: id, revenge_id: d.id, reused: !!d.reused });
+    } catch (e) {
+      errEl.style.color = '';
+      errEl.textContent = t(
+        e.code === 'CHALLENGE_EXPIRED' ? 'challenge.expired'
+          : (e.code === 'BAD_PARAM' && e.msg === 'result_required' ? 'challenge.result_required' : 'challenge.net_err'),
+      );
+    } finally {
+      revBtn.disabled = false;
+      revBtn.textContent = origLabel;
+    }
+  });
 }
 
 /* ─── 入口按钮绑定（/play/、/battle、/daily/ 等）─── */
@@ -321,4 +427,4 @@ if (cid) {
   document.body.classList.add('ch-nojs');
 }
 
-window.MD_CHALLENGE = { createChallengeAndGo, mount };
+window.MD_CHALLENGE = { createChallengeAndGo, createRevengeLink, mount };

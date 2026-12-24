@@ -1375,7 +1375,8 @@
     "daily_cta": "开始今天 →",
     "qz_more": "更多主题",
     "board_weekly_label": "本周领先榜",
-    "board_alltime_label": "积分排行榜"
+    "board_alltime_label": "积分排行榜",
+    "cta_challenge": "发给朋友挑战（不用同时在线）"
   },
   "mm_privacy_40": "<strong>匿名访问计数</strong>：我们在 <code>/__uv</code> 运行一个第一方、无 Cookie 的计数器，用于统计每天有多少个不同浏览器访问。边缘服务器根据请求的 IP 地址、User-Agent 与 UTC 日期生成一个短期每日哈希，仅保留聚合计数。它不设置 Cookie、不读取表单输入、不使用第三方服务，也不构建跨站画像。这是严格匿名的聚合统计，不依赖任何同意选项。",
   "mm_privacy_41": "7a. COPPA 2025 补充（美国用户）",
@@ -1713,7 +1714,7 @@
   "play": {
     "nav_board": "排行榜",
     "title": "选一种对决",
-    "sub": "三种玩法，点一张卡一步开打。",
+    "sub": "每日一练、发链接战书（异步）、房码实时约战或 AI 陪练，点一下直接开打。",
     "daily_t": "每日挑战",
     "daily_d": "10 题、只有一次机会、全球同题，服务端判分带连胜——每日 00:00 UTC 换新题。",
     "friend_t": "和朋友打",
@@ -1724,7 +1725,10 @@
     "daily_done": "今日已玩",
     "daily_new": "今日新题",
     "nav_quick": "快速开局视图",
-    "nav_full": "完整大厅与房码"
+    "nav_full": "完整大厅与房码",
+    "room_t": "房码实时约战（同时在线）",
+    "room_d": "双方同时在线开打：生成 6 位房码发给朋友，或在大厅输入朋友的房码。",
+    "live_tag": "需同时在线"
   },
   "challenge": {
     "title": "知识战书",
@@ -1750,7 +1754,22 @@
     "net_err": "网络异常，请重试",
     "replayed": "你已交过这份战书",
     "back": "← 返回战报",
-    "home": "MemoryDuel"
+    "home": "MemoryDuel",
+    "revenge_chip": "复仇回敬 · 同一套 10 题",
+    "revenge_title": "把你的比分发回去，让 TA 接招",
+    "revenge": "用这 10 题回敬 TA",
+    "revenge_sub": "生成带你自己比分的专属战书链接，发回给 TA 比拼——看看 TA 能不能赢过你。有效期 48 小时。",
+    "revenge_loading": "正在生成你的回敬战书…",
+    "revenge_ready": "回敬战书链接已生成，复制发给 TA 吧：",
+    "copy_link": "复制战书链接",
+    "share_link": "分享链接",
+    "open_link": "打开我的战书",
+    "result_required": "先答完这 10 题，才能生成你的回敬战书链接。",
+    "share_invite": "我在这 10 题拿了 {score} 分，你能超过我吗？来挑战：",
+    "share_invite_reply": "同样这 10 题我拿了 {score} 分，你能赢我吗？来接受我的回敬战书：",
+    "play_t": "发战书链接（异步约战）",
+    "play_d": "你现在答 10 题并生成专属链接发给朋友，TA 有空随时作答——不用同时在线。",
+    "play_tag": "不用同时在线"
   },
   "plus": {
     "nav_play": "开始玩",

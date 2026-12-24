@@ -1375,7 +1375,8 @@
     "daily_cta": "Heute spielen →",
     "qz_more": "Weitere Themen",
     "board_weekly_label": "Top diese Woche",
-    "board_alltime_label": "Top nach Rating"
+    "board_alltime_label": "Top nach Rating",
+    "cta_challenge": "Freund herausfordern (kein gleichzeitiges Online-Sein nötig)"
   },
   "mm_privacy_40": "<strong>Anonyme Besuchszählung</strong>: Unter <code>/__uv</code> betreiben wir einen First-Party-Zähler ohne Cookies, um zu messen, wie viele verschiedene Browser täglich zu Besuch kommen. Unser Edge-Server leitet aus der IP-Adresse der Anfrage, dem User-Agent und dem UTC-Datum einen kurzlebigen Tages-Hash ab und speichert nur die aggregierte Anzahl. Er setzt keine Cookies, liest keine Formulareingaben, nutzt keinen Drittanbieterdienst und erstellt kein standortübergreifendes Profil. Dies sind streng anonyme aggregierte Statistiken, die von keiner Einwilligung abhängen.",
   "mm_privacy_41": "7a. COPPA-Update 2025 (Nutzer in den USA)",
@@ -1713,7 +1714,7 @@
   "play": {
     "nav_board": "Rangliste",
     "title": "Wähle dein Duell",
-    "sub": "Drei Wege zu spielen. Tippe auf eine Karte und leg direkt los.",
+    "sub": "Tagesaufgabe, asynchrone Freundes-Herausforderung, Live-Raumcode oder KI-Training – ein Tipp genügt.",
     "daily_t": "Tägliche Herausforderung",
     "daily_d": "Zehn Fragen, ein Versuch, für alle dieselbe Auswahl. Serverseitig gewertet mit Serie — neue Auswahl um 00:00 UTC.",
     "friend_t": "Gegen einen Freund",
@@ -1724,7 +1725,10 @@
     "daily_done": "Heute gespielt",
     "daily_new": "Heute neu",
     "nav_quick": "Schnellstart-Ansicht",
-    "nav_full": "Alle Modi & Raumcodes"
+    "nav_full": "Alle Modi & Raumcodes",
+    "room_t": "Live-Duell mit Raumcode",
+    "room_d": "Beide spielen gleichzeitig. Erstelle einen 6-stelligen Raumcode zum Teilen oder gib den Code eines Freundes ein.",
+    "live_tag": "Gleichzeitig online"
   },
   "challenge": {
     "title": "Wissensduell",
@@ -1750,7 +1754,22 @@
     "net_err": "Netzwerkfehler, bitte erneut versuchen",
     "replayed": "Du hast diese Herausforderung bereits beantwortet",
     "back": "← Zurück zum Bericht",
-    "home": "MemoryDuel"
+    "home": "MemoryDuel",
+    "revenge_chip": "Revanche · Dieselben 10 Fragen",
+    "revenge_title": "Schick deine Punktzahl zurück",
+    "revenge": "Mit diesen 10 Fragen zurückfordern",
+    "revenge_sub": "Erstelle deinen eigenen Duell-Link mit deiner Punktzahl und schick ihn zurück – mal sehen, ob sie dich schlagen. 48 Stunden gültig.",
+    "revenge_loading": "Revanche-Link wird erstellt…",
+    "revenge_ready": "Revanche-Link fertig! Kopiere und schick ihn zurück:",
+    "copy_link": "Duell-Link kopieren",
+    "share_link": "Teilen",
+    "open_link": "Meinen Link öffnen",
+    "result_required": "Löse erst diese 10 Fragen, um deinen Revanche-Link zu erstellen.",
+    "share_invite": "Ich habe {score} Punkte bei diesen 10 Fragen geholt – kannst du mich schlagen? Fordere mich heraus:",
+    "share_invite_reply": "Ich habe bei genau diesen 10 Fragen {score} Punkte geholt. Schlägst du mich? Hier ist meine Revanche:",
+    "play_t": "Duell-Link senden (asynchron)",
+    "play_d": "Beantworte jetzt 10 Fragen und schick den Link an einen Freund. Der antwortet, wann immer er will – gleichzeitig online ist nicht nötig.",
+    "play_tag": "Nicht gleichzeitig online nötig"
   },
   "plus": {
     "nav_play": "Spielen",
