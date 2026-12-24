@@ -145,19 +145,19 @@
 
   <!-- ═══════════ 难度选择（2026-11-04：三档数值早在代码里，但一直没 UI 入口） ═══════════ -->
   <section class="kb-panel" aria-labelledby="diffTitle">
-    <h2 class="kb-sec-h" id="diffTitle"><span data-i18n="dl.diff_h2">Choose your AI difficulty</span><small data-i18n="dl.diff_h2_small">Harder rivals earn more rating.</small></h2>
+    <h2 class="kb-sec-h" id="diffTitle"><span data-i18n="dl.diff_h2">Choose your AI difficulty</span><small data-i18n="dl.diff_h2_small">AI practice only · never affects rating.</small></h2>
     <div class="kb-diff" id="kbDiff" role="radiogroup" aria-label="AI difficulty">
       <button type="button" class="kb-diff-btn" data-diff="easy" role="radio" aria-checked="false">
-        <b data-i18n="dl.diff_easy">Easy</b><small data-i18n="dl.diff_easy_d">Slower rival · +8 rating on a win</small>
+        <b data-i18n="dl.diff_easy">Easy</b><small data-i18n="dl.diff_easy_d">Slower, gentler rival · unranked practice</small>
       </button>
       <button type="button" class="kb-diff-btn on" data-diff="normal" role="radio" aria-checked="true">
-        <b data-i18n="dl.diff_normal">Normal</b><small data-i18n="dl.diff_normal_d">Balanced rival · +15 rating</small>
+        <b data-i18n="dl.diff_normal">Normal</b><small data-i18n="dl.diff_normal_d">Balanced rival · unranked practice</small>
       </button>
       <button type="button" class="kb-diff-btn" data-diff="hard" role="radio" aria-checked="false">
-        <b data-i18n="dl.diff_hard">Hard</b><small data-i18n="dl.diff_hard_d">Fast and sharp · +25 rating</small>
+        <b data-i18n="dl.diff_hard">Hard</b><small data-i18n="dl.diff_hard_d">Faster, sharper rival · unranked practice</small>
       </button>
     </div>
-    <p class="kb-diff-note" data-i18n="dl.diff_note">Difficulty applies to vs AI duels. Online rooms always use the normal rival.</p>
+    <p class="kb-diff-note" data-i18n="dl.diff_note">Difficulty only changes AI rival speed and accuracy — all AI duels are unranked practice. Rating moves in human-vs-human quiz rooms.</p>
   </section>
 
   <!-- ═══════════ 模式（W0-4：好友约战主推 + 每日 + AI 陪练 + 加房；在线匹配由英雄区一键覆盖） ═══════════
@@ -193,7 +193,7 @@
         <div class="mi" aria-hidden="true">🤖</div>
         <div>
           <div class="mt" data-i18n="home_v2.tab_ai">🤖 AI practice</div>
-          <div class="md" data-i18n="dl.md_ai">Ten questions, 15s each. A correct answer is 10 points plus up to 5 for speed. Pick a difficulty above — harder rivals earn more rating.</div>
+          <div class="md" data-i18n="dl.md_ai">Ten questions, 15s each. Correct answers score 5–15 by speed, final question ×2. Practice vs AI — never changes rating.</div>
           <span class="kb-tag" data-i18n="lobby_ui.tag_practice">Warm-up</span>
         </div>
       </a>

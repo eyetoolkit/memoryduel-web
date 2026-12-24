@@ -19,7 +19,7 @@
  *
  * 🔴 诚信铁律（2026-11-04 修订，系统修复后）：
  *   AI 局与在线房间已统一到**服务端唯一计分公式**
- *   `correct ? 10 + round(5 × speed) : 0`（speed ∈ [0,1]，15s 窗口）。
+ *   （5~15 速度分，末题 ×2；G0-3 起 AI 局为纯练习局，不改 rating、不发币）。
  *   题目、答案、bot 作答、判分、结算全在 /api/md/duel/* 与 room.js，
  *   客户端不再持有正确答案，也不再自行判分。
  *   侧栏必须讲这套真实规则，不得再写「1 分/答对」或「~62% right」——
@@ -760,9 +760,9 @@ function renderRules(): void {
   const rows: Array<[string, string]> = [
     ['🎯', tr('dl.rule_rounds', '10 questions per duel')],
     ['⏱️', tr('dl.rule_time', '15 seconds per question')],
-    ['✅', tr('dl.rule_score', 'Correct = 10 pts, plus up to 5 for answer speed')],
-    ['🤖', tr('dl.rule_ai', 'vs AI: difficulty changes rival speed and accuracy')],
-    ['🌐', tr('dl.rule_online', 'Online: the server scores both sides')],
+    ['✅', tr('dl.rule_score', 'Correct = 5–15 pts by speed, final question ×2')],
+    ['🤖', tr('dl.rule_ai', 'vs AI: unranked practice — never changes rating')],
+    ['🌐', tr('dl.rule_online', 'Online: human-vs-human quiz rooms move rating (AI fallback does not)')],
   ];
   host.innerHTML = rows
     .map(([ico, nm]) => `<div class="dc-side-row"><span class="ico">${esc(ico)}</span><span class="nm">${esc(nm)}</span></div>`)

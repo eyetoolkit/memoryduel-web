@@ -688,7 +688,7 @@
       var pill = document.getElementById('battleTitle');
       if (pill) pill.textContent = B.practiceMode
         ? ('⚔️ ' + T('duel.practice_title','Practice · not ranked'))
-        : ('⚔️ ' + T('duel.ranked_title','Ranked AI Duel') + ' · ' + AI_DIFF);
+        : ('⚔️ ' + T('duel.ranked_title','AI Duel · Practice') + ' · ' + AI_DIFF);
       updateScores();
       nextQuestion();
     }
@@ -1001,7 +1001,7 @@
       if (B.practiceMode) { renderResult(localPracticeResult(answers)); return; }
       var card = document.getElementById('battleCard');
       card.innerHTML = '<div class="battle-result"><h2>' + T('duel.settling','Settling…') + '</h2>' +
-        '<p>' + T('duel.settling_sub','Saving your rating, coins and quest progress.') + '</p></div>';
+        '<p>' + T('duel.settling_sub','Saving practice result (no rating or coins).') + '</p></div>';
       mdApi('POST', '/api/md/duel/result', { duelId: B.duelId, answers: answers })
         .then(function (r) { renderResult(r); })
         .catch(function (e) {
@@ -1178,7 +1178,7 @@
       code: '', category: 'general', totalRounds: 10,
       questions: [], idx: 0, myScore: 0, oppScore: 0, oppName: '',
       timer: null, timerStart: 0, answered: false,
-      pollTimer: null, statusTimer: null, isHost: false,
+      pollTimer: null, statusTimer: null, waitIv: null, queueTimer: null, settling: false, isHost: false,
     };
 
     function escHtml(s) {
@@ -1249,7 +1249,9 @@
     function olCleanup() {
       if (OL.statusTimer) { clearInterval(OL.statusTimer); OL.statusTimer = null; }
       if (OL.pollTimer) { clearInterval(OL.pollTimer); OL.pollTimer = null; }
-      if (OL.timer) clearInterval(OL.timer);
+      if (OL.waitIv) { clearInterval(OL.waitIv); OL.waitIv = null; }
+      if (OL.queueTimer) { clearTimeout(OL.queueTimer); OL.queueTimer = null; }
+      if (OL.timer) { clearInterval(OL.timer); OL.timer = null; }
       var wc = document.getElementById('olWaitingCard');
       if (wc && wc.parentNode) wc.parentNode.removeChild(wc);
       var bc = document.getElementById('battleCard');
@@ -1475,6 +1477,134 @@
       }, 100);
     }
 
+    /* ── G0-2（2026-12-24）：可靠作答补交队列 ──
+       每道题（含 timeout:true 超时占位）先写 localStorage 再发送：
+         · Next 只切本地题面，绝不丢弃未确认项；
+         · 刷新/断网后队列仍在，online 事件与定时器按轮次顺序补交；
+         · 服务端 already:true 同样视为确认；同轮真人答案优先于本地 timeout 占位。 */
+    var ANS_Q_KEY = 'md_room_ans_queue_v1';
+    var olInflight = {};
+    var OL_TXT = {
+      syncing:       { en: 'Saving answer…', zh: '正在保存作答…', ja: '回答を保存中…', es: 'Guardando respuesta…', fr: 'Enregistrement…', de: 'Antwort wird gespeichert…' },
+      queued:        { en: 'Saved on this device — syncing in the background.', zh: '已保存在本机，正在后台补交。', ja: '端末に保存済み・自動送信中…', es: 'Guardado en este dispositivo; sincronizando.', fr: 'Sauvegardé, envoi en arrière-plan.', de: 'Gespeichert — wird im Hintergrund gesendet.' },
+      expiredTitle:  { en: 'Room expired', zh: '房间已超时关闭', ja: 'ルームの有効期限切れ', es: 'Sala expirada', fr: 'Salon expiré', de: 'Raum abgelaufen' },
+      expiredBody:   { en: 'This room did not finish in time. No win, loss or rating change was recorded.', zh: '房间未在规定时间内完成，未记录胜负或段位变动。', ja: '時間内に完了しなかったため、勝敗・レーティングは記録されません。', es: 'La sala no terminó a tiempo. No se registra victoria, derrota ni rating.', fr: 'Le salon n’a pas terminé à temps. Aucun résultat ni classement enregistré.', de: 'Der Raum wurde nicht rechtzeitig beendet. Keine Wertung oder Rating-Änderung.' },
+      settleErr:     { en: 'Result not confirmed yet', zh: '结算尚未确认', ja: '結果はまだ確定していません', es: 'Resultado aún no confirmado', fr: 'Résultat non confirmé', de: 'Ergebnis noch nicht bestätigt' },
+      settleErrBody: { en: 'Do not assume a win or loss yet. Retry settlement to check the final server result.', zh: '请先不要当作已分胜负。点击重试以查询服务端最终结果。', ja: '勝敗は未確定です。再試行して最終結果を確認してください。', es: 'Aún no hay ganador. Reintenta para consultar el resultado final.', fr: 'Aucun vainqueur confirmé. Réessayez pour obtenir le résultat final.', de: 'Noch kein Sieger. Erneut versuchen, um das Endergebnis abzufragen.' },
+      retry:         { en: 'Retry result', zh: '重试查询结果', ja: '結果を再確認', es: 'Reintentar resultado', fr: 'Réessayer', de: 'Ergebnis prüfen' },
+      waitLong:      { en: 'Still waiting — rooms settle automatically by timeout after idle or 30 minutes.', zh: '仍在等待对手——房间会在超时规则触发后自动收敛结算。', ja: '対戦相手の完了を待機中。タイムアウト規則で自動決着します。', es: 'Esperando al rival; la sala se cerrará por tiempo si no termina.', fr: 'En attente de l’adversaire ; règlement automatique par délai.', de: 'Warte auf Gegner — automatische Zeitlimit-Wertung.' },
+    };
+    function olMsg(k) {
+      var lg = getLang();
+      var m = OL_TXT[k] || {};
+      return m[lg] || m.en || k;
+    }
+    function loadAnsQueue() {
+      var now = Date.now();
+      try {
+        var q = JSON.parse(localStorage.getItem(ANS_Q_KEY) || '[]');
+        if (!Array.isArray(q)) return [];
+        // 45 分钟前的陈旧项丢弃（房间早已收敛，避免无限重试死单）
+        return q.filter(function (x) { return x && x.code && typeof x.round === 'number' && (now - (x.ts || now)) < 45 * 60 * 1000; });
+      } catch (e) { return []; }
+    }
+    function saveAnsQueue(list) {
+      try { localStorage.setItem(ANS_Q_KEY, JSON.stringify(list)); } catch (e) {}
+    }
+    function roomQueueItems(code) {
+      var c = String(code || OL.code || '').toUpperCase();
+      return loadAnsQueue().filter(function (x) { return x.code === c; }).sort(function (a, b) { return a.round - b.round; });
+    }
+    function clearRoomQueue(code) {
+      var c = String(code || '').toUpperCase();
+      saveAnsQueue(loadAnsQueue().filter(function (x) { return x.code !== c; }));
+    }
+    function enqueueOnlineItem(item) {
+      var list = loadAnsQueue();
+      var found = false;
+      for (var i = 0; i < list.length; i++) {
+        if (list[i].code === item.code && list[i].round === item.round) {
+          if (!item.timeout && list[i].timeout) list[i] = item;
+          found = true;
+          break;
+        }
+      }
+      if (!found) list.push(item);
+      saveAnsQueue(list);
+    }
+    function removeOnlineItem(code, round) {
+      saveAnsQueue(loadAnsQueue().filter(function (x) { return !(x.code === code && x.round === round); }));
+    }
+    function isTerminalAnswerErr(err) {
+      var ec = err && err.code;
+      return ec === 'BAD_PARAM' || ec === 'NOT_IN_ROOM' || ec === 'FORBIDDEN' ||
+             ec === 'ROOM_NOT_FOUND' || ec === 'NOT_FOUND' || ec === 'WRONG_TURN' ||
+             ec === 'ROOM_EXPIRED';
+    }
+    function applyAnswerConfirmed(r, item) {
+      if (r && typeof r.score === 'number') OL.myScore = Math.max(OL.myScore || 0, r.score);
+      updateOnlineScores();
+      if (OL.idx === item.round && r && !item.timeout) {
+        markTier(OL.idx, r && r.correct);
+        var btns = document.querySelectorAll('#battleOptions .battle-opt');
+        var key = (r.answerKey !== undefined && r.answerKey !== null) ? r.answerKey : -1;
+        if (btns[key]) btns[key].classList.add('correct');
+        if (!r.correct && item.option !== undefined && btns[item.option]) btns[item.option].classList.add('wrong');
+      }
+    }
+    function sendOnlineItem(item) {
+      var k = item.code + ':' + item.round;
+      if (olInflight[k]) return olInflight[k];
+      var body = { code: item.code, round: item.round, ms: item.ms || 0 };
+      if (item.timeout) body.timeout = true; else body.option = item.option;
+      olInflight[k] = mdApi('POST', '/api/md/answer', body).then(function (r) {
+        removeOnlineItem(item.code, item.round);
+        applyAnswerConfirmed(r, item);
+        return { ok: true, r: r };
+      }, function (err) {
+        if (isTerminalAnswerErr(err)) {
+          removeOnlineItem(item.code, item.round);
+        } else if (err && err.code === 'RATE_LIMITED') {
+          var list = loadAnsQueue();
+          for (var i = 0; i < list.length; i++) {
+            if (list[i].code === item.code && list[i].round === item.round) list[i].rateLimited = true;
+          }
+          saveAnsQueue(list);
+        }
+        return { ok: false, err: err };
+      }).then(function (res) {
+        delete olInflight[k];
+        return res;
+      });
+      return olInflight[k];
+    }
+    function flushOnlineQueue() {
+      var items = roomQueueItems(OL.code);
+      var chain = Promise.resolve();
+      items.forEach(function (it) {
+        chain = chain.then(function () { return sendOnlineItem(it); });
+      });
+      return chain.then(function () { return roomQueueItems(OL.code); });
+    }
+    function scheduleQueueRetry() {
+      if (OL.queueTimer) return;
+      var left = roomQueueItems(OL.code);
+      if (!left.length) return;
+      var delay = left.some(function (x) { return x.rateLimited; }) ? 5000 : 2000;
+      OL.queueTimer = setTimeout(function () {
+        OL.queueTimer = null;
+        flushOnlineQueue().then(function (rem) {
+          if (rem.length) scheduleQueueRetry();
+        });
+      }, delay);
+    }
+    function setSyncNote(text) {
+      var elN = document.getElementById('olSyncNote');
+      if (!elN) return;
+      elN.textContent = text || '';
+      elN.hidden = !text;
+    }
+
     function onOnlineAnswer(idx) {
       if (OL.answered) return;
       OL.answered = true;
@@ -1482,42 +1612,36 @@
       var ms = Date.now() - OL.timerStart;
       var btns = document.querySelectorAll('#battleOptions .battle-opt');
       Array.prototype.forEach.call(btns, function (b) { b.disabled = true; });
-      mdApi('POST', '/api/md/answer', { code: OL.code, round: OL.idx, option: idx, ms: ms })
-        .then(function (r) {
-          /* P1-9：在线局的对错只在服务端应答里，这里是对错唯一落点 */
-          markTier(OL.idx, r && r.correct);
-          if (r.score !== undefined) OL.myScore = r.score;
-          var key = (r.answerKey !== undefined && r.answerKey !== null) ? r.answerKey : -1;
-          if (btns[key]) btns[key].classList.add('correct');
-          if (!r.correct && btns[idx]) btns[idx].classList.add('wrong');
-          updateOnlineScores();
-          showOnlineNext('');
-        })
-        .catch(function (err) {
-          // 提交失败(网络/房间异常):本题不判分,允许继续
-          showOnlineNext(T('battle.submit_failed','Submit failed: ') + err.message);
-        });
+      var item = { code: OL.code, round: OL.idx, option: idx, ms: ms, timeout: false, ts: Date.now() };
+      enqueueOnlineItem(item);
+      showOnlineNext(olMsg('syncing'));
+      sendOnlineItem(item).then(function (res) {
+        if (!res.ok) { setSyncNote(olMsg('queued')); scheduleQueueRetry(); }
+      });
     }
 
     function onOnlineTimeout() {
       OL.answered = true;
-      /* P1-9：超时在服务端算 0 分（未作答），本地同样记一次「错」，
-         否则 10 题里超时的那几题会被静默跳过 —— 段位只涨不跌就成了刷量漏洞 */
+      if (OL.timer) { clearInterval(OL.timer); OL.timer = null; }
+      /* G0-2：超时向服务端上报 timeout:true（0 分占位），闭合全员完成判定。 */
       markTier(OL.idx, false);
       var btns = document.querySelectorAll('#battleOptions .battle-opt');
       Array.prototype.forEach.call(btns, function (b) { b.disabled = true; });
-      var zh = getLang() === 'zh';
       document.getElementById('battleExplain').innerHTML =
-        '<b>⏰ ' + T('battle.timeout_prefix','⏰ Time\'s up! ').replace(/ .*$/,'') + '</b>' + T('battle.timeout_no_score','No score for this question.');
+        '<b>⏰ ' + T('duel.timeout','Time up') + '</b> · ' + T('battle.timeout_no_score','No score for this question.');
       document.getElementById('battleExplain').classList.add('show');
-      showOnlineNext('');
+      var item = { code: OL.code, round: OL.idx, timeout: true, ms: PER_QUESTION_MS, ts: Date.now() };
+      enqueueOnlineItem(item);
+      showOnlineNext(olMsg('syncing'));
+      sendOnlineItem(item).then(function (res) {
+        if (!res.ok) { setSyncNote(olMsg('queued')); scheduleQueueRetry(); }
+      });
     }
 
-    function showOnlineNext(errMsg) {
+    function showOnlineNext(noteText) {
       var isLast = OL.idx >= OL.questions.length - 1;
-      var zh = getLang() === 'zh';
-      var html = '';
-      if (errMsg) html += '<p style="color:#dc2626;font-size:13px;margin:0 0 8px">' + escHtml(errMsg) + '</p>';
+      var html = '<p id="olSyncNote" style="color:#b45309;font-size:13px;margin:0 0 8px"' +
+        (noteText ? '' : ' hidden') + '>' + escHtml(noteText || '') + '</p>';
       html += '<button class="btn" id="olNext">' + (isLast ? T('battle.see_result','See Result') : T('battle.next','Next →')) + '</button>';
       document.getElementById('battleActions').innerHTML = html;
       document.getElementById('olNext').addEventListener('click', function () {
@@ -1531,12 +1655,8 @@
       if (OL.pollTimer) clearInterval(OL.pollTimer);
       OL.pollTimer = setInterval(function () {
         mdApi('GET', '/api/md/room/status?code=' + encodeURIComponent(OL.code)).then(function (st) {
-          /* 健壮：服务端自 2026-10-06 起对**非房内成员**不再下发 players。
-             本页的 PID 一旦落后于实际使用的 pid（例如 mdApi 遇 UNAUTHORIZED
-             重新签发），这里就变成非成员 → st.players 为 undefined → forEach
-             抛 TypeError → 被下面空 catch 吞掉 → 比分永远冻结，玩家只看到一场
-             不动的对局且毫无提示。故一律兜底成空数组。 */
-          var ps = st.players || [];
+          if (st && st.status === 'expired') { renderOnlineExpired(); return; }
+          var ps = (st && st.players) || [];
           var opp = null;
           ps.forEach(function (p) { if (p.pid !== PID && !opp) opp = p; });
           if (opp) {
@@ -1548,63 +1668,108 @@
       }, 2500);
     }
 
-    function finishOnline() {
+    function finishOnline(isRetry) {
       clearInterval(OL.timer);
-      /* P1-9：玩家 10 题答满（renderOnlineQuestion 判 OL.idx 越界才调到这里），
-         在等服务端结算之前先把段位落盘 —— 结算可能因「等对手」拖几分钟，
-         用户中途关页也不该丢掉这局的段位进度。 */
       flushTiers();
       if (OL.pollTimer) { clearInterval(OL.pollTimer); OL.pollTimer = null; }
-      /* 结算：/room/finish 同时是「赛程是否打完」的询问。
-         🔴 2026-10-13 深度审核：服务端要求**全员答满**才结算，
-         所以学生先答完时会拿到 WAITING_FOR_OPPONENT —— 正常等待态，
-         不是「金币丢了」。旧代码一律当失败显示红字，属误报。 */
-      mdApi('POST', '/api/md/room/finish', { code: OL.code }).then(function () {
-        finishOnlineShowResult();
+      if (OL.settling && !isRetry) return;
+      OL.settling = true;
+      /* G0-2：先补交所有未确认作答（含超时），再请求服务端结算。 */
+      flushOnlineQueue().then(function () {
+        return mdApi('POST', '/api/md/room/finish', { code: OL.code });
+      }).then(function (d) {
+        if (d && (d.expired || d.status === 'expired')) { renderOnlineExpired(); return; }
+        finishOnlineShowResult(null, d);
       }).catch(function (err) {
         var code = err && err.code;
-        var msg = err && err.msg;
-
+        var msg = (err && err.msg) || '';
         if (code === 'WAITING_FOR_OPPONENT') {
+          OL.settling = false;
           finishOnlineWaitOpponent();
           return;
         }
+        if (code === 'ROOM_EXPIRED' || msg === 'room_expired') { renderOnlineExpired(); return; }
         if (code === 'BAD_PARAM' && /ALREADY_FINISHED/i.test(msg || '')) {
-          finishOnlineShowResult();   // 幂等：已结算，按成功展示
+          finishOnlineShowResult(null, { status: 'finished' });
           return;
         }
-        finishOnlineShowResult(err && err.message ? err.message : 'finish_failed');
+        /* 非预期结算失败绝不展示胜负假标题 —— 诚实错误卡 + 重试 */
+        OL.settling = false;
+        renderOnlineFinishError(err);
       });
     }
 
-    /** 等待对手界面：与 duel-sequence.ts 的 waitOpponent 同一套形态 */
-    function finishOnlineWaitOpponent() {
-      var zh = getLang() === 'zh';
+    function renderOnlineFinishError(err) {
+      olCleanup();
       var card = document.getElementById('battleCard');
       if (!card) return;
       card.innerHTML =
         '<div class="battle-result draw">' +
-          '<h2>' + (zh ? '⏳ 等待对手完成' : '⏳ Waiting for your opponent') + '</h2>' +
+          '<h2>⏳ ' + olMsg('settleErr') + '</h2>' +
+          '<p style="color:#5b6079;margin-top:10px;font-size:13px">' + olMsg('settleErrBody') + '</p>' +
+          '<p style="color:#dc2626;margin-top:8px;font-size:12px">' + escHtml((err && err.message) || 'finish_failed') + '</p>' +
+          '<div class="battle-actions">' +
+            '<button class="btn" id="olRetryFinish">↻ ' + olMsg('retry') + '</button>' +
+            '<button class="btn ghost" onclick="location.href=\'' + homeUrl() + '\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
+          '</div>' +
+        '</div>';
+      var rb = document.getElementById('olRetryFinish');
+      if (rb) rb.addEventListener('click', function () { finishOnline(true); });
+    }
+
+    function renderOnlineExpired() {
+      olCleanup();
+      clearRoomQueue(OL.code);
+      var card = document.getElementById('battleCard');
+      if (!card) return;
+      card.innerHTML =
+        '<div class="battle-result draw">' +
+          '<h2>⏰ ' + olMsg('expiredTitle') + '</h2>' +
+          '<p style="color:#5b6079;margin-top:12px;font-size:14px">' + olMsg('expiredBody') + '</p>' +
+          '<div class="battle-actions">' +
+            '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
+          '</div>' +
+        '</div>';
+    }
+
+    /** 等待对手界面：延长轮询到 35 分钟，并每 15s 主动 POST finish 触发超时收敛 */
+    function finishOnlineWaitOpponent() {
+      var card = document.getElementById('battleCard');
+      if (!card) return;
+      if (OL.waitIv) clearInterval(OL.waitIv);
+      card.innerHTML =
+        '<div class="battle-result draw">' +
+          '<h2>' + (getLang() === 'zh' ? '⏳ 等待对手完成' : '⏳ Waiting for your opponent') + '</h2>' +
           '<p style="color:#5b6079;margin-top:10px;font-size:13px">' +
-            (zh ? '你的作答已全部提交，等对方答完后会自动结算并显示最终比分。'
+            (getLang() === 'zh' ? '你的作答已全部提交，等对方答完后会自动结算并显示最终比分。'
                 : 'All your answers are in. The result will be settled automatically once your opponent finishes.') +
           '</p>' +
           '<p id="olWaitHint" style="color:#9ca3af;margin-top:10px;font-size:12px">' +
-            (zh ? '正在检查结算状态…' : 'Checking settlement status…') +
+            (getLang() === 'zh' ? '正在检查结算状态…' : 'Checking settlement status…') +
           '</p>' +
-          '<div class="score-big" style="margin-top:16px">' +
-            (OL.myScore || 0) + ' : ' + (OL.oppScore || 0) +
-          '</div>' +
+          '<div class="score-big" style="margin-top:16px">' + (OL.myScore || 0) + ' : ' + (OL.oppScore || 0) + '</div>' +
         '</div>';
 
       var tries = 0;
-      var iv = setInterval(function () {
-        if (++tries > 100) { clearInterval(iv); return; }   // 约 5 分钟
+      OL.waitIv = setInterval(function () {
+        tries++;
+        if (tries > 700) {
+          clearInterval(OL.waitIv); OL.waitIv = null;
+          renderOnlineFinishError(new Error('still_waiting_timeout'));
+          return;
+        }
+        var hint = document.getElementById('olWaitHint');
+        if (hint && tries >= 40) hint.textContent = olMsg('waitLong');
         mdApi('GET', '/api/md/room/status?code=' + encodeURIComponent(OL.code))
           .then(function (st) {
+            if (st && st.status === 'expired') {
+              clearInterval(OL.waitIv); OL.waitIv = null;
+              renderOnlineExpired();
+              return;
+            }
             if (st && st.status === 'finished') {
-              clearInterval(iv);
-              finishOnlineShowResult();
+              clearInterval(OL.waitIv); OL.waitIv = null;
+              finishOnlineShowResult(null, st);
               return;
             }
             if (st && Array.isArray(st.players)) {
@@ -1613,43 +1778,84 @@
                 if (st.players[i].pid === PID) me = st.players[i]; else opp = st.players[i];
               }
               if (me) OL.myScore = me.score || 0;
-              if (opp) { OL.oppScore = opp.score || 0; }
+              if (opp) OL.oppScore = opp.score || 0;
               var big = card.querySelector('.score-big');
               if (big) big.textContent = OL.myScore + ' : ' + OL.oppScore;
             }
           })
           .catch(function () { /* 网络抖动：下一拍再试 */ });
+        // 每 15 秒重试一次 finish，触发服务端 30 分钟 / 10 分钟静默收敛
+        if (tries % 5 === 0) {
+          mdApi('POST', '/api/md/room/finish', { code: OL.code }).then(function (d) {
+            if (d && (d.expired || d.status === 'expired')) {
+              if (OL.waitIv) { clearInterval(OL.waitIv); OL.waitIv = null; }
+              renderOnlineExpired();
+            } else if (d && d.status === 'finished') {
+              if (OL.waitIv) { clearInterval(OL.waitIv); OL.waitIv = null; }
+              finishOnlineShowResult(null, d);
+            }
+          }).catch(function () {});
+        }
       }, 3000);
     }
 
-    function finishOnlineShowResult(finishErr) {
-      var youVal = OL.myScore, botVal = OL.oppScore, total = OL.questions.length;
-      var outcome, title;
-      if (youVal > botVal) { outcome = 'win'; title = T('battle.you_win','🎉 You win!'); }
-      else if (youVal < botVal) { outcome = 'lose'; title = T('battle.you_lose','😔 You lose. Try again!'); }
-      else { outcome = 'draw'; title = T('battle.draw','🤝 Draw!'); }
-      var card = document.getElementById('battleCard');
-      card.innerHTML =
-        '<div class="battle-result ' + outcome + '">' +
-          '<h2>' + title + '</h2>' +
-          '<div class="battle-scores">' +
-            '<div class="score-card you"><div class="score-name">' + T('train.you_label','You') + '</div><div class="score-val">' + youVal + '</div></div>' +
-            '<div class="vs-badge">VS</div>' +
-            '<div class="score-card bot"><div class="score-name">' + escHtml(document.getElementById('battleBotName').textContent) + '</div><div class="score-val">' + botVal + '</div></div>' +
-          '</div>' +
-          '<div class="score-big">' + youVal + ' : ' + botVal + '</div>' +
-          /* 结算失败必须让用户看见：这一局的服务端发币没有发生。
-             不加提示的话玩家会以为正常结束，金币凭空少掉且无从追查。 */
-          (finishErr
-            ? '<p style="color:#dc2626;margin-top:12px;font-size:13px">⚠️ ' +
-              escHtml(T('train.finish_failed', 'Settlement failed: ') + finishErr) + '</p>'
-            : '') +
-          '<p style="color:#5b6079;margin-top:8px">' + T('train.summary_p1','Total ') + total + T('train.summary_p2',' questions · You scored <b style="color:#4f46e5">') + youVal + '</b></p>' +
-          '<div class="battle-actions">' +
-            '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
-          '</div>' +
-        '</div>';
+    function finishOnlineShowResult(finishErr, finishData) {
+      if (finishErr) { renderOnlineFinishError(new Error(finishErr)); return; }
+      olCleanup();
+      clearRoomQueue(OL.code);
+      /* 结算后重新拉取服务端权威比分，避免本地缓存分差导致误判胜负 */
+      Promise.all([
+        mdApi('GET', '/api/md/room/status?code=' + encodeURIComponent(OL.code)).catch(function () { return null; }),
+        finishData && finishData.ranked === true
+          ? mdApi('GET', '/api/md/me').catch(function () { return null; })
+          : Promise.resolve(null),
+      ]).then(function (rs) {
+        var st = rs[0], meInfo = rs[1];
+        if (st && st.status === 'expired') { renderOnlineExpired(); return; }
+        var youVal = OL.myScore, botVal = OL.oppScore;
+        var botName = document.getElementById('battleBotName') ? document.getElementById('battleBotName').textContent : '';
+        if (st && Array.isArray(st.players) && st.players.length) {
+          st.players.forEach(function (p) {
+            if (p.pid === PID) youVal = p.score || 0;
+            else { botVal = p.score || 0; if (p.name) botName = p.name; }
+          });
+        }
+        OL.myScore = youVal; OL.oppScore = botVal;
+        var total = OL.questions.length;
+        var outcome, title;
+        if (youVal > botVal) { outcome = 'win'; title = T('battle.you_win','🎉 You win!'); }
+        else if (youVal < botVal) { outcome = 'lose'; title = T('battle.you_lose','😔 You lose. Try again!'); }
+        else { outcome = 'draw'; title = T('battle.draw','🤝 Draw!'); }
+        var chips = '';
+        if (finishData && (finishData.practice === true || finishData.ranked === false)) {
+          chips = '<div class="res-meta"><span class="res-chip">' + T('duel.practice_note','Practice mode · no rank or coins') + '</span></div>';
+        } else if (meInfo && typeof meInfo.rating === 'number') {
+          chips = '<div class="res-meta"><span class="res-chip">' + T('duel.rating','Rating') + ' ' + meInfo.rating + '</span></div>';
+        }
+        var card = document.getElementById('battleCard');
+        card.innerHTML =
+          '<div class="battle-result ' + outcome + '">' +
+            '<h2>' + title + '</h2>' +
+            '<div class="battle-scores">' +
+              '<div class="score-card you"><div class="score-name">' + T('train.you_label','You') + '</div><div class="score-val">' + youVal + '</div></div>' +
+              '<div class="vs-badge">VS</div>' +
+              '<div class="score-card bot"><div class="score-name">' + escHtml(botName || 'Opponent') + '</div><div class="score-val">' + botVal + '</div></div>' +
+            '</div>' +
+            '<div class="score-big">' + youVal + ' : ' + botVal + '</div>' +
+            chips +
+            '<p style="color:#5b6079;margin-top:8px">' + T('train.summary_p1','Total ') + total + T('train.summary_p2',' questions · You scored <b style="color:#4f46e5">') + youVal + '</b></p>' +
+            '<div class="battle-actions">' +
+              '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
+            '</div>' +
+          '</div>';
+      });
     }
+
+    window.addEventListener('online', function () {
+      if (roomQueueItems(OL.code).length) {
+        flushOnlineQueue().then(function (rem) { if (rem.length) scheduleQueueRetry(); });
+      }
+    });
 
     function bootBattle() {
       if (mode === 'ai') startAiBattle(cat);
