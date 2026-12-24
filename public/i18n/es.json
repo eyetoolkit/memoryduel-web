@@ -1762,5 +1762,25 @@
     "faq3_q": "¿Qué significa «sin anuncios durante los duelos»?",
     "faq3_a": "No hay anuncios mientras juegas. Si más adelante añadimos algunos anuncios en páginas de contenido, Plus los quita.",
     "foot": "Sin pagos · sin cargos · aviso honesto de una función planeada"
+  },
+  "me": {
+    "title": "Mi espacio · MemoryDuel",
+    "meta_desc": "Tu espacio de MemoryDuel: desafío diario, duelos rápidos, clasificación y vista previa de Duel Plus. Gratis.",
+    "h1": "Mi espacio",
+    "subtitle": "Tu progreso, accesos rápidos y cuenta en un solo lugar.",
+    "login_title": "Inicia sesión para ver tu espacio",
+    "login_desc": "Regístrate o inicia sesión para ver tu progreso guardado y los datos de tu cuenta.",
+    "login_btn": "Registrarse / Entrar",
+    "account_title": "Cuenta",
+    "account_signed_in": "Sesión iniciada como ",
+    "account_ok": "Sesión iniciada",
+    "points_title": "Puntos",
+    "points_note": "Puntos de display heredados. Las pistas en duelo siguen costando 20 puntos hasta su retirada; no se venden monedas.",
+    "quick_title": "Jugar",
+    "quick_daily": "Desafío diario",
+    "quick_duel": "Empezar un duelo",
+    "quick_board": "Clasificación",
+    "quick_plus": "Vista previa de Duel Plus",
+    "foot": "Gratis · sin membresía de pago · las monedas se retiran gradualmente"
   }
 }

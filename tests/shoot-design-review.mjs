@@ -60,7 +60,7 @@ const PAGES = [
   //    → 清单里的每条路径都应先 curl 核 200，别照着目录名想当然。
   { slug: 'how-to-play', path: '/how-to-play/memory-match/', label: '玩法说明' },
   { slug: 'about', path: '/about/', label: '关于' },
-  { slug: 'membership', path: '/membership/', label: '会员页' },
+  { slug: 'me', path: '/me/', label: '个人页' },
   { slug: 'blog', path: '/blog/memory-training-games/', label: '博客文章' },
 ];
 

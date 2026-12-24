@@ -368,7 +368,7 @@
         <b data-i18n-html="daily.signup_title">Save your streak &amp; rating</b>
         <span data-i18n="daily.signup_desc">Sign in to keep your streak and rating across devices.</span>
       </div>
-      <a class="kd-btn sm" href="/membership/" id="kdSignupBtn" data-i18n="daily.signup_btn">Sign in</a>
+      <a class="kd-btn sm" href="/me/" id="kdSignupBtn" data-i18n="daily.signup_btn">Sign in</a>
     </div>
     <canvas id="kdCardCanvas" width="1200" height="630" hidden aria-hidden="true"></canvas>
     <p class="kd-note" id="kdNextNote"></p>
@@ -391,7 +391,7 @@
 </div>
 
 <footer class="kd-foot">
-  <span>MemoryDuel · <a href="/" data-i18n="nav.home">home</a> · <a href="/games/knowledge-duel/lobby/" data-i18n="daily.foot_duel">duel</a> · <a href="/membership/" data-i18n="daily.foot_scoring">scoring</a> · <a href="/quiz/" data-i18n="daily.foot_quizzes">quizzes</a> · <a href="/daily/archive/" data-i18n="daily.foot_archive">past answers</a></span>
+  <span>MemoryDuel · <a href="/" data-i18n="nav.home">home</a> · <a href="/games/knowledge-duel/lobby/" data-i18n="daily.foot_duel">duel</a> · <a href="/me/" data-i18n="daily.foot_scoring">scoring</a> · <a href="/quiz/" data-i18n="daily.foot_quizzes">quizzes</a> · <a href="/daily/archive/" data-i18n="daily.foot_archive">past answers</a></span>
 </footer>
 
 <script src="/shared/share-card.js?v=1"></script>
@@ -801,7 +801,7 @@
     if (r.coinsGuest) {
       el.hidden = false;
       el.className = 'kd-coin-hint';
-      el.innerHTML = '<a href="/membership/">' + K('signin', 'Sign in') + '</a> ' + K('coins_hint', 'to earn coins for today\'s run.');
+      el.innerHTML = '<a href="/me/">' + K('signin', 'Sign in') + '</a> ' + K('coins_hint', 'to save your daily streak.');
       return;
     }
     if (n > 0) {

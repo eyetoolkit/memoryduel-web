@@ -19,7 +19,7 @@ test('W1-1: 统一发射器复用 /api/md/track，不建会话、不阻塞', () 
   assert.ok(code.includes('/api/md/track'), '必须走既有 /api/md/track');
   assert.ok(!code.includes('/api/md/session'), '禁止建会话');
   assert.ok(code.includes('sendBeacon') && code.includes('keepalive'), '必须非阻塞上报');
-  for (const p of ['battle.html', 'public/train.html', 'public/daily/index.html', 'public/membership/index.html']) {
+  for (const p of ['battle.html', 'public/train.html', 'public/daily/index.html', 'public/me/index.html']) {
     assert.ok(read(p).includes('/js/funnel-track.mjs?v=1'), `${p} 未加载统一发射器`);
   }
 });
@@ -31,7 +31,7 @@ test('W1-1: 四个完局/分享/注册表面均已挂载事件', () => {
   assert.ok(read('public/daily/index.html').includes("'finish_duel'"), 'daily 缺 finish_duel');
   assert.ok(read('src/pages/battle.ts').includes("'share'") && read('public/daily/index.html').includes("'share'"),
     '缺 share 事件');
-  assert.ok(read('public/membership/index.html').includes("'signup'"), 'membership 缺 signup');
+  assert.ok(read('public/me/index.html').includes("'signup'"), 'me 缺 signup');
 });
 
 test('W1-1: 发射器事件含统一基线与 UTM', () => {

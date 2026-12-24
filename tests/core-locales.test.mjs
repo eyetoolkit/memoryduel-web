@@ -25,7 +25,7 @@ const PAGES = [
   { src: 'games/knowledge-duel/lobby/index.html', out: 'games/knowledge-duel/lobby/index.html', url: '/games/knowledge-duel/lobby/' },
   { src: 'public/train.html', out: 'train.html', url: '/train' },
   { src: 'public/daily/index.html', out: 'daily/index.html', url: '/daily/' },
-  { src: 'public/membership/index.html', out: 'membership/index.html', url: '/membership/' },
+  { src: 'public/me/index.html', out: 'me/index.html', url: '/me/' },
   { src: 'public/about/index.html', out: 'about/index.html', url: '/about/' },
   { src: 'public/contact/index.html', out: 'contact/index.html', url: '/contact/' },
   { src: 'public/privacy/index.html', out: 'privacy/index.html', url: '/privacy/' },

@@ -41,17 +41,17 @@
   /* ─── 六语字典（self-contained，不依赖站点 i18n.json） ─── */
   var DICT = {
     en: { play: 'Play now', home: 'Home', daily: 'Daily Challenge', games: 'All games', more: 'More',
-          train: 'Solo Train', member: 'Membership', how: 'How to play', lang: 'English' },
+          train: 'Solo Train', member: 'My Space', how: 'How to play', lang: 'English' },
     zh: { play: '开始游戏', home: '首页', daily: '每日挑战', games: '全部游戏', more: '更多',
-          train: '单人训练', member: '会员中心', how: '玩法说明', lang: '简体中文' },
+          train: '单人训练', member: '我的空间', how: '玩法说明', lang: '简体中文' },
     ja: { play: 'プレイ', home: 'ホーム', daily: 'デイリー挑戦', games: 'ゲーム一覧', more: 'その他',
-          train: 'ソロ訓練', member: 'メンバーシップ', how: '遊び方', lang: '日本語' },
+          train: 'ソロ訓練', member: 'マイスペース', how: '遊び方', lang: '日本語' },
     es: { play: 'Jugar', home: 'Inicio', daily: 'Reto diario', games: 'Juegos', more: 'Más',
-          train: 'Entreno solo', member: 'Membresía', how: 'Cómo jugar', lang: 'Español' },
+          train: 'Entreno solo', member: 'Mi espacio', how: 'Cómo jugar', lang: 'Español' },
     fr: { play: 'Jouer', home: 'Accueil', daily: 'Défi du jour', games: 'Jeux', more: 'Plus',
-          train: 'Entraînement', member: 'Abonnement', how: 'Comment jouer', lang: 'Français' },
+          train: 'Entraînement', member: 'Mon espace', how: 'Comment jouer', lang: 'Français' },
     de: { play: 'Spielen', home: 'Start', daily: 'Tageschallenge', games: 'Spiele', more: 'Mehr',
-          train: 'Solo-Training', member: 'Mitgliedschaft', how: 'Anleitung', lang: 'Deutsch' }
+          train: 'Solo-Training', member: 'Mein Bereich', how: 'Anleitung', lang: 'Deutsch' }
   };
 
   function t(key) {
@@ -189,7 +189,7 @@
       + games
       + '<div class="mc-group">' + t('more') + '</div>'
       + '<a class="mc-item' + (active('/train.html') ? ' active' : '') + '" href="/train.html"><span class="ico">🎯</span><span class="lbl">' + t('train') + '</span></a>'
-      + '<a class="mc-item' + (active('/membership/') ? ' active' : '') + '" href="/membership/"><span class="ico">🪙</span><span class="lbl">' + t('member') + '</span></a>'
+      + '<a class="mc-item' + (active('/me/') ? ' active' : '') + '" href="/me/"><span class="ico">🪙</span><span class="lbl">' + t('member') + '</span></a>'
       + '<a class="mc-item" href="/#how"><span class="ico">📖</span><span class="lbl">' + t('how') + '</span></a>'
       + '<div class="mc-foot">'
       + '  <select class="mc-lang" id="mcLang" aria-label="Language">' + langOptions() + '</select>'

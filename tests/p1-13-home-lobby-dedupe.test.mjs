@@ -79,7 +79,7 @@ test('导航四项有效：Play / How / Leaderboard / Sign in', () => {
     // 每个锚点都要有对应的 id，否则又是死链
     assert.ok(HOME.includes(`id="${anchor.slice(1)}"`), `导航指向 ${anchor} 但页面上没有对应 id`);
   }
-  assert.ok(HOME.includes('href="/membership/"'), 'Sign in 入口丢了');
+  assert.ok(HOME.includes('href="/me/"'), 'Sign in 入口丢了');
 });
 
 /* ═══════════ 3 · 大厅功能完整（删的是入口，不是功能） ═══════════ */

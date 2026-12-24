@@ -1,3 +1,19 @@
+# ── W9-2 会员中心迁移：/membership/ → /me/（2026-12-24）────────────
+# 旧金币/任务/邀请中心下线；301 到轻量个人空间，本地化路径一一对应保留语言前缀。
+# /en/membership/ 由下方 /en/* → /:splat 去前缀后再命中 /membership/ → /me/。
+/membership    /me/   301
+/membership/   /me/   301
+/zh/membership    /zh/me/   301
+/zh/membership/   /zh/me/   301
+/ja/membership    /ja/me/   301
+/ja/membership/   /ja/me/   301
+/de/membership    /de/me/   301
+/de/membership/   /de/me/   301
+/es/membership    /es/me/   301
+/es/membership/   /es/me/   301
+/fr/membership    /fr/me/   301
+/fr/membership/   /fr/me/   301
+
 # ── W2-2 合并大厅 /play/ 裸路径收敛（2026-12-23）─────────────────────
 # /play/ 是新的 3 卡开局面；/play 裸路径 301 到带斜杠规范地址。
 # 🔴 不动 /train（真实对局引擎，所有房码/AI/短链都指向它）与

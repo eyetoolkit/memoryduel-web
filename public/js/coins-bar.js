@@ -118,7 +118,7 @@
         '<div style="font-size:18px;font-weight:700;color:#1f2937;margin-bottom:8px">\uD83E\uDE99 ' + bal.coins.toLocaleString() + '</div>' +
         streakHtml +
         '<div style="color:#6b7280;font-size:12px;margin-bottom:10px">' + __('coins.today_gained','Earned today: ') + '<b>+' + ((bal.daily_budget && bal.daily_budget.used) || bal.today_earned || 0) + '</b></div>' +
-        checkinBtnHtml(bal) + '<a href="/membership/" style="display:block;background:#4f46e5;color:#fff;text-align:center;padding:8px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600">\uD83D\uDCB0 赚更多积分</a>';
+        checkinBtnHtml(bal) + '<a href="/me/" style="display:block;background:#4f46e5;color:#fff;text-align:center;padding:8px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600">\uD83D\uDC64 ' + __('me.quick_title','My Space') + '</a>';
     }
 
     var btn = qs('#coins-bar-btn');

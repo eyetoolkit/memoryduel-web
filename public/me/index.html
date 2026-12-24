@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-site="memory">
+<head>
+<!-- md-theme:early -->
+<script>(function(){try{var t=localStorage.getItem('md-theme2');if(t==='dark'||(t!=='light'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+  <script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:94,fallback:"en"};</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#F4F5F9">
+<title data-i18n-title="me.title">My Space · MemoryDuel</title>
+<meta name="description" data-i18n="me.meta_desc" content="Your MemoryDuel space: daily challenge, quick duels, leaderboard and Duel Plus preview. Free to play.">
+<link rel="canonical" href="https://www.memoryduel.com/me/">
+  <link rel="alternate" hreflang="en" href="https://www.memoryduel.com/me/">
+  <link rel="alternate" hreflang="de" href="https://www.memoryduel.com/de/me/">
+  <link rel="alternate" hreflang="es" href="https://www.memoryduel.com/es/me/">
+  <link rel="alternate" hreflang="fr" href="https://www.memoryduel.com/fr/me/">
+  <link rel="alternate" hreflang="zh-CN" href="https://www.memoryduel.com/zh/me/">
+  <link rel="alternate" hreflang="ja" href="https://www.memoryduel.com/ja/me/">
+  <link rel="alternate" hreflang="x-default" href="https://www.memoryduel.com/me/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MemoryDuel">
+  <meta property="og:url" content="https://www.memoryduel.com/me/">
+  <meta property="og:title" data-i18n="me.title" content="My Space · MemoryDuel">
+  <meta property="og:description" data-i18n="me.meta_desc" content="Your MemoryDuel space: daily challenge, quick duels, leaderboard and Duel Plus preview. Free to play.">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <script src="/i18n/i18n.js?v=84" defer></script>
+  <link rel="stylesheet" href="/shared/tokens.css?v=v3">
+  <link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+  <link rel="stylesheet" href="/css/me.css?v=1">
+  <link rel="manifest" href="/manifest.en.webmanifest">
+</head>
+<body>
+  <nav class="me-nav">
+    <div class="me-nav-inner">
+      <a href="/" class="me-brand">🧠 MemoryDuel</a>
+      <div class="me-nav-links">
+        <a href="/play/" data-i18n="plus.nav_play">Play</a>
+        <a href="/leaderboard/" data-i18n="plus.nav_board">Leaderboard</a>
+      </div>
+      <div id="lang-switcher"></div>
+    </div>
+  </nav>
+
+  <main class="me-wrap">
+    <h1 data-i18n="me.h1">My Space</h1>
+    <p class="me-sub" data-i18n="me.subtitle">Your progress, quick links and account in one place.</p>
+
+    <div id="meLogin" class="me-card hidden">
+      <h2 data-i18n="me.login_title">Sign in to view your space</h2>
+      <p data-i18n="me.login_desc">Register or sign in to see your saved progress and account details.</p>
+      <button class="me-btn" type="button" data-open-auth="register" data-i18n="me.login_btn">Register / Login</button>
+    </div>
+
+    <div id="meContent" class="hidden">
+      <div class="me-grid">
+        <section class="me-card">
+          <h2 data-i18n="me.account_title">Account</h2>
+          <p class="me-muted" id="meAccount">--</p>
+        </section>
+        <section class="me-card">
+          <h2 data-i18n="me.points_title">Points</h2>
+          <p class="me-value" id="mePoints">--</p>
+          <p class="me-muted" data-i18n="me.points_note">Legacy display points. In-duel hints still cost 20 points until retired; no coins are sold.</p>
+        </section>
+      </div>
+
+      <section class="me-card">
+        <h2 data-i18n="me.quick_title">Play</h2>
+        <div class="me-links">
+          <a class="me-btn" href="/daily/" data-i18n="me.quick_daily">Daily Challenge</a>
+          <a class="me-btn" href="/play/" data-i18n="me.quick_duel">Start a Duel</a>
+          <a class="me-btn ghost" href="/leaderboard/" data-i18n="me.quick_board">Leaderboard</a>
+          <a class="me-btn ghost" href="/plus/" data-i18n="me.quick_plus">Duel Plus preview</a>
+        </div>
+      </section>
+    </div>
+
+    <p class="me-foot" data-i18n="me.foot">Free to play · no paid membership · coins are being phased out</p>
+  </main>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "My Space",
+    "description": "Your MemoryDuel space: daily challenge, quick duels, leaderboard and Duel Plus preview. Free to play."
+  }
+  </script>
+
+  <script src="/shared/auth-extras.js?v=1"></script>
+  <script src="/shared/auth-modal.js?v=20261017" defer></script>
+  <script>
+  (function () {
+    'use strict';
+    function tr(key, fallback) {
+      try {
+        if (typeof window.t === 'function') {
+          var v = window.t(key);
+          if (typeof v === 'string' && v && v !== key) return v;
+        }
+      } catch (e) {}
+      return fallback || key;
+    }
+    var login = document.getElementById('meLogin');
+    var content = document.getElementById('meContent');
+    var account = document.getElementById('meAccount');
+    var points = document.getElementById('mePoints');
+
+    fetch((window.API_BASE || '') + '/api/auth/me', { credentials: 'same-origin' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.user && !d.email && !d.id) {
+          login.classList.remove('hidden');
+          return;
+        }
+        content.classList.remove('hidden');
+        var who = d.email || d.name || d.handle || d.id || '';
+        account.textContent = who ? tr('me.account_signed_in', 'Signed in as ') + who : tr('me.account_ok', 'Signed in');
+        fetch((window.API_BASE || '') + '/api/coins/me', { credentials: 'same-origin' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (c) {
+            points.textContent = c && c.coins !== undefined ? Number(c.coins).toLocaleString() : '--';
+          })
+          .catch(function () { points.textContent = '--'; });
+      })
+      .catch(function () { login.classList.remove('hidden'); });
+  })();
+  </script>
+  <script src="/shared/site-header.js?v=ds2-13"></script>
+  <script src="/shared/sso-bridge.js?v=1" defer></script>
+<footer class="sites-footer">
+  <div class="wrap">
+    <div class="sf-title" data-i18n="home.site_network">🎯 Our Brand Portfolio</div>
+    <div class="sf-matrix">
+      <a href="https://numeriduel.com/" class="sf-item">
+        <svg class="duel-icon sf-emoji" aria-hidden="true"><use href="/shared/icons.svg#duel-calculator"></use></svg>
+        <span data-i18n="mm_membership_2">NumeriDuel</span>
+      </a>
+      <a href="https://boardduel.com/" class="sf-item">
+        <svg class="duel-icon sf-emoji" aria-hidden="true"><use href="/shared/icons.svg#duel-chess"></use></svg>
+        <span data-i18n="mm_membership_3">BoardDuel</span>
+      </a>
+      <a href="https://www.memoryduel.com/" class="sf-item current">
+        <svg class="duel-icon sf-emoji" aria-hidden="true"><use href="/shared/icons.svg#duel-brain"></use></svg>
+        <span data-i18n="mm_membership_4">MemoryDuel</span>
+      </a>
+    </div>
+    <div class="sf-links">
+      <a href="/about/" data-i18n="nav.about">About</a>
+      <a href="/privacy/" data-i18n="nav.privacy">Privacy</a>
+      <a href="/terms/" data-i18n="nav.terms">Terms</a>
+      <a href="/contact/" data-i18n="nav.contact">Contact</a>
+    </div>
+    <div class="sf-copy" data-i18n="home.footer">© 2026 MemoryDuel · Free to play · Anonymous analytics only after consent</div>
+  </div>
+</footer>
+<script src="/i18n/lang-switcher.js?v=40" defer></script>
+<!-- md-theme:module -->
+<script type="module" src="/shared/theme.js?v=1"></script>
+<script type="module" src="/js/funnel-track.mjs?v=1"></script>
+<!-- W1-1：注册成功事件（观察 auth-modal 的成功提示，不改共享 auth-modal.js） -->
+<script>
+(function () {
+  if (!window.MutationObserver) return;
+  var seen = false;
+  new MutationObserver(function () {
+    if (seen) return;
+    var box = document.getElementById('auth-error');
+    if (!box || !/success|成功|verification email|激活/i.test(box.textContent || '')) return;
+    seen = true;
+    if (typeof window.MD_FUNNEL_TRACK === 'function') window.MD_FUNNEL_TRACK('signup', { surface: 'me' });
+  }).observe(document.body, { childList: true, characterData: true, subtree: true });
+})();
+</script>
+</body>
+</html>

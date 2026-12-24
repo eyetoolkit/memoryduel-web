@@ -1762,5 +1762,25 @@
     "faq3_q": "Que signifie « aucune pub pendant les duels » ?",
     "faq3_a": "Aucune publicité ne s'affiche pendant la partie. Si nous ajoutons plus tard quelques pubs sur les pages de contenu, Plus les retire.",
     "foot": "Aucun paiement · aucun prélèvement · aperçu honnête d'une fonction prévue"
+  },
+  "me": {
+    "title": "Mon espace · MemoryDuel",
+    "meta_desc": "Votre espace MemoryDuel : défi quotidien, duels rapides, classement et aperçu de Duel Plus. Gratuit.",
+    "h1": "Mon espace",
+    "subtitle": "Votre progression, accès rapides et compte au même endroit.",
+    "login_title": "Connectez-vous pour voir votre espace",
+    "login_desc": "Inscrivez-vous ou connectez-vous pour voir votre progression enregistrée et votre compte.",
+    "login_btn": "S'inscrire / Se connecter",
+    "account_title": "Compte",
+    "account_signed_in": "Connecté en tant que ",
+    "account_ok": "Connecté",
+    "points_title": "Points",
+    "points_note": "Anciens points d'affichage. Les indices en duel coûtent encore 20 points jusqu'à leur retrait ; aucune pièce n'est vendue.",
+    "quick_title": "Jouer",
+    "quick_daily": "Défi quotidien",
+    "quick_duel": "Lancer un duel",
+    "quick_board": "Classement",
+    "quick_plus": "Aperçu de Duel Plus",
+    "foot": "Gratuit · sans abonnement payant · les pièces sont progressivement retirées"
   }
 }

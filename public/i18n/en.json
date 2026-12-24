@@ -1762,5 +1762,25 @@
     "faq3_q": "What does \"no ads during duels\" mean?",
     "faq3_a": "There are no ads while you play. If we add a small number of content-page ads later, Plus will remove them.",
     "foot": "No payment · no charge · honest preview of a planned feature"
+  },
+  "me": {
+    "title": "My Space · MemoryDuel",
+    "meta_desc": "Your MemoryDuel space: daily challenge, quick duels, leaderboard and Duel Plus preview. Free to play.",
+    "h1": "My Space",
+    "subtitle": "Your progress, quick links and account in one place.",
+    "login_title": "Sign in to view your space",
+    "login_desc": "Register or sign in to see your saved progress and account details.",
+    "login_btn": "Register / Login",
+    "account_title": "Account",
+    "account_signed_in": "Signed in as ",
+    "account_ok": "Signed in",
+    "points_title": "Points",
+    "points_note": "Legacy display points. In-duel hints still cost 20 points until retired; no coins are sold.",
+    "quick_title": "Play",
+    "quick_daily": "Daily Challenge",
+    "quick_duel": "Start a Duel",
+    "quick_board": "Leaderboard",
+    "quick_plus": "Duel Plus preview",
+    "foot": "Free to play · no paid membership · coins are being phased out"
   }
 }

@@ -28,7 +28,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 
 - **免登录可玩**：匿名会话在浏览器本地创建，无需注册即可开始对局、每日挑战与专题测验。
 - **可选账号**：支持邮箱密码、Google、GitHub 登录；登录后同步金币、任务、排行榜与进度，并可在 NumeriDuel、BoardDuel 等姐妹站之间单点登录。
-- **金币与任务**：对局、每日挑战、邀请好友可获得金币；金币用于对局中的提示（hint）；会员中心 (`/membership/`) 目前免费提供金币余额、每日任务、邀请奖励、加成卡与金币流水，**没有付费订阅**。
+- **积分与个人空间**：历史积分仍在展示，对局提示（hint）暂仍消耗 20 积分（待后端下线）；金币裂变/加成卡已下线，不再出售金币。个人空间 (`/me/`) 提供账号信息、快捷入口与 Duel Plus 预览，**没有付费订阅**。旧 `/membership/` 301 到 `/me/`。
 - **段位**：Bronze → Silver → Gold → Platinum → Diamond；排行榜为全站累计榜。
 - **隐私**：默认无广告；分析统计需用户同意后启用；不向第三方出售数据。详见 `/privacy/`。
 - **PWA**：提供 manifest 与 Service Worker，可安装到主屏幕并缓存静态资源；题库依赖在线 API，未提供完整离线对局。
@@ -43,9 +43,10 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - `/quiz/` — 174 个专题测验索引（`/zh/quiz/`、`/ja/quiz/`、`/de/quiz/`、`/es/quiz/`、`/fr/quiz/` 为本地化索引页）
 - `/quiz/<slug>/` — 专题测验（例：`/quiz/flags/`、`/quiz/geography/`、`/quiz/harry-potter/`）
 - `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/` — 本地化专题测验
-- `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/`（及其 `/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/membership/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/blog/memory-training-games/`）— 核心页的本地化版本
+- `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/`（及其 `/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/me/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/blog/memory-training-games/`）— 核心页的本地化版本
 - `/search/` — 专题与题干搜索
-- `/membership/` — 金币、任务、邀请与排行榜中心（免费）
+- `/me/` — 个人空间（账号、每日挑战/对局/排行榜/Duel Plus 预览入口，免费）
+- `/membership/` — 301 跳转到 `/me/`
 - `/about/`、`/contact/`、`/privacy/`、`/terms/`
 - 历史页面：`/how-to-play/memory-match/`（现内容为知识对决玩法说明）、`/blog/memory-training-games/`
 

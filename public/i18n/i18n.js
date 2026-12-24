@@ -323,7 +323,7 @@
   var LOCALIZED_PATHS = {
     '/': '/', '/battle': '/battle', '/train': '/train',
     '/daily/': '/daily/', '/games/knowledge-duel/lobby/': '/games/knowledge-duel/lobby/',
-    '/membership/': '/membership/', '/about/': '/about/', '/contact/': '/contact/',
+    '/me/': '/me/', '/about/': '/about/', '/contact/': '/contact/',
     '/privacy/': '/privacy/', '/terms/': '/terms/',
     '/how-to-play/memory-match/': '/how-to-play/memory-match/',
     '/blog/memory-training-games/': '/blog/memory-training-games/',

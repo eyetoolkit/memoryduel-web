@@ -16,7 +16,8 @@ MemoryDuel（记忆对决）· https://www.memoryduel.com
 - /daily/ 每日挑战
 - /quiz/ 专题测验索引
 - /teacher/ 教师控制台
-- /membership/ 金币、任务与邀请中心（免费）
+- /me/ 个人空间（每日挑战、快速对局、排行榜与 Duel Plus 预览；金币系统正逐步退场）
+- /membership/ 301 跳转到 /me/
 - /about/ 关于；/contact/ 联系；/privacy/ 隐私；/terms/ 条款
 
 语言说明：核心页（含题库索引 /zh/quiz/ 等）与专题页在 /zh/、/ja/、/de/、/es/、/fr/ 路径下有真实本地化版本（如 /zh/、/zh/daily/、/zh/quiz/、/de/quiz/capitals/）；英文默认无前缀，/en/… 301 到无前缀英文 URL；旧链接 ?lang=xx 仍兼容。

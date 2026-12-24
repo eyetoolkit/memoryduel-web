@@ -1762,5 +1762,25 @@
     "faq3_q": "「对局中无广告」是什么意思？",
     "faq3_a": "游玩过程中没有广告；若日后在内容页增加少量广告，Plus 会去除它们。",
     "foot": "不收款 · 不收费 · 如实预告规划中的功能"
+  },
+  "me": {
+    "title": "我的空间 · MemoryDuel",
+    "meta_desc": "你的 MemoryDuel 个人空间：每日挑战、快速对局、排行榜与 Duel Plus 预览，免费游玩。",
+    "h1": "我的空间",
+    "subtitle": "进度、快捷入口与账号信息，一站查看。",
+    "login_title": "登录查看你的空间",
+    "login_desc": "注册或登录以查看已保存的进度与账号信息。",
+    "login_btn": "注册 / 登录",
+    "account_title": "账号",
+    "account_signed_in": "当前登录：",
+    "account_ok": "已登录",
+    "points_title": "积分",
+    "points_note": "历史展示积分。对局提示仍消耗 20 积分（待下线）；不出售金币。",
+    "quick_title": "开始玩",
+    "quick_daily": "每日挑战",
+    "quick_duel": "开始对局",
+    "quick_board": "排行榜",
+    "quick_plus": "Duel Plus 预览",
+    "foot": "免费游玩 · 无付费会员 · 金币系统正逐步退场"
   }
 }

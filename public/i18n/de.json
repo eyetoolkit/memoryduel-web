@@ -1762,5 +1762,25 @@
     "faq3_q": "Was bedeutet „keine Werbung während Duelle“?",
     "faq3_a": "Während des Spiels wird keine Werbung gezeigt. Falls später wenige Anzeigen auf Inhaltsseiten hinzukommen, entfernt Plus sie.",
     "foot": "Keine Zahlung · keine Abbuchung · ehrliche Vorschau auf eine geplante Funktion"
+  },
+  "me": {
+    "title": "Mein Bereich · MemoryDuel",
+    "meta_desc": "Dein MemoryDuel-Bereich: Tageschallenge, schnelle Duelle, Rangliste und Duel-Plus-Vorschau. Kostenlos spielbar.",
+    "h1": "Mein Bereich",
+    "subtitle": "Fortschritt, Schnellzugriffe und Konto an einem Ort.",
+    "login_title": "Anmelden, um deinen Bereich zu sehen",
+    "login_desc": "Registriere dich oder melde dich an, um gespeicherten Fortschritt und Kontodaten zu sehen.",
+    "login_btn": "Registrieren / Anmelden",
+    "account_title": "Konto",
+    "account_signed_in": "Angemeldet als ",
+    "account_ok": "Angemeldet",
+    "points_title": "Punkte",
+    "points_note": "Alte Anzeigepunkte. Duel-Hinweise kosten bis zur Abschaffung weiterhin 20 Punkte; es werden keine Münzen verkauft.",
+    "quick_title": "Spielen",
+    "quick_daily": "Tageschallenge",
+    "quick_duel": "Duell starten",
+    "quick_board": "Rangliste",
+    "quick_plus": "Duel-Plus-Vorschau",
+    "foot": "Kostenlos · kein kostenpflichtiges Abo · Münzen werden schrittweise abgeschafft"
   }
 }

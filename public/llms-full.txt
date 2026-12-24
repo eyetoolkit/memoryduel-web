@@ -55,14 +55,14 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 
 合计约 39.7 万道（同一题库的多语言版本）。题目以四选一为主，带正确答案索引与解析文本。
 
-- 界面与页面语言：6 种。核心 13 页（`/`、`/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/membership/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/blog/memory-training-games/`、`/quiz/`）在 `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 下有真实本地化静态页（同路径后缀），英文默认无前缀；页面 `<head>` hreflang 环与 sitemap 的 `xhtml:link` 均为 en/de/es/fr/zh-CN/ja + x-default。旧链接 `?lang=xx` 仍由客户端 i18n 兼容。
+- 界面与页面语言：6 种。核心 13 页（`/`、`/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/me/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/blog/memory-training-games/`、`/quiz/`）在 `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 下有真实本地化静态页（同路径后缀），英文默认无前缀；页面 `<head>` hreflang 环与 sitemap 的 `xhtml:link` 均为 en/de/es/fr/zh-CN/ja + x-default。旧链接 `?lang=xx` 仍由客户端 i18n 兼容。
 - 内容语言：英文 174 篇专题 + de/es/fr/zh 各 105 篇、ja 95 篇本地化专题页（共 515 篇）。
 
 ## 4. 账号、金币、段位与隐私
 
 - **免登录**：匿名对局通过浏览器本地会话（localStorage）即可开始；每日挑战与专题测验无需账号。
 - **账号**：可选注册；支持邮箱 + 密码、Google OAuth、GitHub OAuth；登录后跨设备同步金币、任务、排行榜等；NumeriDuel、BoardDuel、MemoryDuel 三站支持一次性 token 单点登录。
-- **金币与任务**：新用户注册赠 100 金币；对局/每日挑战/邀请（每成功邀请一位新用户 500 金币，3/5/10 人有额外奖励）获得金币；金币可在对局中购买提示（hint / 排除错误选项等）。`/membership/` 是金币、每日任务、邀请与金币流水中心，目前完全免费，**没有付费会员、订阅或广告**。
+- **积分与个人空间（W9-2 金币降级）**：历史积分仅作展示，对局提示（hint）暂仍消耗 20 积分，待后端下线后退出；「注册赠 100 金币」「邀请得 500 金币」裂变、加成卡购买与金币兑换广告免费均已下线，不再出售金币。`/me/` 是个人空间（账号、快捷入口与 Duel Plus 预览），完全免费，**没有付费会员、订阅或广告**。旧 `/membership/` 301 跳转到 `/me/`。
 - **段位与排行榜**：Bronze、Silver、Gold、Platinum、Diamond（按评分划分）；全站排行榜按 rating 排序，无周赛重置。
 - **隐私与追踪**：无广告；分析统计在用户同意后启用（`/shared/analytics.js` + 同意横幅）；具体见 `/privacy/` 与 `/terms/`。
 - **PWA**：6 种语言 manifest、Service Worker 缓存静态壳与字体、离线回退页；题目来自在线 API，未提供完整离线开局。
@@ -81,7 +81,8 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 | `/de/quiz/<slug>/` 等 | 德语/西语/法语本地化专题 |
 | `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 及其同后缀路径 | 核心页本地化版本（14 页 × 5 语言，构建期生成；含本地化题库索引 `/zh/quiz/` 等） |
 | `/search/` | 站内搜索（noindex） |
-| `/membership/` | 金币/任务/邀请/排行榜中心（免费） |
+| `/me/` | 个人空间（账号/快捷入口/Duel Plus 预览，免费） |
+| `/membership/` | 301 跳转到 `/me/` |
 | `/about/`、`/contact/`、`/privacy/`、`/terms/` | 站点信息页 |
 | `/how-to-play/memory-match/` | 历史 URL；现内容说明知识对决怎么玩 |
 | `/blog/memory-training-games/` | 历史文章：脑力/记忆训练游戏 |

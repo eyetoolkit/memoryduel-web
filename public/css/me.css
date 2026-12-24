@@ -1,0 +1,24 @@
+/* W9-2 /me/ 个人空间样式：仅用共享 tokens，不改动版本锁定的公共 CSS */
+.me-nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line,rgba(23,24,40,.08))}
+html[data-theme="dark"] .me-nav{background:rgba(18,19,31,.95)}
+.me-nav-inner{display:flex;align-items:center;gap:18px;height:60px;max-width:1100px;margin:0 auto;padding:0 20px}
+.me-brand{font-weight:800;font-size:18px;color:var(--text,var(--t,#1e1b4b));text-decoration:none}
+.me-nav-links{margin-left:auto;display:flex;gap:6px}
+.me-nav-links a{color:var(--m,#6b7280);font-size:14px;padding:8px 12px;border-radius:999px;text-decoration:none}
+.me-nav-links a:hover{color:var(--p,#4f46e5);background:var(--p-l,#eef2ff)}
+.me-wrap{max-width:880px;margin:0 auto;padding:32px 20px 60px;color:var(--text,var(--t,#1e1b4b))}
+.me-wrap h1{font-size:1.8rem;color:var(--p,#4f46e5);margin-bottom:.35rem}
+.me-sub{color:var(--m,#6b7280);margin-bottom:24px;font-size:.95rem}
+.me-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:16px}
+.me-card{background:var(--card,#fff);border:1px solid var(--line,rgba(23,24,40,.08));border-radius:14px;padding:20px;margin-bottom:16px}
+html[data-theme="dark"] .me-card{background:#1c1e2e}
+.me-card h2{font-size:1.05rem;margin-bottom:10px}
+.me-value{font-size:1.6rem;font-weight:800;color:var(--p,#4f46e5);margin-bottom:6px}
+.me-muted{color:var(--m,#6b7280);font-size:.88rem;line-height:1.55}
+.me-links{display:flex;flex-wrap:wrap;gap:10px}
+.me-btn{display:inline-block;background:var(--p,#4f46e5);color:#fff;border:none;padding:10px 16px;border-radius:10px;font-size:.9rem;font-weight:600;text-decoration:none;cursor:pointer}
+.me-btn:hover{text-decoration:none;filter:brightness(1.05)}
+.me-btn.ghost{background:transparent;color:var(--p,#4f46e5);border:1.5px solid var(--p,#4f46e5)}
+.me-foot{color:var(--m,#6b7280);font-size:.82rem;margin-top:24px;text-align:center}
+.hidden{display:none!important}
+@media(max-width:680px){.me-grid{grid-template-columns:1fr}.me-wrap{padding:24px 14px 48px}.me-wrap h1{font-size:1.5rem}}

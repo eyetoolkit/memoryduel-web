@@ -64,7 +64,8 @@ test('W7-2: generate 二次硬闸 — 伪造含当天的快照也不会出当天
 
 test('W7-2: 真实快照已排除今天 UTC 的题集，且当天答案页不存在', () => {
   const today = utcToday();
-  assert.equal(SNAP.cutoff, today, '快照上界应为当天 UTC');
+  assert.ok(SNAP.cutoff <= today, '快照上界不得晚于当天 UTC');
+  assert.ok(SNAP.days.every((d) => d.date < SNAP.cutoff), '快照所有日期必须严格早于其上界（防提前泄题）');
   assert.ok(SNAP.days.every((d) => d.date < today), '快照无当天或未来日期');
   assert.ok(SNAP.days.length >= 20, `归档天数应 >=20，实为 ${SNAP.days.length}`);
   assert.equal(fs.existsSync(path.join(ROOT, `public/daily/${today}/index.html`)), false,

@@ -9,7 +9,7 @@
  * 输入（必须已构建）：
  *   dist/index.html, dist/battle.html, dist/games/knowledge-duel/lobby/index.html
  *     —— Vite 产物，asset 路径已带 hash，绝不能在 public/ 里手抄
- *   dist/{train.html, daily/, membership/, about/, contact/, privacy/, terms/,
+ *   dist/{train.html, daily/, me/, about/, contact/, privacy/, terms/,
  *         how-to-play/memory-match/, blog/memory-training-games/, quiz/index.html}
  *     —— public/ 原样复制产物
  *   public/i18n/<lang>.json（6 语言字典，含 seo.* / daily.* / howto.* / quizidx.* 等新键）
@@ -100,9 +100,9 @@ const PAGES = [
     head: { title: 'seo.lobby.title', desc: 'seo.lobby.desc', ogTitle: 'seo.lobby.title', ogDesc: 'seo.lobby.og_desc', twTitle: 'seo.lobby.title', twDesc: 'seo.lobby.og_desc' },
   },
   {
-    out: 'membership/index.html', path: '/membership/',
-    head: { title: 'membership.title', desc: 'membership.meta_desc', ogTitle: 'membership.title', ogDesc: 'membership.subtitle', twTitle: 'membership.title', twDesc: 'membership.subtitle' },
-    jsonld: 'membership',
+    out: 'me/index.html', path: '/me/',
+    head: { title: 'me.title', desc: 'me.meta_desc', ogTitle: 'me.title', ogDesc: 'me.meta_desc', twTitle: 'me.title', twDesc: 'me.meta_desc' },
+    jsonld: 'me',
   },
   {
     out: 'about/index.html', path: '/about/',
@@ -160,8 +160,8 @@ const LINK_MAP = {
   '/daily/': '/daily/',
   '/games/knowledge-duel/lobby': '/games/knowledge-duel/lobby/',
   '/games/knowledge-duel/lobby/': '/games/knowledge-duel/lobby/',
-  '/membership': '/membership/',
-  '/membership/': '/membership/',
+  '/me': '/me/',
+  '/me/': '/me/',
   '/about': '/about/',
   '/about/': '/about/',
   '/contact': '/contact/',
@@ -481,12 +481,12 @@ function transformHead(html, page, locale, dict, missing) {
         obj.inLanguage = locale.htmlLang;
         const desc = d('seo.home.desc');
         if (desc) obj.description = desc;
-      } else if (page.jsonld === 'membership') {
+      } else if (page.jsonld === 'me') {
         obj.url = locUrl;
         obj.inLanguage = locale.htmlLang;
-        const name = d('membership.title');
+        const name = d('me.title');
         if (name) obj.name = name.split(' · ')[0];
-        const desc = d('membership.meta_desc');
+        const desc = d('me.meta_desc');
         if (desc) obj.description = desc;
       }
       return open + '\n' + JSON.stringify(obj, null, 2).replace(/\n/g, '\n  ') + '\n  ' + close;
