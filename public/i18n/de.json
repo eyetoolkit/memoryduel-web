@@ -1779,7 +1779,19 @@
     "bm_none": "{correct}/{total} richtig",
     "bm_streak": " · 🔥 {streak}-Tage-Serie",
     "pf_label": "Teilen auf:",
-    "pf_wechat": "WeChat"
+    "pf_wechat": "WeChat",
+    "rc_card_t": "Erinnerungsduell · Gedächtnis-Experiment",
+    "rc_card_d": "Lerne 10 Karteikarten für 35 Sekunden. Danach sind sie verdeckt und du beantwortest 10 gemischte Fragen aus dem Gedächtnis. Fordere einen Freund mit denselben Karten heraus.",
+    "rc_card_tag": "Beta-Experiment",
+    "rc_chip": "Erinnerungsduell",
+    "rc_sub": "Lerne Vorder- und Rückseite von 10 Karten 35s lang. Danach werden sie abgedeckt und du beantwortest 10 gemischte Fragen aus dem Gedächtnis.",
+    "rc_start_study": "10 Karteikarten lernen (35s) →",
+    "rc_study_title": "Fakten merken · Karten weg in {s}s",
+    "rc_study_hint": "Oben die Frage, unten die Antwort. Nach dem Countdown erscheinen dieselben Fakten in gemischter Reihenfolge.",
+    "rc_hide_now": "Karten abdecken & jetzt antworten",
+    "rc_quiz_banner": "Karten verdeckt · Aus dem Gedächtnis antworten",
+    "rc_share_invite": "Ich habe 10 Karten gelernt und {score} Punkte im Erinnerungsduell geholt. Schaffst du mehr?",
+    "rc_share_invite_reply": "Mit denselben 10 Karten habe ich im Erinnerungsduell {score} geholt. Ist dein Gedächtnis besser?"
   },
   "plus": {
     "nav_play": "Spielen",

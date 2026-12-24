@@ -1779,7 +1779,19 @@
     "bm_none": "{correct}/{total} correct",
     "bm_streak": " · 🔥 {streak}-day streak",
     "pf_label": "Share to:",
-    "pf_wechat": "WeChat"
+    "pf_wechat": "WeChat",
+    "rc_card_t": "Recall Duel · Memory experiment",
+    "rc_card_d": "Study 10 flashcards for 35 seconds, then the cards are hidden and you answer 10 shuffled questions from memory. Challenge a friend with the exact same cards.",
+    "rc_card_tag": "Beta experiment",
+    "rc_chip": "Recall Duel",
+    "rc_sub": "Study 10 flashcards for 35s. The cards are then covered and you answer 10 shuffled questions from memory.",
+    "rc_start_study": "Study the 10 flashcards (35s) →",
+    "rc_study_title": "Memorize the facts · Cards hide in {s}s",
+    "rc_study_hint": "Each card shows prompt (top) and answer (bottom). After the countdown, the same facts return in a shuffled order.",
+    "rc_hide_now": "Cover cards & start answering now",
+    "rc_quiz_banner": "Cards covered · Answer from memory",
+    "rc_share_invite": "I scored {score} in Recall Duel after memorizing 10 flashcards. Can you recall more than me?",
+    "rc_share_invite_reply": "My Recall Duel score on these exact 10 flashcards is {score}. Think your memory is better?"
   },
   "plus": {
     "nav_play": "Play",

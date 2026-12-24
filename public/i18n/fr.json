@@ -1779,7 +1779,19 @@
     "bm_none": "{correct}/{total} bonnes réponses",
     "bm_streak": " · 🔥 série de {streak} j",
     "pf_label": "Partager sur :",
-    "pf_wechat": "WeChat"
+    "pf_wechat": "WeChat",
+    "rc_card_t": "Duel de rappel · Expérience mémoire",
+    "rc_card_d": "Étudie 10 cartes pendant 35 secondes, puis elles sont masquées et tu réponds à 10 questions mélangées de mémoire. Défie un ami avec les mêmes cartes.",
+    "rc_card_tag": "Expérience bêta",
+    "rc_chip": "Duel de rappel",
+    "rc_sub": "Mémorise recto et verso de 10 cartes pendant 35s. Elles sont ensuite masquées et tu réponds à 10 questions mélangées de mémoire.",
+    "rc_start_study": "Étudier les 10 cartes (35s) →",
+    "rc_study_title": "Mémorise les faits · Cartes masquées dans {s}s",
+    "rc_study_hint": "En haut la question, en bas la réponse. À la fin du chrono, les mêmes faits reviennent dans un ordre mélangé.",
+    "rc_hide_now": "Masquer les cartes et commencer",
+    "rc_quiz_banner": "Cartes masquées · Réponds de mémoire",
+    "rc_share_invite": "J'ai mémorisé 10 cartes et marqué {score} au Duel de rappel. Tu peux faire mieux ?",
+    "rc_share_invite_reply": "Sur les mêmes 10 cartes, mon score en rappel est de {score}. Ta mémoire est meilleure ?"
   },
   "plus": {
     "nav_play": "Jouer",

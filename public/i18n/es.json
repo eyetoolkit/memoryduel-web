@@ -1779,7 +1779,19 @@
     "bm_none": "{correct}/{total} aciertos",
     "bm_streak": " · 🔥 racha de {streak} días",
     "pf_label": "Compartir en:",
-    "pf_wechat": "WeChat"
+    "pf_wechat": "WeChat",
+    "rc_card_t": "Duelo de recuerdo · Experimento",
+    "rc_card_d": "Estudia 10 tarjetas durante 35 segundos; luego se ocultan y respondes 10 preguntas mezcladas de memoria. Envía las mismas cartas a un amigo.",
+    "rc_card_tag": "Experimento beta",
+    "rc_chip": "Duelo de recuerdo",
+    "rc_sub": "Estudia el anverso y reverso de 10 tarjetas durante 35s. Luego se ocultan y respondes 10 preguntas mezcladas de memoria.",
+    "rc_start_study": "Estudiar las 10 tarjetas (35s) →",
+    "rc_study_title": "Memoriza los datos · Se ocultan en {s}s",
+    "rc_study_hint": "Arriba la pregunta y abajo la respuesta. Al terminar, los mismos datos vuelven en otro orden.",
+    "rc_hide_now": "Ocultar tarjetas y empezar ahora",
+    "rc_quiz_banner": "Tarjetas ocultas · Responde de memoria",
+    "rc_share_invite": "Memoricé 10 tarjetas y saqué {score} en el Duelo de recuerdo. ¿Puedes superarme?",
+    "rc_share_invite_reply": "Con estas mismas 10 tarjetas saqué {score} en Recuerdo. ¿Tu memoria es mejor?"
   },
   "plus": {
     "nav_play": "Jugar",

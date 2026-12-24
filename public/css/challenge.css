@@ -92,3 +92,17 @@ body[data-challenge-id].ch-nojs > p {
 .ch-board tr.me { background: color-mix(in srgb, var(--brand-600, #4F46E5) 8%, #fff); font-weight: 700; }
 .ch-err { color: #DC2626; font-size: 14px; margin-top: 12px; }
 .ch-foot { text-align: center; color: var(--text-muted, #6B7280); font-size: 12px; margin-top: 24px; }
+
+/* G1-3 Recall Duel 学习闪卡网格（正反面同屏展示） */
+.rc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+@media(max-width:520px){.rc-grid{grid-template-columns:1fr;gap:8px}}
+.rc-fcard{position:relative;border:1px solid var(--border,#e2e8f0);border-radius:12px;padding:12px 12px 10px;background:var(--surface,#fff);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.rc-fnum{font-size:11px;font-weight:700;color:var(--text-muted,#64748b);margin-bottom:4px}
+.rc-front{font-size:13.5px;line-height:1.4;font-weight:600;color:var(--text,#0f172a)}
+.rc-divider{height:1px;background:var(--border,#e2e8f0);margin:8px 0}
+.rc-back{font-size:14.5px;line-height:1.35;font-weight:800;color:var(--brand-600,#4f46e5)}
+#rcStudy #rcTimer{font-size:28px;font-weight:800;color:var(--brand-600,#4f46e5);text-align:center;margin:6px 0}
+#rcStudy .ch-progress{height:6px;background:var(--border,#e2e8f0);border-radius:99px;overflow:hidden}
+#rcStudy .ch-progress i{display:block;height:100%;background:var(--brand-600,#4f46e5);transition:width .1s linear}
+#rcQuizBanner{font-size:12px}
+

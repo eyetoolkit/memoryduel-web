@@ -69,6 +69,15 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
       <div class="card-meta" style="margin-bottom:12px"><span class="tag gold" data-i18n="challenge.play_tag">No need to be online together</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
       <div><button type="button" class="card-cta" data-challenge-create data-entry="play_challenge" data-track="start_duel" data-mode="async"><span data-i18n="challenge.create">Send a challenge</span> &rarr;</button></div>
     </div>
+
+    <!-- G1-3 延时回忆 Recall 小实验卡：挂在 /play/ 现有卡片网格内，不新建大厅页；
+         默认 hidden，由 recall-mode.mjs 的 recallEnabled() 判定后显示（首屏零 session 请求） -->
+    <div class="card" id="playRecallCard" data-experiment="recall" hidden>
+      <div class="card-top"><span class="card-ico" aria-hidden="true">🧠</span><h2 data-i18n="challenge.rc_card_t">Recall Duel · Memory experiment</h2></div>
+      <p data-i18n="challenge.rc_card_d">Study 10 flashcards for 35 seconds, then the cards are hidden and you answer 10 shuffled questions from memory. Challenge a friend with the exact same cards.</p>
+      <div class="card-meta" style="margin-bottom:12px"><span class="tag gold" data-i18n="challenge.rc_card_tag">Beta experiment</span><span class="tag">35s study</span></div>
+      <div><button type="button" class="card-cta" id="playRecallStart" data-entry="play_recall" data-mode="recall"><span data-i18n="challenge.rc_start_study">Study the 10 flashcards (35s) →</span></button></div>
+    </div>
     <!-- 03 · 房码实时约战：与异步战书明确区分「双方同时在线」 -->
     <a class="card" id="playFriend" href="/games/knowledge-duel/lobby/" data-track="start_duel" data-entry="play_friend" data-mode="create">
       <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -117,5 +126,9 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
 <script type="module" src="/shared/theme.js?v=1"></script>
 <script type="module" src="/js/home-funnel.mjs?v=2"></script>
 <script type="module" src="/js/challenge-report.mjs?v=1"></script>
+<script type="module">
+  import { mountRecallEntry } from '/js/recall-mode.mjs?v=1';
+  mountRecallEntry(document, window);
+</script>
 </body>
 </html>

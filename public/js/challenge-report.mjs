@@ -14,6 +14,7 @@
 
 import { benchmarkLine, benchmarkCardLine, benchmarkBadge } from './share-benchmark.mjs?v=1';
 import { platformButtonsHtml, bindPlatformButtons } from './share-platform-copy.mjs?v=1';
+import { RECALL_STUDY_MS, recallEnabled, isRecallData, cardsOf, runRecallStudy, rcT } from './recall-mode.mjs?v=1';
 
 const SESSION_KEY = 'md_session';
 const API = '/api/md/challenge';
@@ -185,13 +186,15 @@ function canonicalOrigin() {
   } catch (_) { /* ignore */ }
   return 'https://www.memoryduel.com';
 }
-function shareText(id, res) {
+function shareText(id, res, recall = false) {
   const bm = benchmarkLine(res.benchmark);
-  return `${t('challenge.share_invite', { score: res.score })}${bm ? '\n' + bm : ''}\n${canonicalOrigin()}/r/${id}`;
+  const lead = recall ? rcT('share_invite', { score: res.score }) : t('challenge.share_invite', { score: res.score });
+  return `${lead}${bm ? '\n' + bm : ''}\n${canonicalOrigin()}/r/${id}`;
 }
-function revengeShareText(url, res) {
+function revengeShareText(url, res, recall = false) {
   const bm = benchmarkLine(res.benchmark);
-  return `${t('challenge.share_invite_reply', { score: res.score })}${bm ? '\n' + bm : ''}\n${url}`;
+  const lead = recall ? rcT('share_invite_reply', { score: res.score }) : t('challenge.share_invite_reply', { score: res.score });
+  return `${lead}${bm ? '\n' + bm : ''}\n${url}`;
 }
 
 /* ─── G1-1：一键回敬（服务端复制同 qids + 服务端判分的本人比分，幂等防刷）─── */
@@ -209,7 +212,9 @@ async function copyText(text) {
 /* ─── 发起新战书（入口按钮调用）─── */
 export async function createChallengeAndGo(opts = {}) {
   try {
-    const d = await api(API, { method: 'POST', auth: true, body: { category: opts.category || 'general', lang: lang() } });
+    if (opts.mode === 'recall' && !recallEnabled()) return null;
+    const body = { category: opts.category || 'general', lang: lang(), ...(opts.mode === 'recall' ? { mode: 'recall' } : {}) };
+    const d = await api(API, { method: 'POST', auth: true, body });
     if (!d || !d.id) throw new Error('no_id');
     location.href = '/r/' + encodeURIComponent(d.id);
     return d.id;
@@ -249,25 +254,42 @@ async function mount(id) {
   /* 未完成：先展示挑战首屏 + 发起按钮 */
   function showIntro() {
     const creator = data.creator;
+    const recall = isRecallData(data);
     el.innerHTML = header() + `<div class="ch-card">
-      <span class="ch-chip">⚔️ ${esc(t('challenge.title'))}</span>
-      <h1 class="ch-h1">${esc(creator ? `${creator.name} · ${creator.score} pts` : t('challenge.title'))}</h1>
-      <p class="ch-sub">${esc(t('challenge.sub'))}</p>
+      <span class="ch-chip">${recall ? '🧠 ' + esc(rcT('chip')) : '⚔️ ' + esc(t('challenge.title'))}</span>
+      <h1 class="ch-h1">${esc(creator ? `${creator.name} · ${creator.score} pts` : (recall ? rcT('chip') : t('challenge.title')))}</h1>
+      <p class="ch-sub">${esc(recall ? rcT('sub') : t('challenge.sub'))}</p>
       ${creator ? renderGrid(creator.marks) : ''}
       <div class="ch-actions">
-        <button class="ch-btn" id="chStart">${esc(t('challenge.accept'))}</button>
+        <button class="ch-btn" id="chStart">${esc(recall ? rcT('start_study') : t('challenge.accept'))}</button>
         <button class="ch-btn secondary" id="chSendOwn">${esc(t('challenge.create'))}</button>
       </div>
       <div id="chErr" class="ch-err"></div>
     </div>` + renderBoard(data.results, data.players, mePid);
-    el.querySelector('#chStart').addEventListener('click', () => runQuiz(id, questions, data, mePid, el));
-    el.querySelector('#chSendOwn').addEventListener('click', () => createChallengeAndGo({ lang: lang() }));
+    el.querySelector('#chStart').addEventListener('click', () => {
+      if (recall) {
+        const studyCards = cardsOf(data);
+        runRecallStudy(el, {
+          cards: studyCards,
+          studyMs: Number(data.study_ms) || RECALL_STUDY_MS,
+          headerHtml: header(),
+          onDone: (info) => {
+            // 学习区 DOM 已被 runRecallStudy 清空，丢弃闪卡引用后才进入答题
+            runQuiz(id, questions, data, mePid, el, { recall: true, studyMs: info.studyMs });
+          },
+        });
+      } else {
+        runQuiz(id, questions, data, mePid, el);
+      }
+    });
+    el.querySelector('#chSendOwn').addEventListener('click', () => createChallengeAndGo(recall ? { lang: lang(), mode: 'recall' } : { lang: lang() }));
   }
   showIntro();
 }
 
-function runQuiz(id, questions, data, mePid, el) {
-  track('start_duel', { surface: 'challenge', mode: 'async', challenge_id: id, entry: 'r_landing' });
+function runQuiz(id, questions, data, mePid, el, opts = {}) {
+  const isRc = opts.recall === true || isRecallData(data);
+  track('start_duel', { surface: 'challenge', mode: isRc ? 'recall' : 'async', challenge_id: id, entry: isRc ? 'recall_study_done' : 'r_landing', ...(isRc ? { study_ms: Math.round(Number(opts.studyMs) || 0) } : {}) });
   let idx = 0;
   const answers = [];
   let started = Date.now();
@@ -279,6 +301,7 @@ function runQuiz(id, questions, data, mePid, el) {
     el.innerHTML = header() + `<div class="ch-card">
       <div class="ch-top" style="margin-bottom:8px"><span class="ch-chip">${idx + 1} / ${questions.length}</span><span class="ch-timer" id="chTimer">${left}s</span></div>
       <div class="ch-progress"><i style="width:${Math.round(idx / questions.length * 100)}%"></i></div>
+      ${isRc ? `<p class="ch-chip" id="rcQuizBanner" style="display:inline-block;margin:6px 0">🧠 ${esc(rcT('quiz_banner'))}</p>` : ''}
       <p class="ch-q">${esc(q.q)}</p>
       <div class="ch-opts">${(q.options || []).map((o, i) => `<button class="ch-opt" data-pick="${i}">${String.fromCharCode(65 + i)}. ${esc(o)}</button>`).join('')}</div>
       <div id="chErr" class="ch-err"></div>
@@ -306,7 +329,7 @@ function runQuiz(id, questions, data, mePid, el) {
     el.innerHTML = header() + `<div class="ch-card"><p class="ch-sub">${esc(t('challenge.submitting'))}</p></div>`;
     try {
       const res = await api(API + '/' + encodeURIComponent(id) + '/submit', { method: 'POST', auth: true, body: { answers, lang: lang() } });
-      track('finish_duel', { surface: 'challenge', mode: 'async', challenge_id: id, score: res.score, total: res.total, correct: res.correct, duration_ms: res.ms });
+      track('finish_duel', { surface: 'challenge', mode: isRc ? 'recall' : 'async', challenge_id: id, score: res.score, total: res.total, correct: res.correct, duration_ms: res.ms, ...(isRc ? { study_ms: Math.round(Number(opts.studyMs) || 0) } : {}) });
       renderReport(id, Object.assign({}, data, { results: res.results, players: res.players, creator: res.creator }), res, questions, mePid);
     } catch (e) {
       el.innerHTML = header() + `<div class="ch-card"><h1 class="ch-h1">${esc(t(e.code === 'CHALLENGE_EXPIRED' ? 'challenge.expired' : 'challenge.net_err'))}</h1>
@@ -320,8 +343,9 @@ function runQuiz(id, questions, data, mePid, el) {
 function renderReport(id, data, res, questions, mePid) {
   const el = root();
   let activeShareId = id;
+  const isRcReport = isRecallData(res) || isRecallData(data);
   el.innerHTML = header() + `<div class="ch-card">
-      <span class="ch-chip">⚔️ ${esc(t('challenge.title'))}</span>
+      <span class="ch-chip">${isRcReport ? '🧠 ' + esc(rcT('chip')) : '⚔️ ' + esc(t('challenge.title'))}</span>
       <h1 class="ch-h1">${res.score} <span style="font-size:16px;color:var(--text-muted,#6B7280);font-weight:600">/ ${res.total || TOTAL}</span></h1>
       <p class="ch-sub">${res.correct}/${res.total || TOTAL} correct${res.replayed ? ' · ' + esc(t('challenge.replayed')) : ''}</p>
       ${renderGrid(res.marks)}
@@ -351,9 +375,9 @@ function renderReport(id, data, res, questions, mePid) {
     + `<div class="ch-foot">${esc(location.origin)}/r/${esc(id)}</div>`;
 
   el.querySelector('#chCopy').addEventListener('click', async () => {
-    const ok = await copyText(shareText(id, res));
-    el.querySelector('#chTip').textContent = ok ? t('challenge.share_done') : shareText(id, res);
-    if (ok) track('share', { surface: 'challenge', type: 'text', challenge_id: id });
+    const ok = await copyText(shareText(id, res, isRcReport));
+    el.querySelector('#chTip').textContent = ok ? t('challenge.share_done') : shareText(id, res, isRcReport);
+    if (ok) track('share', { surface: 'challenge', type: 'text', challenge_id: id, ...(isRcReport ? { mode: 'recall' } : {}) });
   });
   bindPlatformButtons(el.querySelector('#chPlatformRow'), () => ({
     surface: 'challenge', score: res.score, total: res.total || TOTAL, correct: res.correct,
@@ -363,7 +387,7 @@ function renderReport(id, data, res, questions, mePid) {
   }), {
     copy: copyText,
     onTrack: (platform, ok) => {
-      if (ok) track('share', { surface: 'challenge', type: 'platform_copy', platform, challenge_id: id });
+      if (ok) track('share', { surface: 'challenge', type: 'platform_copy', platform, challenge_id: id, ...(isRcReport ? { mode: 'recall' } : {}) });
     },
   });
   el.querySelector('#chCard').addEventListener('click', () => {
@@ -374,10 +398,10 @@ function renderReport(id, data, res, questions, mePid) {
       a.href = url;
       a.download = 'memoryduel-challenge.png';
       document.body.appendChild(a); a.click(); a.remove();
-      track('share', { surface: 'challenge', type: 'card', challenge_id: id });
+      track('share', { surface: 'challenge', type: 'card', challenge_id: id, ...(isRcReport ? { mode: 'recall' } : {}) });
     } catch (_) { el.querySelector('#chTip').textContent = t('challenge.net_err'); }
   });
-  el.querySelector('#chNew').addEventListener('click', () => createChallengeAndGo({ lang: lang() }));
+  el.querySelector('#chNew').addEventListener('click', () => createChallengeAndGo(isRcReport ? { lang: lang(), mode: 'recall' } : { lang: lang() }));
 
   /* G1-1：一键生成回敬链接（点击才建会话/请求；成功后原地展示链接与回发工具，不强制跳走） */
   const revBtn = el.querySelector('#chRevenge');
@@ -414,7 +438,7 @@ function renderReport(id, data, res, questions, mePid) {
         track('share', { surface: 'challenge', type: 'revenge_link', challenge_id: id, revenge_id: d.id, reused: !!d.reused });
       });
       out.querySelector('#chRevText').addEventListener('click', async () => {
-        const txt = revengeShareText(url, res);
+        const txt = revengeShareText(url, res, isRcReport);
         const ok = await copyText(txt);
         errEl.style.color = ok ? '#059669' : 'var(--text-muted,#6B7280)';
         errEl.textContent = ok ? t('challenge.share_done') : txt;
