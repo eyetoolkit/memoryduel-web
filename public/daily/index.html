@@ -794,6 +794,7 @@
     $('kdShareTxt').textContent = K('share', 'Share result');
     $('kdCard').disabled = false;
     $('kdCardTxt').textContent = K('card', 'Share card');
+    paintBenchmark();
     paintCoins(r);
     var signup = $('kdSignup');
     if (signup) signup.hidden = !r.coinsGuest;

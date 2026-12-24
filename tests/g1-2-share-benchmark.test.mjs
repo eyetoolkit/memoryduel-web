@@ -342,9 +342,6 @@ test('G1-2 jsdom /daily/ 结算页：N=100 出 Top 分位与徽章、N=5 只出�
         $('kdOpts').children[0].click();
       }
       assert.ok(await until(() => $('viewResult').hidden === false && !$('kdCard').disabled), '交卷完成进入成绩页');
-      // 手动触发一次模块就绪后的重绘（模拟 /js/share-benchmark.mjs 加载完成）
-      w.__paintKdBenchmark();
-
       const bmLine = $('kdBmLine').textContent.replace(/^🏆\s*/, '');
       assert.equal($('kdBmLine').hidden, false, '#kdBmLine 可见');
       if (sc.percent) {
