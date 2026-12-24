@@ -46,7 +46,9 @@ test('W1-1: 发射器事件含统一基线与 UTM', () => {
   assert.ok(beacons[0].url.endsWith('/api/md/track'));
   const ev = JSON.parse(beacons[0].body).events[0];
   assert.equal(ev.event, 'finish_duel');
-  assert.equal(ev.sessionId, null);
+  assert.equal(typeof ev.sessionId, 'string');
+  assert.match(ev.sessionId, /^[A-Za-z0-9_-]{10,64}$/);
+  assert.equal(dom.window.sessionStorage.getItem('md_funnel_sid_v1'), ev.sessionId);
   assert.equal(ev.props.lang, 'zh');
   assert.equal(ev.props.path, '/daily/');
   assert.equal(ev.props.utm_source, 'reddit');

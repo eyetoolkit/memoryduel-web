@@ -1777,7 +1777,9 @@
     "bm_count_set": "同一セットで {n} 人中 {beaten} 人を突破",
     "bm_count_day": "本日のほかの挑戦者 {n} 人中 {beaten} 人を突破",
     "bm_none": "{total} 問中 {correct} 問正解",
-    "bm_streak": " · 🔥 {streak} 日連続"
+    "bm_streak": " · 🔥 {streak} 日連続",
+    "pf_label": "シェア先：",
+    "pf_wechat": "WeChat"
   },
   "plus": {
     "nav_play": "プレイ",

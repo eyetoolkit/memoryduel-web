@@ -583,6 +583,10 @@ async function bootstrap() {
     return;
   }
 
+  /* G1-2 后半段：开局漏斗埋点（与 finish() 的 finish_duel 同一 session_id 配对） */
+  (window as any).MD_FUNNEL_TRACK?.('start_duel', {
+    surface: 'battle', mode: roomCode ? 'room' : 'free', entry: 'battle_bootstrap',
+  });
   startedAt = Date.now();
   currentIdx = 0;
   show('bd-stage');

@@ -13,6 +13,7 @@
    ═══════════════════════════════════════════════════════════════ */
 
 import { benchmarkLine, benchmarkCardLine, benchmarkBadge } from './share-benchmark.mjs?v=1';
+import { platformButtonsHtml, bindPlatformButtons } from './share-platform-copy.mjs?v=1';
 
 const SESSION_KEY = 'md_session';
 const API = '/api/md/challenge';
@@ -58,6 +59,8 @@ const EN = {
   'challenge.result_required': 'Finish these 10 questions first to unlock your rematch link.',
   'challenge.share_invite': 'I scored {score} on these 10 questions — can you beat me? Take the challenge:',
   'challenge.share_invite_reply': 'I scored {score} on these exact 10 questions. Can you beat my score? Take my rematch:',
+  'challenge.pf_label': 'Share to:',
+  'challenge.pf_wechat': 'WeChat',
 };
 
 function t(key, vars) {
@@ -218,6 +221,13 @@ export async function createChallengeAndGo(opts = {}) {
 
 /* ─── 战书答题 + 战报渲染 ─── */
 async function mount(id) {
+  try {
+    if (!window.__MD_FUNNEL_VISIT_SENT) {
+      window.__MD_FUNNEL_VISIT_SENT = true;
+      window.__MD_HOME_VISIT_SENT = true; /* 防止 home-funnel.mjs 重复发 visit */
+      track('visit', { surface: 'challenge', mode: 'async', challenge_id: id, entry: 'r_landing' });
+    }
+  } catch (_) { /* ignore */ }
   const el = root();
   el.innerHTML = `<div class="ch-card"><p class="ch-sub">${esc(t('challenge.loading'))}</p></div>`;
   let data;
@@ -332,6 +342,10 @@ function renderReport(id, data, res, questions, mePid) {
         <button class="ch-btn secondary" id="chCard">${esc(t('challenge.share_card'))}</button>
         <button class="ch-btn secondary" id="chNew">${esc(t('challenge.create'))}</button>
       </div>
+      <div id="chPlatformRow" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px">
+        <span class="ch-sub" style="margin:0;font-size:12px">${esc(t('challenge.pf_label'))}</span>
+        ${platformButtonsHtml({ className: 'ch-btn secondary', wechatLabel: t('challenge.pf_wechat') })}
+      </div>
       <div id="chTip" class="ch-sub" style="margin:10px 0 0"></div>
     </div>` + renderBoard(data.results || res.results, data.players || res.players, mePid)
     + `<div class="ch-foot">${esc(location.origin)}/r/${esc(id)}</div>`;
@@ -340,6 +354,17 @@ function renderReport(id, data, res, questions, mePid) {
     const ok = await copyText(shareText(id, res));
     el.querySelector('#chTip').textContent = ok ? t('challenge.share_done') : shareText(id, res);
     if (ok) track('share', { surface: 'challenge', type: 'text', challenge_id: id });
+  });
+  bindPlatformButtons(el.querySelector('#chPlatformRow'), () => ({
+    surface: 'challenge', score: res.score, total: res.total || TOTAL, correct: res.correct,
+    marks: res.marks, benchmark: res.benchmark,
+    baseUrl: canonicalOrigin() + '/r/' + encodeURIComponent(activeShareId),
+    lang: lang(),
+  }), {
+    copy: copyText,
+    onTrack: (platform, ok) => {
+      if (ok) track('share', { surface: 'challenge', type: 'platform_copy', platform, challenge_id: id });
+    },
   });
   el.querySelector('#chCard').addEventListener('click', () => {
     try {

@@ -1777,7 +1777,9 @@
     "bm_count_set": "Devant {beaten} joueurs sur {n} sur cette série",
     "bm_count_day": "Devant {beaten} joueurs sur {n} aujourd'hui",
     "bm_none": "{correct}/{total} bonnes réponses",
-    "bm_streak": " · 🔥 série de {streak} j"
+    "bm_streak": " · 🔥 série de {streak} j",
+    "pf_label": "Partager sur :",
+    "pf_wechat": "WeChat"
   },
   "plus": {
     "nav_play": "Jouer",

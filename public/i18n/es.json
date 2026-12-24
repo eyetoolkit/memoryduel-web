@@ -1777,7 +1777,9 @@
     "bm_count_set": "Superas a {beaten} de {n} jugadores en este set",
     "bm_count_day": "Superas a {beaten} de {n} jugadores hoy",
     "bm_none": "{correct}/{total} aciertos",
-    "bm_streak": " · 🔥 racha de {streak} días"
+    "bm_streak": " · 🔥 racha de {streak} días",
+    "pf_label": "Compartir en:",
+    "pf_wechat": "WeChat"
   },
   "plus": {
     "nav_play": "Jugar",

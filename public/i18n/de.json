@@ -1777,7 +1777,9 @@
     "bm_count_set": "{beaten} von {n} anderen im selben Set geschlagen",
     "bm_count_day": "{beaten} von {n} anderen heute geschlagen",
     "bm_none": "{correct}/{total} richtig",
-    "bm_streak": " · 🔥 {streak}-Tage-Serie"
+    "bm_streak": " · 🔥 {streak}-Tage-Serie",
+    "pf_label": "Teilen auf:",
+    "pf_wechat": "WeChat"
   },
   "plus": {
     "nav_play": "Spielen",

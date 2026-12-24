@@ -363,6 +363,13 @@
       <button class="kd-btn ghost" type="button" id="kdChallenge" data-i18n="challenge.create">Send a challenge</button>
       <a class="kd-btn ghost" href="/games/knowledge-duel/lobby/" id="kdDuelBtn" data-i18n="daily.duel">Play a duel</a>
     </div>
+    <div id="kdPlatformRow" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;align-items:center;margin:4px 0 10px">
+      <span class="kd-note" style="margin:0;font-size:12px" data-i18n="challenge.pf_label">Share to:</span>
+      <button class="kd-btn ghost sm" type="button" data-platform="x">X</button>
+      <button class="kd-btn ghost sm" type="button" data-platform="discord">Discord</button>
+      <button class="kd-btn ghost sm" type="button" data-platform="whatsapp">WhatsApp</button>
+      <button class="kd-btn ghost sm" type="button" data-platform="wechat" data-i18n="challenge.pf_wechat">WeChat</button>
+    </div>
     <!-- W5-1：完局后引导注册（仅游客显示；登录可跨设备保存连胜与段位） -->
     <div class="kd-signup" id="kdSignup" hidden>
       <div>
@@ -601,6 +608,13 @@
   /* ══════════ 开局 ══════════ */
   function startRun(resumeFrom) {
     if (!S.questions.length) return;
+    /* G1-2 后半段：每日挑战真实开局埋点（此前只有 finish_duel 没有 start_duel，漏斗断裂） */
+    if (typeof window.MD_FUNNEL_TRACK === 'function') {
+      window.MD_FUNNEL_TRACK('start_duel', {
+        surface: 'daily', mode: 'daily',
+        entry: resumeFrom ? 'daily_resume' : 'daily_start', date: S.date || ''
+      });
+    }
     S.answers = [];
     S.idx = 0;
     if (resumeFrom) {
@@ -938,6 +952,24 @@
   });
   $('kdShare').addEventListener('click', doShare);
   $('kdCard').addEventListener('click', doCard);
+  /* G1-2 后半段：多平台分享文案实时上下文与复制兜底（供模块绑定器调用） */
+  window.__kdPlatformData = function () {
+    var r = S.result || {};
+    return {
+      surface: 'daily',
+      score: Number(r.score) || 0,
+      total: S.questions.length || 10,
+      correct: Number(r.correct) || 0,
+      streak: S.streak || 0,
+      dayNo: S.no,
+      marks: r.marks || [],
+      benchmark: S.benchmark || null,
+      streakUnit: K('streak_days', 'day streak'),
+      baseUrl: 'https://www.memoryduel.com/daily/',
+      lang: lang
+    };
+  };
+  window.__kdCopyText = function (text, done) { copyFallback(text, done); };
   /* W3-4：完局后「发起战书」入口（固化 10 题 → /r/<id> 公开战报页） */
   $('kdChallenge')?.addEventListener('click', function () {
     var ch = window.MD_CHALLENGE;
@@ -1006,7 +1038,23 @@
 <script type="module" src="/js/share-benchmark.mjs?v=1"></script>
 <script type="module">
   import '/js/share-benchmark.mjs?v=1';
+  import { bindPlatformButtons } from '/js/share-platform-copy.mjs?v=1';
   if (window.__paintKdBenchmark) window.__paintKdBenchmark();
+  bindPlatformButtons(document.getElementById('kdPlatformRow'), function () {
+    return window.__kdPlatformData ? window.__kdPlatformData() : {};
+  }, {
+    copy: function (text) {
+      return new Promise(function (resolve) {
+        if (window.__kdCopyText) window.__kdCopyText(text, function () { resolve(true); });
+        else resolve(false);
+      });
+    },
+    onTrack: function (pf, ok) {
+      if (ok && typeof window.MD_FUNNEL_TRACK === 'function') {
+        window.MD_FUNNEL_TRACK('share', { surface: 'daily', type: 'platform_copy', platform: pf });
+      }
+    }
+  });
 </script>
 <script type="module" src="/js/challenge-report.mjs?v=1"></script>
 </body>

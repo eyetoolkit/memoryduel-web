@@ -674,6 +674,13 @@
       }
       B.questions = cfg.questions.slice(0, TOTAL_ROUNDS);
       B.botPlan = (cfg.bot || []).slice(0, B.questions.length);
+      /* G1-2 后半段：AI/练习开局埋点（与 renderResult 的 finish_duel 同一 session_id 配对） */
+      if (typeof window.MD_FUNNEL_TRACK === 'function') {
+        window.MD_FUNNEL_TRACK('start_duel', {
+          surface: 'train', mode: B.practiceMode ? 'practice' : 'ai',
+          entry: 'train_start', category: cfg.category || ''
+        });
+      }
       B.duelId = cfg.duelId || '';
       B.practiceMode = !!cfg.practice;
       B.hintMax = cfg.hintMax || 2;
@@ -1878,5 +1885,6 @@
 <!-- md-theme:module -->
 <script type="module" src="/shared/theme.js?v=1"></script>
 <script type="module" src="/js/funnel-track.mjs?v=1"></script>
+<script type="module" src="/js/home-funnel.mjs?v=2"></script>
 </body>
 </html>

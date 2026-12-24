@@ -105,12 +105,89 @@ export function computeFunnel(rows, daysWindow = 7) {
   }, rates, byLang, byEntry, bySource, surfaces };
 }
 
+
+/** G1-2 后半段：按 session_id 串联 visit → start_duel → finish_duel → share（关页失效的标签页会话） */
+export function computeSessionFunnel(rows) {
+  const STAGES = ['visit', 'start_duel', 'finish_duel', 'share'];
+  const stageSet = new Set(STAGES);
+  const bySid = new Map();
+  let coreRows = 0;
+  let withSessionId = 0;
+
+  for (const r of rows || []) {
+    if (!r || !stageSet.has(r.event)) continue;
+    coreRows++;
+    const sid = r.session_id != null ? String(r.session_id).trim() : '';
+    if (!sid) continue;
+    withSessionId++;
+    let props = {};
+    try { props = JSON.parse(r.props_json || '{}') || {}; } catch { /* ignore */ }
+    const ts = Date.parse(r.timestamp || '');
+    if (!bySid.has(sid)) bySid.set(sid, []);
+    bySid.get(sid).push({ event: r.event, ts: Number.isFinite(ts) ? ts : 0, seq: bySid.get(sid).length, surface: props.surface || '' });
+  }
+
+  const presence = { visit: 0, start_duel: 0, finish_duel: 0, share: 0 };
+  const ordered_pairs = { visit_to_start: 0, start_to_finish: 0, finish_to_share: 0 };
+  const bySurface = {};
+  let full_chain = 0;
+  let orphan_finish_sessions = 0;
+
+  for (const list of bySid.values()) {
+    list.sort((a, b) => (a.ts - b.ts) || (a.seq - b.seq));
+    const firstTs = (ev, after = -1) => {
+      const hit = list.find((x) => x.event === ev && x.ts >= after);
+      return hit ? hit.ts : null;
+    };
+    const has = (ev) => list.some((x) => x.event === ev);
+    for (const st of STAGES) if (has(st)) presence[st]++;
+
+    const tv = firstTs('visit');
+    const ts = firstTs('start_duel');
+    const tf = firstTs('finish_duel');
+    const tsh = firstTs('share');
+
+    if (tv != null && firstTs('start_duel', tv) != null) ordered_pairs.visit_to_start++;
+    const startAfterVisit = tv != null ? firstTs('start_duel', tv) : ts;
+    const finAfterStart = ts != null ? firstTs('finish_duel', ts) : null;
+    if (ts != null && finAfterStart != null) ordered_pairs.start_to_finish++;
+    const shareAfterFin = finAfterStart != null ? firstTs('share', finAfterStart) : null;
+    if (tsh != null && finAfterStart != null && shareAfterFin != null) ordered_pairs.finish_to_share++;
+    if (tv != null && startAfterVisit != null && finAfterStart != null && shareAfterFin != null) full_chain++;
+    if (has('finish_duel') && !has('start_duel')) orphan_finish_sessions++;
+
+    const surfEv = list.find((x) => x.surface) || {};
+    const surf = surfEv.surface || 'unknown';
+    const b = (bySurface[surf] ||= { sessions: 0, start_duel: 0, finish_duel: 0, share: 0, start_to_finish: 0 });
+    b.sessions++;
+    if (ts != null) b.start_duel++;
+    if (tf != null) b.finish_duel++;
+    if (tsh != null) b.share++;
+    if (ts != null && finAfterStart != null) b.start_to_finish++;
+  }
+
+  const sessionsTotal = bySid.size;
+  return {
+    sessions_total: sessionsTotal,
+    presence,
+    ordered_pairs,
+    full_chain,
+    orphan_finish_sessions,
+    bySurface,
+    coverage: {
+      core_rows: coreRows,
+      with_session_id: withSessionId,
+      pct: coreRows > 0 ? Number(((withSessionId / coreRows) * 100).toFixed(1)) : 0,
+    },
+  };
+}
+
 function renderMarkdown(f) {
   const L = [];
   L.push('# MemoryDuel 漏斗周报（W1-1）');
   L.push('');
   L.push(`> 窗口：最近 ${f.days} 天 UTC｜数据源：D1 \`memoryduel-events.events\`（只读）｜事件总数 ${f.total}`);
-  L.push('> 口径：\`visit/start_duel/finish_duel/share/signup/daily_done\` 走 \`POST /api/md/track\`，sessionId=null；0–6 个月不收款，付费率恒 N/A。');
+  L.push('> 口径：\`visit/start_duel/finish_duel/share/signup/daily_done\` 走 \`POST /api/md/track\`，session_id 自 G1-2 后半段起由 sessionStorage 贯通（历史行仍为 NULL）；0–6 个月不收款，付费率恒 N/A。');
   L.push('');
   L.push('## 五段转化率');
   L.push('');
@@ -154,16 +231,35 @@ function renderMarkdown(f) {
   L.push('');
   for (const [s, c] of Object.entries(f.surfaces).sort((a, b) => b[1] - a[1])) L.push(`- ${s}: ${c}`);
   L.push('');
+  if (f.session) {
+    const s = f.session;
+    L.push('## 会话级漏斗（session_id 串联，同标签页会话内按时间顺序）');
+    L.push('');
+    L.push(`> 非空 session_id 覆盖：${s.coverage.with_session_id}/${s.coverage.core_rows}（${s.coverage.pct}%）｜独立会话数 ${s.sessions_total}｜只有 finish_duel 没有 start_duel 的孤儿完局会话 ${s.orphan_finish_sessions} 个`);
+    L.push('');
+    L.push('| 指标 | 会话数 | 上一段转化率 |');
+    L.push('|---|---:|---:|');
+    L.push(`| 有 visit 的会话 | ${s.presence.visit} | — |`);
+    L.push(`| 有 start_duel 的会话 | ${s.presence.start_duel} | — |`);
+    L.push(`| 有 finish_duel 的会话 | ${s.presence.finish_duel} | — |`);
+    L.push(`| 有 share 的会话 | ${s.presence.share} | — |`);
+    L.push(`| visit → start_duel 顺序达成 | ${s.ordered_pairs.visit_to_start} | ${pct(s.ordered_pairs.visit_to_start, s.presence.visit)} |`);
+    L.push(`| start_duel → finish_duel 顺序达成 | ${s.ordered_pairs.start_to_finish} | ${pct(s.ordered_pairs.start_to_finish, s.presence.start_duel)} |`);
+    L.push(`| finish_duel → share 顺序达成 | ${s.ordered_pairs.finish_to_share} | ${pct(s.ordered_pairs.finish_to_share, s.presence.finish_duel)} |`);
+    L.push(`| **全链路 visit → start → finish → share** | **${s.full_chain}** | — |`);
+    L.push('');
+  }
   L.push('> ⚠️ 低样本提示：真人访问量极小（RUM 30 天约 10 次），分母 <20 时百分比不可作趋势结论；先补齐 W1-1 埋点覆盖再评估。');
   return L.join('\n') + '\n';
 }
 
 if (IS_CLI) {
   const raw = await query(
-    'SELECT event, timestamp, props_json FROM events WHERE timestamp >= ? ORDER BY timestamp ASC',
+    'SELECT event, session_id, timestamp, props_json FROM events WHERE timestamp >= ? ORDER BY timestamp ASC',
     [since],
   );
   const f = computeFunnel(raw, days);
+  f.session = computeSessionFunnel(raw);
   const md = renderMarkdown(f);
   if (OUT) { fs.writeFileSync(OUT, md); console.log('WROTE', OUT); }
   console.log(JSON_OUT ? JSON.stringify(f, null, 2) : md);

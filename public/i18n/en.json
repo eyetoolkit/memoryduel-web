@@ -1777,7 +1777,9 @@
     "bm_count_set": "Beat {beaten} of {n} other players on this set",
     "bm_count_day": "Beat {beaten} of {n} other players today",
     "bm_none": "{correct}/{total} correct",
-    "bm_streak": " · 🔥 {streak}-day streak"
+    "bm_streak": " · 🔥 {streak}-day streak",
+    "pf_label": "Share to:",
+    "pf_wechat": "WeChat"
   },
   "plus": {
     "nav_play": "Play",

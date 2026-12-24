@@ -1777,7 +1777,9 @@
     "bm_count_set": "超过当前 {beaten}/{n} 名同题对手",
     "bm_count_day": "超过当前 {beaten}/{n} 名今日对手",
     "bm_none": "{correct}/{total} 题答对",
-    "bm_streak": " · 🔥 连胜 {streak} 天"
+    "bm_streak": " · 🔥 连胜 {streak} 天",
+    "pf_label": "分享到：",
+    "pf_wechat": "微信"
   },
   "plus": {
     "nav_play": "开始玩",

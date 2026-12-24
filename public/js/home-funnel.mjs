@@ -19,6 +19,30 @@
 (function initHomeFunnel() {
   const URL_TRACK = (window.API_BASE || '') + '/api/md/track';
   const STORE_KEY = 'md_utm';
+  const SID_KEY = 'md_funnel_sid_v1';
+  const SID_RE = /^[A-Za-z0-9_-]{10,64}$/;
+
+  function getSessionId() {
+    try {
+      const cached = String(window.__MD_FUNNEL_SID || '');
+      if (SID_RE.test(cached)) return cached;
+    } catch (e) { /* ignore */ }
+    let sid = '';
+    try { sid = String(sessionStorage.getItem(SID_KEY) || ''); } catch (e) { sid = ''; }
+    if (!SID_RE.test(sid)) {
+      try {
+        const arr = new Uint8Array(16);
+        if (crypto && crypto.getRandomValues) crypto.getRandomValues(arr);
+        else for (let i = 0; i < arr.length; i++) arr[i] = Math.floor(Math.random() * 256);
+        sid = 's_' + Array.from(arr, function (b) { return ('0' + b.toString(16)).slice(-2); }).join('');
+      } catch (e) {
+        sid = 's_' + Math.random().toString(36).slice(2, 18) + Date.now().toString(36);
+      }
+      try { sessionStorage.setItem(SID_KEY, sid); } catch (e) { /* ignore */ }
+    }
+    try { window.__MD_FUNNEL_SID = sid; } catch (e) { /* ignore */ }
+    return sid;
+  }
   const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
   const FIELD_RE = /^[a-z0-9_-]{1,40}$/;
 
@@ -75,7 +99,7 @@
       const payload = JSON.stringify({
         events: [{
           event: event,
-          sessionId: null,
+          sessionId: getSessionId(),
           timestamp: new Date().toISOString(),
           props: Object.assign({}, base, extra || {}),
         }],
@@ -97,6 +121,7 @@
   /* visit：每页一次，用全局标记防止重复加载时双计 */
   if (!window.__MD_HOME_VISIT_SENT) {
     window.__MD_HOME_VISIT_SENT = true;
+    window.__MD_FUNNEL_VISIT_SENT = true;
     beacon('visit', {});
   }
 
