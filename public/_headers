@@ -66,3 +66,16 @@
 # 替代 CF Pages 默认 7200s。
 /shared/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# ── G2-2 Embed Widget：仅 /embed/daily/ 精确允许第三方 iframe（2026-12-24）──
+# 绝不改 /* 的 X-Frame-Options: SAMEORIGIN 与 frame-ancestors 'self'，
+# 防止整站 clickjacking；/embed/ 站长说明页仍不可被嵌入。
+# CSP 其余指令与 /* 完全一致，仅把 frame-ancestors 放给 '*'。
+/embed/daily
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; worker-src 'self'; manifest-src 'self'; frame-ancestors *; base-uri 'self'; form-action 'self'
+  X-Robots-Tag: noindex, follow
+/embed/daily/
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; worker-src 'self'; manifest-src 'self'; frame-ancestors *; base-uri 'self'; form-action 'self'
+  X-Robots-Tag: noindex, follow

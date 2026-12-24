@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>MemoryDuel 5-Question Challenge</title>
+<link rel="stylesheet" href="/shared/tokens.css?v=v3">
+<link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
+<style>
+  :root{--bg:#F4F5F9;--surface:#fff;--border:#E3E6F0;--text:#1B1D2A;--muted:#636B80;--brand:#4F46E5;--ok:#16A34A;--bad:#DC2626}
+  @media (prefers-color-scheme:dark){:root{--bg:#12131F;--surface:#1C1E2E;--border:#2E3248;--text:#F2F3F8;--muted:#A0A6BD;--brand:#8B8CF7;--ok:#4ADE80;--bad:#F87171}}
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);display:flex;flex-direction:column;min-height:100vh}
+  main{flex:1;padding:16px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+  .brand{font-weight:700;color:var(--brand);letter-spacing:.2px}
+  .pill{font-size:11px;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:2px 8px}
+  h1{font-size:17px;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 14px;font-size:13px}
+  .q{font-weight:600;margin:0 0 12px;font-size:15px}
+  .opts{display:grid;gap:8px}
+  .opt{width:100%;text-align:left;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:10px 12px;cursor:pointer;font:inherit}
+  .opt:hover:not(:disabled){border-color:var(--brand)}
+  .opt.ok{border-color:var(--ok);background:rgba(22,163,74,.12)}
+  .opt.bad{border-color:var(--bad);background:rgba(220,38,38,.12)}
+  .opt:disabled{cursor:default}
+  .ex{font-size:12px;color:var(--muted);margin:12px 0 0;padding:10px;background:var(--bg);border-radius:8px}
+  .btn{display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+  .btn.secondary{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+  .actions{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+  .score{font-size:22px;font-weight:700;color:var(--brand);margin:4px 0 8px}
+  .err{color:var(--bad);font-size:13px}
+  footer{border-top:1px solid var(--border);background:var(--surface);padding:10px 16px;text-align:center;font-size:12px;color:var(--muted)}
+  footer a{color:var(--brand);font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <div class="card" id="app">
+    <div class="top"><span class="brand">MemoryDuel</span><span class="pill" id="meta">5 questions</span></div>
+    <h1 id="title">90-Second Brain Break</h1>
+    <p class="sub" id="sub">Five quick questions. No account, no sign-up.</p>
+    <div id="body"><button class="btn" id="start" type="button">Loading questions...</button></div>
+  </div>
+</main>
+<footer>Powered by MemoryDuel &middot; <a id="cta" href="https://www.memoryduel.com/play/?utm_source=embed&utm_medium=widget&utm_campaign=embed_widget" target="_blank" rel="noopener noreferrer">Duel me &rarr;</a></footer>
+<script>
+(function(){
+  'use strict';
+  var P = new URLSearchParams(location.search);
+  var cat = (P.get('cat') || 'general').toLowerCase();
+  if (!/^[a-z0-9_-]{2,30}$/.test(cat)) cat = 'general';
+  var lang = (P.get('lang') || 'en').toLowerCase();
+  if (['en','zh','ja','es','fr','de'].indexOf(lang) < 0) lang = 'en';
+  var N = 5;
+  var UTM = {utm_source:'embed',utm_medium:'widget',utm_campaign:'embed_widget',utm_content:cat};
+  var SID_KEY = 'md_funnel_sid_v1';
+  var body = document.getElementById('body');
+  var meta = document.getElementById('meta');
+  var cta = document.getElementById('cta');
+  meta.textContent = cat + ' / ' + lang + ' / ' + N + ' questions';
+  cta.href = 'https://www.memoryduel.com/play/?' + new URLSearchParams(UTM).toString();
+
+  function sid(){
+    try{
+      var s = sessionStorage.getItem(SID_KEY);
+      if (/^[A-Za-z0-9_-]{10,64}$/.test(s||'')) return s;
+      s = 's_' + Math.random().toString(36).slice(2,18) + Date.now().toString(36);
+      sessionStorage.setItem(SID_KEY, s);
+      return s;
+    }catch(e){ return 's_' + Math.random().toString(36).slice(2,18); }
+  }
+  function beacon(event, extra){
+    try{
+      var props = Object.assign({entry:'embed',path:'/embed/daily/',category:cat}, UTM, extra||{});
+      var payload = JSON.stringify({events:[{event:event,sessionId:sid(),timestamp:new Date().toISOString(),props:props}]});
+      if (navigator.sendBeacon) navigator.sendBeacon('/api/md/track', new Blob([payload],{type:'application/json'}));
+      else fetch('/api/md/track',{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true}).catch(function(){});
+    }catch(e){}
+  }
+  function el(tag, cls, text){
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  }
+  var qs = [], idx = 0, correct = 0, answered = false, t0 = 0;
+
+  function showIntro(){
+    body.innerHTML = '';
+    var b = el('button','btn','Start ' + N + '-Question Challenge');
+    b.type = 'button'; b.id = 'start';
+    b.addEventListener('click', function(){ idx = 0; correct = 0; t0 = Date.now(); beacon('start_duel'); showQuestion(); });
+    body.appendChild(b);
+  }
+  function showQuestion(){
+    answered = false;
+    var q = qs[idx];
+    body.innerHTML = '';
+    body.appendChild(el('p','q',(idx+1) + '/' + N + '. ' + q.q));
+    var wrap = el('div','opts');
+    q.options.forEach(function(opt, i){
+      var b = el('button','opt',String.fromCharCode(65+i) + '. ' + opt);
+      b.type = 'button';
+      b.addEventListener('click', function(){
+        if (answered) return;
+        answered = true;
+        var ok = i === q.ans;
+        if (ok) correct++;
+        Array.prototype.forEach.call(wrap.children, function(node, j){
+          node.disabled = true;
+          if (j === q.ans) node.classList.add('ok');
+          else if (j === i) node.classList.add('bad');
+        });
+        if (q.explain) body.appendChild(el('div','ex',q.explain));
+        var act = el('div','actions');
+        var next = el('button','btn', idx + 1 < N ? 'Next' : 'See result');
+        next.type = 'button';
+        next.addEventListener('click', function(){ idx++; if (idx < N) showQuestion(); else showResult(); });
+        act.appendChild(next);
+        body.appendChild(act);
+      });
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  function showResult(){
+    body.innerHTML = '';
+    body.appendChild(el('div','score',correct + '/' + N));
+    body.appendChild(el('p','sub',correct === N ? 'Perfect run. Think you can beat me?' : 'Nice try. Same five questions for everyone.'));
+    var act = el('div','actions');
+    var again = el('button','btn secondary','Play again');
+    again.type = 'button';
+    again.addEventListener('click', function(){ idx = 0; correct = 0; t0 = Date.now(); beacon('start_duel'); showQuestion(); });
+    act.appendChild(again);
+    body.appendChild(act);
+    beacon('finish_duel', {correct:correct,total:N,duration_ms:Date.now()-t0});
+  }
+
+  beacon('visit');
+  fetch('/api/md/quiz/bundle?category=' + encodeURIComponent(cat) + '&lang=' + encodeURIComponent(lang) + '&count=' + N, {cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(j){
+      if (!j || !j.ok || !j.data || !Array.isArray(j.data.questions) || !j.data.questions.length) throw new Error('empty');
+      qs = j.data.questions.slice(0, N).map(function(x){
+        return {q:x.q,options:x.options,ans:Number(x.correct_index)||0,explain:x.explain||''};
+      });
+      showIntro();
+    })
+    .catch(function(){
+      body.innerHTML = '';
+      body.appendChild(el('p','err','Questions are temporarily unavailable. Please reload in a moment.'));
+    });
+})();
+</script>
+</body>
+</html>

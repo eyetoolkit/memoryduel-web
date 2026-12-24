@@ -30,6 +30,8 @@ export const CHANNELS = {
   async_challenge:  { utm_source: 'challenge',   utm_medium: 'share',     utm_campaign: 'async_duel',       path: '/play/' },
   holiday:          { utm_source: null,          utm_medium: 'social',    utm_campaign: null,               path: '/play/' },
   kol:              { utm_source: null,          utm_medium: 'influencer',utm_campaign: null,               path: '/play/' },
+  embed_widget:     { utm_source: 'embed',       utm_medium: 'widget',     utm_campaign: 'embed_widget',      path: '/embed/' },
+  boardduel_cross_site: { utm_source: 'boardduel', utm_medium: 'cross_site', utm_campaign: 'g2_cross_site',       path: '/play/' },
 };
 
 export function validateUtm(utm) {
