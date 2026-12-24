@@ -58,7 +58,7 @@ const PAGES = [
   //    拍出来的是 404 页，"横向溢出" 全来自 404 页与页头，差点误判成内容页缺陷。
   //    真实玩法页在 sitemap 里是 /how-to-play/memory-match/。
   //    → 清单里的每条路径都应先 curl 核 200，别照着目录名想当然。
-  { slug: 'how-to-play', path: '/how-to-play/memory-match/', label: '玩法说明' },
+  { slug: 'how-to-play', path: '/how-to-play/', label: '玩法说明' },
   { slug: 'about', path: '/about/', label: '关于' },
   { slug: 'me', path: '/me/', label: '个人页' },
   { slug: 'blog', path: '/blog/memory-training-games/', label: '博客文章' },

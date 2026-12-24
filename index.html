@@ -164,7 +164,7 @@
       <div class="ar-stats">
         <!-- 题量不再硬编码：/js/home-arena.mjs 读 /api/md/quiz/counts 覆盖；
              接口失败时保留静态兜底，不会因为一次网络抖动变成空白或 NaN。 -->
-        <div class="ar-stat-lead"><strong id="arQuestionCount">66,000<span>+</span></strong><small data-i18n="home_v3.stat_questions">questions</small></div>
+        <div class="ar-stat-lead"><strong id="arQuestionCount">71,000<span>+</span></strong><small data-i18n="home_v3.stat_questions">questions</small></div>
         <div><strong>6</strong><small data-i18n="home_v3.stat_languages">languages</small></div>
         <div><strong>15<span>s</span></strong><small data-i18n="home_v3.stat_perq">per question</small></div>
       </div>
@@ -295,19 +295,10 @@
   </div>
 </section>
 
-<!-- ═══════ 主题题库入口（2026-11-28；2026-12-19 接入六语 i18n）═══════════
-     为什么加在首页：162 个 /quiz/ 页面此前只有 sitemap 一条发现路径，
-     站内一个入口都没有。首页是全站被抓取最勤的页面，这里给一条真实
-     内链，比在 sitemap 里多写 162 行有效得多。
-     🔴 2026-12-19：16 个精选专题已有 de/es/fr/zh/ja 本地化页，本区 12 个
-        入口全部在 16 个之内，因此补上 data-i18n，本地化页生成器会把
-        链接改写到 /<lang>/quiz/<slug>/。
-     🔴 八个主题是固定的：不要在构建时读 CSV 动态生成 —— 首页是 Vite
-        入口，构建期读外部文件会让 CI 与本地产物不一致。 -->
 <section class="ar-section wrap" id="quizzes" aria-label="Topic quizzes">
   <div class="ar-sec-head">
     <h2 data-i18n="home_v4.quiz_title">Practice by topic.</h2>
-    <p class="ar-sec-sub" data-i18n="home_v4.quiz_sub">Quizzes with the answers written out — 20 to 24 questions each, drawn from the same 66,000+ question bank and checked by hand. Play one, read the answer key, then take it back into a duel. Featured quizzes are also available in German, Spanish, French, Chinese and Japanese.</p>
+    <p class="ar-sec-sub" data-i18n="home_v4.quiz_sub">174 topic quizzes with full answer keys: 18 hand-checked deep-dives of 20–24 questions (also available in German, Spanish, French, Chinese and Japanese) plus 156 quick quizzes of 11–15 questions, drawn from a six-language bank of over 410,000 questions.</p>
   </div>
   <div class="qz-entry">
     <a class="qz-entry-card" href="/quiz/christmas/" data-i18n="home_v4.q_christmas">Christmas</a>
@@ -345,7 +336,7 @@
   <div class="ar-rank-grid">
     <div class="ar-rank-copy">
       <h2 data-i18n="home_v3.rank_title">The fastest minds on the board.</h2>
-      <p class="ar-sec-sub" data-i18n="home_v3.rank_sub">Your rating climbs with every duel and follows you when you sign in. The board is all-time — there is no weekly reset.</p>
+      <p class="ar-sec-sub" data-i18n="home_v3.rank_sub">Earn weekly points in the Daily Challenge and Duel Challenges. Weekly points reset every Monday at 00:00 UTC — free to play, no account needed.</p>
       <div class="ar-rank-copy-acts">
         <a class="btn ar-btn-outline-dark" href="/train.html?cat=general&amp;mode=ai" data-track="start_duel" data-entry="home_rank_ai" data-mode="ai" data-i18n="home_v3.cta_main">Start a duel — it's free</a>
         <a class="btn ar-btn-outline-dark" href="/me/" data-i18n="home_v2.scoring">How scoring works →</a>
@@ -356,16 +347,16 @@
       <p class="ar-games-today" id="arGamesToday" hidden aria-live="polite"></p>
     </div>
     <div class="ar-board">
-      <div class="ar-board-head"><span data-i18n="home_v2.top_title">Top players</span><span data-i18n="home_v3.rank_score">Score</span></div>
+      <div class="ar-board-head"><span id="lbBoardLabel" data-i18n="home_v3.board_weekly_label">This week's leaders</span><span data-i18n="home_v3.rank_score">Score</span></div>
       <div class="rank-list" id="topRankList" aria-busy="true" aria-live="polite" aria-label="Top players"></div>
       <!-- W0-3：空榜不再展示 "Be the first on the board / board is quiet" 文案。
            无真实自定义昵称时由 home.ts 直接隐藏榜单与表头；真实对局计数待埋点上线后接入。 -->
       <div class="ar-eco" id="ecoCard" aria-live="polite">
         <div class="ar-eco-row">
           <span class="ar-eco-balance"><span class="ar-eco-coin" aria-hidden="true"></span><span class="ar-eco-num" id="ecoNum">—</span></span>
-          <button class="ar-eco-checkin" id="ecoCheckin" type="button" data-i18n="home_v2.eco_checkin">Sign in +10</button>
+          <button class="ar-eco-checkin" id="ecoCheckin" type="button" data-i18n="home_v2.eco_checkin">Sign in</button>
         </div>
-        <div class="ar-eco-sub" id="ecoSub" data-i18n="home_v2.eco_sub_earn">Earn coins every duel. Sign in to see your balance.</div>
+        <div class="ar-eco-sub" id="ecoSub" data-i18n="home_v2.eco_sub_earn">Sign in to sync your profile and login streak across devices.</div>
       </div>
     </div>
   </div>
@@ -394,7 +385,7 @@
       <a class="cur" href="https://www.memoryduel.com"><span class="pip" style="background:#4F46E5"></span>MemoryDuel</a>
     </div>
     <div class="foot-links">
-      <a href="/about/" data-i18n="nav.about">About</a><a href="/quiz/">Quizzes</a><a href="/contact/" data-i18n="nav.contact">Contact</a><a href="/privacy/" data-i18n="nav.privacy">Privacy</a><a href="/terms/" data-i18n="nav.terms">Terms</a><a href="/how-to-play/memory-match/" data-i18n="home_v2.nav_how">How to play</a>
+      <a href="/about/" data-i18n="nav.about">About</a><a href="/quiz/">Quizzes</a><a href="/contact/" data-i18n="nav.contact">Contact</a><a href="/privacy/" data-i18n="nav.privacy">Privacy</a><a href="/terms/" data-i18n="nav.terms">Terms</a><a href="/how-to-play/" data-i18n="home_v2.nav_how">How to play</a>
     </div>
   </div>
   <div class="copy" data-i18n="home_v2.footer_copy">© 2026 MemoryDuel · Explore the Duel family</div>

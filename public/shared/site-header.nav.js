@@ -9,6 +9,6 @@ window.__SH_NAV__ = {
   games: [
     { key: "nav.play", label: "Lobby", href: "/#lobby" },
     { key: "nav.train", label: "Solo train", href: "/train.html" },
-    { key: "nav.how_to_play", label: "How to play", href: "/how-to-play/memory-match/" }
+    { key: "nav.how_to_play", label: "How to play", href: "/how-to-play/" }
   ]
 };

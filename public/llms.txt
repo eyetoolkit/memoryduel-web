@@ -6,7 +6,7 @@
 
 MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一个以「先答先得分」为核心的知识问答对战平台。主玩法是 10 道题、每题 15 秒的 1v1 知识对决（Knowledge Battle）：答对速度越快得分越高，最后一题双倍计分，结果由服务端判定。站点同时提供每日挑战（全球同一套题、每天一次、UTC 重置）与 174 个可独立阅读、可交互作答的专题测验页。
 
-> 说明：站点早期曾提供翻牌配对等记忆力小游戏，现已下线并 301 重定向到知识对决大厅；当前产品以知识问答对战与专题测验为主。部分旧页面（如 `/how-to-play/memory-match/`、`/blog/memory-training-games/`）为历史 URL 保留，内容已转向知识对决。
+> 说明：站点早期曾提供翻牌配对等记忆力小游戏，现已下线并 301 重定向到知识对决大厅；当前产品以知识问答对战与专题测验为主。部分旧页面（如 `/how-to-play/`、`/blog/memory-training-games/`）为历史 URL 保留，内容已转向知识对决。
 
 ## 玩法与模式
 
@@ -20,7 +20,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 ## 题库与语言
 
 - 12 个分类：science、history、geography、sports、movies、tech、culture、general、games、music、nature、arts。
-- 题量（2026-12-19 实测 `/api/md/quiz/counts`）：English 68,271；简体中文 67,127；日本語 59,192；Deutsch 67,610；Español 67,127；Français 67,458（合计约 39.7 万道）。
+- 题量（2026-12-24 实测 `/api/md/quiz/counts`）：English 71,198；简体中文 69,848；日本語 62,056；Deutsch 70,472；Español 69,842；Français 70,255（六语合计 413,671 道，约 41.4 万道）。
 - 界面支持 6 种语言：English、简体中文、日本語、Deutsch、Español、Français。核心页面在 `zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 路径下有真实本地化版本（同路径后缀，如 `/zh/`、`/zh/daily/`、`/de/battle`），英文为默认语言、无前缀；6 个语言版本通过 hreflang + x-default 互链，`?lang=xx` 仍作为旧链接的客户端兼容参数保留。
 - 专题测验内容页：英文 174 篇；德语、西班牙语、法语、简体中文各 105 篇、日本語 95 篇（共 515 篇本地化专题页，`/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/`），同一主题的 6 个语言版本通过 hreflang 互相关联。
 
@@ -43,12 +43,12 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 - `/quiz/` — 174 个专题测验索引（`/zh/quiz/`、`/ja/quiz/`、`/de/quiz/`、`/es/quiz/`、`/fr/quiz/` 为本地化索引页）
 - `/quiz/<slug>/` — 专题测验（例：`/quiz/flags/`、`/quiz/geography/`、`/quiz/harry-potter/`）
 - `/de/quiz/<slug>/`、`/es/quiz/<slug>/`、`/fr/quiz/<slug>/`、`/zh/quiz/<slug>/`、`/ja/quiz/<slug>/` — 本地化专题测验
-- `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/`（及其 `/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/me/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/blog/memory-training-games/`）— 核心页的本地化版本
+- `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/`（及其 `/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/me/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/`、`/blog/memory-training-games/`）— 核心页的本地化版本
 - `/search/` — 专题与题干搜索
 - `/me/` — 个人空间（账号、每日挑战/对局/排行榜/Duel Plus 预览入口，免费）
 - `/membership/` — 301 跳转到 `/me/`
 - `/about/`、`/contact/`、`/privacy/`、`/terms/`
-- 历史页面：`/how-to-play/memory-match/`（现内容为知识对决玩法说明）、`/blog/memory-training-games/`
+- 历史页面：`/how-to-play/`（现内容为知识对决玩法说明）、`/blog/memory-training-games/`
 
 ## 技术栈与索引
 

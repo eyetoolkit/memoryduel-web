@@ -15,14 +15,14 @@ const $ = (id) => document.getElementById(id);
 /* 静态回退文案（英文）。i18n.js 的 t(key, vars, lang, fallback) 第 4 参才是兜底，
    字典就绪时用 home_v2.eco_* 键，未就绪/缺失时用它保证任何情况都有可读文案。 */
 const EN = {
-  eco_checkin: 'Sign in +10',
+  eco_checkin: "Sign in",
   eco_signedin: 'Signed in ✓',
   eco_btn_disabled: 'Sign in',
-  eco_sub_earn: 'Earn coins every duel. Sign in to see your balance.',
-  eco_sub_daily: 'Sign in daily for +10, 7-day streak for +50.',
-  eco_sub_ok: 'Signed in — +10 coins.',
-  eco_sub_streak: '{n}-day streak — +50 bonus!',
-  eco_sub_anon: 'Sign in to see your coins.',
+  eco_sub_earn: "Sign in to sync your profile and login streak across devices.",
+  eco_sub_daily: "Check in daily to keep your login streak.",
+  eco_sub_ok: "Checked in today — streak saved.",
+  eco_sub_streak: "{n}-day login streak — keep it going!",
+  eco_sub_anon: "Free to play without an account — sign in only to sync your profile and streaks.",
 };
 
 /* 取当前语言文案：i18n.js 暴露 window.t(key, vars, lang, fallback)。

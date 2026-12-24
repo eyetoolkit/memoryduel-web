@@ -1,13 +1,13 @@
 # MemoryDuel (记忆对决) — 完整说明
 
-> 在线知识对决与专题测验站：1v1 知识问答、每日挑战、174 个带解析的专题测验、六语种约 39.7 万道题。
+> 在线知识对决与专题测验站：1v1 知识问答、每日挑战、174 个带解析的专题测验、六语种约 41.4 万道题。
 > 更新时间：2026-12-19
 
 ## 1. 这是什么
 
 MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一个免费、无需登录即可开始的在线知识问答对战平台。核心体验来自「知识对决（Knowledge Battle）」：两名玩家回答同一组 10 道四选一知识题，每题限时 15 秒，答对越快得分越高，最后一题双倍计分；对局结果由服务端结算。站点另提供全球统一的每日挑战与 174 个可独立阅读和作答的专题测验。
 
-站点早期曾提供翻牌配对、数字闪记等记忆力小游戏，这些旧玩法已下线，旧链接 301 到知识对决大厅（`/games/knowledge-duel/lobby/`）。`/how-to-play/memory-match/` 与 `/blog/memory-training-games/` 是保留下来的历史 URL，页面内容已更新或作为历史文章存在；品牌名「MemoryDuel / 记忆对决」保留，但当前产品是知识问答对决，不是翻牌记忆游戏。
+站点早期曾提供翻牌配对、数字闪记等记忆力小游戏，这些旧玩法已下线，旧链接 301 到知识对决大厅（`/games/knowledge-duel/lobby/`）。`/how-to-play/` 是玩法与计分规则的规范页（旧地址 `/how-to-play/memory-match/` 301 至此）；`/blog/memory-training-games/` 是保留的历史文章 URL；品牌名「MemoryDuel / 记忆对决」保留，但当前产品是知识问答对决，不是翻牌记忆游戏。
 
 ## 2. 核心玩法与规则
 
@@ -53,9 +53,9 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 | Español (es) | 67,127 |
 | Français (fr) | 67,458 |
 
-合计约 39.7 万道（同一题库的多语言版本）。题目以四选一为主，带正确答案索引与解析文本。
+合计约 41.4 万道（六语合计，各语言版本独立成题）。题目以四选一为主，带正确答案索引与解析文本。
 
-- 界面与页面语言：6 种。核心 13 页（`/`、`/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/me/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/memory-match/`、`/blog/memory-training-games/`、`/quiz/`）在 `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 下有真实本地化静态页（同路径后缀），英文默认无前缀；页面 `<head>` hreflang 环与 sitemap 的 `xhtml:link` 均为 en/de/es/fr/zh-CN/ja + x-default。旧链接 `?lang=xx` 仍由客户端 i18n 兼容。
+- 界面与页面语言：6 种。核心 13 页（`/`、`/train`、`/battle`、`/daily/`、`/games/knowledge-duel/lobby/`、`/me/`、`/about/`、`/contact/`、`/privacy/`、`/terms/`、`/how-to-play/`、`/blog/memory-training-games/`、`/quiz/`）在 `/zh/`、`/ja/`、`/de/`、`/es/`、`/fr/` 下有真实本地化静态页（同路径后缀），英文默认无前缀；页面 `<head>` hreflang 环与 sitemap 的 `xhtml:link` 均为 en/de/es/fr/zh-CN/ja + x-default。旧链接 `?lang=xx` 仍由客户端 i18n 兼容。
 - 内容语言：英文 174 篇专题 + de/es/fr/zh 各 105 篇、ja 95 篇本地化专题页（共 515 篇）。
 
 ## 4. 账号、金币、段位与隐私
@@ -84,7 +84,7 @@ MemoryDuel（https://www.memoryduel.com/ ，中文名「记忆对决」）是一
 | `/me/` | 个人空间（账号/快捷入口/Duel Plus 预览，免费） |
 | `/membership/` | 301 跳转到 `/me/` |
 | `/about/`、`/contact/`、`/privacy/`、`/terms/` | 站点信息页 |
-| `/how-to-play/memory-match/` | 历史 URL；现内容说明知识对决怎么玩 |
+| `/how-to-play/` | 规范玩法与计分说明页（旧 `/how-to-play/memory-match/` 301 至此） |
 | `/blog/memory-training-games/` | 历史文章：脑力/记忆训练游戏 |
 | `/llms.txt`、`/llms-full.txt`、`/ai.txt` | 供 AI 系统读取的站点说明 |
 

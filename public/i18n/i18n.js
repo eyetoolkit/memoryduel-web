@@ -325,7 +325,7 @@
     '/daily/': '/daily/', '/games/knowledge-duel/lobby/': '/games/knowledge-duel/lobby/',
     '/me/': '/me/', '/about/': '/about/', '/contact/': '/contact/',
     '/privacy/': '/privacy/', '/terms/': '/terms/',
-    '/how-to-play/memory-match/': '/how-to-play/memory-match/',
+    '/how-to-play/': '/how-to-play/', '/how-to-play': '/how-to-play/', '/how-to-play/memory-match/': '/how-to-play/', '/how-to-play/memory-match': '/how-to-play/',
     '/blog/memory-training-games/': '/blog/memory-training-games/',
     '/quiz/': '/quiz/'
   };

@@ -30,7 +30,7 @@ const PAGES = [
   { src: 'public/contact/index.html', out: 'contact/index.html', url: '/contact/' },
   { src: 'public/privacy/index.html', out: 'privacy/index.html', url: '/privacy/' },
   { src: 'public/terms/index.html', out: 'terms/index.html', url: '/terms/' },
-  { src: 'public/how-to-play/memory-match/index.html', out: 'how-to-play/memory-match/index.html', url: '/how-to-play/memory-match/' },
+  { src: 'public/how-to-play/index.html', out: 'how-to-play/index.html', url: '/how-to-play/' },
   { src: 'public/blog/memory-training-games/index.html', out: 'blog/memory-training-games/index.html', url: '/blog/memory-training-games/' },
   { src: 'public/quiz/index.html', out: 'quiz/index.html', url: '/quiz/' },
 ];
@@ -75,6 +75,7 @@ test('语言跳转壳已删除，/zh/ 等不再 301 到 ?lang=', () => {
   // 旧游戏 301 与 /j/ 302 不能被删掉
   assert.ok(/^\/j\/\*\s+\/train\.html\?room=:splat\s+302\s*$/m.test(redirects), '/j/* 短链 302 应保留');
   assert.ok(/^\/games\/color-recall\*\s+\/games\/knowledge-duel\/lobby\/\s+301\s*$/m.test(redirects), '旧游戏 301 应保留');
+  assert.ok(/^\/how-to-play\/memory-match\s+\/how-to-play\/\s+301\s*$/m.test(redirects), '旧 how-to-play/memory-match 301 应保留到 /how-to-play/');
 });
 
 test('构建链已接入 gen-core-locales.mjs，且覆盖 13 个核心页 × 5 语言', () => {

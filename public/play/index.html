@@ -49,7 +49,7 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
 </style>
 </head>
 <body>
-<header class="nav"><a href="/">MemoryDuel</a><span class="spacer"></span><a href="/leaderboard/" data-i18n="play.nav_board">Leaderboard</a></header>
+<header class="nav"><a href="/">MemoryDuel</a><span class="spacer"></span><a href="/how-to-play/" data-i18n="home_v2.nav_how">How to play</a><a href="/leaderboard/" data-i18n="play.nav_board" style="margin-left:16px">Leaderboard</a></header>
 <main class="wrap">
   <h1 data-i18n="play.title">Choose your duel</h1>
   <p class="sub" data-i18n="play.sub">Three ways to play. Tap a card and start in one step.</p>
@@ -80,6 +80,7 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
   <div class="ch-cta"><button type="button" data-challenge-create data-entry="play_challenge">
     <span data-i18n="challenge.create">Send a challenge</span> &rarr;
   </button></div>
+  <p class="note"><a href="/games/knowledge-duel/lobby/" data-i18n="play.nav_full">Full lobby &amp; room codes</a></p>
   <p class="note" data-i18n="play.note">No login, no install, no ads during duels. Ten questions, 15 seconds each.</p>
 </main>
 <script src="/shared/analytics.js?v=ph0-2" defer></script>
@@ -89,18 +90,21 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
   var K=function(k,fb){return (window.i18n&&typeof window.i18n.t==='function')?(window.i18n.t(k,{},null,fb)||fb):fb;};
   var badge=document.getElementById('playDailyState');
   if(!badge)return;
-  fetch((window.API_BASE||'')+'/api/md/session',{method:'POST',headers:{'Accept':'application/json'},body:'{}'})
-    .then(function(r){return r.json();})
-    .then(function(s){
-      var d=s&&s.data;if(!d||!d.pid)throw new Error('no session');
-      return fetch((window.API_BASE||'')+'/api/md/kdaily/today',{
-        headers:{'Accept':'application/json','X-Player-ID':d.pid,'X-Player-Token':d.token}
-      }).then(function(r){return r.json();});
-    })
+  function showState(played){
+    badge.hidden=false;
+    badge.textContent=played?K('play.daily_done','Played today'):K('play.daily_new','New today');
+  }
+  /* G0-4：不再为显示已玩标签给匿名访客新建会话。本机已有 kdaily 会话时才只读查询。 */
+  var cached=null;
+  try { cached=JSON.parse(localStorage.getItem('md_session')||'null'); } catch(e) {}
+  if(!cached||!cached.pid||!cached.token){ showState(false); return; }
+  fetch((window.API_BASE||'')+'/api/md/kdaily/today',{
+    headers:{'Accept':'application/json','X-Player-ID':cached.pid,'X-Player-Token':cached.token}
+  })
+    .then(function(r){return r.ok?r.json():null;})
     .then(function(j){
       var d=j&&j.data;if(!d)return;
-      badge.hidden=false;
-      badge.textContent=d.played?K('play.daily_done','Played today'):K('play.daily_new','New today');
+      showState(!!d.played);
     })
     .catch(function(){/* 探测失败不挡开局 */});
 })();

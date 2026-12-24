@@ -1,5 +1,7 @@
 # MemoryDuel 分支与发布规范
 
+> **2026-12-24 现状校正（G0-4）**：自 2026-11-04 起全站只保留 **知识对决（knowledge-duel）** 一个主玩法，7 款旧记忆小游戏已真下线并 301 到 `/games/knowledge-duel/lobby/`（由 `tests/p1-5-color-duel.test.mjs` 锁死），不再按本文第四节新增多游戏入口。生产 Pages 项目为 `memoryduel-web`（GitHub `main` 自动部署；本地 master 只是旧名，提交统一 `git push origin HEAD:main`）。仓库根 `CLAUDE.md` 为本机未跟踪文件，非共享契约。
+
 > 与 `numeriduel-web`、`boardduel-web` 完全一致的架构，便于三站统一管理。
 
 ## 一、架构总览

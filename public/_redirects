@@ -1,3 +1,21 @@
+# ── G0-4 玩法说明规范地址收口：/how-to-play/ 为唯一 canonical（2026-12-24）──
+# 旧模板名 memory-match 历史 URL 301 到新页；本地化路径一一对应，须放在 /en/* 规则之前。
+/how-to-play/memory-match    /how-to-play/    301
+/how-to-play/memory-match/   /how-to-play/    301
+/zh/how-to-play/memory-match    /zh/how-to-play/    301
+/zh/how-to-play/memory-match/   /zh/how-to-play/    301
+/ja/how-to-play/memory-match    /ja/how-to-play/    301
+/ja/how-to-play/memory-match/   /ja/how-to-play/    301
+/de/how-to-play/memory-match    /de/how-to-play/    301
+/de/how-to-play/memory-match/   /de/how-to-play/    301
+/es/how-to-play/memory-match    /es/how-to-play/    301
+/es/how-to-play/memory-match/   /es/how-to-play/    301
+/fr/how-to-play/memory-match    /fr/how-to-play/    301
+/fr/how-to-play/memory-match/   /fr/how-to-play/    301
+/en/how-to-play/memory-match    /how-to-play/    301
+/en/how-to-play/memory-match/   /how-to-play/    301
+/how-to-play   /how-to-play/   301
+
 # ── W9-2 会员中心迁移：/membership/ → /me/（2026-12-24）────────────
 # 旧金币/任务/邀请中心下线；301 到轻量个人空间，本地化路径一一对应保留语言前缀。
 # /en/membership/ 由下方 /en/* → /:splat 去前缀后再命中 /membership/ → /me/。

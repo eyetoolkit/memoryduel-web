@@ -10,7 +10,7 @@
  *   dist/index.html, dist/battle.html, dist/games/knowledge-duel/lobby/index.html
  *     —— Vite 产物，asset 路径已带 hash，绝不能在 public/ 里手抄
  *   dist/{train.html, daily/, me/, about/, contact/, privacy/, terms/,
- *         how-to-play/memory-match/, blog/memory-training-games/, quiz/index.html}
+ *         how-to-play/, blog/memory-training-games/, quiz/index.html}
  *     —— public/ 原样复制产物
  *   public/i18n/<lang>.json（6 语言字典，含 seo.* / daily.* / howto.* / quizidx.* 等新键）
  *   data/quiz-topic-l10n.json（172 个题库主题的六语短标题，供 data-quiz-label 节点用）
@@ -135,7 +135,7 @@ const PAGES = [
     },
   },
   {
-    out: 'how-to-play/memory-match/index.html', path: '/how-to-play/memory-match/',
+    out: 'how-to-play/index.html', path: '/how-to-play/',
     head: { title: 'seo.howto.title', desc: 'seo.howto.desc', ogTitle: 'seo.howto.title', ogDesc: 'seo.howto.desc', twTitle: 'seo.howto.title', twDesc: 'seo.howto.desc' },
   },
   {
@@ -170,8 +170,10 @@ const LINK_MAP = {
   '/privacy/': '/privacy/',
   '/terms': '/terms/',
   '/terms/': '/terms/',
-  '/how-to-play/memory-match': '/how-to-play/memory-match/',
-  '/how-to-play/memory-match/': '/how-to-play/memory-match/',
+  '/how-to-play': '/how-to-play/',
+  '/how-to-play/': '/how-to-play/',
+  '/how-to-play/memory-match': '/how-to-play/',
+  '/how-to-play/memory-match/': '/how-to-play/',
   '/blog/memory-training-games': '/blog/memory-training-games/',
   '/blog/memory-training-games/': '/blog/memory-training-games/',
   '/quiz': '/quiz/',

@@ -84,39 +84,20 @@ interface RankRow {
   name?: string;
   rating?: number;
   tier?: string;
+  points?: number;
 }
 
 const SESSION_KEY = 'md_session';
-let sessionPromise: Promise<Session | null> | null = null;
 
-function getSession(): Promise<Session | null> {
-  if (sessionPromise) return sessionPromise;
-  sessionPromise = (async () => {
-    try {
-      const cached = JSON.parse(localStorage.getItem(SESSION_KEY) || 'null') as Session | null;
-      if (cached && cached.pid && cached.token) return cached;
-    } catch {
-      /* 忽略坏掉的本地缓存 */
-    }
-    try {
-      const res = await fetch('/api/md/session', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: '{}',
-      });
-      const json = (await res.json()) as { ok?: boolean; data?: Session };
-      if (!json.ok || !json.data?.pid || !json.data?.token) return null;
-      try {
-        localStorage.setItem(SESSION_KEY, JSON.stringify(json.data));
-      } catch {
-        /* 隐私模式写不进去也没关系，本次请求照样带得上 */
-      }
-      return json.data;
-    } catch {
-      return null;
-    }
-  })();
-  return sessionPromise;
+/* G0-4：首页榜单预览只读 localStorage 已有会话，绝不为了拉榜单给匿名访客新建 session。 */
+function readCachedSession(): Session | null {
+  try {
+    const cached = JSON.parse(localStorage.getItem(SESSION_KEY) || 'null') as Session | null;
+    if (cached && cached.pid && cached.token) return cached;
+  } catch {
+    /* 忽略坏掉的本地缓存 */
+  }
+  return null;
 }
 
 function localizeGuestName(name: string | undefined | null, lang: string): string {
@@ -131,14 +112,24 @@ function rowHtml(i: number, p: RankRow): string {
   if (i === 0) cls.push('top1');
   if (i === 1) cls.push('top2');
   if (i === 2) cls.push('top3');
+  const score = p.points !== undefined ? p.points : (p.rating ?? 0);
   return (
     `<div class="${cls.join(' ')}">` +
     `<span class="rank-no">${i + 1}</span>` +
     `<span class="rank-av"></span>` +
     `<span class="rank-nm"></span>` +
-    `<span class="rank-pt">${Number(p.rating ?? 0)}</span>` +
+    `<span class="rank-pt">${Number(score)}</span>` +
     `</div>`
   );
+}
+
+function setBoardLabel(key: string, fallback: string): void {
+  const el = document.getElementById('lbBoardLabel');
+  if (!el) return;
+  el.setAttribute('data-i18n', key);
+  const winT = (window as unknown as { t?: (k: string, v?: unknown, l?: unknown, f?: string) => string }).t;
+  const text = typeof winT === 'function' ? winT(key, undefined, undefined, fallback) : fallback;
+  el.textContent = text || fallback;
 }
 
 async function loadRank(): Promise<void> {
@@ -151,15 +142,10 @@ async function loadRank(): Promise<void> {
     div.className = 'rank-empty';
     div.textContent = text;
     list.appendChild(div);
-    // 2026-11-04：渲染结束后必须清 aria-busy，否则屏幕阅读器一直报「加载中」
     list.setAttribute('aria-busy', 'false');
   };
 
-  /* W0-3：真实社区尚未形成时，榜单前 6 名往往全是 Player#### / 玩家#### 自动昵称
-     （rating 1000–1025、wins 0–1）。把这种名单放在首屏社会证明位反而伤信任，
-     且 "Be the first on the board / board is quiet" 空榜文案属于冷启动反模式。
-     有一个真实自定义昵称就照常显示榜单；否则直接隐藏榜单与表头，不留空态文案。
-     真实「今天全球已打 X 局」计数待 W1-1 埋点上线后接入，无数据时保持隐藏。 */
+  /* W0-3 + G0-4：自动昵称名单不放首屏社会证明位；有真实自定义昵称才展示。 */
   const isAutoName = (n: unknown) => /^(?:Player|玩家)[\s_-]?\d{3,6}$/.test(String(n || '').trim());
   const hideEmptyBoard = () => {
     list.hidden = true;
@@ -171,30 +157,49 @@ async function loadRank(): Promise<void> {
   };
 
   try {
-    const s = await getSession();
+    const s = readCachedSession();
     const headers: Record<string, string> = { Accept: 'application/json' };
     if (s) {
       headers['X-Player-ID'] = s.pid;
       headers['X-Player-Token'] = s.token;
     }
     const lang = (document.documentElement.lang || 'en').slice(0, 2);
-    const res = await fetch('/api/md/rank?limit=6&lang=' + encodeURIComponent(lang), { headers });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const json = (await res.json()) as { ok?: boolean; data?: { list?: RankRow[] } };
-    const rows = json.ok && Array.isArray(json.data?.list) ? json.data!.list!.slice(0, 6) : [];
+
+    // 优先周榜（G0-1 上线后返回 entries[{name, points}]）；未上线或无真实昵称数据时回退原 rating 榜。
+    let rows: RankRow[] = [];
+    let isWeekly = false;
+    try {
+      const wRes = await fetch('/api/md/leaderboard/weekly?scope=global&limit=6', { headers });
+      if (wRes.ok) {
+        const wj = (await wRes.json()) as { ok?: boolean; data?: { entries?: RankRow[] } };
+        const entries = wj && wj.data && Array.isArray(wj.data.entries) ? wj.data.entries.slice(0, 6) : [];
+        if (entries.length && !entries.every((p) => isAutoName(p.name))) {
+          rows = entries;
+          isWeekly = true;
+        }
+      }
+    } catch {
+      /* 周榜接口未上线或网络失败：静默回退既有榜 */
+    }
+
+    if (!isWeekly) {
+      const res = await fetch('/api/md/rank?limit=6&lang=' + encodeURIComponent(lang), { headers });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json = (await res.json()) as { ok?: boolean; data?: { list?: RankRow[] } };
+      rows = json.ok && Array.isArray(json.data?.list) ? json.data!.list!.slice(0, 6) : [];
+    }
 
     if (!rows.length || rows.every((p) => isAutoName(p.name))) {
       hideEmptyBoard();
       return;
     }
-    // 有真实榜单时确保表头可见（可能被上一次 hideEmptyBoard 隐藏）
     const head = document.querySelector<HTMLElement>('.ar-board-head');
     if (head) head.hidden = false;
     list.hidden = false;
+    setBoardLabel(isWeekly ? 'home_v3.board_weekly_label' : 'home_v3.board_alltime_label', isWeekly ? "This week's leaders" : 'Top by rating');
 
     list.innerHTML = rows.map((p, i) => rowHtml(i, p)).join('');
     list.setAttribute('aria-busy', 'false');
-    // 昵称/首字母用 textContent 写，避免把用户可控字符串拼进 HTML
     list.querySelectorAll<HTMLElement>('.rank-row').forEach((el, i) => {
       const name = localizeGuestName(rows[i]?.name, lang) || `Player ${i + 1}`;
       const nm = el.querySelector('.rank-nm');
