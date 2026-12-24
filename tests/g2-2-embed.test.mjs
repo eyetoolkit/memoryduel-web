@@ -29,6 +29,8 @@ test('G2-2: 仅 /embed/daily 与 /embed/daily/ 精确放开嵌入，且位于全
     const at = HEADERS.indexOf('\n' + p + '\n');
     assert.ok(at > globalAt, `${p} 规则必须位于 /* 之后以覆盖同名头`);
     const block = HEADERS.slice(at, HEADERS.indexOf('\n\n', at));
+    assert.match(block, /! X-Frame-Options/, p + ' 必须先 detach 全局 X-Frame-Options');
+    assert.match(block, /! Content-Security-Policy/, p + ' 必须先 detach 全局 CSP');
     assert.match(block, /X-Frame-Options: ALLOWALL/);
     assert.match(block, /frame-ancestors \*/);
     assert.match(block, /X-Robots-Tag: noindex, follow/);
