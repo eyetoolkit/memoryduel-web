@@ -424,7 +424,7 @@
 
 <!-- Shared JS (load order: i18n -> quiz-data -> battle engine) -->
 <script defer src="/js/toast.js?v=p3"></script>
-<script defer src="/js/sidebar.js?v=sb34"></script>
+<script defer src="/js/sidebar.js?v=sb35"></script>
 <script src="/i18n/i18n.js?v=84" defer></script>
 <!-- P0-1：主 AI 开局走服务端权威 /duel/start，本地降级只按需 fetchBundle 单分类；禁止后台预取 12 分类全量题库 -->
 <script>window.MD_QUIZ_LAZY = true;</script>
@@ -634,12 +634,23 @@
         '<div style="text-align:center;padding:40px 20px">' +
           '<h2 style="color:#dc2626;margin-bottom:12px">⚠️ Error</h2>' +
           '<p style="color:#5b6079;margin-bottom:20px">' + escHtml(msg) + '</p>' +
-          '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">Back to Lobby</button>' +
+          '<button class="btn" data-go-lobby="1">Back to Lobby</button>' +
         '</div>';
     }
 
     /* P0-2：客户端重开前恢复 #battleCard 初始内部 DOM（结算 innerHTML 会销毁选项/计分节点） */
     var BATTLE_CARD_INITIAL_HTML = (document.getElementById('battleCard') || {}).innerHTML || '';
+
+    /* P0-4：CSP script-src-attr 'none' 禁内联事件属性。所有「回大厅」按钮统一走 #battleCard 事件委托
+       （#battleCard 元素本身不销毁，仅 innerHTML 替换），不再输出内联 onclick。 */
+    (function bindBattleCardLobbyDelegate() {
+      var bc = document.getElementById('battleCard');
+      if (!bc) return;
+      bc.addEventListener('click', function (e) {
+        var btn = e.target && e.target.closest ? e.target.closest('[data-go-lobby]') : null;
+        if (btn && bc.contains(btn)) window.location.href = homeUrl();
+      });
+    })();
 
     /* ===== Battle State ===== */
     var B = {
@@ -785,7 +796,7 @@
         optsHtml +=
           '<button class="battle-opt" data-idx="' + i + '">' +
             '<span class="opt-letter">' + (letters[i] || '?') + '</span>' +
-            '<span>' + options[i] + '</span>' +
+            '<span>' + escHtml(options[i]) + '</span>' +
           '</button>';
       }
       var optsEl = document.getElementById('battleOptions');
@@ -1067,10 +1078,12 @@
           card.innerHTML = '<div class="battle-result"><h2>😕 ' + T('duel.settle_failed','Could not save this duel') + '</h2>' +
             '<p>' + escHtml(e && e.message) + '</p><div class="battle-actions">' +
             '<button class="btn" id="battleRetry">' + T('duel.retry','Retry') + '</button>' +
-            '<button class="btn ghost" onclick="location.reload()">🔁 ' + T('train.battle_retry','Play again') + '</button>' +
+            '<button class="btn ghost" id="battleReload">🔁 ' + T('train.battle_retry','Play again') + '</button>' +
             '</div></div>';
           var rb = document.getElementById('battleRetry');
           if (rb) rb.addEventListener('click', submitResult);
+          var rl = document.getElementById('battleReload');
+          if (rl) rl.addEventListener('click', function () { window.location.reload(); });
         });
     }
 
@@ -1660,7 +1673,7 @@
           '<div id="olWaitBox" style="margin-top:18px">' + startBox + '</div>' +
           '<div class="battle-actions" style="margin-top:16px">' +
             (OL.isHost ? '<button class="btn ghost" id="olInvite">✉ ' + T('md.share_invite_title','Invite a friend') + '</button>' : '') +
-            '<button class="btn ghost" onclick="location.href=\'' + homeUrl() + '\'">← ' + T('battle.back_lobby','Back to Lobby') + '</button></div>' +
+            '<button class="btn ghost" data-go-lobby="1">← ' + T('battle.back_lobby','Back to Lobby') + '</button></div>' +
         '</div>';
       var sb = document.getElementById('olStart');
       if (sb) sb.addEventListener('click', hostStart);
@@ -2048,7 +2061,7 @@
           '<p style="color:#dc2626;margin-top:8px;font-size:12px">' + escHtml((err && err.message) || 'finish_failed') + '</p>' +
           '<div class="battle-actions">' +
             '<button class="btn" id="olRetryFinish">↻ ' + olMsg('retry') + '</button>' +
-            '<button class="btn ghost" onclick="location.href=\'' + homeUrl() + '\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
+            '<button class="btn ghost" data-go-lobby="1">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
           '</div>' +
         '</div>';
       var rb = document.getElementById('olRetryFinish');
@@ -2065,7 +2078,7 @@
           '<h2>⏰ ' + olMsg('expiredTitle') + '</h2>' +
           '<p style="color:#5b6079;margin-top:12px;font-size:14px">' + olMsg('expiredBody') + '</p>' +
           '<div class="battle-actions">' +
-            '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
+            '<button class="btn" data-go-lobby="1">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
           '</div>' +
         '</div>';
     }

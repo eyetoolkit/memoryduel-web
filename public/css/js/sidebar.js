@@ -85,7 +85,7 @@
       var isCurrent = (s.key === currentSite);
       var cls = isCurrent ? ' current' : '';
       var target = (isCurrent) ? '#' : ('https://' + SITE_CONFIG[s.key].host + '/');
-      return '<button class="sb-site-item'+cls+'" onclick="location.href=\''+target+'\'">' +
+      return '<button type="button" class="sb-site-item'+cls+'" data-site-url="'+target+'">' +
         '<span class="sb-site-icon">'+s.emoji+'</span>' +
         '<div class="sb-site-meta">' +
           '<span class="sb-site-name">'+s.emoji+' '+s.name+'</span>' +
@@ -179,6 +179,12 @@
         var isOpen = switcher.classList.toggle('show');
         brandBtn.classList.toggle('open', isOpen);
         brandBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+      switcher.addEventListener('click', function(e){
+        var item = e.target && e.target.closest ? e.target.closest('.sb-site-item[data-site-url]') : null;
+        if (!item || !switcher.contains(item)) return;
+        var url = item.getAttribute('data-site-url');
+        if (url) window.location.href = url;
       });
     }
 
