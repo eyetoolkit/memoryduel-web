@@ -153,6 +153,8 @@ test('P0-6: Daily 预渲染主题按钮、optional 字体、chips 常驻与骨�
   assert.ok(html.includes('M20 13A8 8 0 1 1 11 4a6.5 6.5 0 0 0 9 9z'), '预渲染图标须与 theme.js ICON_MOON 一致');
   assert.ok((html.match(/font-display:optional/g) || []).length >= 3, '三处 @font-face 均用 optional');
   assert.ok(html.includes("--kd-disp:'Space Grotesk Daily'") && html.includes("--kd-ui:'Sora Daily'"));
+  assert.ok(html.includes("--font-sans:'Sora Daily'") && html.includes("--font-display:'Space Grotesk Daily'"), '须覆盖 tokens.css 的 swap 字体变量');
+  assert.ok(html.includes('html body{\n    font-family:var(--kd-ui);'), '内联 body 字体优先级须高于后置 ui-kit.css 的 body 规则');
   assert.ok(html.includes('min-height:76px'), '移动端 chips 须预留两行高度');
   assert.ok(html.includes("if ($('kdSub').textContent !== kdSubNext)"), 'kdSub 相同文案不重复覆写');
   const boardM = html.match(/<div id="kdBoard">([\s\S]*?)<\/div>\s*<\/section>/);
