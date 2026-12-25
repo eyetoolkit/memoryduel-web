@@ -565,8 +565,8 @@
         month: 'short', day: 'numeric', timeZone: 'UTC'
       }).toUpperCase();
       $('kdNo').textContent = '#' + S.no;
-      var kdSubNext = K('sub', 'Ten questions. One attempt. Everyone in the world gets the same set today.');
-      if ($('kdSub').textContent !== kdSubNext) $('kdSub').textContent = kdSubNext;
+      /* P0-6：kdSub 已由 HTML / gen-core-locales 按语言预渲染，不在 boot 覆写，
+         避免词典未就绪时 K() 英文兜底把中文文案刷成英文造成折行偏移（CLS）。 */
 
       paintChips();
       paintBoard(d.top || []);

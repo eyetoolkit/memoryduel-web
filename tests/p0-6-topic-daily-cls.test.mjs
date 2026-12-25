@@ -156,7 +156,7 @@ test('P0-6: Daily 预渲染主题按钮、optional 字体、chips 常驻与骨�
   assert.ok(html.includes("--font-sans:'Sora Daily'") && html.includes("--font-display:'Space Grotesk Daily'"), '须覆盖 tokens.css 的 swap 字体变量');
   assert.ok(html.includes('html body{\n    font-family:var(--kd-ui);'), '内联 body 字体优先级须高于后置 ui-kit.css 的 body 规则');
   assert.ok(html.includes('min-height:76px'), '移动端 chips 须预留两行高度');
-  assert.ok(html.includes("if ($('kdSub').textContent !== kdSubNext)"), 'kdSub 相同文案不重复覆写');
+  assert.ok(!html.includes("$('kdSub').textContent ="), 'kdSub 已静态预渲染，boot 不得覆写（防词典未就绪英文兜底替换中文）');
   const boardM = html.match(/<div id="kdBoard">([\s\S]*?)<\/div>\s*<\/section>/);
   assert.ok(boardM, '找到 kdBoard');
   assert.equal((boardM[1].match(/class="kd-skel-row"/g) || []).length, 10, '初始放 10 行骨架对齐真实 10 行榜高');
