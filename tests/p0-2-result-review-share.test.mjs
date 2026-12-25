@@ -79,6 +79,7 @@ test('P0-2 train.html 静态契约：aria-live、模块引入、复盘/重开无
   const rBody = m.slice(rStart, rEnd);
   assert.ok(!rBody.includes('location.reload()'), 'renderResult 不得整页 reload');
   assert.ok(!/<button[^>]*data-challenge-create/.test(m), '动态加载 challenge-report 的按钮禁止加 data-challenge-create 属性防双绑');
+  assert.match(HTML, /\.res-card-modal\{[^}]*z-index:2000\b/, '分享卡预览弹窗 z-index 必须高于全屏 .battle-stage 的 z-index:1000，否则被遮挡不可点');
 });
 
 async function runAiTwoGames({ practice = false } = {}) {
