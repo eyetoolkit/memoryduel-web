@@ -29,7 +29,7 @@
 
 | 占位符 | 说明 |
 |--------|------|
-| `{{HOST}}` | 站点主域（含协议），如 `https://boardduel.com` |
+| `{{HOST}}` | 站点主域（含协议），如 `https://www.boardduel.com` |
 | `{{SHORT_HOST}}` | 站点主域（裸域），如 `boardduel.com` |
 | `{{NAME}}` | 站点中文名，如 `棋盘对决` |
 | `{{NAME_EN}}` | 站点英文名，如 `Board Duel` |
