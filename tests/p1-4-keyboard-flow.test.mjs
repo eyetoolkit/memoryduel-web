@@ -112,6 +112,10 @@ test('P1-4 渲染与样式静态契约：角标、aria-keyshortcuts、Esc 与隐
   assert.ok(homeCss.includes('font:700 12px var(--mono);color:#5B6079}'), 'Step 编号对比度修复');
   const lobCss = read('src/styles/knowledge-lobby.css');
   assert.ok(lobCss.includes('text-align:center;color:#B8C0DC;font-size:13px'), '大厅 kb-foot 深色底浅字色');
+  assert.ok(th.includes('.battle-explain b.ex-ok{color:#166534}') && th.includes('.rv-badge.ok{color:#166534}'), '对局/复盘答对徽标浅色底深绿字');
+  assert.ok(th.includes('.battle-explain b.ex-bad{color:#B91C1C}') && th.includes('.rv-badge.bad{color:#B91C1C}'), '对局/复盘答错徽标浅色底深红字');
+  assert.ok(th.includes('html[data-theme="dark"] .battle-explain b.ex-ok,html[data-theme="dark"] .rv-badge.ok') && th.includes('color:#4ADE80'), '暗色答对徽标浅绿字');
+  assert.ok(th.includes('html[data-theme="dark"] .battle-explain b.ex-bad,html[data-theme="dark"] .rv-badge.bad') && th.includes('color:#F87171'), '暗色答错徽标浅红字');
   const pkg = JSON.parse(read('package.json'));
   assert.ok(pkg.scripts.test.includes('tests/p1-4-keyboard-flow.test.mjs'));
 });

@@ -396,6 +396,15 @@
   .kbd-keys kbd{display:inline-block;min-width:26px;padding:3px 7px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:700 12px var(--mono);text-align:center;box-shadow:0 1px 0 var(--line)}
   .kbd-help-foot{margin:12px 0 0;font-size:12px;line-height:1.5;color:#5B6079}
   html[data-theme="dark"] .kbd-help-foot{color:var(--ink)}
+  /* P1-4 对局/复盘对错徽标对比度：--green(#22C55E) 在浅底仅 ~2.2:1，--red(#DC2626) 在浅靛/浅红底 <4.5；分主题用深/浅字保证 >=5:1 */
+  .battle-explain b.ex-ok{color:#166534}
+  .battle-explain b.ex-bad{color:#B91C1C}
+  .rv-badge.ok{color:#166534}
+  .rv-badge.bad{color:#B91C1C}
+  .rv-row.is-bad b{color:#B91C1C}
+  .rv-row.rv-ans b{color:#166534}
+  html[data-theme="dark"] .battle-explain b.ex-ok,html[data-theme="dark"] .rv-badge.ok,html[data-theme="dark"] .rv-row.rv-ans b{color:#4ADE80}
+  html[data-theme="dark"] .battle-explain b.ex-bad,html[data-theme="dark"] .rv-badge.bad,html[data-theme="dark"] .rv-row.is-bad b{color:#F87171}
 </style>
 </head>
 <body>
