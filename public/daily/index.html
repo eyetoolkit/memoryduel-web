@@ -74,6 +74,9 @@
     --kd-r:18px;
     --kd-disp:'Space Grotesk Daily',system-ui,-apple-system,sans-serif;
     --kd-ui:'Sora Daily',system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    /* 覆盖 tokens.css 的 --font-sans/--font-display，防后置 ui-kit.css 用 swap 字体接管 */
+    --font-sans:'Sora Daily',system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    --font-display:'Space Grotesk Daily',system-ui,-apple-system,sans-serif;
   }
   html[data-theme="dark"]{
     --kd-indigo:#8B8CF7;
@@ -87,7 +90,7 @@
   }
   *,*::before,*::after{box-sizing:border-box}
   [hidden]{display:none !important}
-  body{
+  html body{
     font-family:var(--kd-ui);
     background:var(--bg);
     color:var(--text);
