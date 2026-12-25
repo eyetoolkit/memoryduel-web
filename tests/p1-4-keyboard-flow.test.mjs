@@ -116,6 +116,7 @@ test('P1-4 渲染与样式静态契约：角标、aria-keyshortcuts、Esc 与隐
   assert.ok(th.includes('.battle-explain b.ex-bad{color:#B91C1C}') && th.includes('.battle-result .rv-badge.bad{color:#B91C1C}'), '对局/复盘答错徽标浅色底深红字');
   assert.ok(th.includes('html[data-theme="dark"] .battle-explain b.ex-ok,html[data-theme="dark"] .battle-result .rv-badge.ok') && th.includes('color:#4ADE80'), '暗色答对徽标浅绿字');
   assert.ok(th.includes('html[data-theme="dark"] .battle-explain b.ex-bad,html[data-theme="dark"] .battle-result .rv-badge.bad') && th.includes('color:#F87171'), '暗色答错徽标浅红字');
+  assert.ok(th.includes('html[data-theme="dark"] .battle-result .res-chip,html[data-theme="dark"] .battle-result .res-review summary{color:#A5B4FC}'), '暗色结算 chip 与复盘 summary 浅靛字');
   const pkg = JSON.parse(read('package.json'));
   assert.ok(pkg.scripts.test.includes('tests/p1-4-keyboard-flow.test.mjs'));
 });
