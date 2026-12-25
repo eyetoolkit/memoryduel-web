@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { JSDOM, VirtualConsole } from 'jsdom';
+import * as M from '../public/js/duel-result.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
@@ -105,6 +106,7 @@ test('P0-4 jsdom 本地练习 XSS：恶意选项纯文本显示不执行，10 �
     url: 'https://www.memoryduel.com/train.html?mode=ai&cat=science&lang=zh',
     virtualConsole: vc,
     beforeParse(window) {
+      window.MDDuelResult = M;
       window.alert = () => {};
       window.prompt = () => null;
       const realST = window.setTimeout.bind(window);
@@ -142,9 +144,8 @@ test('P0-4 jsdom 本地练习 XSS：恶意选项纯文本显示不执行，10 �
       assert.ok(spans.some((s) => /^正常选项D\d+$/.test(s)), '正常选项文本保留');
 
       optsEl.querySelectorAll('.battle-opt')[0].click();
-      assert.ok(await until(() => $('battleExplain') && $('battleExplain').classList.contains('show')), `第 ${round + 1} 题正常进入揭晓`);
+      assert.ok(await until(() => $('battleExplain') && $('battleExplain').classList.contains('show') && $('battleNext')), `第 ${round + 1} 题正常进入揭晓且 Next 按钮渲染`);
       assert.equal($('battleCard').querySelector('img[src="x"]'), null, '揭晓区同样不能注入 <img>');
-      assert.ok($('battleNext'), 'Next 按钮存在');
       $('battleNext').click();
       await sleep(5);
     }
