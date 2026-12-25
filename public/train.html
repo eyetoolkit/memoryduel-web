@@ -399,12 +399,14 @@
   /* P1-4 对局/复盘对错徽标对比度：--green(#22C55E) 在浅底仅 ~2.2:1，--red(#DC2626) 在浅靛/浅红底 <4.5；分主题用深/浅字保证 >=5:1 */
   .battle-explain b.ex-ok{color:#166534}
   .battle-explain b.ex-bad{color:#B91C1C}
-  .rv-badge.ok{color:#166534}
-  .rv-badge.bad{color:#B91C1C}
-  .rv-row.is-bad b{color:#B91C1C}
-  .rv-row.rv-ans b{color:#166534}
-  html[data-theme="dark"] .battle-explain b.ex-ok,html[data-theme="dark"] .rv-badge.ok,html[data-theme="dark"] .rv-row.rv-ans b{color:#4ADE80}
-  html[data-theme="dark"] .battle-explain b.ex-bad,html[data-theme="dark"] .rv-badge.bad,html[data-theme="dark"] .rv-row.is-bad b{color:#F87171}
+  .battle-result .rv-badge.ok{color:#166534}
+  .battle-result .rv-badge.bad{color:#B91C1C}
+  .battle-result .rv-row.is-bad b{color:#B91C1C}
+  .battle-result .rv-row.rv-ans b{color:#166534}
+  .battle-result.win h2{color:#166534}
+  .battle-result.lose h2{color:#B91C1C}
+  html[data-theme="dark"] .battle-explain b.ex-ok,html[data-theme="dark"] .battle-result .rv-badge.ok,html[data-theme="dark"] .battle-result .rv-row.rv-ans b,html[data-theme="dark"] .battle-result.win h2{color:#4ADE80}
+  html[data-theme="dark"] .battle-explain b.ex-bad,html[data-theme="dark"] .battle-result .rv-badge.bad,html[data-theme="dark"] .battle-result .rv-row.is-bad b,html[data-theme="dark"] .battle-result.lose h2{color:#F87171}
 </style>
 </head>
 <body>
