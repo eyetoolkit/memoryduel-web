@@ -43,7 +43,7 @@
       host: 'memoryduel.com',
       games: [
         { icon: '⚔️',  name: 'Battle Lobby', zh: '对战大厅',   href: '#lobby' },
-        { icon: '📝',  name: 'Solo Train',   zh: '单人训练',   href: '/train.html' }
+        { icon: '📝',  name: 'Solo Train',   zh: '单人训练',   href: '/train' }
       ]
     }
   };

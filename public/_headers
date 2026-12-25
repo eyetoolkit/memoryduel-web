@@ -46,6 +46,12 @@
   X-Robots-Tag: noindex, follow
 
 # Battle / train HTML: short edge cache so quiz-data ?v= bumps land fast
+# P0-5（2026-12-25）：规范地址统一为 /train，200 页面本体命中 60s 短缓存（原先只写 /train.html，
+# 请求 /train 只拿到 CF 默认 max-age=0）。/train.html 规则保留供兼容重定向及旧引用使用。
+/train
+  Cache-Control: public, max-age=60, must-revalidate
+/train/
+  Cache-Control: public, max-age=60, must-revalidate
 /train.html
   Cache-Control: public, max-age=60, must-revalidate
 /battle

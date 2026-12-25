@@ -87,7 +87,7 @@
       <button class="kb-btn kb-war-act ghost" id="kbWarImg" type="button" data-i18n="md.share_save">Save Image</button>
     </div>
 
-    <a class="kb-war-start" id="kbWarStart" href="/train.html">
+    <a class="kb-war-start" id="kbWarStart" href="/train">
       <span data-i18n="duel.start">Start duel</span><span aria-hidden="true">→</span>
     </a>
 
@@ -130,7 +130,7 @@
     <div class="kb-match-fallback" id="kbMatchFallback" hidden>
       <span class="kb-match-fallback-h" data-i18n="lobby_ui.fb_hint">No opponent yet? Pick an option — no waiting:</span>
       <div class="kb-match-fallback-acts">
-        <a class="kb-fb-btn" id="kbFbAi" href="/train.html?mode=ai&cat=general" data-i18n="lobby_ui.fb_ai">Play AI now</a>
+        <a class="kb-fb-btn" id="kbFbAi" href="/train?mode=ai&cat=general" data-i18n="lobby_ui.fb_ai">Play AI now</a>
         <button class="kb-fb-btn" id="kbFbCreate" type="button" data-i18n="lobby_ui.fb_create">Duel a friend</button>
         <button class="kb-fb-btn is-ghost" id="kbFbCancel" type="button" data-i18n="lobby_ui.fb_cancel">Cancel matching</button>
       </div>
@@ -189,7 +189,7 @@
       </a>
 
       <!-- 03 · AI 陪练 —— W0-4：不再冒充 rival / 主推；href 由 JS 按选中分类回填 -->
-      <a class="kb-mode" id="kbAiBtn" href="/train.html?mode=ai&cat=general" data-mode="ai">
+      <a class="kb-mode" id="kbAiBtn" href="/train?mode=ai&cat=general" data-mode="ai">
         <div class="mi" aria-hidden="true">🤖</div>
         <div>
           <div class="mt" data-i18n="home_v2.tab_ai">🤖 AI practice</div>

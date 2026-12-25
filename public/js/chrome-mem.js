@@ -188,7 +188,7 @@
       + '<div class="mc-group">' + t('games') + '</div>'
       + games
       + '<div class="mc-group">' + t('more') + '</div>'
-      + '<a class="mc-item' + (active('/train.html') ? ' active' : '') + '" href="/train.html"><span class="ico">🎯</span><span class="lbl">' + t('train') + '</span></a>'
+      + '<a class="mc-item' + (active('/train') ? ' active' : '') + '" href="/train"><span class="ico">🎯</span><span class="lbl">' + t('train') + '</span></a>'
       + '<a class="mc-item' + (active('/me/') ? ' active' : '') + '" href="/me/"><span class="ico">🪙</span><span class="lbl">' + t('member') + '</span></a>'
       + '<a class="mc-item" href="/#how"><span class="ico">📖</span><span class="lbl">' + t('how') + '</span></a>'
       + '<div class="mc-foot">'

@@ -129,7 +129,7 @@ function renderCategories() {
     //   旧逻辑在题库未加载完时把整张卡 disabled（实测 t+9s 渲染、t+24s 才可点，
     //   首页唯一核心转化入口被卡死 15 秒，且无任何提示）。
     //   改为：**只有确认该分类真的 0 题才禁用**，加载中照常可点。
-    //   题库本身是按需加载的 —— 点「Start Duel」走 /train.html?cat=xx，
+    //   题库本身是按需加载的 —— 点「Start Duel」走 /train?cat=xx，
     //   那边会自行取题，首页不必等全量题库到位。
     //   兼容：卡片仍带 locked/disabled 的老视觉契约（无题分类），其余走可点态。
     const noQuestions = !stillLoading && count === 0;
@@ -168,7 +168,7 @@ function bindAiStart() {
     const cat = sel ? sel.dataset.cat : 'general';
     const lang = (window.i18n && window.i18n.getLang) ? window.i18n.getLang() : 'en';
     const params = new URLSearchParams({ cat, mode: 'ai', lang });
-    window.location.href = '/train.html?' + params.toString();
+    window.location.href = '/train?' + params.toString();
   });
 }
 
@@ -238,7 +238,7 @@ async function startMatch() {
     const j = await r.json();
     if (j.ok && j.data && j.data.code) {
       if (status) status.textContent = '✅ Matched! Joining room…';
-      window.location.href = '/train.html?room=' + encodeURIComponent(j.data.code) + '&lang=' + ((window.i18n && window.i18n.getLang) ? window.i18n.getLang() : 'en');
+      window.location.href = '/train?room=' + encodeURIComponent(j.data.code) + '&lang=' + ((window.i18n && window.i18n.getLang) ? window.i18n.getLang() : 'en');
     } else if (j.ok && j.data && j.data.status === 'waiting') {
       // 轮询(带退避与超时)
       pollMatch(j.data.matchId, s, Date.now(), 0);
@@ -272,7 +272,7 @@ async function pollMatch(matchId, s, startedAt, attempt) {
     if (j.ok && j.data && j.data.code) {
       if (status) status.textContent = '✅ Matched!';
       currentMatchId = null;
-      window.location.href = '/train.html?room=' + encodeURIComponent(j.data.code) + '&lang=' + ((window.i18n && window.i18n.getLang) ? window.i18n.getLang() : 'en');
+      window.location.href = '/train?room=' + encodeURIComponent(j.data.code) + '&lang=' + ((window.i18n && window.i18n.getLang) ? window.i18n.getLang() : 'en');
       return;
     }
     if (status) status.textContent = '⏳ Waiting for opponent…';
@@ -348,7 +348,7 @@ function bindRoomActions() {
         if (status) status.textContent = '❌ Room not found or expired. Check the code and try again.';
         return;
       }
-      window.location.href = '/train.html?room=' + encodeURIComponent(code) + '&lang=' + lang;
+      window.location.href = '/train?room=' + encodeURIComponent(code) + '&lang=' + lang;
     });
   }
   if (create) {
@@ -368,7 +368,7 @@ function bindRoomActions() {
         });
         const j = await r.json();
         if (j.ok && j.data && j.data.code) {
-          window.location.href = '/train.html?room=' + encodeURIComponent(j.data.code) + '&lang=' + lang;
+          window.location.href = '/train?room=' + encodeURIComponent(j.data.code) + '&lang=' + lang;
           return;
         }
         throw new Error(j.error ? (j.error.msg || 'failed') : 'failed');

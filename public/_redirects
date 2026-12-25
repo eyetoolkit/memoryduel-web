@@ -76,18 +76,14 @@
 /en/  / 301
 /en/*  /:splat 301
 
-# ── P1-12 知识对决「战书」邀请短链（2026-11-24）─────────────────────
-# 建房成功后分享出去的是 memoryduel.com/j/ABC123，不是那种
-# /train.html?room=ABC123 的长链 —— 短链才发得进微信群、才印得上图。
-# 接收方点开 302 → /train.html?room=ABC123，与直接用长链进房等价。
+# ── P1-12 知识对决「战书」邀请短链（2026-11-24；2026-12-25 P0-5 规范为一跳直达）──
+# 建房成功后分享出去的是 memoryduel.com/j/ABC123，不是那种 /train?room=ABC123 的长链
+# —— 短链才发得进微信群、才印得上图。
+# 接收方点开 302 → /train?room=ABC123 → 200（P0-5 起一跳直达，不再经 /train.html 二跳）。
 # 🔴 必须 302 而不是 301：房码是**按房间**变化的，同一个 /j/ 路径不同 code
 #    是不同目标；永久重定向会被浏览器长期缓存，房码就永远改不了。
-# 🔴 :splat 放在 query 里是有效的，2026-11-24 已线上实测：
-#      curl -sI https://www.memoryduel.com/j/ABC123
-#      → HTTP/2 302, location: /train.html?room=ABC123
-# 🔴 完整链路是 2 跳：/j/CODE → (302) /train.html?room=CODE → (308)
-#    /train?room=CODE。后一跳是 CF Pages 对 *.html 的 pretty-URL 归一化，
-#    查询串会原样保留（实测 final room=CODE 仍在）。看着像断了一环，
-#    其实没断 —— 别为了"少一跳"把这里改成 /train?room=:splat，那会让
-#    本站出现第二种 train 地址形态，前后端各处拼链接的写法迟早对不上。
-/j/*  /train.html?room=:splat  302
+# 🔴 :splat 放在 query 里是有效的（/train?room=:splat）。
+# 🔴 全站 train 规范地址统一为 /train（裸路径无语言前缀时走 /train；带语言前缀如 /zh/train
+#    由本地化核心页直接 200 服务）。外部旧链接 /train.html?room=CODE 仍由 CF Pages 自动
+#    308 兼容到 /train?room=CODE（查询串原样保留，2026-12-25 线上实测验证）。
+/j/*  /train?room=:splat  302

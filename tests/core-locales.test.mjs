@@ -73,7 +73,7 @@ test('语言跳转壳已删除，/zh/ 等不再 301 到 ?lang=', () => {
   assert.ok(/^\/en\/\s+\/\s+301\s*$/m.test(redirects), '_redirects 应有 /en/ → / 301');
   assert.ok(/^\/en\/\*\s+\/:splat\s+301\s*$/m.test(redirects), '_redirects 应有 /en/* → /:splat 301');
   // 旧游戏 301 与 /j/ 302 不能被删掉
-  assert.ok(/^\/j\/\*\s+\/train\.html\?room=:splat\s+302\s*$/m.test(redirects), '/j/* 短链 302 应保留');
+  assert.ok(/^\/j\/\*\s+\/train\?room=:splat\s+302\s*$/m.test(redirects), '/j/* 短链 302 直达 /train 应保留');
   assert.ok(/^\/games\/color-recall\*\s+\/games\/knowledge-duel\/lobby\/\s+301\s*$/m.test(redirects), '旧游戏 301 应保留');
   assert.ok(/^\/how-to-play\/memory-match\s+\/how-to-play\/\s+301\s*$/m.test(redirects), '旧 how-to-play/memory-match 301 应保留到 /how-to-play/');
 });

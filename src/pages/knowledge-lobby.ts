@@ -5,17 +5,17 @@
  *   /games/knowledge-duel/lobby/   ← 本文件：只做「选分类 + 选模式 + 跳转」
  *        │  模式卡 href / API 调用是唯一真相
  *        ▼
- *   /train.html                    ← 真正的知识对决引擎（AI + 在线房间）
+ *   /train                         ← 真正的知识对决引擎（AI + 在线房间）
  *
  * 🔴 与其余六款大厅的关键差异（也是本页存在的理由）：
  *   那六款走 duel-lobby.ts（异步房码对战，服务端**没有**匹配队列与 AI），
  *   知识对决走的是**另一套**：train.html 内联引擎自带 AI 对手，
  *   且 /api/md/match/join 是真实存在的匹配端点。
  *   因此本页四个模式**全部真实可用**，不需要任何灰态占位：
- *     vs AI   → /train.html?mode=ai&cat=X
- *     在线匹配 → POST /api/md/match/join → poll → /train.html?room=CODE
- *     创建房间 → POST /api/md/room/create      → /train.html?room=CODE
- *     加入房间 → 校验 6 位码                    → /train.html?room=CODE
+ *     vs AI   → /train?mode=ai&cat=X
+ *     在线匹配 → POST /api/md/match/join → poll → /train?room=CODE
+ *     创建房间 → POST /api/md/room/create      → /train?room=CODE
+ *     加入房间 → 校验 6 位码                    → /train?room=CODE
  *
  * 🔴 诚信铁律（2026-11-04 修订，系统修复后）：
  *   AI 局与在线房间已统一到**服务端唯一计分公式**
@@ -193,7 +193,7 @@ const DIFFS = ['easy', 'normal', 'hard'] as const;
 let selectedDiff: string = 'normal';
 
 function aiHref(): string {
-  return `/train.html?mode=ai&cat=${encodeURIComponent(selectedCat || 'general')}` +
+  return `/train?mode=ai&cat=${encodeURIComponent(selectedCat || 'general')}` +
     `&difficulty=${encodeURIComponent(selectedDiff)}&lang=${curLang()}&from=kd`;
 }
 
@@ -380,7 +380,7 @@ function showMatchFallback(show: boolean): void {
   if (fb) fb.hidden = !show;
   if (show) {
     const ai = el<HTMLAnchorElement>('kbFbAi');
-    if (ai) ai.href = `${langPrefix()}/train.html?mode=ai&cat=${encodeURIComponent(selectedCat || 'general')}`;
+    if (ai) ai.href = `${langPrefix()}/train?mode=ai&cat=${encodeURIComponent(selectedCat || 'general')}`;
   }
 }
 
@@ -488,13 +488,13 @@ function goToRoom(code: string, isAi: boolean, aiName: string): void {
       所以 watchWarRoom() 一旦看到满员/playing，立刻把人送进对局。
 
    🔴 短链 /j/CODE 只是**分享用**的入口；卡片上的二维码仍然指向
-      /train.html?room=CODE（worker /api/md/qr 服务端渲染，见 share-card.ts
+      /train?room=CODE（二维码由 /api/md/qr 服务端渲染，见 share-card.ts
       的 qrSrcOf）。两条路径落到同一个房间，短链失效也不影响扫码。
    ═══════════════════════════════════════════════════════════════════ */
 
-/** 短链前缀：memoryduel.com/j/CODE → CF Pages `_redirects` 302 → train.html?room=CODE。
+/** 短链前缀：memoryduel.com/j/CODE → CF Pages `_redirects` 302 → /train?room=CODE（一跳直达）。
     🔴 只在这里定义一次：卡片正文、复制按钮、系统分享、二维码全部由 shareUrl() 派生。
-       将来若要回退成长链（/train.html?room=），改这一个常量即可。 */
+       将来若要回退成长链（/train?room=），改这一个常量即可。 */
 const SHARE_PATH = '/j/';
 
 const WAR_POLL_MS = 2500;          // 房间轮询间隔（好友一进来最多 2.5s 后房主就被送走）
@@ -616,7 +616,7 @@ function showWarCard(code: string, s: Sess): void {
   if (codeEl) codeEl.textContent = code;
   if (linkEl) linkEl.textContent = url.replace(/^https?:\/\//, '');
   if (startEl) {
-    startEl.setAttribute('href', `/train.html?room=${encodeURIComponent(code)}&lang=${curLang()}`);
+    startEl.setAttribute('href', `/train?room=${encodeURIComponent(code)}&lang=${curLang()}`);
   }
 
   /* 系统分享面板（手机上是微信/WhatsApp 的「发送给…」原生面板）：
@@ -693,7 +693,7 @@ function warImage(): void {
     ],
     /* 🔴 url 用短链（卡片上印的、复制出来的是同一串），
        qrGame='quiz' 让 worker /api/md/qr 画知识对决的二维码 ——
-       它内部编码的是 /train.html?room=CODE，与短链落到同一个房间。 */
+       它与短链落到同一个房间（规范地址 /train?room=CODE）。 */
     url: shareUrl(warCode),
     qrGame: 'quiz',
   }).catch(() => { /* 引擎被拦/离线：卡片本身仍可复制链接，不影响分享主路径 */ });

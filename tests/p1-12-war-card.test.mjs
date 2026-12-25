@@ -46,7 +46,7 @@ function createRoomBody(src) {
   return nextFn < 0 ? rest : rest.slice(0, nextFn);
 }
 
-/* ═══════════ 1 · 短链：/j/* → train.html?room=:splat，且必须 302 ═══════════ */
+/* ═══════════ 1 · 短链：/j/* → /train?room=:splat（一跳直达），且必须 302 ═══════════ */
 
 test('_redirects 里有 /j/ 短链规则，占位符落在 room 查询串上', () => {
   const src = read(REDIRECTS);
@@ -55,8 +55,8 @@ test('_redirects 里有 /j/ 短链规则，占位符落在 room 查询串上', (
 
   const parts = line.trim().split(/\s+/);
   assert.equal(parts[0], '/j/*');
-  assert.equal(parts[1], '/train.html?room=:splat',
-    '短链必须把捕获段喂给 train.html 的 room 参数，否则打开是空房间');
+  assert.equal(parts[1], '/train?room=:splat',
+    '短链必须把捕获段喂给 /train 的 room 参数，否则打开是空房间');
   assert.equal(parts[2], '302');
 });
 
@@ -79,9 +79,9 @@ test('createRoom() 建房成功后不再 location.href，而是调 showWarCard()
     'createRoom() 里仍有 location.href —— 会把房主直接塞进对局，卡片等于不存在');
 });
 
-test('卡片里的「先开始」链接指向 train.html?room=CODE', () => {
+test('卡片里的「先开始」链接指向 /train?room=CODE', () => {
   const src = read(LOBBY_TS);
-  assert.ok(/startEl\.setAttribute\('href',\s*`\/train\.html\?room=\$\{encodeURIComponent\(code\)\}/.test(src),
+  assert.ok(/startEl\.setAttribute\('href',\s*`\/train\?room=\$\{encodeURIComponent\(code\)\}/.test(src),
     '「先开始」必须带上 room 参数，否则进的是空白对局页');
 });
 
@@ -137,7 +137,7 @@ test('「存图片」复用 share-card.ts，二维码 game 用 quiz', () => {
   const src = read(LOBBY_TS);
   assert.ok(/from '\.\.\/games\/share-card'/.test(src), '没有复用 share-card.ts（会另起一套画图逻辑）');
   assert.ok(/qrGame: 'quiz'/.test(src),
-    "qrGame 必须写 'quiz' —— worker 的 MD_GAMES 用它决定二维码指向 /train.html");
+    "qrGame 必须写 'quiz' —— worker 的 MD_GAMES 用它决定二维码指向知识对决房间页");
   assert.ok(/url: shareUrl\(warCode\)/.test(src), '卡片 URL 应取短链，与复制出的同一串');
 });
 

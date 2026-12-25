@@ -151,7 +151,7 @@
   <div class="wrap ar-hero-grid">
     <div class="ar-hero-copy">
       <div class="ar-cta-stack">
-        <!-- id=startAiBtn 复用 home.mjs bindAiStart()：一键直达 /train.html?cat=general&mode=ai -->
+        <!-- id=startAiBtn 复用 home.mjs bindAiStart()：一键直达 /train?cat=general&mode=ai -->
         <button class="btn ar-btn-gold" id="startAiBtn" type="button" data-track="start_duel" data-entry="home_hero_ai" data-mode="ai" data-i18n="home_v3.cta_main">Start a duel — it's free</button>
         <!-- G1-1 战书 2.0：第二主 CTA「发给朋友挑战（不用同时在线）」——点击直接固化 10 题并跳转 /r/<id> 发起/答题流。
              独立 .ar-btn-challenge 样式：保持 hero 内 ar-btn-gold 恰好 1 个（P1-13 QW-2 契约），ar-friend-link 原样保留（sitemap 真相源）。 -->
@@ -346,7 +346,7 @@
       <h2 data-i18n="home_v3.rank_title">The fastest minds on the board.</h2>
       <p class="ar-sec-sub" data-i18n="home_v3.rank_sub">Earn weekly points in the Daily Challenge and Duel Challenges. Weekly points reset every Monday at 00:00 UTC — free to play, no account needed.</p>
       <div class="ar-rank-copy-acts">
-        <a class="btn ar-btn-outline-dark" href="/train.html?cat=general&amp;mode=ai" data-track="start_duel" data-entry="home_rank_ai" data-mode="ai" data-i18n="home_v3.cta_main">Start a duel — it's free</a>
+        <a class="btn ar-btn-outline-dark" href="/train?cat=general&amp;mode=ai" data-track="start_duel" data-entry="home_rank_ai" data-mode="ai" data-i18n="home_v3.cta_main">Start a duel — it's free</a>
         <a class="btn ar-btn-outline-dark" href="/me/" data-i18n="home_v2.scoring">How scoring works →</a>
       </div>
       <!-- W2-1：真实参与计数（读 /api/md/kdaily/today 的 players；0 时由 daily-teaser.mjs 隐藏，不留空态）。
@@ -375,7 +375,7 @@
   <div class="wrap ar-final-in">
     <h2 data-i18n-html="home_v3.final_title">Your first duel is<br>one tap away.</h2>
     <p data-i18n="home_v3.final_sub">Pick a category. Ten questions. Somebody wins.</p>
-    <a class="btn ar-btn-gold big" href="/train.html?cat=general&amp;mode=ai" data-track="start_duel" data-entry="home_final_ai" data-mode="ai" data-i18n="home_v2.cta_start">Start a Duel</a>
+    <a class="btn ar-btn-gold big" href="/train?cat=general&amp;mode=ai" data-track="start_duel" data-entry="home_final_ai" data-mode="ai" data-i18n="home_v2.cta_start">Start a Duel</a>
     <p class="ar-micro light" data-i18n="home_v3.final_micro">No sign-up required · Works on any device</p>
   </div>
 </section>
