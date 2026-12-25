@@ -217,7 +217,7 @@ a.kb-mode{text-decoration:none;cursor:pointer}
 
 /* ── 页脚 ── */
 .kb-foot{
-  text-align:center;color:var(--mute);font-size:13px;font-weight:600;
+  text-align:center;color:#B8C0DC;font-size:13px;font-weight:600;
   padding:26px 18px 40px;
 }
 

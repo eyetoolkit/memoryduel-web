@@ -372,6 +372,31 @@
 <script src="/shared/analytics.js?v=ph0-2" defer></script>
   <link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
   <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
+  <style>
+  /* P1-4：键盘快捷键角标与 ? 帮助弹层 */
+  .battle-opt .opt-num{order:2;margin-left:auto;flex:none;font:700 12px var(--mono);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 7px;line-height:1.2;background:transparent}
+  .kbd-help-btn{flex:none;width:32px;height:32px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--indigo-deep);font-weight:700;font-size:16px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
+  .kbd-help-btn:hover{border-color:var(--indigo);background:var(--indigo-soft)}
+  .kbd-help-btn:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+  .kbd-help-modal{position:fixed;inset:0;z-index:2200;display:flex;align-items:center;justify-content:center;padding:20px}
+  .kbd-help-modal[hidden]{display:none!important}
+  .kbd-help-backdrop{position:absolute;inset:0;background:rgba(18,19,31,.55)}
+  .kbd-help-box{position:relative;width:100%;max-width:480px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:22px 24px;box-shadow:0 24px 64px rgba(15,23,42,.28)}
+  .kbd-help-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+  .kbd-help-head h2{margin:0;font-size:20px;font-weight:700;color:var(--ink)}
+  .kbd-help-close{flex:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+  .kbd-help-close:hover{border-color:var(--indigo);color:var(--indigo-deep)}
+  .kbd-help-close:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+  .kbd-help-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .kbd-help-list li{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:14px;color:var(--ink);padding:9px 0;border-bottom:1px solid var(--line)}
+  .kbd-help-list li:last-child{border-bottom:none}
+  .kbd-help-list li>span:last-child{text-align:right;color:var(--ink)}
+  .kbd-keys{flex:none;white-space:nowrap;font-size:12px;color:var(--ink)}
+  .kbd-keys em{font-style:normal;margin:0 2px;color:var(--ink)}
+  .kbd-keys kbd{display:inline-block;min-width:26px;padding:3px 7px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:700 12px var(--mono);text-align:center;box-shadow:0 1px 0 var(--line)}
+  .kbd-help-foot{margin:12px 0 0;font-size:12px;line-height:1.5;color:#5B6079}
+  html[data-theme="dark"] .kbd-help-foot{color:var(--ink)}
+</style>
 </head>
 <body>
 
@@ -389,6 +414,7 @@
       <span class="battle-pill" id="classroomPill" style="display:none" data-i18n="md_teacher.classroom_pill">Classroom</span>
       <span class="battle-pill" id="battleTitle"><span data-i18n="train.ai_battle">⚔️ AI Battle</span></span>
       <span class="battle-spacer"></span>
+      <button type="button" class="kbd-help-btn" id="kbdHelpBtn" aria-haspopup="dialog" aria-keyshortcuts="?">⌨</button>
       <span class="battle-final" id="battleFinalBadge" data-i18n="train.final_badge">FINAL · 2×</span>
       <span class="battle-round"><span data-i18n="train.round">Round</span> <b id="battleCur">1</b> / <span id="battleTotal">10</span></span>
       <span class="battle-timer">

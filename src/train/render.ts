@@ -11,8 +11,9 @@ export function renderOptionsHtml(options: string[]): string {
   let optsHtml = '';
   for (let i = 0; i < options.length; i++) {
     optsHtml +=
-      '<button class="battle-opt" data-idx="' + i + '">' +
+      '<button class="battle-opt" data-idx="' + i + '"' + (i < 4 ? ' aria-keyshortcuts="' + (i + 1) + '"' : '') + '>' +
         '<span class="opt-letter">' + (letters[i] || '?') + '</span>' +
+        (i < 4 ? '<kbd class="opt-num" aria-hidden="true">' + (i + 1) + '</kbd>' : '') +
         '<span>' + escHtml(options[i]) + '</span>' +
       '</button>';
   }

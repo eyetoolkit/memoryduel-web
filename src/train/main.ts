@@ -7,6 +7,7 @@ import { tierRuntime } from './state.ts';
 import { homeUrl } from './i18n.ts';
 import { startAiBattle } from './ai.ts';
 import { startOnlineRoom, getOnlineState, initOnlineResync } from './online.ts';
+import { initTrainKeyboard } from './keyboard.ts';
 
 // 注入运行时上下文，避免 state.ts 反向依赖 config.ts / online.ts（纯状态机保持无 DOM 依赖）
 tierRuntime.getMode = () => mode;
@@ -35,6 +36,7 @@ if (room) {
 })();
 
 initOnlineResync();
+initTrainKeyboard();
 
 function bootBattle(): void {
   if (mode === 'ai') startAiBattle(cat);
