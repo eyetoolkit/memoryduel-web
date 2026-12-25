@@ -372,3 +372,7 @@ html[data-theme="dark"]{
   }
   .kb-war-msg{color:var(--orange-bright)}
 }
+
+/* P1-4 暗色对比度收尾：预置暗色实测 h1 em 2.93:1、is-gold 标签 3.98:1，提至 >=6:1 */
+html[data-theme="dark"] .kb-hero h1 em{color:#818CF8}
+html[data-theme="dark"] .kb-tag.is-gold{color:#A5B4FC}

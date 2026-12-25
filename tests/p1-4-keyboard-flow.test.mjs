@@ -117,6 +117,10 @@ test('P1-4 渲染与样式静态契约：角标、aria-keyshortcuts、Esc 与隐
   assert.ok(th.includes('html[data-theme="dark"] .battle-explain b.ex-ok,html[data-theme="dark"] .battle-result .rv-badge.ok') && th.includes('color:#4ADE80'), '暗色答对徽标浅绿字');
   assert.ok(th.includes('html[data-theme="dark"] .battle-explain b.ex-bad,html[data-theme="dark"] .battle-result .rv-badge.bad') && th.includes('color:#F87171'), '暗色答错徽标浅红字');
   assert.ok(th.includes('html[data-theme="dark"] .battle-result .res-chip,html[data-theme="dark"] .battle-result .res-review summary{color:#A5B4FC}'), '暗色结算 chip 与复盘 summary 浅靛字');
+  assert.ok(homeCss.includes('html[data-theme="dark"] body.home-arena .ar-step-n{color:#A5B4FC}'), '首页暗色 Step 编号浅靛字');
+  assert.ok(lobCss.includes('html[data-theme="dark"] .kb-hero h1 em{color:#818CF8}') && lobCss.includes('html[data-theme="dark"] .kb-tag.is-gold{color:#A5B4FC}'), '大厅暗色 em 与 is-gold 标签对比度修复');
+  const homeHtml = read('index.html');
+  assert.ok(homeHtml.includes('html[data-theme="dark"] .ar-daily-cta:not(.done){color:#0E1026}'), '首页暗色 daily CTA 深字压提亮底');
   const pkg = JSON.parse(read('package.json'));
   assert.ok(pkg.scripts.test.includes('tests/p1-4-keyboard-flow.test.mjs'));
 });
