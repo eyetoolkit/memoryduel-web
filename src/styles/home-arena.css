@@ -97,7 +97,7 @@ body.home-arena .ar-stage{position:relative;min-width:0}
 body.home-arena .ar-stage-halo{position:absolute;inset:-14% -10%;background:radial-gradient(ellipse at center,rgba(79,70,229,.18),transparent 65%);filter:blur(20px);z-index:-1}
 body.home-arena .ar-duel{position:relative;background:#fff;border-radius:var(--md-r-card);padding:20px;box-shadow:var(--md-shadow-float),0 0 0 1px var(--md-line);color:#16182C;animation:ar-duel-in .65s cubic-bezier(.2,.8,.25,1) both}
 @keyframes ar-duel-in{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
-body.home-arena .ar-duel-top{display:flex;align-items:center;gap:6px;font:700 10.5px var(--mono);letter-spacing:.08em;color:#7B8199;padding:0 4px 16px}
+body.home-arena .ar-duel-top{display:flex;align-items:center;gap:6px;font:700 10.5px var(--mono);letter-spacing:.08em;color:#5B6079;padding:0 4px 16px}
 body.home-arena .ar-duel-top b{color:#16182C;font-size:13px}
 body.home-arena .ar-clock{display:inline-flex;align-items:center;gap:9px;margin-left:auto;color:#16182C}
 body.home-arena .ar-clock-bar{display:block;width:76px;height:6px;border-radius:99px;background:#E9EBF3;overflow:hidden}
@@ -126,7 +126,7 @@ body.home-arena .ar-opt.correct{border-color:#22C55E;background:#EDFBF2;color:#1
 body.home-arena .ar-opt.correct i{background:#22C55E;color:#fff}
 body.home-arena .ar-opt.wrong{border-color:var(--ar-rival);background:#FFF0EE;color:#A33326}
 body.home-arena .ar-tick{margin-left:auto;color:#16A34A;font-size:15px}
-body.home-arena .ar-duel-foot{display:flex;justify-content:space-between;gap:10px;margin-top:16px;padding-top:13px;border-top:1px solid #EFF0F6;font-size:10.5px;color:#9298AD}
+body.home-arena .ar-duel-foot{display:flex;justify-content:space-between;gap:10px;margin-top:16px;padding-top:13px;border-top:1px solid #EFF0F6;font-size:10.5px;color:#5B6079}
 body.home-arena .ar-duel-foot span:first-child{font:700 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#6E7490}
 body.home-arena .ar-float{position:absolute;font:700 12px var(--mono);color:#fff;background:rgba(23,26,44,.9);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 13px;box-shadow:0 8px 20px rgba(0,0,0,.35);animation:ar-float 6s ease-in-out infinite}
 body.home-arena .ar-f1{top:-16px;right:34px;color:var(--ar-gold)}
@@ -142,7 +142,7 @@ body.home-arena .ar-sec-sub{font-size:16px;color:var(--mute);margin-top:14px;lin
 body.home-arena .ar-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 body.home-arena .ar-step{position:relative;background:var(--md-surface);border:1px solid var(--md-line);border-radius:var(--md-r-card);padding:30px 26px 28px;box-shadow:var(--md-shadow-card);transition:transform .18s,border-color .18s}
 body.home-arena .ar-step:hover{transform:translateY(-4px);border-color:var(--ar-you)}
-body.home-arena .ar-step-n{position:absolute;top:22px;right:24px;font:700 12px var(--mono);color:var(--line)}
+body.home-arena .ar-step-n{position:absolute;top:22px;right:24px;font:700 12px var(--mono);color:#5B6079}
 body.home-arena .ar-step-ico{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:rgba(79,70,229,.09);color:var(--ar-you);margin-bottom:22px}
 body.home-arena .ar-step h3{font-family:var(--md-disp);font-size:19px;letter-spacing:-.02em;color:var(--ink);margin:0 0 9px}
 body.home-arena .ar-step p{font-size:14px;color:var(--mute);line-height:1.7;margin:0}
