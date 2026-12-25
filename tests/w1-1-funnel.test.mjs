@@ -26,7 +26,7 @@ test('W1-1: 统一发射器复用 /api/md/track，不建会话、不阻塞', () 
 
 test('W1-1: 四个完局/分享/注册表面均已挂载事件', () => {
   assert.ok(read('src/pages/battle.ts').includes("'finish_duel'"), 'battle 缺 finish_duel');
-  assert.ok(read('public/train.html').includes("'finish_duel'"), 'train 缺 finish_duel');
+  assert.ok(read('src/train/ai.ts').includes("'finish_duel'"), 'train 缺 finish_duel');
   assert.ok(read('public/daily/index.html').includes("'daily_done'"), 'daily 缺 daily_done');
   assert.ok(read('public/daily/index.html').includes("'finish_duel'"), 'daily 缺 finish_duel');
   assert.ok(read('src/pages/battle.ts').includes("'share'") && read('public/daily/index.html').includes("'share'"),

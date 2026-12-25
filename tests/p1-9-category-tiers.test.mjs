@@ -305,15 +305,18 @@ test('battle.ts：一局只在 finish() 落一次盘，且整段 try/catch', () 
   assert.ok(!/tierBuf[^;]*solvedCount\s*=/.test(s), '段位不得反向影响得分');
 });
 
-test('train.html：对错的两个落点（paintReveal / onOnlineAnswer）都记了段位', () => {
-  const s = fs.readFileSync(TRAIN_HTML, 'utf8');
-  assert.match(s, /function paintReveal\(r\) \{\s*\/\*[\s\S]{0,400}?markTier\(r && r\.round, r && r\.correct\)/,
+test('train 模块：对错的两个落点（paintReveal / 在线确认）都记了段位，且全局只 flush 两次', () => {
+  const trainDir = path.join(ROOT, 'src/train');
+  const files = fs.readdirSync(trainDir).filter((f) => f.endsWith('.ts'));
+  const s = files.map((f) => fs.readFileSync(path.join(trainDir, f), 'utf8')).join('\n');
+  assert.ok(!/platinum\s*:\s*35|n:\s*35,\s*acc:\s*0\.82/.test(s), 'src/train 不得复制段位门槛表');
+  assert.match(s, /function paintReveal\(r[^)]*\)[^{]*\{[\s\S]{0,400}?markTier\(r && r\.round, r && r\.correct\)/,
     'paintReveal 是服务端揭晓与本地练习的共同出口，必须在这里记');
   assert.match(s, /markTier\(OL\.idx, r && r\.correct\)/, '在线局的对错只来自 /api/md/answer');
   assert.match(s, /markTier\(OL\.idx, false\)/, '超时也要记一次错，否则成了刷量漏洞');
   const flushCalls = s.match(/flushTiers\(\);/g) || [];
   assert.equal(flushCalls.length, 2, '两个结算入口各一次：submitResult（服务端/练习）+ finishOnline（在线局）');
-  assert.match(s, /function flushTiers\(\) \{\s*if \(TIERS_FLUSHED\) return;/, '必须有「只写一次」的闸门');
+  assert.match(s, /function flushTiers\(\): void \{\s*if \(TIERS_FLUSHED\) return;/, '必须有「只写一次」的闸门');
   assert.match(s, /try \{ api\.record\(pairs\); \} catch/, 'record 必须在 try 里 —— 私密模式会抛');
 });
 

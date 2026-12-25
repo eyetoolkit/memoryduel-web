@@ -61,9 +61,9 @@ test('P0-1：train.html 在 quiz-data 之前设置 MD_QUIZ_LAZY=true，且脚本
   assert.match(calls[0], /\/api\/md\/quiz\/bundle\?category=science&lang=zh&count=100$/);
 });
 
-test('P0-3：T(key, fallback) 行为验证（字典空窗期不返回裸 key，就绪后返回译文）', () => {
-  const m = train.match(/var T = function \(key, fallback\) \{[\s\S]*?\n    \};/);
-  assert.ok(m, '未找到 T 函数定义');
+test('P0-3：T(key, fallback) 行为验证（字典空窗期不返回裸 key，就绪后返回译文）', async (t) => {
+  const { T } = await import('../src/train/i18n.ts');
+  assert.equal(typeof T, 'function', 'i18n.ts 必须导出 T');
 
   const dicts = { en: {}, zh: {} };
   function tReal(key, vars, lang, fallback) {
@@ -74,9 +74,8 @@ test('P0-3：T(key, fallback) 行为验证（字典空窗期不返回裸 key，�
     return key;
   }
 
-  const sandbox = { window: { __t: tReal, t: tReal, i18n: { t: tReal } } };
-  vm.runInNewContext(m[0] + '\nthis.__T = T;', sandbox);
-  const T = sandbox.__T;
+  globalThis.window = { __t: tReal, t: tReal, i18n: { t: tReal } };
+  t.after(() => { delete globalThis.window; });
 
   assert.equal(T('duel.practice_title', 'Practice · not ranked'), 'Practice · not ranked',
     '字典空窗期必须返回 fallback 文案，不能返回裸 key');

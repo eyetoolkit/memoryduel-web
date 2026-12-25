@@ -63,7 +63,9 @@ test('首页不再引用 quiz-data 且运行 home.mjs 零 /quiz/bundle 预取、
 });
 
 test('train.html getLang prefers ?lang=; boots after DOMContentLoaded; raw-lang display', () => {
-  const train = fs.readFileSync(path.join(root, 'public/train.html'), 'utf8');
+  // P1-1：引擎抽到 src/train/*.ts，拼接模块源码检查
+  const trainDir = path.join(root, 'src/train');
+  const train = fs.readdirSync(trainDir).filter((f) => f.endsWith('.ts')).map((f) => fs.readFileSync(path.join(trainDir, f), 'utf8')).join('\n');
   assert.match(train, /Prefer URL \?lang=/);
   assert.match(train, /bootBattle/);
   assert.match(train, /_rawLang && q\._rawLang === lang/);

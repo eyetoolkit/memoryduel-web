@@ -395,7 +395,9 @@ test('G1-2P2 jsdom /daily/ 整局：start_duel 补齐 + 同 session_id 四段贯
 test('G1-2P2 契约：train/battle 补齐开局与 visit、i18n 六语键集一致且 VERSION=94、按钮 HTML 安全', () => {
   const train = read('public/train.html');
   assert.ok(train.includes('/js/home-funnel.mjs?v=2'), 'train 加载 home-funnel 发 visit');
-  assert.ok(train.includes("window.MD_FUNNEL_TRACK('start_duel'"), 'train 开局发 start_duel');
+  const trainAi = read('src/train/ai.ts');
+  assert.ok(/MD_FUNNEL_TRACK\('start_duel'/.test(trainAi), 'train 开局发 start_duel');
+  assert.ok(/MD_FUNNEL_TRACK\('finish_duel'/.test(trainAi), 'train 完局发 finish_duel');
   assert.ok(read('battle.html').includes('/js/home-funnel.mjs?v=2'), 'battle.html 加载 home-funnel');
   assert.ok(read('src/pages/battle.ts').includes("'start_duel'"), 'battle.ts 发 start_duel');
 

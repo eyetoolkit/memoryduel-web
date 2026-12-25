@@ -10,9 +10,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { JSDOM, VirtualConsole } from 'jsdom';
 import * as M from '../public/js/duel-result.mjs';
+import { loadTrainBundle, trainHtmlWithoutScripts, readTrainSources } from './helpers/train-bundle.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const HTML = fs.readFileSync(path.join(ROOT, 'public/train.html'), 'utf8');
+const BUNDLE = loadTrainBundle();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function until(fn, ms = 8000, step = 10) {
@@ -21,15 +23,9 @@ async function until(fn, ms = 8000, step = 10) {
   return false;
 }
 
-function mainInlineScript(html) {
-  const blocks = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
-  return blocks.filter((s) => s.includes('function renderResult(') && s.includes('function bootBattle(')).join('\n');
-}
-
 function stripToMainScript(html) {
-  const main = mainInlineScript(html);
-  assert.ok(main, 'train.html 应含主对战 inline script');
-  return html.replace(/<script(?:\s[^>]*)?>[\s\S]*?<\/script>/g, '') + `<script>${main}</script>`;
+  assert.ok(BUNDLE.code.length > 10000, '应读取到真实构建 train bundle');
+  return trainHtmlWithoutScripts(html);
 }
 
 test('P0-2 纯函数：多源回退优先级 + XSS 全转义 + 四要素默认展开', () => {
@@ -73,12 +69,9 @@ test('P0-2 train.html 静态契约：aria-live、模块引入、复盘/重开无
   assert.match(HTML, /id="battleExplain"[^>]*aria-live="polite"/);
   assert.ok(HTML.includes('/js/duel-result.mjs?v=1'));
   assert.ok(HTML.includes('dictVersion:94,'));
-  const m = mainInlineScript(HTML);
-  const rStart = m.indexOf('function renderResult(');
-  const rEnd = m.indexOf('function loadDuelResultMod(');
-  const rBody = m.slice(rStart, rEnd);
-  assert.ok(!rBody.includes('location.reload()'), 'renderResult 不得整页 reload');
-  assert.ok(!/<button[^>]*data-challenge-create/.test(m), '动态加载 challenge-report 的按钮禁止加 data-challenge-create 属性防双绑');
+  const src = readTrainSources();
+  assert.ok(!src.includes('location.reload(') && !BUNDLE.code.includes('location.reload('), '引擎任何重开路径（含结算失败）均不得整页 reload');
+  assert.ok(!/<button[^>]*data-challenge-create/.test(src), '动态加载 challenge-report 的按钮禁止加 data-challenge-create 属性防双绑');
   assert.match(HTML, /\.res-card-modal\{[^}]*z-index:2000\b/, '分享卡预览弹窗 z-index 必须高于全屏 .battle-stage 的 z-index:1000，否则被遮挡不可点');
 });
 
@@ -101,7 +94,7 @@ async function runAiTwoGames({ practice = false } = {}) {
 
   const html = stripToMainScript(HTML);
   const dom = new JSDOM(html, {
-    runScripts: 'dangerously', pretendToBeVisual: true,
+    runScripts: 'outside-only', pretendToBeVisual: true,
     url: `https://www.memoryduel.com/train.html?mode=ai&cat=science&lang=zh${practice ? '' : ''}`,
     virtualConsole: vc,
     beforeParse(window) {
@@ -185,6 +178,7 @@ async function runAiTwoGames({ practice = false } = {}) {
   }
 
   try {
+    window.eval(BUNDLE.code);
     // ── 第一局 ──
     assert.ok(await until(() => $('battleOptions') && $('battleOptions').querySelectorAll('.battle-opt').length === 4), '首局题目就绪');
     await playOneGame(practice ? '练习题' : 'G1题干');
