@@ -77,7 +77,7 @@
     /* 导航数据来自 site-header.nav.js（每站一份站点定制文件） */
     var games = (window.__SH_NAV__ && window.__SH_NAV__.games) || [];
     var SISTER_SITES = [
-      { id: "board", name: "Board Duel", href: "https://boardduel.com/" },
+      { id: "board", name: "Board Duel", href: "https://www.boardduel.com/" },
       { id: "math", name: "Numeri Duel", href: "https://numeriduel.com/" },
       { id: "memory", name: "Memory Duel", href: "https://memoryduel.com/" }
     ];

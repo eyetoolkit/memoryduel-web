@@ -1,18 +1,18 @@
 {
   "site": "memoryduel",
   "source": "eyetoolkit/fe-shared@main",
-  "updatedAt": "2026-12-19T22:45:28.468Z",
+  "updatedAt": "2026-12-25T06:11:04.636Z",
   "files": {
     "public/shared/sso-bridge.js": "b326e4df88c0560a0282641c3f4d47c3f795e641c2477b276c4f39896667b865",
     "public/shared/icons.svg": "bf0409e2a0cc2d4951648f33fdd84e96755ef0bbdb138a519c719572d1dcdbac",
     "public/shared/auth-extras.js": "69819d637217d767c22efbfad0da964ed118032d74d0d4d1ff7ea77e3deddea3",
     "public/shared/identity.js": "762c05600e720bafdc9943af51b3e6c586a8a1fc9c0ed5cf7dc5dd19b3a8765e",
-    "public/shared/site-header.js": "8b500fb2329862bee0cc82c3a5806ecd385f49966ed5b13283b07e807aef032f",
+    "public/shared/site-header.js": "54d845afe2db02f4d7cd5b845be7d47f41d5d325f73688821c752e853d1e3fa5",
     "public/shared/coins.mjs": "605593ae72e2860a86c1f24c8c79a5186c5ed48fb2b6e88c01d0c95ce44f5c8b",
     "public/shared/tokens.css": "8fc4ae315a03c63e1ba8ff9c106fada5906f45f8d1732e1857be9dc745e33cda",
     "public/shared/ui-kit.css": "b2093a5027458e2c21d96b7e74b1b2afc0ac2c8ca0fc872dff6053bc1d6271ff",
-    "public/shared/README.md": "bbd9bad7a8086f0c2825343d2d3982def280222a8f718dd729249bcffd9a5e56",
-    "public/shared/analytics.js": "7c395059d4cd522b423efdf0cbf0b7120c338cdf3d798f2009953fa8c0d2c8a3",
+    "public/shared/README.md": "c57b5dddfba3214e128693b162f5eab2c5ed8ecb726d65412be708efd64c73da",
+    "public/shared/analytics.js": "f9b739ed348074dcd85adc40bd4d07460bb89001886cf4dd52511ad13a58b09e",
     "public/shared/consent.css": "3b5b08a95b29d9b6062e7fc345a3b1acc7a0ebc729ffd6cb848751dde2ace441",
     "public/shared/invite-card.mjs": "b43b3bfee1d9c9612b3716225efc6f72d2a8ee91bd9e0f6ee358911f9dc63d58"
   }
