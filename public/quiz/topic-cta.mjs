@@ -107,6 +107,82 @@
     }).catch(function () {});
   }
 
+  function bindTryout(btns, fb, seeAll) {
+    var locked = false;
+    btns.forEach(function (b, k) {
+      b.addEventListener('click', function () {
+        if (locked) return;
+        locked = true;
+        var ok = k === Q0[2];
+        btns.forEach(function (x, xi) {
+          x.disabled = true;
+          if (xi === Q0[2]) x.classList.add('is-ok');
+          else if (xi === k) x.classList.add('is-no');
+          else x.classList.add('is-dim');
+        });
+        fb.className = 'qz-try-fb ' + (ok ? 'ok' : 'no');
+        fb.textContent = (ok ? T.ok : T.no + (KEY[Q0[2]] || (Q0[2] + 1)))
+          + (Q0[3] ? ' ' + Q0[3] : '');
+        fb.hidden = false;
+        seeAll.hidden = false;
+      });
+    });
+  }
+
+  function bindActions(ai, friend) {
+    ai.addEventListener('click', function () {
+      lazyTrack('start_duel', { surface: 'topic', mode: 'ai', entry: 'topic_hero_ai', category: cat, slug: slug });
+    });
+    friend.addEventListener('click', function () {
+      lazyTrack('start_duel', { surface: 'topic', mode: 'challenge', entry: 'topic_hero_friend', category: cat, slug: slug });
+      import('/js/challenge-report.mjs?v=1').then(function (m) {
+        if (m && typeof m.createChallengeAndGo === 'function') {
+          m.createChallengeAndGo({ category: cat, lang: lang });
+        } else {
+          location.href = '/play/';
+        }
+      }).catch(function () { location.href = '/play/'; });
+    });
+  }
+
+  function ensureSameCatLink() {
+    var hasCatPage = prefix === ''
+      ? EN_CATS.indexOf(cat) >= 0
+      : FEATURED_CATS.indexOf(cat) >= 0;
+    if (!hasCatPage) return;
+    var cards = document.querySelectorAll('main .qz-actions');
+    var last = cards.length ? cards[cards.length - 1] : null;
+    if (!last) return;
+    var href = prefix + '/quiz/' + encodeURIComponent(cat) + '/';
+    var links = last.querySelectorAll('a');
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].getAttribute('href') === href) return;
+    }
+    var more = el('a', 'qz-btn ghost', T.sameCat + ' →');
+    more.href = href;
+    last.appendChild(more);
+  }
+
+  /* P0-6：构建期已预渲染静态 #qzTopicCta 时只绑定交互、不插 DOM（CLS=0）。
+     无静态节点时保留原动态注入兜底（含未构建源码预览 / 旧测试路径）。 */
+  var existing = document.getElementById('qzTopicCta');
+  if (existing) {
+    if (existing.getAttribute('data-md-bound') === '1') return;
+    existing.setAttribute('data-md-bound', '1');
+    bindTryout(
+      Array.prototype.slice.call(existing.querySelectorAll('.qz-try-opt')),
+      existing.querySelector('.qz-try-fb'),
+      existing.querySelector('.qz-try-all')
+    );
+    bindActions(
+      existing.querySelector('[data-entry="topic_hero_ai"]'),
+      existing.querySelector('[data-entry="topic_hero_friend"]')
+    );
+    ensureSameCatLink();
+    window.MD_TOPIC_CTA = { slug: slug, category: cat, lang: lang };
+    return;
+  }
+
   var box = el('div', 'qz-cta');
   box.id = 'qzTopicCta';
 
@@ -137,26 +213,7 @@
   seeAll.href = '#play';
   seeAll.hidden = true;
   tryout.appendChild(seeAll);
-
-  var locked = false;
-  btns.forEach(function (b, k) {
-    b.addEventListener('click', function () {
-      if (locked) return;
-      locked = true;
-      var ok = k === Q0[2];
-      btns.forEach(function (x, xi) {
-        x.disabled = true;
-        if (xi === Q0[2]) x.classList.add('is-ok');
-        else if (xi === k) x.classList.add('is-no');
-        else x.classList.add('is-dim');
-      });
-      fb.className = 'qz-try-fb ' + (ok ? 'ok' : 'no');
-      fb.textContent = (ok ? T.ok : T.no + (KEY[Q0[2]] || (Q0[2] + 1)))
-        + (Q0[3] ? ' ' + Q0[3] : '');
-      fb.hidden = false;
-      seeAll.hidden = false;
-    });
-  });
+  bindTryout(btns, fb, seeAll);
   box.appendChild(tryout);
 
   /* ── 首屏双入口 ── */
@@ -166,9 +223,6 @@
   ai.dataset.track = 'start_duel';
   ai.dataset.entry = 'topic_hero_ai';
   ai.dataset.mode = 'ai';
-  ai.addEventListener('click', function () {
-    lazyTrack('start_duel', { surface: 'topic', mode: 'ai', entry: 'topic_hero_ai', category: cat, slug: slug });
-  });
   acts.appendChild(ai);
 
   var friend = el('button', 'qz-cta-btn ghost', T.friend);
@@ -176,34 +230,12 @@
   friend.dataset.track = 'start_duel';
   friend.dataset.entry = 'topic_hero_friend';
   friend.dataset.mode = 'challenge';
-  friend.addEventListener('click', function () {
-    lazyTrack('start_duel', { surface: 'topic', mode: 'challenge', entry: 'topic_hero_friend', category: cat, slug: slug });
-    import('/js/challenge-report.mjs?v=1').then(function (m) {
-      if (m && typeof m.createChallengeAndGo === 'function') {
-        m.createChallengeAndGo({ category: cat, lang: lang });
-      } else {
-        location.href = '/play/';
-      }
-    }).catch(function () { location.href = '/play/'; });
-  });
   acts.appendChild(friend);
   box.appendChild(acts);
+  bindActions(ai, friend);
 
   h1.parentNode.insertBefore(box, h1.nextSibling);
-
-  /* ── 底部「同分类擂台」（仅当确定存在对应分类页时插入，避免 404） ── */
-  var hasCatPage = prefix === ''
-    ? EN_CATS.indexOf(cat) >= 0
-    : FEATURED_CATS.indexOf(cat) >= 0;
-  if (hasCatPage) {
-    var cards = document.querySelectorAll('main .qz-actions');
-    var last = cards.length ? cards[cards.length - 1] : null;
-    if (last) {
-      var more = el('a', 'qz-btn ghost', T.sameCat + ' →');
-      more.href = prefix + '/quiz/' + encodeURIComponent(cat) + '/';
-      last.appendChild(more);
-    }
-  }
+  ensureSameCatLink();
 
   window.MD_TOPIC_CTA = { slug: slug, category: cat, lang: lang };
 })();
