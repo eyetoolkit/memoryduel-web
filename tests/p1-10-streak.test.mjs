@@ -12,45 +12,59 @@ const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const T = read('public/train.html');
 const LANGS = ['en', 'zh', 'ja', 'de', 'fr', 'es'];
 
-test('P1-10 前端连击档位与服务端严格同值', () => {
-  assert.match(T, /var STREAK_MULT = \[1, 1, 1\.2, 1\.5\]/,
-    'STREAK_MULT 必须是 [1,1,1.2,1.5]，与 lib/duel-tiers.js 对齐');
-  assert.match(T, /var STREAK_FIRE_AT = 3/);
-  assert.match(T, /function streakMult\(n\)[\s\S]{0,240}return STREAK_MULT\[Math\.min\(Math\.floor\(n\), STREAK_MULT\.length - 1\)\]/,
-    'streakMult 必须在 ≥3 时封顶');
-  assert.match(T, /function streakStep\(prev, correct\)[\s\S]{0,260}if \(!correct\) return \{ streak: 0, mult: 1 \};/,
-    '答错必须清零');
+import { STREAK_MULT, STREAK_FIRE_AT, streakMult, streakStep, scoreAt, computePracticeResult } from '../src/train/score.ts';
+import { revealHeadFor } from '../src/train/render.ts';
+
+test('P1-10 前端连击档位与服务端严格同值（纯函数行为）', () => {
+  assert.deepEqual(STREAK_MULT, [1, 1, 1.2, 1.5]);
+  assert.equal(STREAK_FIRE_AT, 3);
+  assert.deepEqual([streakMult(0), streakMult(1), streakMult(2), streakMult(3), streakMult(99)], [1, 1, 1.2, 1.5, 1.5]);
+  assert.deepEqual(streakStep(2, false), { streak: 0, mult: 1 }, '答错必须清零');
+  assert.deepEqual(streakStep(1, true), { streak: 2, mult: 1.2 });
+  assert.deepEqual(streakStep(2, true), { streak: 3, mult: 1.5 });
 });
 
-test('P1-10 scoreAt 把连击倍率与末题倍率相乘', () => {
-  assert.match(T, /var roundM = n > 1 && round === n - 1 \? FINAL_MULT : 1;/);
-  assert.match(T, /return Math\.round\(base \* roundM \* streakMult\(streakBefore\)\);/,
-    '末题与连击必须相乘而非相加');
+test('P1-10 scoreAt 把连击倍率与末题倍率相乘，computePracticeResult 同口径', () => {
+  assert.equal(scoreAt(false, 100, 9, 10, 5), 0);
+  assert.equal(scoreAt(true, 0, 0, 10, 0), 15);
+  assert.equal(scoreAt(true, 0, 9, 10, 0), 30, '末题 ×2');
+  assert.equal(scoreAt(true, 0, 9, 10, 3), 45, '末题 ×2 与连击 ×1.5 相乘 = ×3');
+  const qs = Array.from({ length: 10 }, (_, i) => ({ q: 'Q' + i, options: ['A', 'B'], ans: 0 }));
+  const bot = qs.map(() => ({ thinkMs: 1000, option: 1, gained: 0 }));
+  const answers = qs.map((_, i) => ({ option: i < 9 ? 0 : 1, ms: 500 }));
+  const r = computePracticeResult(qs, bot, answers);
+  assert.equal(r.perQuestion.length, 10);
+  assert.equal(r.perQuestion[2].streak, 3);
+  assert.equal(r.perQuestion[2].streakMult, 1.5);
+  assert.equal(r.perQuestion[8].totalMult, 1.5);
+  assert.equal(r.perQuestion[9].correct, false);
+  assert.equal(r.rating, null);
+  assert.equal(r.coinsEarned, 0);
 });
 
-test('P1-10 三条降级路径都接入连击', () => {
-  // revealLocal
-  assert.match(T, /var before = localStreakBefore\(B\.answers, round\);/);
-  assert.match(T, /streak: step\.streak, streakMult: step\.mult, totalMult: roundM \* step\.mult/);
-  // localPracticeResult
-  assert.match(T, /var before = youStreak;\s*var step = streakStep\(before, correct\);/);
-  // startPracticeBattle 的 bot
-  assert.match(T, /var before = botStreak;\s*var step = streakStep\(before, correct\);\s*botStreak = step\.streak;/);
-  assert.match(T, /streak: step\.streak, gained: gained \};/, 'bot 节奏要带 streak 供结算展示');
+test('P1-10 三条降级路径都接入连击（src/train 接线契约）', () => {
+  const aiSrc = read('src/train/ai.ts');
+  const scoreSrc = read('src/train/score.ts');
+  assert.match(aiSrc, /const before = localStreakBefore\(B\.questions, B\.answers, round\);/);
+  assert.match(aiSrc, /streak: step\.streak, streakMult: step\.mult, totalMult: roundM \* step\.mult/);
+  assert.match(scoreSrc, /const before = youStreak;[\s\S]{0,80}?streakStep\(before, correct\)/);
+  assert.match(aiSrc, /const before = botStreak;[\s\S]{0,80}?botStreak = step\.streak;/);
+  assert.match(aiSrc, /streak: step\.streak, gained }/, 'bot 节奏要带 streak 供结算展示');
 });
 
 test('P1-10 揭晓显示连击标记并在连对 3 题时飘火', () => {
-  assert.match(T, /var fire = sm > 1 \? ' <i class="ex-streak">🔥 ×' \+ sm \+ '<\/i>' : '';/);
-  assert.match(T, /if \(r\.correct && stk >= STREAK_FIRE_AT\) showStreakToast\(stk\);/);
-  assert.match(T, /function showStreakToast\(n\)[\s\S]{0,700}setTimeout\(function \(\) \{[\s\S]{0,120}\}, 1400\);/,
-    '飘火节点必须自毁，不能堆在 DOM 里');
+  const head = revealHeadFor({ correct: true, yourOption: 0, mult: 1, streakMult: 1.5, yourGained: 10 }, ['A', 'B', 'C', 'D']);
+  assert.ok(head.includes('ex-streak') && head.includes('🔥 ×1.5'));
+  const aiSrc = read('src/train/ai.ts');
+  assert.match(aiSrc, /if \(r\.correct && stk >= STREAK_FIRE_AT\) showStreakToast\(stk\);/);
+  const renderSrc = read('src/train/render.ts');
+  assert.match(renderSrc, /export function showStreakToast\(n: number\)[\s\S]{0,900}?setTimeout\(\(\) => \{[\s\S]{0,150}?\}, 1400\);/, '飘火节点必须自毁');
 });
 
 test('P1-10 飘火 i18n 使用 t() 正确的第 4 参兜底', () => {
-  assert.match(T, /window\.t\('duel\.streak_toast', \{ n: n \}, undefined, fallback\)/,
-    '第 2 参是插值变量、第 4 参才是兜底，别再踩 T(key,fallback) 的坑');
-  assert.ok(T.includes('.replace(/\\{n\\}/g, String(n))'),
-    '兜底文案里的 {n} 要能被替换');
+  const renderSrc = read('src/train/render.ts');
+  assert.match(renderSrc, /\.t\('duel\.streak_toast', \{ n: n \}, undefined, fallback\)/);
+  assert.ok(renderSrc.includes('.replace(/\\{n\\}/g, String(n))'));
 });
 
 test('P1-10 CSS 含连击标记与飘火动画', () => {

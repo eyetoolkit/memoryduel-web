@@ -10,10 +10,12 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { JSDOM, VirtualConsole } from 'jsdom';
 import * as M from '../public/js/duel-result.mjs';
+import { loadTrainBundle, trainHtmlWithoutScripts } from './helpers/train-bundle.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const HTML = read('public/train.html');
+const BUNDLE = loadTrainBundle();
 const HEADERS = read('public/_headers');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -23,15 +25,8 @@ async function until(fn, ms = 8000, step = 10) {
   return false;
 }
 
-function mainInlineScript(html) {
-  const blocks = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
-  return blocks.filter((s) => s.includes('function renderResult(') && s.includes('function bootBattle(')).join('\n');
-}
-
 function stripToMainScript(html) {
-  const main = mainInlineScript(html);
-  assert.ok(main, 'train.html 应含主对战 inline script');
-  return html.replace(/<script(?:\s[^>]*)?>[\s\S]*?<\/script>/g, '') + `<script>${main}</script>`;
+  return trainHtmlWithoutScripts(html);
 }
 
 test('P0-4 _headers CSP：全部 CSP（含 embed 覆盖块）带 script-src-attr none，防 clickjacking 指令不变', () => {
@@ -52,9 +47,11 @@ test('P0-4 _headers CSP：全部 CSP（含 embed 覆盖块）带 script-src-attr
 
 test('P0-4 静态契约：内联事件属性与 javascript: 协议清零，选项渲染统一 escHtml', () => {
   assert.equal(HTML.includes('onclick='), false, 'train.html 不得含 onclick=');
-  const main = mainInlineScript(HTML);
-  assert.ok(main.includes("'<span>' + escHtml(options[i]) + '</span>'"), '本地练习选项必须 escHtml');
-  assert.ok(main.includes('escHtml(options[i]) + \'</span></button>\''), '在线选项必须 escHtml');
+  const renderTs = read('src/train/render.ts');
+  assert.ok(renderTs.includes('escHtml(options[i])'), '共享选项模板必须 escHtml');
+  assert.ok(read('src/train/ai.ts').includes('renderOptionsHtml(options)'), '本地练习选项必须走 renderOptionsHtml');
+  assert.ok(read('src/train/online.ts').includes('renderOptionsHtml(options)'), '在线选项必须走同一 renderOptionsHtml');
+  assert.equal(BUNDLE.code.includes('onclick='), false, 'bundle 不得输出 onclick 属性');
   assert.ok(HTML.includes('dictVersion:94,'), 'dictVersion 保持 94');
 
   for (const f of ['public/js/sidebar.js', 'public/css/js/sidebar.js', 'public/404.html']) {
@@ -102,7 +99,7 @@ test('P0-4 jsdom 本地练习 XSS：恶意选项纯文本显示不执行，10 �
   const vc = new VirtualConsole();
   vc.on('jsdomError', (e) => errors.push(e.message));
   const dom = new JSDOM(html, {
-    runScripts: 'dangerously', pretendToBeVisual: true,
+    runScripts: 'outside-only', pretendToBeVisual: true,
     url: 'https://www.memoryduel.com/train.html?mode=ai&cat=science&lang=zh',
     virtualConsole: vc,
     beforeParse(window) {
@@ -128,6 +125,7 @@ test('P0-4 jsdom 本地练习 XSS：恶意选项纯文本显示不执行，10 �
   const doc = window.document;
   const $ = (id) => doc.getElementById(id);
   try {
+    window.eval(BUNDLE.code);
     assert.ok(await until(() => $('battleOptions') && $('battleOptions').querySelectorAll('.battle-opt').length === 4), '本地练习降级成功并渲染首题选项');
     for (let round = 0; round < 10; round++) {
       assert.ok(await until(() => {

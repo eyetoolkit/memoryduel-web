@@ -48,7 +48,7 @@ test('G0-2：train.html 全部内联脚本语法有效', () => {
 });
 
 test('G0-2：作答队列 localStorage 持久化、timeout 占位上报、优先级与幂等确认', () => {
-  const html = read('public/train.html');
+  const html = read('src/train/online.ts');
   assert.ok(html.includes("'md_room_ans_queue_v1'"), '缺少 localStorage 队列 key');
   assert.ok(html.includes('timeout: true'), 'onOnlineTimeout 未上报 timeout:true');
 
@@ -73,7 +73,7 @@ test('G0-2：作答队列 localStorage 持久化、timeout 占位上报、优先
 });
 
 test('G0-2：Next 只切本地题面；finish 先补交队列；expired 与结算失败不伪造胜负', () => {
-  const html = read('public/train.html');
+  const html = read('src/train/online.ts');
   const nextFn = extractFn(html, 'showOnlineNext');
   assert.ok(!nextFn.includes('removeOnlineItem') && !nextFn.includes('clearRoomQueue'), 'Next 不应丢弃未确认队列');
 
@@ -95,10 +95,10 @@ test('G0-2：Next 只切本地题面；finish 先补交队列；expired 与结�
 });
 
 test('G0-3：AI 标题与结算副标题兜底为练习局，不再承诺 rating/金币', () => {
-  const html = read('public/train.html');
-  assert.ok(html.includes("T('duel.ranked_title','AI Duel · Practice')"), 'AI 标题兜底仍非练习局');
+  const html = read('src/train/ai.ts');
+  assert.ok(/T\('duel\.ranked_title',\s*'AI Duel · Practice'\)/.test(html), 'AI 标题兜底仍非练习局');
   assert.ok(!html.includes("'Ranked AI Duel'"), '仍残留 Ranked AI Duel 兜底');
-  assert.ok(html.includes("T('duel.settling_sub','Saving practice result (no rating or coins).')"), '结算副标题仍承诺 rating/coins');
+  assert.ok(/T\('duel\.settling_sub',\s*'Saving practice result \(no rating or coins\)\.'\)/.test(html), '结算副标题仍承诺 rating/coins');
 });
 
 test('G0-3：大厅 HTML/TS、/play/、/how-to-play/ 无 +8/+15/+25 rating 与 10+5 旧计分残留', () => {

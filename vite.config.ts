@@ -53,6 +53,7 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     emptyOutDir: true,
+    manifest: true,
     rollupOptions: {
       input: {
         main: resolve(here, 'index.html'),
@@ -60,6 +61,14 @@ export default defineConfig({
         // 知识对决大厅：当前唯一主推的落地页（选分类 + 四模式，全部真实可用）。
         // ⚠️ key 即产物名：knowledgeLobby → assets/knowledgeLobby-<hash>.js
         knowledgeLobby: resolve(here, 'games/knowledge-duel/lobby/index.html'),
+        // P1-1：train 引擎模块化入口（独立目录 + 内容 hash，供 /assets/train/* immutable 缓存）
+        trainEngine: resolve(here, 'src/train/main.ts'),
+      },
+      output: {
+        entryFileNames: (chunkInfo) => {
+          if (chunkInfo.name === 'trainEngine') return 'assets/train/train-[hash].js';
+          return 'assets/[name]-[hash].js';
+        },
       },
     },
   },

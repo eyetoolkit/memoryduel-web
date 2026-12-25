@@ -70,9 +70,11 @@ test('P0-5 源码契约：运行时对外链接统一 /train，不再产出 /tra
     assert.ok(!read(f).includes('/train.html'), `${f} 不应再含 /train.html`);
   }
   const train = read('public/train.html');
-  assert.ok(!train.includes('/train.html?'), 'train.html 内部分享/房链不应再含 /train.html?');
-  assert.ok(train.includes("location.origin + '/train?cat='"));
-  assert.ok(train.includes("url: location.origin + '/train?room='"));
+  const trainTs = ['src/train/result.ts', 'src/train/online.ts'].map(read).join('\n');
+  assert.ok(!train.includes('/train.html?') && !trainTs.includes('/train.html?'), 'train 内部分享/房链不应再含 /train.html?');
+  assert.ok(read('src/train/result.ts').includes("location.origin + '/train?cat='"));
+  assert.ok(read('src/train/online.ts').includes("url: location.origin + '/train?room='"));
+  assert.ok(trainTs.includes('/train?room='), 'P1-1 房链保留 /train?room=');
   assert.ok(train.includes('dictVersion:94,'), 'dictVersion 保持 94');
 });
 
