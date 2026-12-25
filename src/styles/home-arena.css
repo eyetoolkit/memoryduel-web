@@ -228,6 +228,7 @@ html[data-theme="dark"] body.home-arena .ar-footer{background:var(--md-surface)}
 html[data-theme="dark"] body.home-arena .ar-final{background:var(--md-surface)}
 /* 对战卡是产品界面截图，白卡在暗底保持不变（与两站深色封面卡同样处理） */
 html[data-theme="dark"] body.home-arena .ar-duel{background:#FFFFFF}
+html[data-theme="dark"] body.home-arena .ar-step-n{color:#A5B4FC}
 
 /* ── RESPONSIVE ── */
 @media(max-width:1000px){
