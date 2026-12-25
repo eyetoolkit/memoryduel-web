@@ -853,7 +853,8 @@
     "quiz_empty_suffix": "El banco está vacío. Elige otra categoría.",
     "submit_failed": "Error al enviar: ",
     "timeout_no_score": "¡Tiempo! Esta pregunta no suma.",
-    "quiz_empty_inline": "El banco está vacío. Elige otra categoría."
+    "quiz_empty_inline": "El banco está vacío. Elige otra categoría.",
+    "load_failed": "No se pudieron cargar las preguntas. Actualiza la página e inténtalo de nuevo."
   },
   "lobby": {
     "invalid_room_code": "Código de sala no válido (6 caracteres mayúsculas o dígitos).",

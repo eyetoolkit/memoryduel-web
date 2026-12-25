@@ -853,7 +853,8 @@
     "quiz_empty_suffix": "题库为空，请选择其他分类。",
     "submit_failed": "提交失败：",
     "timeout_no_score": "超时！本题不得分。",
-    "quiz_empty_inline": "题库为空，请选择其他分类。"
+    "quiz_empty_inline": "题库为空，请选择其他分类。",
+    "load_failed": "题库加载失败，请刷新页面后重试。"
   },
   "lobby": {
     "invalid_room_code": "房间码无效（应为 6 位大写字母或数字）。",
