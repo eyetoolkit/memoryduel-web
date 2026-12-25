@@ -212,9 +212,33 @@
   .battle-hint:disabled{opacity:.45; cursor:default}
   .battle-result .res-meta{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin:12px 0}
   .battle-result .res-chip{background:var(--indigo-soft); color:var(--indigo-deep); border-radius:999px; padding:6px 12px; font-size:13px; font-weight:700}
-  .battle-result .res-review{text-align:left; margin:18px auto 0; max-width:620px; max-height:240px; overflow:auto; font-size:13px}
-  .battle-result .res-review summary{cursor:pointer; color:var(--indigo-deep); font-weight:700}
-  .battle-result .res-review li{padding:6px 0; border-bottom:1px solid var(--line); color:var(--mute)}
+  /* P0-2：完局复盘四要素（题干 / 你的答案 / 正确答案 / 解析），默认展开 */
+  .battle-result .res-review{text-align:left; margin:18px auto 0; max-width:680px; max-height:440px; overflow:auto; font-size:13px}
+  .battle-result .res-review summary{cursor:pointer; color:var(--indigo-deep); font-weight:700; padding:4px 0}
+  .battle-result .rv-list{list-style:none; margin:8px 0 0; padding:0}
+  .battle-result .rv-item{padding:11px 12px; border:1px solid var(--line); border-radius:12px; margin-bottom:9px; color:var(--ink); background:var(--card)}
+  .battle-result .rv-head{display:flex; align-items:center; flex-wrap:wrap; gap:6px; font-size:12px; color:var(--mute); margin-bottom:6px}
+  .battle-result .rv-no{font-family:var(--mono); font-weight:700}
+  .battle-result .rv-badge{font-weight:700; padding:1px 7px; border-radius:999px}
+  .battle-result .rv-badge.ok{color:var(--green); background:rgba(34,197,94,.12)}
+  .battle-result .rv-badge.bad{color:var(--red); background:rgba(220,38,38,.10)}
+  .battle-result .rv-pts{margin-left:auto}
+  .battle-result .rv-q{font-weight:700; line-height:1.45; margin-bottom:6px; color:var(--ink)}
+  .battle-result .rv-row{font-size:12.5px; line-height:1.5; color:var(--mute); word-break:break-word}
+  .battle-result .rv-row b{font-weight:700; color:var(--ink)}
+  .battle-result .rv-row.is-bad b{color:var(--red)}
+  .battle-result .rv-row.rv-ans b{color:var(--green)}
+  .battle-result .rv-ex{margin-top:6px; padding-top:6px; border-top:1px dashed var(--line); font-size:12.5px; line-height:1.6; color:var(--mute)}
+  .battle-result .res-share-note{margin:8px auto 0; max-width:680px; font-size:12.5px; color:var(--indigo-deep); text-align:center; min-height:18px}
+
+  /* P0-2：战绩卡预览弹窗（复用 /shared/share-card.js） */
+  .battle-result [hidden]{display:none!important}
+  .res-card-modal{position:fixed; inset:0; z-index:120; display:flex; align-items:center; justify-content:center; padding:16px}
+  .res-card-modal[hidden]{display:none}
+  .res-card-modal .rcm-backdrop{position:absolute; inset:0; background:rgba(15,23,42,.68)}
+  .res-card-modal .rcm-box{position:relative; z-index:1; background:var(--card); color:var(--ink); border-radius:16px; padding:18px; max-width:640px; width:100%; box-shadow:var(--md-shadow-card)}
+  .res-card-modal .rcm-img{display:block; width:100%; height:auto; border-radius:10px; border:1px solid var(--line)}
+  .res-card-modal .rcm-actions{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:14px}
 
   /* 解释 / 思考 / 操作 */
   .battle-explain{margin-top:14px; padding:12px 14px; background:var(--indigo-soft); border-radius:12px; font-size:13px; color:var(--mute); line-height:1.5; display:none}
@@ -392,7 +416,7 @@
       </div>
       <div class="battle-question" id="battleQuestion"><span data-i18n="train.loading">Loading…</span></div>
       <div class="battle-options" id="battleOptions"></div>
-      <div class="battle-explain" id="battleExplain"></div>
+      <div class="battle-explain" id="battleExplain" role="status" aria-live="polite"></div>
       <div class="battle-bot-thinking" id="battleBotThinking" style="display:none" data-i18n="train.bot_thinking">🤖 Bot is thinking…</div>
       <div class="battle-actions" id="battleActions"></div>
     </div>
@@ -409,6 +433,7 @@
      module 天然 defer，本页内联引擎只在结算时才读 window.CategoryTiers，
      时序上永远够；被拦/离线时 flushTiers() 直接静默跳过，不影响结算。 -->
 <script type="module" src="/js/category-tiers.mjs?v=1"></script>
+<script type="module" src="/js/duel-result.mjs?v=1"></script>
 
 <!-- Battle Engine: real AI / Online duel game logic -->
   <script>
@@ -612,6 +637,9 @@
           '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">Back to Lobby</button>' +
         '</div>';
     }
+
+    /* P0-2：客户端重开前恢复 #battleCard 初始内部 DOM（结算 innerHTML 会销毁选项/计分节点） */
+    var BATTLE_CARD_INITIAL_HTML = (document.getElementById('battleCard') || {}).innerHTML || '';
 
     /* ===== Battle State ===== */
     var B = {
@@ -889,6 +917,7 @@
          本地练习降级（revealLocal → paintReveal）都汇到这，
          所以段位只需挂这一处，不必在每个调用点各写一遍。 */
       markTier(r && r.round, r && r.correct);
+      if (r && typeof r.round === 'number') B.revealCache[r.round] = r;   // P0-2：本地练习也缓存，复盘直接读
       var btns = document.querySelectorAll('.battle-opt');
       var ci = Number(r.correctOption);
       var yi = Number(r.yourOption);
@@ -915,8 +944,13 @@
                escHtml(String((B.questions[r.round] &&
                  (B.questions[r.round].options || [])[ci]) || ''));
       } else {
+        /* P0-2：答错也直接展示正确答案文本（aria-live 同步播报给读屏），解析进复盘四要素 */
+        var wOpts = (B.questions[r.round] && B.questions[r.round].options) || [];
+        var wAns = (ci >= 0 && wOpts[ci] != null) ? String(wOpts[ci]) : '';
         head = '<b class="ex-bad">✕ ' +
-               T('duel.wrong', zhOnly('答错', 'Not quite')) + '</b>';
+               T('duel.wrong', zhOnly('答错', 'Not quite')) + '</b>' +
+               (wAns ? ' · ' + T('duel.answer_was', zhOnly('正确答案是', 'The answer was')) +
+                 ' <b>' + escHtml(wAns) + '</b>' : '');
       }
       var ex = document.getElementById('battleExplain');
       ex.innerHTML = head + (r.explain
@@ -1089,16 +1123,6 @@
         if (r.tier) chips += '<span class="res-chip">' + escHtml(String(r.tier)) + '</span>';
         if (r.coinsEarned) chips += '<span class="res-chip">+' + r.coinsEarned + ' ' + T('duel.coins','coins') + '</span>';
       }
-      var review = '<details class="res-review"><summary>' + T('duel.review','Review all questions') + '</summary><ul>' +
-        (r.perQuestion || []).map(function (p) {
-          return '<li>#' + (p.round + 1) +
-            ((Number(p.mult) || 1) > 1 ? ' <b class="ex-x2">×' + p.mult + '</b>' : '') +
-            ((Number(p.streakMult) || 1) > 1
-              ? ' <b class="ex-streak">🔥 ×' + p.streakMult + '</b>' : '') + ' · ' +
-            (p.correct ? '✅ ' + T('duel.correct','Correct') : '❌ ' + T('duel.wrong','Wrong')) +
-            ' · ' + T('duel.your_score','You') + ' +' + p.yourGained +
-            ' / ' + T('duel.bot_score','AI') + ' +' + p.botGained + '</li>';
-        }).join('') + '</ul></details>';
       var youVal = r.youScore, botVal = r.botScore;
       document.getElementById('battleCard').innerHTML =
         '<div class="battle-result ' + outcome + '">' +
@@ -1107,12 +1131,290 @@
           '<p>' + T('duel.score_note', zhOnly('答对 5~15 分（越快越高），第 10 题双倍。',
             'Correct = 5–15 pts by speed · final question ×2.')) + '</p>' +
           '<div class="res-meta">' + chips + '</div>' +
-          review +
-          '<div class="battle-actions">' +
-            '<button class="btn" onclick="location.reload()">🔁 ' + T('train.battle_retry','Play again') + '</button>' +
-            '<button class="btn ghost" onclick="location.href=\'' + homeUrl() + '\'">← ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
-          '</div>' +
+          '<div id="resReviewSlot"></div>' +
+          '<div class="battle-actions">' + buildResultActionsHtml(true) + '</div>' +
+          '<p class="res-share-note" id="resShareNote" role="status" aria-live="polite"></p>' +
         '</div>';
+      bindResultActions({
+        ai: true, questions: B.questions, revealCache: B.revealCache,
+        perQuestion: r.perQuestion || null, answers: B.answers,
+        youScore: Number(youVal) || 0, botScore: Number(botVal) || 0,
+        category: cat || 'general', totalRounds: B.questions.length,
+      });
+    }
+
+    /* ═══════════ P0-2：完局复盘与分享回流组件（AI 与在线结算共用） ═══════════
+       数据源全部来自本局内存（B.revealCache / perQuestion / OL.reviewCache），
+       不额外请求 reveal/result；PNG 卡片复用 /shared/share-card.js（按需加载）。 */
+    var duelResultModP = null;
+    function loadDuelResultMod() {
+      if (window.MDDuelResult) return Promise.resolve(window.MDDuelResult);
+      if (!duelResultModP) {
+        duelResultModP = import('/js/duel-result.mjs?v=1').then(function (m) {
+          return window.MDDuelResult || m;
+        }).catch(function (e) { duelResultModP = null; throw e; });
+      }
+      return duelResultModP;
+    }
+
+    var shareCardJsP = null;
+    function loadShareCardJs() {
+      if (window.ShareCard) return Promise.resolve(window.ShareCard);
+      if (!shareCardJsP) {
+        shareCardJsP = new Promise(function (resolve, reject) {
+          var s = document.createElement('script');
+          s.src = '/shared/share-card.js?v=1';
+          s.async = true;
+          s.onload = function () {
+            if (window.ShareCard) resolve(window.ShareCard);
+            else { shareCardJsP = null; reject(new Error('sharecard unavailable')); }
+          };
+          s.onerror = function () { shareCardJsP = null; reject(new Error('sharecard load failed')); };
+          document.head.appendChild(s);
+        });
+      }
+      return shareCardJsP;
+    }
+
+    function reviewLabels() {
+      return {
+        review: T('duel.review', 'Review all questions'),
+        correct: T('duel.correct', 'Correct'),
+        wrong: T('duel.wrong', 'Wrong'),
+        yourAnswer: T('daily.your_answer', 'Your pick'),
+        rightAnswer: T('daily.right_answer', 'Correct answer'),
+        noAnswer: T('daily.no_answer', 'No answer'),
+        youScore: T('duel.your_score', 'You'),
+        botScore: T('duel.bot_score', 'AI'),
+      };
+    }
+
+    function shareUrlFor(category) {
+      return location.origin + '/train.html?cat=' + encodeURIComponent(category || cat || 'general') +
+        '&lang=' + encodeURIComponent(getLang()) + '&ref=share';
+    }
+
+    function setResultNote(text) {
+      var n = document.getElementById('resShareNote');
+      if (n) n.textContent = text || '';
+    }
+
+    function flashBtnLabel(btn, tempText) {
+      if (!btn) return;
+      var orig = btn.textContent;
+      btn.textContent = tempText;
+      setTimeout(function () { btn.textContent = orig; }, 1800);
+    }
+
+    function legacyCopyText(text, onOk) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      if (ta.parentNode) ta.parentNode.removeChild(ta);
+      if (ok) { onOk(); return; }
+      try { window.prompt(T('daily.share_copy_prompt', 'Copy your result:'), text); } catch (e) {}
+      setResultNote(T('duel.copy_manual', 'Select and copy'));
+    }
+
+    function copyResultText(text, onOk) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(onOk, function () { legacyCopyText(text, onOk); });
+      } else {
+        legacyCopyText(text, onOk);
+      }
+    }
+
+    function buildResultShareModel(opts, m) {
+      var items = m.buildReviewItems(opts);
+      var cells = items.map(function (it) { return !!it.correct; }).slice(0, 10);
+      var total = cells.length || (Number(opts.totalRounds) || 10);
+      var correctCount = cells.filter(Boolean).length;
+      var url = shareUrlFor(opts.category);
+      var cta = T('bd.share_card_cta', 'Can you beat my score?');
+      var text = m.buildShareText({
+        correctCount: correctCount, total: total,
+        youScore: opts.youScore, botScore: opts.botScore,
+        cells: cells, url: url, ctaLabel: cta,
+      });
+      var scoreLine = T('bd.score', '{n} / {total} correct')
+        .replace('{n}', String(correctCount)).replace('{total}', String(total));
+      var card = m.buildShareCard({
+        youScore: opts.youScore, botScore: opts.botScore,
+        cells: cells, scoreLine: scoreLine,
+        subtitle: opts.ai ? T('train.ai_battle', 'AI Battle') : ('Room ' + (OL.code || '')),
+        ctaLabel: cta,
+        cardUrl: 'www.memoryduel.com/train.html?cat=' + encodeURIComponent(opts.category || 'general'),
+      });
+      return { text: text, url: url, card: card };
+    }
+
+    function doShareResultText(opts, btn) {
+      loadDuelResultMod().then(function (m) {
+        var model = buildResultShareModel(opts, m);
+        var onCopied = function () {
+          setResultNote('✓ ' + T('daily.share_done', 'Copied'));
+          flashBtnLabel(btn, '✓ ' + T('daily.share_done', 'Copied'));
+          if (typeof window.MD_FUNNEL_TRACK === 'function') window.MD_FUNNEL_TRACK('share', { surface: 'train', type: 'text' });
+        };
+        if (navigator.share) {
+          navigator.share({ text: model.text }).then(function () {
+            if (typeof window.MD_FUNNEL_TRACK === 'function') window.MD_FUNNEL_TRACK('share', { surface: 'train', type: 'text' });
+          }).catch(function (err) {
+            if (err && err.name === 'AbortError') return;
+            copyResultText(model.text, onCopied);
+          });
+          return;
+        }
+        copyResultText(model.text, onCopied);
+      }).catch(function () { setResultNote(T('bd.share_copy_failed', 'Copy failed — please copy manually.')); });
+    }
+
+    function closeResultCardModal() {
+      var modal = document.getElementById('resCardModal');
+      if (modal) modal.hidden = true;
+    }
+
+    function openResultCardModal(canvas, sc) {
+      var modal = document.getElementById('resCardModal');
+      if (!modal) {
+        modal = document.createElement('div');
+        modal.id = 'resCardModal';
+        modal.className = 'res-card-modal';
+        modal.setAttribute('role', 'dialog');
+        modal.setAttribute('aria-modal', 'true');
+        modal.innerHTML =
+          '<div class="rcm-backdrop" data-rcm-close="1"></div>' +
+          '<div class="rcm-box">' +
+            '<img class="rcm-img" id="rcmImg" alt="' + escHtml(T('dc.share_alt', 'Score card preview')) + '">' +
+            '<div class="rcm-actions">' +
+              '<button type="button" class="btn" id="rcmDownload">⬇ ' + escHtml(T('dc.share_download', 'Download image')) + '</button>' +
+              '<button type="button" class="btn ghost" id="rcmClose">' + escHtml(T('md.share_close', 'Close')) + '</button>' +
+            '</div>' +
+          '</div>';
+        document.body.appendChild(modal);
+        modal.addEventListener('click', function (e) {
+          if (e.target && e.target.getAttribute('data-rcm-close')) { closeResultCardModal(); return; }
+          if (e.target && e.target.id === 'rcmClose') { closeResultCardModal(); return; }
+          if (e.target && e.target.id === 'rcmDownload' && modal.__canvas && modal.__sc) {
+            modal.__sc.downloadCard(modal.__canvas, 'memoryduel-duel-card.png', 'memory');
+            setResultNote(T('bd.share_card_saved', 'Result card saved!'));
+            flashBtnLabel(e.target.closest('button'), '✓ ' + T('bd.share_card_saved', 'Result card saved!'));
+          }
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && modal && !modal.hidden) closeResultCardModal();
+        });
+      }
+      modal.__canvas = canvas;
+      modal.__sc = sc;
+      var img = document.getElementById('rcmImg');
+      if (img) img.src = sc.toDataURL ? sc.toDataURL(canvas) : canvas.toDataURL('image/png');
+      modal.hidden = false;
+      var dl = document.getElementById('rcmDownload');
+      if (dl && dl.focus) { try { dl.focus(); } catch (e) {} }
+    }
+
+    function doShareResultCard(opts, btn) {
+      Promise.all([loadDuelResultMod(), loadShareCardJs()]).then(function (rs) {
+        var m = rs[0], sc = rs[1];
+        var model = buildResultShareModel(opts, m);
+        var cv = document.createElement('canvas');
+        sc.renderCard(cv, model.card, 'memory');
+        openResultCardModal(cv, sc);
+        if (typeof window.MD_FUNNEL_TRACK === 'function') window.MD_FUNNEL_TRACK('share', { surface: 'train', type: 'card' });
+      }).catch(function () {
+        /* 卡片引擎加载/渲染失败时降级为文字分享，保证回流不中断 */
+        doShareResultText(opts, btn);
+      });
+    }
+
+    /* 动态加载 challenge-report.mjs：按钮绝不加 data-challenge-create，
+       否则模块顶层会再绑一次 click，一次点击发出两张战书。 */
+    function doCreateChallenge(category, btn, isRecall) {
+      if (!btn || btn.disabled) return;
+      var orig = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = T('challenge.loading', 'Loading…');
+      import('/js/challenge-report.mjs?v=1').then(function (m) {
+        var ch = window.MD_CHALLENGE || (m && m.MD_CHALLENGE);
+        if (!ch || typeof ch.createChallengeAndGo !== 'function') throw new Error('challenge api missing');
+        return ch.createChallengeAndGo(isRecall
+          ? { mode: 'recall', category: 'general', lang: getLang() }
+          : { category: category || 'general', lang: getLang() });
+      }).then(function (id) {
+        /* 成功已跳 /r/<id>；返回 null（失败/开关关闭）时恢复按钮可点 */
+        if (!id) { btn.disabled = false; btn.textContent = orig; }
+      }).catch(function () {
+        btn.disabled = false;
+        btn.textContent = orig;
+        setResultNote(T('challenge.net_err', 'Network error, please retry'));
+      });
+    }
+
+    function buildResultActionsHtml(isAi) {
+      return (isAi
+        ? '<button type="button" class="btn" id="resPlayAgain">🔁 ' + escHtml(T('train.battle_retry', 'Play again')) + '</button>'
+        : '') +
+        '<button type="button" class="btn ghost" id="resShareText">📣 ' + escHtml(T('daily.share', 'Share result')) + '</button>' +
+        '<button type="button" class="btn ghost" id="resShareCard">🖼️ ' + escHtml(T('bd.share_card', 'Save result card')) + '</button>' +
+        '<button type="button" class="btn ghost" id="resChallenge">⚔️ ' + escHtml(T('challenge.create', 'Send a challenge')) + '</button>' +
+        '<button type="button" class="btn ghost" id="resRecall" hidden>🧠 ' + escHtml(T('challenge.rc_chip', 'Recall Duel')) + '</button>' +
+        '<button type="button" class="btn ghost" data-res-home="1">← ' + escHtml(T('battle.back_lobby', 'Back to Lobby')) + '</button>';
+    }
+
+    function restartAiBattle() {
+      if (B.timer) { clearInterval(B.timer); B.timer = null; }
+      if (B.botThinkTimer) { clearTimeout(B.botThinkTimer); B.botThinkTimer = null; }
+      B.answers = []; B.revealCache = {}; B.revealPending = null;
+      B.submitting = false; B.answered = false; B.botAnswered = false; B.advanceScheduled = false;
+      TIER_MARKS = []; TIERS_FLUSHED = false;
+      var card = document.getElementById('battleCard');
+      if (card && BATTLE_CARD_INITIAL_HTML) card.innerHTML = BATTLE_CARD_INITIAL_HTML;
+      var fb = document.getElementById('battleFinalBadge');
+      if (fb) fb.classList.remove('on');
+      var tf = document.getElementById('battleTimerFill');
+      if (tf) tf.style.width = '100%';
+      var tv = document.getElementById('battleTimerVal');
+      if (tv) tv.textContent = String(Math.ceil(PER_QUESTION_MS / 1000));
+      var bt = document.getElementById('battleBotThinking');
+      if (bt) bt.style.display = 'none';
+      var be = document.getElementById('battleExplain');
+      if (be) { be.classList.remove('show'); be.innerHTML = ''; }
+      closeResultCardModal();
+      startAiBattle(cat);
+    }
+
+    function bindResultActions(opts) {
+      opts.lang = opts.lang || getLang();
+      loadDuelResultMod().then(function (m) {
+        var items = m.buildReviewItems(opts);
+        var slot = document.getElementById('resReviewSlot');
+        if (slot) slot.innerHTML = m.reviewHtml(items, reviewLabels());
+      }).catch(function () {});
+
+      var again = document.getElementById('resPlayAgain');
+      if (again) again.addEventListener('click', restartAiBattle);
+      var st = document.getElementById('resShareText');
+      if (st) st.addEventListener('click', function () { doShareResultText(opts, st); });
+      var scBtn = document.getElementById('resShareCard');
+      if (scBtn) scBtn.addEventListener('click', function () { doShareResultCard(opts, scBtn); });
+      var chBtn = document.getElementById('resChallenge');
+      if (chBtn) chBtn.addEventListener('click', function () { doCreateChallenge(opts.category, chBtn, false); });
+      var rcBtn = document.getElementById('resRecall');
+      if (rcBtn) {
+        rcBtn.addEventListener('click', function () { doCreateChallenge('general', rcBtn, true); });
+        import('/js/recall-mode.mjs?v=1').then(function (m) {
+          if (m && typeof m.recallEnabled === 'function' && m.recallEnabled()) rcBtn.hidden = false;
+        }).catch(function () {});
+      }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-res-home]'), function (b) {
+        b.addEventListener('click', function () { location.href = homeUrl(); });
+      });
     }
 
     /* 2026-11-04：主推 AI 局改为服务端签发。一次 /duel/start 拿到 10 题 +
@@ -1201,6 +1503,7 @@
     var OL = {
       code: '', category: 'general', totalRounds: 10,
       questions: [], idx: 0, myScore: 0, oppScore: 0, oppName: '',
+      reviewCache: {},
       timer: null, timerStart: 0, answered: false,
       pollTimer: null, statusTimer: null, waitIv: null, queueTimer: null, settling: false, isHost: false,
     };
@@ -1447,6 +1750,7 @@
       document.getElementById('battleCard').style.display = '';
       OL.questions = questions;
       OL.idx = 0; OL.myScore = 0; OL.oppScore = 0; OL.answered = false;
+      OL.reviewCache = {};
       document.getElementById('battleTitle').innerHTML = '🌐 Room ' + escHtml(OL.code);
       document.getElementById('battleTotal').textContent = questions.length;
       document.getElementById('battleYouName').textContent = T('train.you_label','You');
@@ -1567,6 +1871,16 @@
     }
     function applyAnswerConfirmed(r, item) {
       if (r && typeof r.score === 'number') OL.myScore = Math.max(OL.myScore || 0, r.score);
+      /* P0-2：只记录服务端 /answer 已确认返回的判定（answerKey/correct/explain），不伪造未知字段 */
+      if (r && item && typeof item.round === 'number') {
+        OL.reviewCache[item.round] = {
+          round: item.round,
+          yourOption: item.timeout ? -1 : (typeof item.option === 'number' ? item.option : -1),
+          correctOption: (r.answerKey !== undefined && r.answerKey !== null && r.answerKey !== '') ? Number(r.answerKey) : null,
+          correct: r.correct === true,
+          explain: r.explain || r.ex || null,
+        };
+      }
       updateOnlineScores();
       if (OL.idx === item.round && r && !item.timeout) {
         markTier(OL.idx, r && r.correct);
@@ -1868,10 +2182,16 @@
             '<div class="score-big">' + youVal + ' : ' + botVal + '</div>' +
             chips +
             '<p style="color:#5b6079;margin-top:8px">' + T('train.summary_p1','Total ') + total + T('train.summary_p2',' questions · You scored <b style="color:#4f46e5">') + youVal + '</b></p>' +
-            '<div class="battle-actions">' +
-              '<button class="btn" onclick="location.href=\'' + homeUrl() + '\'">🏠 ' + T('battle.back_lobby','Back to Lobby') + '</button>' +
-            '</div>' +
+            '<div id="resReviewSlot"></div>' +
+            '<div class="battle-actions">' + buildResultActionsHtml(false) + '</div>' +
+            '<p class="res-share-note" id="resShareNote" role="status" aria-live="polite"></p>' +
           '</div>';
+        bindResultActions({
+          ai: false, questions: OL.questions, revealCache: OL.reviewCache,
+          perQuestion: null, answers: null,
+          youScore: Number(youVal) || 0, botScore: Number(botVal) || 0,
+          category: OL.category || cat || 'general', totalRounds: total,
+        });
       });
     }
 
