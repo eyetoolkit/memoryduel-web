@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en" data-site="memory" data-build="%VITE_SHOW_BETA%">
 <head>
-<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:94,fallback:"en"};</script>
-<script src="/i18n/i18n.js?v=84"></script>
 <meta charset="UTF-8">
+<script>window.__I18N_CONFIG__={supported:["en","zh","ja","es","fr","de"],dictVersion:94,fallback:"en"};</script>
+<!-- P0-7：i18n.js 加 defer 不再阻塞 HTML 解析；本页无内联 __t 同步调用，模块与下方 defer 脚本均按文档序在其后执行 -->
+<script src="/i18n/i18n.js?v=84" defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#F4F5F9">
 <!-- md-theme:early（防 FOUC）：必须在 theme-color 之后、所有 CSS 之前。
@@ -100,7 +101,7 @@
 <script src="/js/sw-register.js" defer></script>
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
 <link rel="stylesheet" href="/css/consent-md.css?v=md1">
-<script src="/shared/analytics.js?v=ph0-1" defer></script>
+<script src="/shared/analytics.js?v=ph0-2" defer></script>
 </head>
 
 <body class="home-arena">
@@ -399,13 +400,8 @@
   <div class="copy" data-i18n="home_v2.footer_copy">© 2026 MemoryDuel · Explore the Duel family</div>
 </footer>
 
-<!-- 题库数据：battle-sw-quiz-lang.test.mjs 要求首页引用文件名带版本号的 quiz-data.vN.js，
-     所以文件保留，但首页不做题 —— 用惰性开关关掉它自带的 12 分类全量预取。
-     🔴 2026-11-04 P1-1 实测修正：只堵 home.mjs 的 bindQuizUpdates() 不够，
-        quiz-data.js 尾部 if (!window.MD_QUIZ_LAZY) 会自己 ensureLoaded() 拉 12 次
-        /quiz/bundle；两处必须同时关。该开关也覆盖切语言路径（setLang 内已判）。 -->
-<script>window.MD_QUIZ_LAZY = true;</script>
-<script src="/assets/quiz-data.v9.js" defer></script>
+<!-- P0-7：首页不做题且无 #catGrid，home.mjs 对 window.MemoryDuelQuiz 有完整早退保护，
+     彻底移除题库脚本（省约 6.4KB br）与惰性内联开关，首屏零题库脚本开销。 -->
 <script type="module" src="/assets/js/home.mjs"></script>
 <script type="module" src="/src/pages/home.ts"></script>
 <script type="module" src="/js/eco-home.mjs?v=1"></script>
@@ -415,8 +411,8 @@
 <script type="module" src="/js/home-funnel.mjs?v=2"></script>
 <!-- 每日挑战条状态回填（今日已交卷 / 连胜 / 未开始） -->
 <script type="module" src="/js/daily-teaser.mjs?v=1"></script>
-<!-- G1-1：首页异步挑战入口交互（仅点击按钮时才建匿名会话，首屏零额外请求；ch-nojs 样式仅作用于 body[data-challenge-id]） -->
-<script type="module" src="/js/challenge-report.mjs?v=1"></script>
+<!-- G1-1 / P0-7：首页战书入口懒加载（无挑战不下载 challenge-report.mjs，点击按钮或带 challenge 参数时才动态 import） -->
+<script type="module" src="/js/challenge-lazy.mjs?v=1"></script>
 <script src="/i18n/lang-switcher.js?v=40" defer></script>
 <script type="module" src="/shared/theme.js?v=1"></script>
 <!-- 🔴 2026-11-04：首页不再加载 /js/chrome-mem.js。

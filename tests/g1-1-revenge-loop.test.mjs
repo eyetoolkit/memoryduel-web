@@ -43,7 +43,11 @@ test('首页：新增第二主 CTA 直达异步挑战，且不破坏 QW-2 与 P1
   assert.ok(home.includes('data-entry="home_hero_challenge"'), '缺首页挑战入口 data-entry');
   assert.ok(home.includes('data-challenge-create'), '首页挑战按钮缺 data-challenge-create');
   assert.ok(home.includes('data-i18n="home_v3.cta_challenge"'), '首页挑战按钮缺 i18n key');
-  assert.ok(home.includes('/js/challenge-report.mjs?v=1'), '首页未挂载 challenge-report.mjs');
+  // P0-7：首页不再静态挂载 challenge-report.mjs，改挂 challenge-lazy 懒加载器（点击/带 challenge 参数才动态 import）
+  assert.ok(!/<script[^>]+src=["']\/js\/challenge-report\.mjs/.test(home), '首页不得静态直载 challenge-report.mjs');
+  assert.ok(home.includes('/js/challenge-lazy.mjs?v=1'), '首页未挂载 challenge-lazy 懒加载器');
+  assert.ok(home.includes('analytics.js?v=ph0-2'), 'analytics.js 版本串应统一为 ph0-2');
+  assert.ok(/<script src="\/i18n\/i18n\.js\?v=84" defer><\/script>/.test(home), 'i18n.js 应 defer 非阻塞加载');
   assert.ok(home.includes('dictVersion:94'), '首页 dictVersion 应为 94');
   // QW-2 / P1-13 回归锁
   const hero = home.slice(home.indexOf('ar-hero-grid'), home.indexOf('ar-stats'));
@@ -189,4 +193,61 @@ test('jsdom 实跑首页入口：点击挑战按钮直接发起战书并跳转 /
   dom.window.document.querySelector('[data-challenge-create]').click();
   await waitFor(() => created === 1);
   assert.equal(created, 1, '首页点击直接创建异步战书');
+});
+
+test('P0-7 首页战书懒加载行为：无挑战不加载、点击才动态 import 并单次发战书、连点不双发', async () => {
+  const vc = new VirtualConsole();
+  vc.on('jsdomError', () => {});
+  const dom = new JSDOM('<!doctype html><html><body class="home-arena"><button type="button" data-challenge-create data-entry="home_hero_challenge" data-category="science">Challenge</button></body></html>', {
+    url: 'https://www.memoryduel.com/', pretendToBeVisual: true, virtualConsole: vc,
+  });
+  let created = 0, sessions = 0;
+  const stubFetch = async (url, opts = {}) => {
+    const u = String(url);
+    if (u === '/api/md/session') { sessions++; return { ok: true, json: async () => ({ data: { pid: 'pLazy1', token: 'tokLazy' } }) }; }
+    if (u === '/api/md/challenge' && opts.method === 'POST') { created++; return { ok: true, json: async () => ({ data: { id: 'lazy23456', total: 10 } }) }; }
+    throw new Error('unexpected fetch: ' + u);
+  };
+  setGlobal('window', dom.window);
+  setGlobal('document', dom.window.document);
+  setGlobal('navigator', dom.window.navigator);
+  setGlobal('location', dom.window.location);
+  setGlobal('localStorage', dom.window.localStorage);
+  setGlobal('alert', () => {});
+  setGlobal('fetch', stubFetch);
+
+  const { mountChallengeLazy } = await import(pathToFileURL(path.join(ROOT, 'public/js/challenge-lazy.mjs')).href + '?g11=lazy-mod');
+  let importCalls = 0;
+  const importFn = () => {
+    importCalls++;
+    return import(pathToFileURL(path.join(ROOT, 'public/js/challenge-report.mjs')).href + '?g11=lazy-real');
+  };
+  mountChallengeLazy({ win: dom.window, doc: dom.window.document, importFn });
+  assert.equal(importCalls, 0, '无挑战首屏不得 import challenge-report.mjs');
+  assert.equal(created, 0, '首屏零建战书');
+  assert.equal(dom.window.MD_CHALLENGE, undefined, '模块未加载时 window.MD_CHALLENGE 不存在');
+
+  const btn = dom.window.document.querySelector('[data-challenge-create]');
+  btn.click();
+  btn.click();
+  await waitFor(() => created === 1);
+  await new Promise((r) => setTimeout(r, 60));
+  assert.equal(importCalls, 1, '首次点击只动态 import 一次');
+  assert.equal(sessions, 1, '按需建一次匿名会话');
+  assert.equal(created, 1, '连点与委托+原生双绑定不得造成双 POST');
+
+  btn.click();
+  await waitFor(() => created === 2);
+  assert.equal(importCalls, 1, '模块加载后后续点击复用缓存不再 import');
+});
+
+test('P0-7 带 challenge 参数访问首页时无需点击即动态 import 模块', async () => {
+  const dom = new JSDOM('<!doctype html><html><body><button data-challenge-create>Challenge</button></body></html>', {
+    url: 'https://www.memoryduel.com/?challenge=abc', pretendToBeVisual: true,
+  });
+  const { mountChallengeLazy } = await import(pathToFileURL(path.join(ROOT, 'public/js/challenge-lazy.mjs')).href + '?g11=lazy-param');
+  let called = 0;
+  mountChallengeLazy({ win: dom.window, doc: dom.window.document, importFn: async () => { called++; return {}; } });
+  await waitFor(() => called === 1);
+  assert.equal(called, 1);
 });
