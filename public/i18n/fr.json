@@ -853,7 +853,8 @@
     "quiz_empty_suffix": "La banque est vide. Choisissez une autre catégorie.",
     "submit_failed": "Échec de l'envoi : ",
     "timeout_no_score": "Temps écoulé ! Pas de point.",
-    "quiz_empty_inline": "La banque est vide. Choisissez une autre catégorie."
+    "quiz_empty_inline": "La banque est vide. Choisissez une autre catégorie.",
+    "load_failed": "Échec du chargement des questions. Actualisez la page et réessayez."
   },
   "lobby": {
     "invalid_room_code": "Code de salle invalide (6 lettres majuscules ou chiffres).",

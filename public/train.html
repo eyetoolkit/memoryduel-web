@@ -402,6 +402,8 @@
 <script defer src="/js/toast.js?v=p3"></script>
 <script defer src="/js/sidebar.js?v=sb34"></script>
 <script src="/i18n/i18n.js?v=84" defer></script>
+<!-- P0-1：主 AI 开局走服务端权威 /duel/start，本地降级只按需 fetchBundle 单分类；禁止后台预取 12 分类全量题库 -->
+<script>window.MD_QUIZ_LAZY = true;</script>
 <script src="/assets/quiz-data.v9.js" defer></script>
 <!-- P1-9 分品类段位：与大厅页 / /battle/ 共用同一份实现（/js/category-tiers.mjs）。
      module 天然 defer，本页内联引擎只在结算时才读 window.CategoryTiers，
@@ -413,11 +415,13 @@
   (function() {
     'use strict';
     // === i18n helpers (T = translate with fallback, zhOnly = return zh fallback if lang=zh) ===
+    /* P0-3：window.t 签名为 (key, vars, lang, fallback)；fallback 必须放第 4 参。
+       字典异步加载完成前 t() 查不到值时会返回第 4 参 fallback 文案，而不是裸 key。 */
     var T = function (key, fallback) {
       try {
-        if (window.__t) return window.__t(key, fallback);
-        if (window.t) return window.t(key, fallback);
-        if (window.i18n && window.i18n.t) return window.i18n.t(key, fallback);
+        if (window.__t) return window.__t(key, {}, undefined, fallback);
+        if (window.t) return window.t(key, {}, undefined, fallback);
+        if (window.i18n && window.i18n.t) return window.i18n.t(key, {}, undefined, fallback);
       } catch (e) {}
       return (fallback != null) ? fallback : key;
     };
@@ -691,11 +695,24 @@
       document.getElementById('battleStage').classList.add('active');
       document.getElementById('battleTotal').textContent = B.questions.length;
       document.getElementById('battleBotName').textContent = pickBotName();
-      document.getElementById('battleYouName').textContent = T('train.you_label','You');
+      var youNameEl = document.getElementById('battleYouName');
+      youNameEl.textContent = T('train.you_label','You');
       var pill = document.getElementById('battleTitle');
-      if (pill) pill.textContent = B.practiceMode
-        ? ('⚔️ ' + T('duel.practice_title','Practice · not ranked'))
-        : ('⚔️ ' + T('duel.ranked_title','AI Duel · Practice') + ' · ' + AI_DIFF);
+      function applyPillText() {
+        if (!pill) return;
+        pill.textContent = B.practiceMode
+          ? ('⚔️ ' + T('duel.practice_title','Practice · not ranked'))
+          : ('⚔️ ' + T('duel.ranked_title','AI Duel · Practice') + ' · ' + AI_DIFF);
+      }
+      applyPillText();
+      /* P0-3：若开局早于字典就绪，pill 已无 data-i18n 子节点，等 i18n:ready 后用目标语言重刷一次 */
+      if (pill && document.documentElement.getAttribute('data-i18n-ready') !== 'true') {
+        window.addEventListener('i18n:ready', function onPillI18nReady() {
+          if (pill.textContent.indexOf('🌐') === 0) return; // 已切到在线房标题则不覆盖
+          applyPillText();
+          youNameEl.textContent = T('train.you_label','You');
+        }, { once: true });
+      }
       updateScores();
       nextQuestion();
     }

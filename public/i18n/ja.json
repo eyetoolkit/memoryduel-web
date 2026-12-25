@@ -853,7 +853,8 @@
     "quiz_empty_suffix": "問題バンクが空です。他のカテゴリを選んでください。",
     "submit_failed": "送信失敗：",
     "timeout_no_score": "タイムアップ！この問題は得点なし。",
-    "quiz_empty_inline": "問題バンクが空です。他のカテゴリを選んでください。"
+    "quiz_empty_inline": "問題バンクが空です。他のカテゴリを選んでください。",
+    "load_failed": "問題データの読み込みに失敗しました。ページを更新してもう一度お試しください。"
   },
   "lobby": {
     "invalid_room_code": "ルームコードが無効（6 桁の大文字／数字）。",

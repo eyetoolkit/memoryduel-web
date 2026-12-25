@@ -853,7 +853,8 @@
     "quiz_empty_suffix": "Fragenpool leer. Wähle eine andere Kategorie.",
     "submit_failed": "Senden fehlgeschlagen: ",
     "timeout_no_score": "Zeit abgelaufen! Keine Punkte.",
-    "quiz_empty_inline": "Fragenpool leer. Wähle eine andere Kategorie."
+    "quiz_empty_inline": "Fragenpool leer. Wähle eine andere Kategorie.",
+    "load_failed": "Fragenpool konnte nicht geladen werden. Bitte lade die Seite neu und versuche es erneut."
   },
   "lobby": {
     "invalid_room_code": "Raumcode ungültig (6 Großbuchstaben/Ziffern).",
