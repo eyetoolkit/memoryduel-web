@@ -77,8 +77,8 @@ curl -s https://memoryduel.com/        | grep -oE 'data-build="[^"]*"'
 curl -s https://beta.memoryduel.com/   | grep -oE 'data-build="[^"]*"'
 
 # 首页游戏入口
-curl -s https://memoryduel.com/      | grep -oE 'href="/train.html"[^>]*'
-curl -s https://beta.memoryduel.com/ | grep -oE 'href="/train.html"[^>]*'
+curl -s https://memoryduel.com/      | grep -oE 'href="/train[^"]*"'
+curl -s https://beta.memoryduel.com/ | grep -oE 'href="/train[^"]*"'
 ```
 
 ## 七、注意事项

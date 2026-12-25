@@ -116,7 +116,7 @@ test('W7-1: 双入口 href/data-entry 正确 + 六语文案齐全', () => {
   const ai = d.querySelector('[data-entry="topic_hero_ai"]');
   const fr = d.querySelector('[data-entry="topic_hero_friend"]');
   assert.ok(ai && fr, '双入口齐备');
-  assert.equal(ai.getAttribute('href'), '/train.html?mode=ai&cat=general');
+  assert.equal(ai.getAttribute('href'), '/train?mode=ai&cat=general');
   assert.equal(ai.dataset.track, 'start_duel');
   assert.equal(fr.dataset.mode, 'challenge');
   const src = read('public/quiz/topic-cta.mjs');

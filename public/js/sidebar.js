@@ -44,7 +44,7 @@
       name: 'Memory Duel', nameKey: 'site.name', emoji: '🧠', host: 'memoryduel.com',
       games: [
         { icon: '⚔️',  name: 'Battle Lobby', key: 'nav.lobby',   href: '#lobby' },
-        { icon: '📝',  name: 'Solo Train',   key: 'nav.train',   href: '/train.html' }
+        { icon: '📝',  name: 'Solo Train',   key: 'nav.train',   href: '/train' }
       ]
     }
   };

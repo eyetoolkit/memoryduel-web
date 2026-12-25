@@ -54,7 +54,7 @@ test('W9-2: _redirects 覆盖 /membership 与五语本地化路径 301 → /me/'
   }
   // 既有关键 301 未被误删
   assert.ok(/^\/play\s+\/play\/\s+301\s*$/m.test(rd), '/play 301 丢了');
-  assert.ok(/^\/j\/\*\s+\/train\.html\?room=:splat\s+302\s*$/m.test(rd), '/j/* 302 丢了');
+  assert.ok(/^\/j\/\*\s+\/train\?room=:splat\s+302\s*$/m.test(rd), '/j/* 302 丢了');
 });
 
 test('W9-2: sitemap.xml 用 /me/ 且无 /membership/，gen-core-locales 同步', () => {

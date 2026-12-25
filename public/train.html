@@ -424,7 +424,7 @@
 
 <!-- Shared JS (load order: i18n -> quiz-data -> battle engine) -->
 <script defer src="/js/toast.js?v=p3"></script>
-<script defer src="/js/sidebar.js?v=sb35"></script>
+<script defer src="/js/sidebar.js?v=sb36"></script>
 <script src="/i18n/i18n.js?v=84" defer></script>
 <!-- P0-1：主 AI 开局走服务端权威 /duel/start，本地降级只按需 fetchBundle 单分类；禁止后台预取 12 分类全量题库 -->
 <script>window.MD_QUIZ_LAZY = true;</script>
@@ -457,7 +457,7 @@
     var mode = params.get('mode');     // 'ai' or 'online'
     var room = params.get('room');     // room code (online)
     var cat  = params.get('cat') || 'general';
-    // 防御性默认：裸 /train.html（侧栏/Header/书签/直接输入 URL）自动当 AI 训练启动。
+    // 防御性默认：裸 /train（侧栏/Header/书签/直接输入 URL）自动当 AI 训练启动。
     // 此前 mode 和 room 都空时静默 return，页面永远停在 "Loading…"（浏览器冒烟 BUG）。
     if (!mode && !room) { mode = 'ai'; }
     /* 2026-11-04 P2：非法 mode（旧链接 ?mode=easy / hard / 拼写错误）原先没有
@@ -1203,7 +1203,7 @@
     }
 
     function shareUrlFor(category) {
-      return location.origin + '/train.html?cat=' + encodeURIComponent(category || cat || 'general') +
+      return location.origin + '/train?cat=' + encodeURIComponent(category || cat || 'general') +
         '&lang=' + encodeURIComponent(getLang()) + '&ref=share';
     }
 
@@ -1261,7 +1261,7 @@
         cells: cells, scoreLine: scoreLine,
         subtitle: opts.ai ? T('train.ai_battle', 'AI Battle') : ('Room ' + (OL.code || '')),
         ctaLabel: cta,
-        cardUrl: 'www.memoryduel.com/train.html?cat=' + encodeURIComponent(opts.category || 'general'),
+        cardUrl: 'www.memoryduel.com/train?cat=' + encodeURIComponent(opts.category || 'general'),
       });
       return { text: text, url: url, card: card };
     }
@@ -1696,7 +1696,7 @@
 
     /* ── 邀请卡（2026-10-29 对齐 boardduel）──
        引擎与序列页 shareInvite 同源：/shared/invite-card.mjs（fe-shared 统一版）。
-       quiz 链接形态与序列 lobby 不同：/train.html?room=<CODE>；
+       quiz 链接形态与序列 lobby 不同：/train?room=<CODE>（P0-5 规范地址）；
        二维码走 /api/md/qr?game=quiz（worker 白名单已含 quiz）。 */
     function kbGameName() {
       return getLang() === 'zh' ? '知识对决' : 'Knowledge Battle';
@@ -1713,7 +1713,7 @@
           [T('md.share_stat_status', 'Status'), T('md.share_stat_waiting', 'Waiting')],
           [T('md.share_stat_mode', 'Mode'), T('md.share_stat_1v1', '1 v 1')],
         ],
-        url: location.origin + '/train.html?room=' + codeU,
+        url: location.origin + '/train?room=' + codeU,
         qrSrc: '/api/md/qr?game=quiz&code=' + encodeURIComponent(codeU) + '&size=220&cb=' + Date.now(),
         tone: 'indigo',
         brand: 'MemoryDuel',

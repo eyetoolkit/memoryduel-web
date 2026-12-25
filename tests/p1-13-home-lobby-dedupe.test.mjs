@@ -70,7 +70,7 @@ test('每日挑战条 / 榜单 / 终局 CTA 都还在', () => {
   assert.ok(HOME.includes('id="topRankList"'), '榜单容器丢了');
   assert.ok(HOME.includes('id="ecoCard"'), '金币卡丢了');
   assert.ok(HOME.includes('id="play-now"'), '终局 CTA 丢了');
-  assert.ok(HOME.includes('/train.html?cat=general&amp;mode=ai'), '终局 CTA 的直达链接丢了');
+  assert.ok(HOME.includes('/train?cat=general&amp;mode=ai'), '终局 CTA 的直达链接丢了');
 });
 
 test('导航四项有效：Play / How / Leaderboard / Sign in', () => {
@@ -130,7 +130,7 @@ test('QW-2: 首屏仅一个主按钮（ar-btn-gold），大厅入口降级为文
 });
 
 test('QW-2: 榜单挑战卡 CTA 与终局 CTA 统一指向 train 主流程', () => {
-  const trainCta = '/train.html?cat=general&amp;mode=ai';
+  const trainCta = '/train?cat=general&amp;mode=ai';
   const occurrences = (HOME.split(trainCta).length - 1);
   assert.ok(occurrences >= 2, '终局/榜单 CTA 应统一指向 train 主流程（至少 2 处），实际 ' + occurrences);
   assert.ok(!HOME.includes('<a class="btn ar-btn-gold" href="/games/knowledge-duel/lobby/"'),

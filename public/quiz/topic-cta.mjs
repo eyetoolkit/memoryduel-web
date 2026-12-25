@@ -162,7 +162,7 @@
   /* ── 首屏双入口 ── */
   var acts = el('div', 'qz-cta-actions');
   var ai = el('a', 'qz-cta-btn primary', T.ai);
-  ai.href = '/train.html?mode=ai&cat=' + encodeURIComponent(cat);
+  ai.href = '/train?mode=ai&cat=' + encodeURIComponent(cat);
   ai.dataset.track = 'start_duel';
   ai.dataset.entry = 'topic_hero_ai';
   ai.dataset.mode = 'ai';

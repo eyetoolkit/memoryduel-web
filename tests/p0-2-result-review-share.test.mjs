@@ -202,7 +202,7 @@ async function runAiTwoGames({ practice = false } = {}) {
     // ── 分享文字（clipboard 路径） ──
     $('resShareText').click();
     assert.ok(await until(() => copiedText.includes('MemoryDuel ·')), '分享文案写入剪贴板');
-    assert.ok(copiedText.includes('🟩') && copiedText.includes('🟥') && copiedText.includes('/train.html?cat=science'), '文案含 emoji 方格与回流链接');
+    assert.ok(copiedText.includes('🟩') && copiedText.includes('🟥') && copiedText.includes('/train?cat=science'), '文案含 emoji 方格与回流链接');
 
     // ── 分享卡 PNG（modal + download） ──
     $('resShareCard').click();
