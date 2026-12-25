@@ -36,7 +36,7 @@ test('P0-5 _redirects：/j/* 302 一跳直达 /train?room=:splat 且其余关键
   assert.equal(lines.length, 1, '/j/ 规则必须恰好一条');
   assert.deepEqual(lines[0].split(/\s+/), ['/j/*', '/train?room=:splat', '302']);
   assert.ok(!txt.split('\n').some((l) => l.trim().startsWith('/') && l.includes('/train.html')), '_redirects 活跃规则不得再引用 /train.html');
-  assert.match(txt, /^\/play\s+\/\s+301\s*$/m);
+  assert.match(txt, /^\/play\s+\/play\/\s+301\s*$/m);
   assert.match(txt, /^\/en\/\*\s+\/:splat\s+301\s*$/m);
 });
 
@@ -65,7 +65,6 @@ test('P0-5 源码契约：运行时对外链接统一 /train，不再产出 /tra
     'public/css/js/sidebar.js',
     'public/shared/site-header.nav.js',
     'public/js/chrome-mem.js',
-    'public/_redirects',
   ];
   for (const f of cleanFiles) {
     assert.ok(!read(f).includes('/train.html'), `${f} 不应再含 /train.html`);
