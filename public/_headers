@@ -58,8 +58,6 @@
   Cache-Control: public, max-age=60, must-revalidate
 /battle/
   Cache-Control: public, max-age=60, must-revalidate
-/assets/quiz-data.js
-  Cache-Control: public, max-age=300, must-revalidate
 
 # service worker 永不缓存（浏览器拿到旧 SW 会锁死更新，必须每次回源）
 /sw.js
@@ -90,6 +88,29 @@
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; worker-src 'self'; manifest-src 'self'; frame-ancestors *; base-uri 'self'; form-action 'self'
   X-Robots-Tag: noindex, follow
 
-# P1-1：train 模块化引擎专属 chunk（带内容 hash 文件名，immutable 长缓存；不波及 /assets 下无 hash 文件）
-/assets/train/*
+# B11A（2026-12-26）资产缓存分级：
+# - Vite 带内容 hash 的 JS/CSS 与 /assets/train/* 全部 immutable 长缓存（文件名随内容变化，更新即换名）；
+#   实测缺失资源返回 404 + Cache-Control: no-store + cf-cache-status: BYPASS，不会被 immutable 固化。
+# - 非 hash 文件（quiz-data.v9.js、js/home.mjs、icons.svg、img/*）必须在宽泛规则之后显式覆盖，
+#   且先写 "! Cache-Control" 再写新值——Cloudflare Pages 对多条匹配规则的同名头默认逗号拼接而非覆盖，
+#   不加 "!" 会产生两个冲突 max-age。具体规则放后面，确保最后生效的是短缓存。
+/assets/*
+  ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
+/assets/train/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+# /assets 下非 hash 文件短缓存覆盖（切勿移到上面 /assets/* 之前）
+/assets/quiz-data.v9.js
+  ! Cache-Control
+  Cache-Control: public, max-age=300, must-revalidate
+/assets/js/home.mjs
+  ! Cache-Control
+  Cache-Control: public, max-age=3600, must-revalidate
+/assets/icons.svg
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+/assets/img/*
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
