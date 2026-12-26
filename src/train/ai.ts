@@ -3,7 +3,8 @@
  * 所有纯状态迁移委托给 state.ts 的 battleReducer；计分与降级结算委托给 score.ts 纯函数。
  */
 import { $id, T, zhOnly, getLang, shuffleArr, escHtml } from './i18n.ts';
-import { cat, params } from './config.ts';
+import { arenaEnabled, cat, params } from './config.ts';
+import { playSfx } from '../shared/sfx.ts';
 import {
   TOTAL_ROUNDS, PER_QUESTION_MS, STREAK_FIRE_AT, streakStep, scoreAt, isFinalRound,
   localStreakBefore, computePracticeResult, FINAL_MULT,
@@ -99,6 +100,7 @@ function startBattle(cfg: StartBattleCfg): void {
     }, { once: true });
   }
   updateScores();
+  if (arenaEnabled) playSfx('start');
   nextQuestion();
 }
 
@@ -221,6 +223,7 @@ function paintReveal(r: any): void {
   /* P1-9：这里是对错唯一落点 —— 服务端揭晓与本地练习降级都汇到 paintReveal */
   markTier(r && r.round, r && r.correct);
   B = battleReducer(B, { type: 'APPLY_REVEAL', reveal: r });
+  if (arenaEnabled) playSfx(r && r.correct ? 'win' : 'lose');
   const btns = document.querySelectorAll('.battle-opt');
   const ci = Number(r.correctOption);
   const yi = Number(r.yourOption);
@@ -243,31 +246,44 @@ function paintReveal(r: any): void {
 }
 
 
+/* T7：提示按钮移出 #battleActions（紧邻 2×2 选项区易误触），改挂 #battleCard 外的 #arenaHintSlot。
+   #arenaHintSlot 不在 #battleCard 内，restartAiBattle 还原 innerHTML 与 nextQuestion 清空 battleActions 都不会误伤它；
+   同时必须由 clearTrainHintSlot 在作答/超时/交卷时显式收起，防留场误点。 */
+function clearTrainHintSlot(): void {
+  const slot = document.getElementById('arenaHintSlot') as HTMLElement | null;
+  if (slot) { slot.hidden = true; slot.innerHTML = ''; }
+}
+
 function renderHintButton(): void {
-  const host = document.getElementById('battleActions');
+  const slot = arenaEnabled ? document.getElementById('arenaHintSlot') as HTMLElement | null : null;
+  const host = slot || document.getElementById('battleActions');
   if (!host) return;
   host.innerHTML = '';
-  if (B.practiceMode || B.hintUsed >= B.hintMax) return;
+  if (slot) slot.hidden = true;
+  if (B.practiceMode || B.hintUsed >= B.hintMax || B.phase !== 'question' || B.answered) return;
   const btn = document.createElement('button');
   btn.className = 'btn battle-hint';
   btn.textContent = '💡 ' + T('duel.hint', 'Hint') + ' −' + B.hintCost + ' ' +
     T('duel.coins', 'coins') + ' (' + (B.hintMax - B.hintUsed) + ')';
   btn.addEventListener('click', () => {
-    if (B.answered || btn.disabled || !B.duelId) return;
+    if (B.answered || B.phase !== 'question' || btn.disabled || !B.duelId) return;
     btn.disabled = true;
     mdApi('POST', '/api/md/duel/hint', { duelId: B.duelId, round: B.idx })
       .then((r) => {
+        B = battleReducer(B, { type: 'USE_HINT', hintsUsed: Number(r.hintsUsed) });
+        /* 用户在提示请求在途时已作答/翻题：只记账提示次数，不覆盖已揭晓解析、不把按钮复活 */
+        if (B.answered || B.phase !== 'question') { renderHintButton(); return; }
         (r.exclude || []).forEach((i: number) => {
           const b = document.querySelector('.battle-opt[data-idx="' + i + '"]') as HTMLButtonElement | null;
           if (b) { b.classList.add('hint-excluded'); b.disabled = true; }
         });
-        B = battleReducer(B, { type: 'USE_HINT', hintsUsed: Number(r.hintsUsed) });
         const ex = $id('battleExplain');
         ex.innerHTML = T('duel.hint_ok', 'Two wrong answers removed. Choose quickly!');
         ex.classList.add('show');
         renderHintButton();
       })
       .catch((e: any) => {
+        if (B.answered || B.phase !== 'question') { renderHintButton(); return; }
         btn.disabled = false;
         const msg = (e && e.msg) || '';
         const text = msg === 'login_required' ? T('duel.hint_login', 'Sign in to use hints.') :
@@ -279,6 +295,7 @@ function renderHintButton(): void {
       });
   });
   host.appendChild(btn);
+  if (slot) slot.hidden = false;
 }
 
 function onUserAnswer(idx: number): void {
@@ -290,6 +307,8 @@ function onUserAnswer(idx: number): void {
   if (btns[idx]) btns[idx].classList.add('picked');
   Array.prototype.forEach.call(btns, (b: HTMLButtonElement) => { b.disabled = true; });
   $id('battleActions').innerHTML = '';
+  clearTrainHintSlot();
+  if (arenaEnabled) playSfx('place');
   revealRound(idx, ms);
   maybeAdvance();
 }
@@ -300,6 +319,7 @@ function onUserTimeout(): void {
   const btns = document.querySelectorAll('.battle-opt');
   Array.prototype.forEach.call(btns, (b: HTMLButtonElement) => { b.disabled = true; });
   $id('battleActions').innerHTML = '';
+  clearTrainHintSlot();
   revealRound(-1, PER_QUESTION_MS);
   maybeAdvance();   // bot 定时器照常跑完，不因玩家超时被取消
 }
@@ -320,6 +340,7 @@ function showNextButton(): void {
 function submitResult(): void {
   if (B.submitting) return;
   B = battleReducer(B, { type: 'SUBMIT_START' });
+  clearTrainHintSlot();
   /* P1-9：题已答满先落段位（localStorage 同步写，不存在竞态） */
   flushTiers();
   clearBattleHandles();

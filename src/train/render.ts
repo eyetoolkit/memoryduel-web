@@ -31,6 +31,9 @@ export function showError(msg: string): void {
   const stage = document.getElementById('battleStage');
   if (!stage) { alert(msg); return; }
   stage.classList.add('active');
+  /* T7：错误卡展示时同步收起 arena 提示槽，避免提示按钮悬在错误提示上方 */
+  const hintSlot = document.getElementById('arenaHintSlot') as HTMLElement | null;
+  if (hintSlot) { hintSlot.hidden = true; hintSlot.innerHTML = ''; }
   const card = $id('battleCard');
   /* 安全：msg 可能拼自 URL 参数（如 ?cat=），必须统一 escHtml 防反射型 DOM XSS */
   card.innerHTML =

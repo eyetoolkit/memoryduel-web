@@ -184,7 +184,7 @@ function openResultCardModal(canvas: HTMLCanvasElement, sc: any): void {
   if (img) img.src = sc.toDataURL ? sc.toDataURL(canvas) : canvas.toDataURL('image/png');
   modal.hidden = false;
   const dl = document.getElementById('rcmDownload') as HTMLElement | null;
-  if (dl && dl.focus) { try { dl.focus(); } catch (e) { /* ignore */ } }
+  if (dl && dl.focus) { try { dl.focus({ preventScroll: true }); } catch (e) { try { dl.focus(); } catch (e2) { /* ignore */ } } }
 }
 
 function doShareResultCard(opts: ResultBindOptions, btn: HTMLElement, hooks: ResultActionHooks): void {
