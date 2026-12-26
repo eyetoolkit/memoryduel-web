@@ -27,6 +27,7 @@ interface VTEventLike {
     skipTransition?: () => void;
   } | null;
   destination?: { url?: string } | null;
+  activation?: { entry?: { url?: string } | null } | null;
   url?: string;
 }
 
@@ -127,6 +128,8 @@ function settleCleanup(vt: NonNullable<VTEventLike['viewTransition']>, doc: Docu
 }
 
 function resolveDestUrl(ev: VTEventLike): string {
+  // 标准跨文档 PageSwapEvent 目的 URL 在 activation.entry.url（实测 Chromium 无 ev.destination / ev.url）
+  if (ev.activation && ev.activation.entry && typeof ev.activation.entry.url === 'string' && ev.activation.entry.url) return ev.activation.entry.url;
   if (ev.destination && typeof ev.destination.url === 'string') return ev.destination.url;
   if (typeof ev.url === 'string') return ev.url;
   return '';
