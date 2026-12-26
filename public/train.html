@@ -372,6 +372,7 @@
 <script src="/shared/analytics.js?v=ph0-2" defer></script>
   <link rel="stylesheet" href="/shared/ui-kit.css?v=v1">
   <link rel="stylesheet" href="/css/shared/md-skin.css?v=v3">
+  <link rel="stylesheet" href="/css/arena-train.css?v=t7-1">
   <style>
   /* P1-4：键盘快捷键角标与 ? 帮助弹层 */
   .battle-opt .opt-num{order:2;margin-left:auto;flex:none;font:700 12px var(--mono);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 7px;line-height:1.2;background:transparent}
@@ -434,6 +435,8 @@
         <span class="timer-bar"><i class="timer-fill" id="battleTimerFill"></i></span>
       </span>
     </div>
+    <!-- T7：提示按钮专用宿主，位于 #battleCard 外（重开 innerHTML 还原不销毁），远离 2×2 选项防误触 -->
+    <div class="arena-hint-slot" id="arenaHintSlot" hidden></div>
     <div class="battle-card" id="battleCard">
       <div class="battle-scores">
         <div class="score-card you">

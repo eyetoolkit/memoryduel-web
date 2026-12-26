@@ -3,7 +3,8 @@
  * 从原 train.html 内联引擎 1:1 抽离，行为保持不变。
  */
 import { $id, T, getLang, escHtml } from './i18n.ts';
-import { cat } from './config.ts';
+import { arenaEnabled, cat } from './config.ts';
+import { playSfx } from '../shared/sfx.ts';
 import { PER_QUESTION_MS } from './score.ts';
 import { markTier, flushTiers } from './state.ts';
 import { mdApi, ensureSession, getPid, setPid } from './net.ts';
@@ -82,6 +83,12 @@ function olCleanup(): void {
   if (wc && wc.parentNode) wc.parentNode.removeChild(wc);
   const bc = document.getElementById('battleCard') as HTMLElement | null;
   if (bc) bc.style.display = '';
+}
+
+/** T7 守卫确认离开在线对局时停轮询与计时器（不清未确认作答队列，留给下次进房补交） */
+export function leaveOnlineMatch(): void {
+  OL.settling = false;
+  olCleanup();
 }
 
 // 全站曾经一律叫 'Player'：排行榜上一片同名，服务端又按名字复用座位。
@@ -246,6 +253,7 @@ function beginOnlineBattle(questions: QuestionItem[]): void {
   $id('battleBotName').textContent = OL.oppName || 'Opponent';
   ($id('battleBotThinking') as HTMLElement).style.display = 'none';
   updateOnlineScores();
+  if (arenaEnabled) playSfx('start');
   renderOnlineQuestion();
   startOppPolling();
 }
@@ -359,6 +367,7 @@ function applyAnswerConfirmed(r: any, item: OnlineAnswerItem): void {
   updateOnlineScores();
   if (OL.idx === item.round && r && !item.timeout) {
     markTier(OL.idx, r && r.correct);
+    if (arenaEnabled) playSfx(r.correct === true ? 'win' : 'lose');
     const btns = document.querySelectorAll('#battleOptions .battle-opt');
     const key = (r.answerKey !== undefined && r.answerKey !== null) ? r.answerKey : -1;
     if (btns[key]) btns[key].classList.add('correct');
@@ -421,6 +430,7 @@ function setSyncNote(text: string): void {
 function onOnlineAnswer(idx: number): void {
   if (OL.answered) return;
   OL.answered = true;
+  if (arenaEnabled) playSfx('place');
   clearInterval(OL.timer);
   const ms = Date.now() - OL.timerStart;
   const btns = document.querySelectorAll('#battleOptions .battle-opt');

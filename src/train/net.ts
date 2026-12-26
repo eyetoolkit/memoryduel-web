@@ -44,7 +44,8 @@ export function mdApi(method: string, path: string, body?: Record<string, unknow
     return fetch(apiPath, opts).then((r) => r.json()).then((j) => {
       // 会话失效(KV 过期/清库)→ 清缓存重新签发并重试一次
       if (!j || !j.ok) {
-        if (j && j.error && j.error.code === 'UNAUTHORIZED' && !retry) {
+        // T7 修复：login_required（如匿名点提示）是账号权限信号而非会话失效；若据此清 md_session 换 pid，会把当前 duelId 变成「非本人对局」
+        if (j && j.error && j.error.code === 'UNAUTHORIZED' && j.error.msg !== 'login_required' && !retry) {
           try { localStorage.removeItem('md_session'); } catch (e) { /* ignore */ }
           sessionPromise = null;
           // 重试用新签发 pid 前同步 PID，保证 p.pid === PID 比较不失配
