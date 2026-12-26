@@ -58,13 +58,13 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
     <!-- 01 · 每日挑战：今日已玩/未玩状态由 /api/md/kdaily/today 只读探测 -->
     <a class="card feat" id="playDaily" href="/daily/" data-track="start_duel" data-entry="play_daily" data-mode="daily">
       <span class="arrow" aria-hidden="true">&rarr;</span>
-      <div class="card-top"><span class="card-ico" aria-hidden="true">📅</span><h2 data-i18n="play.daily_t">Daily challenge</h2></div>
+      <div class="card-top"><span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h2 data-i18n="play.daily_t">Daily challenge</h2></div>
       <p data-i18n="play.daily_d">Ten questions, one attempt, the same set for everyone. Server-scored, with a streak — new set at 00:00 UTC.</p>
       <div class="card-meta"><span class="tag gold" data-i18n="dl.tag_daily">One a day</span><span class="tag" data-i18n="play.eta">~90 seconds</span><span class="tag state" id="playDailyState" hidden></span></div>
     </a>
     <!-- 02 · G1-1 主推异步战书：发起固化 10 题 → 分享 /r/<id> 链接，朋友不用同时在线 -->
     <div class="card feat" id="playChallengeCard">
-      <div class="card-top"><span class="card-ico" aria-hidden="true">⚔️</span><h2 data-i18n="challenge.play_t">Send a challenge link</h2></div>
+      <div class="card-top"><span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><path d="m14.5 17.5-11-11L4 3l3.5-.5 11 11"/><path d="m13 19 6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/><path d="m3 21 6-6"/><path d="m5 19-2 2"/></svg></span><h2 data-i18n="challenge.play_t">Send a challenge link</h2></div>
       <p data-i18n="challenge.play_d">Answer 10 questions now and get a link to send your friend. They answer whenever they want — no need to be online together.</p>
       <div class="card-meta" style="margin-bottom:12px"><span class="tag gold" data-i18n="challenge.play_tag">No need to be online together</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
       <div><button type="button" class="card-cta" data-challenge-create data-entry="play_challenge" data-track="start_duel" data-mode="async"><span data-i18n="challenge.create">Send a challenge</span> &rarr;</button></div>
@@ -73,7 +73,7 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
     <!-- G1-3 延时回忆 Recall 小实验卡：挂在 /play/ 现有卡片网格内，不新建大厅页；
          默认 hidden，由 recall-mode.mjs 的 recallEnabled() 判定后显示（首屏零 session 请求） -->
     <div class="card" id="playRecallCard" data-experiment="recall" hidden>
-      <div class="card-top"><span class="card-ico" aria-hidden="true">🧠</span><h2 data-i18n="challenge.rc_card_t">Recall Duel · Memory experiment</h2></div>
+      <div class="card-top"><span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/></svg></span><h2 data-i18n="challenge.rc_card_t">Recall Duel · Memory experiment</h2></div>
       <p data-i18n="challenge.rc_card_d">Study 10 flashcards for 35 seconds, then the cards are hidden and you answer 10 shuffled questions from memory. Challenge a friend with the exact same cards.</p>
       <div class="card-meta" style="margin-bottom:12px"><span class="tag gold" data-i18n="challenge.rc_card_tag">Beta experiment</span><span class="tag">35s study</span></div>
       <div><button type="button" class="card-cta" id="playRecallStart" data-entry="play_recall" data-mode="recall"><span data-i18n="challenge.rc_start_study">Study the 10 flashcards (35s) →</span></button></div>
@@ -81,14 +81,14 @@ h1{font-size:30px;margin:0 0 6px;font-family:var(--disp,var(--ui,sans-serif))}
     <!-- 03 · 房码实时约战：与异步战书明确区分「双方同时在线」 -->
     <a class="card" id="playFriend" href="/games/knowledge-duel/lobby/" data-track="start_duel" data-entry="play_friend" data-mode="create">
       <span class="arrow" aria-hidden="true">&rarr;</span>
-      <div class="card-top"><span class="card-ico" aria-hidden="true">🏠</span><h2 data-i18n="play.room_t">Live duel with a room code</h2></div>
+      <div class="card-top"><span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></span><h2 data-i18n="play.room_t">Live duel with a room code</h2></div>
       <p data-i18n="play.room_d">Both play at the same time. Create a 6-character room code and share it, or enter a friend’s code in the lobby.</p>
       <div class="card-meta"><span class="tag" data-i18n="play.live_tag">Same time online</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
     </a>
     <!-- 03 · AI 陪练：G0-3 起后端已把 AI 局与排位 rating 隔离，如实标「练习不计段位」 -->
     <a class="card" id="playAi" href="/train?mode=ai&amp;cat=general" data-track="start_duel" data-entry="play_ai" data-mode="ai">
       <span class="arrow" aria-hidden="true">&rarr;</span>
-      <div class="card-top"><span class="card-ico" aria-hidden="true">🤖</span><h2 data-i18n="home_v2.tab_ai">🤖 AI practice</h2></div>
+      <div class="card-top"><span class="card-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4"/><circle cx="9" cy="13" r=".6"/><circle cx="15" cy="13" r=".6"/><path d="M9 17h6"/></svg></span><h2 data-i18n="home.feat_ai">AI Sparring</h2></div>
       <p data-i18n="play.ai_d">Ten questions, 15s each against an AI rival. Practice only — does not change rating.</p>
       <div class="card-meta"><span class="tag" data-i18n="lobby_ui.tag_practice">Warm-up</span><span class="tag" data-i18n="play.eta">~90 seconds</span></div>
     </a>

@@ -32,3 +32,119 @@
     min-height: 44px;
   }
 }
+
+/* T8 Cookie 同意条胶囊化：桌面圆角胶囊、窄屏单行圆角卡片；
+ * reject 与 accept 同级可辨（不透明描边按钮 + 44px 触摸高，不靠透明度弱化）。
+ * 全部使用 #duel-consent 选择器提升特异性，按本文件契约不提升优先级。 */
+#duel-consent.duel-consent {
+  left: 50%;
+  right: auto;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(880px, calc(100vw - 32px));
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: #ffffff;
+  color: #1f2330;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
+}
+[data-theme="dark"] #duel-consent.duel-consent {
+  background: #16182a;
+  color: #e7e9f3;
+  border-color: rgba(255, 255, 255, 0.10);
+}
+#duel-consent .dc-inner {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 10px 8px 20px;
+  max-width: none;
+}
+#duel-consent .dc-text {
+  flex: 0 1 auto;
+  min-width: 0;
+  font-size: 13px;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
+}
+#duel-consent .dc-actions {
+  flex: 0 0 auto;
+  gap: 8px;
+}
+#duel-consent button {
+  min-height: 44px;
+  height: 44px;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+#duel-consent .dc-accept {
+  background: #4F46E5;
+  color: #ffffff;
+}
+#duel-consent .dc-accept:hover {
+  background: #4338CA;
+}
+#duel-consent .dc-reject {
+  background: #ffffff;
+  color: #334155;
+  border: 1.5px solid #cbd5e1;
+  opacity: 1;
+}
+#duel-consent .dc-reject:hover {
+  background: #f8fafc;
+  opacity: 1;
+}
+[data-theme="dark"] #duel-consent .dc-reject {
+  background: #16182a;
+  color: #cbd5e1;
+  border-color: #475569;
+  opacity: 1;
+}
+[data-theme="dark"] #duel-consent .dc-reject:hover {
+  background: #1e2138;
+}
+
+@media (max-width: 560px) {
+  #duel-consent.duel-consent {
+    left: 10px;
+    right: 10px;
+    bottom: max(8px, env(safe-area-inset-bottom));
+    transform: none;
+    width: auto;
+    max-width: none;
+    border-radius: 24px;
+  }
+  #duel-consent .dc-inner {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px 6px 14px;
+  }
+  #duel-consent .dc-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 11.5px;
+    line-height: 1.3;
+    -webkit-line-clamp: 1;
+  }
+  #duel-consent .dc-actions {
+    flex: 0 0 auto;
+    gap: 6px;
+  }
+  #duel-consent button {
+    min-height: 44px;
+    height: 44px;
+    padding: 8px 11px;
+    font-size: 12px;
+    border-radius: 999px;
+  }
+}

@@ -1,3 +1,4 @@
+import { initViewTransitions } from '../shared/view-transition';
 /**
  * MemoryDuel 首页 · 暖纸皮肤装配层
  * ---------------------------------------------------------------------------
@@ -231,6 +232,7 @@ function bindModeHooks(): void {
   });
 }
 
+initViewTransitions();
 bindNav();
 bindModeHooks();
 void loadRank();

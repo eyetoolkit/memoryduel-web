@@ -39,6 +39,7 @@ import type { CategoryTiersApi } from '../shared/category-tiers';
    🔴 只 import 这层薄封装（~2KB），重引擎仍是 openShareCard() 内部的 import() ——
       本页不开图就不下载那 20 多 KB。 */
 import { openShareCard } from '../games/share-card';
+import { initViewTransitions } from '../shared/view-transition';
 
 /* 🔴 刻意**不**用 declare global 扩展 Window：
    battle.ts 已经全局声明过 window.MemoryDuelQuiz（其 CATEGORIES 形状是 {id,label}），
@@ -333,7 +334,7 @@ function renderCategories(): void {
     const noQ = resolved && count === 0;
     return `<button class="cat cat-card${noQ ? ' locked' : ''}" data-cat="${esc(c.id)}"${
       noQ ? ' disabled' : ''} role="radio" aria-checked="false">
-        <span class="ci cat-icon">${esc(c.icon || '🧩')}</span>
+        <span class="ci cat-icon" aria-hidden="true">${categoryIconSvg(String(c.id || ''))}</span>
         <span class="cn cat-name">${esc(name)}</span>
         <span class="cq cat-count">${esc(countText)}</span>${
         tierBadge(c.id, lang)}
@@ -752,20 +753,64 @@ function joinRoom(): void {
   location.href = `${langPrefix()}/train?room=${encodeURIComponent(code)}&lang=${curLang()}`;
 }
 
+const CATEGORY_PATHS: Record<string, string> = {
+  science: 'flask',
+  history: 'landmark',
+  geography: 'globe',
+  sports: 'ball',
+  movies: 'film',
+  tech: 'laptop',
+  culture: 'palette',
+  general: 'brain',
+  games: 'gamepad',
+  music: 'music',
+  nature: 'leaf',
+  arts: 'frame',
+};
+
+const ICON_BODY: Record<string, string> = {
+  flask: '<path d="M9 3h6M10 3v6l-5.5 9.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7 15h10"/>',
+  landmark: '<path d="M3 21h18M4 10h16M12 3l9 5H3l9-5ZM6 10v11M10 10v11M14 10v11M18 10v11"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/>',
+  ball: '<circle cx="12" cy="12" r="9"/><path d="m12 7 4.5 3.3-1.7 5.2H9.2l-1.7-5.2L12 7ZM12 3v4M4.5 9l3 1.3M5.7 18.5l2.5-3M18.3 18.5l-2.5-3M19.5 9l-3 1.3"/>',
+  film: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 7h4M3 12h4M3 17h4M17 7h4M17 12h4M17 17h4"/>',
+  laptop: '<rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/>',
+  palette: '<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2a10 10 0 0 0 0 20 2.5 2.5 0 0 0 2.5-2.5c0-.6-.2-1.2-.6-1.6-.4-.4-.6-.9-.6-1.4a2.5 2.5 0 0 1 2.5-2.5H18a4 4 0 0 0 4-4c0-4.4-4.5-8-10-8Z"/>',
+  brain: '<path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/>',
+  gamepad: '<rect x="2" y="6" width="20" height="12" rx="5"/><path d="M7 10v4M5 12h4M15 11h.01M18 13h.01"/>',
+  music: '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+  leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
+  frame: '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/>',
+  target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  check: '<circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/>',
+  bot: '<rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4"/><circle cx="9" cy="13" r=".6"/><circle cx="15" cy="13" r=".6"/><path d="M9 17h6"/>',
+};
+
+function lineIcon(id: string, size = 22): string {
+  const body = ICON_BODY[id] || ICON_BODY.brain;
+  return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;display:block">${body}</svg>`;
+}
+
+function categoryIconSvg(catId: string): string {
+  const key = CATEGORY_PATHS[catId] || 'brain';
+  return lineIcon(key, 22);
+}
+
 /* ─── 侧栏规则：只讲本游戏真实的规则 ─── */
 
 function renderRules(): void {
   const host = el<HTMLDivElement>('kbRules');
   if (!host) return;
   const rows: Array<[string, string]> = [
-    ['🎯', tr('dl.rule_rounds', '10 questions per duel')],
-    ['⏱️', tr('dl.rule_time', '15 seconds per question')],
-    ['✅', tr('dl.rule_score', 'Correct = 5–15 pts by speed, final question ×2')],
-    ['🤖', tr('dl.rule_ai', 'vs AI: unranked practice — never changes rating')],
-    ['🌐', tr('dl.rule_online', 'Online: human-vs-human quiz rooms move rating (AI fallback does not)')],
+    [lineIcon('target', 18), tr('dl.rule_rounds', '10 questions per duel')],
+    [lineIcon('clock', 18), tr('dl.rule_time', '15 seconds per question')],
+    [lineIcon('check', 18), tr('dl.rule_score', 'Correct = 5–15 pts by speed, final question ×2')],
+    [lineIcon('bot', 18), tr('dl.rule_ai', 'vs AI: unranked practice — never changes rating')],
+    [lineIcon('globe', 18), tr('dl.rule_online', 'Online: human-vs-human quiz rooms move rating (AI fallback does not)')],
   ];
   host.innerHTML = rows
-    .map(([ico, nm]) => `<div class="dc-side-row"><span class="ico">${esc(ico)}</span><span class="nm">${esc(nm)}</span></div>`)
+    .map(([icoSvg, nm]) => `<div class="dc-side-row"><span class="ico" aria-hidden="true">${icoSvg}</span><span class="nm">${esc(nm)}</span></div>`)
     .join('');
 }
 
@@ -853,6 +898,8 @@ function main(): void {
     });
   }
 }
+
+initViewTransitions();
 
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', main);
