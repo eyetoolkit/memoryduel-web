@@ -43,9 +43,9 @@ test('P0-5 _redirects：/j/* 302 一跳直达 /train?room=:splat 且其余关键
 test('P0-5 _headers：/train 命中 60s 短缓存且 P0-4 CSP / embed 头不回退', () => {
   const blocks = parseHeaderBlocks(read('public/_headers'));
   assert.ok(blocks.has('/train'), '必须有 /train 路径块');
-  assert.ok(blocks.get('/train').headers.includes('Cache-Control: public, max-age=60, must-revalidate'));
+  assert.ok(blocks.get('/train').headers.includes('Cache-Control: public, max-age=60, stale-while-revalidate=300'));
   assert.ok(blocks.has('/train/'), '必须有 /train/ 路径块');
-  assert.ok(blocks.get('/train/').headers.includes('Cache-Control: public, max-age=60, must-revalidate'));
+  assert.ok(blocks.get('/train/').headers.includes('Cache-Control: public, max-age=60, stale-while-revalidate=300'));
   const all = [...blocks.values()].flatMap((b) => b.headers).join('\n');
   assert.ok(blocks.get('/*').headers.some((h) => h.includes("script-src-attr 'none'")), '全局 CSP 保留 script-src-attr');
   assert.ok(blocks.get('/embed/daily/')?.headers.some((h) => h.includes('frame-ancestors *')), 'embed 覆盖保留 frame-ancestors *');
