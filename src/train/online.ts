@@ -9,6 +9,8 @@ import { markTier, flushTiers } from './state.ts';
 import { mdApi, ensureSession, getPid, setPid } from './net.ts';
 import { showError, renderOptionsHtml, bindOptionButtons } from './render.ts';
 import { buildResultActionsHtml, bindResultActions, runtimeImport } from './result.ts';
+import { createAdaptivePoll } from '../shared/poll-gate.ts';
+import type { AdaptivePollHandle } from '../shared/poll-gate.ts';
 import type { QuestionItem, OnlineAnswerItem, RevealData } from './types.ts';
 
 interface OnlineRoomState {
@@ -62,10 +64,18 @@ function olShowError(msg: string): void {
   showError(msg);
 }
 
+/* B11B：OL.statusTimer / pollTimer / waitIv 统一存放 AdaptivePollHandle（truthy/null 语义与原 timer id 完全一致）。
+   隐藏标签页自动降频、回前台立即补拉，停止时 removeEventListener 清理 visibilitychange 监听。 */
+function stopOlPoll(key: 'statusTimer' | 'pollTimer' | 'waitIv'): void {
+  const h = OL[key] as unknown as AdaptivePollHandle | null;
+  if (h && typeof h.stop === 'function') h.stop();
+  else if (h) clearInterval(h as any);
+  OL[key] = null;
+}
 function olCleanup(): void {
-  if (OL.statusTimer) { clearInterval(OL.statusTimer); OL.statusTimer = null; }
-  if (OL.pollTimer) { clearInterval(OL.pollTimer); OL.pollTimer = null; }
-  if (OL.waitIv) { clearInterval(OL.waitIv); OL.waitIv = null; }
+  stopOlPoll('statusTimer');
+  stopOlPoll('pollTimer');
+  stopOlPoll('waitIv');
   if (OL.queueTimer) { clearTimeout(OL.queueTimer); OL.queueTimer = null; }
   if (OL.timer) { clearInterval(OL.timer); OL.timer = null; }
   const wc = document.getElementById('olWaitingCard');
@@ -144,16 +154,23 @@ function showWaiting(room: any): void {
   if (ib) ib.addEventListener('click', () => { openKnowledgeInvite(OL.code); });
   /* host 进等待页自动弹一次邀请卡；guest 不弹。 */
   if (OL.isHost) openKnowledgeInvite(OL.code);
-  // 轮询:开局后自动进入对局
-  if (OL.statusTimer) clearInterval(OL.statusTimer);
-  OL.statusTimer = setInterval(() => {
-    mdApi('GET', '/api/md/room/status?code=' + encodeURIComponent(OL.code)).then((st: any) => {
-      if (st.status === 'playing') {
-        clearInterval(OL.statusTimer); OL.statusTimer = null;
+  // 轮询:开局后自动进入对局（B11B：前台 2s / 后台 15s 自适应，回前台立即补拉，30 分钟墙钟超时保护）
+  stopOlPoll('statusTimer');
+  OL.statusTimer = createAdaptivePoll({
+    visibleMs: 2000,
+    hiddenMs: 15000,
+    maxDurationMs: 30 * 60 * 1000,
+    run: () => mdApi('GET', '/api/md/room/status?code=' + encodeURIComponent(OL.code)).then((st: any) => {
+      if (st && st.status === 'playing') {
+        stopOlPoll('statusTimer');
         fetchQuestions();
       }
-    }).catch(() => { /* ignore */ });
-  }, 2000);
+    }).catch(() => { /* ignore */ }),
+    onTimeout: () => {
+      stopOlPoll('statusTimer');
+      olShowError(T('lobby.room_not_found', 'Room not found, full, or expired.'));
+    },
+  }) as unknown as typeof OL.statusTimer;
 }
 
 function kbGameName(): string {
@@ -213,7 +230,7 @@ function fetchQuestions(): void {
 }
 
 function beginOnlineBattle(questions: QuestionItem[]): void {
-  if (OL.statusTimer) { clearInterval(OL.statusTimer); OL.statusTimer = null; }
+  stopOlPoll('statusTimer');
   if (!questions || !questions.length) { olShowError(T('room.bank_empty', 'Quiz bank is empty. Cannot start.')); return; }
   // 收起等待室,恢复对战面板
   const wc = document.getElementById('olWaitingCard');
@@ -448,9 +465,12 @@ function showOnlineNext(noteText: string): void {
 }
 
 function startOppPolling(): void {
-  if (OL.pollTimer) clearInterval(OL.pollTimer);
-  OL.pollTimer = setInterval(() => {
-    mdApi('GET', '/api/md/room/status?code=' + encodeURIComponent(OL.code)).then((st: any) => {
+  // B11B：前台 2.5s 比分同步，隐藏标签页降到 15s（/room/status 只读不续命，后台无界面可看故无需高频），回前台立即补拉
+  stopOlPoll('pollTimer');
+  OL.pollTimer = createAdaptivePoll({
+    visibleMs: 2500,
+    hiddenMs: 15000,
+    run: () => mdApi('GET', '/api/md/room/status?code=' + encodeURIComponent(OL.code)).then((st: any) => {
       if (st && st.status === 'expired') { renderOnlineExpired(); return; }
       const ps = (st && st.players) || [];
       let opp: any = null;
@@ -460,14 +480,14 @@ function startOppPolling(): void {
         if (opp.name) $id('battleBotName').textContent = opp.name;
       }
       updateOnlineScores();
-    }).catch(() => { /* ignore */ });
-  }, 2500);
+    }).catch(() => { /* ignore */ }),
+  }) as unknown as typeof OL.pollTimer;
 }
 
 function finishOnline(isRetry?: boolean): void {
   clearInterval(OL.timer);
   flushTiers();
-  if (OL.pollTimer) { clearInterval(OL.pollTimer); OL.pollTimer = null; }
+  stopOlPoll('pollTimer');
   if (OL.settling && !isRetry) return;
   OL.settling = true;
   /* G0-2：先补交所有未确认作答（含超时），再请求服务端结算。 */
@@ -532,7 +552,7 @@ function renderOnlineExpired(): void {
 function finishOnlineWaitOpponent(): void {
   const card = document.getElementById('battleCard');
   if (!card) return;
-  if (OL.waitIv) clearInterval(OL.waitIv);
+  stopOlPoll('waitIv');
   card.innerHTML =
     '<div class="battle-result draw">' +
       '<h2>' + (getLang() === 'zh' ? '⏳ 等待对手完成' : '⏳ Waiting for your opponent') + '</h2>' +
@@ -546,25 +566,37 @@ function finishOnlineWaitOpponent(): void {
       '<div class="score-big" style="margin-top:16px">' + (OL.myScore || 0) + ' : ' + (OL.oppScore || 0) + '</div>' +
     '</div>';
 
-  let tries = 0;
-  OL.waitIv = setInterval(() => {
-    tries++;
-    if (tries > 700) {
-      clearInterval(OL.waitIv); OL.waitIv = null;
+  // B11B：按真实墙钟限制总时长 35 分钟（原按 tick 计数在降频后会拉长到数小时）；
+  // 前台 3s / 后台 15s 轮询状态；每 15s 仅在前台补发一次 finish 触发服务端超时收敛。
+  const startedWall = Date.now();
+  let lastFinishPost = startedWall;
+  OL.waitIv = createAdaptivePoll({
+    visibleMs: 3000,
+    hiddenMs: 15000,
+    maxDurationMs: 35 * 60 * 1000,
+    onTimeout: () => {
+      stopOlPoll('waitIv');
       renderOnlineFinishError(new Error('still_waiting_timeout'));
-      return;
-    }
-    const hint = document.getElementById('olWaitHint');
-    if (hint && tries >= 40) hint.textContent = olMsg('waitLong');
-    mdApi('GET', '/api/md/room/status?code=' + encodeURIComponent(OL.code))
-      .then((st: any) => {
+    },
+    run: async () => {
+      const nowMs = Date.now();
+      if (nowMs - startedWall >= 35 * 60 * 1000) {
+        stopOlPoll('waitIv');
+        renderOnlineFinishError(new Error('still_waiting_timeout'));
+        return;
+      }
+      const hint = document.getElementById('olWaitHint');
+      if (hint && nowMs - startedWall >= 120000) hint.textContent = olMsg('waitLong');
+      try {
+        const st = await mdApi('GET', '/api/md/room/status?code=' + encodeURIComponent(OL.code));
+        if (!OL.waitIv) return;
         if (st && st.status === 'expired') {
-          clearInterval(OL.waitIv); OL.waitIv = null;
+          stopOlPoll('waitIv');
           renderOnlineExpired();
           return;
         }
         if (st && st.status === 'finished') {
-          clearInterval(OL.waitIv); OL.waitIv = null;
+          stopOlPoll('waitIv');
           finishOnlineShowResult(null, st);
           return;
         }
@@ -578,21 +610,23 @@ function finishOnlineWaitOpponent(): void {
           const big = card.querySelector('.score-big');
           if (big) big.textContent = OL.myScore + ' : ' + OL.oppScore;
         }
-      })
-      .catch(() => { /* 网络抖动：下一拍再试 */ });
-    // 每 15 秒重试一次 finish，触发服务端 30 分钟 / 10 分钟静默收敛
-    if (tries % 5 === 0) {
-      mdApi('POST', '/api/md/room/finish', { code: OL.code }).then((d: any) => {
-        if (d && (d.expired || d.status === 'expired')) {
-          if (OL.waitIv) { clearInterval(OL.waitIv); OL.waitIv = null; }
-          renderOnlineExpired();
-        } else if (d && d.status === 'finished') {
-          if (OL.waitIv) { clearInterval(OL.waitIv); OL.waitIv = null; }
-          finishOnlineShowResult(null, d);
-        }
-      }).catch(() => { /* ignore */ });
-    }
-  }, 3000);
+      } catch (_) { /* 网络抖动：下一拍再试 */ }
+      // 每 15 秒（仅前台标签页）重试一次 finish，触发服务端 30 分钟 / 10 分钟静默收敛
+      if (nowMs - lastFinishPost >= 15000 && !(typeof document !== 'undefined' && document.hidden)) {
+        lastFinishPost = nowMs;
+        try {
+          const d = await mdApi('POST', '/api/md/room/finish', { code: OL.code });
+          if (d && (d.expired || d.status === 'expired')) {
+            stopOlPoll('waitIv');
+            renderOnlineExpired();
+          } else if (d && d.status === 'finished') {
+            stopOlPoll('waitIv');
+            finishOnlineShowResult(null, d);
+          }
+        } catch (_) { /* ignore */ }
+      }
+    },
+  }) as unknown as typeof OL.waitIv;
 }
 
 function finishOnlineShowResult(finishErr: any, finishData: any): void {
