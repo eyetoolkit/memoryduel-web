@@ -102,6 +102,24 @@
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
 <link rel="stylesheet" href="/css/consent-md.css?v=md1">
 <script src="/shared/analytics.js?v=ph0-2" defer></script>
+<style data-vt-opt-in>
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+  animation-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root),
+  ::view-transition-group(*),
+  ::view-transition-image-pair(*) {
+    animation: none;
+  }
+}
+</style>
 </head>
 
 <body class="home-arena">

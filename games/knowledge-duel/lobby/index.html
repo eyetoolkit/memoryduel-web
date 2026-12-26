@@ -47,6 +47,24 @@
 <link rel="stylesheet" href="/shared/consent.css?v=ph0-1">
 <link rel="stylesheet" href="/css/consent-md.css?v=md1">
 <script src="/shared/analytics.js?v=ph0-2" defer></script>
+<style data-vt-opt-in>
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+  animation-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root),
+  ::view-transition-group(*),
+  ::view-transition-image-pair(*) {
+    animation: none;
+  }
+}
+</style>
 </head>
 <body class="kb-page">
 
@@ -121,7 +139,7 @@
     <!-- 🔴 一键快速匹配：复用 kbMatchBtn 的 startMatch()（真实 /api/md/match/join），
          选中分类（默认 general）即开打，落入 train.html?room=CODE。 -->
     <div class="kb-cta-row">
-      <button class="btn btn-primary kb-start" id="kbMatchBtn"><span class="bolt" aria-hidden="true">⚡</span><span data-i18n="home_v2.cta_start">Start a Knowledge Duel</span></button>
+      <button class="btn btn-primary kb-start" id="kbMatchBtn"><span class="bolt" aria-hidden="true" style="display:inline-flex;align-items:center"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><span data-i18n="home_v2.cta_start">Start a Knowledge Duel</span></button>
     </div>
     <p class="kb-status" id="kbStatus" role="status" aria-live="polite" hidden></p>
     <!-- W2-3：匹配兜底入口。后端 /api/md/match/poll 8s 无人已自动 AI 兜底；
@@ -169,7 +187,7 @@
 
       <!-- 01 · 建房邀友 —— W0-4：好友约战提到第一张卡（异步战书先行） -->
       <button class="kb-mode feat" id="kbCreateBtn" type="button" data-mode="create">
-        <div class="mi" aria-hidden="true">🏠</div>
+        <div class="mi" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></div>
         <div>
           <div class="mt" data-i18n="dl.mt_create">Create a duel</div>
           <div class="md" data-i18n="dl.md_create">Get a 6-character code, share it with a friend, and wait for them to finish. You can play in the meantime.</div>
@@ -180,7 +198,7 @@
       <!-- 02 · 每日挑战（P0-3，2026-11-24）：后端 /api/md/kdaily/* 同题同卷、服务端判分、
            连胜 + 日榜，UTC 00:00 重置。是「每天都回来」的入口。 -->
       <a class="kb-mode" id="kbDailyBtn" href="/daily/" data-mode="daily">
-        <div class="mi" aria-hidden="true">📅</div>
+        <div class="mi" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
         <div>
           <div class="mt" data-i18n="dl.mt_daily">Daily challenge</div>
           <div class="md" data-i18n="dl.md_daily">Ten questions, one attempt, the same set for everyone. Server-scored, with a streak and a daily board — new set at 00:00 UTC.</div>
@@ -190,9 +208,9 @@
 
       <!-- 03 · AI 陪练 —— W0-4：不再冒充 rival / 主推；href 由 JS 按选中分类回填 -->
       <a class="kb-mode" id="kbAiBtn" href="/train?mode=ai&cat=general" data-mode="ai">
-        <div class="mi" aria-hidden="true">🤖</div>
+        <div class="mi" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4"/><circle cx="9" cy="13" r=".6"/><circle cx="15" cy="13" r=".6"/><path d="M9 17h6"/></svg></div>
         <div>
-          <div class="mt" data-i18n="home_v2.tab_ai">🤖 AI practice</div>
+          <div class="mt" data-i18n="home.feat_ai">AI Sparring</div>
           <div class="md" data-i18n="dl.md_ai">Ten questions, 15s each. Correct answers score 5–15 by speed, final question ×2. Practice vs AI — never changes rating.</div>
           <span class="kb-tag" data-i18n="lobby_ui.tag_practice">Warm-up</span>
         </div>
@@ -200,7 +218,7 @@
 
       <!-- 04 · 输码加入 -->
       <div class="kb-mode" data-mode="join">
-        <div class="mi" aria-hidden="true">🔑</div>
+        <div class="mi" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.75px;flex:none"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M14 9l3 3"/></svg></div>
         <div>
           <div class="mt" data-i18n="dl.mt_join">Join with a code</div>
           <div class="md" data-i18n="dl.md_join">Already have a code from someone else? Enter it and jump straight into their duel.</div>

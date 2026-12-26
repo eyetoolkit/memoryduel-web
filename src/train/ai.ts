@@ -263,8 +263,15 @@ function renderHintButton(): void {
   if (B.practiceMode || B.hintUsed >= B.hintMax || B.phase !== 'question' || B.answered) return;
   const btn = document.createElement('button');
   btn.className = 'btn battle-hint';
-  btn.textContent = '💡 ' + T('duel.hint', 'Hint') + ' −' + B.hintCost + ' ' +
+  btn.style.display = 'inline-flex';
+  btn.style.alignItems = 'center';
+  btn.style.justifyContent = 'center';
+  btn.style.gap = '6px';
+  btn.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>';
+  const hintLabel = document.createElement('span');
+  hintLabel.textContent = T('duel.hint', 'Hint') + ' −' + B.hintCost + ' ' +
     T('duel.coins', 'coins') + ' (' + (B.hintMax - B.hintUsed) + ')';
+  btn.appendChild(hintLabel);
   btn.addEventListener('click', () => {
     if (B.answered || B.phase !== 'question' || btn.disabled || !B.duelId) return;
     btn.disabled = true;
