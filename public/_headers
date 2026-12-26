@@ -10,10 +10,10 @@
  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; worker-src 'self'; manifest-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'
   Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
 
-# HTML 短缓存 1 分钟（2026-10-29：600→60。600 会让发版后已打开过的
-# 用户最多 10 分钟看不到新版——图标改版当天实测撞上；60s 与 /battle 对齐）
+# HTML 短缓存 1 分钟 + 5 分钟 SWR（2026-10-29：600→60；2026-12-26 B12：去掉 must-revalidate，
+# 保留 60s 新鲜期，过期后允许边缘/浏览器先复用旧副本并后台回源刷新，减少首屏等待）
 /
-  Cache-Control: public, max-age=60, must-revalidate
+  Cache-Control: public, max-age=60, stale-while-revalidate=300
 
 # PWA manifest 短期缓存
 /manifest*.webmanifest
@@ -49,15 +49,15 @@
 # P0-5（2026-12-25）：规范地址统一为 /train，200 页面本体命中 60s 短缓存（原先只写 /train.html，
 # 请求 /train 只拿到 CF 默认 max-age=0）。/train.html 规则保留供兼容重定向及旧引用使用。
 /train
-  Cache-Control: public, max-age=60, must-revalidate
+  Cache-Control: public, max-age=60, stale-while-revalidate=300
 /train/
-  Cache-Control: public, max-age=60, must-revalidate
+  Cache-Control: public, max-age=60, stale-while-revalidate=300
 /train.html
-  Cache-Control: public, max-age=60, must-revalidate
+  Cache-Control: public, max-age=60, stale-while-revalidate=300
 /battle
-  Cache-Control: public, max-age=60, must-revalidate
+  Cache-Control: public, max-age=60, stale-while-revalidate=300
 /battle/
-  Cache-Control: public, max-age=60, must-revalidate
+  Cache-Control: public, max-age=60, stale-while-revalidate=300
 
 # service worker 永不缓存（浏览器拿到旧 SW 会锁死更新，必须每次回源）
 /sw.js

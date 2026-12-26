@@ -62,7 +62,7 @@ test('P1-1 静态产物：引擎 hash chunk + immutable 缓存 + 薄壳内联引
   const assetTrain = blocks.find((b) => b.startsWith('/assets/train/*\n'));
   assert.ok(assetTrain && assetTrain.includes('max-age=31536000') && assetTrain.includes('immutable'), '/assets/train/* 必须 immutable');
   const trainHtmlBlock = blocks.find((b) => b.startsWith('/train\n'));
-  assert.ok(trainHtmlBlock && trainHtmlBlock.includes('max-age=60, must-revalidate'), '/train HTML 60s 缓存不回退');
+  assert.ok(trainHtmlBlock && trainHtmlBlock.includes('max-age=60, stale-while-revalidate=300'), '/train HTML 60s 缓存不回退');
   assert.ok(headers.includes("script-src-attr 'none'"), 'CSP script-src-attr none 不回退');
 
   // package.json 注册检查
