@@ -185,3 +185,15 @@ test('M T8 unhandledrejection 精准兜底仅拦截跨页 VT 中止异常', () =
   fns[0]({ reason: { name: 'TypeError', message: 'Transition was aborted elsewhere' }, preventDefault() { prevented++; } });
   assert.equal(prevented, 1);
 });
+
+test('T8 resolveDestUrl 优先读取真实 Chromium PageSwapEvent.activation.entry.url 并对非白名单目的 skip', () => {
+  let skipped = 0;
+  const fakeWin = { location: { pathname: '/games/knowledge-duel/lobby/', search: '', href: 'https://www.memoryduel.com/games/knowledge-duel/lobby/' }, matchMedia: () => ({ matches: false }) };
+  const fakeDoc = { defaultView: fakeWin, documentElement: { getAttribute: () => null }, body: { classList: { contains: () => false } }, querySelectorAll: () => [] };
+  const evObj = {
+    viewTransition: { ready: Promise.resolve(), finished: Promise.resolve(), skipTransition() { skipped++; } },
+    activation: { entry: { url: 'https://www.memoryduel.com/train' } },
+  };
+  handlePageSwap(evObj, fakeWin, fakeDoc);
+  assert.equal(skipped, 1, 'activation.entry.url 为非白名单时源 pageswap 必须主动 skipTransition');
+});
