@@ -23,6 +23,8 @@
 
 import type {} from '../shared/duel-room';
 import { shareInvite } from '../games/share-card';
+import { createAdaptivePoll } from '../shared/poll-gate.ts';
+import type { AdaptivePollHandle } from '../shared/poll-gate.ts';
 
 type Room = { code: string; game?: string; players?: any[]; status?: string; round?: number; totalRounds?: number };
 
@@ -634,27 +636,38 @@ function renderWaiting(code: string, st: any) {
 }
 
 /* 轮询等对手：房间是异步对战，客人可能几分钟后才进来 */
-let pollTimer: number | null = null;
+let pollTimer: AdaptivePollHandle | null = null;
+function stopPolling(): void {
+  if (pollTimer) { pollTimer.stop(); pollTimer = null; }
+}
 function pollStatus(code: string) {
-  if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
-  pollTimer = window.setInterval(async () => {
-    try {
+  // B11B：等待开局前台 3s / 后台 15s 自适应，回前台立即补拉；30 分钟墙钟超时保护（对齐服务端 30min 超时）
+  stopPolling();
+  pollTimer = createAdaptivePoll({
+    visibleMs: 3000,
+    hiddenMs: 15000,
+    maxDurationMs: 30 * 60 * 1000,
+    run: async () => {
       const st = await C().roomStatus(code);
       const line = document.getElementById('playersLine');
       if (line) {
         line.textContent = t('duel.players_in', 'In the duel: ') + (st.players || []).map((p: any) => p.name).join(', ');
       }
-      if (st.status === 'playing') {
-        if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+      if (st.status === 'playing' && pollTimer) {
+        stopPolling();
         renderPlay(code, st);
       }
-    } catch (_) { /* 轮询失败静默：下一拍再试，不打断等待 UI */ }
-  }, 3000);
+    },
+    onTimeout: () => {
+      stopPolling();
+      renderError(t('duel.timeout', 'Time up'), () => enterRoom(code));
+    },
+  });
 }
 
 /* ═══════════ 阶段 3：逐轮记忆对战 ═══════════ */
 async function renderPlay(code: string, st: any) {
-  if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+  stopPolling();
   const total = Number(st.totalRounds || roundsOf());
 
   /* 🔴 2026-10-13 深度审核：刷新/重进要从**已答轮次之后**继续。
@@ -1260,42 +1273,46 @@ function waitOpponent(code: string) {
     });
   }
 
-  if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
-  let ticks = 0;
-  pollTimer = window.setInterval(async () => {
-    ticks++;
-    try {
-      const st = await C().roomStatus(code);
-      // 期间比分会变（对手在打）——顺手刷新，让玩家看到进度
-      const box = document.getElementById('waitScores');
-      if (box && st.players) {
-        box.innerHTML = st.players.slice()
-          .sort((a: any, b: any) => (b.score || 0) - (a.score || 0))
-          .map((p: any) => `
+  // B11B：终局等待前台 3s / 后台 15s 自适应；按真实墙钟满 5 分钟兜底触发一次 finish（不受后台降频拉长影响）
+  stopPolling();
+  const waitStart = Date.now();
+  let finishTriggered = false;
+  pollTimer = createAdaptivePoll({
+    visibleMs: 3000,
+    hiddenMs: 15000,
+    run: async () => {
+      if (pollTimer === null) return;
+      try {
+        const st = await C().roomStatus(code);
+        // 期间比分会变（对手在打）——顺手刷新，让玩家看到进度
+        const box = document.getElementById('waitScores');
+        if (box && st.players) {
+          box.innerHTML = st.players.slice()
+            .sort((a: any, b: any) => (b.score || 0) - (a.score || 0))
+            .map((p: any) => `
             <div class="dc-rank-row ${p.pid === myPid ? 'me' : ''}">
               <span class="ico">${ICON}</span>
               <span class="nm">${esc(p.name)}${p.pid === myPid ? ' · ' + esc(t('duel.you', 'you')) : ''}</span>
               <span class="sc">${esc(p.score || 0)}</span>
             </div>`).join('');
-      }
-      if (st.status === 'finished') {
-        if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
-        room = { code, ...st };
-        renderFinalScore(code, st, true);
-        return;
-      }
-    } catch (_) { /* 下一拍再试 */ }
+        }
+        if (st.status === 'finished' && pollTimer) {
+          stopPolling();
+          room = { code, ...st };
+          renderFinalScore(code, st, true);
+          return;
+        }
+      } catch (_) { /* 下一拍再试 */ }
 
-    /* 🔴 兜底：轮询 5 分钟仍没结束，主动调一次 finish。
-       覆盖「对手的最后一答没能触发结算」（例如请求被网关截断、
-       或 D1 唯一索引竞态导致那一答没拿到结算权）。
-       服务端此时已能判定赛程完成 → 正常结算；
-       若对手确实还没打完 → 回 WAITING_FOR_OPPONENT，继续等。 */
-    if (ticks >= 100) {   // 3s × 100 ≈ 5 分钟
-      if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
-      void tryFinish(code);
-    }
-  }, 3000);
+      /* 🔴 兜底：真实时间等待满 5 分钟仍没结束，主动调一次 finish（原 ticks>=100 在后台降频后会拖到 25 分钟）。
+         服务端此时已能判定赛程完成 → 正常结算；若对手确实还没打完 → 回 WAITING_FOR_OPPONENT，继续等。 */
+      if (!finishTriggered && (Date.now() - waitStart) >= 5 * 60 * 1000) {
+        finishTriggered = true;
+        stopPolling();
+        void tryFinish(code);
+      }
+    },
+  });
 }
 
 /** 兜底结算：只在「服务端判定赛程已完成」时才算成功 */
@@ -1417,7 +1434,7 @@ async function main() {
         C().roomStatus(codeNow)
           .then((st: any) => {
             if (st.status === 'playing' && pollTimer) {
-              clearInterval(pollTimer); pollTimer = null;
+              stopPolling();
               renderPlay(codeNow, st);
             }
           })
