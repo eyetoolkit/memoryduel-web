@@ -86,9 +86,9 @@ test('M T8 VT 命名唯一、bfcache/无 VT 清理、低动效 skip 与拒绝 Pr
 
   const win = fakeWin('/', '');
   let skipped = 0;
-  handlePageSwap({ viewTransition: { ready: Promise.resolve(), finished: Promise.resolve() }, destination: { url: 'https://www.memoryduel.com/train?mode=ai' } }, win, doc);
+  handlePageSwap({ viewTransition: { ready: Promise.resolve(), finished: Promise.resolve(), skipTransition() { skipped++; } }, destination: { url: 'https://www.memoryduel.com/train?mode=ai' } }, win, doc);
   assert.equal(doc._els.main._props['view-transition-name'] || '', '', '非白名单目的页不得分配 name');
-  assert.equal(skipped, 0, 'BD 契约：非白名单目的页不抢 skip，靠目的页 opt-in 自动退回普通跳转');
+  assert.equal(skipped, 1, '非白名单目的页主动 skipTransition：线上实测不 skip 会触发浏览器内部 opt-in disabled 异常');
 
   win.matchMedia = () => ({ matches: false });
   const src = read('src/shared/view-transition.ts');
@@ -98,6 +98,7 @@ test('M T8 VT 命名唯一、bfcache/无 VT 清理、低动效 skip 与拒绝 Pr
 
   const nonWl = fakeWin('/train', '?mode=ai');
   assert.equal(initViewTransitions(nonWl, doc), false);
+  assert.ok((nonWl._handlers.unhandledrejection || []).length === 1, '被 mode query 排除但内联了 opt-in 的首页仍挂守卫');
   const wl = fakeWin('/', '');
   assert.equal(initViewTransitions(wl, doc), true);
   assert.equal(initViewTransitions(wl, doc), true);
