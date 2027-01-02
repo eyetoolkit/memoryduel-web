@@ -1,142 +1,20 @@
-/* ═══════════════════════════════════════════════════════════════
-   MemoryDuel Service Worker —— 最小可用 PWA 策略
-   ────────────────────────────────────────────────────────────────
-   移植自 NumeriDuel 已上线的 sw.js（同一套策略）。
-
-   原则（与 CF Pages + HTML max-age=0 must-revalidate 约束共存）：
-   1. /api/、/ws 绝不拦截 —— 榜单/会话/教师端数据永远走网络
-      （本站 API：/api/md/*、/api/teacher/* 均在 /api/ 下）
-   2. /assets/（vite 带 hash、内容不变）与 /fonts/：cache-first
-   3. 页面导航（HTML）：network-first —— 永远优先最新版，断网才用缓存
-   4. 其余同源静态（/css/、/js/、/shared/、图标等）：stale-while-revalidate
-   换版本：V 常量升级即弃旧缓存。
-
-   🔴 2026-10-26：V 从 mdusw-v1 升到 mdusw-v2 ——
-      分享卡主色改靛蓝 + 字体栈换拉丁字体，/shared/share-card.js 内容变了。
-      /shared/ 是 stale-while-revalidate：首次访问会先吐旧缓存（用户看到的
-      还是旧橙卡片），要等第二次访问才更新。分享卡是**分享出去**的东西，
-      旧橙卡发出去就是品牌事故，所以直接升 V 把旧缓存整个清掉。
-
-   🔴 2026-10-29：V 从 mdusw-v2 升到 mdusw-v3 ——
-      首页游戏卡 emoji → 手绘 SVG 图标改版上线，但 / HTML max-age=600
-      让部分已打开过的用户拿到旧 HTML + 旧 SW 缓存。升 V 强制弃掉全部
-      客户端旧缓存；同日 / 的 max-age 600→60（见 _headers）。
-
-   🔴 2026-11-05：V 从 mdusw-v3 升到 mdusw-v4 ——
-      三站对齐改版（方案 A）新增 /shared/align.css，并改了
-      /shared/theme.js 的 DARK_TC / LIGHT_TC（#0B1120/#FAF6F1 →
-      #12131F/#F4F5F9）。/shared/ 是 stale-while-revalidate：V 不变的话
-      activate 不清旧缓存，老用户首次访问仍会命中缓存里的旧 theme.js，
-      把 iOS 状态栏 / PWA 启动页改回暖橙，等于改版对用户没生效。
-      升 V 让 activate 一次性弃掉 mdusw-v3 全部旧缓存。
-
-   ⚠️ 记录与成绩走 localStorage（无后端账号），离线可用性与 SW 无关；
-      本 SW 只解决「断网时页面还能打开 + 静态资源秒开」。
-
-   🔴 MEM-REBOOT Wave 3：V 从 mdusw-v6 升到 mdusw-v7 ——
-      697 个 /quiz/* 知识页下线改由 Pages Function 410 承载，站内零 301/302，
-      首页与游戏控制器全面换新。升 V 一次性弃掉 mdusw-v6 全部旧缓存，
-      阻断旧 quiz 页面离线缓存复活；同时显式跳过 /quiz/ 与 /api/ 缓存。
-   🔴 2026-12-31（卡片审计 ⑤）：V 从 mdusw-v8 升到 mdusw-v9 ——
-      分享卡引擎 share-card.js / challenge-report.mjs 改版（1200×630 文字避让与折行、
-      战书副标题六语化），页面引用串同步升版（share-card ?v=2/4、challenge-report ?v=2）。
-      /shared/ 与 /js/ 走 stale-while-revalidate，不升 V 老用户首访仍拿旧引擎。
-   🔴 2027-01-01（卡片审计 ⑥）：V 从 mdusw-v9 升到 mdusw-v10 ——
-      清理死代码：分享卡引擎删掉第二渲染路径 toSVG（share-card.js 变短、内容变了），
-      MD 侧 invite 引擎（/shared/invite-card.mjs）与退役知识大厅死链一并移除；
-      页面引用串同步升版（share-card ?v=3/5）。升 V 弃掉旧缓存。
-   ═══════════════════════════════════════════════════════════════ */
-const V = 'mdusw-v10';
-/* T-054：只有「带内容 hash 的构建产物」才允许 cache-first。
-   旧实现 ASSET_RE = /^\/(assets|fonts)\// 把非 hash 的 /assets/js/home.mjs 也一刀切
-   cache-first，源站发布新版后普通刷新永远拿到旧内容。 */
-const HASHED_ASSET_RE = /^\/assets\/[^/]+-[A-Za-z0-9_-]{8,}\.(js|css|woff2?|png|jpe?g|webp|svg|json)$/;
-const FONT_RE = /^\/fonts\//;
-const ICON_RE = /^\/(favicon\.ico|apple-touch-icon\.png|icon-192\.png|icon-512\.png|icon-maskable-512\.png|manifest(\.[a-z]{2})?\.webmanifest)$/;
-
-self.addEventListener('install', () => { self.skipWaiting(); });
-
-self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== V).map((k) => caches.delete(k))))
-      /* T-054：顺手清掉本版本缓存里「非 hash 的 /assets/ 条目」，避免旧 JS 残留继续命中 */
-      .then(() => caches.open(V))
-      .then((cache) => cache.keys().then((reqs) => Promise.all(
-        reqs.filter((r) => {
-          let p = '';
-          try { p = new URL(r.url).pathname; } catch (_) { return false; }
-          return /^\/assets\//.test(p) && !HASHED_ASSET_RE.test(p);
-        }).map((r) => cache.delete(r)),
-      )))
-      .then(() => self.clients.claim())
-  );
+/* Self-retiring Service Worker for subdomain → main-domain subdirectory migration.
+ * Immediately skips waiting, deletes all Cache Storage entries on activation,
+ * and unregisters itself. Registers no fetch handler so all requests go straight
+ * to the network without interception. Never force-reloads pages.
+ */
+self.addEventListener('install', function (event) {
+  self.skipWaiting();
 });
 
-self.addEventListener('fetch', (event) => {
-  const req = event.request;
-  if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
-  if (url.pathname.startsWith('/api/') || url.pathname === '/ws' || url.pathname.startsWith('/ws')) return;
-  // 旧知识页由 Pages Function 返回 410 Gone，绝不缓存
-  if (url.pathname === '/quiz' || url.pathname.startsWith('/quiz/')) return;
-  // /__uv 匿名访问计数：绝不缓存、绝不离线回落（否则漏计 / 重复计数）
-  if (url.pathname === '/__uv') return;
-
-  // 1) 带内容 hash 的构建产物 / 字体 / 图标：cache-first（immutable）
-  if (HASHED_ASSET_RE.test(url.pathname) || FONT_RE.test(url.pathname) || ICON_RE.test(url.pathname)) {
-    event.respondWith(
-      caches.match(req).then((hit) => hit || fetch(req).then((res) => {
-        if (res.ok) {
-          const clone = res.clone();
-          caches.open(V).then((c) => c.put(req, clone));
-        }
-        return res;
-      }))
-    );
-    return;
-  }
-
-  // 1b) T-054：非 hash 的 /assets/ 资源（如 /assets/js/home.mjs）→ network-first，离线才回落缓存
-  if (/^\/assets\//.test(url.pathname)) {
-    event.respondWith(
-      fetch(req).then((res) => {
-        if (res.ok) {
-          const clone = res.clone();
-          caches.open(V).then((c) => c.put(req, clone));
-        }
-        return res;
-      }).catch(() => caches.match(req))
-    );
-    return;
-  }
-
-  // 2) 页面导航：network-first，离线回落缓存
-  if (req.mode === 'navigate') {
-    event.respondWith(
-      fetch(req).then((res) => {
-        if (res.ok) {
-          const clone = res.clone();
-          caches.open(V).then((c) => c.put(req, clone));
-        }
-        return res;
-      }).catch(() => caches.match(req).then((hit) => hit || caches.match('/')))
-    );
-    return;
-  }
-
-  // 3) 其余同源静态：stale-while-revalidate
-  event.respondWith(
-    caches.match(req).then((hit) => {
-      const net = fetch(req).then((res) => {
-        if (res.ok) {
-          const clone = res.clone();
-          caches.open(V).then((c) => c.put(req, clone));
-        }
-        return res;
-      }).catch(() => hit);
-      return hit || net;
-    })
-  );
+self.addEventListener('activate', function (event) {
+  event.waitUntil((async function () {
+    try {
+      var keys = await caches.keys();
+      await Promise.all(keys.map(function (k) { return caches.delete(k); }));
+    } catch (e) { /* ignore */ }
+    try {
+      await self.registration.unregister();
+    } catch (e) { /* ignore */ }
+  })());
 });
